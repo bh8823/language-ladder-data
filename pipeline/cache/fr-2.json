@@ -7989,7 +7989,7 @@
  "dPj7Ua0S0FY": {
   "channel": "StoryTalks French",
   "lang": "fr",
-  "checked": "2026-11-23T06:09:19+00:00",
+  "checked": "2026-11-29T21:04:32+00:00",
   "title": "From the Eiffel Tower to Montmartre 🇫🇷 | Learn French Through Travel (A1–A2)",
   "duration": 1423,
   "published": "20260811",
@@ -8019,20 +8019,36 @@
     28
    ],
    [
-    "visite",
-    "Tu es prête pour la visite?",
-    16,
-    22,
-    4.9,
-    20
-   ],
-   [
     "regarde",
     "Regarde ce grand château. Il est magnifique.",
     24,
     31,
-    5.13,
-    19
+    5.03,
+    21
+   ],
+   [
+    "beaucoup",
+    "Oui, beaucoup. Allons à l'entrée.",
+    33,
+    40,
+    5.75,
+    18
+   ],
+   [
+    "visite",
+    "Tu es prête pour la visite?",
+    16,
+    22,
+    4.37,
+    24
+   ],
+   [
+    "aime",
+    "J'aime ce portrait. Voici le trône du roi.",
+    68,
+    74,
+    4.65,
+    14
    ],
    [
     "revoir",
@@ -8051,22 +8067,6 @@
     8
    ],
    [
-    "guide",
-    "Le guide arrive. Bonjour monsieur.",
-    46,
-    53,
-    4.5,
-    6
-   ],
-   [
-    "allons",
-    "Allons à l'entrée. D'accord.",
-    36,
-    42,
-    4.72,
-    5
-   ],
-   [
     "promenade",
     "Tu es prête pour la promenade en bateau?",
     402,
@@ -8075,36 +8075,28 @@
     6
    ],
    [
-    "cave",
-    "Visiter la cave Bonjour Sophie.",
-    984,
-    996,
-    4.17,
-    3
-   ],
-   [
-    "zoo",
-    "Au zoo – Voir les animaux",
-    1127,
-    1135,
-    3.96,
-    3
-   ],
-   [
-    "bouteilles",
-    "Les bouteilles sont bien rangées. La cave est très propre.",
-    1045,
-    1053,
+    "plaît",
+    "Suivez-moi, s'il vous plaît. Avec plaisir.",
+    228,
+    236,
     4.15,
-    2
+    5
    ],
    [
-    "reviendrons",
-    "Nous reviendrons un jour. Avec grand plaisir.",
-    635,
-    642,
-    3.33,
-    3
+    "prête",
+    "Tu es prête pour la visite?",
+    16,
+    22,
+    4.08,
+    4
+   ],
+   [
+    "touristes",
+    "Beaucoup de touristes viennent ici. Je suis très contente d'être ici.",
+    183,
+    192,
+    3.64,
+    4
    ],
    [
     "excursion",
@@ -8112,32 +8104,88 @@
     149,
     155,
     3.45,
+    3
+   ],
+   [
+    "désirez",
+    "Vous désirez quelque chose? Oui, un café au lait, s'il vous plaît.",
+    692,
+    701,
+    3.58,
+    2
+   ],
+   [
+    "girafe",
+    "La girafe. Moi, c'est le lion.",
+    1222,
+    1229,
+    3.14,
     2
    ]
   ],
   "kx": [
    [
-    "beaucoup",
-    "Oui, beaucoup. Allons à l'entrée.",
-    33,
-    40,
-    5.75,
-    18
-   ],
-   [
     "belle",
     "Elle est très belle. Il y a beaucoup de tableaux.",
     61,
     68,
-    5.31,
+    5.26,
+    18
+   ],
+   [
+    "plaisir",
+    "Avec plaisir. Tu aimes cette visite?",
+    110,
+    117,
+    5.15,
     13
    ],
    [
-    "plaît",
-    "Suivez-moi, s'il vous plaît. Avec plaisir.",
-    228,
-    236,
-    4.58,
+    "photo",
+    "Prenons une photo. Avec plaisir.",
+    107,
+    113,
+    5.14,
+    13
+   ],
+   [
+    "magnifique",
+    "Il est magnifique. Tu aimes les vieux châteaux?",
+    27,
+    34,
+    4.8,
+    13
+   ],
+   [
+    "ici",
+    "Oui, toute la ville est ici.",
+    103,
+    108,
+    5.71,
+    10
+   ],
+   [
+    "prends",
+    "Je prends une photo. Moi aussi.",
+    440,
+    446,
+    5.62,
+    10
+   ],
+   [
+    "guide",
+    "Le guide arrive. Bonjour monsieur.",
+    46,
+    53,
+    4.5,
+    6
+   ],
+   [
+    "billet",
+    "Au musée – Acheter un billet",
+    287,
+    295,
+    4.46,
     5
    ],
    [
@@ -8149,28 +8197,76 @@
     4
    ],
    [
+    "château",
+    "Excursions dans un château Bonjour Emma.",
+    1,
+    15,
+    4.72,
+    4
+   ],
+   [
+    "excellente",
+    "Excellente idée. Merci pour cette belle journée.",
+    511,
+    519,
+    4.65,
+    4
+   ],
+   [
+    "agréable",
+    "C'est très agréable. Il y a beaucoup de touristes.",
+    598,
+    605,
+    4.51,
+    4
+   ],
+   [
+    "cave",
+    "Visiter la cave Bonjour Sophie.",
+    984,
+    996,
+    4.17,
+    3
+   ],
+   [
+    "continue",
+    "Le bateau continue. J'aime le calme de la Seine.",
+    477,
+    485,
+    4.13,
+    3
+   ],
+   [
     "croissant",
     "Un croissant, s'il vous plaît. Avec plaisir.",
     710,
     716,
     4.11,
-    2
+    3
    ],
    [
-    "magnifiques",
-    "Ils sont magnifiques. Écoute le lion.",
-    1162,
-    1170,
-    4.08,
-    2
+    "zoo",
+    "Au zoo – Voir les animaux",
+    1127,
+    1135,
+    3.96,
+    3
    ],
    [
-    "habitait",
-    "Qui habitait ici? Un roi.",
-    250,
-    256,
-    3.59,
-    1
+    "brille",
+    "Le soleil brille. Il fait très beau aujourd'hui.",
+    485,
+    493,
+    3.73,
+    3
+   ],
+   [
+    "terminal",
+    "Voilà le terminal. C'est fait.",
+    331,
+    337,
+    3.89,
+    2
    ],
    [
     "inoubliable",
@@ -8181,27 +8277,43 @@
     1
    ],
    [
-    "payez",
-    "Vous payez par carte ou en espèce?",
-    324,
-    329,
-    3.51,
+    "abonner",
+    "laissez votre avis dans les commentaires et n'oubliez pas de vous abonner.",
+    1413,
+    1420,
+    3.48,
     1
    ],
    [
-    "rangées",
-    "Les bouteilles sont bien rangées. La cave est très propre.",
-    1045,
-    1053,
-    3.5,
+    "enchantée",
+    "Enchantée. Moi, c'est Emma.",
+    159,
+    165,
+    3.48,
     1
    ],
    [
-    "amusants",
-    "Ils sont très amusants. Prenons une photo.",
-    1202,
-    1210,
-    2.92,
+    "étagères",
+    "Regarde ces grandes étagères. Elles sont pleines de bouteilles.",
+    1068,
+    1077,
+    3.31,
+    1
+   ],
+   [
+    "illuminées",
+    "Les rues illuminées. Moi, j'aime les monuments.",
+    1373,
+    1381,
+    3.28,
+    1
+   ],
+   [
+    "singes",
+    "Les singes jouent ensemble. Ils sont très amusants.",
+    1199,
+    1207,
+    3.26,
     1
    ],
    [
@@ -8213,48 +8325,26 @@
     1
    ],
    [
-    "girafes",
-    "Regarde les girafes. Elles sont très hautes.",
-    1172,
-    1180,
-    2.79,
-    1
-   ],
-   [
-    "montons",
-    "Montons dans la tour. Bonne idée.",
-    95,
-    101,
-    2.7,
-    1
-   ],
-   [
     "rugit",
     "Il rugit très fort. Regarde les girafes.",
     1169,
     1176,
-    2.46,
-    1
-   ],
-   [
-    "illuminées",
-    "Les rues illuminées. Moi, j'aime les monuments.",
-    1373,
-    1381,
-    2.39,
+    2.52,
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.041005291005291,
+  "vocv": 2,
   "tx": "Excursions dans un château Bonjour Emma. Bonjour Lucas. Tu es prête pour la visite? Oui, je suis prête. Regarde ce grand château. Il est magnifique. Tu aimes les vieux châteaux? Oui, beaucoup. Allons à l'entrée. D'accord. Voilà nos billets. Merci. Le guide arrive. Bonjour monsieur. La visite commence. J'écoute le guide. Regarde cette grande salle. Elle est très belle. Il y a beaucoup de tableaux. J'aime ce portrait. Voici le trône du roi. Il est très grand. Et voilà la couronne. Elle est magnifique. Regarde cette armure. Elle est très lourde. Voici une vieille épée. Elle est très longue. … Moi, c'est Emma. C'est votre première visite ici ? C'est ma première visite. Vous allez aimer ce château. Il est très ancien ? Il a plus de 500 ans. C'est impressionnant. Beaucoup de touristes viennent ici. Je suis très contente d'être ici. La visite dure environ une heure. Très bien. Nous visitons la tour, les salles et le jardin. Super. Vous pouvez prendre des photos. Merci beaucoup. Avec plaisir. Le groupe est complet. Tout le monde est arrivé. Quand commence la visite? Dans deux minutes. D'accord. Suivez-moi, s'il vous plaît. Avec plaisir. Voici la première salle. Elle est … aider? Je voudrais un billet, s'il vous plaît. Pour aujourd'hui? Oui, pour aujourd'hui. Un billet pour adulte? Oui. Le billet coûte 12 euros. D'accord. Vous payez par carte ou en espèce? Par carte. Voilà le terminal. C'est fait. Merci beaucoup. Merci. Voulez-vous un plan du musée? Oui, avec plaisir. Le voici. Merci. L'exposition commence au premier étage. Très bien. Vous pouvez prendre des photos sans flash. D'accord. Le vestiaire est à droite. Merci pour l'information. Bonne visite. Merci beaucoup. Au revoir. Excursion en bateau à Paris. Bonjour Emma. Bonjour Lucas. Tu es prête pour la … Oui, beaucoup. Regarde ce grand musée. C'est le musée du Louvre? Oui, exactement. Il est magnifique. Il y a beaucoup de touristes. Paris est une très belle ville. Le bateau continue. J'aime le calme de la Seine. Le soleil brille. Il fait très beau aujourd'hui. La promenade est presque terminée. Le temps passe vite. Tu veux revenir un jour? Oui, bien sûr. Nous visiterons Paris encore une fois. Excellente idée. Merci pour cette belle journée. Merci à toi. Au revoir. À bientôt. La tour Eiffel depuis la Seine. Regarde Emma. Qu'est-ce qu'il y a? La tour Eiffel est devant nous. Elle est … C'est très agréable. Il y a beaucoup de touristes. Tout le monde regarde la tour. Tu veux une autre photo? Oui, avec toi. Avec plaisir. Merci. Regarde le reflet dans l'eau. C'est magnifique. Paris est une ville incroyable. J'aime beaucoup cette promenade. Nous reviendrons un jour. Avec grand plaisir. Merci pour ce moment. Merci à toi. Le bateau continue. Profitons de la vue. Je n'oublierai jamais cette promenade. Moi non plus. C'était magique. À bientôt, Paris. Oui. Au revoir, Paris. Boire un café sur le bateau. Bonjour. Vous désirez quelque chose? Oui, un café au lait, s'il vous plaît. … Beaucoup. C'est une très belle ville. C'est votre première fois ici? Oui, c'est ma première visite. Tout est bon? Oui, le café est excellent. Je suis contente. Vous voulez un dessert? Non merci, je n'ai plus faim. Désirez-vous autre chose? Non merci. L'addition, s'il vous plaît. Voilà l'addition. Je paie par carte. Très bien, voici le terminal. C'est fait. Merci beaucoup. Merci à vous. Vous allez faire quoi après? Je vais visiter le musée du Louvre. C'est une excellente idée. C'est loin d'ici? Non, c'est à dix minutes à pied. Parfait, merci pour l'information. Au revoir et bonne journée. Au … relaxant. Tu as froid? Un peu. Tiens, prends ma veste. Merci, c'est gentil. Avec plaisir. Regarde les lumières de Paris. Elles commencent à s'allumer. La Tour Eiffel est magnifique. Elles brillent déjà. Je voudrais rester ici. Moi aussi. Cette promenade est inoubliable. C'est mon moment préféré. Merci d'être avec moi. Merci à toi. Nous reviendrons un jour. C'est promis. Le soleil disparaît doucement. La nuit arrive. Paris est encore plus beau le soir. Je suis entièrement d'accord. Quelle belle soirée. Oui, elle est parfaite. À bientôt Paris. Au revoir Paris. Visiter la cave Bonjour … Elle a plus de vingt ans. C'est incroyable. Les bouteilles sont bien rangées. La cave est très propre. J'aime cet endroit. Moi aussi. Écoutons le guide. Bonne idée. Il explique tout très bien. Je comprends facilement. Regarde ces grandes étagères. Elles sont pleines de bouteilles. Nous pouvons prendre des photos. Super. Je prends une photo de toi. Merci. Et une photo ensemble. Avec plaisir. La visite est presque terminée. Le temps passe vite. J'ai beaucoup appris aujourd'hui. Moi aussi. Merci pour cette visite. C'était une très belle expérience. À bientôt. Au zoo – Voir les animaux … Ils sont impressionnants. Regarde le bébé éléphant. Il est adorable. Les singes jouent ensemble. Ils sont très amusants. Prenons une photo. Avec plaisir. Tu aimes le zoo? Oui, beaucoup. Quel est ton animal préféré? La girafe. Moi, c'est le lion. Nous allons voir les pingouins? Oui, allons-y. J'entends les oiseaux. Ils chantent très bien. Cette visite est magnifique. Je suis très contente. Merci pour cette belle journée. Merci à toi. À bientôt. Au revoir. Visite de nuit Salut Marc. Salut Thomas. Tu es prêt pour la visite de nuit? Oui, j'attends ce moment. La ville est très calme. Oui, … les photos. Je prends une photo. Moi aussi. Regarde cette petite place. Elle est très jolie. On voit la lune. Elle est très brillante. Il fait un peu frais. Heureusement, j'ai une veste. La visite continue. Le temps passe vite. J'aime cette ambiance. Moi aussi. Quelle est ta partie préférée? Les rues illuminées. Moi, j'aime les monuments. Cette visite est excellente. Nous reviendrons un soir. Avec plaisir. Merci pour cette soirée. Merci à toi. Au revoir. À bientôt. Si vous avez aimé ces courts dialogues en français, laissez votre avis dans les commentaires et n'oubliez pas de vous abonner.",
   "gist": "s",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.042726347914547304
+  "src": "cc"
  },
  "6RPiPgK0qmg": {
   "channel": "Apprends le français",
   "lang": "fr",
-  "checked": "2026-11-23T06:11:53+00:00",
+  "checked": "2026-11-29T21:06:21+00:00",
   "title": "Lost in Paris । Improve your French । Learn French with this simple story ( B1-B2 )",
   "duration": 2151,
   "published": "20260916",
@@ -8268,12 +8358,134 @@
   "tokens": 4140,
   "kw": [
    [
+    "regardé",
+    "J’ai regardé le mauvais panneau de train, je suis montée dans le mauvais train et j’ai commencé",
+    42,
+    49,
+    5.03,
+    41
+   ],
+   [
     "train",
     "J’ai regardé le mauvais panneau de train, je suis montée dans le mauvais train et j’ai commencé",
     42,
     49,
     5.22,
-    32
+    33
+   ],
+   [
+    "petit",
+    "J’ai suivi la carte jusqu’à mon hôtel. Après environ quinze minutes, j’ai trouvé un petit",
+    722,
+    729,
+    5.67,
+    28
+   ],
+   [
+    "pris",
+    "prêt. J’ai pris un taxi jusqu’à la gare, puis j’ai continué jusqu’à l’aéroport.",
+    225,
+    234,
+    5.62,
+    26
+   ],
+   [
+    "vérifié",
+    "J’ai vérifié mon passeport, mon portefeuille, mon téléphone,",
+    213,
+    218,
+    4.59,
+    17
+   ],
+   [
+    "souri",
+    "Les bâtiments devenaient de plus en plus petits. J’ai souri. Je commençais enfin mon aventure.",
+    274,
+    284,
+    4.68,
+    13
+   ],
+   [
+    "sentais",
+    "Les gens lisaient, regardaient leur téléphone ou parlaient tranquillement. Je me sentais gênée.",
+    516,
+    526,
+    4.68,
+    12
+   ],
+   [
+    "fenêtre",
+    "J’étais assise près de la fenêtre, je regardais la ville et j’étais heureuse de vivre ma première",
+    57,
+    64,
+    4.52,
+    12
+   ],
+   [
+    "assise",
+    "J’étais assise près de la fenêtre, je regardais la ville et j’étais heureuse de vivre ma première",
+    57,
+    64,
+    4.18,
+    10
+   ],
+   [
+    "valise",
+    "Ma valise était déjà à côté de mon lit. J’avais tout préparé la veille au soir.",
+    206,
+    214,
+    3.99,
+    7
+   ],
+   [
+    "semblait",
+    "l’heure. Elle semblait correcte. J’ai pris ma valise et je suis montée dans le train. J’ai",
+    388,
+    397,
+    3.74,
+    7
+   ],
+   [
+    "inquiète",
+    "j’avais l’air inquiète. Elle a souri et m’a demandé si j’avais besoin d’aide.",
+    549,
+    556,
+    4.02,
+    6
+   ],
+   [
+    "réceptionniste",
+    "une réceptionniste sympathique a vérifié ma réservation et m’a donné une clé. Ma chambre",
+    743,
+    751,
+    3.03,
+    2
+   ],
+   [
+    "ressortie",
+    "ressortie. Ma première erreur était derrière moi, mais mon aventure ne faisait que commencer.",
+    791,
+    800,
+    2.94,
+    2
+   ],
+   [
+    "secondes",
+    "ouvert les yeux et j’ai regardé l’heure. Pendant quelques secondes, j’ai eu envie de me rendormir.",
+    191,
+    201,
+    2.82,
+    2
+   ]
+  ],
+  "kx": [
+   [
+    "erreur",
+    "J’ai fait une petite erreur lors de mon premier voyage à Paris.",
+    38,
+    43,
+    4.91,
+    23
    ],
    [
     "puis",
@@ -8292,6 +8504,22 @@
     21
    ],
    [
+    "arrivée",
+    "fenêtre et je me suis sentie très excitée. J’étais arrivée à Paris.",
+    305,
+    313,
+    4.99,
+    19
+   ],
+   [
+    "chose",
+    "à voyager dans la mauvaise direction. Au début, je ne savais pas que quelque chose n’allait pas.",
+    48,
+    58,
+    5.7,
+    18
+   ],
+   [
     "téléphone",
     "J’ai vérifié mon passeport, mon portefeuille, mon téléphone,",
     213,
@@ -8300,20 +8528,28 @@
     18
    ],
    [
-    "regardé",
-    "J’ai regardé le mauvais panneau de train, je suis montée dans le mauvais train et j’ai commencé",
-    42,
-    49,
-    4.48,
-    31
+    "souvenir",
+    "acheté une petite carte postale pour ma mère. J’ai aussi acheté un petit souvenir pour Olivia.",
+    1153,
+    1162,
+    4.69,
+    11
    ],
    [
-    "fenêtre",
-    "J’étais assise près de la fenêtre, je regardais la ville et j’étais heureuse de vivre ma première",
-    57,
-    64,
-    4.52,
-    12
+    "café",
+    "J’ai vu des gens assis à l’extérieur des cafés. Certains buvaient du café.",
+    828,
+    835,
+    4.76,
+    10
+   ],
+   [
+    "minutes",
+    "Quelques minutes plus tard, nous avons atterri en France. J’ai regardé par la",
+    299,
+    306,
+    4.67,
+    10
    ],
    [
     "gare",
@@ -8324,197 +8560,141 @@
     10
    ],
    [
-    "erreurs",
-    "et pleine d’erreurs de voyage, de nouvelles expériences et de développement personnel.",
-    8,
-    16,
-    4.59,
-    10
+    "descendre",
+    "Le vol n’était pas très long. Bientôt, l’avion a commencé à descendre.",
+    292,
+    300,
+    4.3,
+    9
    ],
    [
-    "vérifié",
-    "J’ai vérifié mon passeport, mon portefeuille, mon téléphone,",
-    213,
-    218,
-    3.86,
-    16
+    "voyager",
+    "à voyager dans la mauvaise direction. Au début, je ne savais pas que quelque chose n’allait pas.",
+    48,
+    58,
+    4.27,
+    9
    ],
    [
-    "assise",
-    "J’étais assise près de la fenêtre, je regardais la ville et j’étais heureuse de vivre ma première",
-    57,
-    64,
-    4.18,
-    10
+    "fatiguée",
+    "ressemblait à celui indiqué sur mon téléphone. J’étais fatiguée après le vol, alors je n’ai pas",
+    367,
+    375,
+    4.19,
+    4
    ],
    [
-    "continué",
-    "prêt. J’ai pris un taxi jusqu’à la gare, puis j’ai continué jusqu’à l’aéroport.",
-    225,
-    234,
-    4.1,
-    6
+    "panneaux",
+    "Il y avait beaucoup de panneaux autour de moi. Certains étaient en anglais,",
+    319,
+    326,
+    4.15,
+    4
    ],
    [
-    "valise",
-    "Ma valise était déjà à côté de mon lit. J’avais tout préparé la veille au soir.",
-    206,
-    214,
-    3.99,
-    6
-   ],
-   [
-    "souri",
-    "Les bâtiments devenaient de plus en plus petits. J’ai souri. Je commençais enfin mon aventure.",
-    274,
-    284,
-    3.34,
-    12
+    "m’indiquait",
+    "J’ai pris mon téléphone et j’ai vérifié l’itinéraire. La carte m’indiquait le",
+    339,
+    347,
+    4.14,
+    4
    ],
    [
     "nerveuse",
     "Encore une fois, je ne le reconnaissais pas. J’ai commencé à être nerveuse. J’ai",
     478,
     485,
-    3.59,
+    4.13,
     4
    ],
    [
-    "comprenais",
-    "quelqu’un pour m’aider lorsque je ne comprenais pas quelque chose.",
-    111,
-    117,
-    3.52,
+    "attentivement",
+    "regardé assez attentivement. C’était ma première erreur.",
+    374,
+    381,
+    3.73,
     4
    ],
    [
-    "descendue",
-    "Lorsque le train s’est arrêté, je suis descendue. La femme est également descendue. Elle a",
-    584,
-    593,
-    3.19,
-    4
-   ],
-   [
-    "souvenue",
-    "Je me sentais parfaitement à l’aise. Puis je me suis souvenue de mon premier moment dans le train.",
-    1690,
-    1701,
-    2.54,
-    3
-   ],
-   [
-    "ressortie",
-    "ressortie. Ma première erreur était derrière moi, mais mon aventure ne faisait que commencer.",
-    791,
-    800,
-    2.94,
-    2
-   ],
-   [
-    "avançaient",
+    "animées",
     "Les rues étaient animées. Les voitures avançaient lentement sur les routes.",
     687,
     696,
-    2.78,
-    2
-   ],
-   [
-    "reconnaissais",
-    "de la gare. Je ne le reconnaissais pas. J’ai vérifié mon téléphone.",
-    442,
-    450,
-    2.51,
-    2
-   ]
-  ],
-  "kx": [
-   [
-    "pris",
-    "prêt. J’ai pris un taxi jusqu’à la gare, puis j’ai continué jusqu’à l’aéroport.",
-    225,
-    234,
-    5.44,
-    17
-   ],
-   [
-    "voulais",
-    "Cette fois, c’était différent. Je voulais me mettre au défi. Je",
-    116,
-    122,
-    4.84,
-    16
-   ],
-   [
-    "rues",
-    "découvrir les magnifiques rues que je n’avais vues jusque-là qu’en photo. Je voulais aussi",
-    142,
-    150,
-    4.61,
-    9
-   ],
-   [
-    "savais",
-    "à voyager dans la mauvaise direction. Au début, je ne savais pas que quelque chose n’allait pas.",
-    48,
-    58,
-    4.66,
-    8
-   ],
-   [
-    "arrêtée",
-    "J’ai marché encore dix minutes et soudain, je l’ai vue. La tour Eiffel. Je me suis arrêtée. Pendant",
-    1048,
-    1059,
-    4.0,
-    5
-   ],
-   [
-    "sentais",
-    "Les gens lisaient, regardaient leur téléphone ou parlaient tranquillement. Je me sentais gênée.",
-    516,
-    526,
-    3.91,
-    5
-   ],
-   [
-    "marchaient",
-    "Les gens marchaient rapidement dans toutes les directions. Certains portaient de grandes",
-    237,
-    244,
-    3.04,
-    4
-   ],
-   [
-    "sentie",
-    "fenêtre et je me suis sentie très excitée. J’étais arrivée à Paris.",
-    305,
-    313,
-    3.52,
+    4.18,
     3
    ],
    [
-    "boulangeries",
-    "des boulangeries et de vieux bâtiments. Je suis restée un",
-    702,
-    708,
-    2.97,
+    "colorées",
+    "Je suis passée devant de petites boutiques aux vitrines colorées.",
+    822,
+    829,
+    3.59,
     1
    ],
    [
-    "disparaissait",
-    "Paris disparaissait lentement derrière moi. Je me sentais un peu triste,",
-    1935,
-    1942,
-    2.97,
+    "mémorable",
+    "Ils l’avaient rendu plus mémorable. Lorsque je suis arrivée à l’aéroport, j’ai enregistré mes",
+    1964,
+    1973,
+    3.59,
+    1
+   ],
+   [
+    "postale",
+    "acheté une petite carte postale pour ma mère. J’ai aussi acheté un petit souvenir pour Olivia.",
+    1153,
+    1162,
+    3.58,
+    1
+   ],
+   [
+    "débrouiller",
+    "J’avais appris qu’être seule ne signifiait pas être incapable de se débrouiller.",
+    2037,
+    2046,
+    3.56,
+    1
+   ],
+   [
+    "rangé",
+    "j’ai rangé mon téléphone. Puis, j’ai simplement regardé.",
+    1106,
+    1112,
+    3.55,
+    1
+   ],
+   [
+    "atterri",
+    "Quelques minutes plus tard, nous avons atterri en France. J’ai regardé par la",
+    299,
+    306,
+    3.53,
+    1
+   ],
+   [
+    "rendormir",
+    "ouvert les yeux et j’ai regardé l’heure. Pendant quelques secondes, j’ai eu envie de me rendormir.",
+    191,
+    201,
+    2.9,
+    1
+   ],
+   [
+    "reposée",
+    "elle me semblait familière. Je suis montée dans ma chambre et je me suis reposée un",
+    1784,
+    1791,
+    2.86,
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.16370280146163216,
+  "vocv": 2,
   "tx": "Bonjour et bienvenue sur Apprends le français. L’histoire d’aujourd’hui est amusante, inattendue et pleine d’erreurs de voyage, de nouvelles expériences et de développement personnel. Elle vous aidera également à améliorer votre compréhension orale du français et votre vocabulaire grâce à des conversations simples et à des expériences de la vie quotidienne. En écoutant, essayez d’imaginer chaque endroit, chaque moment et chaque émotion. J’ai fait une petite erreur lors de mon premier voyage à Paris. J’ai regardé le mauvais panneau de train, je suis montée dans le mauvais train et j’ai … concernant mon hôtel et mes documents de voyage. Tout était prêt. J’ai pris un taxi jusqu’à la gare, puis j’ai continué jusqu’à l’aéroport. L’aéroport était déjà très animé. Les gens marchaient rapidement dans toutes les directions. Certains portaient de grandes valises. D’autres parlaient au téléphone. Certains regardaient les grands écrans au-dessus d’eux. J’ai vérifié les informations de mon vol et j’ai trouvé ma porte d’embarquement. Après avoir attendu un certain temps, je suis montée dans l’avion. J’ai trouvé mon siège près de la fenêtre. Lorsque l’avion a décollé, j’ai regardé la … le nom de la gare était peut-être simplement un nom français que je ne connaissais pas. Alors, je suis restée à ma place. Le train s’est remis en marche. Quelques minutes sont encore passées. Puis j’ai regardé l’écran à l’intérieur du train. Le nom d’une autre gare est apparu. Encore une fois, je ne le reconnaissais pas. J’ai commencé à être nerveuse. J’ai ouvert la carte sur mon téléphone. Le point bleu avançait, mais il s’éloignait du centre de Paris. J’ai fixé l’écran. Puis j’ai compris. J’allais dans la mauvaise direction. Oh non, me suis-je dit. J’avais pris le mauvais train. Pendant … la gare. Les rues étaient animées. Les voitures avançaient lentement sur les routes. Les gens marchaient dans toutes les directions. Il y avait partout de petits cafés, des magasins, des boulangeries et de vieux bâtiments. Je suis restée un moment sur le trottoir et j’ai regardé autour de moi. Paris était magnifique. Même si mon voyage avait commencé par une erreur, j’étais de nouveau enthousiaste. J’ai suivi la carte jusqu’à mon hôtel. Après environ quinze minutes, j’ai trouvé un petit bâtiment avec une porte bleue. J’ai vérifié l’adresse. C’était la bonne. J’ai souri. J’étais enfin arrivée. … l’impression de regarder un film, mais je ne regardais pas un film. J’étais vraiment là. J’étais à Paris. Après avoir fini mon café, j’ai continué à marcher. Je voulais voir la tour Eiffel. J’ai pris mon téléphone et j’ai suivi la carte. Les rues devenaient de plus en plus animées à mesure que je me rapprochais du centre. Je suis passée devant de magnifiques bâtiments et de petits jardins. Toutes les quelques minutes, je m’arrêtais pour prendre une photo. Puis j’ai remarqué que la batterie de mon téléphone était presque vide. Elle était à quinze pour cent. J’avais oublié de le charger … terminé, le soleil commençait à se coucher. Le ciel changeait lentement de couleur. La ville avait un aspect différent le soir. Les lumières commençaient à apparaître dans les bâtiments. La tour Eiffel était encore plus belle. J’ai pris une dernière photo. Puis mon téléphone s’est éteint. La batterie était complètement vide. J’ai ri. Bien sûr, il fallait que cela arrive maintenant. Heureusement, je me souvenais du chemin du retour. Je n’avais plus de carte, mais je me rappelais plusieurs endroits importants. Je me suis dirigée vers la grande route. Puis j’ai retrouvé la rue où se trouvait … matin, je me suis réveillée tôt. La lumière du soleil entrait par la fenêtre. Je me sentais beaucoup mieux. Je me suis habillée et j’ai préparé mon petit sac. Avant de partir, j’ai vérifié mon téléphone. Il était complètement chargé. J’ai souri. Cette fois, j’étais prête. Mon deuxième jour à Paris était très différent. Je n’étais plus nerveuse à l’idée d’être seule. Je savais que je pouvais faire une erreur et que tout pouvait quand même bien se passer. Je suis sortie de l’hôtel après le petit-déjeuner. Les rues étaient calmes. L’air du matin était frais. J’ai marché sans me presser. Je … comprennent. Parfois, ils ne nous comprennent pas. Parfois, nous devons nous répéter. Parfois, nous devons utiliser nos mains, une image ou un mot simple. C’est normal. Nous n’avons pas besoin de parler parfaitement pour communiquer. Nous avons simplement besoin du courage d’essayer. Après le musée, je suis allée dans une petite boulangerie. J’ai acheté un sandwich et une bouteille d’eau. Puis je me suis assise dans un parc à proximité. Des enfants jouaient. Des gens promenaient leurs chiens. Un homme lisait un livre sous un arbre. Le parc était paisible. J’ai mangé mon déjeuner en … de moi dans ma petite chambre. Le lit, la table, la chaise, la fenêtre. Tout m’était désormais familier. J’ai pris ma valise et je suis descendue. Le réceptionniste m’a souri et m’a souhaité un bon voyage. Je l’ai remercié et je suis sortie. Les rues étaient calmes ce matin-là. Je me suis arrêtée une dernière fois dans une boulangerie et j’ai acheté un croissant chaud. Puis je me suis dirigée vers la gare. Cette fois, j’ai regardé les panneaux très attentivement. J’ai vérifié le numéro du train, la direction et l’heure. Puis j’ai tout vérifié encore une fois. J’ai ri doucement. Je … gêné. Ce n’est pas grave. Respirez un bon coup. Restez calme. Demandez de l’aide. Essayez encore. Vous n’avez pas besoin de parler un français parfait. Vous n’avez pas besoin de voyager parfaitement. Vous devez simplement continuer. Et je me souviendrai toujours de mon premier voyage à Paris. Pas parce que tout s’est parfaitement passé, mais justement parce que ce n’était pas le cas. J’ai fait une erreur. Je me suis perdue. J’ai retrouvé mon chemin et j’ai appris quelque chose que je n’oublierai jamais. Les erreurs ne sont pas des échecs. Parfois, elles font simplement partie du voyage.",
   "gist": "s",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.16494845360824742
+  "src": "cc"
  },
  "YpfKoOfapso": {
   "channel": "maprofdefrançais",
@@ -11008,7 +11188,7 @@
  "gd4N7p61Xc4": {
   "channel": "Frenchy Tales",
   "lang": "fr",
-  "checked": "2026-11-23T04:15:41+00:00",
+  "checked": "2026-11-29T21:08:08+00:00",
   "title": "I'm a Nurse ❤️ | Learn French with Stories | French Listening A1–A2 Practice",
   "duration": 2461,
   "published": "20261029",
@@ -11038,20 +11218,20 @@
     24
    ],
    [
+    "petit",
+    "Chaque matin, maman mettait un petit mot dans mon cartable. Mon préféré disait \"Sois gentille,",
+    119,
+    130,
+    5.67,
+    24
+   ],
+   [
     "femme",
     "Quand j'avais ans, maman a commencé à aider une femme âgée qui s'appelait Madeleine.",
     139,
     149,
     5.59,
     21
-   ],
-   [
-    "avais",
-    "de te chercher. Puis elle m'a montré une photo que je n'avais jamais vu. Pour expliquer pourquoi ces",
-    38,
-    49,
-    5.53,
-    17
    ],
    [
     "maman",
@@ -11062,44 +11242,44 @@
     35
    ],
    [
-    "signifie",
-    "Cela signifie qu'Emma travaille dans un hôpital et soigne les patients. Maintenant,",
-    1886,
-    1896,
-    4.73,
-    13
-   ],
-   [
-    "regardé",
-    "m'appelle Emma Laurent. La femme a regardé mon badge avec attention. Laurent, a-t-elle répété,",
-    351,
-    363,
-    4.48,
-    11
-   ],
-   [
     "fier",
     "je suis fier de toi. Des larmes ont coulé sur ses joues. Tu l'as gardé pendant toutes ces années,",
     1661,
     1675,
     4.54,
-    10
+    19
    ],
    [
-    "infirmière",
-    "Je m'appelle Emma Laurent, j'ai 32 ans et je travaille comme infirmière à Tour en France.",
-    10,
-    19,
-    4.04,
-    21
+    "appelé",
+    "des années. J'ai appelé d'ancien voisin et j'ai cherché son nom sur internet, mais je n'ai jamais",
+    235,
+    245,
+    4.75,
+    14
    ],
    [
-    "fière",
-    "sois courageuse, je suis fière de toi.\" Je l'ai gardé dans une boîte en bois.",
-    129,
-    139,
-    4.14,
+    "soin",
+    "de soin là-bas. J'ai appelé immédiatement. Bonjour, je cherche Claire Laurent. La",
+    1111,
+    1123,
+    4.7,
     9
+   ],
+   [
+    "signifie",
+    "Cela signifie qu'Emma travaille dans un hôpital et soigne les patients. Maintenant,",
+    1886,
+    1896,
+    3.75,
+    13
+   ],
+   [
+    "plaît",
+    "prise ? Juste avant son départ. Alors, dites-moi ce qui s'est passé, s'il vous plaît. Madeleine a",
+    426,
+    438,
+    4.15,
+    6
    ],
    [
     "serré",
@@ -11118,20 +11298,206 @@
     5
    ],
    [
-    "courageuse",
-    "sois courageuse, je suis fière de toi.\" Je l'ai gardé dans une boîte en bois.",
-    129,
-    139,
-    3.56,
-    5
+    "infirmière",
+    "Je m'appelle Emma Laurent, j'ai 32 ans et je travaille comme infirmière à Tour en France.",
+    10,
+    19,
+    3.59,
+    21
+   ],
+   [
+    "larmes",
+    "larmes. \"Je m'appelle Madeleine Bernard\", a-t-elle dit doucement. J'ai failli faire tomber le verre",
+    385,
+    396,
+    3.58,
+    7
    ],
    [
     "secoué",
     "moi. Elle a choisi de partir, a dit Luc. Non, ai-je répondu. Elle nous aime. Luc a secoué la",
     210,
     225,
-    3.4,
+    3.55,
     3
+   ],
+   [
+    "mise",
+    "oui, il y a un problème. Votre mère s'appelait Claire. Mon cœur s'est mise à battre vite. Oui,",
+    362,
+    377,
+    3.48,
+    3
+   ],
+   [
+    "murmuré",
+    "lundi dernier, une patiente âgée m'a pris la main et m'a murmuré. Emma, ta mère n'a jamais arrêté",
+    28,
+    39,
+    2.86,
+    8
+   ],
+   [
+    "ema",
+    "pas vous donner son adresse sans sa permission. Je comprenais. S'il vous plaît, dites-lui qu'ema",
+    1210,
+    1220,
+    2.83,
+    7
+   ],
+   [
+    "prise",
+    "prise ? Juste avant son départ. Alors, dites-moi ce qui s'est passé, s'il vous plaît. Madeleine a",
+    426,
+    438,
+    2.15,
+    2
+   ]
+  ],
+  "kx": [
+   [
+    "ans",
+    "Je m'appelle Emma Laurent, j'ai 32 ans et je travaille comme infirmière à Tour en France.",
+    10,
+    19,
+    5.36,
+    20
+   ],
+   [
+    "pris",
+    "lundi dernier, une patiente âgée m'a pris la main et m'a murmuré. Emma, ta mère n'a jamais arrêté",
+    28,
+    39,
+    5.62,
+    18
+   ],
+   [
+    "lettres",
+    "choisi de nous quitter. Maintenant, je savais que quelqu'un nous avait caché ses lettres. Mais qui",
+    544,
+    555,
+    4.92,
+    17
+   ],
+   [
+    "sais",
+    "pouvais retrouver ma mère ce soir-là, j'ai regardé sa photo. Maman, je ne sais pas quoi faire. Le",
+    886,
+    898,
+    5.51,
+    16
+   ],
+   [
+    "pouvais",
+    "regardé vers la porte. Ta mère ne voulait pas vous quitter, Emma. Je ne pouvais plus parler.",
+    437,
+    449,
+    5.5,
+    16
+   ],
+   [
+    "main",
+    "lundi dernier, une patiente âgée m'a pris la main et m'a murmuré. Emma, ta mère n'a jamais arrêté",
+    28,
+    39,
+    5.33,
+    14
+   ],
+   [
+    "phrase",
+    "attentivement et essayez de répéter chaque mot ou chaque phrase à voix haute. Notre premier mot est",
+    1844,
+    1856,
+    4.65,
+    8
+   ],
+   [
+    "pleurer",
+    "avait fait. Madeleine s'est mise à pleurer. Je suis désolé, Emma. J'aurais dû l'aider.",
+    675,
+    689,
+    4.35,
+    8
+   ],
+   [
+    "répétez",
+    "répétez. Emma travaille comme infirmière. Notre deuxème expression est disparaître.",
+    1895,
+    1911,
+    4.23,
+    8
+   ],
+   [
+    "désolé",
+    "avait fait. Madeleine s'est mise à pleurer. Je suis désolé, Emma. J'aurais dû l'aider.",
+    675,
+    689,
+    4.78,
+    7
+   ],
+   [
+    "quitté",
+    "Il y a huit ans, ma mère a disparu. Je pensais qu'elle nous avait quitté pour toujours. Mais",
+    19,
+    29,
+    4.74,
+    7
+   ],
+   [
+    "souvenirs",
+    "Elle semblait beaucoup plus petite que dans mes souvenirs, mais je l'ai reconnu immédiatement.",
+    1487,
+    1497,
+    4.69,
+    7
+   ],
+   [
+    "courageuse",
+    "sois courageuse, je suis fière de toi.\" Je l'ai gardé dans une boîte en bois.",
+    129,
+    139,
+    3.99,
+    5
+   ],
+   [
+    "contacter",
+    "Madeleine. Maman a essayé de nous contacter. Il a détourné le regard. Luc, est-ce qu'il y a",
+    732,
+    744,
+    4.19,
+    3
+   ],
+   [
+    "accompli",
+    "heureux et admiratif de ce qu'une personne a accompli.",
+    2153,
+    2160,
+    4.01,
+    3
+   ],
+   [
+    "silencieuse",
+    "femme au téléphone est devenue silencieuse. Puis elle a dit \"Oui, je connais Claire.\"",
+    1122,
+    1132,
+    3.93,
+    3
+   ],
+   [
+    "promis",
+    "serai bientôt de retour, a-t-elle promis, mais elle n'est jamais revenue. Au début,",
+    165,
+    175,
+    3.65,
+    3
+   ],
+   [
+    "fatigué",
+    "je suis retournée travailler. Une patiente âgée a remarqué mon visage fatigué. Est-ce que ça va",
+    1009,
+    1019,
+    4.19,
+    2
    ],
    [
     "badge",
@@ -11150,80 +11516,6 @@
     2
    ],
    [
-    "murmuré",
-    "lundi dernier, une patiente âgée m'a pris la main et m'a murmuré. Emma, ta mère n'a jamais arrêté",
-    28,
-    39,
-    2.68,
-    8
-   ],
-   [
-    "répétez",
-    "répétez. Emma travaille comme infirmière. Notre deuxème expression est disparaître.",
-    1895,
-    1911,
-    2.98,
-    7
-   ],
-   [
-    "ema",
-    "pas vous donner son adresse sans sa permission. Je comprenais. S'il vous plaît, dites-lui qu'ema",
-    1210,
-    1220,
-    2.83,
-    7
-   ]
-  ],
-  "kx": [
-   [
-    "petit",
-    "Chaque matin, maman mettait un petit mot dans mon cartable. Mon préféré disait \"Sois gentille,",
-    119,
-    130,
-    5.67,
-    13
-   ],
-   [
-    "maintenant",
-    "choisi de nous quitter. Maintenant, je savais que quelqu'un nous avait caché ses lettres. Mais qui",
-    544,
-    555,
-    5.53,
-    13
-   ],
-   [
-    "sois",
-    "Chaque matin, maman mettait un petit mot dans mon cartable. Mon préféré disait \"Sois gentille,",
-    119,
-    130,
-    4.67,
-    9
-   ],
-   [
-    "soin",
-    "de soin là-bas. J'ai appelé immédiatement. Bonjour, je cherche Claire Laurent. La",
-    1111,
-    1123,
-    4.7,
-    8
-   ],
-   [
-    "âgée",
-    "lundi dernier, une patiente âgée m'a pris la main et m'a murmuré. Emma, ta mère n'a jamais arrêté",
-    28,
-    39,
-    4.04,
-    5
-   ],
-   [
-    "gentille",
-    "Chaque matin, maman mettait un petit mot dans mon cartable. Mon préféré disait \"Sois gentille,",
-    119,
-    130,
-    4.11,
-    4
-   ],
-   [
     "plié",
     "sa bouche. Oh Emma, je suis tellement fière de toi. J'ai sorti un vieux petit mot plié de mon",
     1638,
@@ -11232,20 +11524,28 @@
     2
    ],
    [
-    "retrouvons",
-    "commencent à reconstruire leur relation. Voici une phrase simple en français. Nous nous retrouvons",
-    2226,
-    2237,
-    3.51,
+    "learning",
+    "Welcome to French Tales. Make your learning journey fun and exciting with engaging stories.",
+    1,
+    11,
+    3.37,
     2
    ],
    [
-    "retournerai",
-    "Sois courageuse, ai-je lu ? Le lendemain, je retournerai dans la chambre de Madeleine.",
-    563,
-    574,
-    2.99,
-    1
+    "stories",
+    "Welcome to French Tales. Make your learning journey fun and exciting with engaging stories.",
+    1,
+    11,
+    3.36,
+    2
+   ],
+   [
+    "tremblant",
+    "Je suis sortie dans le couloir en tremblant. Pendant h ans, j'avais cru que maman avait",
+    535,
+    545,
+    3.26,
+    2
    ],
    [
     "cartable",
@@ -11256,19 +11556,53 @@
     1
    ],
    [
-    "serrent",
-    "Après huit années de séparation, Emma retrouve enfin sa mère. Elle se serrent dans les bras et",
-    2217,
-    2227,
-    2.98,
+    "admiratif",
+    "heureux et admiratif de ce qu'une personne a accompli.",
+    2153,
+    2160,
+    2.9,
+    1
+   ],
+   [
+    "journey",
+    "Welcome to French Tales. Make your learning journey fun and exciting with engaging stories.",
+    1,
+    11,
+    2.87,
+    1
+   ],
+   [
+    "rentraient",
+    "dans des bureaux et rentraient souvent fatiguée, mais elle trouvait toujours du temps pour nous.",
+    67,
+    75,
+    2.85,
+    1
+   ],
+   [
+    "agenouillé",
+    "étais jeune et tu avais peur. Il s'est agenouillé à côté d'elle. Je pensais que tu ne nous aimais",
+    1574,
+    1586,
+    2.69,
+    1
+   ],
+   [
+    "hoché",
+    "Il a hoché la tête. J'ai senti mon cœur se briser. Tu savais où elle était ? J'étais en colère, Emma.",
+    776,
+    789,
+    2.35,
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.04327281770703805,
+  "vocv": 2,
   "tx": "Welcome to French Tales. Make your learning journey fun and exciting with engaging stories. Je m'appelle Emma Laurent, j'ai 32 ans et je travaille comme infirmière à Tour en France. Il y a huit ans, ma mère a disparu. Je pensais qu'elle nous avait quitté pour toujours. Mais lundi dernier, une patiente âgée m'a pris la main et m'a murmuré. Emma, ta mère n'a jamais arrêté de te chercher. Puis elle m'a montré une photo que je n'avais jamais vu. Pour expliquer pourquoi ces mots ont changé ma vie, je dois commencer par mon enfance. Ma mère s'appelait Claire. Elle a élevé seul mon grand frère Luc … mes études, les autres étudiants ont fêté leur réussite avec leur famille. Moi, je suis rentré seule chez moi. J'ai ouvert ma boîte en bois et j'ai relu son petit mot. Maman, ai-je murmuré, j'ai réussi. Je suis devenue infirmière. Six ans plus tard, j'aimais toujours mon travail. J'aidais les patients qui avaient peur. J'écoutais leurs inquiétudes et j'essayais de les faire sourire. Mais quand je rentrais dans mon appartement le soir, le silence me faisait mal. Un vendredi, ma responsable m'a proposé de passer un entretien pour un poste d'infirmière responsable. Tu as beaucoup travaillé, … la couverture de Madeleine et je me suis dirigée vers la porte. Emma m'a-t-elle appelé doucement. Je me suis retournée. Reviens demain. J'ai quelque chose qui appartient à ta mère. Maman ! dit Thomas d'un ton sévère. Je suis sortie dans le couloir en tremblant. Pendant h ans, j'avais cru que maman avait choisi de nous quitter. Maintenant, je savais que quelqu'un nous avait caché ses lettres. Mais qui pourquoi ? Ce soir-là, j'ai ouvert ma boîte en bois et j'ai pris le petit mot de maman. Sois courageuse, ai-je lu ? Le lendemain, je retournerai dans la chambre de Madeleine. Je ne savais pas … regardé sans comprendre. Quelle lettre ? Maman disait qu'elle était malade. Elle voulait que nous allions la voir. Elle t'avait donné une adresse. Il a hoché la tête. J'ai senti mon cœur se briser. Tu savais où elle était ? J'étais en colère, Emma. Je pensais qu'elle nous avait abandonné. J'ai déchiré la lettre. J'ai reculé d'un pas. Pendant 8 ans, je l'ai cherché. Tu m'as vu pleurer et tu n'as rien dit. Je suis désolé. Tu étais la seule personne en qui j'avais confiance. J'ai quitté son appartement en pleurant. Pour la première fois, je me suis sentie complètement seule. Pendant les jours … remarqué mon visage fatigué. Est-ce que ça va ma petite ? Je me suis forcée à sourire. Oui, vous inquiétez pas. Elle m'a pris la main. Ma fille me manque. Elle habite loin. Est-ce qu'elle sait qu'elle vous manque ? La femme a secoué la tête. Alors dites-le lui s'il vous plaît, ai-je murmuré. Elle attend peut-être de vos nouvelles. Après avoir quitté sa chambre, j'ai pleuré dans la salle de repos du personnel. Plus tard, Madeleine a demandé à me voir. Emma, je me suis souvenue de quelque chose. Je me suis assise à côté d'elle. Qu'est-ce que c'est ? Ma mère m'a envoyé une fois une photo d'une … garde une photo de vous et de votre frère près de son lit depuis des années. Je l'ai remercié et j'ai raccroché. Pendant longtemps, je suis restée assise en silence. Puis j'ai pris mon téléphone et j'ai appelé Luc. Il a répondu immédiatement. Emma, j'ai retrouvé maman. Il y a eu un silence. Elle est vivante, a-t-il murmuré. Oui, elle veut nous voir. Lux s'est mise à pleurer. Emma, je suis vraiment désolée. J'avais encore mal à cause de ce qu'il avait fait. Mais je savais qu'il avait souffert lui aussi. Je suis encore en colère contre toi, Luc\", ai-je dit. Mais c'est notre mère, nous … fille, a-t-elle murmuré, tu es là. J'ai commencé à pleurer contre son épaule. Je pensais que tu nous avais quitté. Non, ma chérie, jamais. J'ai essayé de rentrer à la maison. Je sais maman, je le sais maintenant. Luc se tenait à quelques pas de nous. Maman l'a regardé. Luc, il s'est mis à pleurer. Je suis désolé maman, j'aurais dû répondre à ta lettre. Elle lui a tendu la main. Tu étais jeune et tu avais peur. Il s'est agenouillé à côté d'elle. Je pensais que tu ne nous aimais plus. Maman l'a serré contre elle. Je n'ai jamais cessé de vous aimer, ni l'un ni l'autre. Pendant longtemps, nous … Pendant des années, j'avais aidé les autres à se sentir en sécurité. et aimé. Mais maintenant quand ma longue journée se terminait, quelqu'un m'attendait, moi aussi. Ma mère était de retour à la maison et cette fois je pouvais lui raconter ma journée. Maintenant, c'est l'heure du vocabulaire. Apprenons sep mots et expressions utiles en français tiré de l'histoire d'Emma. Écoutez attentivement et essayez de répéter chaque mot ou chaque phrase à voix haute. Notre premier mot est une infirmière. Une infirmière est une femme qui soigne les personnes malades. Dans notre histoire, Emma travaille … difficiles. Emma rencontre beaucoup de difficultés pendant qu'elle cherche sa mère. Elle perd une occasion importante pour sa carrière et dépense ses économies. Mais elle continue à chercher clair. Voici une phrase simple en français. Je ne vais pas abandonner. Cela signifie que je vais continuer à essayer même si c'est difficile. Maintenant, répétez. Je ne vais pas abandonner. Notre 6e expression. est être fier ou fier de quelqu'un. Être fier ou fier de quelqu'un signifie être heureux et admiratif de ce qu'une personne a accompli. On utilise fier pour un homme et fier pour une femme. Dans … qu'Emma est devenue infirmière, elle a réalisé son rêve d'enfance. Excellent travail. Et voilà, c'est la fin de l'histoire d'Ema. Et vous, est-ce que vous pardonneriez à Luc d'avoir caché la lettre de leur mère pendant 8 ans ? Partagez votre avis dans les commentaires et si l'histoire d'Ema vous a touché le cœur, découvrez celle d'Élise, une femme qui a arrêté de jouer du piano après un terrible accident. ans plus tard, sa fille révèle un secret qui pourrait tout changer. Cliquez sur la vidéo qui apparaît à l'écran pour découvrir son histoire. Subscribe and keep learning through stories.",
   "gist": "s",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.04766269477543538
+  "src": "cc"
  },
  "cSvC_aYvoAg": {
   "channel": "Français avec Pierre",
@@ -58503,7 +58837,7 @@
  "0vt_Og3gtYM": {
   "channel": "maprofdefrançais",
   "lang": "fr",
-  "checked": "2026-11-24T00:39:56+00:00",
+  "checked": "2026-11-29T21:16:30+00:00",
   "title": "12 EXPRESSIONS QUÉBÉCOISES de parents",
   "duration": 626,
   "published": "20251114",
@@ -58517,36 +58851,36 @@
   "tokens": 2212,
   "kw": [
    [
-    "mes",
-    "Ah! Tassez-vous, là! Vous êtes dans mes jambes! Aujourd'hui, on regarde 12 phrases que",
-    18,
-    26,
-    5.77,
-    16
-   ],
-   [
     "enfants",
     "les adultes disaient aux enfants. Et là, je dis \"disaient\" parce que les",
     25,
     30,
-    5.52,
+    5.27,
+    13
+   ],
+   [
+    "peut",
+    "Elles ont peut-être pas toutes si bien vieilli, mais pour le côté de la langue,",
+    59,
+    63,
+    5.5,
+    12
+   ],
+   [
+    "veut",
+    "un adulte... mettons deux enfants qui arrivent pis que «maman, maman, elle veut pas me donner",
+    102,
+    107,
+    4.88,
     10
    ],
    [
-    "porte",
-    "Hé! Hé! Hé! Pas de chicane dans ma cabane! Ferme la porte! On chauffe pas le dehors!",
-    7,
-    19,
-    5.47,
-    8
-   ],
-   [
-    "mal",
-    "méthode de travail ou une bonne position où il y a quelque chose qui risque de mal tourner.",
-    224,
-    230,
-    5.68,
-    7
+    "petites",
+    "«Les petites bébittes mangent pas les grosses!» Donc ici, on remarque que «les petites bébittes",
+    159,
+    164,
+    5.67,
+    9
    ],
    [
     "pis",
@@ -58562,7 +58896,7 @@
     64,
     71,
     4.65,
-    9
+    13
    ],
    [
     "adulte",
@@ -58570,23 +58904,15 @@
     102,
     107,
     4.38,
-    9
+    11
    ],
    [
-    "télé",
-    "qu'on va écouter la télé pour voir des émissions. C'est plus quand les enfants sont couchés pis",
-    507,
-    512,
-    4.78,
-    8
-   ],
-   [
-    "pattes",
-    "Pis là, il est un peu exaspéré, il dit «Heille! Tassez-vous de dedans mes pattes!»",
-    362,
-    367,
-    4.18,
-    6
+    "parents",
+    "entendues dans ma jeunesse, pas nécessairement de mes parents. J'ai entendu mes oncles,",
+    37,
+    42,
+    4.26,
+    10
    ],
    [
     "tasse",
@@ -58594,7 +58920,23 @@
     378,
     384,
     3.91,
+    7
+   ],
+   [
+    "pattes",
+    "Pis là, il est un peu exaspéré, il dit «Heille! Tassez-vous de dedans mes pattes!»",
+    362,
+    367,
+    3.76,
     6
+   ],
+   [
+    "familière",
+    "mangent pas les grosses», le L qui disparaît, ça c'est un trait de la langue très familière.",
+    163,
+    170,
+    3.87,
+    5
    ],
    [
     "chauffe",
@@ -58605,19 +58947,11 @@
     5
    ],
    [
-    "mangent",
-    "«Les petites bébittes mangent pas les grosses!» Donc ici, on remarque que «les petites bébittes",
-    159,
-    164,
-    3.93,
-    4
-   ],
-   [
     "ôte",
     "c'est comme... Ça a changé de sens un peu. «Tasse-toi», ça veut dire «ôte-toi du chemin!»",
     378,
     384,
-    3.17,
+    3.42,
     6
    ],
    [
@@ -58637,19 +58971,19 @@
     5
    ],
    [
-    "accordez",
-    "-Accordez-vous donc! C'est si beau, l'accordéon!",
-    3,
-    8,
-    3.04,
-    5
+    "guichet",
+    "le guichet automatique, c'est une banque à pitons. Donc, on imagine vraiment l'image, là.",
+    300,
+    305,
+    3.57,
+    4
    ],
    [
     "pitons",
     "J'ai-tu l'air d'une banque à pitons, moi?» Fait que là, la banque à pitons, c'est une",
     289,
     295,
-    2.48,
+    2.99,
     7
    ],
    [
@@ -58665,25 +58999,41 @@
     "La prochaine est un peu... On peut imaginer que l'adulte est exaspéré.",
     337,
     342,
-    2.84,
+    2.4,
     3
    ],
    [
-    "tasser",
-    "«Tassez-vous!» \"Se tasser\", premier sens de se tasser, c'est comme si on est tous collés un sur l'autre, on est bien tassés,",
-    366,
-    374,
-    2.78,
-    2
+    "chicaner",
+    "Heille! Pas de chicane dans ma cabane : arrêtez de vous chicaner.",
+    86,
+    91,
+    2.36,
+    3
    ]
   ],
   "kx": [
    [
-    "veut",
-    "un adulte... mettons deux enfants qui arrivent pis que «maman, maman, elle veut pas me donner",
-    102,
-    107,
-    5.62,
+    "porte",
+    "Hé! Hé! Hé! Pas de chicane dans ma cabane! Ferme la porte! On chauffe pas le dehors!",
+    7,
+    19,
+    5.47,
+    9
+   ],
+   [
+    "entendu",
+    "entendues dans ma jeunesse, pas nécessairement de mes parents. J'ai entendu mes oncles,",
+    37,
+    42,
+    4.98,
+    8
+   ],
+   [
+    "mal",
+    "méthode de travail ou une bonne position où il y a quelque chose qui risque de mal tourner.",
+    224,
+    230,
+    5.68,
     7
    ],
    [
@@ -58695,12 +59045,28 @@
     7
    ],
    [
-    "disait",
-    "dans ma vaisselle.» Ça, c'est une phrase que ma mère disait, surtout la première partie,",
-    74,
-    80,
-    4.79,
-    7
+    "allait",
+    "Par exemple, on allait faire des commissions avec ma mère, faire des courses.",
+    269,
+    274,
+    5.61,
+    6
+   ],
+   [
+    "grosses",
+    "«Les petites bébittes mangent pas les grosses!» Donc ici, on remarque que «les petites bébittes",
+    159,
+    164,
+    5.42,
+    6
+   ],
+   [
+    "télé",
+    "qu'on va écouter la télé pour voir des émissions. C'est plus quand les enfants sont couchés pis",
+    507,
+    512,
+    4.78,
+    8
    ],
    [
     "québécois",
@@ -58708,7 +59074,55 @@
     90,
     97,
     4.75,
+    6
+   ],
+   [
+    "accordez",
+    "-Accordez-vous donc! C'est si beau, l'accordéon!",
+    3,
+    8,
+    4.22,
+    6
+   ],
+   [
+    "écouter",
+    "qu'on va écouter la télé pour voir des émissions. C'est plus quand les enfants sont couchés pis",
+    507,
+    512,
+    4.71,
     5
+   ],
+   [
+    "maman",
+    "un adulte... mettons deux enfants qui arrivent pis que «maman, maman, elle veut pas me donner",
+    102,
+    107,
+    4.74,
+    4
+   ],
+   [
+    "animal",
+    "la plupart du temps. Ça peut être aussi un petit animal.",
+    175,
+    179,
+    4.61,
+    4
+   ],
+   [
+    "jambes",
+    "Ah! Tassez-vous, là! Vous êtes dans mes jambes! Aujourd'hui, on regarde 12 phrases que",
+    18,
+    26,
+    4.19,
+    4
+   ],
+   [
+    "poli",
+    "«Heille! Sois poli(e) si tu n'es pas joli(e)!» Ça, mon père, il me le disait!",
+    232,
+    237,
+    3.83,
+    4
    ],
    [
     "cabane",
@@ -58719,35 +59133,99 @@
     4
    ],
    [
-    "mettons",
-    "un adulte... mettons deux enfants qui arrivent pis que «maman, maman, elle veut pas me donner",
-    102,
-    107,
-    4.0,
-    3
-   ],
-   [
     "transparente",
     "des fois, mes parents écoutaient la télévision pendant le jour. «T'es pas transparente! Ôte-toi",
     521,
     527,
-    3.58,
+    3.72,
     3
    ],
    [
-    "guichet",
-    "le guichet automatique, c'est une banque à pitons. Donc, on imagine vraiment l'image, là.",
-    300,
-    305,
-    3.57,
+    "chauffage",
+    "On ne chauffe pas le dehors, l'extérieur, parce qu'il y a du chauffage dans la maison,",
+    478,
+    484,
+    4.08,
+    2
+   ],
+   [
+    "lave",
+    "des pieds, ça se lave! » En voulant dire «si tu as mal entendu, tu as",
+    435,
+    440,
+    4.07,
+    2
+   ],
+   [
+    "importe",
+    "de la fourmi, de la sauterelle, peu importe. «Les petites bébittes mangent pas les grosses!»",
+    188,
+    193,
+    3.5,
     3
    ],
    [
-    "chicaner",
-    "Heille! Pas de chicane dans ma cabane : arrêtez de vous chicaner.",
-    86,
-    91,
-    2.36,
+    "informelle",
+    "quand on est en langue très informelle, va souvent être prononcé «moé».",
+    325,
+    329,
+    3.23,
+    3
+   ],
+   [
+    "acronyme",
+    "l'acronyme en anglais «TV», mais nous, on prononçait",
+    547,
+    551,
+    3.31,
+    2
+   ],
+   [
+    "transcription",
+    "Si vous pensez que ça vous serait utile de voir 50 dialogues avec leur transcription en français",
+    575,
+    582,
+    3.59,
+    1
+   ],
+   [
+    "fâchée",
+    "pas nécessairement encore très fâchée quand elle utilisait cette phrase-là.",
+    83,
+    87,
+    3.55,
+    1
+   ],
+   [
+    "vieilli",
+    "Elles ont peut-être pas toutes si bien vieilli, mais pour le côté de la langue,",
+    59,
+    63,
+    3.53,
+    1
+   ],
+   [
+    "sardines",
+    "comme des sardines dans une boîte de sardines. Ici, au Québec,",
+    373,
+    379,
+    2.94,
+    2
+   ],
+   [
+    "sauterelle",
+    "de la fourmi, de la sauterelle, peu importe. «Les petites bébittes mangent pas les grosses!»",
+    188,
+    193,
+    2.67,
+    2
+   ],
+   [
+    "chamaillait",
+    "quand on se chamaillait, quand on se chicanait, bien, mes sœurs et moi. Fait qu'elle était",
+    79,
+    84,
+    2.45,
     2
    ],
    [
@@ -58757,13 +59235,31 @@
     398,
     2.34,
     2
+   ],
+   [
+    "moé",
+    "quand on est en langue très informelle, va souvent être prononcé «moé».",
+    325,
+    329,
+    2.32,
+    2
+   ],
+   [
+    "maltraitée",
+    "Fait que rassurez-vous, j'ai pas été maltraitée, mes parents, ils étaient pas méchants avec",
+    45,
+    50,
+    2.93,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.08580556823368325,
+  "vocv": 2,
   "tx": "-Arrête! -Mais c'est moi qui l'avais! -Accordez-vous donc! C'est si beau, l'accordéon! Hé! Hé! Hé! Pas de chicane dans ma cabane! Ferme la porte! On chauffe pas le dehors! Ah! Tassez-vous, là! Vous êtes dans mes jambes! Aujourd'hui, on regarde 12 phrases que les adultes disaient aux enfants. Et là, je dis \"disaient\" parce que les temps ont bien changé, je pense que les gens sont plus conscients et on ne s'adresse plus aux enfants comme on le faisait dans le temps. Mais ça, c'est des phrases que moi, j'ai entendues dans ma jeunesse, pas nécessairement de mes parents. J'ai entendu mes oncles, … mon salon, pas de sauterelles dans ma vaisselle.» Ça, c'est une phrase que ma mère disait, surtout la première partie, quand on se chamaillait, quand on se chicanait, bien, mes sœurs et moi. Fait qu'elle était pas nécessairement encore très fâchée quand elle utilisait cette phrase-là. Heille! Pas de chicane dans ma cabane : arrêtez de vous chicaner. Fait que c'est ça, hein, \"chicaner\", verbe bien québécois: se chamailler, ou ça peut être un parent qui chicane un enfant, qui le réprimande, qui le gronde. Des fois aussi, un adulte... mettons deux enfants qui arrivent pis que «maman, maman, … pis «l'accordéon». Accordez-vous donc, c'est si beau, l'accordéon! C'est un petit jeu de mots. Ça, combien de fois j'ai entendu mon père me répondre ça quand moi ou une de mes sœurs, on avait peur parce qu'il y a un insecte, une libellule qui se pose sur nous, ou on voit passer une abeille. «Ah! Une araignée!» Mon père: «Les petites bébittes mangent pas les grosses!» Donc ici, on remarque que «les petites bébittes mangent pas les grosses», le L qui disparaît, ça c'est un trait de la langue très familière. «Les petites bébittes mangent pas 'es grosses». \"Bébitte\", mot québécois pour un … lever quelque chose de lourd, peut-être que j'étais sur le bout d'une marche pis que c'était dangereux pour que je tombe pis que mon échelle avec les pots de peinture tombe. Donc peu importe dans quel genre de situation on se trouve, ça veut dire qu'on a pas une bonne méthode de travail ou une bonne position où il y a quelque chose qui risque de mal tourner. Travaille comme du monde! Celle-là est drôle! «Heille! Sois poli(e) si tu n'es pas joli(e)!» Ça, mon père, il me le disait! Pis je savais que c'était des blagues, là! Il me disait pas que j'étais laide pour vrai! Mais c'est quand même … .. C'est un peu comme un Walmart, un magasin à rayons, fait qu'il y avait différents départements, mais il y avait des jouets, des bébelles. Pis à chaque fois qu'on allait là, moi, je voulais que ma mère, elle m'achète un nouveau set de Lego. Pis là, j'arrivais «maman, maman, on peut-tu prendre ça?» Là, elle disait «heille! J'ai-tu l'air d'une banque à pitons, moi?» Fait que là, la banque à pitons, c'est une ancienne appellation. Probablement que ça vient du temps de mes grands-parents. Quand les guichets automatiques sont apparus, le guichet automatique, c'est une banque à pitons. Donc, … Comprendre les Québécois sur nos fameuses questions en -tu!) La prochaine est un peu... On peut imaginer que l'adulte est exaspéré. Mettons que ça fait... L'adulte, je sais pas... Un adulte qui est en train de faire la cuisine, qui est dans la cuisine, il est affairé, il est en train de préparer une recette, puis là, les enfants, ils jouent aux Lego ou aux blocs de construction dans le milieu de la cuisine. Là, à chaque fois que l'adulte veut aller vers le frigo, vers le four, il y a des enfants qui sont dans son chemin. Ça fait trois fois qu'il dit «les enfants, pouvez-vous aller jouer … fois, sous le coup de l'émotion, en langue informelle. «Tasse-toi, t'es dans mes pattes ou t'es dans mes jambes!» C'est plus drôle avec «pattes» parce que ça... C'est comme si on... Les pattes, c'est dans le fond, c'est les jambes, mais pour un animal. Donc si je dis «t'es dans mes pattes», c'est encore plus informel parce que ça fait référence comme si j'étais un animal. Fait que «tasse-toi, t'es dans mes jambes!» «Tasse-toi, t'es dans mes pattes!» «Tassez-vous!» L'adulte un peu exaspéré, là, qui veut que les enfants lui laissent de la place pour qu'ils puissent faire ses tâches. Celle-là, … reste ouverte pis il fait -25, on est en plein mois de janvier-février. Le parent, de l'autre pièce, peut crier: «Heille! Ferme la porte! On chauffe pas le dehors!» Donc «ferme la porte», mais sous le coup de l'émotion, ça c'est un trait qui revient souvent. «Ferme la porte», ça devient «farme». «Farme la porte, on chauffe pas le dehors!» On ne chauffe pas le dehors, l'extérieur, parce qu'il y a du chauffage dans la maison, ça coûte cher le chauffage pis si on laisse les portes pis les fenêtres ouvertes, ben la chaleur s'échappe vers l'extérieur. Donc une phrase classique, que je suis pas … fois, mes parents écoutaient la télévision pendant le jour. «T'es pas transparente! Ôte-toi de devant 'a TV!» Donc les enfants sont là, ils jouent pis ils passent tout le temps devant la télé ou elle reste debout pour écouter l'émission. Elle est venue se mettre drette devant l'adulte qui écoute la télé. «T'es pas transparente!» Tu n'es pas transparente! Donc je vois pas au travers de toi! Tasse-toi! Je vois pas la télé!» «Tévé» pour «télé», ça vient de l'acronyme en anglais «TV», mais nous, on prononçait «tévé». Donc la TV, c'est plus familier que la télé. Télévision, c'est le mot complet. … mal à la tête!» Mon père, il disait «Oh, t'as mal à la tête? Bien, ça prouve que tu en as une!» Donc «ça prouve que tu en as une!» Si tu sens la douleur dans ta tête, c'est la preuve que t'as une tête. On n'était pas sûrs jusqu'à présent, alors là, maintenant on en a la preuve. Bravo, t'as une tête! C'était vraiment une petite blague que mon père nous faisait des fois. Connaissez-vous d'autres phrases que les adultes disaient aux enfants que j'ai oubliées? Dites-moi ça dans les commentaires, on va allonger la liste! Et sur ce, nous, on se revoit très bientôt pour une autre capsule! Bye, bye!",
   "gist": "s",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.07610619469026549
+  "src": "cc"
  },
  "JrCfOzeWsgs": {
   "channel": "Le Monde",
@@ -59685,7 +60181,7 @@
  "XcfaIDkjTSU": {
   "channel": "Frenza: learn french",
   "lang": "fr",
-  "checked": "2026-11-24T03:43:50+00:00",
+  "checked": "2026-11-29T22:11:25+00:00",
   "title": "The MIRACLE SURVIVOR of a DEADLY Plane Crash",
   "duration": 708,
   "published": "20250716",
@@ -59699,12 +60195,28 @@
   "tokens": 1520,
   "kw": [
    [
-    "étais",
-    "J'étais stressée, c'est vrai, parce que",
-    65,
-    71,
-    5.38,
-    9
+    "savais",
+    "Mais je ne savais pas encore à quel",
+    115,
+    120,
+    5.51,
+    7
+   ],
+   [
+    "parler",
+    "aujourd'hui en train de vous parler,",
+    6,
+    14,
+    5.52,
+    6
+   ],
+   [
+    "regardé",
+    "J'ai regardé la photo de maman posée sur",
+    53,
+    59,
+    5.03,
+    6
    ],
    [
     "juste",
@@ -59715,27 +60227,19 @@
     5
    ],
    [
-    "mes",
-    "J'ai mis mes écouteurs. J'écoutais une",
-    189,
-    197,
-    5.77,
-    5
+    "souri",
+    "pincement au cœur mais j'ai souri aussi.",
+    61,
+    69,
+    4.68,
+    4
    ],
    [
-    "parce",
-    "c'est parce que la vie parfois décide de",
-    10,
-    17,
-    5.73,
-    5
-   ],
-   [
-    "pensais",
-    "pouvais pas rester là. Je pensais que si",
-    388,
-    395,
-    4.64,
+    "yeux",
+    "Tout le monde a levé les yeux. Le Tess a",
+    224,
+    231,
+    4.65,
     4
    ],
    [
@@ -59747,27 +60251,27 @@
     4
    ],
    [
-    "silence",
-    "silence dans ma petite cuisine à Lyon.",
-    49,
-    57,
-    4.72,
+    "chaud",
+    "chaud. Le commandant a parlé. Sa voix était rapide, tendue. Il disait",
+    248,
+    260,
+    4.79,
     3
    ],
    [
-    "savais",
-    "Mais je ne savais pas encore à quel",
-    115,
-    120,
-    4.66,
+    "tremblaient",
+    "front saignait, mes mains tremblaient. J'ai crié pas très fort au début, puis",
+    319,
+    332,
+    3.62,
     3
    ],
    [
-    "saura",
-    "Si je meurs là, personne ne saura ce qui",
-    446,
-    452,
-    4.15,
+    "survivre",
+    "Survivre, ce n'est pas juste avoir de la",
+    649,
+    657,
+    4.18,
     2
    ],
    [
@@ -59776,14 +60280,6 @@
     98,
     104,
     4.12,
-    2
-   ],
-   [
-    "meurs",
-    "frère. Si je meurs, sache que je t'aime,",
-    145,
-    153,
-    3.95,
     2
    ],
    [
@@ -59803,15 +60299,31 @@
     3
    ],
    [
-    "osais",
-    "Je me réveillais en sueur. Je n'osais",
-    638,
-    644,
-    3.09,
+    "rampé",
+    "J'ai rampé à travers les débris. J'ai vu",
+    337,
+    344,
+    2.96,
     2
    ]
   ],
   "kx": [
+   [
+    "parce",
+    "c'est parce que la vie parfois décide de",
+    10,
+    17,
+    5.73,
+    5
+   ],
+   [
+    "petit",
+    "petit bonjour comme un rituel. Ce matin-là, j'ai pris mon café en",
+    42,
+    54,
+    5.67,
+    5
+   ],
    [
     "quelque",
     "comme si quelque chose d'important allait arriver.",
@@ -59821,12 +60333,52 @@
     5
    ],
    [
+    "peut",
+    "pendant combien de temps. Peut-être une",
+    466,
+    473,
+    5.5,
+    5
+   ],
+   [
+    "pensais",
+    "pouvais pas rester là. Je pensais que si",
+    388,
+    395,
+    5.08,
+    5
+   ],
+   [
     "lumière",
     "plus aucun sang, plus aucune lumière,",
     298,
     306,
     4.94,
     5
+   ],
+   [
+    "appelait",
+    "Il s'appelait Jean-Pierre. Il vivait là",
+    569,
+    575,
+    4.75,
+    3
+   ],
+   [
+    "silence",
+    "silence dans ma petite cuisine à Lyon.",
+    49,
+    57,
+    4.72,
+    3
+   ],
+   [
+    "sentais",
+    "bleus. Je ne sentais plus mes pieds.",
+    475,
+    485,
+    4.68,
+    3
    ],
    [
     "aéroport",
@@ -59845,6 +60397,22 @@
     3
    ],
    [
+    "pleurait",
+    "Il y avait du monde. Un enfant pleurait.",
+    125,
+    132,
+    4.35,
+    3
+   ],
+   [
+    "osais",
+    "Je me réveillais en sueur. Je n'osais",
+    638,
+    644,
+    3.79,
+    2
+   ],
+   [
     "allongé",
     "Je suis restée allongé là à regarder le",
     428,
@@ -59861,11 +60429,27 @@
     1
    ],
    [
-    "chèvres",
-    "pendant l'hiver pour garder les chèvres",
-    572,
-    577,
-    3.58,
+    "concentrer",
+    "pas à me concentrer. Je lisais les mêmes lignes en boucle.",
+    137,
+    146,
+    4.19,
+    1
+   ],
+   [
+    "jambe",
+    "vive dans ma jambe. Je ne voyais presque rien. J'ai tenté de",
+    305,
+    315,
+    4.19,
+    1
+   ],
+   [
+    "réveillais",
+    "Je me réveillais en sueur. Je n'osais",
+    638,
+    644,
+    4.19,
     1
    ],
    [
@@ -59885,67 +60469,93 @@
     1
    ],
    [
-    "disputes",
-    "nos disputes, à son pull orange qu'il",
-    404,
-    411,
+    "approchée",
+    "Je me suis approchée. J'ai frappé",
+    519,
+    526,
     3.54,
     1
    ],
    [
-    "fumait",
-    "qui fumait doucement. Je me suis approchée.",
-    516,
-    524,
-    2.98,
+    "entendant",
+    "pleurer rien qu'en entendant les premières notes. J'étais dans un état",
+    101,
+    110,
+    3.49,
     1
    ],
    [
-    "disputait",
-    "Un couple se disputait à voix basse. Une",
-    128,
-    136,
-    2.96,
+    "mise",
+    "portait toujours. Je me suis mise à lui",
+    407,
+    414,
+    3.48,
     1
    ],
    [
-    "pâles",
-    "pâles. Des hommes en combinaison orange",
-    586,
-    594,
-    2.96,
+    "inhabituel",
+    "d'inhabituel. J'ai mis mes écouteurs. J'écoutais une",
+    187,
+    197,
+    3.47,
     1
    ],
    [
-    "arrêtais",
-    "je m'arrêtais, je ne me relèverai pas.",
-    391,
-    398,
-    2.94,
+    "flocons",
+    "Il neigeit mon corps. Les flocons",
+    433,
+    440,
+    2.89,
     1
    ],
    [
-    "coordinatrice",
-    "cherchait une coordinatrice pour un projet d'aide aux femmes dans des zones",
-    73,
-    83,
-    2.85,
+    "secondes",
+    "Mais quelques secondes plus tard, une",
+    230,
+    236,
+    2.82,
     1
    ],
    [
-    "flottait",
-    "une odeur de soupe flottait dans l'air.",
-    551,
-    559,
-    2.8,
+    "écouteurs",
+    "J'ai mis mes écouteurs. J'écoutais une",
+    189,
+    197,
+    2.78,
+    1
+   ],
+   [
+    "blot",
+    "par ranger. J'étais à côté du blot.",
+    168,
+    177,
+    2.72,
+    1
+   ],
+   [
+    "chuchoté",
+    "chuchoté. Je suis désolée et j'ai continuer à",
+    354,
+    362,
+    2.66,
+    1
+   ],
+   [
+    "pétrifié",
+    "pétrifié. J'ai essayé de parler mais aucun son ne",
+    536,
+    546,
+    2.66,
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.08410596026490066,
+  "vocv": 2,
   "tx": "Je m'appelle Anne Sophie, j'ai 27 ans et si je suis encore là aujourd'hui en train de vous parler, c'est parce que la vie parfois décide de vous donner une autre chance, même quand vous ne la demandez pas, même quand vous ne la comprenez pas. Ce matin-là, tout était banal. C'était un lundi, le 13 janvier. Je me souviens de la date parce que c'était l'anniversaire de ma mère. Enfin, elle n'est plus là depuis 5 ans. Mais chaque 13 janvier, je lui parle dans ma tête. Juste quelques mots, un petit bonjour comme un rituel. Ce matin-là, j'ai pris mon café en silence dans ma petite cuisine à Lyon. … passer un entretien à Nice. Une ONG cherchait une coordinatrice pour un projet d'aide aux femmes dans des zones rurales. Mon rêve depuis longtemps. Je suis arrivée tôt à l'aéroport. J'ai toujours peur d'être en retard. Il faisait froid, les vitres de ma voiture étaient givrées. J'ai mis la radio en montant de chauffrage et une chanson de Cabrelle est passée. C'est idiot mais j'ai failli pleurer rien qu'en entendant les premières notes. J'étais dans un état étrange entre l'angoisse et l'excitation, comme si quelque chose d'important allait arriver. Mais je ne savais pas encore à quel point. … de lire mais je n'arrivais pas à me concentrer. Je lisais les mêmes lignes en boucle. J'ai même envoyé un message à mon petit frère. Si je meurs, sache que je t'aime, idiot. C'était une blague bien sûr. Enfin, je crois. L'embarquement a commencé. J'ai rangé mon livre, j'ai présenté ma carte d'embarquement et je suis montée dans l'avion. Un petit appareil, trois sièges par ranger. J'étais à côté du blot. A Il y avait un monsieur âgé à ma gauche qui sentait un peu le tabac froid. Il m'a salué poliment. Je lui ai rendu son sourire. Le décollage s'est bien passé, rien d'inhabituel. J'ai mis … le stress de l'entretien, la fatigue, les doutes. J'étais juste là, suspendu dans l'air. Puis l'avion a commencé à trembler d'abord légèrement. Rien d'inquiétant. Tout le monde a levé les yeux. Le Tess a sourit comme pour nous rassurer. Mais quelques secondes plus tard, une secousse beaucoup plus violente a fait bouger les bagages dans les coffres. Le monsieur à côté de moi s'est accroché à son siège. Moi aussi. Une odeur étrange est apparue. De brûlé, de plastique chaud. Le commandant a parlé. Sa voix était rapide, tendue. Il disait quelque chose comme \"Nous rencontrons un incident … enfants qui pleuraiit. J'ai attrapé les acoudoirs d'où toutes mes forces. J'ai fermé les yeux et tout s'est arrêté. Quand j'ai repris conscience, j'ai cru que j'étais morte vraiment. Il n'y avait plus aucun sang, plus aucune lumière, juste un froid glacial. et une douleur vive dans ma jambe. Je ne voyais presque rien. J'ai tenté de bouger. Quelque chose me bloquait. Une valise, un siège, je ne savais pas. Mon front saignait, mes mains tremblaient. J'ai crié pas très fort au début, puis plus fort, mais personne n'a répondu. J'ai réussi à me dégager lentement en hurlant de douleur. J'ai rampé … continuer à avancer. Dehors, la neige tombait partout. Une forêt. Pas de route, pas de lumière, pas de bruit, rien. Le silence de la mort. Le silence le plus lourd que j'ai jamais entendu. J'ai marché, boîé, rampé parfois. Je ne savais pas où j'allais mais je ne pouvais pas rester là. Je pensais que si je m'arrêtais, je ne me relèverai pas. Alors, j'ai marché. Je pensais à ma mère, à son rire, à ses mains chaudes. Je pensais à mon frère, à nos disputes, à son pull orange qu'il portait toujours. Je me suis mise à lui parler comme s'il pouvait m'entendre, comme s'il était là. À un moment, … cru que c'était la fin. J'ai fermé les yeux, mais une pensée m'a traversé. Si je meurs là, personne ne saura ce qui s'est passé. Mon frère ne saura jamais que j'ai survécu quelques heures après le crash. Il pensera que je suis morte avec les autres et cette pensée m'a donné la force de me relever. J'ai marché encore, je ne sais pas pendant combien de temps. Peut-être une heure, peut-être 5. Je n'avais plus de notion du temps. Mes doigts étaient bleus. Je ne sentais plus mes pieds. Et puis j'ai vu une lumière loin, très loin, une toute petite lumière jeune qui tremblait dans l'obscurité. … perdue au milieu de la forêt, une vieille cabane en bois, un peu de travers mais avec une cheminée qui fumait doucement. Je me suis approchée. J'ai frappé une fois, deux fois et la porte s'est ouverte. Un homme, la cinquantaine, barbe blanche, bonnet de laine. Il m'a regardé pétrifié. J'ai essayé de parler mais aucun son ne sortait. Je me suis effrandrée. Quand j'ai rouvert les yeux, j'étais allongé près d'un feu. Il faisait chaud, une odeur de soupe flottait dans l'air. L'homme me regardait assis à côté, inquiet. Il m'a dit doucement, \"Vous êtes en sécurité maintenant, tout va bien. J'ai … Je me souviens du bruit des pâles. Des hommes en combinaison orange qui m'ont soulevé doucement comme si j'étais faite de verre. À l'hôpital, j'ai passé des heures entre la vie et la mort. Trois opérations, deux semaines sous surveillance. J'avais des engelures graves, une fracture du fémur, une côte cassée, mais j'étais en vie. Et puis j'ai appris, j'étais la seule survivante, le seul corps vivant retrouvé. Pendant longtemps, je n'ai pas compris pourquoi. Pourquoi moi ? Pourquoi pas ce père de famille, ce bébé, cette hutesse si gentille. J'ai culpabilisé, j'ai fait de cauchemar. Je me … ceux qui n'ont pas pu s'en sortir, de faire quelque chose de cette vie qu'on vous a laissé. Alors, j'ai changé. Je dis aux gens que je les aime. Je ne remets plus à demain. Je prends le temps, je ris, je pleure. Je regarde le ciel et je remercie la vie. Je suis retournée voir Jean-Pierre. On est devenu ami. Il dit toujours que j'ai un cœur de feu dans un corps fragile. Et aujourd'hui, je raconte mon histoire parce qu'elle ne m'appartient plus. Parce qu'elle peut-être rappeler à quelqu'un quelque part que chaque seconde compte et que parfois il faut tomber du ciel pour apprendre à vivre.",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.07631578947368421
+  "src": "auto"
  },
  "pqqUKohYnr4": {
   "channel": "Le Français Facile",
@@ -60308,7 +60918,7 @@
  "Fxf3wCEDQaU": {
   "channel": "Basic French Podcast",
   "lang": "fr",
-  "checked": "2026-11-24T03:49:48+00:00",
+  "checked": "2026-11-29T22:16:09+00:00",
   "title": "How to understand French | French Podcast for Easy Conversation",
   "duration": 1717,
   "published": "20260210",
@@ -60321,6 +60931,14 @@
   "speech_s": 1697.1,
   "tokens": 3600,
   "kw": [
+   [
+    "comprendre",
+    "Aujourd'hui, nous te montrons comment mieux comprendre des conversations en français, même sans chaque mot.",
+    19,
+    27,
+    5.14,
+    36
+   ],
    [
     "oui",
     "Oui, je connais bien ça. Le français est souvent très rapide.",
@@ -60338,20 +60956,12 @@
     28
    ],
    [
-    "français",
-    "Bonjour et bienvenue à notre podcast de français.",
-    0,
-    5,
-    5.78,
-    25
-   ],
-   [
-    "comprendre",
-    "Aujourd'hui, nous te montrons comment mieux comprendre des conversations en français, même sans chaque mot.",
-    19,
-    27,
-    5.14,
-    19
+    "écoute",
+    "Alors écoute, reste détendu et essaie.",
+    117,
+    122,
+    4.88,
+    28
    ],
    [
     "écouter",
@@ -60359,7 +60969,7 @@
     63,
     68,
     4.71,
-    22
+    36
    ],
    [
     "exact",
@@ -60370,150 +60980,36 @@
     19
    ],
    [
-    "compréhension",
-    "Ainsi, tu testes et améliores directement ta compréhension orale.",
-    99,
-    105,
-    4.23,
-    9
+    "phrase",
+    "J’entends une phrase, mot à mot, elle n’a aucun sens.",
+    495,
+    501,
+    4.65,
+    13
    ],
    [
-    "entends",
-    "Tu entends du français et te dis :",
-    4,
-    8,
-    4.56,
-    8
+    "s’agit",
+    "Ainsi, je comprends plus facilement de quoi il s’agit.",
+    678,
+    683,
+    4.67,
+    12
    ],
    [
     "orale",
     "Ainsi, tu testes et améliores directement ta compréhension orale.",
     99,
     105,
-    3.74,
+    3.92,
     8
    ],
    [
-    "parlons",
-    "Ici, nous parlons du français quotidien avec de vraies discussions et un rythme calme.",
-    55,
-    64,
-    4.14,
-    6
-   ],
-   [
-    "écoutez",
-    "Nous parlons beaucoup ici, mais vous écoutez.",
-    802,
-    806,
+    "correct",
+    "Correct. Tu es actif.",
+    1155,
+    1159,
     4.1,
     5
-   ],
-   [
-    "conversations",
-    "Aujourd'hui, nous te montrons comment mieux comprendre des conversations en français, même sans chaque mot.",
-    19,
-    27,
-    4.08,
-    5
-   ],
-   [
-    "podcast",
-    "Bonjour et bienvenue à notre podcast de français.",
-    0,
-    5,
-    3.57,
-    6
-   ],
-   [
-    "pauses",
-    "De travail, de pauses et de fatigue ?",
-    1476,
-    1481,
-    3.45,
-    3
-   ],
-   [
-    "regardons",
-    "Ensuite, nous regardons ensemble ce que tu as compris.",
-    81,
-    86,
-    3.43,
-    2
-   ],
-   [
-    "détendu",
-    "Alors écoute, reste détendu et essaie.",
-    117,
-    122,
-    3.34,
-    2
-   ],
-   [
-    "répètes",
-    "Tu entends une phrase et tu la répètes juste après.",
-    759,
-    764,
-    2.89,
-    2
-   ],
-   [
-    "stressante",
-    "Parlait-il d’une journée stressante ? Ou d’un quotidien normal ?",
-    1471,
-    1477,
-    2.86,
-    2
-   ],
-   [
-    "apprenants",
-    "Beaucoup d'apprenants ont cette pensée, moi aussi autrefois.",
-    169,
-    174,
-    2.83,
-    2
-   ],
-   [
-    "stoppez",
-    "Donc, ne stoppez pas, ne reculez pas.",
-    1417,
-    1422,
-    2.59,
-    2
-   ]
-  ],
-  "kx": [
-   [
-    "écoute",
-    "Alors écoute, reste détendu et essaie.",
-    117,
-    122,
-    4.88,
-    19
-   ],
-   [
-    "souvent",
-    "Le français est souvent très rapide.",
-    13,
-    17,
-    5.49,
-    18
-   ],
-   [
-    "titres",
-    "Et que penses-tu des sous-titres ?",
-    555,
-    558,
-    4.76,
-    7
-   ],
-   [
-    "quotidien",
-    "Ici, nous parlons du français quotidien avec de vraies discussions et un rythme calme.",
-    55,
-    64,
-    4.74,
-    7
    ],
    [
     "audio",
@@ -60532,43 +61028,287 @@
     5
    ],
    [
-    "sonnent",
-    "Tu entends d'abord de courts dialogues en français, tels qu'ils sonnent vraiment au quotidien.",
-    67,
-    75,
-    3.25,
+    "podcast",
+    "Bonjour et bienvenue à notre podcast de français.",
+    0,
+    5,
+    3.57,
+    6
+   ],
+   [
+    "détendu",
+    "Alors écoute, reste détendu et essaie.",
+    117,
+    122,
+    3.34,
+    3
+   ],
+   [
+    "abonne",
+    "Si cet épisode t’a plu, abonne-toi au podcast.",
+    1656,
+    1661,
+    3.48,
     2
    ],
    [
-    "corrects",
-    "Et les sous-titres sont tout à fait corrects au début.",
-    719,
-    723,
-    3.17,
+    "stressante",
+    "Parlait-il d’une journée stressante ? Ou d’un quotidien normal ?",
+    1471,
+    1477,
+    3.35,
     2
    ],
    [
-    "reculez",
-    "Donc, ne stoppez pas, ne reculez pas.",
-    1417,
-    1422,
-    2.26,
-    2
-   ],
-   [
-    "entraînes",
-    "Tu entraînes ton oreille et ta bouche en même temps.",
-    1052,
-    1058,
-    2.19,
+    "apprenants",
+    "Beaucoup d'apprenants ont cette pensée, moi aussi autrefois.",
+    169,
+    174,
+    2.83,
     2
    ]
   ],
+  "kx": [
+   [
+    "parler",
+    "J’en ai entendu parler, mais je ne l’ai jamais vraiment fait.",
+    754,
+    760,
+    5.52,
+    26
+   ],
+   [
+    "français",
+    "Bonjour et bienvenue à notre podcast de français.",
+    0,
+    5,
+    5.78,
+    25
+   ],
+   [
+    "mot",
+    "Aujourd'hui, nous te montrons comment mieux comprendre des conversations en français, même sans chaque mot.",
+    19,
+    27,
+    5.22,
+    24
+   ],
+   [
+    "peux",
+    "Ainsi, tu restes dans l'échange et peux répondre.",
+    26,
+    32,
+    5.5,
+    23
+   ],
+   [
+    "important",
+    "L'important est seulement d'essayer de saisir le sujet.",
+    77,
+    82,
+    5.23,
+    21
+   ],
+   [
+    "entends",
+    "Tu entends du français et te dis :",
+    4,
+    8,
+    4.98,
+    20
+   ],
+   [
+    "compréhension",
+    "Ainsi, tu testes et améliores directement ta compréhension orale.",
+    99,
+    105,
+    4.23,
+    9
+   ],
+   [
+    "exercice",
+    "Un exercice très efficace est la répétition immédiate.",
+    750,
+    755,
+    4.7,
+    8
+   ],
+   [
+    "conversations",
+    "Aujourd'hui, nous te montrons comment mieux comprendre des conversations en français, même sans chaque mot.",
+    19,
+    27,
+    4.56,
+    8
+   ],
+   [
+    "quotidien",
+    "Ici, nous parlons du français quotidien avec de vraies discussions et un rythme calme.",
+    55,
+    64,
+    4.74,
+    7
+   ],
+   [
+    "cerveau",
+    "Je sens alors que mon cerveau se déconnecte soudainement.",
+    189,
+    195,
+    4.68,
+    7
+   ],
+   [
+    "sent",
+    "Parce qu'on sent comment une phrase sonne.",
+    999,
+    1003,
+    4.68,
+    7
+   ],
+   [
+    "fatigué",
+    "Cela arrive vite, surtout quand on est fatigué ou distrait.",
+    442,
+    448,
+    4.19,
+    4
+   ],
+   [
+    "bloque",
+    "Le stress bloque fortement la compréhension orale.",
+    194,
+    199,
+    4.18,
+    4
+   ],
+   [
+    "plaît",
+    "Dites-le-nous, s'il vous plaît. Nous prenons vos idées au sérieux.",
+    906,
+    911,
+    4.15,
+    4
+   ],
+   [
+    "sonne",
+    "Franchement, ça ne sonne pas très motivant.",
+    520,
+    525,
+    3.77,
+    4
+   ],
+   [
+    "concentrer",
+    "Alors, je peux mieux me concentrer sur les détails.",
+    602,
+    607,
+    4.19,
+    3
+   ],
+   [
+    "intéresse",
+    "Avant de continuer, quelque chose m'intéresse.",
+    798,
+    802,
+    4.18,
+    3
+   ],
+   [
+    "fatigant",
+    "Ça semble déjà un peu plus fatigant.",
+    779,
+    782,
+    3.08,
+    2
+   ],
+   [
+    "podcasts",
+    "Par exemple, des podcasts ou des livres audio pour apprenants.",
+    543,
+    548,
+    3.04,
+    2
+   ],
+   [
+    "l’incompréhension",
+    "Les enfants n’ont pas peur de l’incompréhension.",
+    395,
+    399,
+    3.57,
+    1
+   ],
+   [
+    "feeling",
+    "Il s’agit du son, du rythme et du feeling de la langue.",
+    767,
+    773,
+    3.56,
+    1
+   ],
+   [
+    "importe",
+    "Tu peux les faire partout, peu importe où tu es.",
+    112,
+    118,
+    3.5,
+    1
+   ],
+   [
+    "distraite",
+    "Même si je suis fatiguée ou distraite ?",
+    348,
+    352,
+    3.48,
+    1
+   ],
+   [
+    "réapprendre",
+    "Alors, nous devrions réapprendre à écouter comme des enfants.",
+    407,
+    413,
+    2.94,
+    1
+   ],
+   [
+    "nettoyant",
+    "En nettoyant, dans le bus ou en marchant.",
+    628,
+    633,
+    2.93,
+    1
+   ],
+   [
+    "relaxant",
+    "C’est plus relaxant. Et c’est plus proche des vraies discussions.",
+    462,
+    468,
+    2.92,
+    1
+   ],
+   [
+    "secondes",
+    "Je me suis levé, j’ai préparé un café et j’ai regardé quelques secondes par la fenêtre.",
+    1430,
+    1437,
+    2.82,
+    1
+   ],
+   [
+    "mécontente",
+    "Mais après, je suis souvent mécontente.",
+    156,
+    162,
+    2.21,
+    1
+   ]
+  ],
+  "kxv": 2,
+  "voc": 0.07904258279988867,
+  "vocv": 2,
   "tx": "Bonjour et bienvenue à notre podcast de français. Tu entends du français et te dis : Pourquoi je ne comprends que la moitié ? Oui, je connais bien ça. Le français est souvent très rapide. J'entends des mots, mais je ne comprends pas tout. Aujourd'hui, nous te montrons comment mieux comprendre des conversations en français, même sans chaque mot. Ainsi, tu restes dans l'échange et peux répondre. Peut-être es-tu comme moi. On veut être dans la discussion, mais on a peur de manquer quelque chose. Au fait, je suis Julien. Je suis heureux de te donner mes conseils aujourd'hui. Ce sont ceux qui … avec moi-même. Moi aussi. J'écoute, mais ma tête est tendue. C'est justement ce qui rend l'écoute plus difficile. Je sens alors que mon cerveau se déconnecte soudainement. Le stress bloque fortement la compréhension orale. Qu'est-ce qui t'a aidé ? Comprendre que l'écoute n'est pas un test. Mais alors, c'est quoi ? C'est un processus. On recueille des impressions, pas des réponses parfaites. Donc, c'est normal de ne pas comprendre des mots ? Oui. C'est tout à fait normal et fait partie de l'apprentissage. Ça enlève beaucoup de pression. Et c'est justement ce qui aide à mieux écouter. Je crois … écoute entraîne ton oreille au français. Ça explique pourquoi, après des semaines, je comprends soudain plus. Exactement. Ce n’est pas un hasard. Mais nous apprenons aujourd’hui autrement que les enfants. C’est vrai, mais nous pouvons leur emprunter des idées. Par exemple ? Plus écouter, moins contrôler. Plus de patience, moins de pression. Et accepter qu’on ne comprend pas tout. Exactement. Les enfants n’ont pas peur de l’incompréhension. Les adultes, si. Oui. Et cette peur bloque souvent l’apprentissage. Alors, nous devrions réapprendre à écouter comme des enfants. Ensuite, parlons … pour apprenants. J’ai remarqué que ça me donne plus de sécurité. Oui, parce qu’on s’habitue au son. Et que penses-tu des sous-titres ? Beaucoup pensent que les sous-titres, c’est “tricher”. Ce n’est pas vrai. Ça me rassure. Les sous-titres sont un outil. Il faut juste bien les utiliser. Par exemple, regarder d’abord avec sous-titres ? Exact. Le mieux est avec des sous-titres français. Et plus tard, on essaie sans. Oui. Ou on les active seulement parfois. Ça paraît réaliste. Un autre point important, c’est la répétition. Je connais ça. Au deuxième écoute, je comprends souvent beaucoup plus. … le contexte. Oui. Et avec le temps, tu peux les couper de plus en plus. Alors, j’écoute davantage le parlé. Exact. Maintenant, je veux montrer quelques exercices que tu peux faire toi-même. Super. J’aime les choses que je peux tester tout de suite. Un exercice très efficace est la répétition immédiate. J’en ai entendu parler, mais je ne l’ai jamais vraiment fait. Tu entends une phrase et tu la répètes juste après. Pas parfaitement, juste participer. Exact. Il s’agit du son, du rythme et du feeling de la langue. Ça aide sûrement aussi pour parler. Oui, beaucoup. Un autre exercice est la … des deux. Dites-le-nous, s'il vous plaît. Nous prenons vos idées au sérieux. Et si cet épisode vous a plu, montrez-le-nous. Un like nous aide à voir quels sujets vous intéressent vraiment. Et si vous vous abonnez, vous serez là pour les prochains épisodes. Nous ne faisons pas ce podcast pour la perfection. Mais pour du vrai français dans la vraie vie. Merci de prendre le temps. Maintenant, passons à la partie suivante. Maintenant, je veux vous donner un de mes conseils les plus importants pour la compréhension orale. Je crois savoir où tu veux en venir. Parler aide à écouter, n'est-ce pas ? … ? Exactement. Cela marche très bien avec des phrases courtes. Je le fais parfois automatiquement, par exemple quand j'entends quelque chose à la radio. C'est parfait. Tu entends une phrase et tu la répètes doucement ou fort. Même si je n'ai pas tout compris ? Oui. Il ne s'agit pas de tout comprendre. Mais de reprendre le son. Exact. Ton oreille et ta bouche travaillent ensemble. Je remarque que je retiens mieux les phrases ainsi. C'est l'effet. Tu entraînes ton écoute activement. Et ça marche partout. Oui. Dans le train, en marchant ou à la maison. Par exemple une phrase d'un podcast. Ou … fait le signe qu’ils travaillent avec le vrai français. Exact. Deuxième point : écouter n’est pas un test. Personne ne vous note; l’important est de capter le sens. C’est pour moi un vrai changement de point de vue. Avant, je pensais devoir comprendre chaque mot, sinon écouter ne servait à rien. Et cette idée bloque beaucoup de gens. Troisième point : regardons les enfants. Les enfants écoutent sans pression, sans traduction et sans peur. Je trouve fascinant que les enfants aient beaucoup de patience. Ils entendent les mêmes choses encore et encore, sans frustration. Oui, et nous pouvons … pour vous. De quoi s’agissait-il ? Réfléchissez un instant. Parlait-il d’une journée stressante ? Ou d’un quotidien normal ? De travail, de pauses et de fatigue ? Exact. Si vous l’avez reconnu, vous avez déjà très bien écouté. Même si vous n’avez pas compris chaque mot. C’est le but de cet exercice. Comprendre à l’écoute ne veut pas dire tout comprendre. Il faut reconnaître le sens. Passons maintenant à une deuxième mini-défi. Cette fois, c’est moi qui vous raconte quelque chose. Exact. Écoutez simplement. Vous n’avez encore pas besoin de chaque mot. Important : de quoi s’agit-il ? … Et souviens-toi : écouter est un entraînement, pas un test. Si cet épisode t’a plu, abonne-toi au podcast. Ainsi, tu ne manqueras aucun nouvel épisode. Tu peux aussi nous laisser un commentaire. Par exemple, ce qui te pose le plus de difficultés quand tu écoutes le français. Ou quel sujet tu souhaites pour le prochain épisode. Nous lisons tes messages et les utilisons pour préparer la suite. Merci de faire partie de cette communauté d’apprentissage. Nous serons heureux de te retrouver la prochaine fois. D’ici là, continue d’écouter du français. Et reste détendu. À bientôt. Salut.",
   "gist": "s",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.08506429277942631
+  "src": "cc"
  },
  "dwt1yeNtKeQ": {
   "channel": "Basic French Podcast",
@@ -73825,7 +74565,7 @@
  "1CQKkJC_mzk": {
   "channel": "Français Plus Facile",
   "lang": "fr",
-  "checked": "2026-11-23T18:17:21+00:00",
+  "checked": "2026-11-29T21:09:18+00:00",
   "title": "Comprehensible input : 7 trucs agaçants 🇫🇷 en français plus facile",
   "duration": 540,
   "published": "20260629",
@@ -73839,6 +74579,14 @@
   "tokens": 1189,
   "kw": [
    [
+    "peut",
+    "Alors, quelle est la solution ? Bah, on peut faire comme les enfants. On peut mettre une serviette",
+    41,
+    50,
+    5.5,
+    18
+   ],
+   [
     "parce",
     "Pourquoi c'est agaçant ? C'est agaçant parce que maintenant je suis obligée de me changer.",
     18,
@@ -73847,36 +74595,36 @@
     17
    ],
    [
+    "quelle",
+    "Alors, quelle est la solution ? Bah, on peut faire comme les enfants. On peut mettre une serviette",
+    41,
+    50,
+    5.45,
+    11
+   ],
+   [
     "solution",
     "Alors, quelle est la solution ? Bah, on peut faire comme les enfants. On peut mettre une serviette",
     41,
     50,
     4.97,
-    10
-   ],
-   [
-    "mes",
-    "Où sont mes clés ? C'est bizarre. Je sais pas ce que j'ai fait de mes clés.",
-    218,
-    227,
-    5.77,
-    9
-   ],
-   [
-    "problème",
-    "aïe aïe ! Je me suis cognée le pied. Ça fait mal. Quel est le problème ici ? Je me suis cognée.",
-    79,
-    90,
-    5.41,
-    8
+    11
    ],
    [
     "clés",
     "Où sont mes clés ? C'est bizarre. Je sais pas ce que j'ai fait de mes clés.",
     218,
     227,
-    4.48,
-    8
+    4.62,
+    9
+   ],
+   [
+    "obligée",
+    "Pourquoi c'est agaçant ? C'est agaçant parce que maintenant je suis obligée de me changer.",
+    18,
+    26,
+    4.67,
+    7
    ],
    [
     "chaude",
@@ -73892,30 +74640,6 @@
     399,
     410,
     4.5,
-    4
-   ],
-   [
-    "douche",
-    "à l'eau froide. Pourquoi c'est agaçant d'être sous la douche au moment où il y",
-    169,
-    176,
-    4.43,
-    4
-   ],
-   [
-    "obligée",
-    "Pourquoi c'est agaçant ? C'est agaçant parce que maintenant je suis obligée de me changer.",
-    18,
-    26,
-    4.0,
-    7
-   ],
-   [
-    "poches",
-    "j'ai lancé un programme de lessive, mais j'ai oublié de vérifier les poches de mes pantalons.",
-    310,
-    317,
-    4.12,
     5
    ],
    [
@@ -73925,6 +74649,22 @@
     14,
     4.15,
     4
+   ],
+   [
+    "pantalons",
+    "j'ai lancé un programme de lessive, mais j'ai oublié de vérifier les poches de mes pantalons.",
+    310,
+    317,
+    4.13,
+    3
+   ],
+   [
+    "chargé",
+    "téléphone qui n'est pas chargé ? Bien parce que je ne peux pas l'utiliser. Je ne peux pas joindre",
+    419,
+    426,
+    4.12,
+    3
    ],
    [
     "coupure",
@@ -73951,6 +74691,14 @@
     5
    ],
    [
+    "mouchoirs",
+    "fait, il faut vérifier les poches. Il faut regarder s'il y a des mouchoirs dans les poches",
+    357,
+    364,
+    3.42,
+    5
+   ],
+   [
     "aïe",
     "correctement. Je suis une adulte. Ah aïe",
     70,
@@ -73959,12 +74707,12 @@
     3
    ],
    [
-    "mouchoirs",
-    "fait, il faut vérifier les poches. Il faut regarder s'il y a des mouchoirs dans les poches",
-    357,
-    364,
-    3.22,
-    3
+    "chausson",
+    "Tu vois que là il y a plus de problème. Mon pied est protégé par mon chausson.",
+    149,
+    155,
+    2.95,
+    2
    ],
    [
     "cognée",
@@ -73973,9 +74721,33 @@
     90,
     2.6,
     2
+   ],
+   [
+    "tacher",
+    "pour être sûr de ne pas tacher ses habits ou alors on peut faire attention quand on mange.",
+    50,
+    58,
+    2.47,
+    2
    ]
   ],
   "kx": [
+   [
+    "problème",
+    "aïe aïe ! Je me suis cognée le pied. Ça fait mal. Quel est le problème ici ? Je me suis cognée.",
+    79,
+    90,
+    5.41,
+    9
+   ],
+   [
+    "vais",
+    "C'est agaçant parce que je vais être obligée de frotter la tâche. C'est",
+    26,
+    34,
+    5.61,
+    8
+   ],
    [
     "pourquoi",
     "Pourquoi c'est agaçant ? C'est agaçant parce que maintenant je suis obligée de me changer.",
@@ -73985,12 +74757,52 @@
     7
    ],
    [
-    "vais",
-    "C'est agaçant parce que je vais être obligée de frotter la tâche. C'est",
-    26,
-    34,
-    5.58,
-    7
+    "eau",
+    "Il y a plus d'eau chaude. Il y a une coupure. J'avais oublié. Je vais être obligée de me doucher",
+    163,
+    169,
+    5.46,
+    6
+   ],
+   [
+    "arrive",
+    "c'est agaçant ? C'est agaçant parce que ça arrive toujours au moment où on ne s'y attend pas.",
+    98,
+    107,
+    4.99,
+    6
+   ],
+   [
+    "attention",
+    "pour être sûr de ne pas tacher ses habits ou alors on peut faire attention quand on mange.",
+    50,
+    58,
+    5.13,
+    5
+   ],
+   [
+    "poches",
+    "j'ai lancé un programme de lessive, mais j'ai oublié de vérifier les poches de mes pantalons.",
+    310,
+    317,
+    4.48,
+    5
+   ],
+   [
+    "douche",
+    "à l'eau froide. Pourquoi c'est agaçant d'être sous la douche au moment où il y",
+    169,
+    176,
+    4.43,
+    5
+   ],
+   [
+    "faut",
+    "il faut faire attention au moment où il n'y a plus d'eau chaude. Il faut prévoir.",
+    209,
+    217,
+    4.43,
+    5
    ],
    [
     "promotion",
@@ -74009,20 +74821,60 @@
     3
    ],
    [
-    "pantalons",
-    "j'ai lancé un programme de lessive, mais j'ai oublié de vérifier les poches de mes pantalons.",
-    310,
-    317,
-    3.65,
+    "externe",
+    "ou alors une batterie externe. Tu vois, ça c'est une batterie externe",
+    448,
+    453,
+    4.21,
     3
    ],
    [
-    "sentent",
-    "Ça va, elles sentent bon. Puis il y a des petites prunes comme ça.",
-    514,
-    519,
-    4.13,
+    "linge",
+    "Pourquoi c'est agaçant ? C'est agaçant parce que je vais être obligée de relaver le linge.",
+    323,
+    333,
+    3.99,
     2
+   ],
+   [
+    "vêtements",
+    "Et maintenant, il y a des petits morceaux de mouchoir partout sur mes vêtements.",
+    317,
+    323,
+    3.98,
+    2
+   ],
+   [
+    "chargeur",
+    "Bah, quand on n'est pas chez soi, la solution ça peut être d'emmener un chargeur avec soi",
+    442,
+    448,
+    3.71,
+    2
+   ],
+   [
+    "protégé",
+    "Tu vois que là il y a plus de problème. Mon pied est protégé par mon chausson.",
+    149,
+    155,
+    4.15,
+    1
+   ],
+   [
+    "vaut",
+    "avant de faire une lessive. Il vaut mieux jeter ses mouchoirs directement à la poubelle quand",
+    363,
+    370,
+    4.14,
+    1
+   ],
+   [
+    "continue",
+    "Et je continue à oublier les mouchoirs dans les poches de mes pantalons.",
+    382,
+    387,
+    4.13,
+    1
    ],
    [
     "lessive",
@@ -74033,35 +74885,35 @@
     2
    ],
    [
-    "pêches",
-    "Alors, je suis venue là aujourd'hui dans le supermarché parce qu'il y a des pêches en",
-    473,
-    477,
-    3.49,
+    "déchargent",
+    "je ne suis pas chez moi parce que parfois les batteries se déchargent très vite.",
+    466,
+    472,
+    3.31,
     2
    ],
    [
-    "taché",
-    "t-shirt. J'ai taché mon t-shirt avec le yaourt que je viens de manger.",
-    5,
-    14,
-    2.96,
+    "frotter",
+    "C'est agaçant parce que je vais être obligée de frotter la tâche. C'est",
+    26,
+    34,
+    3.58,
     1
    ],
    [
-    "chausson",
-    "Tu vois que là il y a plus de problème. Mon pied est protégé par mon chausson.",
-    149,
-    155,
-    2.95,
+    "rangé",
+    "clés. Je ne sais pas où j'ai rangé mes clés. Je les cherche partout mais elles sont introuvables.",
+    239,
+    248,
+    3.55,
     1
    ],
    [
-    "déchargé",
-    "Quel est le problème ici ? Je n'ai plus de batterie. Mon téléphone est complètement déchargé",
-    399,
-    410,
-    2.95,
+    "cheveux",
+    "C'est parce que parfois on se lave les cheveux et on a besoin de se rincer à l'eau chaude.",
+    183,
+    189,
+    3.48,
     1
    ],
    [
@@ -74069,23 +74921,17 @@
     "clés. Je ne sais pas où j'ai rangé mes clés. Je les cherche partout mais elles sont introuvables.",
     239,
     248,
-    2.94,
-    1
-   ],
-   [
-    "parfumés",
-    "Ça va, les fruits sentent très bons, ils sont très parfumés. Donc voilà,",
-    522,
-    526,
-    2.62,
+    3.39,
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.06503378378378379,
+  "vocv": 2,
   "tx": "Ah non, j'ai fait couler du yaourt sur mon t-shirt. J'ai taché mon t-shirt avec le yaourt que je viens de manger. Le yaourt a coulé sur mon t-shirt. Pourquoi c'est agaçant ? C'est agaçant parce que maintenant je suis obligée de me changer. C'est agaçant parce que je vais être obligée de frotter la tâche. C'est agaçant parce que je voulais porter ce t-shirt aujourd'hui et je suis obligée de l'enlever. Alors, quelle est la solution ? Bah, on peut faire comme les enfants. On peut mettre une serviette pour être sûr de ne pas tacher ses habits ou alors on peut faire attention quand on mange. Tu vois là, je suis debout, je fais pas attention à ce que je fais. Je devrais être bien installée et puis je suis pas obligée d'être tout près du pot de yaourt. Voilà, je mange mon yaourt correctement. Je suis une adulte. Ah aïe aïe aïe ! Je me suis cognée le pied. Ça fait mal. Quel est le problème ici ? Je me suis cognée. Mon petit doigt de pied a heurté le pied de la table. Ça fait mal. Ça fait très mal. Pourquoi c'est agaçant ? C'est agaçant parce que ça arrive toujours au moment où on ne s'y attend pas. C'est agaçant parce que ça arrive trop souvent. C'est agaçant parce que ça fait vraiment très mal et on pourrait éviter ça. Alors, quelle est la solution ? Qu'est-ce qu'on peut faire pour éviter ce problème à ton avis ? Une des solutions possibles, c'est de ne pas marcher pieds nus à la maison. Je peux mettre des chaussons. Et tu vois quand ça arrive et bien si je me cogne, c'est pas grave. Tu vois que là il y a plus de problème. Mon pied est protégé par mon chausson. Il y a plus d'eau chaude. Il y a une coupure. J'avais oublié. Je vais être obligée de me doucher à l'eau froide. Pourquoi c'est agaçant d'être sous la douche au moment où il y a une coupure d'eau chaude ? Bien, c'est parce qu'on aime pas prendre des douches très froides. C'est parce que parfois on se lave les cheveux et on a besoin de se rincer à l'eau chaude. C'est parce qu'on aime bien se relaxer sous une douche chaude. Quelle est la solution en fait ? Bien, la solution c'est soit d'accepter la douche froide, soit de reprendre une douche plus tard quand l'eau chaude sera revenue. Parfois, on est averti qu'il y a une coupure. Donc, il faut faire attention au moment où il n'y a plus d'eau chaude. Il faut prévoir. Où sont mes clés ? C'est bizarre. Je sais pas ce que j'ai fait de mes clés. Mais qu'est-ce que j'en ai fait ? C'est pas vrai. Quel est le problème ici ? Je ne retrouve plus mes clés. Je ne sais pas où j'ai rangé mes clés. Je les cherche partout mais elles sont introuvables. Pourquoi c'est agaçant ? Parce que si je dois partir et bien je ne peux pas fermer l'appartement à clé. Parce qu'en général, on a besoin de ces clés au moment où on s'en va. Et là, je perds du temps. Je cherche sans savoir où sont mes clés. Parfois la solution, elle est toute simple. On peut laisser ses clés toujours au même endroit. On peut les mettre à l'entrée de chez soi dans un endroit spécifique. On peut faire attention à l'endroit où on laisse habituellement ses clés. Oh là là ! Oh non ! C'est la catastrophe ! Il y en a partout. Quel est le problème ici ? Regarde, j'ai lancé un programme de lessive, mais j'ai oublié de vérifier les poches de mes pantalons. Et maintenant, il y a des petits morceaux de mouchoir partout sur mes vêtements. Pourquoi c'est agaçant ? C'est agaçant parce que je vais être obligée de relaver le linge. C'est agaçant parce que maintenant il y a des petits morceaux de mouchoir partout et si je laisse sécher le linge et bien les morceaux vont rester collés sur les vêtements. C'est agaçant parce que ce n'est pas la première fois que ça arrive et je devrais faire plus attention. Alors, quelle est la solution ? Qu'est-ce qu'il faut faire ? En fait, il faut vérifier les poches. Il faut regarder s'il y a des mouchoirs dans les poches avant de faire une lessive. Il vaut mieux jeter ses mouchoirs directement à la poubelle quand ils sont en papier plutôt que de les garder dans toutes les poches de ses pantalons. Est-ce que c'est une bonne leçon ? Pas toujours, tu vois. Ça m'arrive souvent. Et je continue à oublier les mouchoirs dans les poches de mes pantalons. J'ai rendez-vous avec une copine et je vais l'appeler. Oh non ! Quel est le problème ici ? Je n'ai plus de batterie. Mon téléphone est complètement déchargé et je ne suis pas chez moi. Pourquoi c'est agaçant ? Pourquoi c'est agaçant d'avoir un téléphone qui n'est pas chargé ? Bien parce que je ne peux pas l'utiliser. Je ne peux pas joindre les personnes qui sont dans mes contacts. Personne ne peut m'appeler. Donc mon téléphone ne sert à rien s'il n'est pas chargé. Je ne peux rien faire avec ce téléphone. Alors, quelle est la solution ? Bah, quand on n'est pas chez soi, la solution ça peut être d'emmener un chargeur avec soi ou alors une batterie externe. Tu vois, ça c'est une batterie externe et je vais pouvoir charger mon téléphone. Ça va prendre quelques minutes mais voilà. Donc la batterie externe ou le chargeur, ça me permet de régler ce problème quand je ne suis pas chez moi parce que parfois les batteries se déchargent très vite. Alors, je suis venue là aujourd'hui dans le supermarché parce qu'il y a des pêches en promotion et je voudrais en acheter. Alors, c'est où ? Non. Ah, regarde, il y en a plus. Quel est le problème ? Et bien toutes les pêches en promotion ont été vendues, je ne peux plus en acheter. Quelle est la solution ? Bah la solution c'est de revenir un autre jour pour voir s'il y a de nouveaux produits en promotion ou alors je vais être obligée d'acheter autre chose. Tu vois là, il y a des nectarines, elles sont un peu plus chères. Ça va, elles sentent bon. Puis il y a des petites prunes comme ça. Ça va, les fruits sentent très bons, ils sont très parfumés. Donc voilà, quand on n'a pas le choix et ben on achète autre chose. Je vais prendre quelque chose d'autre. Bon, alors avec tous ces problèmes, franchement, je sais pas ce qui pourrait arriver d'autre.",
   "gist": "w",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.06476030277544155
+  "src": "cc"
  },
  "j4XOxVhXYXw": {
   "channel": "Français Plus Facile",
@@ -118966,7 +119812,7 @@
  "P9lF9tUNts0": {
   "channel": "FrancoTalks",
   "lang": "fr",
-  "checked": "2026-11-24T03:41:29+00:00",
+  "checked": "2026-11-29T22:09:22+00:00",
   "title": "30 Minutes of Easy French Dialogues for beginners | Situations at the Airport (A1-A2)",
   "duration": 1825,
   "published": "20260127",
@@ -118996,28 +119842,36 @@
     37
    ],
    [
-    "avez",
-    "Non, vous avez encore votre valise?",
-    84,
-    89,
-    5.49,
-    20
+    "peux",
+    "Bonjour, je peux vous aider? J'avais un vol pour Lyon.",
+    7,
+    14,
+    5.5,
+    34
    ],
    [
-    "vol",
-    "J'ai raté mon vol. Bonjour, excusez-moi.",
-    0,
-    8,
-    4.96,
-    19
+    "vais",
+    "D'accord, je vais vérifier dans le système.",
+    205,
+    211,
+    5.61,
+    26
    ],
    [
-    "plaît",
-    "Votre nom s'il vous plaît? Clara Dubois.",
-    236,
-    243,
-    4.58,
-    9
+    "appelle",
+    "Et quand est-ce qu'on m'appelle? Cet après-midi.",
+    427,
+    434,
+    4.75,
+    7
+   ],
+   [
+    "minutes",
+    "Soyez à la porte 30 minutes avant.",
+    114,
+    119,
+    4.67,
+    6
    ],
    [
     "maman",
@@ -119036,14 +119890,6 @@
     4
    ],
    [
-    "café",
-    "Hum, je crois qu'il y en a une près du café.",
-    751,
-    757,
-    4.76,
-    4
-   ],
-   [
     "valise",
     "Je dois enregistrer ma valise encore une fois?",
     80,
@@ -119052,28 +119898,28 @@
     25
    ],
    [
+    "plaît",
+    "Votre nom s'il vous plaît? Clara Dubois.",
+    236,
+    243,
+    4.15,
+    9
+   ],
+   [
     "kilos",
     "Hmm, cette valise pèse 25 kilos.",
     1419,
     1426,
-    4.12,
+    3.63,
+    6
+   ],
+   [
+    "bagage",
+    "Vous avez le ticket bagage? Oui, le voici.",
+    183,
+    190,
+    3.64,
     5
-   ],
-   [
-    "étiquette",
-    "Elle est rouge, grande avec une étiquette jaune.",
-    193,
-    200,
-    4.05,
-    4
-   ],
-   [
-    "excusez",
-    "Bonjour, excusez-moi. Bonjour, je peux vous aider?",
-    3,
-    11,
-    3.79,
-    4
    ],
    [
     "embarquement",
@@ -119088,15 +119934,15 @@
     "Je suis un peu stressé. Tout va bien se passer.",
     709,
     716,
-    3.48,
+    3.16,
     3
    ],
    [
-    "soulagé",
-    "Ouf, je suis soulagé. Bon voyage.",
-    136,
-    143,
-    3.46,
+    "vacances",
+    "Tu pars en vacances? Oui, à Nice.",
+    797,
+    804,
+    3.55,
     2
    ],
    [
@@ -119104,11 +119950,27 @@
     "Ma valise est abîmée. Bonjour.",
     296,
     303,
-    2.96,
+    3.17,
+    2
+   ],
+   [
+    "prise",
+    "Tu sais s'il y a une prise par ici?",
+    747,
+    752,
+    2.15,
     2
    ]
   ],
   "kx": [
+   [
+    "vol",
+    "J'ai raté mon vol. Bonjour, excusez-moi.",
+    0,
+    8,
+    4.96,
+    19
+   ],
    [
     "bonjour",
     "Bonjour, excusez-moi. Bonjour, je peux vous aider?",
@@ -119118,12 +119980,44 @@
     17
    ],
    [
-    "peux",
-    "Bonjour, je peux vous aider? J'avais un vol pour Lyon.",
-    7,
-    14,
-    5.61,
-    14
+    "sûr",
+    "Bien sûr. Je dois enregistrer ma valise encore une fois?",
+    77,
+    85,
+    5.27,
+    15
+   ],
+   [
+    "ici",
+    "Ici, je vous la donne. Merci.",
+    99,
+    105,
+    5.71,
+    12
+   ],
+   [
+    "accord",
+    "D'accord. Soyez à la porte 30 minutes avant.",
+    112,
+    119,
+    5.41,
+    12
+   ],
+   [
+    "arrive",
+    "Non, ça arrive parfois. Où est ma valise?",
+    218,
+    225,
+    4.99,
+    12
+   ],
+   [
+    "café",
+    "Hum, je crois qu'il y en a une près du café.",
+    751,
+    757,
+    4.76,
+    4
    ],
    [
     "retard",
@@ -119142,11 +120036,67 @@
     4
    ],
    [
+    "aéroport",
+    "Je suis arrivé à l'aéroport à l'heure.",
+    630,
+    634,
+    4.63,
+    4
+   ],
+   [
+    "euros",
+    "C'est 60 euros. Je peux payer par carte?",
+    71,
+    78,
+    4.6,
+    4
+   ],
+   [
+    "espère",
+    "Je l'espère. Merci pour votre aide.",
+    122,
+    129,
+    4.38,
+    4
+   ],
+   [
+    "excusez",
+    "Bonjour, excusez-moi. Bonjour, je peux vous aider?",
+    3,
+    11,
+    4.07,
+    4
+   ],
+   [
+    "étiquette",
+    "Elle est rouge, grande avec une étiquette jaune.",
+    193,
+    200,
+    4.05,
+    4
+   ],
+   [
+    "enregistrer",
+    "Je dois enregistrer ma valise encore une fois?",
+    80,
+    85,
+    4.08,
+    3
+   ],
+   [
     "annulé",
     "Le vol est annulé à cause du mauvais temps.",
     1063,
     1068,
     4.03,
+    3
+   ],
+   [
+    "inquiétez",
+    "D'accord, ne vous inquiétez pas. Merci de m'aider.",
+    272,
+    279,
+    4.02,
     3
    ],
    [
@@ -119158,19 +120108,11 @@
     3
    ],
    [
-    "nerveuse",
-    "Moi, ça me rend nerveuse. Respire bien, tout ira bien.",
-    910,
-    919,
-    3.59,
-    1
-   ],
-   [
-    "courageuse",
-    "Courageuse. Ou un peu folle.",
-    964,
-    970,
-    3.56,
+    "atterri",
+    "Il a atterri il y a combien de temps?",
+    168,
+    173,
+    3.53,
     1
    ],
    [
@@ -119182,19 +120124,35 @@
     1
    ],
    [
-    "voyagez",
-    "Vous voyagez seul? Oui, je suis seul.",
-    1695,
-    1702,
-    2.89,
+    "retardé",
+    "Mon vol est retardé. Bonjour.",
+    1043,
+    1050,
+    3.49,
     1
    ],
    [
-    "échangée",
-    "Valise échangée. Excusez-moi, monsieur.",
-    1223,
-    1230,
-    2.81,
+    "cheveux",
+    "Une brosse à cheveux. Très bien. Vous avez des liquides?",
+    504,
+    511,
+    3.48,
+    1
+   ],
+   [
+    "roulettes",
+    "Elle a des roulettes? Oui, quatre roues.",
+    199,
+    206,
+    3.33,
+    1
+   ],
+   [
+    "dégâts",
+    "Il faut voir les dégâts. La valise est presque neuve.",
+    395,
+    403,
+    3.18,
     1
    ],
    [
@@ -119206,27 +120164,29 @@
     1
    ],
    [
-    "chargez",
-    "Chargez son téléphone. Bonjour, excuse-moi.",
-    738,
-    745,
-    2.73,
-    1
-   ],
-   [
     "passport",
     "Passport perdu. Bonjour, excusez-moi.",
     1662,
     1669,
     2.55,
     1
+   ],
+   [
+    "ouvrez",
+    "Oui, ouvrez-le s'il vous plaît. Voici.",
+    490,
+    497,
+    2.13,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.042868589743589744,
+  "vocv": 2,
   "tx": "J'ai raté mon vol. Bonjour, excusez-moi. Bonjour, je peux vous aider? J'avais un vol pour Lyon. Mais je l'ai raté. À quelle heure était votre vol? À huit heures du matin. Il est neuf heures et quart maintenant? Oui, je sais. Je suis arrivé en retard. Pourquoi êtes-vous arrivé en retard? Il y avait beaucoup de circulation. Vous pouvez me montrer votre billet? Oui, le voilà. Merci, un instant. Est-ce qu'il y a une solution? Oui, on peut changer votre billet. Pour aujourd'hui? Oui, il y a un vol à 13h30. Super. Combien coûte le changement? C'est 60 euros. Je peux payer par carte? Bien sûr. Je … Vous avez le ticket bagage? Oui, le voici. Merci. Votre valise est comment? Elle est rouge, grande avec une étiquette jaune. Elle a des roulettes? Oui, quatre roues. D'accord, je vais vérifier dans le système. Merci. Elle n'est pas enregistrée. C'est grave? Non, ça arrive parfois. Où est ma valise? Peut-être qu'elle n'a pas pris le même vol. Que dois-je faire? On va remplir un formulaire. D'accord. Votre nom s'il vous plaît? Clara Dubois. Vous logez où? À l'Hôtel du Soleil. Merci. Quand arrive ma valise? Dans un ou deux jours. On me la porte? Oui, à votre hôtel. Très bien. Il y a des objets … Vous avez la facture d'achat? Non, je l'ai achetée il y a longtemps. Ce n'est pas grave. Vous pouvez réparer la valise? Peut-être. Où on vous donne de l'argent? Combien d'argent? Il faut voir les dégâts. La valise est presque neuve. Je comprends. On va vous aider. Merci beaucoup. Vous avez besoin de la valise aujourd'hui? Non, je peux attendre. Parfait. Où je laisse la valise? Ici, dans notre bureau. Et quand est-ce qu'on m'appelle? Cet après-midi. Très bien. Vous avez d'autres questions? Non, tout va bien. Merci de nous avoir prévenus. Merci à vous. Bonne journée. À vous aussi. Contrôle de … maintenant. Super. Vous avez quelque chose dans vos chaussures? Je ne pense pas. Très bien. Vous pouvez reprendre vos affaires. Merci. Désolé pour le dérangement. Ce n'est pas grave. C'est pour la sécurité. Exactement. Vous pouvez passer. Bonne journée. À vous aussi. J'ai raté l'embarquement. Excusez-moi, je n'ai pas pu entrer dans l'avion. La porte est déjà fermée. Mais l'avion n'est pas encore partie. Oui, mais l'embarquement est terminé. Je ne le savais pas. C'est écrit sur votre billet. Je suis arrivé à l'aéroport à l'heure. Vous êtes passé tard au contrôle? Oui, il y avait beaucoup de … je crois qu'il y en a une près du café. C'est loin? Non, juste à quelques mètres. Merci, mon téléphone va s'éteindre. Oh, c'est embêtant. Non, j'ai besoin de passer un appel. Viens, je te montre où c'est. C'est gentil, merci. De rien, allons-y. Tu viens souvent dans cet aéroport? Parfois pour le travail. Et toi? Non, c'est la première fois. Tu pars en vacances? Oui, à Nice. Super, belle ville. Et toi, tu voyages aujourd'hui? Oui, mon vol est dans deux heures. Tu as bien le temps. Oui, heureusement. Ah, je vois le café. Oui, là, sur le mur, il y a des prises. Parfait, merci beaucoup. Tu as … Je vais voir mon frère. C'est super. Moi, je pars en vacances. Seul ou avec des amis? Seul cette fois. Courageuse. Ou un peu folle. Non, voyager seul, c'est bien. J'espère que le vol sera court. Tu as un livre ou de la musique? Oui, un livre, mais je n'arrive pas à lire. Tu veux écouter de la musique avec moi? Tu as de la musique calme? Oui, plein de chansons douces. J'aimerais bien. Tiens, un écouteur. Merci, c'est gentil. Tu te sens mieux? Un peu, merci. L'avion commence à bouger. Oh là là, je suis stressé. Respire avec moi doucement. D'accord. Voilà comme ça. Merci pour ton aide. Avec … la laisser ici. Je la prends avec moi. Très bien. Je dois revenir ici demain. Mieux après demain. Vous êtes sûr? Non, attendez la confirmation. Je la trouve où? Sur le site de l'aéroport. Vous pouvez encore m'aider? Bien sûr, vous voulez un plan? Non, merci, ça va. Vous avez déjà réservé l'hôtel? Non, pas encore. Je peux appeler pour vous? Merci beaucoup. C'est fait de nuit réservée. Parfait. Taxi ou bus? Le bus, ça va. Voici votre ticket d'hôtel. Merci beaucoup. Reposez-vous bien. Merci pour tout. Je vous en prie, bonne soirée. Bonne soirée. Valise échangée. Excusez-moi, monsieur. Oui? Ce … Et celle-ci est bien la vôtre? Oui, tout est bon. Quel confusion? Mais tout est résolu maintenant. Heureusement, personne n'a perdu sa valise. Oui, juste un petit échange. Merci pour votre gentillesse. Et merci pour votre patience. Voyager, c'est toujours une aventure. Tout à fait. Bon voyage à vous. À vous aussi. Bonne chance. Trop de bagages. Bonjour. Où allez-vous? À Marseille. Très bien. Vous avez votre carte d'identité? Oui, la voilà. Merci. Combien de bagages avez-vous? Deux, une grande valise et un sac. Mettez la grande valise sur le tapis, s'il vous plaît. Bien sûr. Hmm, cette valise … de Bonbon. Comment s'appelle ta maman? Elle s'appelle Laura Martin. Tu as quel âge? J'ai 11 ans. Tu as un téléphone? Non, c'est ma maman qui l'a. Où allez-vous? On va à Nice. À quelle heure est-ce le vol? À 16 heures, je crois. Tu veux venir avec moi à l'accueil? Oui, s'il vous plaît. Tu es un peu inquiète? Oui, un peu. Ne t'en fais pas. Vous allez appeler ma maman? Oui, on va faire une annonce. Et si elle n'entend pas? On avertira aussi la sécurité. Je peux m'asseoir un peu? Bien sûr. Vous avez de l'eau? Oui, tiens. Merci. Tu te sens mieux? Oui, un peu. Ta maman va venir bientôt. … la sécurité. Merci, je suis un peu stressé. Ne vous inquiétez pas. Ils vont le chercher? Oui, ils sont déjà en train de chercher. Et s'ils ne le trouvent pas? Sans passeport, vous ne pouvez pas embarquer. Quel problème? Du calme, attendons un peu. Combien de temps ça prend? Quelques minutes. Je peux aller voir moi-même? Non, restez ici s'il vous plaît. D'accord. Regardez, voilà l'agent de sécurité. Il a trouvé mon passeport? Un instant, oui, il l'a trouvé. Super, il était où? Sous la chaise. Merci beaucoup. Avec plaisir. Je peux embarquer? Oui, allez-y. Merci pour votre aide. Bon voyage.",
   "gist": "s",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.04162976085031001
+  "src": "cc"
  },
  "HOM-1utaWqo": {
   "channel": "FrancoTalks",
@@ -119737,7 +120697,7 @@
  "P1r_8mzRFyA": {
   "channel": "Frenza: learn french",
   "lang": "fr",
-  "checked": "2026-11-24T03:43:54+00:00",
+  "checked": "2026-11-29T22:11:32+00:00",
   "title": "French Podcast for Beginner A1 - A2. Learn french with podcasts",
   "duration": 1077,
   "published": "20250706",
@@ -119751,6 +120711,30 @@
   "tokens": 3648,
   "kw": [
    [
+    "peut",
+    "l'on mange dans la rue. Ça peut être un",
+    33,
+    38,
+    5.5,
+    32
+   ],
+   [
+    "marché",
+    "marché. C'est différent d'un grand restaurant car c'est plus simple, plus",
+    39,
+    46,
+    5.22,
+    24
+   ],
+   [
+    "manger",
+    "manger un sandwich fafel. On voit",
+    147,
+    153,
+    5.02,
+    23
+   ],
+   [
     "souvent",
     "rapide et souvent moins cher. Exactement. C'est un bon moyen de",
     43,
@@ -119759,44 +120743,12 @@
     18
    ],
    [
-    "marché",
-    "marché. C'est différent d'un grand restaurant car c'est plus simple, plus",
-    39,
-    46,
-    5.22,
-    17
-   ],
-   [
-    "trouve",
-    "jambon. On le trouve dans toutes les",
-    85,
-    89,
-    5.51,
-    15
-   ],
-   [
-    "oui",
-    "Oui, c'est l'incontournable. Comment on le commande en français ?",
-    89,
-    95,
-    5.8,
-    13
-   ],
-   [
     "street",
     "en France, c'est-à-dire la street food.",
     13,
     18,
     4.41,
     35
-   ],
-   [
-    "plaît",
-    "jambon beurre s'il vous plaît.\" Ou tout",
-    94,
-    99,
-    4.58,
-    13
    ],
    [
     "beurre",
@@ -119815,6 +120767,14 @@
     9
    ],
    [
+    "pain",
+    "sandwich simple avec du bon pain",
+    82,
+    86,
+    4.64,
+    8
+   ],
+   [
     "food",
     "en France, c'est-à-dire la street food.",
     13,
@@ -119823,12 +120783,12 @@
     42
    ],
    [
-    "frites",
-    "sandwich, une crêpe, un cornet frites ou",
-    35,
-    40,
-    3.92,
-    17
+    "stand",
+    "souvent un stand qui fait des plats",
+    515,
+    519,
+    4.02,
+    19
    ],
    [
     "spécialité",
@@ -119836,6 +120796,184 @@
     61,
     66,
     4.02,
+    16
+   ],
+   [
+    "plaît",
+    "jambon beurre s'il vous plaît.\" Ou tout",
+    94,
+    99,
+    4.15,
+    13
+   ],
+   [
+    "crêpe",
+    "sandwich, une crêpe, un cornet frites ou",
+    35,
+    40,
+    3.33,
+    27
+   ],
+   [
+    "galette",
+    "€. Et la galette saucisse, c'est une",
+    125,
+    130,
+    3.45,
+    19
+   ],
+   [
+    "frites",
+    "sandwich, une crêpe, un cornet frites ou",
+    35,
+    40,
+    3.21,
+    17
+   ],
+   [
+    "trucks",
+    "falafel du marais, les food trucks qui",
+    74,
+    79,
+    3.25,
+    13
+   ],
+   [
+    "falafel",
+    "falafel du marais, les food trucks qui",
+    74,
+    79,
+    2.12,
+    4
+   ],
+   [
+    "froment",
+    "faite avec de la farine de froment. La",
+    245,
+    250,
+    2.99,
+    2
+   ],
+   [
+    "expresso",
+    "expresso, c'est-à-dire un café court et",
+    705,
+    710,
+    2.97,
+    2
+   ],
+   [
+    "crêperies",
+    "crêperies ambulantes un peu partout, surtout près des plages ou dans les",
+    233,
+    239,
+    2.6,
+    2
+   ]
+  ],
+  "kx": [
+   [
+    "trouve",
+    "jambon. On le trouve dans toutes les",
+    85,
+    89,
+    5.43,
+    18
+   ],
+   [
+    "français",
+    "français au quotidien, le podcast pour",
+    2,
+    7,
+    5.78,
+    16
+   ],
+   [
+    "oui",
+    "Oui, c'est l'incontournable. Comment on le commande en français ?",
+    89,
+    95,
+    5.8,
+    13
+   ],
+   [
+    "petit",
+    "souvent un petit verre de cidre breton.",
+    255,
+    260,
+    5.67,
+    13
+   ],
+   [
+    "acheter",
+    "peut en acheter en petite part pour 3 à",
+    478,
+    482,
+    5.02,
+    13
+   ],
+   [
+    "rue",
+    "sujet très sympa, la gastronomie de rue",
+    10,
+    16,
+    5.27,
+    11
+   ],
+   [
+    "ambiance",
+    "l'ambiance de la ville ou du village. En",
+    57,
+    62,
+    4.59,
+    7
+   ],
+   [
+    "complète",
+    "complète jambon, œuf, fromage. On commande une galette complète, s'il vous",
+    249,
+    256,
+    4.66,
+    6
+   ],
+   [
+    "locale",
+    "découvrir la cuisine locale sans dépenser trop. Pourquoi tu aimes la",
+    47,
+    52,
+    4.66,
+    6
+   ],
+   [
+    "boit",
+    "idéal des galettes. On le boit",
+    279,
+    283,
+    4.62,
+    6
+   ],
+   [
+    "restaurant",
+    "restaurant car c'est plus simple, plus",
+    41,
+    46,
+    4.61,
+    6
+   ],
+   [
+    "commande",
+    "le commande en français ? On peut dire \"Bonjour, je voudrais un",
+    91,
+    97,
+    4.58,
+    6
+   ],
+   [
+    "sandwich",
+    "sandwich, une crêpe, un cornet frites ou",
+    35,
+    40,
+    3.85,
     13
    ],
    [
@@ -119847,20 +120985,36 @@
     13
    ],
    [
-    "crêpe",
-    "sandwich, une crêpe, un cornet frites ou",
-    35,
-    40,
-    3.33,
-    19
+    "boisson",
+    "Et le cidre, c'est la boisson",
+    274,
+    278,
+    4.04,
+    10
    ],
    [
-    "galette",
-    "€. Et la galette saucisse, c'est une",
-    125,
-    130,
-    3.45,
-    15
+    "tarte",
+    "commande une tarte flambée, s'il vous",
+    454,
+    459,
+    3.9,
+    9
+   ],
+   [
+    "burger",
+    "exemple, les food trucks de burger. On",
+    179,
+    184,
+    3.76,
+    8
+   ],
+   [
+    "goûter",
+    "food, c'est plus un goûter. Résumons",
+    481,
+    487,
+    4.1,
+    7
    ],
    [
     "cidre",
@@ -119871,138 +121025,106 @@
     9
    ],
    [
-    "stands",
-    "c'est la crêpe ambulante ou les stands",
-    108,
-    112,
-    3.46,
-    8
-   ],
-   [
-    "trucks",
-    "falafel du marais, les food trucks qui",
-    74,
-    79,
-    2.95,
-    8
-   ],
-   [
-    "falafel",
-    "falafel du marais, les food trucks qui",
-    74,
-    79,
-    2.12,
+    "oignon",
+    "pizza très fine avec crème, oignon,",
+    448,
+    453,
+    3.59,
     4
    ],
    [
-    "artisanaux",
-    "produits artisanaux. Pour la street food, on a souvent un coin traiteur où",
-    506,
-    512,
-    2.99,
+    "saucisse",
+    "€. Et la galette saucisse, c'est une",
+    125,
+    130,
+    3.5,
+    4
+   ],
+   [
+    "garni",
+    "souvent copieusement garni. C'est vrai, on en a parlé dans un",
+    167,
+    173,
+    3.26,
+    4
+   ],
+   [
+    "flambée",
+    "commande une tarte flambée, s'il vous",
+    454,
+    459,
+    3.08,
+    4
+   ],
+   [
+    "légumes",
+    "fruits et légumes, de fromages, de",
+    502,
+    507,
+    3.42,
+    3
+   ],
+   [
+    "sucré",
+    "peu sucré brut sec doux sucré.",
+    928,
+    934,
+    2.53,
     2
    ],
    [
-    "froment",
-    "faite avec de la farine de froment. La",
-    245,
-    250,
-    2.99,
-    2
-   ]
-  ],
-  "kx": [
-   [
-    "manger",
-    "manger un sandwich fafel. On voit",
-    147,
-    153,
-    5.02,
-    12
-   ],
-   [
-    "français",
-    "français au quotidien, le podcast pour",
-    2,
-    7,
-    5.78,
-    10
-   ],
-   [
-    "pain",
-    "sandwich simple avec du bon pain",
-    82,
-    86,
-    4.64,
-    8
-   ],
-   [
-    "ambiance",
-    "l'ambiance de la ville ou du village. En",
-    57,
-    62,
-    4.59,
-    7
-   ],
-   [
-    "stand",
-    "souvent un stand qui fait des plats",
-    515,
-    519,
-    4.02,
-    11
-   ],
-   [
-    "sandwich",
-    "sandwich, une crêpe, un cornet frites ou",
-    35,
-    40,
-    3.85,
-    11
-   ],
-   [
-    "sucrée",
-    "La crêpe sucrée la plus classique, c'est",
-    114,
-    119,
-    3.39,
-    5
-   ],
-   [
-    "truck",
-    "l'expérience Food Truck. On choisit au",
-    192,
-    197,
-    3.25,
-    5
-   ],
-   [
-    "expresso",
-    "expresso, c'est-à-dire un café court et",
-    705,
-    710,
-    2.97,
+    "cetera",
+    "Coca-Cola, Orangina et cetera. Et pour",
+    688,
+    693,
+    2.48,
     2
    ],
    [
-    "résumons",
-    "Très bien. Résumons la Bretagne. Galettes complète jambon fromage, crêpe",
-    329,
-    337,
-    2.69,
+    "moule",
+    "sucrée, cidre et huîre et moule frites.",
+    333,
+    339,
+    2.43,
+    2
+   ],
+   [
+    "tapa",
+    "Parfait. Autre chose, la tapa française,",
+    404,
+    409,
+    2.42,
+    2
+   ],
+   [
+    "lardon",
+    "lardon. On peut la couper en petit",
+    450,
+    455,
+    2.38,
+    2
+   ],
+   [
+    "panis",
+    "Marseille ou Nice, on trouve des panis.",
+    350,
+    355,
+    2.36,
     2
    ]
   ],
+  "kxv": 2,
+  "voc": 0.14805414551607446,
+  "vocv": 2,
   "tx": "Bonjour à tous et bienvenue dans le français au quotidien, le podcast pour les apprenants de français de niveau A2 B1. Je suis Marine, votre hôte. Aujourd'hui, nous allons parler d'un sujet très sympa, la gastronomie de rue en France, c'est-à-dire la street food. Je suis avec Julien qui connaît très bien le sujet. Bonjour Julien. Salut Marine. Bonjour à tous. Je suis très content de participer à ce podcast. La street food, c'est ma passion. Pour commencer, peux-tu expliquer rapidement ce qu'est la street food en France ? Bien sûr, la street food, c'est la nourriture que l'on achète et que … crêpe au sucre, au Nutella ou à la confiture. Par exemple, une crêpe Nutella. Bonjour, je voudrais une crêpe Nutella, s'il vous plaît. Coût en vi à 5 €. Et la galette saucisse, c'est une galette de sarasin garnie d'une saucisse grillée, mais elle est plutôt typique de Ren et de Bretagne, moins parisienne. D'accord. Et le falafel ? Ah, le falafel du marais. C'est très célèbre. Dans le quartier du Marais, entre la rue des Rosiers et la rue du Roi de Sicile, il y a deux concurrents principaux : l'asse du Falafel et Mivami. Les gens font la queue pour manger un sandwich fafel. On voit souvent … peu partout, surtout près des plages ou dans les centres-villes comme Rennes ou Brest. On distingue deux types de crêpes. La galette qui est salée faite avec de la farine de sarasin et la crêpe sucrée faite avec de la farine de froment. La galette la plus connue, c'est la galette complète jambon, œuf, fromage. On commande une galette complète, s'il vous plaît. C'est délicieux et on ajoute souvent un petit verre de cidre breton. Ah, le cidre breton, on va en parler juste après, mais dis-nous combien coûte une galette complète ? En général, une galette complète coûte entre 7 et 9 €. Et la … on trouve des panis. Les panis, ce sont des galettes frites de farine de poischiche concert chaude avec un peu de sel. On les trouve dans le vieux portés. C'est comme des frites mais fait avec des poischiches. On achète un cornet de pannis pour 2 à 3 €. Et à Nice, il y a la soa. Exact. La so crêpe très fine faite aussi avec de la farine de poischiche cuite au four dans un grand pla. On la coupe en morceaux et on la mange avec les doigts. On trouve des petits restaurants ou des cocouses traditionnels qui vendent de la soca dans la rue, surtout près du port. On commande simplement une part de … C'est plus cher. Autour de 12 à 15 € la portion, mais c'est un vrai repas. D'accord. Et le couglof ? Le couglof est plutôt un gâteau ou un pain qu'on achète en boulangerie. On peut en acheter en petite part pour 3 à 4 € mais ce n'est pas vraiment street food, c'est plus un goûter. Résumons donc l'est. Brezelle, tarte flambée, parfois chourroû en festival. Très bien. Maintenant, un aspect important de la street food, c'est le marché. Parlons des marchés en France. 5. Les marchés en France. Les marchés, c'est un pilier de la culture française. Que trouve-t-on dans un marché typique ? … Même si votre français n'est pas parfait, faites l'effort de dire \"Bonjour, s'il vous plaît.\" Merci. Les vendeurs apprécieront et vous aurez souvent un petit sourire en plus. Excellent. Quel mot ou phrase utile ? Voici les phrases que je recommande de connaître. Bonjour, toujours dit quand on arrive. Vous avez quoi comme spécialité ? Pour demander la spécialité du stand. Je voudrais s'il plaît pour commander combien ça coûte si le prix n'est pas affiché. C'est pour emporter ou c'est pour manger sur place selon votre envie ? L'addition s'il vous plaît si vous mangez et que vous voulez … repas un peu plus long, on peut prendre un café après, non ? Oui, c'est la tradition. Après avoir mangé un repas, même un repas rapide, on peut dire aux vendeurs \"Un café s'il vous plaît.\" Généralement, c'est un expresso, c'est-à-dire un café court et fort qu'on boit debout au comptoir. Ça coûte environ 1 € à 1,50. Si on préfère un café plus long, on peut demander un café allongé. Et le thé, est-ce qu'on trouve du thé en street food ? Parfois dans les marchés ou les foires, on trouve un stand de boisson chaude qui propose du thé, du chocolat chaud, mais c'est moins courant qu'un café. On … de 17h ou 18h. Les gens viennent après le travail pour manger un burger ou une spécialité vietnamienne et boire une bière ou un verre de vin. C'est très convivial aussi, mais dans un rythme plus urbain. C'est vrai, j'ai participé à un événement Street Food Festival à Lyon l'année dernière. C'était génial. Des dizaines de camions regroupés dans un parc, on pouvait goûter de la cuisine mexicaine, indienne, française. L'ambiance était festive. Oui, les Food Truck Festival sont de plus en plus populaires. On en organise maintenant dans la plupart des villes françaises au printemps et en été. … café demi-se brut doux mot pour décrire le cidre ou le vin. Demi sec un peu sucré brut sec doux sucré. Ça fait beaucoup de mots mais la répétition aidera les auditeurs. N'hésitez pas à noter ces mots dans vos fiches de vocabulaire. 10. Anecdote et expérience personnelles. Julien, raconte-nous une anecdote de street food en France qui t'a marqué volontiers. L'année dernière, j'étais à Bordeaux pour un festival de musique en plein heure. J'avais faim vers 22h et je suis allée vers le stand de burgers artisanaux. J'ai commandé un burger au confit d'oignon, au fromage de chèvre avec un pain … que cela vous a donné envie de découvrir la street food française et d'essayer de nouvelles spécialités. N'oubliez pas que manger dans la rue, c'est aussi rencontrer des gens et vivre la culture locale. N'hésitez pas à laisser un commentaire ou un message si vous avez des questions ou si vous voulez partager votre expérience de street food en France. Et surtout, pratiquez votre français, commandez en français, posz des questions aux vendeurs et profitez de l'ambiance. Merci à tous d'avoir écouté et à bientôt pour un nouvel épisode de Le français au quotidien. Au revoir et bon appétit. M.",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.11886792452830189
+  "src": "auto"
  },
  "k6cvM33RWl0": {
   "channel": "Frenza: learn french",
   "lang": "fr",
-  "checked": "2026-11-24T03:44:16+00:00",
+  "checked": "2026-11-29T22:11:45+00:00",
   "title": "French stories for beginners A1 - A2. Je n'aime pas mon mari.",
   "duration": 1114,
   "published": "20250622",
@@ -120016,6 +121138,22 @@
   "tokens": 2591,
   "kw": [
    [
+    "petit",
+    "Marc, mon ex-petit ami, celui qui m'a",
+    56,
+    63,
+    5.67,
+    13
+   ],
+   [
+    "peut",
+    "Ma mère m'avait dit un jour l'amour peut",
+    135,
+    141,
+    5.5,
+    13
+   ],
+   [
     "soir",
     "Un soir sur le balcon, sous un ciel",
     101,
@@ -120023,6 +121161,112 @@
     5.49,
     12
    ],
+   [
+    "voulais",
+    "colère et tristesse. Je voulais oublier",
+    53,
+    60,
+    4.88,
+    12
+   ],
+   [
+    "aime",
+    "le temps. Mais je ne l'aime pas. Je ne",
+    47,
+    54,
+    4.65,
+    16
+   ],
+   [
+    "sourire",
+    "J'aimerais te voir sourire à nouveau.",
+    365,
+    373,
+    4.68,
+    12
+   ],
+   [
+    "préparé",
+    "Un vendredi soir, Julien a préparé un",
+    156,
+    163,
+    4.69,
+    6
+   ],
+   [
+    "appelle",
+    "Je m'appelle Claire, j'ai 28 ans et je",
+    1,
+    8,
+    4.75,
+    5
+   ],
+   [
+    "ressens",
+    "t'aidera à comprendre ce que tu ressens",
+    237,
+    243,
+    4.05,
+    5
+   ],
+   [
+    "silencieuse",
+    "mais je suis restée silencieuse. Il avait l'air si heureux et moi, je me",
+    202,
+    212,
+    3.93,
+    5
+   ],
+   [
+    "fatiguée",
+    "suis fatiguée. Il glisse des petits mots",
+    81,
+    88,
+    4.19,
+    4
+   ],
+   [
+    "librairie",
+    "un emploi stable dans une librairie.",
+    22,
+    28,
+    4.14,
+    4
+   ],
+   [
+    "larme",
+    "effondrée en larme. Le lendemain, il m'a tendrement dit",
+    317,
+    329,
+    3.58,
+    3
+   ],
+   [
+    "tendrement",
+    "rayon de soleil et m'embrasse tendrement",
+    87,
+    92,
+    3.09,
+    2
+   ],
+   [
+    "murmuré",
+    "Je n'ai pas pu mentir. J'ai murmuré.",
+    223,
+    230,
+    2.86,
+    4
+   ],
+   [
+    "hoché",
+    "Il a hoché la tête blessé mais sans",
+    284,
+    290,
+    2.35,
+    4
+   ]
+  ],
+  "kx": [
    [
     "cœur",
     "poids sur le cœur. Il y a un an, j'ai",
@@ -120040,6 +121284,14 @@
     9
    ],
    [
+    "jour",
+    "Je faisais semblant chaque jour. Je",
+    124,
+    129,
+    5.75,
+    9
+   ],
+   [
     "amour",
     "me suis pas mariée par amour, mais par",
     50,
@@ -120048,27 +121300,35 @@
     9
    ],
    [
-    "sourire",
-    "J'aimerais te voir sourire à nouveau.",
-    365,
-    373,
-    4.68,
-    7
-   ],
-   [
-    "heureuse",
-    "heureuse. Chaque matin, je me réveille avec un",
-    27,
-    36,
-    4.58,
-    5
-   ],
-   [
     "regardé",
     "regardé Julien dormir paisible, heureux. J'ai posé la valise au sol et me suis",
     308,
     320,
-    4.48,
+    5.03,
+    9
+   ],
+   [
+    "allée",
+    "Le lendemain, je suis allée voir Sophie",
+    425,
+    432,
+    5.61,
+    8
+   ],
+   [
+    "sentais",
+    "sentais étrangère à ma propre vie.",
+    152,
+    160,
+    4.68,
+    5
+   ],
+   [
+    "yeux",
+    "Ses yeux brillaient d'espoir, ce qui m'a",
+    255,
+    261,
+    4.65,
     5
    ],
    [
@@ -120076,15 +121336,31 @@
     "mariée avec un homme nommé Julien, âgé",
     37,
     45,
-    4.26,
+    4.29,
     5
    ],
    [
-    "librairie",
-    "un emploi stable dans une librairie.",
-    22,
-    28,
-    4.14,
+    "espoir",
+    "si plein d'espoir alors que moi, j'en",
+    119,
+    125,
+    4.73,
+    4
+   ],
+   [
+    "lac",
+    "dans un café près du lac. Le ciel était",
+    428,
+    436,
+    4.67,
+    4
+   ],
+   [
+    "dormi",
+    "Cette nuit-là, je n'ai pas dormi.",
+    211,
+    217,
+    4.65,
     4
    ],
    [
@@ -120104,93 +121380,11 @@
     4
    ],
    [
-    "restée",
-    "mais je suis restée silencieuse. Il avait l'air si heureux et moi, je me",
-    202,
-    212,
-    4.16,
-    3
-   ],
-   [
     "courageuse",
     "Maintenant, sois courageuse dans une autre.",
     629,
     637,
-    3.56,
-    3
-   ],
-   [
-    "larme",
-    "effondrée en larme. Le lendemain, il m'a tendrement dit",
-    317,
-    329,
-    3.58,
-    2
-   ],
-   [
-    "continuait",
-    "la pièce d'amis. Il continuait à me",
-    732,
-    738,
-    3.56,
-    2
-   ],
-   [
-    "sembles",
-    "Sophie m'a appelé. Claire, tu sembles",
-    216,
-    224,
-    3.44,
-    2
-   ],
-   [
-    "murmuré",
-    "Je n'ai pas pu mentir. J'ai murmuré.",
-    223,
-    230,
-    2.68,
-    3
-   ],
-   [
-    "préparais",
-    "Chaque matin, je me levais, préparais le",
-    336,
-    344,
-    2.71,
-    2
-   ]
-  ],
-  "kx": [
-   [
-    "voulais",
-    "colère et tristesse. Je voulais oublier",
-    53,
-    60,
-    4.84,
-    9
-   ],
-   [
-    "homme",
-    "mariée avec un homme nommé Julien, âgé",
-    37,
-    45,
-    5.71,
-    7
-   ],
-   [
-    "lac",
-    "dans un café près du lac. Le ciel était",
-    428,
-    436,
-    4.67,
-    4
-   ],
-   [
-    "essayé",
-    "J'ai essayé de la croire, j'ai essayé",
-    147,
-    153,
-    4.64,
+    3.99,
     4
    ],
    [
@@ -120202,43 +121396,67 @@
     3
    ],
    [
-    "sentais",
-    "sentais étrangère à ma propre vie.",
-    152,
-    160,
-    3.91,
+    "sembles",
+    "Sophie m'a appelé. Claire, tu sembles",
+    216,
+    224,
+    3.74,
     3
    ],
    [
-    "souri",
-    "Je lui ai souri faiblement et répondu",
-    176,
-    183,
-    3.34,
+    "réveille",
+    "Chaque matin, je me réveille avec un",
+    29,
+    36,
+    4.19,
     2
    ],
    [
-    "riait",
-    "Il riait aux scènes drôles, me regarder",
-    392,
-    398,
-    3.1,
-    2
-   ],
-   [
-    "excusée",
-    "Je me suis excusée en larme. Il m'a",
-    689,
-    697,
-    2.83,
+    "lèvres",
+    "peu de rouge à lèvres. J'avais l'air",
+    381,
+    386,
+    3.59,
     1
    ],
    [
-    "méritais",
-    "Je ne méritais pas son amour.",
-    575,
-    580,
-    2.82,
+    "observant",
+    "lac, observant les gens, la vie qui",
+    873,
+    879,
+    3.53,
+    1
+   ],
+   [
+    "glacé",
+    "m'a glacé. Clair ! Et si on faisait un bébé ? Ça",
+    265,
+    274,
+    3.48,
+    1
+   ],
+   [
+    "faiblement",
+    "Je lui ai souri faiblement et répondu",
+    176,
+    183,
+    3.46,
+    1
+   ],
+   [
+    "méchanceté",
+    "sans méchanceté, tu voulais guérir.",
+    625,
+    633,
+    3.44,
+    1
+   ],
+   [
+    "tiède",
+    "étoilé et une brise tiède, Julien m'a",
+    104,
+    111,
+    3.44,
     1
    ],
    [
@@ -120246,7 +121464,7 @@
     "restée figée. J'étais terrifiée par l'idée d'avoir un enfant avec un homme",
     273,
     283,
-    2.79,
+    2.88,
     1
    ],
    [
@@ -120256,13 +121474,39 @@
     664,
     2.76,
     1
+   ],
+   [
+    "chuchoté",
+    "J'ai chuchoté. Ce n'est pas une histoire parfaite, mais",
+    1051,
+    1059,
+    2.66,
+    1
+   ],
+   [
+    "verdoyants",
+    "le ciel bleu, les arbres verdoyants.",
+    541,
+    548,
+    2.57,
+    1
+   ],
+   [
+    "etje",
+    "ai etje murmura. Quand il s'est endormi,",
+    581,
+    588,
+    2.42,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.05671524222134699,
+  "vocv": 2,
   "tx": "Je m'appelle Claire, j'ai 28 ans et je vis dans un quartier tranquille de Lyon à mon plaisir. C'est un endroit paisible avec de grands arbres, de petites boutiques et des voisins chaleureux. Beaucoup disent que j'ai une vie enviable, un mari, un bel appartement et un emploi stable dans une librairie. Mais au fond de moi, je ne suis pas heureuse. Chaque matin, je me réveille avec un poids sur le cœur. Il y a un an, j'ai commis une grosse erreur. Je me suis mariée avec un homme nommé Julien, âgé de 32 ans. Julien est un homme bien. Il est doux, attentionné. et il sourit tout le temps. Mais je … je sais que tu ne m'aimes pas encore, mais j'ai foi en nous. Mon amour suffit pour nous deux.\" Ces mots m'ont brisé le cœur. Il était si plein d'espoir alors que moi, j'en avais plus. Je faisais semblant chaque jour. Je souriais sans le vouloir. Je disais merci sans le ressentir. Je vivais une vie qui n'était pas la mienne. Ma mère m'avait dit un jour l'amour peut grandir avec le temps. Le mariage ce n'est pas toujours la passion, c'est aussi la gentillesse, le respect et la patience. J'ai essayé de la croire, j'ai essayé d'être patiente. Mais chaque jour, je me sentais étrangère à ma … Le matin suivant, ma meilleure amie Sophie m'a appelé. Claire, tu sembles fatigué. Ça va ? Je n'ai pas pu mentir. J'ai murmuré. Je ne l'aime pas. Je me suis mariée pour oublier quelqu'un d'autre. Et maintenant, je me sens piégée. Sophie a été silencieuse puis m'a dit \"Peut-être qu'un peu de distance t'aidera à comprendre ce que tu ressens vraiment.\" Mais ce n'était pas une question de temps. Mon cœur ne ressentait rien pour lui. Plus tard, j'ai essayé de lui parler mais il m'a coupé. \"Je sais ce que tu vas dire. Ne renonce pas à nous. Je crois encore qu'on peut t'y arriver.\" Ses yeux … nous. Encore une fois, ces mots ont brisé mon cœur. Les jours ont passé lentement. Chaque matin, je me levais, préparais le petit- déjeuner, allait travailler à la librairie, puis rentrer chez moi et souriait à Julien. Mais au fond, j'étais épuisée, épuisé de faire semblant. Un samedi, Julien est rentré plus tôt que prévu avec deux billets de cinéma à la main. Claire, ce soir, sortons tous les deux. J'aimerais te voir sourire à nouveau. J'ai hoché la tête et dit d'accord mais je n'en avait pas envie. Je ne voulais juste pas lui dire non. Ce soir-là, j'ai mis une belle robe, un peu de rouge à … me jugera si je le quitte. Sophie m'a pris la main et m'a dit doucement : \"Personne ne peut vivre ta vie à ta place. Si tu n'es pas heureuse, tu dois être honnête. Julien mérite la vérité. Et toi aussi. Ces mots m'ont touché mais n'ont pas enlevé ma peur. Et si je regrettais ? Et si je détruisais la vie d'un homme qui m'a toujours aimé ? Ce soir-là, je me suis assise près de la fenêtre, regardant les lumières des appartements voisins. Je me suis demandée, sont-ils heureux eux aussi ou font-ils semblant comme moi ? Julien est venu s'asseoir près de moi. Claire, tu es silencieuse depuis un … culpabilité. Je ne méritais pas son amour. Merci\", ai etje murmura. Quand il s'est endormi, je me suis assise par terre à côté du lit. J'ai pensé à tout, à notre rencontre, à Marc, à ce mariage bâti sur une blessure. Je me suis mariée avec Julien parce que j'étais brisée, parce que je ne voulais pas être seule. Mais vivre sans amour, c'est pire que la solitude. En rentrant à Lyon, j'ai commencé à écrire des lettres à moi-même sans jamais les montrer à personne. Dans l'une, j'ai écrit Claire, tu n'es pas une mauvaise personne. Tu as fait une erreur, mais sans méchanceté, tu voulais guérir. … peux pas être le seul à me battre. Si ton cœur n'est pas ici, je ne peux pas te retenir. Même à cet instant, il est resté doux. Pas un mot cruel, juste une immense tristesse. Cette nuit-là, j'ai dormi sur le canapé. Je me suis réveillée en me disant : \"J'ai dû la vérité. Enfin, les jours suivants ont été silencieux. On vivait encore ensemble. Mais on ne parlait presque plus. Il dormait dans notre chambre, moi dans la pièce d'amis. Il continuait à me faire du café le matin, mais sans petit mot, sans sourire. Un après-midi, Sophie est passée à la librairie. Comment tu te sens ? C'est dur, … été bon avec moi. Prends soin de toi, Claire. Sophie m'attendait dans sa voiture. Elle a souri, ouvert la portière. On y va. Je suis montée et nous sommes partis. Je ne me suis pas retourné. Chez elle, dans la petite chambre d'amis, j'ai pleuré. Pas parce que Julien me manquait, mais parce que je ressentais tout en même temps. Culpabilité, tristesse, peur et un peu d'espoir. J'avais enfin fait un choix pour moi. Les jours ont passé. Je suis restée chez Sophie quelques semaines. On cuisinait ensemble, on regardait parfois des films. Elle ne m'a jamais forcé à parler mais elle était là. Je … regardé le message longtemps puis j'ai répondu : \"Merci Julien, je suis contente que tu ailles bien. Je suis en atelier d'écriture, ça m'aide moi aussi. Je te souhaite paix et bonheur.\" On ne sait plus parler ensuite, mais c'était un bel adieu. Les mois ont passé. J'ai trouvé un petit studio près de la librairie. Pas grand-chose mais c'était chez moi. J'ai par les murs en jeune pâle, mis des fleurs à la fenêtre, accrocher une photo du lac. Chaque matin, je préparais mon café. Je regardais la rue. Parfois, je me sentais seule mais aussi libre. Je pensais encore à Julien. J'espérais qu'il … en train d'apprendre, de grandir. Je ne sais pas ce que l'avenir me réserve, mais je sais, ne jamais se marier pour de mauvaises raisons. Ne jamais faire terre son cœur. Et si quelqu'un là dehors ressent ce que j'ai ressenti, je veux lui dire, \"Tu n'es pas seul ou seule. C'est normal de faire des erreurs. C'est normal de recommencer. Sois honnête, sois courageux ou courageuse. Ton cœur connaît la vérité. Merci d'avoir écouté mon histoire. Elle n'est pas pleine de sourire ni de faim heureuse, mais elle est vraie. Et parfois être vrai, c'est la chose la plus courageuse qu'on puisse faire. M.",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.05521472392638037
+  "src": "auto"
  },
  "as9gVKLCp-0": {
   "channel": "StoryTalks French",
@@ -123370,7 +124614,7 @@
  "1s3PGDlLE28": {
   "channel": "Le Français Facile",
   "lang": "fr",
-  "checked": "2026-11-24T05:19:03+00:00",
+  "checked": "2026-11-29T22:14:52+00:00",
   "title": "Learn French: 15 Conversations About Paris (A2 Listening Practice)",
   "duration": 1972,
   "published": "20260315",
@@ -123392,19 +124636,133 @@
     84
    ],
    [
+    "beau",
+    "Oui, c'est très beau ! Mais c'est grand !",
+    263,
+    270,
+    5.26,
+    22
+   ],
+   [
     "ici",
     "Excusez-moi, c'est bien l'entrée du Louvre ici ?",
     121,
     129,
     5.71,
-    17
+    18
    ],
+   [
+    "allez",
+    "Allez, on réserve ce soir sur le portable !",
+    99,
+    104,
+    5.61,
+    15
+   ],
+   [
+    "aime",
+    "Oui, on aime bien prendre le temps ici.",
+    710,
+    716,
+    4.65,
+    14
+   ],
+   [
+    "café",
+    "Super ! Je voudrais boire un café après.",
+    319,
+    325,
+    4.76,
+    12
+   ],
+   [
+    "visite",
+    "Une visite au Louvre Excusez-moi, c'est bien l'entrée du Louvre ici ?",
+    115,
+    129,
+    4.37,
+    7
+   ],
+   [
+    "pont",
+    "D'accord. Et tu vois, là-bas c'est le Pont Neuf.",
+    1249,
+    1255,
+    4.76,
+    6
+   ],
+   [
+    "adore",
+    "J'adore ! Elle est encore plus belle que sur les photos.",
+    26,
+    33,
+    3.67,
+    13
+   ],
+   [
+    "plaît",
+    "Euh, je voudrais un café, s'il vous plaît.",
+    639,
+    644,
+    4.15,
+    5
+   ],
+   [
+    "mademoiselle",
+    "Bien sûr, mademoiselle. Qu'est-ce qu'il y a ?",
+    499,
+    507,
+    4.08,
+    5
+   ],
+   [
+    "bienvenue",
+    "Bienvenue à Montmartre ! Tu aimes ce quartier ?",
+    369,
+    376,
+    3.75,
+    5
+   ],
+   [
+    "crêpe",
+    "Manger une crêpe à Paris Bonjour ! Vous faites des crêpes ici ?",
+    1735,
+    1747,
+    3.33,
+    6
+   ],
+   [
+    "salées",
+    "Bien sûr, mademoiselle ! Salées ou sucrées ?",
+    1746,
+    1752,
+    2.61,
+    2
+   ],
+   [
+    "sucrées",
+    "Bien sûr, mademoiselle ! Salées ou sucrées ?",
+    1746,
+    1752,
+    2.53,
+    2
+   ]
+  ],
+  "kx": [
    [
     "beaucoup",
     "Beaucoup de gens sont surpris. Ah bon ? C'est intéressant ça.",
     190,
     200,
     5.75,
+    14
+   ],
+   [
+    "peut",
+    "C'est énorme ! On peut monter ?",
+    47,
+    53,
+    5.5,
     14
    ],
    [
@@ -123416,19 +124774,43 @@
     14
    ],
    [
-    "café",
-    "Super ! Je voudrais boire un café après.",
-    319,
-    325,
-    4.76,
-    8
+    "bah",
+    "Bah, c'est environ vingt-six euros pour le sommet.",
+    71,
+    77,
+    4.88,
+    12
    ],
    [
-    "pont",
-    "D'accord. Et tu vois, là-bas c'est le Pont Neuf.",
-    1249,
-    1255,
-    4.76,
+    "quartier",
+    "Le quartier de Montmartre Bienvenue à Montmartre ! Tu aimes ce quartier ?",
+    363,
+    376,
+    4.93,
+    11
+   ],
+   [
+    "veux",
+    "Je veux absolument monter alors !",
+    94,
+    99,
+    4.88,
+    11
+   ],
+   [
+    "faut",
+    "Oui, bien sûr ! Il faut réserver en avance.",
+    52,
+    58,
+    4.43,
+    6
+   ],
+   [
+    "parisien",
+    "Moi aussi. C'est très parisien, non ?",
+    335,
+    340,
+    4.43,
     6
    ],
    [
@@ -123448,93 +124830,11 @@
     5
    ],
    [
-    "mademoiselle",
-    "Bien sûr, mademoiselle. Qu'est-ce qu'il y a ?",
-    499,
-    507,
-    4.08,
-    5
-   ],
-   [
-    "cafés",
-    "Haha, oui. Bonne idée ! Et il y a des cafés ?",
-    308,
-    315,
-    3.8,
-    4
-   ],
-   [
-    "croissant",
-    "Oui, je voudrais un croissant aussi.",
-    675,
-    681,
-    4.11,
-    3
-   ],
-   [
-    "boutiques",
-    "Il y a beaucoup de boutiques ici.",
-    287,
-    293,
-    4.02,
-    3
-   ],
-   [
-    "crêpe",
-    "Manger une crêpe à Paris Bonjour ! Vous faites des crêpes ici ?",
-    1735,
-    1747,
-    3.33,
-    3
-   ],
-   [
-    "cathédrales",
-    "Oui, c'est une des plus belles cathédrales du monde.",
-    785,
-    792,
-    3.26,
-    2
-   ],
-   [
-    "salées",
-    "Bien sûr, mademoiselle ! Salées ou sucrées ?",
-    1746,
-    1752,
-    3.14,
-    2
-   ],
-   [
-    "sucrées",
-    "Bien sûr, mademoiselle ! Salées ou sucrées ?",
-    1746,
-    1752,
-    3.11,
-    2
-   ]
-  ],
-  "kx": [
-   [
-    "bah",
-    "Bah, c'est environ vingt-six euros pour le sommet.",
-    71,
-    77,
-    4.88,
-    12
-   ],
-   [
-    "beau",
-    "Oui, c'est très beau ! Mais c'est grand !",
-    263,
-    270,
-    5.26,
-    11
-   ],
-   [
-    "plaît",
-    "Euh, je voudrais un café, s'il vous plaît.",
-    639,
-    644,
-    4.58,
+    "gratuit",
+    "Oh, c'est gratuit ? C'est bien !",
+    857,
+    862,
+    4.6,
     5
    ],
    [
@@ -123546,6 +124846,22 @@
     5
    ],
    [
+    "vaut",
+    "Ça vaut le coup, je pense.",
+    77,
+    81,
+    4.14,
+    3
+   ],
+   [
+    "croissant",
+    "Oui, je voudrais un croissant aussi.",
+    675,
+    681,
+    4.11,
+    3
+   ],
+   [
     "ticket",
     "Parfait ! Et le ticket, je l'achète où ?",
     559,
@@ -123554,12 +124870,52 @@
     3
    ],
    [
-    "crêpes",
-    "Bonjour ! Vous faites des crêpes ici ?",
-    1741,
-    1747,
-    3.62,
-    3
+    "cathédrales",
+    "Oui, c'est une des plus belles cathédrales du monde.",
+    785,
+    792,
+    4.17,
+    2
+   ],
+   [
+    "mètres",
+    "Elle est haute de combien de mètres ?",
+    37,
+    42,
+    4.06,
+    2
+   ],
+   [
+    "appétit",
+    "Voilà votre crème et votre croissant. Bon appétit !",
+    758,
+    765,
+    4.02,
+    2
+   ],
+   [
+    "arcades",
+    "Et cette place avec les arcades ?",
+    1628,
+    1634,
+    3.59,
+    1
+   ],
+   [
+    "désirez",
+    "Bonjour mademoiselle, vous désirez ? Bonjour !",
+    630,
+    639,
+    3.58,
+    1
+   ],
+   [
+    "vacances",
+    "Je suis en vacances à Paris.",
+    741,
+    746,
+    3.55,
+    1
    ],
    [
     "confiture",
@@ -123570,11 +124926,19 @@
     1
    ],
    [
-    "reflets",
-    "Et les reflets dans la Seine, c'est splendide.",
-    1899,
-    1905,
-    3.5,
+    "tablier",
+    "Là-bas, le monsieur avec le tablier blanc.",
+    975,
+    982,
+    3.48,
+    1
+   ],
+   [
+    "rayées",
+    "Quelle chance ! Et ces colonnes rayées là-bas ?",
+    1365,
+    1373,
+    3.44,
     1
    ],
    [
@@ -123586,27 +124950,11 @@
     1
    ],
    [
-    "descendez",
-    "Direction Montrouge. Vous descendez à Cité.",
-    538,
-    545,
-    2.95,
-    1
-   ],
-   [
-    "lampadaires",
-    "Et les lampadaires en style Art Nouveau.",
-    1925,
-    1930,
-    2.91,
-    1
-   ],
-   [
     "impressionnistes",
     "Il y a beaucoup de tableaux impressionnistes ici.",
     1112,
     1119,
-    2.89,
+    2.88,
     1
    ],
    [
@@ -123624,18 +124972,36 @@
     968,
     2.72,
     1
+   ],
+   [
+    "funiculaire",
+    "On peut prendre le funiculaire ou monter à pied.",
+    402,
+    408,
+    2.71,
+    1
+   ],
+   [
+    "terrasses",
+    "Génial ! J'adore les terrasses à Paris.",
+    329,
+    335,
+    2.69,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.04087414002428167,
+  "vocv": 2,
   "tx": "La Tour Eiffel pour la première fois Waou ! La Tour Eiffel ! C'est immense ! Oui, c'est impressionnant, hein ? C'est la première fois que je la vois en vrai. Ah bon ? Et alors, tu aimes ? J'adore ! Elle est encore plus belle que sur les photos. Oui, en fait, les photos ne rendent pas bien. Elle est haute de combien de mètres ? Euh… environ trois cent trente mètres. C'est énorme ! On peut monter ? Oui, bien sûr ! Il faut réserver en avance. On peut réserver sur Internet ? Oui, sur le site officiel. C'est simple. D'accord. Et c'est cher ? Bah, c'est environ vingt-six euros pour le sommet. Ça … ne la voit pas bien ? Bah, si on arrive tôt le matin, c'est mieux. Je note ça. Et le musée est ouvert tous les jours ? Non, il est fermé le mardi. Attention ! Heureusement que vous me le dites ! Allez, bonne visite ! Vous allez adorer. Merci beaucoup, monsieur. Vous êtes très gentil. De rien. Profitez bien de Paris ! Se promener sur les Champs-Élysées Alors, tu aimes les Champs-Élysées ? Oui, c'est très beau ! Mais c'est grand ! Oui, l'avenue fait presque deux kilomètres. Waou, c'est long ! On marche jusqu'à l'Arc de Triomphe ? Bien sûr ! C'est le but de la promenade. Il y a beaucoup de … c'est environ dix minutes. D'accord, allons-y ! Et tu vois, ici il y a beaucoup d'artistes. Oui, ils peignent dans la rue ! C'est cool. Montmartre est le quartier des artistes à Paris. Picasso a habité ici, non ? Oui, exactement ! Et aussi Van Gogh. Waou, c'est incroyable ! Oui, c'est un quartier très historique. La vue depuis le Sacré-Cœur est belle ? La plus belle vue de tout Paris, à mon avis. Alors je veux absolument y aller ! Allez, on monte ! Je t'attends pas ! Haha, j'arrive ! Prendre le métro à Paris Excusez-moi, monsieur. Vous pouvez m'aider ? Bien sûr, mademoiselle. Qu'est-ce qu'il … café, s'il vous plaît. Un café simple ou un crème ? Qu'est-ce que c'est, un crème ? C'est un café avec du lait chaud. Comme un latte. Ah, d'accord. Alors un crème, s'il vous plaît. Et avec ça ? Vous voulez manger quelque chose ? Oui, je voudrais un croissant aussi. Très bien. Beurre ou nature ? Beurre, s'il vous plaît. C'est typiquement français, non ? Tout à fait ! Le croissant au beurre, c'est notre spécialité. J'adore les cafés parisiens. C'est très sympa. Oui, on aime bien prendre le temps ici. En France, on reste longtemps au café ? Bah oui, personne ne vous presse de partir. C'est … c'est gratuit ? C'est bien ! Oui, les cathédrales en France, c'est toujours gratuit. Et à l'intérieur, c'est beau aussi ? Oui, les vitraux sont extraordinaires. J'ai envie de voir ça. Allons-y ! D'accord. Viens, je t'explique tout à l'intérieur. Le marché parisien Excusez-moi, madame. C'est quoi ce marché ? C'est le marché du quartier. Il est ouvert le mardi et le vendredi. C'est super ! Il y a beaucoup de produits. Oui, il y a des légumes, des fruits, du fromage, du poisson… Et c'est moins cher que le supermarché ? Bah, souvent oui. Et c'est plus frais surtout. Vous achetez toujours ici ? … en musée. C'est une très bonne idée. Ce bâtiment est beau. Et regardez ce tableau. C'est un Monet. Ah oui ! Les nymphéas. J'adore Monet. Vous aimez l'impressionnisme ? Oui, c'est mon style préféré en peinture. Il y a beaucoup de tableaux impressionnistes ici. Oui, Renoir, Degas, Cézanne… C'est fantastique. Et le Van Gogh aussi. Vous l'avez vu ? Pas encore. Il est à quel étage ? Au cinquième étage. La vue sur Paris est belle aussi. Ah oui ? On peut voir dehors ? Oui, par les grandes fenêtres en forme d'horloge. Quelle belle idée ! Allons-y alors. D'accord. On prend l'escalier ou l'ascenseur ? … tu connais ? Non, c'est quoi ? Ce sont des bateaux touristiques. On visite Paris par la Seine. C'est super ! On peut faire ça ce soir ? Bonne idée ! Le soir c'est encore plus beau. Alors c'est décidé. Vive Paris ! Le Palais-Royal et les jardins Excusez-moi, monsieur. C'est quel endroit ici ? Bienvenue au Palais-Royal, mademoiselle. C'est très beau. Vous venez souvent ici ? Oui, presque tous les jours depuis dix ans ! Vous habitez le quartier ? Oui, juste à côté. C'est mon jardin personnel, presque. Quelle chance ! Et ces colonnes rayées là-bas ? Ce sont les Colonnes de Buren. C'est … acheté quoi exactement ? Une robe, une écharpe, et des chaussures. Tout ça en une matinée ?! Haha, oui. Je suis rapide quand j'aime quelque chose. Et les Galeries Lafayette, c'était comment ? C'est énorme ! J'ai adoré la coupole au plafond. Oui, c'est très beau. C'est historique aussi. Oui, le bâtiment date de 1895. Impressionnant ! Tu as mangé quelque chose là-bas ? Oui, j'ai mangé un croque-monsieur au café du dernier étage. Et la vue de là-haut, elle est belle ? Vue panoramique sur tout Paris ! C'est fantastique. Je ne savais pas qu'on pouvait monter là-haut ! Oui et c'est gratuit ! Tu … l'architecture du bâtiment. Oui, c'est très original ! Tous les tuyaux sont dehors. Haha oui, c'est bizarre mais j'aime bien ! Paris, c'est un mélange d'ancien et de moderne. C'est vrai. Et c'est ce qui la rend unique ! Manger une crêpe à Paris Bonjour ! Vous faites des crêpes ici ? Bien sûr, mademoiselle ! Salées ou sucrées ? Euh, c'est quoi la différence ? Les salées, c'est avec du fromage, du jambon… Et les sucrées ? Du sucre, du chocolat, de la confiture, du Nutella… Oh, je veux une crêpe au Nutella s'il vous plaît ! Bonne idée ! La classique des Parisiens. C'est vous qui faites les … tous ses éclairages et de sa culture. Et les reflets dans la Seine, c'est splendide. Oui. Tu vois le Pont Alexandre III là-bas ? Oui, il est illuminé. C'est magnifique. C'est le plus beau pont de Paris, à mon avis. Je suis d'accord. Avec toutes ses dorures… Et les lampadaires en style Art Nouveau. Paris, c'est vraiment une ville unique au monde. Oui. Tu reviendrais vivre ici ? Haha, sans hésiter ! Mais c'est cher, non ? Bah oui, un peu. Mais ça vaut le coup. Oui, pour cette beauté, ça vaut le coup ! Allez, encore cinq minutes à regarder la tour ? Au moins cinq minutes ! Je ne veux pas partir.",
   "gist": "s",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.043478260869565216
+  "src": "cc"
  },
  "zHXbcEvweMw": {
   "channel": "Le Français Facile",
   "lang": "fr",
-  "checked": "2026-11-24T05:19:11+00:00",
+  "checked": "2026-11-29T22:14:58+00:00",
   "title": "🚆 Learn French A1-A2: 12 Short Conversations \"At the Train Station\"",
   "duration": 953,
   "published": "20260305",
@@ -123657,12 +125023,20 @@
     38
    ],
    [
+    "heures",
+    "Euh... vers neuf heures. Bon, il y a un train à neuf heures quinze.",
+    27,
+    35,
+    5.39,
+    25
+   ],
+   [
     "train",
     "Bon, il y a un train à neuf heures quinze.",
     30,
     35,
     5.22,
-    20
+    21
    ],
    [
     "accord",
@@ -123673,12 +125047,12 @@
     18
    ],
    [
-    "merci",
-    "Merci. Voici votre billet. Le train part de quel quai ?",
-    61,
-    68,
-    5.62,
-    17
+    "billet",
+    "Acheter un billet au guichet Bonjour madame.",
+    0,
+    10,
+    4.46,
+    19
    ],
    [
     "quai",
@@ -123687,14 +125061,6 @@
     68,
     4.21,
     18
-   ],
-   [
-    "billet",
-    "Acheter un billet au guichet Bonjour madame.",
-    0,
-    10,
-    4.46,
-    17
    ],
    [
     "euh",
@@ -123711,6 +125077,14 @@
     35,
     4.43,
     6
+   ],
+   [
+    "plaît",
+    "Oui, je voudrais un billet pour Lyon, s'il vous plaît.",
+    14,
+    19,
+    4.15,
+    4
    ],
    [
     "mademoiselle",
@@ -123737,14 +125111,6 @@
     3
    ],
    [
-    "remboursement",
-    "Annulation et remboursement Bonjour monsieur. J'ai un problème.",
-    694,
-    706,
-    4.15,
-    2
-   ],
-   [
     "guichet",
     "Acheter un billet au guichet Bonjour madame.",
     0,
@@ -123755,12 +125121,36 @@
   ],
   "kx": [
    [
-    "heures",
-    "Euh... vers neuf heures. Bon, il y a un train à neuf heures quinze.",
-    27,
-    35,
-    5.39,
-    15
+    "merci",
+    "Merci. Voici votre billet. Le train part de quel quai ?",
+    61,
+    68,
+    5.62,
+    17
+   ],
+   [
+    "quel",
+    "Le train part de quel quai ?",
+    64,
+    68,
+    5.45,
+    16
+   ],
+   [
+    "peux",
+    "Je peux vous aider ? Oui, je voudrais un billet pour Lyon, s'il vous plaît.",
+    11,
+    19,
+    5.5,
+    14
+   ],
+   [
+    "aller",
+    "Aller simple ou aller-retour ? Aller simple, s'il vous plaît.",
+    37,
+    43,
+    5.61,
+    11
    ],
    [
     "madame",
@@ -123769,6 +125159,30 @@
     12,
     4.81,
     11
+   ],
+   [
+    "monsieur",
+    "Bonjour monsieur. Je peux vous aider ?",
+    9,
+    14,
+    5.01,
+    10
+   ],
+   [
+    "minutes",
+    "Quinze minutes. Il part à quatorze heures quarante-cinq.",
+    116,
+    122,
+    4.67,
+    5
+   ],
+   [
+    "euros",
+    "Ça fait cinquante-deux euros. Je peux payer par carte ?",
+    50,
+    57,
+    4.6,
+    5
    ],
    [
     "prie",
@@ -123787,6 +125201,38 @@
     4
    ],
    [
+    "douze",
+    "Je cherche la voiture numéro douze.",
+    794,
+    799,
+    4.52,
+    4
+   ],
+   [
+    "trente",
+    "Alors, c'est le train de quatorze heures trente.",
+    102,
+    107,
+    4.59,
+    3
+   ],
+   [
+    "remboursement",
+    "Annulation et remboursement Bonjour monsieur. J'ai un problème.",
+    694,
+    706,
+    4.15,
+    2
+   ],
+   [
+    "correspondance",
+    "J'ai combien de temps pour la correspondance ?",
+    900,
+    905,
+    4.14,
+    2
+   ],
+   [
     "annuler",
     "D'accord. Vous voulez annuler votre billet ?",
     713,
@@ -123803,36 +125249,20 @@
     2
    ],
    [
-    "correspondances",
-    "Horaires et correspondances Excusez-moi, je dois aller à Montpellier.",
-    862,
-    874,
-    3.52,
-    1
+    "couloir",
+    "C'est au bout du couloir. C'est loin ?",
+    293,
+    299,
+    4.03,
+    2
    ],
    [
-    "payez",
-    "Vous payez comment ? Par carte bancaire.",
-    386,
-    392,
-    3.51,
-    1
-   ],
-   [
-    "tapes",
-    "Oui, c'est ça ! Maintenant, tu tapes « Bordeaux ».",
-    187,
-    193,
-    3.41,
-    1
-   ],
-   [
-    "tournez",
-    "Oui, et après vous tournez à droite.",
-    286,
-    291,
-    3.2,
-    1
+    "demie",
+    "Dans deux heures et demie ?",
+    441,
+    444,
+    4.02,
+    2
    ],
    [
     "dépêcher",
@@ -123841,21 +125271,15 @@
     602,
     3.14,
     1
-   ],
-   [
-    "appuies",
-    "D'accord. Tu appuies ici, sur « Destination ».",
-    178,
-    185,
-    2.92,
-    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.023203592814371257,
+  "vocv": 2,
   "tx": "Acheter un billet au guichet Bonjour madame. Bonjour monsieur. Je peux vous aider ? Oui, je voudrais un billet pour Lyon, s'il vous plaît. D'accord. Pour quand ? Pour demain matin. À quelle heure vous voulez partir ? Euh... vers neuf heures. Bon, il y a un train à neuf heures quinze. C'est parfait ! Aller simple ou aller-retour ? Aller simple, s'il vous plaît. Première ou deuxième classe ? Deuxième classe. Très bien. Ça fait cinquante-deux euros. Je peux payer par carte ? Oui, bien sûr ! Voilà. Merci. Voici votre billet. Le train part de quel quai ? Du quai numéro sept. D'accord. Merci … ? Oui, voilà. Alors, c'est le train de quatorze heures trente. Il est à l'heure ? Euh... non, il a un petit retard. De combien de temps ? Quinze minutes. Il part à quatorze heures quarante-cinq. D'accord. Et il part de quel quai ? Du quai numéro trois. C'est où, le quai trois ? Là-bas, à gauche. Ah oui, je vois. Merci ! De rien madame. Il y a un café près du quai ? Oui, juste à côté du quai deux. C'est super, merci beaucoup ! Bonne journée madame ! À la borne automatique Zut ! Je ne comprends pas cette machine... Tu as besoin d'aide ? Oui, s'il te plaît ! C'est compliqué. Bon, tu veux … Clique sur « Aujourd'hui » alors. OK. Et après ? Maintenant, tu sélectionnes l'heure. Je prends le train de seize heures. Très bien. Tu veux une place précise ? Non, c'est pas important. D'accord. Tu peux payer maintenant. Ah super ! Merci beaucoup ! De rien ! Bon voyage ! Merci, toi aussi ! Chercher le bon quai Oh là là, je suis perdue... Vous cherchez quelque chose, mademoiselle ? Oui, je cherche le quai pour Strasbourg. Strasbourg... Regardez le tableau là-haut. D'accord... Euh, je ne vois pas. Votre train part à quelle heure ? À onze heures cinquante. Ah oui, voilà ! C'est le quai … Ah, c'est parfait ! Vous avez le temps, ne vous inquiétez pas. Merci beaucoup monsieur ! Je vous en prie. Bonne route ! Réserver une place Bonjour madame. Bonjour monsieur. Comment puis-je vous aider ? Je voudrais réserver une place pour Paris. Pour quel jour ? Pour vendredi prochain. Le matin ou l'après-midi ? Le matin, vers huit heures. Bon, il y a un TGV à huit heures dix. C'est bien. Il y a encore des places ? Oui, il reste des places. Fenêtre ou couloir ? Fenêtre, s'il vous plaît. Vous préférez le sens de la marche ? Euh... oui, c'est mieux. Très bien. Voilà, la place dix-sept, … Merci madame. Bonne journée ! Merci, vous aussi ! Rater son train Oh non ! J'ai raté mon train ! Calmez-vous madame. Quel train ? Le train pour Nice de treize heures. Ah oui, il vient de partir. Qu'est-ce que je peux faire ? Vous avez quel type de billet ? Un billet normal. Bon, vous pouvez prendre le prochain train. Il part à quelle heure ? À quinze heures trente. Dans deux heures et demie ? Oui, c'est ça. Je dois payer un supplément ? Non, votre billet est encore valable. Ah, c'est une bonne nouvelle ! Mais vous devez réserver une nouvelle place. Où est-ce que je peux faire ça ? Au … D'accord. Quand voulez-vous partir ? Cet après-midi, si possible. Il y a un train à seize heures quinze. C'est un train direct ? Oui, c'est direct. Pas de changement. Super ! Le voyage dure combien de temps ? Une heure environ. Ah, c'est rapide ! Oui, c'est un TGV. Et c'est combien le billet ? Pour les jeunes, c'est trente-cinq euros. Il y a une réduction pour les étudiants ? Oui, avec votre carte d'étudiant. Génial ! Où est-ce que j'achète le billet ? Au guichet ou à la borne automatique. D'accord. Merci beaucoup madame ! Je vous en prie. Bon voyage ! Changement de quai Excusez-moi, vous … Oui, c'est ça. Il faut changer de quai. Le quai six, c'est où ? Je ne sais pas exactement. On demande à quelqu'un ? Oui, bonne idée. Le train part dans dix minutes. Il faut se dépêcher alors ! Oui, allez, venez ! Attendez, j'ai ma valise... Bon, allons-y ensemble. D'accord, merci ! Pas de problème ! Billet groupe Bonjour, je voudrais des billets pour six personnes. Bonjour monsieur. Pour quelle destination ? Pour Toulouse. D'accord. C'est pour quand ? Pour samedi prochain. Samedi... Vous êtes un groupe ? Oui, nous sommes une famille. Ah, il y a une réduction pour les groupes ! Ah oui ? … total ? Alors... Trois cent vingt euros pour six personnes. D'accord, je prends. Très bien. Je vais préparer les billets. Merci beaucoup ! Je vous en prie ! Annulation et remboursement Bonjour monsieur. J'ai un problème. Bonjour madame. Quel est le problème ? Je ne peux pas prendre mon train. D'accord. Vous voulez annuler votre billet ? Oui, c'est possible ? Ça dépend. C'est quel type de billet ? Euh... un billet standard. Bon, vous pouvez l'annuler. Je peux avoir un remboursement ? Oui, mais il y a des frais. Des frais ? C'est combien ? Quinze euros de frais d'annulation. Oh là là... C'est … Oui, bien sûr. Donnez-moi votre billet. Voilà. Merci monsieur ! Trouver la bonne voiture Pardon mademoiselle, vous pouvez m'aider ? Oui, bien sûr monsieur ! Je cherche la voiture numéro douze. La voiture douze... Vous avez votre billet ? Oui, tenez. D'accord. La voiture douze est là-bas. Où ça exactement ? Au bout du quai. C'est loin ? Un peu, oui. Je peux vous accompagner. Oh, c'est gentil ! Pas de problème. Venez avec moi. Merci beaucoup mademoiselle. De rien ! On y va doucement. Oui, je ne marche pas très vite. C'est pas grave, on a le temps. Le train part dans dix minutes. Oui, ne vous … quelle ville vous partez ? De Paris, Gare de Lyon. D'accord. Il y a plusieurs trains. Il y a un train direct ? Euh... Non, vous devez changer. Changer où ? À Lyon. Vous changez à Lyon. J'ai combien de temps pour la correspondance ? Vingt-cinq minutes. C'est assez ? Oui, c'est suffisant. La gare n'est pas grande. Le prochain train part à quelle heure ? À dix heures quarante. Et j'arrive à quelle heure à Montpellier ? À quatorze heures quinze. D'accord. Ça fait combien de temps de voyage ? Trois heures et demie environ. Très bien. Merci pour les informations ! Je vous en prie. Bonne journée !",
   "gist": "s",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.02005730659025788
+  "src": "cc"
  },
  "DoF06bkcchI": {
   "channel": "Basic French Podcast",
@@ -160766,7 +162190,7 @@
  "F-J8ZA7daAA": {
   "channel": "Le Monde",
   "lang": "fr",
-  "checked": "2026-11-23T04:29:06+00:00",
+  "checked": "2026-11-29T21:18:06+00:00",
   "title": "NOTRE SALUT : les détails cachés dès le début du film",
   "duration": 542,
   "published": "20261108",
@@ -160785,7 +162209,7 @@
     36,
     40,
     5.36,
-    13
+    14
    ],
    [
     "plan",
@@ -160793,23 +162217,23 @@
     45,
     48,
     5.32,
-    8
+    12
    ],
    [
-    "parce",
-    "C'est assez important parce qu'à son costume,",
-    71,
-    74,
-    5.73,
-    7
+    "peut",
+    "Là, comme on peut le voir, on est en pleine improvisation,",
+    194,
+    197,
+    5.5,
+    10
    ],
    [
-    "voit",
-    "Pour moi, ce sont des détails, mais on voit que c'est vivant.",
-    11,
-    14,
-    5.25,
-    7
+    "chose",
+    "- Alors là, il y a quelque chose de très important,",
+    252,
+    255,
+    5.7,
+    9
    ],
    [
     "personnage",
@@ -160817,7 +162241,7 @@
     63,
     69,
     4.75,
-    9
+    13
    ],
    [
     "balle",
@@ -160828,19 +162252,27 @@
     5
    ],
    [
-    "personnages",
-    "avec les personnages qui sont autour de lui.",
-    68,
-    71,
-    4.71,
+    "collaboration",
+    "Je crois que collaboration pose mieux les termes.",
+    388,
+    391,
+    4.5,
     4
    ],
    [
-    "plans",
-    "- Tous les plans que vous voyez",
-    139,
-    141,
-    4.64,
+    "tirer",
+    "après, on peut aussi essayer d'éviter de se la tirer soi-même,",
+    465,
+    468,
+    4.76,
+    3
+   ],
+   [
+    "éclairé",
+    "qu'au début du film, le personnage est mal éclairé.",
+    112,
+    115,
+    3.74,
     4
    ],
    [
@@ -160852,14 +162284,6 @@
     3
    ],
    [
-    "définit",
-    "où le film définit sa langue, définit son cinéma.",
-    51,
-    56,
-    4.07,
-    3
-   ],
-   [
     "spectateur",
     "Le film fait le pari de l'intelligence du spectateur",
     239,
@@ -160868,12 +162292,12 @@
     3
    ],
    [
-    "éclairé",
-    "qu'au début du film, le personnage est mal éclairé.",
-    112,
-    115,
-    3.74,
-    3
+    "vaut",
+    "il vaut mieux un gros coup de pied au c** qu'une balle dans la tête.",
+    459,
+    462,
+    4.14,
+    2
    ],
    [
     "ferveur",
@@ -160881,14 +162305,6 @@
     315,
     319,
     3.49,
-    2
-   ],
-   [
-    "coiffures",
-    "ce sont les coiffures, mais avec la cheffe coiffeuse,",
-    79,
-    83,
-    3.11,
     2
    ],
    [
@@ -160908,14 +162324,6 @@
     2
    ],
    [
-    "hontes",
-    "C'est-à-dire qu'en fait, toutes ces petites hontes",
-    363,
-    366,
-    2.29,
-    2
-   ],
-   [
     "cadreur",
     "et le cadreur ne savait pas ce qu'il allait cadrer.",
     162,
@@ -160926,12 +162334,20 @@
   ],
   "kx": [
    [
+    "petit",
+    "et on va parler un petit peu de la scène d'ouverture.",
+    39,
+    43,
+    5.67,
+    9
+   ],
+   [
     "important",
     "C'est assez important parce qu'à son costume,",
     71,
     74,
     5.23,
-    7
+    8
    ],
    [
     "espèce",
@@ -160939,23 +162355,87 @@
     19,
     22,
     4.91,
+    8
+   ],
+   [
+    "parce",
+    "C'est assez important parce qu'à son costume,",
+    71,
+    74,
+    5.73,
     7
    ],
    [
-    "collaboration",
-    "Je crois que collaboration pose mieux les termes.",
-    388,
-    391,
-    4.5,
-    4
+    "question",
+    "C'est vraiment une question centrale dans le film",
+    175,
+    179,
+    5.5,
+    6
    ],
    [
-    "tirer",
-    "après, on peut aussi essayer d'éviter de se la tirer soi-même,",
-    465,
-    468,
-    4.76,
+    "pris",
+    "c'est ce pays entier qui est pris dans les phares des voitures,",
+    14,
+    18,
+    5.62,
+    5
+   ],
+   [
+    "cabinet",
+    "qui est en fait le chef de cabinet du ministre de la Justice",
+    217,
+    220,
+    4.61,
     3
+   ],
+   [
+    "définit",
+    "où le film définit sa langue, définit son cinéma.",
+    51,
+    56,
+    4.28,
+    3
+   ],
+   [
+    "contexte",
+    "et, après, on voit le personnage être de plus en plus mis en contexte",
+    63,
+    69,
+    4.79,
+    2
+   ],
+   [
+    "parfaitement",
+    "que cette idée que tout le monde était parfaitement coiffé",
+    84,
+    87,
+    4.76,
+    2
+   ],
+   [
+    "acteurs",
+    "du travail avec les acteurs :",
+    482,
+    484,
+    4.64,
+    2
+   ],
+   [
+    "hontes",
+    "C'est-à-dire qu'en fait, toutes ces petites hontes",
+    363,
+    366,
+    4.6,
+    2
+   ],
+   [
+    "fonctionnaires",
+    "sont de vrais hauts fonctionnaires. Ce sont des gens qui ont travaillé en cabinet ministériel,",
+    256,
+    261,
+    4.09,
+    2
    ],
    [
     "éclairage",
@@ -160966,11 +162446,35 @@
     2
    ],
    [
+    "lampe",
+    "qui est éclairée par cette lampe sans qu'on le veuille,",
+    400,
+    405,
+    4.04,
+    2
+   ],
+   [
     "phares",
     "c'est ce pays entier qui est pris dans les phares des voitures,",
     14,
     18,
-    3.81,
+    4.01,
+    2
+   ],
+   [
+    "coiffures",
+    "ce sont les coiffures, mais avec la cheffe coiffeuse,",
+    79,
+    83,
+    3.92,
+    2
+   ],
+   [
+    "humiliation",
+    "et c'était important d'ouvrir ce film sur un fort sentiment d'humiliation.",
+    328,
+    335,
+    3.72,
     2
    ],
    [
@@ -160990,11 +162494,35 @@
     1
    ],
    [
+    "choque",
+    "- Moi, ça ne me choque pas, la suspension du Parlement.",
+    223,
+    225,
+    3.55,
+    1
+   ],
+   [
     "prophétie",
     "qu'un premier plan, c'est un peu une prophétie.",
     48,
     50,
     3.53,
+    1
+   ],
+   [
+    "improvisation",
+    "Là, comme on peut le voir, on est en pleine improvisation,",
+    194,
+    197,
+    3.51,
+    1
+   ],
+   [
+    "recréé",
+    "c'est-à-dire qu'on a recréé une vraie soirée",
+    143,
+    146,
+    3.49,
     1
    ],
    [
@@ -161014,19 +162542,45 @@
     1
    ],
    [
+    "fausse",
+    "était une idée fausse, un peu cliché,",
+    86,
+    89,
+    2.96,
+    1
+   ],
+   [
     "mégots",
     "les mégots, les paquets de cigarettes.",
     8,
     12,
-    2.84,
+    2.81,
+    1
+   ],
+   [
+    "authentiquement",
+    "de dessiner une voie authentiquement française",
+    446,
+    451,
+    2.8,
+    1
+   ],
+   [
+    "phrasé",
+    "Il y a aussi ce phrasé, cette langue de l'administration.",
+    267,
+    272,
+    2.67,
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.04979496192149971,
+  "vocv": 2,
   "tx": "- Ça nous rappelle toutes ces fins de soirée déglingues. Moi, j'ai une passion dans mes films sur les tables de fête, les mégots, les paquets de cigarettes. Pour moi, ce sont des détails, mais on voit que c'est vivant. Et aussi le flash, c'est ce pays entier qui est pris dans les phares des voitures, comme des lapins pris dans les phares des voitures, et qui est dans une espèce de déni, ce type qui est avachi sur la table et qui ne veut pas voir qu'on va se crasher. Je suis Emmanuel Marre, j'ai réalisé le film Notre salut et on va parler un petit peu de la scène d'ouverture. Le premier plan … de lui. C'est assez important parce qu'à son costume, on ne pourrait pas décrire exactement à quelle époque on est. En fait, ce qui fait époque dans un film des années 40, ce sont les coiffures, mais avec la cheffe coiffeuse, on s'est vite rendu compte que cette idée que tout le monde était parfaitement coiffé était une idée fausse, un peu cliché, et ça, on va le voir tout au long du film, les coiffures qui ne sont pas laquées. Par exemple, vous voyez cette femme au premier plan et moi, je trouve ça très beau parce qu'on voit toute la matière de ses petits cheveux comme ça, qui est un … éclairage pour le décor et pas d'éclairer les personnages, puisque l'idée d'Olivier Boonjing est de dire que c'est un personnage qui veut être dans la lumière, mais qui n'arrive jamais à y être parfaitement. Il y a un moment où, enfin, il est au centre de l'image et bien éclairé, mais le film raconte tout le prix et tout le glissement qu'il a opéré pour arriver à être bien éclairé. - Donc vous êtes installé sur Vichy ? - Oui, tout récemment. - D'accord. - Tous les plans que vous voyez sont des plans pris dans une méthode de documentaire, c'est-à-dire qu'on a recréé une vraie soirée où, d'une … cadreur ne savait pas ce qu'il allait cadrer. Et là, on s'arrête sur un plan qui est pour moi très important : il y a deux avant-plans avant le personnage. C'est vraiment une question centrale dans le film sur ces personnages de second plan, et finalement, la question politique et la question de la guerre elle-même sont complètement à l'arrière-plan. Il y a une sorte d'homonymie entre les deux. Là, comme on peut le voir, on est en pleine improvisation, les gens ont quasiment oublié qu'il y avait une caméra. Il y a ce personnage qui se prend à moitié un truc dans la figure quand il danse, … \" - Moi, ça ne me choque pas, la suspension du Parlement. - Je comprends. Je comprends, après, je pense que l'Empire est bel et bien terminé. - Et ça, c'est aussi un choix qui est très important, c'est-à-dire que le film ne raconte pas l'Histoire, ne donne pas le contexte, mais est directement dedans. Le film fait le pari de l'intelligence du spectateur en disant que la suspension du Parlement, ça veut dire la fin de la démocratie. - Alors, pas personnellement. Vous le connaissez ? - Oui, je suis son chef de cabinet. - Ah d'accord, très bien. - Je rédige les discours, je prépare l'agenda. … de l'administration. Alors, je pense que beaucoup de gens voient ça comme un anachronisme par rapport aux années 40, mais pour moi, ce n'est pas un anachronisme dans le sens où l'oralité exacte des années 40, on ne la connaît pas bien. Qui sait exactement comment on parlait dans les années 40 ? Et autre chose que vous voyez, c'est que dans le montage, si on analyse bien, si on recule, il y a un énorme faux raccord. C'est-à-dire qu'en fait, ce plan-là n'est pas du tout filmé au même endroit que ce plan-là, il est de l'autre côté de la pièce. Et en même temps, on se permet ça sans aucun … un c*******, et ensuite parce qu'avec cette ferveur... - Vous avez vraiment un jeune homme qui le regarde de haut, et c'était important d'ouvrir ce film sur un fort sentiment d'humiliation. L'humiliation ne passe pas par quelque chose en force, parce qu'il lui dit : \"Non, mais je vais vous donner un petit conseil, c'est pour vous.\" Et en fait, il l'écrase. Donc là, il va voler de la nourriture parce qu'en fait, il n'a plus du tout d'argent. Si vous voulez qu'un personnage soit sympathique au spectateur, vous lui donnez une petite faiblesse. Il ment ou il pique un peu de bouffe dans une … sur ces petites hontes qu'on a tous. - On discutait avec le ministre, et il disait : \"Est-ce qu'on n'aurait pas pu dire coopération ?\" Je ne crois pas. Je crois que collaboration pose mieux les termes. - Je suis d'accord avec le ministre, et d'ailleurs, tu le lui diras. - On voit qu'il y a de l'air au-dessus des personnages qui parlent. On a énormément de choses à voir dans le cadre, c'est-à-dire qu'on voit cette femme derrière dans le fond qui est éclairée par cette lampe sans qu'on le veuille, et là se joue quelque chose de très important. Ces jeunes fonctionnaires, c'est quelque chose … chose qu'on a subie du fait de la défaite, mais qu'elle est une espèce de folie, de croyance qu'on pouvait encore maîtriser les choses. - C'est grossier, dangereux. Et moi, je pense sincèrement qu'il y a d'autres moyens de restaurer l'autorité. Nous avons absolument la possibilité de dessiner une voie authentiquement française et de retrouver notre grandeur. - Puis à un moment, moi je dis, il vaut mieux un gros coup de pied au c** qu'une balle dans la tête. - Oui, c'est sûr que dit comme ça... après, on peut aussi essayer d'éviter de se la tirer soi-même, la balle dans la tête ! - On notera … peux parler pendant les prises. Là, je lui dis : \"Il vaut mieux un bon coup de pied au c** qu'une balle dans la tête.\" Il la ressort direct. Et après, encore une fois, les acteurs sont plus intelligents, il y a son partenaire de jeu qui, lui, réagit en disant : \"Mais on pourrait surtout éviter de se la tirer soi-même, la balle dans la tête.\" Et là, d'une certaine manière, pour moi, c'est tout l'enjeu du film, ce qui est en train de se passer là. On dit une vérité terrible, c'est de dire : \"Est-ce qu'on ne va pas finalement se la tirer soi-même, la balle dans la tête ?\" Et là, on peut couper.",
   "gist": "s",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.04969485614646905
+  "src": "cc"
  },
  "NkLdgB81-4M": {
   "channel": "Français Authentique",

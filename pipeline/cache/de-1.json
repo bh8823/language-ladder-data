@@ -1811,7 +1811,7 @@
  "dIw__YleGcQ": {
   "channel": "Easy German",
   "lang": "de",
-  "checked": "2026-11-24T00:33:46+00:00",
+  "checked": "2026-11-29T21:10:51+00:00",
   "title": "Learn to Talk About Food in German (for absolute beginners)",
   "duration": 760,
   "published": "20261007",
@@ -1830,15 +1830,23 @@
     0,
     11,
     5.33,
+    11
+   ],
+   [
+    "gibt",
+    "Es gibt auch Schnitzel mit Schweinefleisch",
+    94,
+    101,
+    5.6,
     8
    ],
    [
-    "mag",
-    "Ich mag tatsächlich Schnitzel sehr lecker, sehr gut.",
-    42,
-    51,
-    5.32,
-    6
+    "deutsch",
+    "tolle App, mit der ihr Deutsch lernen",
+    373,
+    379,
+    5.24,
+    7
    ],
    [
     "bisschen",
@@ -1849,36 +1857,28 @@
     5
    ],
    [
-    "gerne",
-    "Sehr gerne. Ich mag Schnitzel sehr gerne. Was ist",
-    49,
-    59,
-    5.49,
-    4
-   ],
-   [
-    "schmeckt",
-    "Janosch, wie schmeckt es? Es schmeckt sehr lecker. Fleisch ist",
-    100,
-    108,
-    4.47,
-    17
-   ],
-   [
     "lecker",
     "Lecker. Janosch, ich habe typisch deutsches",
     11,
     24,
     4.32,
-    14
+    15
    ],
    [
-    "wiener",
-    "Das ist eine Wiener ein Wiener Wurst.",
-    263,
-    268,
-    4.75,
-    10
+    "mag",
+    "Ich mag tatsächlich Schnitzel sehr lecker, sehr gut.",
+    42,
+    51,
+    4.7,
+    11
+   ],
+   [
+    "probiert",
+    "Janosch probiert ein Stück Wiener Würstchen.",
+    271,
+    276,
+    4.32,
+    8
    ],
    [
     "warm",
@@ -1897,6 +1897,22 @@
     25
    ],
    [
+    "schmeckt",
+    "Janosch, wie schmeckt es? Es schmeckt sehr lecker. Fleisch ist",
+    100,
+    108,
+    4.17,
+    22
+   ],
+   [
+    "fisch",
+    "Das ist Fisch, oder? Ja.",
+    406,
+    413,
+    3.86,
+    7
+   ],
+   [
     "wurst",
     "Das ist eine Wiener ein Wiener Wurst.",
     263,
@@ -1905,20 +1921,12 @@
     6
    ],
    [
-    "würstchen",
-    "Ein Wiener Würstchen. Bitte nur so viel abschneiden.",
-    267,
-    274,
-    3.71,
-    5
-   ],
-   [
-    "schmecken",
-    "Wie schmecken Bratkartoffeln? Mhm.",
-    184,
-    193,
-    4.17,
-    4
+    "brezel",
+    "Das ist eine Brezel. Wann isst man eine Brezel?",
+    548,
+    557,
+    3.06,
+    10
    ],
    [
     "kartoffelsalat",
@@ -1926,7 +1934,7 @@
     209,
     216,
     3.25,
-    8
+    9
    ],
    [
     "sauerkraut",
@@ -1945,20 +1953,20 @@
     7
    ],
    [
-    "brezel",
-    "Das ist eine Brezel. Wann isst man eine Brezel?",
-    548,
-    557,
-    3.06,
-    7
-   ],
-   [
     "janosch",
     "Ich habe Essen mitgebracht und Janosch",
     4,
     11,
     2.64,
     21
+   ],
+   [
+    "wiener",
+    "Das ist eine Wiener ein Wiener Wurst.",
+    263,
+    268,
+    2.61,
+    10
    ],
    [
     "erbsensuppe",
@@ -1969,23 +1977,31 @@
     9
    ],
    [
-    "bratkartoffeln",
-    "Das sind Bratkartoffeln. Das sind Kartoffeln, die in einer Pfanne",
-    170,
-    180,
-    2.99,
+    "gabel",
+    "ist die Gabel. Okay.",
+    30,
+    37,
+    2.9,
     5
-   ],
-   [
-    "matjes",
-    "Und das sind Matjes. Das ist Fisch, oder?",
-    404,
-    410,
-    2.41,
-    4
    ]
   ],
   "kx": [
+   [
+    "sieht",
+    "Oh, das sieht gut aus. Was ist das?",
+    485,
+    494,
+    5.69,
+    4
+   ],
+   [
+    "gerne",
+    "Sehr gerne. Ich mag Schnitzel sehr gerne. Was ist",
+    49,
+    59,
+    5.49,
+    4
+   ],
    [
     "genug",
     "genug Ist genug.",
@@ -2003,12 +2019,20 @@
     4
    ],
    [
-    "fisch",
-    "Das ist Fisch, oder? Ja.",
-    406,
-    413,
-    4.34,
-    7
+    "nein",
+    "Nein, wir haben noch viele andere",
+    217,
+    222,
+    5.52,
+    3
+   ],
+   [
+    "videos",
+    "interaktiv Deutsch lernen mit Videos und vielen tollen Funktionen",
+    389,
+    397,
+    5.13,
+    3
    ],
    [
     "kalt",
@@ -2019,20 +2043,92 @@
     6
    ],
    [
+    "app",
+    "tolle App, mit der ihr Deutsch lernen",
+    373,
+    379,
+    4.79,
+    4
+   ],
+   [
+    "junge",
+    "Wow, Junge. Hering ist die Fischart und Matjes",
+    420,
+    428,
+    4.7,
+    4
+   ],
+   [
+    "süss",
+    "",
+    0,
+    0,
+    4.48,
+    4
+   ],
+   [
+    "fleisch",
+    "Das Schnitzel ist aus Fleisch. Das ist",
+    87,
+    95,
+    4.66,
+    3
+   ],
+   [
+    "typisch",
+    "Janosch, ich habe typisch deutsches Essen.",
+    17,
+    28,
+    4.36,
+    3
+   ],
+   [
+    "würstchen",
+    "Ein Wiener Würstchen. Bitte nur so viel abschneiden.",
+    267,
+    274,
+    3.71,
+    5
+   ],
+   [
+    "salat",
+    "Ähm, der Salat. Der Kartoffelsalat,",
+    320,
+    328,
+    4.1,
+    4
+   ],
+   [
     "kartoffeln",
     "Das sind Kartoffeln, die in einer Pfanne",
     173,
     180,
-    4.12,
+    3.74,
     4
    ],
    [
-    "probiert",
-    "Janosch probiert ein Stück Wiener Würstchen.",
-    271,
+    "senf",
+    "kein Wiener Würstchen ohne Senf. Ich habe auch Senf gekauft für dich.",
     276,
-    4.07,
+    284,
+    3.72,
     4
+   ],
+   [
+    "ähm",
+    "Ja, auf dem Schnitzel ist ähm ein Stück",
+    59,
+    66,
+    4.12,
+    3
+   ],
+   [
+    "populär",
+    "populär in Deutschland. Wie schmeckt Sauerkraut? Schmeckt es sauer",
+    138,
+    148,
+    3.75,
+    3
    ],
    [
     "hering",
@@ -2040,7 +2136,7 @@
     415,
     425,
     3.34,
-    5
+    6
    ],
    [
     "zitrone",
@@ -2051,11 +2147,51 @@
     3
    ],
    [
-    "brezeln",
-    "und der die leckeren Brezeln. Die Brezeln waren der letzte Platz.",
-    678,
-    688,
-    2.97,
+    "beilage",
+    "Ich habe noch eine passende Beilage. Die",
+    161,
+    171,
+    3.59,
+    2
+   ],
+   [
+    "rind",
+    "bedeutet junger Hering. So wie Rind.",
+    424,
+    430,
+    3.54,
+    2
+   ],
+   [
+    "salzig",
+    "Schmecken sie salzig? Die schmecken nicht salzig, sie",
+    195,
+    201,
+    3.11,
+    2
+   ],
+   [
+    "suppe",
+    "Das ist eine grüne Suppe. Das ist eine Erbsensuppe.",
+    491,
+    500,
+    3.11,
+    2
+   ],
+   [
+    "matjes",
+    "Und das sind Matjes. Das ist Fisch, oder?",
+    404,
+    410,
+    2.41,
+    4
+   ],
+   [
+    "bockwürste",
+    "Das ist Das sind drei Bockwürste.",
+    259,
+    267,
+    2.72,
     3
    ],
    [
@@ -2065,14 +2201,39 @@
     575,
     2.82,
     2
+   ],
+   [
+    "panade",
+    "die Panade. Ja.",
+    109,
+    116,
+    2.13,
+    2
+   ],
+   [
+    "abstand",
+    "Ähm, mit Abstand das Schnitzel. Mit Abstand das Schnitzel.",
+    631,
+    641,
+    2.07,
+    2
+   ],
+   [
+    "löffel",
+    "Es gibt einen Löffel. Janosch probiert die Erbsensuppe.",
+    505,
+    514,
+    2.88,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.1662269129287599,
+  "vocv": 2,
   "tx": "Heute sprechen wir über Essen. Ich habe Essen mitgebracht und Janosch wird es probieren. Ich freue mich darauf. Lecker. Janosch, ich habe typisch deutsches Essen. Hier ist dein Teller. Das ist das Messer und das ist die Gabel. Okay. Wir fangen an mit einem Schnitzel. Mhm, gute Wahl. Magst du Schnitzel? Ich mag tatsächlich Schnitzel sehr lecker, sehr gut. Sehr gerne. Ich mag Schnitzel sehr gerne. Was ist auf dem Schnitzel drauf? Ja, auf dem Schnitzel ist ähm ein Stück Zitrone. Und in Deutschland isst man ein Schnitzel mit Zitrone. Auf. Ja. Das die Zitrone wird auf dem Schnitzel ausgedrückt. Ja. … mit Schweinefleisch und Hähnchenfleisch. Janosch, wie schmeckt es? Es schmeckt sehr lecker. Fleisch ist hier drinnen, aber draußen ist noch dieser die Panade. Ja. Es gibt einen Teig. Das Fleisch ist in der Panade. Zum Schnitzel gibt es Beilagen. Janosch, was ist das? Das ist Sauerkraut. Passt Sauerkraut gut zum Schnitzel? 100%ig. Das ist Sauerkraut. Danke. populär in Deutschland. Wie schmeckt Sauerkraut? Schmeckt es sauer oder schmeckt es süß? Es schmeckt eindeutig süß-sauer. Okay. Janosch, das Sauerkraut, ist das warm oder kalt? Es ist warm gemacht worden. Ich habe noch eine passende … wurden. Magst du Bratkartoffeln? Natürlich. Bratkartoffeln sind lecker. Wie schmecken Bratkartoffeln? Mhm. Sind die Kartoffeln gewürzt? Ich glaube ja, ein bisschen, ja. Schmecken sie salzig? Die schmecken nicht salzig, sie schmecken einfach lecker. Okay. Kartoffeln sind in Deutschland sehr populär. Es gibt auch Kartoffelsalat. Janosch, hör damit nicht so viel. Nicht so viel? Nein, wir haben noch viele andere Beilagen. Das schmeckt komisch ein bisschen. Das schmeckt etwas säuerlich. Und äh Ich find's lecker. Das ist ein Kartoffelsalat mit einer Essig Genau. Mit einer Essigsoße und es gibt … ist eine Wiener ein Wiener Wurst. Ah, Wiener Wurst. Ein Wiener Würstchen. Bitte nur so viel abschneiden. Janosch probiert ein Stück Wiener Würstchen. Aber Ja. kein Wiener Würstchen ohne Senf. Ich habe auch Senf gekauft für dich. Mhm. Wär's mal am Rand von meinem Teller, danke. Janosch probiert die Wiener Wurst mit Senf. Janosch, isst man die Wurst warm oder kalt? Eigentlich immer warm, aber unsere Wurst ist kalt. Man kann eine Wiener Wurst warm und kalt essen. Mag ich nicht kalt. Nicht zu empfehlen. Janosch, wir machen ein kleines Quiz. Der, die oder das Kartoffelsalat? Ähm, der Salat. Der … die Gabeln. Ich bin gut. Janosch, der, die oder das Schnitzel? Der Schnitzel. Das Schnitzel, die Schnitzel. Richtig. Manchmal verwechselt man in der deutschen Sprache die Artikel. Das passiert auch dir noch nach vielen Jahren in Deutschland. Jahren in Deutschland und ich rate bis heute und ich freue mich auf diesen Trainer, weil das das brauche ich selbst ich, ja. Wir haben gerade den Gendertrainer von Seedlang ausprobiert. Seedlang ist eine tolle App, mit der ihr Deutsch lernen könnt auf eurem Handy und Janosch und ich sind sogar in der App. Diese App könnt ihr herunterladen im Google Play … vielen tollen Funktionen und mit uns. Viel Erfolg. Sucht einfach nach Seedlang. Was ist das? Und das sind Matjes. Das ist Fisch, oder? Ja. Ich mag gar kein Fisch. Und sind das äh Heringe? Matjes ist ein junger Hering. Wow, Junge. Hering ist die Fischart und Matjes bedeutet junger Hering. So wie Rind. Baby Hering. Der arme Hering. Es gibt Rindfleisch und es gibt Kalbsfleisch. Ja. Kalb ist das junge Rind. Ja. Janosch, ich mag gar kein Fisch. Ich finde, der Fisch riecht auch nicht gut. Mhm. Was ist mit dir? Magst du Fisch? Ich mag Fisch sehr gerne. Auch in diese Form, sie ist speziell, aber … schmeckt eigentlich gut, aber ist etwas zu süß. Die Sauce ist zu süß. Mhm. Janosch genug Ist genug. Genug ist genug. Oh, das sieht gut aus. Was ist das? Das ist eine grüne Suppe. Das ist eine Erbsensuppe. Erbsensuppe ist in Deutschland sehr populär. Habe ich noch nie gegessen, ehrlich gesagt. Hey! Es gibt einen Löffel. Janosch probiert die Erbsensuppe. Janosch, wie schmeckt die Erbsensuppe? Die Erbsensuppe schmeckt lecker. Es würde aber ein bisschen helfen, glaube ich, wenn sie warm wäre. Die Erbsensuppe, die haben wir bestellt. Die Erbsensuppe wurde warm geliefert, aber jetzt ist sie kalt. … Brezel. Wann isst man eine Brezel? Wann man will. Morgens, mittags, abends Nachts. Immer. Allerdings ist diese Brezel etwas laktosefrei. Nein, diese Brezel ist glutenfrei. Genau, und das sieht man diese Brezel ein bisschen an. Diese Brezel ist glutenfrei, deshalb sieht sie nicht so lecker aus und schmeckt auch nicht so lecker. Ah, das würde ich nicht behaupten, die arme Brezel. Möchtest du probieren? Ja. Mhm. Total lecker. Schmeckt gut. Ein bisschen hart. Das liegt aber nicht am Gluten, sondern weil du die schon tagelang hier irgendwo stehen hast. Zum Abschluss zeigen wir noch mal alles, … Schnitzel. Das Nein, das Schnitzel. Ja. Janosch, was hat dir am besten geschmeckt? Ähm, mit Abstand das Schnitzel. Mit Abstand das Schnitzel. Ja. Dann der Sauerkraut. Das Sauerkraut. Auch gut. Das Sauerkraut. Dann die Kartoffeln. Lecker. Lecker. Dann die Suppe. Die Erbsensuppe. Erbsensuppe. Dann die Matjes. Okay. Dann die Bockwürste. Ja, das Wiener Würstchen. Wiener Würstchen. Dann der das Kartoffelsalat. Der Salat. Der Kartoffelsalat. mit. Der Kartoffelsalat. Und und der die leckeren Brezeln. Die Brezeln waren der letzte Platz. Na, ja, aber immer noch sehr lecker. Na ja. Ah, den Senf haben … gesund. Das wäre gut. Kein Schnitzel, keine Bockwurst, kein keine Bratkartoffeln. Aber Salate sind gut, oder? Ja, vielleicht nicht unbedingt deutscher Kartoffelsalat. Ja, es ist kaum ein Salat, es ist Heißsalat, aber Wenn ihr mehr Videos über Essen sehen wollt, dann klickt mal hier. Janosch und ich haben noch viele andere Videos aufgenommen. Z.B. eins, wo wir noch mehr typisch deutsche Produkte für euch testen. Guckt mal hier. Tschüss. Ciao. Magst du generell gerne Brezeln? Ja. Und Ah! Dir ist Essen aus dem Mund gefallen. Das passiert beim Essen manchmal. Besonders, wenn man da dabei redet.",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.16202270381836945,
-  "vocv": 2
+  "src": "auto"
  },
  "OEKrKnt-dak": {
   "channel": "Easy German",
@@ -5527,7 +5688,7 @@
  "lz2k08ZU9qQ": {
   "channel": "MrWissen2go",
   "lang": "de",
-  "checked": "2026-11-23T18:21:19+00:00",
+  "checked": "2026-11-29T21:12:47+00:00",
   "title": "Krise in UK! Könnte das Vereinigte Königreich zerbrechen?",
   "duration": 1017,
   "published": "20261017",
@@ -5540,6 +5701,176 @@
   "speech_s": 913.4,
   "tokens": 2662,
   "kw": [
+   [
+    "gibt",
+    "Politisch gibt es immer wieder Unruhe.",
+    31,
+    33,
+    5.6,
+    21
+   ],
+   [
+    "staat",
+    "Es ist ein Staat, der aus mehreren einzelnen Ländern besteht.",
+    123,
+    127,
+    4.99,
+    15
+   ],
+   [
+    "länder",
+    "gehören die Länder England, Wales, Schottland und Nordirland.",
+    134,
+    138,
+    5.47,
+    13
+   ],
+   [
+    "muss",
+    "Aber das muss man ganz ehrlich sagen:",
+    61,
+    64,
+    5.78,
+    12
+   ],
+   [
+    "england",
+    "Teilweise mischen wir auch noch England mit dazu.",
+    73,
+    76,
+    4.72,
+    15
+   ],
+   [
+    "grossbritannien",
+    "",
+    0,
+    0,
+    4.46,
+    10
+   ],
+   [
+    "politisch",
+    "Politisch gibt es immer wieder Unruhe.",
+    31,
+    33,
+    4.61,
+    7
+   ],
+   [
+    "abstimmung",
+    "Dafür braucht es eine Abstimmung mit der britischen Regierung.",
+    418,
+    422,
+    4.27,
+    7
+   ],
+   [
+    "königreich",
+    "zwischen Großbritannien und dem Vereinigten Königreich.",
+    54,
+    57,
+    4.09,
+    35
+   ],
+   [
+    "schottland",
+    "Auf dieser Insel liegen England, Schottland und Wales.",
+    86,
+    89,
+    3.96,
+    25
+   ],
+   [
+    "wales",
+    "Auf dieser Insel liegen England, Schottland und Wales.",
+    86,
+    89,
+    3.63,
+    13
+   ],
+   [
+    "referendum",
+    "Aber nach einem Referendum für einen Austritt aus der EU",
+    355,
+    359,
+    3.83,
+    10
+   ],
+   [
+    "vereinigten",
+    "des seit mehr als 200 Jahren bestehenden Vereinigten Königreichs.",
+    35,
+    40,
+    3.38,
+    28
+   ],
+   [
+    "nordirland",
+    "des Vereinigten Königreichs Großbritannien und Nordirland,",
+    115,
+    119,
+    3.33,
+    21
+   ],
+   [
+    "britische",
+    "Der britische Premierminister ist also nicht Premierminister von Großbritannien,",
+    105,
+    110,
+    3.3,
+    16
+   ],
+   [
+    "austritt",
+    "Der Brexit, der Austritt aus der Europäischen Union,",
+    27,
+    30,
+    3.33,
+    12
+   ],
+   [
+    "landesteile",
+    "werden alle drei Landesteile von Regierungschefs,",
+    607,
+    611,
+    2.58,
+    3
+   ],
+   [
+    "jeweiligen",
+    "auch König des jeweiligen Landes. Diese 15 Staaten werden als \"Commonwealth Realms\" bezeichnet.",
+    230,
+    237,
+    2.51,
+    3
+   ],
+   [
+    "kompliziert",
+    "Auch wenn das erst mal kompliziert formuliert klingt,",
+    469,
+    472,
+    2.18,
+    3
+   ],
+   [
+    "nordirischen",
+    "Die Abstimmung wurde von den meisten nordirischen Nationalisten",
+    562,
+    566,
+    2.15,
+    3
+   ]
+  ],
+  "kx": [
+   [
+    "gesagt",
+    "Das hängt, ganz vereinfacht gesagt, damit zusammen,",
+    265,
+    269,
+    5.68,
+    9
+   ],
    [
     "sondern",
     "sondern, und da sind wir beim nächsten Begriff,",
@@ -5557,14 +5888,6 @@
     8
    ],
    [
-    "staat",
-    "Es ist ein Staat, der aus mehreren einzelnen Ländern besteht.",
-    123,
-    127,
-    4.99,
-    8
-   ],
-   [
     "dabei",
     "Dabei ist das alles gar nicht das Gleiche.",
     78,
@@ -5573,76 +5896,116 @@
     7
    ],
    [
-    "vereinigten",
-    "des seit mehr als 200 Jahren bestehenden Vereinigten Königreichs.",
-    35,
-    40,
-    4.41,
-    16
+    "wollen",
+    "politisch miteinander vergleichen zu wollen, von der ehemaligen Sowjetunion.",
+    518,
+    523,
+    5.71,
+    7
    ],
    [
-    "england",
-    "Teilweise mischen wir auch noch England mit dazu.",
-    73,
-    76,
-    4.72,
-    15
+    "geht",
+    "geht es nicht nur um die Unabhängigkeit Nordirlands,",
+    474,
+    477,
+    5.65,
+    7
    ],
    [
-    "britische",
-    "Der britische Premierminister ist also nicht Premierminister von Großbritannien,",
-    105,
-    110,
-    4.35,
-    10
+    "unabhängigkeit",
+    "nicht eigenständig ansetzen für so eine Unabhängigkeit.",
+    414,
+    419,
+    4.2,
+    6
    ],
    [
-    "grossbritannien",
-    "",
-    0,
-    0,
+    "mehrheit",
+    "gab es jeweils eine deutliche Mehrheit",
+    372,
+    375,
+    4.73,
+    5
+   ],
+   [
+    "parlament",
+    "England hat kein eigenes Parlament und auch keinen eigenen Premierminister.",
+    290,
+    296,
+    4.62,
+    5
+   ],
+   [
+    "unterschied",
+    "Die Aufgabe ist: Benenne den Unterschied",
+    52,
+    55,
+    4.52,
+    5
+   ],
+   [
+    "verfassung",
+    "mit einer einheitlichen Verfassung, sondern das war ein Sammelbegriff",
+    186,
+    190,
     4.46,
+    5
+   ],
+   [
+    "land",
+    "in dessen Folge das Land geteilt worden ist.",
+    141,
+    145,
+    4.33,
+    5
+   ],
+   [
+    "irland",
+    "gehören die große Nachbarinsel Irland und Tausende weitere oft sehr kleine Inseln.",
+    96,
+    101,
+    4.12,
     9
    ],
    [
-    "königreich",
-    "zwischen Großbritannien und dem Vereinigten Königreich.",
-    54,
-    57,
-    4.09,
-    25
+    "eigene",
+    "haben alle eigene Parlamente mit eigenen Regierungschefs.",
+    285,
+    289,
+    3.88,
+    9
    ],
    [
-    "schottland",
-    "Auf dieser Insel liegen England, Schottland und Wales.",
-    86,
-    89,
-    3.96,
-    24
+    "empire",
+    "Das British Empire war mal das größte Reich der Welt.",
+    9,
+    13,
+    3.6,
+    7
    ],
    [
-    "wales",
-    "Auf dieser Insel liegen England, Schottland und Wales.",
-    86,
-    89,
-    3.63,
-    13
+    "british",
+    "Das British Empire war mal das größte Reich der Welt.",
+    9,
+    13,
+    3.72,
+    6
    ],
    [
-    "vereinigte",
-    "Im Zentrum dabei war das Vereinigte Königreich",
-    194,
-    197,
-    3.77,
-    12
+    "premierminister",
+    "Der britische Premierminister ist also nicht Premierminister von Großbritannien,",
+    105,
+    110,
+    3.87,
+    5
    ],
    [
-    "nordirland",
-    "des Vereinigten Königreichs Großbritannien und Nordirland,",
-    115,
-    119,
-    3.33,
-    20
+    "sowjetunion",
+    "von der ehemaligen Sowjetunion. In deren Verfassung gab es nämlich in Artikel 72,",
+    520,
+    525,
+    4.13,
+    4
    ],
    [
     "commonwealth",
@@ -5651,6 +6014,14 @@
     168,
     3.03,
     6
+   ],
+   [
+    "europäischen",
+    "Der Brexit, der Austritt aus der Europäischen Union,",
+    27,
+    30,
+    3.38,
+    4
    ],
    [
     "nations",
@@ -5669,20 +6040,20 @@
     3
    ],
    [
-    "referenden",
-    "gab es bisher zwei landesweite Referenden,",
-    542,
-    545,
-    2.62,
-    3
+    "briten",
+    "Die Briten. Kaum ein Volk hat die Menschheit",
+    0,
+    3,
+    3.52,
+    2
    ],
    [
-    "nordirischen",
-    "Die Abstimmung wurde von den meisten nordirischen Nationalisten",
-    562,
-    566,
-    2.15,
-    3
+    "heikel",
+    "aber das wäre verfassungsmäßig illegal und völkerrechtlich heikel.",
+    400,
+    404,
+    3.31,
+    2
    ],
    [
     "loslösung",
@@ -5699,71 +6070,13 @@
     87,
     2.55,
     2
-   ]
-  ],
-  "kx": [
-   [
-    "gesagt",
-    "Das hängt, ganz vereinfacht gesagt, damit zusammen,",
-    265,
-    269,
-    5.43,
-    7
    ],
    [
-    "länder",
-    "gehören die Länder England, Wales, Schottland und Nordirland.",
-    134,
-    138,
-    4.89,
-    7
-   ],
-   [
-    "unabhängigkeit",
-    "nicht eigenständig ansetzen für so eine Unabhängigkeit.",
-    414,
-    419,
-    4.2,
-    6
-   ],
-   [
-    "verfassung",
-    "mit einer einheitlichen Verfassung, sondern das war ein Sammelbegriff",
-    186,
-    190,
-    4.46,
-    5
-   ],
-   [
-    "austritt",
-    "Der Brexit, der Austritt aus der Europäischen Union,",
-    27,
-    30,
-    3.88,
-    11
-   ],
-   [
-    "königreichs",
-    "des seit mehr als 200 Jahren bestehenden Vereinigten Königreichs.",
-    35,
-    40,
-    3.76,
-    10
-   ],
-   [
-    "vereinigtes",
-    "Großbritannien und Vereinigtes Königreich gerne mal synonym, also gleichwertig.",
-    69,
-    74,
-    3.1,
-    3
-   ],
-   [
-    "abstimmungen",
-    "Abstimmungen in den Ländern durchzusetzen, es ist überhaupt nicht gesagt,",
-    745,
-    750,
-    3.45,
+    "schottische",
+    "Das schottische Parlament kann ein Referendum",
+    412,
+    415,
+    2.55,
     2
    ],
    [
@@ -5775,20 +6088,29 @@
     2
    ],
    [
-    "irlands",
-    "und Teil eines Vereinigten Irlands werden.",
-    482,
-    485,
+    "spekulativ",
+    "Aber das ist alles spekulativ. Für den Moment ist nur klar,",
+    975,
+    980,
+    2.99,
+    1
+   ],
+   [
+    "vielschichtig",
+    "Weil das wirklich sehr komplex und vielschichtig ist,",
+    336,
+    339,
     2.99,
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.13641488162344984,
+  "vocv": 2,
   "tx": "Die Briten. Kaum ein Volk hat die Menschheit im Laufe der vergangenen Jahrhunderte so sehr geprägt wie sie. Im Positiven wie auch im Negativen. Stichwort Kolonialzeit und deren Folgen. Das British Empire war mal das größte Reich der Welt. Das United Kingdom eine Erfolgsgeschichte. Und London als Hauptstadt sagenumwoben und legendär. Aber mal abgesehen davon, dass es sehr schwierig ist, bei diesen ganzen Staatsgebilden noch durchzublicken, läuft es schon seit einiger Zeit für die Briten nicht mehr wirklich rund. Der Brexit, der Austritt aus der Europäischen Union, macht der Wirtschaft zu … geografische Bezeichnung und keine politische. Der britische Premierminister ist also nicht Premierminister von Großbritannien, sondern, und da sind wir beim nächsten Begriff, er ist Premierminister des Vereinigten Königreichs. Oder genauer: des Vereinigten Königreichs Großbritannien und Nordirland, wie es seit 1927 heißt. Hier haben wir es mit einer politischen Bezeichnung zu tun. Es ist ein Staat, der aus mehreren einzelnen Ländern besteht. Vom Ansatz her zumindest vergleichbar mit der Bundesrepublik Deutschland und ihren Bundesländern, verfassungsrechtlich aber was ganz anders. Zum … entwickelt. Aus dem Empire entstand das heutige Commonwealth of Nations. Ein freiwilliger Zusammenschluss souveräner Staaten. Die meisten seiner Mitglieder haben früher zum British Empire gehört, aber das gilt nicht für alle. Heute gehören dem Commonwealth of Nations 56 Staaten an. Zum Beispiel Australien, Neuseeland und Kanada, aber auch Uganda, Indien und Zypern. In 15 dieser Länder ist der britische König Charles auch König des jeweiligen Landes. Diese 15 Staaten werden als \"Commonwealth Realms\" bezeichnet. Das heißt, wir haben Großbritannien als Bezeichnung für die britische … in London. Das Parlament besteht aus zwei Kammern und es ist grundsätzlich für das gesamte Königreich zuständig. Aber im Fall von Schottland, Wales und Nordirland nicht für alle Bereiche. Die Länder haben Devolution. Das bedeutet, sie haben Befugnisse, die Westminster an die jeweiligen Institutionen übertragen hat. Von Land zu Land können sie sich unterscheiden, Aber grundsätzlich gehören dazu in der Regel Bereiche wie Bildung, Gesundheit und Kultur. Weil das wirklich sehr komplex und vielschichtig ist, auch an dieser Stelle kurz zusammengefasst: Das Vereinigte Königreich besteht aus … Regierung. Ähnlich sieht es bei Wales aus, das aber zusätzlich rechtlich noch deutlich enger an das Königreich gebunden ist als Schottland. Die einzige Ausnahme ist Nordirland. Da gibt es im britischen Recht einen festgelegten Mechanismus für ein Referendum und einen anschließenden Austritt aus dem Vereinigten Königreich. Geregelt ist das im \"Northern Ireland Act\" von 1998. Darin heißt es: Auch wenn das erst mal kompliziert formuliert klingt, ist das alles ziemlich weitreichend. Bei einer solchen Abstimmung geht es nicht nur um die Unabhängigkeit Nordirlands, sondern es geht auch um … abgestimmt haben. Nämlich einmal in Nordirland 1973 und einmal in Schottland 2014. In Nordirland ging es gleichzeitig um eine Vereinigung mit der Republik Irland, was die meisten, die an der Abstimmung teilnahmen, nicht wollten. Die Abstimmung wurde von den meisten nordirischen Nationalisten außerdem boykottiert. 2014 in Schottland gab es ebenfalls eine Entscheidung für das Vereinigte Königreich. Knapp 45 Prozent der Menschen damals waren für die Unabhängigkeit. Das hat nicht gereicht. Die, die dagegen waren, hatten vor allem Sorgen um die Wirtschaft und auch darum, dass Schottland dann … will, dass Nordirland Teil des Vereinigten Königreichs bleibt. Da gibt es also innerhalb der Regierung zwei komplett unterschiedliche Ansichten. Interessant ist die Entwicklung trotzdem. In allen drei Landesteilen besetzen heute Parteien führende Regierungsämter, die das Vereinigte Königreich grundsätzlich verändern wollen. Mehrheitlich bis hin zum Austritt des eigenen Landes. Und genau das haben John Swinney, Rhun ap Iorweth und Michelle O'Neill auch Mitte September 2026 bei einem Treffen deutlich gemacht. Besonders drastisch hat sich John Swinney geäußert. Kurz vor dem Treffen hat er … Dynamik entwickeln, die alles verändert. Das hat man auch schon beim Brexit-Votum gesehen. Aber es sind trotzdem Nährwerte, an denen man sich orientieren kann. Ein wichtiger Gradmesser sind die Zahlen auf jeden Fall. Nehmen wir mal theoretisch an, der Wind würde sich drehen. In den Ländern würden sich deutliche Mehrheiten für einen Austritt finden. Es würde Abstimmungen geben, und am Ende würde ein Land nach dem anderen das Vereinigte Königreich verlassen. Was würde das konkret bedeuten? Zunächst mal, das wäre nichts, was über Nacht passiert. Nach einem erfolgreichen Referendum … internationaler Organisationen zu werden. Die Europäische Union hab ich kurz erwähnt, aber auch die NATO oder die UNO würden mit dazugehören. Und in Wales wäre die Ausgangslage noch mal etwas komplizierter. Denn, ich hab's vorhin schon gesagt, Wales ist sehr eng mit England verbunden. Am Ende könnte vom Vereinigten Königreich dann nur noch England übrig bleiben. Und spätestens dann würde es richtig grundsätzlich werden. Die große Frage wäre: Und auch hier lohnt es sich, auf die Sowjetunion zu schauen. Wie vorhin schon gesagt, nicht um zu vergleichen, sondern aus völkerrechtlichen Gründen. … Königreich in absehbarer Zeit zerfällt. Die Frage ist, wie kann es weitergehen? Wie kann es gelingen, die verschiedenen regionalen Interessen im UK besser zu gewichten? Wenn ihr Ideen habt, schreibt sie gerne unten in die Kommentare. Vielleicht lesen die First Minister ja mit. Gut. Wahrscheinlich eher nicht, aber interessant ist es trotzdem. Neben mir findet ihr zwei weitere Videos auf dem Kanal. In dem einen geht es um die deutsche Autoindustrie, in dem anderen um die angebliche Gefährlichkeit von künstlicher Intelligenz. Danke fürs Zuschauen, bis zum nächsten Mal. © funk - von ARD und ZDF",
   "gist": "s",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.12775842044134728,
-  "vocv": 2
+  "src": "cc"
  },
  "JP4E113LU6Q": {
   "channel": "Deutsch mit Benjamin",
@@ -6656,7 +6978,7 @@
  "Lf6iSTc1jHU": {
   "channel": "Learn German with Anja",
   "lang": "de",
-  "checked": "2026-11-23T06:12:05+00:00",
+  "checked": "2026-11-29T21:06:27+00:00",
   "title": "How to Make German Potato Salad (Easy + Vocabulary)",
   "duration": 358,
   "published": "20260319",
@@ -6702,28 +7024,12 @@
     7
    ],
    [
-    "like",
-    "dann viertel heißt das. Viertel ist like",
-    79,
-    84,
-    4.26,
-    8
-   ],
-   [
-    "salz",
-    "haben wir noch Salz und Pfeffer, ganz",
-    126,
-    132,
-    4.33,
-    4
-   ],
-   [
-    "siehst",
-    "Kartoffel. Siehst du das? Und hier",
-    54,
-    60,
-    4.65,
-    3
+    "schneiden",
+    "Scheiben Scheiben schneiden und dann hat",
+    87,
+    94,
+    4.3,
+    5
    ],
    [
     "with",
@@ -6734,20 +7040,28 @@
     3
    ],
    [
+    "kochen",
+    "Kartoffeln musste man am Anfang kochen.",
+    30,
+    37,
+    4.52,
+    3
+   ],
+   [
+    "german",
+    "classical German Potato Salad. Vom Kartoffelsalat in Deutschland gibt es",
+    103,
+    112,
+    4.49,
+    3
+   ],
+   [
     "kartoffeln",
     "lieben Kartoffeln. We love them. Beat",
     16,
     22,
-    4.12,
-    8
-   ],
-   [
-    "zack",
-    "Mayonnaise. Zack, immer rein hier. Bä.",
-    155,
-    163,
-    3.92,
-    8
+    3.74,
+    10
    ],
    [
     "cut",
@@ -6758,11 +7072,19 @@
     5
    ],
    [
-    "pfeffer",
-    "haben wir noch Salz und Pfeffer, ganz",
-    126,
-    132,
-    3.81,
+    "manche",
+    "man das so. Das können manche Leute",
+    92,
+    97,
+    4.17,
+    4
+   ],
+   [
+    "zwiebel",
+    "Zwiebel. Und das ist jetzt erstmal das",
+    131,
+    137,
+    3.82,
     4
    ],
    [
@@ -6774,6 +7096,22 @@
     8
    ],
    [
+    "like",
+    "dann viertel heißt das. Viertel ist like",
+    79,
+    84,
+    3.0,
+    8
+   ],
+   [
+    "schälen",
+    "Schälen means to take off the skin.",
+    45,
+    51,
+    3.23,
+    7
+   ],
+   [
     "means",
     "Schälen means to take off the skin.",
     45,
@@ -6782,27 +7120,27 @@
     5
    ],
    [
-    "mayonnaise",
-    "mit Mayonnaise oder wir sagen auch Mayo",
-    113,
-    118,
-    3.03,
-    4
+    "zack",
+    "Mayonnaise. Zack, immer rein hier. Bä.",
+    155,
+    163,
+    2.95,
+    8
    ],
    [
-    "today",
-    "today. Wir sind heute hier. Ich zeige",
-    7,
-    12,
-    3.56,
-    3
+    "pfeffer",
+    "haben wir noch Salz und Pfeffer, ganz",
+    126,
+    132,
+    2.37,
+    4
    ],
    [
     "gewürzgurken",
     "Gewürzgurken. Dann haben wir Senf, vielleicht kennt",
     117,
     124,
-    2.42,
+    2.01,
     3
    ],
    [
@@ -6811,22 +7149,6 @@
     5,
     9,
     2.93,
-    2
-   ],
-   [
-    "geschält",
-    "gekocht und sie müssen geschält werden.",
-    41,
-    48,
-    2.77,
-    2
-   ],
-   [
-    "potato",
-    "make a Potato Salad. Und erstmal diese",
-    28,
-    34,
-    2.6,
     2
    ]
   ],
@@ -6840,6 +7162,22 @@
     7
    ],
    [
+    "klein",
+    "die muss man ganz schön klein schneiden.",
+    162,
+    168,
+    4.94,
+    6
+   ],
+   [
+    "muss",
+    "die muss man ganz schön klein schneiden.",
+    162,
+    168,
+    5.78,
+    5
+   ],
+   [
     "bisschen",
     "Parsley. Manche machen auch ein bisschen",
     143,
@@ -6848,20 +7186,68 @@
     5
    ],
    [
-    "german",
-    "classical German Potato Salad. Vom Kartoffelsalat in Deutschland gibt es",
-    103,
-    112,
-    4.49,
+    "siehst",
+    "Kartoffel. Siehst du das? Und hier",
+    54,
+    60,
+    5.69,
+    4
+   ],
+   [
+    "schneller",
+    "schneller, die nicht Anja heißen und ich",
+    93,
+    100,
+    5.51,
     3
    ],
    [
-    "schneiden",
-    "Scheiben Scheiben schneiden und dann hat",
-    87,
-    94,
-    4.3,
-    3
+    "not",
+    "actually not my kitchen, but we are here",
+    5,
+    9,
+    4.68,
+    2
+   ],
+   [
+    "one",
+    "one and including exercises? Check out",
+    337,
+    345,
+    4.65,
+    2
+   ],
+   [
+    "that",
+    "Ja, so that means ziehen actually means",
+    307,
+    312,
+    4.56,
+    2
+   ],
+   [
+    "geschmack",
+    "viel für den Geschmack. Dann schmeckt es",
+    255,
+    262,
+    4.53,
+    2
+   ],
+   [
+    "this",
+    "more structured lessons just like this",
+    335,
+    341,
+    4.51,
+    2
+   ],
+   [
+    "varianten",
+    "Millionen Varianten der like a million",
+    107,
+    114,
+    4.48,
+    2
    ],
    [
     "senf",
@@ -6880,20 +7266,92 @@
     3
    ],
    [
-    "zwiebel",
-    "Zwiebel. Und das ist jetzt erstmal das",
-    131,
-    137,
-    3.53,
+    "heulen",
+    "anfängt zu heulen. Heulen ist ein",
+    201,
+    209,
+    3.87,
     3
    ],
    [
-    "schälen",
-    "Schälen means to take off the skin.",
-    45,
-    51,
-    3.23,
+    "rühren",
+    "man jetzt noch rühren. Ja, hier. Zack.",
+    270,
+    280,
+    3.79,
     3
+   ],
+   [
+    "anja",
+    "schneller, die nicht Anja heißen und ich",
+    93,
+    100,
+    3.78,
+    3
+   ],
+   [
+    "make",
+    "make a Potato Salad. Und erstmal diese",
+    28,
+    34,
+    4.16,
+    2
+   ],
+   [
+    "salz",
+    "haben wir noch Salz und Pfeffer, ganz",
+    126,
+    132,
+    3.16,
+    4
+   ],
+   [
+    "mayonnaise",
+    "mit Mayonnaise oder wir sagen auch Mayo",
+    113,
+    118,
+    3.03,
+    4
+   ],
+   [
+    "today",
+    "today. Wir sind heute hier. Ich zeige",
+    7,
+    12,
+    3.56,
+    3
+   ],
+   [
+    "schale",
+    "Der hätte beuckt mit Schale. So with the",
+    33,
+    40,
+    3.48,
+    3
+   ],
+   [
+    "halbieren",
+    "Schneidemesser. Erstmal halbieren und dann viertel heißt das. Viertel ist like",
+    76,
+    84,
+    3.13,
+    3
+   ],
+   [
+    "them",
+    "lieben Kartoffeln. We love them. Beat",
+    16,
+    22,
+    3.56,
+    2
+   ],
+   [
+    "potato",
+    "make a Potato Salad. Und erstmal diese",
+    28,
+    34,
+    2.6,
+    2
    ],
    [
     "salad",
@@ -6904,20 +7362,45 @@
     2
    ],
    [
+    "zucker",
+    "kleine Brise Zucker. Das hier ist",
+    240,
+    247,
+    2.22,
+    2
+   ],
+   [
     "schneidebrett",
     "erstmal mit einem Schneidebrett. Das ist",
     71,
     77,
     2.14,
     2
+   ],
+   [
+    "untergehoben",
+    "werden die untergehoben. Ja, also unterheben ist dann so immer schön so",
+    292,
+    302,
+    2.03,
+    2
+   ],
+   [
+    "including",
+    "one and including exercises? Check out",
+    337,
+    345,
+    2.92,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.19173363949483352,
+  "vocv": 2,
   "tx": "Willkommen zurück in Anjas Küche. Welcome back in Anjaas Kitchen, which is actually not my kitchen, but we are here today. Wir sind heute hier. Ich zeige euch heute etwas ganz typisch Deutsches. Was ist erstmal das? Was ist das? Das ist eine Kartoffel. Und wir Deutschen lieben Kartoffeln. We love them. Beat them with everything. Mit Schnitzel, als Beilage, als Kartoffelsalat, Salzkartoffeln, Bratkartoffeln und so weiter. Today I will show you how to make a Potato Salad. Und erstmal diese Kartoffeln musste man am Anfang kochen. Der hätte beuckt mit Schale. So with the Skin, das ist die Schale und dann schön weich kochen. So, jetzt sind sie schon gekocht und sie müssen geschält werden. Schälen means to take off the skin. Schälen bedeutet, man macht die Schale ab. Das ist schälen. Ich schäle die Kartoffel. Siehst du das? Und hier siehst du, diese Kartoffeln haben wir schon geschält. So, und jetzt schäle ich diese Kartoffeln hier schnell und die anderen und wir sehen uns gleich wieder. Und jetzt müssen die Kartoffeln geschnitten werden. They have to be cut. Und was man hier machen kann, ist erstmal mit einem Schneidebrett. Das ist das Schneidebrett und ein Messer, ein Schneidemesser. Erstmal halbieren und dann viertel heißt das. Viertel ist like a quarter und halbieren ist like cut it in half. Und dann schön dünne kleine Scheiben Scheiben schneiden und dann hat man das so. Das können manche Leute schneller, die nicht Anja heißen und ich ist dann meistens das Ende. So und heute machen wir den klassischen Kartoffelsalat. We will make the classical German Potato Salad. Vom Kartoffelsalat in Deutschland gibt es Millionen Varianten der like a million versions. Aber wir machen das so hier mit Mayonnaise oder wir sagen auch Mayo oder Mayonnaise. Das hier sind Gewürzgurken. Dann haben wir Senf, vielleicht kennt ihr das. Das ist Bauzner. Senf Bauzen ist eine Stadt in Deutschland. Dann haben wir noch Salz und Pfeffer, ganz wichtig. Und Zwiebeln. Ja, das ist eine Zwiebel. Und das ist jetzt erstmal das Grundrezept für den klassischen Kartoffelsalat, aber z.B. in manchen Familien wird dann noch Peter Silie hinzugefügt. Some families they at Parsley. Manche machen auch ein bisschen Speck rein, manche machen auch Eier rein. Ja, also das es gibt wirklich sehr viele Varianten. Aber wir fangen jetzt mal an. Erstmal wir nehmen die ganze Mayonnaise. Zack, immer rein hier. Bä. Dann haben wir hier die Gewürzgurken und die muss man ganz schön klein schneiden. Ganz schön klein. Ja, ich mache immer erstmal die beiden Enden ein bisschen ab. So und jetzt wieder halbieren. Ja, cut in half. Und jetzt ganz schön klein und dünn schneiden. So, Wskgurken hier rein. Dann der Senf. Ich mach mal hier so einen Löffel. Siehst du das? Zack. Und hier bei der Zwiebel nehme ich die Hälfte. Ja. So, ich denke, das ist genug für den Salat. Und da schneide ich auch wieder ein bisschen die Enden ab. Abschneiden ist like to cut off. Hier auch ein bisschen so. Ja, das das brennt in den Augen. It burns in the e. Und hier muss man aufpassen, dass man nicht anfängt zu heulen. Heulen ist ein anderes Wort für weinen. Ja, ich heule oder ich weine. Es ist das gleiche, aber bis jetzt geht's noch. Until now ist okay. So. Und da auch wieder schön klein. You try to cut it really small. Somehow possible. Ja, übrigens, also ich bin keine Köchin. Ja, I am not a cook. So, please be nice with me today. So, und jetzt kommt die Zwiebel hier rein. Zack. Und dann brauchen wir natürlich noch Salz und Pfeffer. So, Salz. Schön. Zack. und Pfeffer. Wuhu! Und Geheimtipp, a Secret Tipp, eine kleine Brise Zucker. Das hier ist Zucker. So. Yeah. Gut. Kartoffelsalat ist fertig. Und noch ein Geheimtipp. Ein bisschen Gurkenwasser hier rein. Ja, nicht zu viel für den Geschmack. Dann schmeckt es etwas cremiger. M. Und das ist jetzt die Soße oder das Dressing oder auch der Sut für den Kartoffelsalat. Was jetzt noch fehlt, sind die Kartoffeln. Und das kann man jetzt noch rühren. Ja, hier. Zack. So wird das schön gerührt. Lecker. Umrühren. Means like to stir or. You can also say rühren. Und hier haben wir jetzt die Kartoffeln. Kommen hier rein. Zack. Und so geht es dann etwas schneller. Zack, zack. So. Und jetzt werden die untergehoben. Ja, also unterheben ist dann so immer schön so alles schön verteilen. Und da haben wir schon unseren Kartoffelsalat. Am besten ist es den noch etwas ziehen zu lassen. Ja, so that means ziehen actually means to pull, but it means that you let it sit for a while. So the flavor really distributes. Ja, so dass der Geschmack überall schön gleichmäßig ist. Und ja, das ist dann der deutsche Kartoffelsalat mit Kartoffeln, Mayonnaise, Salz und Pfeffer, Senf, Gewürzgurken und ganz viel Liebe von Anja. Da ist er. Okay, tschüss. Would you like to get more structured lessons just like this one and including exercises? Check out the free trial of my German Academy. You get access to over 200 real life dialoges like this one. You get a transcript, subtitles in German and English, grammar explanations and tons of exercises. Check out the link in the description. Yeah.",
   "gist": "w",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.19173363949483352,
-  "vocv": 2
+  "src": "auto"
  },
  "iKwkXyAbljg": {
   "channel": "Get Germanized",
@@ -7509,7 +7992,7 @@
  "PvjFhCnOXDY": {
   "channel": "Nicos Weg (DW)",
   "lang": "de",
-  "checked": "2026-11-23T04:11:33+00:00",
+  "checked": "2026-11-29T21:04:35+00:00",
   "title": "Deutsch lernen mit Videos | Alkoholfreier Wein – eine Erfolgsgeschichte | mit deutschen Untertiteln",
   "duration": 288,
   "published": "20261029",
@@ -7531,6 +8014,160 @@
     4
    ],
    [
+    "unsere",
+    "Das ist die Zukunft und auch unsere Vision, die wir im Weingut haben:",
+    254,
+    260,
+    5.43,
+    3
+   ],
+   [
+    "wichtige",
+    "Wichtige Lebensanekdote! Und das war dann so der erste Ansatz, wo wir gesagt haben:",
+    76,
+    83,
+    5.29,
+    3
+   ],
+   [
+    "erste",
+    "Und das war dann so der erste Ansatz, wo wir gesagt haben:",
+    77,
+    83,
+    5.76,
+    2
+   ],
+   [
+    "wein",
+    "Gleichzeitig wächst die Nachfrage nach alkoholfreiem Wein.",
+    7,
+    11,
+    4.32,
+    19
+   ],
+   [
+    "alkohol",
+    "In vielen Ländern wird immer weniger Alkohol getrunken.",
+    3,
+    7,
+    4.65,
+    6
+   ],
+   [
+    "getrunken",
+    "In vielen Ländern wird immer weniger Alkohol getrunken.",
+    3,
+    7,
+    4.76,
+    4
+   ],
+   [
+    "bayer",
+    "Patrick Bayer und seine Frau Katja sind mitten in der Weinlese.",
+    27,
+    32,
+    4.23,
+    4
+   ],
+   [
+    "benötigen",
+    "die sehr, sehr viel Körper und Substanz benötigen.",
+    51,
+    56,
+    4.16,
+    2
+   ],
+   [
+    "schwanger",
+    "Sie war schwanger und wollte nicht nur Wasser trinken.",
+    66,
+    69,
+    4.15,
+    2
+   ],
+   [
+    "traditionellen",
+    "kein Ersatz für traditionellen Wein. Sie möchten, dass beide Seite an Seite wachsen.",
+    249,
+    255,
+    4.15,
+    2
+   ],
+   [
+    "hergestellt",
+    "Wie wird alkoholfreier Wein hergestellt? Dem fertigen Wein wird der Alkohol unter Vakuum bei niedriger Temperatur entzogen –",
+    107,
+    115,
+    4.07,
+    2
+   ],
+   [
+    "weingut",
+    "Im österreichischen Burgenland hat ein familiengeführtes Weingut",
+    10,
+    14,
+    3.47,
+    3
+   ],
+   [
+    "österreichischen",
+    "Im österreichischen Burgenland hat ein familiengeführtes Weingut",
+    10,
+    14,
+    3.55,
+    2
+   ],
+   [
+    "hochwertige",
+    "hochwertige, schön handwerklich gemachte Charakterweine zu kreieren,",
+    260,
+    266,
+    3.26,
+    2
+   ],
+   [
+    "trauben",
+    "Heute bilden dieselben Trauben auch die Grundlage",
+    37,
+    41,
+    3.25,
+    2
+   ],
+   [
+    "alkoholfreien",
+    "alkoholfreien Getränken. Könnte dies die Lösung für die Zukunft der Branche sein?",
+    20,
+    25,
+    2.77,
+    14
+   ],
+   [
+    "herkömmlichen",
+    "wie bei der herkömmlichen Destillation. Alkohol beeinflusst jedoch den Körper des Weins.",
+    118,
+    124,
+    2.49,
+    2
+   ],
+   [
+    "komplizierter",
+    "nur der Weg dorthin war deutlich komplizierter und schwieriger,",
+    139,
+    144,
+    2.18,
+    2
+   ]
+  ],
+  "kx": [
+   [
+    "gesagt",
+    "Und das war dann so der erste Ansatz, wo wir gesagt haben:",
+    77,
+    83,
+    5.68,
+    2
+   ],
+   [
     "einmal",
     "Hey, wir geben uns mit dem Thema noch einmal ausführlich aus.",
     82,
@@ -7547,6 +8184,14 @@
     2
    ],
    [
+    "jedem",
+    "die – egal, ob mit oder ohne Alkohol – von jedem getrunken werden können.",
+    265,
+    271,
+    5.62,
+    2
+   ],
+   [
     "seite",
     "Sie möchten, dass beide Seite an Seite wachsen.",
     251,
@@ -7555,118 +8200,28 @@
     2
    ],
    [
-    "wein",
-    "Gleichzeitig wächst die Nachfrage nach alkoholfreiem Wein.",
-    7,
-    11,
-    4.64,
-    16
-   ],
-   [
-    "alkohol",
-    "In vielen Ländern wird immer weniger Alkohol getrunken.",
-    3,
-    7,
-    4.65,
-    6
-   ],
-   [
-    "bayer",
-    "Patrick Bayer und seine Frau Katja sind mitten in der Weinlese.",
-    27,
-    32,
-    4.23,
-    4
-   ],
-   [
-    "trinken",
-    "Sie war schwanger und wollte nicht nur Wasser trinken.",
-    66,
-    69,
-    4.76,
-    2
-   ],
-   [
-    "weine",
-    "Das ist natürlich perfekt für alkoholfreie Weine,",
-    48,
-    52,
-    4.1,
-    3
-   ],
-   [
-    "getrunken",
-    "In vielen Ländern wird immer weniger Alkohol getrunken.",
-    3,
-    7,
-    4.19,
-    2
-   ],
-   [
-    "katja",
-    "Patrick Bayer und seine Frau Katja sind mitten in der Weinlese.",
-    27,
-    32,
-    3.88,
-    2
-   ],
-   [
-    "herkömmlichen",
-    "wie bei der herkömmlichen Destillation. Alkohol beeinflusst jedoch den Körper des Weins.",
-    118,
-    124,
-    3.73,
-    2
-   ],
-   [
-    "weingut",
-    "Im österreichischen Burgenland hat ein familiengeführtes Weingut",
-    10,
-    14,
-    3.47,
-    3
-   ],
-   [
-    "alkoholfreien",
-    "alkoholfreien Getränken. Könnte dies die Lösung für die Zukunft der Branche sein?",
-    20,
-    25,
-    2.62,
-    5
-   ],
-   [
-    "alkoholfreie",
-    "Das ist natürlich perfekt für alkoholfreie Weine,",
-    48,
-    52,
-    2.77,
-    3
-   ],
-   [
-    "alkoholfreiem",
-    "Gleichzeitig wächst die Nachfrage nach alkoholfreiem Wein.",
-    7,
-    11,
-    2.04,
-    3
-   ]
-  ],
-  "kx": [
-   [
     "weniger",
     "In vielen Ländern wird immer weniger Alkohol getrunken.",
     3,
     7,
-    5.42,
+    5.49,
     2
    ],
    [
-    "besten",
-    "Wir nehmen unseren besten Wein, und das ist ein hochdekorierter Wein,",
-    95,
-    101,
-    5.37,
-    2
+    "steigen",
+    "Aber auch in traditionelleren Weinmärkten wie Frankreich steigen die Verkaufszahlen.",
+    188,
+    193,
+    4.6,
+    3
+   ],
+   [
+    "gewachsen",
+    "Seitdem ist dieser neue Geschäftsbereich rasant gewachsen.",
+    149,
+    153,
+    4.46,
+    3
    ],
    [
     "geschäft",
@@ -7685,11 +8240,43 @@
     2
    ],
    [
-    "komplizierter",
-    "nur der Weg dorthin war deutlich komplizierter und schwieriger,",
-    139,
-    144,
-    3.72,
+    "kunden",
+    "Die Mehrheit unserer Kunden sind sogenannte Flexi-Trinker.",
+    203,
+    207,
+    4.44,
+    2
+   ],
+   [
+    "patrick",
+    "Patrick Bayer und seine Frau Katja sind mitten in der Weinlese.",
+    27,
+    32,
+    4.31,
+    2
+   ],
+   [
+    "entzieht",
+    "Entzieht man ihn, verändert sich auch der Geschmack.",
+    124,
+    127,
+    3.92,
+    2
+   ],
+   [
+    "katja",
+    "Patrick Bayer und seine Frau Katja sind mitten in der Weinlese.",
+    27,
+    32,
+    3.88,
+    2
+   ],
+   [
+    "getränke",
+    "Dieses Geschäft in Paris verkauft ausschließlich alkoholfreie Getränke.",
+    193,
+    198,
+    3.83,
     2
    ],
    [
@@ -7701,6 +8288,22 @@
     2
    ],
    [
+    "wider",
+    "Ihr internationaler Erfolg spiegelt einen allgemeinen Trend wider:",
+    174,
+    179,
+    4.17,
+    1
+   ],
+   [
+    "auszuprobieren",
+    "Es war ihre Idee, alkoholfreien Wein auszuprobieren.",
+    62,
+    67,
+    4.16,
+    1
+   ],
+   [
     "gemachte",
     "hochwertige, schön handwerklich gemachte Charakterweine zu kreieren,",
     260,
@@ -7709,19 +8312,19 @@
     1
    ],
    [
+    "verdoppelt",
+    "und haben das Weingut innerhalb von 18 Monaten verdoppelt.",
+    160,
+    165,
+    3.56,
+    1
+   ],
+   [
     "vakuum",
     "Dem fertigen Wein wird der Alkohol unter Vakuum bei niedriger Temperatur entzogen –",
     109,
     115,
     3.55,
-    1
-   ],
-   [
-    "hochwertigen",
-    "für hochwertigen alkoholfreien Wein. Ja, also die Trauben sind dieses Jahr sehr, sehr kleinbeerig geworden.",
-    40,
-    47,
-    3.53,
     1
    ],
    [
@@ -7741,11 +8344,11 @@
     1
    ],
    [
-    "weins",
-    "Alkohol beeinflusst jedoch den Körper des Weins.",
-    121,
-    124,
-    2.87,
+    "geschäftsbereich",
+    "Seitdem ist dieser neue Geschäftsbereich rasant gewachsen.",
+    149,
+    153,
+    3.42,
     1
    ],
    [
@@ -7763,14 +8366,47 @@
     124,
     2.73,
     1
+   ],
+   [
+    "spritzigen",
+    "dass es sich hier nicht nur um spritzigen Traubensaft handelt.",
+    225,
+    230,
+    2.73,
+    1
+   ],
+   [
+    "weinlese",
+    "Patrick Bayer und seine Frau Katja sind mitten in der Weinlese.",
+    27,
+    32,
+    2.69,
+    1
+   ],
+   [
+    "verkosten",
+    "Heute verkosten er und seine Kunden auch die österreichischen Weine der Familie Bayer.",
+    216,
+    222,
+    2.66,
+    1
+   ],
+   [
+    "flexi",
+    "Die Mehrheit unserer Kunden sind sogenannte Flexi-Trinker.",
+    203,
+    207,
+    2.64,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.13776337115072934,
+  "vocv": 2,
   "tx": "Die europäische Weinbranche steht unter Druck. In vielen Ländern wird immer weniger Alkohol getrunken. Gleichzeitig wächst die Nachfrage nach alkoholfreiem Wein. Im österreichischen Burgenland hat ein familiengeführtes Weingut seine Produktion innerhalb weniger Jahre massiv ausgebaut. In Paris widmet sich mittlerweile ein ganzes Geschäft alkoholfreien Getränken. Könnte dies die Lösung für die Zukunft der Branche sein? Patrick Bayer und seine Frau Katja sind mitten in der Weinlese. In Neckenmarkt, eine Stunde südlich von Wien, stellt seine Familie seit den 1990er-Jahren Wein her. Heute bilden dieselben Trauben auch die Grundlage für hochwertigen alkoholfreien Wein. Ja, also die Trauben sind dieses Jahr sehr, sehr kleinbeerig geworden. Das heißt, sie sind sehr, sehr konzentriert. Das ist natürlich perfekt für alkoholfreie Weine, die sehr, sehr viel Körper und Substanz benötigen. Schon als Teenager stieg Patrick in den Familienbetrieb ein. Nachdem er Katja kennengelernt hatte, machte sie auch mit. Es war ihre Idee, alkoholfreien Wein auszuprobieren. Sie war schwanger und wollte nicht nur Wasser trinken. Ja, das hat ein bisschen Überzeugungskraft benötigt. Einer schwangeren Frau sagt man bekanntlicherweise niemals nein. Wichtige Lebensanekdote! Und das war dann so der erste Ansatz, wo wir gesagt haben: Hey, wir geben uns mit dem Thema noch einmal ausführlich aus. Das Paar begann, alkoholfreie Weine herzustellen, und ging damit ein ungewöhnliches Risiko ein. Wir nehmen unseren besten Wein, und das ist ein hochdekorierter Wein, und das ist wahrscheinlich auch das Besondere, weil das hat vor uns so in dieser Weise noch niemand probiert. Wie wird alkoholfreier Wein hergestellt? Dem fertigen Wein wird der Alkohol unter Vakuum bei niedriger Temperatur entzogen – bei etwa 33 Grad Celsius, also ohne den Wein so stark zu erhitzen wie bei der herkömmlichen Destillation. Alkohol beeinflusst jedoch den Körper des Weins. Entzieht man ihn, verändert sich auch der Geschmack. Ich dachte mir am Anfang, dass das eigentlich relativ leicht ist. Du nimmst den besten Wein, entalkoholisierst den, und es kommt ein großartiger alkoholfreier Wein dabei raus. Grundidee dahinter ist eine richtige, nur der Weg dorthin war deutlich komplizierter und schwieriger, als ich mir gedacht habe. Sie experimentierten zwei Jahre lang, bis sie mit dem Ergebnis zufrieden waren. Seitdem ist dieser neue Geschäftsbereich rasant gewachsen. Also, wir sind aus dem Produzieren gar nicht mehr rausgekommen, sind mittlerweile in 26 Ländern der Welt tätig und haben das Weingut innerhalb von 18 Monaten verdoppelt. Der Export ist ein wichtiger Motor dieses Erfolgs. In diesem Jahr produziert die Familie Bayer zum ersten Mal mehr alkoholfreien Wein als herkömmlichen. Ihr internationaler Erfolg spiegelt einen allgemeinen Trend wider: Der Absatz von alkoholfreiem Wein steigt weltweit. Kanada, Japan und die USA verzeichneten zwischen 2019 und 2024 das stärkste Wachstum. Aber auch in traditionelleren Weinmärkten wie Frankreich steigen die Verkaufszahlen. Dieses Geschäft in Paris verkauft ausschließlich alkoholfreie Getränke. Augustin Laborde hat 550 davon im Angebot. Die Mehrheit unserer Kunden sind sogenannte Flexi-Trinker. Das sind Menschen, die zwar weiterhin Alkohol trinken, sich aber eine Alternative wünschen, wenn sie einmal keine Lust auf Alkohol haben. Heute verkosten er und seine Kunden auch die österreichischen Weine der Familie Bayer. Wirklich ansprechend. Am Gaumen merkt man deutlich, dass es sich hier nicht nur um spritzigen Traubensaft handelt. Auf jeden Fall! Dieser Rotwein kostet 37 Euro pro Flasche. Bei Rotwein ist es komplizierter. Man muss schon Glück haben, um einen guten alkoholfreien zu finden. Zurück in Österreich. Für die Familie Bayer ist alkoholfreier Wein kein Ersatz für traditionellen Wein. Sie möchten, dass beide Seite an Seite wachsen. Das ist die Zukunft und auch unsere Vision, die wir im Weingut haben: hochwertige, schön handwerklich gemachte Charakterweine zu kreieren, die – egal, ob mit oder ohne Alkohol – von jedem getrunken werden können. Für sie war die Produktion von alkoholfreiem Wein ein Experiment. Drei Jahre später ist er zu einer der wichtigsten Säulen ihres Unternehmens geworden.",
   "gist": "w",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.13776337115072934,
-  "vocv": 2
+  "src": "cc"
  },
  "5W3khGaVU0M": {
   "channel": "Deutsch mit Benjamin",
@@ -10759,7 +11395,7 @@
  "soL8Hk1m85k": {
   "channel": "Deutsch mit Benjamin",
   "lang": "de",
-  "checked": "2026-11-24T00:38:05+00:00",
+  "checked": "2026-11-29T21:14:53+00:00",
   "title": "Kannst du schnelles Deutsch verstehen?",
   "duration": 507,
   "published": "20250202",
@@ -10773,12 +11409,28 @@
   "tokens": 1377,
   "kw": [
    [
-    "grünen",
-    "Grünen ist riesig das Interesse beim",
-    33,
-    39,
-    4.99,
-    12
+    "sag",
+    "und ich sag wie es ist glasphaser ist",
+    359,
+    364,
+    5.68,
+    11
+   ],
+   [
+    "gehört",
+    "gehört dass dieses Buch der Auftakt",
+    120,
+    125,
+    5.09,
+    11
+   ],
+   [
+    "fahren",
+    "auch mit Anhänger fahren mit dem",
+    299,
+    303,
+    5.2,
+    10
    ],
    [
     "union",
@@ -10789,28 +11441,20 @@
     8
    ],
    [
-    "seinen",
-    "Kanzlerkandidat Robert habck seinen Anhängern ordentlich ein mit grünen",
-    154,
-    162,
-    5.72,
-    6
-   ],
-   [
-    "fahren",
-    "auch mit Anhänger fahren mit dem",
-    299,
-    303,
-    5.2,
-    6
-   ],
-   [
     "anhänger",
     "Wortschatz der Anhänger damit ist hier",
     231,
     237,
     4.57,
-    11
+    16
+   ],
+   [
+    "grünen",
+    "Grünen ist riesig das Interesse beim",
+    33,
+    39,
+    4.75,
+    12
    ],
    [
     "wahlkampf",
@@ -10826,14 +11470,6 @@
     154,
     162,
     4.73,
-    5
-   ],
-   [
-    "ordentlich",
-    "Anhängern ordentlich ein mit grünen Kernthemen wie Mobilität und Klimaschutz",
-    156,
-    165,
-    4.46,
     5
    ],
    [
@@ -10861,19 +11497,19 @@
     5
    ],
    [
-    "anhängern",
-    "Anhängern ordentlich ein mit grünen Kernthemen wie Mobilität und Klimaschutz",
-    156,
-    165,
-    3.85,
-    5
+    "buch",
+    "gehört dass dieses Buch der Auftakt",
+    120,
+    125,
+    4.07,
+    4
    ],
    [
     "heizt",
     "riesig in seiner Rede heizt Kanzlerkandidat Robert habck seinen",
     152,
     159,
-    3.19,
+    3.55,
     5
    ],
    [
@@ -10883,96 +11519,6 @@
     268,
     3.05,
     5
-   ],
-   [
-    "zurückgegeben",
-    "Fahrt zurückgegeben worden wir haben so",
-    272,
-    276,
-    3.58,
-    4
-   ],
-   [
-    "antwortest",
-    "Spielplatz antwortest du ihm nicht antwortest du ihm nicht antwortest du",
-    460,
-    470,
-    3.32,
-    4
-   ],
-   [
-    "kernkompetenz",
-    "Kernkompetenz ist also meine Kernkompetenz ist das was ich am besten",
-    349,
-    357,
-    2.91,
-    6
-   ],
-   [
-    "kernthemen",
-    "Kernthemen wie Mobilität und Klimaschutz aber auch mit Seitenhieben an die Union",
-    158,
-    167,
-    2.71,
-    5
-   ],
-   [
-    "transkript",
-    "kontrolliert euch mit dem Transkript wenn ihr regelmäßig auf diese Weise",
-    192,
-    198,
-    2.73,
-    2
-   ]
-  ],
-  "kx": [
-   [
-    "wirklich",
-    "wirklich alle Lücken füllen konntet dann",
-    190,
-    195,
-    5.75,
-    5
-   ],
-   [
-    "interesse",
-    "das Interesse beim wahlkampfauftag der Grünen ist riesig das Interesse beim",
-    31,
-    39,
-    5.02,
-    5
-   ],
-   [
-    "fahrt",
-    "Fahrt zurückgegeben worden wir haben so",
-    272,
-    276,
-    4.71,
-    4
-   ],
-   [
-    "heisse",
-    "",
-    0,
-    0,
-    4.6,
-    4
-   ],
-   [
-    "auftakt",
-    "Wahlkampf unter einem Auftakt versteht man einen wichtigen oder symbolischen",
-    70,
-    79,
-    4.0,
-    4
-   ],
-   [
-    "chip",
-    "RVD Chip drin und dann kennt das System",
-    267,
-    272,
-    3.93,
-    4
    ],
    [
     "auskennen",
@@ -10991,6 +11537,264 @@
     4
    ],
    [
+    "kernkompetenz",
+    "Kernkompetenz ist also meine Kernkompetenz ist das was ich am besten",
+    349,
+    357,
+    2.91,
+    6
+   ],
+   [
+    "seitenhieben",
+    "aber auch mit Seitenhieben an die Union",
+    161,
+    167,
+    2.95,
+    5
+   ],
+   [
+    "kernthemen",
+    "Kernthemen wie Mobilität und Klimaschutz aber auch mit Seitenhieben an die Union",
+    158,
+    167,
+    2.52,
+    5
+   ],
+   [
+    "schlüssel",
+    "der Schlüssel ist nach Beendigung der",
+    270,
+    274,
+    2.94,
+    4
+   ]
+  ],
+  "kx": [
+   [
+    "antworten",
+    "nicht antworten also ich ich will ja",
+    472,
+    476,
+    4.81,
+    8
+   ],
+   [
+    "gibt",
+    "gibt auch ein Atomkern z.B also ein Kern",
+    324,
+    329,
+    5.6,
+    6
+   ],
+   [
+    "verstehe",
+    "aber ich verstehe die Leute nicht die",
+    471,
+    474,
+    5.17,
+    6
+   ],
+   [
+    "wirklich",
+    "wirklich alle Lücken füllen konntet dann",
+    190,
+    195,
+    5.75,
+    5
+   ],
+   [
+    "will",
+    "nee also ich ich will ja nicht stenk",
+    469,
+    473,
+    5.71,
+    5
+   ],
+   [
+    "menschen",
+    "Menschen zu überzeugen wir sagen die Politiker",
+    61,
+    69,
+    5.21,
+    5
+   ],
+   [
+    "ordentlich",
+    "Anhängern ordentlich ein mit grünen Kernthemen wie Mobilität und Klimaschutz",
+    156,
+    165,
+    4.46,
+    5
+   ],
+   [
+    "überzeugter",
+    "glaubt ich bin wirklich ein überzeugter",
+    241,
+    246,
+    4.68,
+    4
+   ],
+   [
+    "phase",
+    "heiße Phase des Weihnachtsgeschäfts hat viele Einzelhändler enttäuscht der",
+    133,
+    139,
+    4.54,
+    4
+   ],
+   [
+    "enttäuscht",
+    "viele Einzelhändler enttäuscht der auftagt in die heiße Phase des",
+    135,
+    141,
+    4.45,
+    4
+   ],
+   [
+    "reihe",
+    "einer Reihe ist und ich habe gehört dass",
+    122,
+    127,
+    4.32,
+    4
+   ],
+   [
+    "hängen",
+    "Wahlkampf das heißt sie hängen Wahlplakate auf und halten reden um die",
+    57,
+    63,
+    4.6,
+    3
+   ],
+   [
+    "auftakt",
+    "Wahlkampf unter einem Auftakt versteht man einen wichtigen oder symbolischen",
+    70,
+    79,
+    4.0,
+    4
+   ],
+   [
+    "chip",
+    "RVD Chip drin und dann kennt das System",
+    267,
+    272,
+    3.93,
+    4
+   ],
+   [
+    "beendigung",
+    "der Schlüssel ist nach Beendigung der",
+    270,
+    274,
+    3.91,
+    4
+   ],
+   [
+    "denselben",
+    "zuerst hört ihr denselben Satz zweimal",
+    16,
+    22,
+    3.86,
+    4
+   ],
+   [
+    "zurückgegeben",
+    "Fahrt zurückgegeben worden wir haben so",
+    272,
+    276,
+    3.72,
+    4
+   ],
+   [
+    "aussprache",
+    "Aussprache und die Prosodie zu automatisieren in seiner Rede heizt",
+    207,
+    214,
+    3.88,
+    3
+   ],
+   [
+    "föderalismus",
+    "Anhänger des Föderalismus ich bin wirklich ein überzeugter Anhänger des",
+    243,
+    250,
+    3.19,
+    4
+   ],
+   [
+    "kanzlerkandidat",
+    "Kanzlerkandidat Robert habck seinen Anhängern ordentlich ein mit grünen",
+    154,
+    162,
+    3.03,
+    4
+   ],
+   [
+    "hörbar",
+    "der Plosiv wurde auch nicht hörbar",
+    104,
+    111,
+    3.44,
+    2
+   ],
+   [
+    "symbolischen",
+    "man einen wichtigen oder symbolischen Beginn eines bedeutenden Ereignisses",
+    74,
+    80,
+    3.59,
+    1
+   ],
+   [
+    "hause",
+    "zu Hause schreibt doch mal in die",
+    487,
+    492,
+    3.56,
+    1
+   ],
+   [
+    "abonniert",
+    "helfen und abonniert auch gerne meinen",
+    258,
+    263,
+    3.51,
+    1
+   ],
+   [
+    "weihnachtsgeschäfts",
+    "heiße Phase des Weihnachtsgeschäfts hat viele Einzelhändler enttäuscht der",
+    133,
+    139,
+    2.77,
+    4
+   ],
+   [
+    "ausschnitt",
+    "Ausschnitt aus diesem Film hier an wen",
+    430,
+    437,
+    2.84,
+    2
+   ],
+   [
+    "transkript",
+    "kontrolliert euch mit dem Transkript wenn ihr regelmäßig auf diese Weise",
+    192,
+    198,
+    2.73,
+    2
+   ],
+   [
+    "konsonant",
+    "Konsonant ausgesprochen typisch für das deutsche ist dass er dann stimmlos ist",
+    97,
+    105,
+    2.48,
+    2
+   ],
+   [
     "automatisieren",
     "automatisieren in seiner Rede heizt Kanzlerkandidat Robert habbeck seinen",
     209,
@@ -10999,28 +11803,21 @@
     1
    ],
    [
-    "weintrauben",
-    "Früchte Weintrauben können z.B Kerne haben oder auch Melonen mit dem Kern von",
-    331,
-    339,
-    2.98,
-    1
-   ],
-   [
-    "melonen",
-    "haben oder auch Melonen mit dem Kern von",
-    333,
-    339,
-    2.96,
+    "wahlplakate",
+    "Wahlplakate auf und halten reden um die",
+    59,
+    63,
+    2.93,
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.140159767610748,
+  "vocv": 2,
   "tx": "willkommen zu einem neuen hörverständnistraining bei Deutsch mit Benjamin wir hören authentische Ausschnitte aus Fernsehsendung Filmen bzw Serien in normaler Geschwindigkeit zuerst hört ihr denselben Satz zweimal und seht unvollständige Untertitel ihr sollt versuchen die Untertitel zu vervollständigen danach hört ihr den Satz zwei weitere Male und seht die vollständigen Untertitel damit ihr euch kontrollieren könnt also fangen wir an das Interesse beim wahlkampfauftag der Grünen ist riesig das Interesse beim wahlkampfauftag der Grünen ist riesig das Interesse beim wahlkampfauftagt der Grünen … Wahlkampf das heißt sie hängen Wahlplakate auf und halten reden um die Menschen zu überzeugen wir sagen die Politiker machen Wahlkampf sie gehen in den Wahlkampf Deutschland ist im Wahlkampf unter einem Auftakt versteht man einen wichtigen oder symbolischen Beginn eines bedeutenden Ereignisses vielleicht habt ihr ja das Wort wahlkampfaftakt nicht richtig verstanden ein Grund dafür könnte sein dass der laut t am Ende des Wortes getilgt wurde warum weil das nächste Wort mit dem laut d beginnt und wenn zwei Konsonanten aufeinander treffen die an derselben Stelle und auf dieselbe Art gebildet … nur der zweite hörbar gelöst sie sagt also nicht wahlkampfaftakt der Grünen sondern Wahlkampfauftakt der Grünen und ich habe gehört dass dieses Buch der Auftakt einer Reihe ist und ich habe gehört dass dieses Buch der Auftakt einer Reihe ist und ich habe gehört dass dieses Buch der Auftakt einer Reihe ist und ich habe gehört dass dieses Buch der auftagt einer Reihe ist der auftragt in die heiße Phase des Weihnachtsgeschäfts hat viele Einzelhändler enttäuscht der auftagt in die heiße Phase des Weihnachtsgeschäfts hat viele Einzelhändler enttäuscht der auftagt in die heiße Phase des … wie Mobilität und Klimaschutz aber auch mit Seitenhieben an die Union in seiner Rede heizt Kanzlerkandidat Robert habbeck seinen Anhängern ordentlich ein mit grünen Kernthemen wie Mobilität und Klimaschutz aber auch mit Seitenhieben an die Union Achtung wollt ihr ein besseres Hörverständnis entwickeln müsst ihr mehrfach genau hin hören es ist natürlich etwas zeitaufwendig mehrmals denselben Satz zu hören aber die Geduld und Disziplin zahlen sich am Ende aus bleibt dran geht wenn nötig noch mal zurück bis ihr wirklich alle Lücken füllen konntet dann kontrolliert euch mit dem … automatisieren in seiner Rede heizt Kanzlerkandidat Robert habbeck seinen Anhängern ordentlich ein mit grünen Kernthemen wie Mobilität und Klimaschutz aber auch mit Seitenhieben an die Union in seiner Rede heizt Kanzlerkandidat Robert habck seinen Anhängern ordentlich ein mit grünen Kernthemen wie Mobilität und Klimaschutz aber auch mit Seitenhieben an die Union Wortschatz der Anhänger damit ist hier eine Person gemeint die eine bestimmte Partei Idee Religion oder eben auch ein Politiker unterstützt und an deren Ziele glaubt ich bin wirklich ein überzeugter Anhänger des Föderalismus ich bin … Kanal am besten mit Benachrichtigung das hier sind übrigens Schlüsselanhänger die hängt man an seinen Schlüsselbund wir haben so ein Schlüsselanhänger der ist RVD Chip drin und dann kennt das System der Schlüssel ist nach Beendigung der Fahrt zurückgegeben worden wir haben so ein Schlüsselanhänger da ist ein RfD Chip drin und dann erkennt das System der Schlüssel ist nach Beendigung der Fahrt zurückgegeben worden wir haben so ein Schlüsselanhänger da ist ein RfD Chip drin und dann erkennt das System der Schlüssel ist nach Beendigung der Fahrt zurückgegeben worden wir haben so ein … fahren mit dem B-Führerschein darfst du auch mit Anhänger fahren mit dem BFührerschein darfst du auch mit Anhänger fahren Robert habbeck heizt seinen Anhängern ordentlich ein das bedeutet er spricht so leidenschaftlich dass seine Anhänger emotional mitgerissen werden noch stärker an ihn glauben bzw ihn noch mehr unterstützen das hier ist der Kern einer Avocado es gibt auch ein Atomkern z.B also ein Kern ist immer so dieser Teil in der Mitte von etwas größ also ganz typisch für Früchte Weintrauben können z.B Kerne haben oder auch Melonen mit dem Kern von etwas kann z.B auch der … kann aber auch das sein wofür ich stehe was mir am wichtigsten ist oder was mir am meisten am Herzen liegt und ich sag wie es ist glasphaser ist nicht meine Kernkompetenz aber deswegen sind wir ja hier weil es hier Menschen gibt die sich auskennen und ich sag es ist glasphase ist nicht meine Kernkompetenz aber deswegen sind wir ja hier weil es hier Menschen gibt die sich auskennen und ich sag wie es ist glasphaser ist nicht meine Kernkompetenz aber deswegen sind wir ja hier weil es hier Menschen gibt die sich auskennen und ich sag wie es ist glasphaser ist nicht meine Kernkompetenz aber … wichtigsten Themen der Partei Bündnis 90 die Grünen das sind also deren Kernthemen die Union ist übrigens die CDU in der Alltagssprache sagen wir auch CDU aber in den Medien hört man oft beides also entweder CDU oder Union er verteilt Seitenhiebe an die Union er macht kritische bzw spitzfindige Bemerkungen gegen die Union das heißt der sagt Dinge um sie zu kritisieren und ein bisschen zu ärgern man kann auch sagen er verteilt Spitzen er stichelt gegen sie oder er stenkert jetzt schauen wir uns noch ein Ausschnitt aus diesem Film hier an wen Handy war das wen Handy war das W ein Handy war … die Leute nicht die nicht antworten also ich ich will ja nicht denenk aber ich verstehe die Leute nicht die nicht antworten also ich ich will nicht ST aber verstehe die Leute nicht die nicht antworten also ich ich will ja nicht stenk aber ich verstehe die Leute nicht die nicht antworten ich meine da ist jemand so nett macht sich Sorgen kann man doch zurückschreiben alles okay bin zu Hause schreibt doch mal in die Kommentare was war das schwierigste für euch bei den hörverständnisübungen und welches Wort oder welche Phrase aus dem Video würdet ihr gerne in Zukunft selbst öfter benutzen",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.1311647429171039,
-  "vocv": 2
+  "src": "auto"
  },
  "J3Ogf24QI2U": {
   "channel": "Comprehensible German",
@@ -18841,7 +19638,7 @@
  "Smf_hpsmdbE": {
   "channel": "Chill German",
   "lang": "de",
-  "checked": "2026-11-23T18:43:21+00:00",
+  "checked": "2026-11-29T22:09:31+00:00",
   "title": "Intermediate German Listening Practice / Real-life German Vlog B1 B2 Comprehensible Input",
   "duration": 1187,
   "published": "20260912",
@@ -18863,28 +19660,28 @@
     24
    ],
    [
+    "gab",
+    "kleinen Snack gekauft. Am Abend gab es",
+    345,
+    353,
+    5.6,
+    13
+   ],
+   [
     "tag",
     "jeden Tag ganz viel eingecremt mit",
     266,
     272,
+    5.16,
+    13
+   ],
+   [
+    "gesehen",
+    "Gamechangers gesehen und sind schlafen gegangen und am",
+    363,
+    372,
     5.69,
     11
-   ],
-   [
-    "gemacht",
-    "die Innenstadt gemacht. Wir hatten keinen richtigen Plan. Eine",
-    295,
-    304,
-    5.65,
-    8
-   ],
-   [
-    "euch",
-    "Heute erzähle ich euch von meinem",
-    28,
-    34,
-    5.71,
-    7
    ],
    [
     "geburtstag",
@@ -18895,12 +19692,20 @@
     11
    ],
    [
-    "gekauft",
-    "günstiges Top gekauft. Palina hat ein",
-    325,
-    333,
-    4.77,
+    "verbracht",
+    "verbracht. Wir waren vor ein paar Jahren für zwei",
+    84,
+    93,
+    4.42,
     6
+   ],
+   [
+    "mag",
+    "Flohmärkten. Ich mag diese kleine Schatzsuche,",
+    477,
+    484,
+    4.7,
+    5
    ],
    [
     "gefahren",
@@ -18908,14 +19713,6 @@
     55,
     67,
     4.76,
-    4
-   ],
-   [
-    "bar",
-    "dann haben wir uns in eine Bar gesetzt",
-    916,
-    921,
-    4.55,
     4
    ],
    [
@@ -18927,12 +19724,214 @@
     13
    ],
    [
-    "verbracht",
-    "verbracht. Wir waren vor ein paar Jahren für zwei",
-    84,
-    93,
-    4.18,
+    "geschäfte",
+    "waren mehrere Secondhand-Geschäfte und dort haben wir dann beide ein sehr",
+    319,
+    329,
+    3.89,
+    6
+   ],
+   [
+    "verschiedenen",
+    "zwei verschiedenen Orten verbracht. Zuerst waren wir auf einem Markt, um",
+    415,
+    427,
+    4.03,
     5
+   ],
+   [
+    "flohmarkt",
+    "genau zu sein, auf einem Flohmarkt. Also",
+    423,
+    429,
+    3.62,
+    4
+   ],
+   [
+    "aquarium",
+    "gibt es auch ein Aquarium. Es ist kein",
+    585,
+    592,
+    3.48,
+    8
+   ],
+   [
+    "sonnenfinsternis",
+    "am 12. August, war die Sonnenfinsternis.",
+    799,
+    808,
+    3.09,
+    6
+   ],
+   [
+    "hause",
+    "darin, alleine zu Hause zu bleiben. Es",
+    239,
+    245,
+    3.56,
+    3
+   ],
+   [
+    "letzten",
+    "von unserem letzten Ausflug nach Lissabon.",
+    717,
+    724,
+    3.58,
+    2
+   ],
+   [
+    "palina",
+    "Und Palina, meine Partnerin und ich, wir",
+    41,
+    50,
+    2.4,
+    12
+   ],
+   [
+    "spass",
+    "",
+    0,
+    0,
+    2.84,
+    4
+   ],
+   [
+    "patreon",
+    "Dankeschön an alle unsere Patreon Subscriber.",
+    99,
+    107,
+    2.56,
+    4
+   ],
+   [
+    "secondhand",
+    "waren mehrere Secondhand-Geschäfte und dort haben wir dann beide ein sehr",
+    319,
+    329,
+    2.65,
+    3
+   ]
+  ],
+  "kx": [
+   [
+    "gegangen",
+    "gegangen, weil sie dann hinterher bei uns in der",
+    226,
+    234,
+    5.65,
+    11
+   ],
+   [
+    "finden",
+    "kaufen könnte, konnte man dort finden.",
+    448,
+    455,
+    5.6,
+    11
+   ],
+   [
+    "kleine",
+    "Wir haben dort für die Tage eine kleine",
+    61,
+    67,
+    4.94,
+    11
+   ],
+   [
+    "gekauft",
+    "günstiges Top gekauft. Palina hat ein",
+    325,
+    333,
+    5.14,
+    9
+   ],
+   [
+    "video",
+    "Video teilt, indem ihr liked oder indem",
+    119,
+    126,
+    5.13,
+    8
+   ],
+   [
+    "jeden",
+    "Schaut es euch auf jeden Fall an. Wir",
+    183,
+    190,
+    5.62,
+    7
+   ],
+   [
+    "letzte",
+    "Letzte Woche war mein Geburtstag am 11.",
+    35,
+    42,
+    4.7,
+    4
+   ],
+   [
+    "bar",
+    "dann haben wir uns in eine Bar gesetzt",
+    916,
+    921,
+    4.55,
+    4
+   ],
+   [
+    "brille",
+    "Sonnenfinsternis Brille zu finden. Was wie sich herausgestellt hat,",
+    813,
+    823,
+    4.23,
+    4
+   ],
+   [
+    "café",
+    "und dann haben wir uns in einem Café",
+    388,
+    396,
+    4.23,
+    4
+   ],
+   [
+    "besucht",
+    "Optiker und Geschäfte besucht haben, haben wir immerhin deutlich deutlich",
+    880,
+    891,
+    4.67,
+    3
+   ],
+   [
+    "erinnerung",
+    "nicht wirklich so in Erinnerung war.",
+    670,
+    677,
+    4.65,
+    3
+   ],
+   [
+    "geschmeckt",
+    "sehr gut geschmeckt, besonders die Dumplings, also kann ich auch dieses",
+    774,
+    782,
+    4.17,
+    3
+   ],
+   [
+    "eigenen",
+    "eigenes Zimmer mit einer eigenen Küche",
+    70,
+    78,
+    3.88,
+    3
+   ],
+   [
+    "chinesisches",
+    "Und das war ein kleines chinesisches",
+    720,
+    728,
+    3.81,
+    3
    ],
    [
     "gegenstände",
@@ -18951,117 +19950,11 @@
     2
    ],
    [
-    "aquarium",
-    "gibt es auch ein Aquarium. Es ist kein",
-    585,
-    592,
-    3.48,
-    7
-   ],
-   [
-    "sonnenfinsternis",
-    "am 12. August, war die Sonnenfinsternis.",
-    799,
-    808,
-    3.09,
-    6
-   ],
-   [
-    "geschmeckt",
-    "sehr gut geschmeckt, besonders die Dumplings, also kann ich auch dieses",
-    774,
-    782,
-    3.57,
-    3
-   ],
-   [
-    "brillen",
-    "nie damit gerechnet, dass solche Brillen",
-    862,
-    870,
-    3.52,
-    2
-   ],
-   [
-    "palina",
-    "Und Palina, meine Partnerin und ich, wir",
-    41,
-    50,
-    2.4,
-    12
-   ],
-   [
-    "patreon",
-    "Dankeschön an alle unsere Patreon Subscriber.",
-    99,
-    107,
-    2.56,
-    4
-   ],
-   [
-    "secondhand",
-    "waren mehrere Secondhand-Geschäfte und dort haben wir dann beide ein sehr",
-    319,
-    329,
-    2.65,
-    3
-   ],
-   [
-    "bananenbrot",
-    "auch ein Stück Bananenbrot kostenlos dazu bekommen. Das war sehr nett und",
-    536,
-    545,
-    2.11,
-    3
-   ]
-  ],
-  "kx": [
-   [
-    "gab",
-    "kleinen Snack gekauft. Am Abend gab es",
-    345,
-    353,
-    5.54,
-    7
-   ],
-   [
-    "hatten",
-    "und einem eigenen Bad hatten, aber alles",
-    73,
-    81,
-    5.52,
-    7
-   ],
-   [
-    "geschäfte",
-    "waren mehrere Secondhand-Geschäfte und dort haben wir dann beide ein sehr",
-    319,
-    329,
-    4.44,
-    4
-   ],
-   [
-    "café",
-    "und dann haben wir uns in einem Café",
-    388,
-    396,
-    4.23,
-    4
-   ],
-   [
     "nirgendwo",
     "nirgendwo mehr. Sie waren überall ausverkauft. Wir haben bestimmt 15",
     822,
     831,
     4.12,
-    2
-   ],
-   [
-    "meiste",
-    "brav und sie schläft die meiste Zeit.",
-    247,
-    254,
-    4.08,
     2
    ],
    [
@@ -19073,12 +19966,52 @@
     2
    ],
    [
-    "gemietet",
-    "Wohnung gemietet. Das war in einem Hostel, wo wir unser",
-    64,
-    74,
-    3.47,
+    "jam",
+    "Mein Name ist Jam. Ich spreche nicht",
+    19,
+    29,
+    3.4,
     2
+   ],
+   [
+    "snack",
+    "kleinen Snack gekauft. Am Abend gab es",
+    345,
+    353,
+    3.39,
+    2
+   ],
+   [
+    "industriegebiet",
+    "im Industriegebiet in dieses Restaurant gegangen. Wir hatten dann dort",
+    758,
+    769,
+    3.31,
+    2
+   ],
+   [
+    "optiker",
+    "Optiker und Geschäfte besucht haben, haben wir immerhin deutlich deutlich",
+    880,
+    891,
+    3.18,
+    2
+   ],
+   [
+    "queer",
+    "in eine Queer Bar gehen. Die, die wir",
+    999,
+    1005,
+    3.17,
+    2
+   ],
+   [
+    "bananenbrot",
+    "auch ein Stück Bananenbrot kostenlos dazu bekommen. Das war sehr nett und",
+    536,
+    545,
+    2.11,
+    3
    ],
    [
     "negroni",
@@ -19089,20 +20022,45 @@
     3
    ],
    [
+    "weile",
+    "ganze Weile mit Kisa draußen spazieren",
+    223,
+    228,
+    2.89,
+    2
+   ],
+   [
     "msg",
     "besonders gut, weil er mit MSG war.",
     1054,
     1064,
     2.84,
     2
+   ],
+   [
+    "glück",
+    "es zu wenig davon gibt. Aber Glück im",
+    873,
+    881,
+    2.11,
+    2
+   ],
+   [
+    "schatzsuche",
+    "Schatzsuche, durch die verschiedenen Stände zu gehen,",
+    480,
+    486,
+    2.97,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.09322033898305085,
+  "vocv": 2,
   "tx": "Hallo und herzlich willkommen zu einer neuen Folge von Chill. Mein Name ist Jam. Ich spreche nicht ganz so langsam und ihr lernt schnell. Heute erzähle ich euch von meinem Geburtstag in Lissabon. Letzte Woche war mein Geburtstag am 11. August. Und Palina, meine Partnerin und ich, wir sind zusammen mit Kisa, unserer Hündin, vom 10. August bis zum 13. August nach Lissabon gefahren. Wir haben dort für die Tage eine kleine Wohnung gemietet. Das war in einem Hostel, wo wir unser eigenes Zimmer mit einer eigenen Küche und einem eigenen Bad hatten, aber alles ganz klein. Palina und ich, wir haben … ein zusätzliches Video pro Monat. Es gibt jetzt auf Patreon auch eine neue Kategorie, die ihr auswählen könnt. Ihr bekommt dann einmal im Monat eine Originalzeichnung von mir oder von Palina in der Post. Dafür gibt es nur 15 Plätze, weil wir nicht unendlich viel zeichnen können, aber wenn euch Kunst interessiert, dann ist das vielleicht für euch interessant. Schaut es euch auf jeden Fall an. Wir sind in jedem Fall sehr, sehr dankbar. Das letzte Mal, als wir da waren, waren wir nicht besonders von Lissabon beeindruckt. Uns hat Porto deutlich besser gefallen. Aber wir hatten auch nicht genug … wir beide keinen Sonnenbrand bekommen. Und dann haben wir einfach viel geschwitzt. Irgendwann akzeptiert man einfach, dass man den ganzen Tag über schweißgebadet ist. Als wir Kisa dann zurück in die Wohnung gebracht haben mit genug Wasser für den Rest des Nachmittags, haben Palina und ich uns dann auf den Weg in die Innenstadt gemacht. Wir hatten keinen richtigen Plan. Eine unserer Lieblingsbeschäftigungen in einer neuen Stadt ist einfach wild drauf loszulaufen. Immer der Nase nach, nach dem Gefühl und dann einfach zu schauen, was man so findet. Was wir an diesem Tag gefunden haben, waren … mit Kisa. Im Café habe ich auch das Paket ausgepackt, das meine Eltern mir geschickt haben mit ein paar kleinen Geschenken, einer Geburtstagskarte und am allerwichtigsten ein neues Spielzeug für Kisa. Den Hauptteil des Tages haben wir an zwei verschiedenen Orten verbracht. Zuerst waren wir auf einem Markt, um genau zu sein, auf einem Flohmarkt. Also ein Ort, wo ganz viele verschiedene Personen gebrauchte Gegenstände oder selbstgemachte Gegenstände verkaufen. Es gab dort alles Mögliche, Schmuck, Kleidung, Geschirr, alte Elektronik und so weiter. Alles, was man sich vorstellen kann, was man … eine Pause machen und haben uns dann in einem kleinen Café auf dem Weg einen Espresso Tonic gekauft, um uns zu erfrischen. Palina hat der Person, die dort gearbeitet hat, gesagt, dass es mein Geburtstag ist und dann haben wir auch ein Stück Bananenbrot kostenlos dazu bekommen. Das war sehr nett und auch sehr lecker. Ich mochte früher Bananen überhaupt nicht, aber das hat sich jetzt in letzter Zeit geändert. Inzwischen mag ich Bananen, besonders Bananenbrot. Ich weiß nicht, auf Instagram habt ihr es vielleicht schon gesehen, dass ich jetzt manchmal Bananenbrot backe. Als Kind bin ich … Fall empfehlen. Aber macht nicht den Fehler, den wir gemacht haben, und geht nicht am Nachmittag dorthin. Das Einzige, was mir an dem Aquarium nicht wirklich gefallen hat, war die riesige Menschenmenge darin. Vor allem die riesige Menge an kreischenden und schreienden Kindern. Es war sehr laut. Komisch, dass mir das aus meinen Kindheitserinnerungen nicht wirklich so in Erinnerung war. Ich würde also vorschlagen, eher am Vormittag zu gehen, früher am Tag. Ich glaube, dass dann vielleicht weniger andere Personen dort sind und vor allem weniger Kinder. Das Aquarium war kein günstiger Spaß. … dann dort Dumplings, eine Suppe und Aubergine mit Chiliöl und Knoblauch. Und es hat sich gelohnt, es hat sehr, sehr gut geschmeckt, besonders die Dumplings, also kann ich auch dieses Lokal sehr empfehlen. Es ist mein persönlicher Favorit für chinesisches Essen in Lissabon. Und das war dann mein Geburtstag. Daraufhin sind wir dann wieder zurück in unsere Wohnung, haben Hallo zu Kisa gesagt und sind mit ihr rausgegangen, damit sie noch ein bisschen laufen kann. Am nächsten Tag, am 12. August, war die Sonnenfinsternis. Und wir haben die erste Hälfte des Tages damit verbracht, wie wild noch … haben wir immerhin deutlich deutlich mehr von Lissabon gesehen als vorher. Das heißt, Palina und ich haben jetzt hoffentlich ein bisschen eine bessere ein besseres Verständnis von dieser Stadt. Da wir keine Brillen finden konnten, haben wir uns dann entschieden, nach unten an die Küste zu fahren und dort eine Pokébowl zu kaufen, im Schatten der Bäume Abend zu essen und dann haben wir uns in eine Bar gesetzt am Ufer und haben ein Bier getrunken und den anderen Leuten dabei zugesehen, wie sie sich die Sonnenfinsternis angesehen haben. Und wir haben es letztendlich auch gesehen. Wir haben … Drama Club, aber leider sind wir dann dort aufgetaucht und haben gemerkt, die Bar ist geschlossen. Eigentlich sollte sie geöffnet sein, aber ich habe dann hinterher auf Instagram gesehen, dass sie genau an dem Tag nicht geöffnet war. Wir mussten dann also improvisieren und haben ein kleines Lokal direkt gegenüber von der Queer Bar ausprobiert. Das war ein koreanisches Lokal, das Cocktails und kleine Snacks angeboten hat. Und dort hatte ich dann richtig Glück, denn ich habe direkt den besten Negroni und das beste Kimchi, dass ich bisher probiert habe, bekommen. Der Negroni war besonders gut, … haben wir uns ein Charcuterie-Board gemacht und haben \"The Triplets of Belleville\" gesehen. Das ist ein französischer animierter Film, der uns beiden auch sehr, sehr gut gefallen hat. Und das war der gesamte Ausflug nach Lissabon, vom 10. bis zum 13. August. Und das war dieses Video. Ich hoffe, dass euch dieses Video gefallen hat. Schreibt unten in die Kommentare, ob ihr schon mal in Lissabon wart, was euch dort am besten gefallen hat und wenn ihr noch nicht dort wart, was ihr dort gerne sehen würdet. Vielen, vielen Dank fürs Zuschauen. Wir sehen uns im nächsten Video und bis dahin Jam out.",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.10248447204968944,
-  "vocv": 2
+  "src": "auto"
  },
  "EqMkbXRhkQ8": {
   "channel": "Miffy - Deutsch",
@@ -22296,7 +23254,7 @@
  "-y1rxt6wd2c": {
   "channel": "Natürlich German",
   "lang": "de",
-  "checked": "2026-11-24T03:31:56+00:00",
+  "checked": "2026-11-29T21:24:36+00:00",
   "title": "The Story of Wicked Frederick (famous German children's book)│Total Beginner German",
   "duration": 618,
   "published": "20220618",
@@ -22326,20 +23284,28 @@
     27
    ],
    [
-    "buch",
-    "das ist ein buch ein buch für kinder",
-    0,
-    13,
-    5.22,
-    8
-   ],
-   [
     "liegt",
     "quält die katze auf der katze liegt ein",
     206,
     220,
-    5.55,
+    5.2,
     5
+   ],
+   [
+    "geht",
+    "und friedrich geht zu dem hund",
+    285,
+    294,
+    5.65,
+    4
+   ],
+   [
+    "stuhl",
+    "auf friedrichs stuhl das ist der stuhl",
+    487,
+    497,
+    4.28,
+    9
    ],
    [
     "bein",
@@ -22350,6 +23316,14 @@
     8
    ],
    [
+    "böse",
+    "das ist friedrich und friedrich ist böse",
+    79,
+    90,
+    4.74,
+    6
+   ],
+   [
     "schmerzen",
     "der hund hat schmerzen schmerzen der hund hat schmerzen und dann",
     326,
@@ -22358,20 +23332,12 @@
     6
    ],
    [
-    "schlägt",
-    "schlägt er erschlägt die vögel die vögel",
-    185,
-    197,
-    4.59,
-    5
-   ],
-   [
-    "vögel",
-    "tieren die vögel der hahn die katze",
-    129,
-    140,
-    4.31,
-    5
+    "buch",
+    "das ist ein buch ein buch für kinder",
+    0,
+    13,
+    4.07,
+    8
    ],
    [
     "treppe",
@@ -22382,36 +23348,20 @@
     5
    ],
    [
-    "trinkt",
-    "hund trinkt wasser der hund trinkwasser",
-    279,
-    292,
-    4.07,
-    4
+    "vögel",
+    "tieren die vögel der hahn die katze",
+    129,
+    140,
+    3.88,
+    5
    ],
    [
-    "weint",
-    "gretchen und weint gretchen weint denn friedrich",
-    232,
-    246,
-    3.89,
+    "bäume",
+    "und hier sind bäume kleine bäume und die",
+    457,
+    468,
+    4.1,
     4
-   ],
-   [
-    "stühle",
-    "friedrich macht die stühle er macht die",
-    97,
-    106,
-    3.79,
-    4
-   ],
-   [
-    "peitsche",
-    "hat eine peitsche eine peitsche da ist die falsche und",
-    240,
-    255,
-    3.4,
-    11
    ],
    [
     "gretchen",
@@ -22422,20 +23372,36 @@
     5
    ],
    [
-    "flügen",
-    "die fliegen und er fängt die flügen und",
-    144,
-    152,
-    3.41,
-    3
-   ],
-   [
     "quält",
     "quält die tiere das und das das sind die tiere und er",
     112,
     130,
-    3.21,
+    3.58,
     3
+   ],
+   [
+    "blutet",
+    "blutet das blut kommt aus dem bein das",
+    357,
+    367,
+    3.37,
+    3
+   ],
+   [
+    "hunger",
+    "nur hunger aber auch durst und hunger und durst also ist",
+    516,
+    533,
+    3.45,
+    2
+   ],
+   [
+    "peitsche",
+    "hat eine peitsche eine peitsche da ist die falsche und",
+    240,
+    255,
+    2.97,
+    11
    ],
    [
     "struwwelpeter",
@@ -22456,6 +23422,14 @@
     4
    ],
    [
+    "lässt",
+    "weint und friedrich friedrich lässt er",
+    376,
+    387,
+    5.76,
+    3
+   ],
+   [
     "weg",
     "die peitsche los und der hund rennt weg",
     386,
@@ -22464,11 +23438,51 @@
     3
    ],
    [
-    "stuhl",
-    "auf friedrichs stuhl das ist der stuhl",
-    487,
-    497,
-    4.28,
+    "schreibt",
+    "schreibt es schreibt es unten in die",
+    575,
+    582,
+    5.25,
+    3
+   ],
+   [
+    "kleiner",
+    "immer kleiner die bäume werden immer kleiner",
+    467,
+    477,
+    4.94,
+    3
+   ],
+   [
+    "arzt",
+    "ist der arzt der arzt gibt friedrich",
+    429,
+    438,
+    4.86,
+    3
+   ],
+   [
+    "weint",
+    "gretchen und weint gretchen weint denn friedrich",
+    232,
+    246,
+    4.32,
+    6
+   ],
+   [
+    "trinkt",
+    "hund trinkt wasser der hund trinkwasser",
+    279,
+    292,
+    4.76,
+    5
+   ],
+   [
+    "schlägt",
+    "schlägt er erschlägt die vögel die vögel",
+    185,
+    197,
+    4.65,
     5
    ],
    [
@@ -22476,7 +23490,23 @@
     "tritt den hund er schlägt und er tritt",
     301,
     312,
-    4.75,
+    4.7,
+    4
+   ],
+   [
+    "tiere",
+    "quält die tiere das und das das sind die tiere und er",
+    112,
+    130,
+    4.61,
+    4
+   ],
+   [
+    "katze",
+    "der hahn die katze friedrich fängt er",
+    131,
+    144,
+    4.49,
     4
    ],
    [
@@ -22488,20 +23518,44 @@
     4
    ],
    [
-    "rennt",
-    "die peitsche los und der hund rennt weg",
-    386,
-    399,
-    3.87,
-    3
+    "wurst",
+    "friedrichs wurst das ist die wurst und der hund hat nicht",
+    508,
+    520,
+    4.1,
+    2
    ],
    [
-    "blutet",
-    "blutet das blut kommt aus dem bein das",
-    357,
-    367,
-    3.32,
+    "reisst",
+    "",
+    0,
+    0,
+    4.06,
     2
+   ],
+   [
+    "durst",
+    "auch durst und hunger und durst also ist",
+    519,
+    533,
+    3.75,
+    2
+   ],
+   [
+    "beisst",
+    "",
+    0,
+    0,
+    3.73,
+    2
+   ],
+   [
+    "gemein",
+    "quält die tiere er ist gemein zu den",
+    123,
+    132,
+    4.15,
+    1
    ],
    [
     "cook",
@@ -22512,11 +23566,19 @@
     1
    ],
    [
-    "erschlägt",
-    "erschlägt die vögel die vögel tot",
-    187,
-    197,
-    2.84,
+    "tisch",
+    "der hund geht's zum tisch und sitzt auf friedrichsplatz",
+    476,
+    493,
+    3.52,
+    1
+   ],
+   [
+    "kinderbuch",
+    "kinderbuch in deutschland heute zeige ich euch",
+    49,
+    60,
+    3.42,
     1
    ],
    [
@@ -22528,12 +23590,13 @@
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.08626198083067092,
+  "vocv": 2,
   "tx": "das ist ein buch ein buch für kinder das buch ist schon sehr alt sehr alt das buch wurde 1845 geschrieben das buch heißt der struwwelpeter das ist der name von dem buch der struwwelpeter und das ist er das ist der struwwelpeter das buch war ein beliebtes kinderbuch in deutschland heute zeige ich euch eine geschichte aus dem buch die geschichte vom bösen friedrich das ist friedrich das ist friedrich und friedrich ist böse er ist böse er ist nicht nett nein er ist böse friedrich macht die stühle er macht die stühle kaputt er macht dich stühle kaputt und friedrich quält die tiere das und das das sind die tiere und er quält die tiere er ist gemein zu den tieren die vögel der hahn die katze friedrich fängt er fängt die fliegen die fliegen und er fängt die flügen und er reist er reißt den flügen die flügel aus da da guckt er fängt die flügen und reißt ihnen die flügel aus er macht die stühle kaputt und vögel tot und friedrich schlägt er erschlägt die vögel die vögel tot die vögel sind tot das war friedrich und friedrich quält die katze auf der katze liegt ein stein das ist ein stein und der stein liegt auf der katze dass das ist gretchen das ist friedrich das ist gretchen und gretchen und weint gretchen weint denn friedrich hat eine peitsche eine peitsche da ist die falsche und friedrich schlägt gretchen mit der peitsche hier läuft friedrich die treppe hoch er läuft die treppe die treppe hoch mit der peitsche in der hand hier oben ist ein hund der hund trinkt wasser der hund trinkwasser und friedrich geht zu dem hund und er schlägt den hund mit der peitsche und er tritt den hund er schlägt und er tritt den hund friedrich schlägt den hund friedrich tritt tritt den hund hier vertritt den hund der hund heult der hund hall für der hund hat schmerzen schmerzen der hund hat schmerzen und dann beißt der hund friedrich in das bein in das bein er weist friedrich cook er beißt friedrich in das bein das bein blutet das blut kommt aus dem bein das bein blutet und friedrich schreit friedrich schreit und er weint er weint und friedrich friedrich lässt er lässt die peitsche los friedrich lässt die peitsche los und der hund rennt weg der hund rennt mit der peitsche im mund weg er rennt mit der peitsche im mund weg und jetzt hat friedrich schmerzen jetzt hat friedrich schmerzen im bein ja im bein und friedrich muss ins red friedrich liegt im bett mit schmerzen das ist der arzt der arzt gibt friedrich medizin zum trinken der arzt hat medizin für friedrich hier geht eine treppe runter hier geht eine treppe runter und hier sind bäume kleine bäume und die bäume werden immer kleiner die bäume werden immer kleiner und was macht der hund der hund geht's zum tisch und sitzt auf friedrichsplatz auf friedrichs stuhl das ist der stuhl und der hund sitzt auf friedrichs stuhl und der hund ist friedrichs kuchen das ist der kuchen und der hund ist friedrichs wurst das ist die wurst und der hund hat nicht nur hunger aber auch durst und hunger und durst also ist der hund und trinkt der hund und der hund trinkt auch den wein trinkt den wein hier über dem stuhl liegt die peitsche hier über dem stuhl liegt die peitsche und jetzt geht es dem hund gut und friedrich schlecht und das ist die geschichte vom bösen friedrich was denkt ihr über die geschichte vom bösen friedrich schreibt es schreibt es unten in die kommentare wenn euch das video gefallen hat dann drückt auf den daumen nach oben bis zum nächsten video",
   "gist": "w",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.08626198083067092,
-  "vocv": 2
+  "src": "auto"
  },
  "Sy1KeCG91vM": {
   "channel": "Deutsch verstehen",
@@ -44869,7 +45932,7 @@
  "RLmNIaK8R_I": {
   "channel": "Deutsch für Euch",
   "lang": "de",
-  "checked": "2026-11-23T18:16:13+00:00",
+  "checked": "2026-11-29T21:08:15+00:00",
   "title": "MINDESTENS, WENIGSTENS or ZUMINDEST? (B1) | Vokabelspritze || Deutsch Für Euch 132",
   "duration": 976,
   "published": "20210610",
@@ -44915,12 +45978,12 @@
     6
    ],
    [
-    "brauche",
-    "ich brauche mindestens eine woche urlaub",
-    350,
-    364,
-    4.76,
-    2
+    "nächste",
+    "wenigstens habe ich nächste woche urlaub",
+    695,
+    701,
+    4.55,
+    3
    ],
    [
     "liter",
@@ -44939,6 +46002,14 @@
     2
    ],
    [
+    "hause",
+    "wasser zu hause kein problem wenn die",
+    334,
+    341,
+    3.56,
+    4
+   ],
+   [
     "mindest",
     "urlaub mindestgröße mindest ist der superlativ auf minder superlativ ist the",
     363,
@@ -44947,12 +46018,12 @@
     3
    ],
    [
-    "superlative",
-    "die superlative bis solide rally in den city and gern",
-    403,
-    424,
-    2.92,
-    2
+    "urlaub",
+    "ich brauche mindestens eine woche urlaub",
+    350,
+    364,
+    2.72,
+    5
    ],
    [
     "superlativ",
@@ -44960,7 +46031,7 @@
     387,
     404,
     2.57,
-    2
+    4
    ]
   ],
   "kx": [
@@ -44973,12 +46044,44 @@
     5
    ],
    [
-    "urlaub",
-    "ich brauche mindestens eine woche urlaub",
-    350,
-    364,
-    4.83,
-    5
+    "drei",
+    "drei stunden arbeiten es bleibt mindestens endes kontext ist",
+    281,
+    303,
+    5.72,
+    4
+   ],
+   [
+    "gesagt",
+    "das hat zumindest der chef gesagt",
+    493,
+    498,
+    5.68,
+    4
+   ],
+   [
+    "the",
+    "wasser zuhause home for the mount",
+    309,
+    324,
+    5.62,
+    4
+   ],
+   [
+    "stunden",
+    "drei stunden arbeiten es bleibt mindestens endes kontext ist",
+    281,
+    303,
+    5.36,
+    4
+   ],
+   [
+    "lassen",
+    "für linguistik lassen in between er sind",
+    419,
+    429,
+    5.76,
+    3
    ],
    [
     "zuhause",
@@ -44986,6 +46089,14 @@
     309,
     324,
     4.77,
+    1
+   ],
+   [
+    "möchte",
+    "möchte mindestens zehn prozent mehr geld",
+    344,
+    350,
+    4.7,
     1
    ],
    [
@@ -45002,6 +46113,22 @@
     414,
     424,
     4.62,
+    1
+   ],
+   [
+    "respekt",
+    "respekt mindestens mindestens ",
+    768,
+    780,
+    4.62,
+    1
+   ],
+   [
+    "medizin",
+    "die medizin und jetzt lerne ich auch",
+    2,
+    6,
+    4.56,
     1
    ],
    [
@@ -45029,6 +46156,14 @@
     1
    ],
    [
+    "dateien",
+    "dateien konferenz traf ich habe noch mindestens vier liter",
+    318,
+    338,
+    4.1,
+    1
+   ],
+   [
     "hugo",
     "um hugo boss in just the way you lie ich",
     340,
@@ -45045,14 +46180,6 @@
     1
    ],
    [
-    "carlos",
-    "herr reuter hier ist carlos gib nicht",
-    0,
-    4,
-    4.07,
-    1
-   ],
-   [
     "reuter",
     "herr reuter hier ist carlos gib nicht",
     0,
@@ -45066,6 +46193,14 @@
     340,
     350,
     3.53,
+    1
+   ],
+   [
+    "turn",
+    "erling der superlative additivs to turn",
+    423,
+    433,
+    3.5,
     1
    ],
    [
@@ -45101,6 +46236,14 @@
     1
    ],
    [
+    "mobilfunknetze",
+    "bartling mobilfunknetze tat lässt aber zumindest selbst da das mindestens so",
+    453,
+    465,
+    2.88,
+    1
+   ],
+   [
     "comparative",
     "highest comparative mindest mindest ist die superlative",
     391,
@@ -45123,14 +46266,23 @@
     956,
     2.59,
     1
+   ],
+   [
+    "additivs",
+    "erling der superlative additivs to turn",
+    423,
+    433,
+    2.55,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.09550561797752809,
+  "vocv": 2,
   "tx": "herr reuter hier ist carlos gib nicht die medizin und jetzt lerne ich auch deutsch den ich mich dann nach deutschland fahren und jetzt ihr seht deutsch für euch hallo leute mindestens wenigstens 1000 sein oder wenigstens zumindest mindestens mindestens so ich muss noch mindestens drei stunden arbeiten es bleibt mindestens endes kontext ist 30 uhr mindestens noch drei stunden 3 ich habe noch mindestens vier liter wasser zuhause home for the mount dateien konferenz traf ich habe noch mindestens vier liter wasser zu hause kein problem wenn die zombies kommen überleben wir zwei tage um hugo boss in just the way you lie ich möchte mindestens zehn prozent mehr geld ich brauche mindestens eine woche urlaub an education mindestens eine woche urlaub mindestgröße mindest ist der superlativ auf minder superlativ ist the highest comparative mindest mindest ist die superlative bis solide rally in den city and gern für linguistik lassen in between er sind erling der superlative additivs to turn it into network der konzern its own the independent mindestens das casting gesehen haben es wenigstens bartling mobilfunknetze tat lässt aber zumindest selbst da das mindestens so zumindest sometimes zumindest kenne mindestens ich brauche mindestens eine woche urlaub hey ich glaube das ist kein problem das hat zumindest der chef gesagt zumindest ließ zumindest hat dass der chef gesagt das ist zumindest was ich gehört habe das habe ich zumindest gehört das hab ich zumindest gehört das ist zumindest meine meinung naja das hat er zumindest gesagt aber kontext das hat er zumindest gesagt aber ich glaube das ist nicht die ganze wahrheit wenigstens wenigstens wenigstens ich arbeite noch mindestens drei stunden aber wenigstens kann ich danach nach hause natürlich wäre es aber prima sind es mindestens ich muss noch mindestens drei stunden arbeiten aber wenigstens kann ich danach nach hause ja diese woche war anstrengend aber wenigstens habe ich nächste woche urlaub wenigstens die sind wenigstens so wenig immerhin wenigstens immerhin naja immerhin kann ich danach nach hause immerhin habe ich nächste woche urlaub so zusammen mindestens wenigstens respekt mindestens mindestens mindestens wenigstens wenigstens immerhin wenigstens zdf juli na zoo was extra der rollladen bis zum nächsten mal tschüss",
   "gist": "w",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.09550561797752809,
-  "vocv": 2
+  "src": "auto"
  },
  "KEuq7j_B6_w": {
   "channel": "Get Germanized",
@@ -172412,6 +173564,860 @@
   "vocv": 2,
   "tx": "Maries Tagesablauf Marie wacht morgens um 5:30 Uhr auf draußen ist es noch nicht hell meistens hört sie die Vögel singen zuerst geht Marie ins Bad sie putzt sich die Zähne und wäscht ihr Gesicht danach duscht Marie das Duschen macht sie munter und gibt dir Energie oft wäscht sie dabei auch ihre Haare anschließend meditiert sie für 30 Minuten das macht sie gern auf dem Balkon an der frischen Luft etwa 6:30 Uhr macht sich Marie Frühstück sie trinkt zuerst ein Glas Saft und isst ein Brot dazu brätt sie sich ein Spiegelei das Ei is Marie mit dem Brot danach trinkt sie eine Tasse Kaffee der Kaffee hilft ihr den Tag zu beginnen danach schminkt sich Marie ein wenig sie benutzt gern Lippenstift etwa 77:15 Uhr zieht sich Marie an und macht sich bereit für die Arbeit um 7:40 Uhr macht sie sich dann auf den Weg sie fährt mit dem Bus zur Arbeit Marie arbeitet als Architektin in einem Büro sie plant neue Gebäude und zeichnet Pläne in der Mittagspause geht sie gern in ein kleines Restaurant oft kommen ihre Kollegen auch mit nach der Arbeit geht sie einkaufen sie kauft frisches Gemüse Getränk und alles was sie braucht zu Hause ordnet Marie dann Ihre Einkäufe manche Sachen stellt sie in den Kühlschrank andere in die Schränke Marie telefoniert dann regelmäßig mit ihren Eltern oder mit einer Freundin gern redet sie ein oder zwei Stunden am Telefon am Nachmittag trifft sie sich manchmal mit einem Freund im Kaffee sie erzählt ihm von ihrem Tag am Abend macht Marie manchmal Sport sie nimmt mit anderen Leuten an einem Kurs teil im Sommer geht sie aber am liebsten schwimmen sie liebt das Schwimmen mehr als anderen Sport um 7 oder 8 Uhr abends macht sie sich ein leichtes Essen normalerweise einen Salat das Abendessen genießt Marie besonders später beantwortet sie iher Nachrichten und Emails manchmal muss sie noch etwas für ihre Arbeit machen danach schaut sie entspannt einen Film oder eine Serie das macht sie aber nicht jeden Abend vor dem Schlafen liest sie noch ein Buch beim Lesen wird sie manchmal müde um 22 Uhr macht Marie sich fertig und geht ins Bett wichtige Vokabeln Aufwachen to wake up Marie wacht morgens um 5:30 Uhr auf sich die Zähne putzen to brush ones teeth sie putzt sich die Zähne und wäscht ihr Gesicht das Gesicht waschen oder die Haare waschen wash oft wäscht sie dabei auch ihre Haare meditieren to meditate anschließend meditiert sie für 30 Minuten sich Frühstück machen to prepare breakfast etwa 6:30 macht sich Marie Frühstück sich ein Ei braten to Fry an egg dazu brätt sie sich ein Spiegelei sich schminken bedeutet to apply Make-up danach schminkt sich Marie ein wenig sich bereit machen für etwas to get ready for something etwa 77:15 Uhr zieht sich Marie an und macht sich bereit für die Arbeit sich auf den Weg machen bedeutet sein Weg beginnen to set off um 7:40 Uhr macht sie sich dann auf den Weg planen und zeichnen plan and draw sie plant neue Gebäude und zeichnet Pläne an einem teilnehmen sie nimmt mit anderen Leuten an einem Kursteil",
   "gist": "w",
+  "status": "ok",
+  "src": "auto"
+ },
+ "LBsRHVX7aqo": {
+  "channel": "German Stories for Beginners",
+  "lang": "de",
+  "checked": "2026-11-29T20:55:58+00:00",
+  "title": "Learn German with a Day in the Park | Easy A1 Story",
+  "duration": 714,
+  "published": "20261129",
+  "spoken": "de",
+  "spoken_v": 2,
+  "pace": 87.9,
+  "rare": 0.078,
+  "var": 0.6428,
+  "cl": null,
+  "speech_s": 577.2,
+  "tokens": 846,
+  "kw": [
+   [
+    "the",
+    "remember new words. At the end, you take",
+    8,
+    14,
+    5.62,
+    20
+   ],
+   [
+    "gehe",
+    "Heute gehe ich in den Park.",
+    99,
+    107,
+    5.65,
+    16
+   ],
+   [
+    "schön",
+    "Das Wetter ist sehr schön. Weather is very nice.",
+    109,
+    120,
+    5.52,
+    15
+   ],
+   [
+    "menschen",
+    "Im Park sehe ich viele Menschen.",
+    146,
+    153,
+    5.21,
+    14
+   ],
+   [
+    "grüne",
+    "Ich sehe viele grüne Bäume. I see many green trees.",
+    179,
+    192,
+    4.75,
+    6
+   ],
+   [
+    "blau",
+    "Der Himmel ist blau. The sky is blue.",
+    127,
+    136,
+    4.65,
+    6
+   ],
+   [
+    "nachmittag",
+    "Der Nachmittag. Afternoon.",
+    59,
+    66,
+    4.56,
+    6
+   ],
+   [
+    "singen",
+    "Die Vögel singen schön. The birds sing beautifully.",
+    232,
+    243,
+    4.56,
+    6
+   ],
+   [
+    "park",
+    "Heute gehe ich in den Park.",
+    99,
+    107,
+    3.97,
+    18
+   ],
+   [
+    "apfel",
+    "Nach einer Weile esse ich einen Apfel.",
+    260,
+    269,
+    4.03,
+    11
+   ],
+   [
+    "blume",
+    "Der Baum. Die Blume. Flower.",
+    36,
+    44,
+    3.94,
+    10
+   ],
+   [
+    "vögel",
+    "Ich höre die Vögel. I hear the birds.",
+    223,
+    233,
+    3.88,
+    8
+   ],
+   [
+    "sonne",
+    "Die Sonne. Son.",
+    68,
+    74,
+    3.51,
+    10
+   ],
+   [
+    "hause",
+    "Am Nachmittag gehe ich nach Hause.",
+    289,
+    298,
+    3.56,
+    4
+   ],
+   [
+    "today",
+    "Today I go to the Park.",
+    103,
+    110,
+    3.56,
+    4
+   ],
+   [
+    "ball",
+    "Kinder spielen mit einem Ball. Children are playing with a B.",
+    212,
+    224,
+    3.12,
+    4
+   ],
+   [
+    "gras",
+    "Die Blume. Das Gras. Gras.",
+    43,
+    51,
+    2.76,
+    12
+   ],
+   [
+    "himmel",
+    "Der Himmel ist blau. The sky is blue.",
+    127,
+    136,
+    2.35,
+    7
+   ],
+   [
+    "weile",
+    "die Weile. Die Weile. Der Nachmittag.",
+    56,
+    64,
+    2.89,
+    6
+   ],
+   [
+    "wetter",
+    "Das Wetter ist sehr schön. Weather is very nice.",
+    109,
+    120,
+    2.76,
+    4
+   ]
+  ],
+  "kx": [
+   [
+    "bank",
+    "Die Bank. Bench.",
+    24,
+    30,
+    4.91,
+    13
+   ],
+   [
+    "spielen",
+    "Kinder spielen mit einem Ball. Children are playing with a B.",
+    212,
+    224,
+    5.42,
+    12
+   ],
+   [
+    "sehe",
+    "Im Park sehe ich viele Menschen.",
+    146,
+    153,
+    5.69,
+    10
+   ],
+   [
+    "weg",
+    "should know. Der Weg. Path.",
+    16,
+    25,
+    5.67,
+    10
+   ],
+   [
+    "hund",
+    "Die Sonne. Der Hund. Dog.",
+    73,
+    80,
+    4.86,
+    9
+   ],
+   [
+    "kinder",
+    "Kinder spielen mit einem Ball. Children are playing with a B.",
+    212,
+    224,
+    5.27,
+    7
+   ],
+   [
+    "scheint",
+    "Die Sonne scheint. Sun shining.",
+    119,
+    128,
+    4.55,
+    6
+   ],
+   [
+    "sarah",
+    "Sarah. My name is Sarah.",
+    92,
+    100,
+    4.28,
+    5
+   ],
+   [
+    "vogel",
+    "Der Vogel. Bird.",
+    81,
+    87,
+    4.45,
+    4
+   ],
+   [
+    "apple",
+    "After a while, I eat an apple.",
+    264,
+    274,
+    4.54,
+    3
+   ],
+   [
+    "story",
+    "through a story repeated in different",
+    4,
+    9,
+    4.52,
+    3
+   ],
+   [
+    "are",
+    "Some people are running. Einige Menschen laufen.",
+    162,
+    174,
+    4.29,
+    3
+   ],
+   [
+    "buch",
+    "Ich lese ein Buch. I read a book.",
+    251,
+    261,
+    4.07,
+    7
+   ],
+   [
+    "bunt",
+    "Die Blumen sind bunt. Die flowers are colorful.",
+    191,
+    201,
+    4.06,
+    6
+   ],
+   [
+    "schmeckt",
+    "Der Apfel schmeckt gut. Appel tastes good.",
+    273,
+    283,
+    4.17,
+    4
+   ],
+   [
+    "bäume",
+    "Ich sehe viele grüne Bäume. I see many green trees.",
+    179,
+    192,
+    4.1,
+    4
+   ],
+   [
+    "people",
+    "people. Im Park sehe ich viele Menschen.",
+    153,
+    163,
+    4.0,
+    4
+   ],
+   [
+    "book",
+    "I read a book. Ich lese ein Buch.",
+    254,
+    265,
+    4.13,
+    3
+   ],
+   [
+    "grass",
+    "in the grass. Der Hund spielt im Gras.",
+    537,
+    548,
+    3.56,
+    3
+   ],
+   [
+    "bird",
+    "Bird. Der Vogel.",
+    83,
+    90,
+    3.46,
+    3
+   ],
+   [
+    "children",
+    "Children are playing with a B.",
+    216,
+    224,
+    3.38,
+    3
+   ],
+   [
+    "tree",
+    "Tree. Der Baum.",
+    33,
+    40,
+    3.33,
+    3
+   ],
+   [
+    "path",
+    "Path. Der Weg. Der Weg.",
+    19,
+    27,
+    3.17,
+    3
+   ],
+   [
+    "flower",
+    "Flower. Die Blume.",
+    39,
+    47,
+    3.12,
+    3
+   ],
+   [
+    "bench",
+    "Bench. Die Bank.",
+    26,
+    32,
+    2.63,
+    4
+   ],
+   [
+    "shining",
+    "Sun shining. Die Sonne scheint.",
+    121,
+    131,
+    2.86,
+    2
+   ],
+   [
+    "understand",
+    "ways, helping you understand and remember new words. At the end, you take",
+    6,
+    14,
+    2.8,
+    2
+   ],
+   [
+    "afternoon",
+    "Afternoon. Der Nachmittag.",
+    61,
+    69,
+    2.47,
+    2
+   ],
+   [
+    "flowers",
+    "Die flowers are colorful. Die Blumen sind bunt.",
+    194,
+    206,
+    2.98,
+    1
+   ],
+   [
+    "ways",
+    "ways, helping you understand and remember new words. At the end, you take",
+    6,
+    14,
+    2.96,
+    1
+   ]
+  ],
+  "kxv": 2,
+  "voc": 0.1089820359281437,
+  "vocv": 2,
+  "tx": "This video is specially designed for absolute beginners. You learn German through a story repeated in different ways, helping you understand and remember new words. At the end, you take a short quiz to test your understanding. But first, let's learn 10 new words you should know. Der Weg. Path. Der Weg. Der Weg. Die Bank. Bench. Die Bank. Die Bank, der Baum. Tree. Der Baum. Der Baum. Die Blume. Flower. Die Blume. Die Blume. Das Gras. Gras. Das Gras. Die Weil While die Weile. Die Weile. Der Nachmittag. Afternoon. Der Nachmittag. Die Sonne. Son. Die Sonne. Die Sonne. Der Hund. Dog. Der Hund. Der Vogel. Bird. Der Vogel. Let's begin the story now. Ich heiße Sarah. My name is Sarah. Ich heiße Sarah. Heute gehe ich in den Park. Today I go to the Park. Heute gehe ich in den Park. Das Wetter ist sehr schön. Weather is very nice. Das Wetter ist sehr schön. Die Sonne scheint. Sun shining. Die Sonne scheint. Der Himmel ist blau. The sky is blue. Der Himmel ist blau. Ich gehe langsam auf dem Weg. Ich gehe langsam auf dem Weg. Im Park sehe ich viele Menschen. Park people. Im Park sehe ich viele Menschen. Einige Menschen laufen. Some people are running. Einige Menschen laufen. Andere Menschen sitzen auf einer Bank. Ich sehe viele grüne Bäume. I see many green trees. Ich sehe viele grüne Bäume. Die Blumen sind bunt. Die flowers are colorful. Die Blumen sind bunt. Ein kleiner Hund spielt im Gras. Ein kleiner Hund spielt in Gras. Kinder spielen mit einem Ball. Children are playing with a B. Kinder spielen mit einem Ball. Ich höre die Vögel. I hear the birds. Ich höre die Vögel. Die Vögel singen schön. The birds sing beautifully. Die Vögel singen schön. Ich setze mich auf eine Bank. I sit on a bench. Ich setze mich auf eine Bank. Ich lese ein Buch. I read a book. Ich lese ein Buch. Nach einer Weile esse ich einen Apfel. After a while, I eat an apple. Nach einer Weile esse ich einen Apfel. Der Apfel schmeckt gut. Appel tastes good. Der Apfel schmeckt gut. Ich bin glücklich. I am happy. Ich bin glücklich. Am Nachmittag gehe ich nach Hause. In the afternoon I go home. Am Nachmittag gehe ich nach Hause. Es war ein schöner Tag im Park. English. Use the English subtitles to understand the story. Ich heiße Sarah. Heute gehe ich in den Park. Das Wetter ist sehr schön. Die Sonne scheint, der Himmel ist blau. Ich gehe langsam auf dem Weg. Im Park sehe ich viele Menschen. Einige Menschen laufen, andere Menschen sitzen auf einer Bank. Ich sehe viele grüne Bäume. Die Blumen sind bunt. Ein kleiner Hund spielt im Gras. Kinder spielen mit einem Ball. Ich höre die Vögel. Die Vögel singen schön. Ich setze mich auf eine Bank. Ich lese ein Buch. Nach einer Weile esse ich einen Apfel. Der Apfel schmeckt gut. Ich bin glücklich. Am Nachmittag gehe ich nach Hause. Es war ein schöner Tag im Park. English. Ich heiße Sarah. Heute gehe ich in den Park. Das Wetter ist sehr schön. Die Sonne scheint, der Himmel ist blau. Ich gehe langsam auf dem Weg. Im Park sehe ich viele Menschen. Einige Menschen laufen, andere Menschen sitzen auf einer Bank. Ich sehe viele grüne Bäume. Die Blumen sind bunt. Ein kleiner Hund spielt im Gras. Kinder spielen mit einem Ball. Ich höre die Vögel. Die Vögel singen schön. Ich setze mich auf eine Bank. Ich lese ein Buch. Nach einer Weile esse ich einen Apfel. Der Apfel schmeckt gut. Ich bin glücklich. Am Nachmittag gehe ich nach Hause. Es war ein schöner Tag im Park. Park. Ich gehe heute in den Park. Park. I go to the park today. Ich gehe heute in den Park. Sonne, die Sonne scheint heute. Sun, the sun is shining today. Die Sonne scheint heute. Himmel, der Himmel ist blau. Sky, the sky is blue. Der Himmel ist blau. Weg, ich gehe auf dem Weg. Path. I walk on the path. Ich gehe auf dem Weg. Menschen. Ich sehe viele Menschen. People. I see many people. Ich sehe viele Menschen. Bank. Ich sitze auf einer Bank. Bench. I sit on a bench. Ich sitze auf einer Bank. Baum. Der Baum ist sehr groß. Tree. The tree is very big. Der Baum ist sehr groß. Blume, die Blume ist bunt. Flower, The Flower is colorful. Die Blume ist bunt. Hund, der Hund spielt im Gras. Dog, The dog plays in the grass. Der Hund spielt im Gras. Vogel, Dert schön. Bird, the bird sings beautifully. Der Vogel singt schön. Buch. Ich lese ein Buch. Book. I read a book. Ich lese ein Buch. Apfel. Ich esse einen Apfel. Apple. I eat an apple. Ich esse einen Apfel. Gras. Das Gras ist grün. Grass, the grass is green. Das Gras ist grün. Kinder, die Kinder spielen zusammen. Children, the children play together. Die Kinder spielen zusammen. Tag. Heute ist ein schöner Tag. Day. Today is a beautiful day. Heute ist ein schöner Tag.",
+  "gist": "w",
+  "status": "ok",
+  "src": "auto"
+ },
+ "o67lgFMp6SI": {
+  "channel": "Mascha und der Bär",
+  "lang": "de",
+  "checked": "2026-11-29T20:56:13+00:00",
+  "title": "💥 NEUE FOLGE 💥Nebelige Geschichte 🌫️😶‍🌫️ Episodensammlung 🎬 Mascha und der Bär",
+  "duration": 2877,
+  "published": "20261127",
+  "spoken": "de",
+  "spoken_v": 2,
+  "pace": 90.9,
+  "rare": 0.0602,
+  "var": 0.8232,
+  "cl": null,
+  "speech_s": 975.8,
+  "tokens": 1478,
+  "kw": [
+   [
+    "gesehen",
+    "Hey Bär, du hast mich nicht gesehen,",
+    38,
+    43,
+    5.69,
+    17
+   ],
+   [
+    "komm",
+    "Komm mit, Bär. Endlich sehen wir den",
+    680,
+    686,
+    5.71,
+    16
+   ],
+   [
+    "angst",
+    "Ganz ruhig, habt keine Angst, Jungs. Der",
+    1050,
+    1056,
+    5.17,
+    9
+   ],
+   [
+    "willst",
+    "Du willst also den Hausgeist fangen?",
+    563,
+    568,
+    5.71,
+    7
+   ],
+   [
+    "hut",
+    "Dieser Hut ist wirklich super. Entschuldige bitte.",
+    1271,
+    1281,
+    4.39,
+    8
+   ],
+   [
+    "verschwunden",
+    "wieder hin verschwunden? Hallo.",
+    1201,
+    1226,
+    4.46,
+    6
+   ],
+   [
+    "bällen",
+    "Und jetzt Bällen. Bällen. Bällen. Bäll schon.",
+    1759,
+    1769,
+    4.64,
+    4
+   ],
+   [
+    "bitte",
+    "Entschuldige bitte. Hast du vielleicht irgendwo meinen Hut",
+    1278,
+    1286,
+    4.51,
+    4
+   ],
+   [
+    "bär",
+    "Hey Bär, du hast mich nicht gesehen,",
+    38,
+    43,
+    4.0,
+    19
+   ],
+   [
+    "cousine",
+    "Deine liebe Cousine Dascha. Und bitte sei pünktlich da.",
+    2103,
+    2110,
+    3.75,
+    5
+   ],
+   [
+    "entschuldigt",
+    "Entschuldigt bitte. Habt ihr irgendwo meinen Hut gesehen? Er",
+    1389,
+    1398,
+    4.15,
+    3
+   ],
+   [
+    "ups",
+    "Ups. Wie macht er das?",
+    741,
+    750,
+    4.01,
+    2
+   ],
+   [
+    "ziege",
+    "meine Ziege hin? Hier riech und such.",
+    821,
+    833,
+    3.52,
+    6
+   ],
+   [
+    "hause",
+    "Dann gehe ich mal nach Hause.",
+    425,
+    431,
+    3.56,
+    3
+   ],
+   [
+    "hopp",
+    "darauf rein. Allez, hopp! Allez, hopp!",
+    1907,
+    1915,
+    3.56,
+    3
+   ],
+   [
+    "dringend",
+    "Los Bär, wir brauchen dringend Honig.",
+    314,
+    319,
+    3.5,
+    3
+   ],
+   [
+    "igel",
+    "Igel ",
+    232,
+    236,
+    2.06,
+    4
+   ],
+   [
+    "allez",
+    "darauf rein. Allez, hopp! Allez, hopp!",
+    1907,
+    1915,
+    2.74,
+    2
+   ],
+   [
+    "pfötchen",
+    "Als nächstes Pfötchen. Hol doch mal das Stöckchen.",
+    1775,
+    1782,
+    2.47,
+    2
+   ],
+   [
+    "spuken",
+    "hier am Spuken. Der macht richtig Lärm die ganze Nacht.",
+    638,
+    646,
+    2.42,
+    2
+   ]
+  ],
+  "kx": [
+   [
+    "sag",
+    "sag mal, drehst du jetzt völlig durch?",
+    2653,
+    2657,
+    5.68,
+    7
+   ],
+   [
+    "hey",
+    "Oh, hey du, darf ich auch mal?",
+    13,
+    17,
+    4.93,
+    7
+   ],
+   [
+    "geht",
+    "Wundervoll. Zeigst du mir, wie das geht?",
+    774,
+    779,
+    5.65,
+    6
+   ],
+   [
+    "deine",
+    "Dürfen deine Freunde dann vielleicht auch mal?",
+    382,
+    387,
+    5.46,
+    6
+   ],
+   [
+    "spielt",
+    "Sie spielt doch gerne allein. Ich hörte einen Knall.",
+    619,
+    631,
+    5.42,
+    6
+   ],
+   [
+    "sitz",
+    "Sitz. Na, sitz.",
+    1743,
+    1748,
+    4.9,
+    6
+   ],
+   [
+    "liebes",
+    "Zeit nach dir gesucht, mein liebes",
+    1563,
+    1566,
+    4.47,
+    4
+   ],
+   [
+    "monster",
+    "Hau ab, du Monster! Verschwinde, du Feigling!",
+    2295,
+    2303,
+    4.22,
+    4
+   ],
+   [
+    "freunde",
+    "Dürfen deine Freunde dann vielleicht auch mal?",
+    382,
+    387,
+    4.71,
+    3
+   ],
+   [
+    "besuchen",
+    "bei uns besuchen. Weil er gern spielt und auch Blödsinn",
+    645,
+    652,
+    4.67,
+    3
+   ],
+   [
+    "baby",
+    "Rosi, wo bist du? Mein kleines Baby.",
+    1221,
+    1229,
+    4.71,
+    2
+   ],
+   [
+    "wow",
+    "Wow. In Ordnung, ich bleibe übernachtet.",
+    437,
+    444,
+    4.71,
+    2
+   ],
+   [
+    "bett",
+    "Oh, Bär, ist es Zeit für dich ins Bett",
+    417,
+    423,
+    4.0,
+    2
+   ],
+   [
+    "hau",
+    "Hau ab, du Monster! Verschwinde, du Feigling!",
+    2295,
+    2303,
+    4.0,
+    2
+   ],
+   [
+    "putzen",
+    "putzen, sauber, glänzen wunderbar. Nicht mehr",
+    2586,
+    2597,
+    3.99,
+    2
+   ],
+   [
+    "dreckig",
+    "dreckig, dann ist alles sonnenklar. Kinder",
+    2591,
+    2601,
+    3.7,
+    2
+   ],
+   [
+    "hurra",
+    "Hurra, du bist wieder da. Wir haben mein",
+    1121,
+    1128,
+    3.69,
+    2
+   ],
+   [
+    "klopf",
+    "Klopf, klopf. ",
+    405,
+    416,
+    3.68,
+    2
+   ],
+   [
+    "ball",
+    "Gib mir den Ball. Wow.",
+    427,
+    444,
+    3.12,
+    3
+   ],
+   [
+    "rosi",
+    "Rosi, wo bist du? Mein kleines Baby.",
+    1221,
+    1229,
+    3.09,
+    3
+   ],
+   [
+    "glänzen",
+    "sauber, glänzen wunderbar. Nicht mehr dreckig, dann ist alles sonnenklar.",
+    2587,
+    2598,
+    3.54,
+    2
+   ],
+   [
+    "merci",
+    "Merci. Hallo Bär!",
+    1398,
+    1414,
+    3.37,
+    2
+   ],
+   [
+    "dressur",
+    "Dressur an. Sitz.",
+    1741,
+    1747,
+    3.32,
+    2
+   ],
+   [
+    "quatsch",
+    "Quatsch machen. Besser sie hätten mal",
+    880,
+    886,
+    3.53,
+    1
+   ],
+   [
+    "lärm",
+    "Der macht richtig Lärm die ganze Nacht.",
+    640,
+    646,
+    2.41,
+    2
+   ],
+   [
+    "dascha",
+    "Deine liebe Cousine Dascha. Und bitte sei pünktlich da.",
+    2103,
+    2110,
+    2.23,
+    2
+   ],
+   [
+    "ausserirdischen",
+    "",
+    0,
+    0,
+    2.17,
+    2
+   ],
+   [
+    "stöckchen",
+    "Hol doch mal das Stöckchen. Ich zeig dir einmal, wie es geht. Pass",
+    1778,
+    1788,
+    2.9,
+    1
+   ],
+   [
+    "borgt",
+    "Was fällt euch ein? Ihr borgt euch",
+    2014,
+    2020,
+    2.89,
+    1
+   ],
+   [
+    "hündchen",
+    "Hast du hier Leckeres, was dem Hündchen",
+    1837,
+    1842,
+    2.88,
+    1
+   ]
+  ],
+  "kxv": 2,
+  "voc": 0.09945872801082543,
+  "vocv": 2,
+  "tx": "Lieblinge Geschichte. Oh, hey du, darf ich auch mal? So ein Widerling. Hey Bär, du hast mich nicht gesehen, okay? Na gut, okay, du hast mich gefunden. Jetzt versteckst du dich. Eins, zwei, 99 100 Also das nenne ich mal ein gutes Versteck. Ich komme. Igel Igel Igel Oh, du schon wieder. Hast du dich vielleicht verlaufen oder bist du etwa krank? Na gut, jetzt steh auf. Ich werde mich um dich kümmern. Höher! Hey, bist noch ein bisschen höher! So ist gut. Jetzt links und jetzt rechts. Ich habe doch gesagt, jetzt rechts. Los Bär, wir brauchen dringend Honig. Ich bringe einen Besucher mit, der krank … ich bleibe übernachtet. Träumchen, lieber Bär. Was ist denn hier los? Was hast du denn da an? Wieso bist du wach? Ach Bärchen, das ist doch nur der Hausgeist. Du willst also den Hausgeist fangen? Viel Glück. Hast du ihn? Das macht nichts, ich helfe dir. Du legst dich grad ins Bett. Da knarrt es im Parkett. Kopf gleich die Decke. Könnte die Katze sein. Sie spielt doch gerne allein. Ich hörte einen Knall. Sie spielt wohl mit einem Ball. Ich hab den Hausgeist gefangen. Ist sicher nur der Hausgeist hier am Spuken. Der macht richtig Lärm die ganze Nacht. Er kommt kurz vorbei, bei uns besuchen. … Juhu! Komm mit, Bär. Endlich sehen wir den Geist. Bär, sie nur. Der Hausgeist tut so, als wäre er ein Igel. Oh, da ist mein Ball. Hausgeist, sie nur, was ich kann. Hausgeist. Bär, wir spielen ein bisschen hier draußen. Spielst du auch mit? Ups. Wie macht er das? Hey Hausgeist. Leise. Wer schläft, trampelt nicht so laut. Wundervoll. Zeigst du mir, wie das geht? Ist sicher nur der Hausgeist hier am Spuken. Der macht richtig Lärm. Wir kommen in Ziegen. Merkwürdig. Das verstehe ich nicht. Wo ist denn meine Ziege hin? Hier riech und such. Haus, Los, Lasst das, Jungs. Wo ist meine Ziege? Dann … gesehen? Und ihr habt gedacht, das wäre ein Außerirdischer. Ganz ruhig, habt keine Angst, Jungs. Der will doch nur spielen. Aus, bei Fuß. Halt, komm zurück. Hierher sage ich. Komm zurück. Aus. Pfui. Hurra, du bist wieder da. Wir haben mein verlorenes Zicklein wieder gefunden. Hm, gibt es denn bei uns nicht genug zu futtern für dich? Musstest du denn wirklich weglaufen und dich auch noch am Feld unseres Nachbarn bedienen? Na prima, wo ist sie denn jetzt schon wieder hin verschwunden? Hallo. Rosi, wo bist du? Mein kleines Baby. Rosilein. Wo bist du? Wie kann das sein? Wohin ist sie nur … Leute, wollt Wollt sehen, was ich Neues drauf hab? Seht euch nur diesen Riesenwagen an. Was habt ihr denn bloß? Bleibt doch hier! Lauft doch nicht weg! Wem könnte ich das denn noch zeigen? Bär natürlich! Entschuldigt bitte. Habt ihr irgendwo meinen Hut gesehen? Er ist schwarz und hat eine Spitze. Merci. Hallo Bär! Sieh mal, was ich im Wald gefunden habe. Ein Hut mit unglaublichen Zauberkräften. Ja, ja, ich habe magische Kräfte wie ein echter Zauberer. Ach, das ist doch kein Problem. Das bringen wir in 0,nichts wieder in Ordnung. Schon fertig. Alles zauberhaft aufgeräumt. Hör auf, ihn so … ganze Zeit nach dir gesucht, mein liebes Hütchen. Er gehört mir. Gib ihn mir wieder. Nein, es ist meiner. Ich habe ihn vorhin verloren. Und ich habe ihn gefunden. Na ja, ich vermisse auch schon seit einiger Zeit meine kleine Rosi. Hurra, du bist wieder da! Leute, Rosi ist zurück. Verzeihung, aber du siehst irgendwie verwirrt aus. Kann ich dir behilflich sein? Merci. Macht's gut, meine Freunde. Auf Wiedersehen. Komm uns bald mal wieder besuchen und bring deinen Hut mit. Na? Willst du einen leckeren Hundekuchen? Dann fangen wir gleich mit deiner Dressur an. Sitz. Na, sitz. Sitz. Sitz. So geht … dem Hündchen schmeckt? Er ist so stark. Das ist perfekt. Nun sei doch nicht so geizig. Ich brauche sie für meine Dressurnummer. Das ist die Stärkste. Juchu! Jetzt kann die Dressur weitergehen. Das sieht gut aus. Nichts da. Ich fall nicht noch mal darauf rein. Allez, hopp! Allez, hopp! Und die bekommst du erst, wenn du dem Bären all deine Kunststücke gezeigt hast. Wir präsentieren euch die Wunder der Hundedressur. Allee, hopp! Sagt mal, ihr glaubt doch wohl nicht ich war's nicht. Ehrenwort. Heißt das, ihr glaubt mir nicht? Sie glauben mir nicht. Aha! Hab ich euch erwischt. Was fällt euch … Es tut gut zu wissen, dass wir nicht allein im Weltall sind. Ich komme morgen mit dem ersten Zug. Deine liebe Cousine Dascha. Und bitte sei pünktlich da. Ich komme, ich komme. Bin sofort bei dir. Hallo Cousine Dascha. Ups. Schön dich zu sehen. Oh, ist nicht schlimm. Das geht wieder raus. Ich gebe dir was Schönes von mir zum Anziehen. Oh toll, jetzt sehen wir aus wie Zwillinge. Komm schnell, ich Ich dich unbedingt einem Freund vorstellen. Das ist mein liebes kleines Baby. Das ist meine Cousine Dasha. Es freut mich ganz doll, dass du hier bist. Oh, ich weiß noch jemanden, der sich … habe Angst. Ich habe Angst. Oh, Bär, da bist du ja. Komm, ich will dir jemanden vorstellen. Du wartest hier und ich schaue mal, wo sie ist. Verschwinde, du Monster! Komm mir ja nicht zu nahe! Ich habe Angst. Ich habe solche Angst. Bär! Hast du mich irgendwo hier gesehen? Bleib hier stehen und rühr dich ja nicht vom Fleck. Ich habe Angst. Ich habe Angst. Ich habe Angst. Hau ab! Lass mich in Ruhe, du gemeines Monster! Oh, Bär! Da bist du ja wieder. Lass sofort meine Cousine frei, du Monster. Na los! Bär! Darf ich vorstellen? Meine Cousine Dasha. Also, dass er sich so doll freut, habe ich … du jetzt völlig durch? Bär, halt, wo willst du denn hin? Das gibt's doch nicht. Das darf nicht wahr sein. Nicht! Hör auf! Das ist nicht mehr witzig. Du musst zum Arzt. Du brauchst dringend einen Arzt. Mach dir frei. Jetzt! Wo ein Schwerkranker euch braucht. Und? Alles wieder gut? Sag uns, wer du bist. Komm, sprich! So, so, so, so. Warum sind denn alle meine Videos verschwunden? Dann beginnen wir mal mit der Suche. 1 2 3 4 5 und 6. Vielleicht finde ich sie ja hier oben rechts. Das Mikrofon klicke ich jetzt an und sage Masha und der Bär ist dran. Das war einfach und jetzt probiert ihr es mal.",
+  "gist": "s",
   "status": "ok",
   "src": "auto"
  }

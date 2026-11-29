@@ -6573,7 +6573,7 @@
  "1oD_L4zqDDY": {
   "channel": "Deutsch mit Marija",
   "lang": "de",
-  "checked": "2026-11-24T00:40:00+00:00",
+  "checked": "2026-11-29T21:16:38+00:00",
   "title": "Eine magische Übung für dein Deutsch",
   "duration": 1434,
   "published": "20261001",
@@ -6587,6 +6587,14 @@
   "tokens": 3234,
   "kw": [
    [
+    "sagen",
+    "möchte nicht sagen, dass es nicht deine",
+    135,
+    140,
+    5.68,
+    42
+   ],
+   [
     "deutsch",
     "besser Deutsch zu sprechen oder gut",
     57,
@@ -6595,44 +6603,44 @@
     25
    ],
    [
-    "hast",
-    "die du im Kopf hast und die dich davon",
-    125,
-    131,
-    5.75,
-    22
+    "dein",
+    "andere Menschen zuzugehen, d.h. dein Freundeskreis, dein Bekanntenkreis ist",
+    236,
+    245,
+    5.46,
+    24
    ],
    [
-    "euch",
-    "möchte etwas mit euch teilen, dass ich",
-    12,
-    17,
-    5.71,
-    22
-   ],
-   [
-    "sagen",
-    "möchte nicht sagen, dass es nicht deine",
-    135,
-    140,
-    5.68,
+    "zukunft",
+    "deiner Vergangenheit und deiner Zukunft. Irgendwo in der Mitte ist der Punkt",
+    280,
+    287,
+    5.21,
     16
    ],
    [
-    "gelernt",
-    "gelernt. Ich glaube, ich habe zu wenig",
-    111,
-    116,
-    4.74,
-    7
+    "passiert",
+    "Also, warum passiert es nicht? Wir",
+    44,
+    50,
+    4.78,
+    13
    ],
    [
-    "stell",
-    "Und jetzt stell dir vor, stell dir diese Zeitlinie vor zwischen",
-    276,
-    283,
-    4.43,
-    7
+    "wünschst",
+    "wünschst. Logisch, wenn es klappen würde, dann würdest du nicht in meinem",
+    77,
+    86,
+    4.77,
+    13
+   ],
+   [
+    "möchte",
+    "möchte etwas mit euch teilen, dass ich",
+    12,
+    17,
+    4.7,
+    12
    ],
    [
     "kurs",
@@ -6640,15 +6648,15 @@
     67,
     73,
     4.65,
-    6
+    8
    ],
    [
-    "sagst",
-    "sagst, \"Ich bin nicht sprachbegabt.\"",
-    357,
-    365,
-    4.49,
-    5
+    "klappt",
+    "Deutsch zu sprechen und es klappt nicht.",
+    64,
+    70,
+    4.0,
+    4
    ],
    [
     "muttersprache",
@@ -6659,36 +6667,28 @@
     4
    ],
    [
-    "ähm",
-    "dir nichts Konkretes vor. Ähm, man kann",
-    757,
-    762,
-    4.12,
+    "überzeugungen",
+    "Überzeugungen und alle diese Glaubenssätze, heißen sie,",
+    382,
+    389,
+    4.18,
     3
    ],
    [
-    "schreibst",
-    "Und du schreibst, wie ist es dort?",
-    812,
-    820,
-    4.03,
+    "irgendeiner",
+    "werde an irgendeiner sehr, sehr schönen",
+    918,
+    924,
+    4.17,
     3
    ],
    [
-    "grammatik",
-    "\"Ich glaube, ich habe zu wenig Grammatik",
-    109,
-    114,
-    3.99,
-    3
-   ],
-   [
-    "wünschst",
-    "wünschst. Logisch, wenn es klappen würde, dann würdest du nicht in meinem",
-    77,
-    86,
-    3.19,
-    4
+    "arbeit",
+    "vor, du kommst in die Arbeit und das ist",
+    605,
+    610,
+    3.16,
+    5
    ],
    [
     "höchstwahrscheinlich",
@@ -6707,11 +6707,11 @@
     3
    ],
    [
-    "komplimente",
-    "Komplimente bekommen für meine Deutschkenntnisse, ich werde erfolgreich",
-    1303,
-    1312,
-    3.34,
+    "unterbewusstsein",
+    "Unterbewusstsein und so weiter. Es klingt vielleicht ein bisschen paradox,",
+    101,
+    109,
+    3.31,
     3
    ],
    [
@@ -6749,68 +6749,196 @@
   ],
   "kx": [
    [
-    "werde",
-    "ist, dann werde ich einen guten Job",
-    252,
-    257,
-    5.6,
-    16
+    "sprechen",
+    "besser Deutsch zu sprechen oder gut",
+    57,
+    63,
+    5.13,
+    15
    ],
    [
-    "zukunft",
-    "deiner Vergangenheit und deiner Zukunft. Irgendwo in der Mitte ist der Punkt",
-    280,
+    "weiter",
+    "fehlerfrei, akzentfrei und so weiter Deutsch zu sprechen und es klappt nicht.",
+    62,
+    70,
+    5.75,
+    13
+   ],
+   [
+    "jeden",
+    "ist auf jeden Fall sehr wertvoll. Ich",
+    18,
+    24,
+    5.62,
+    12
+   ],
+   [
+    "gelernt",
+    "gelernt. Ich glaube, ich habe zu wenig",
+    111,
+    116,
+    5.14,
+    12
+   ],
+   [
+    "andere",
+    "umzuziehen oder andere Dinge zu tun. Das",
+    172,
+    179,
+    5.0,
+    12
+   ],
+   [
+    "musst",
+    "musst nicht sagen, wann, du musst dir",
+    288,
+    294,
+    5.78,
+    10
+   ],
+   [
+    "punkt",
+    "Irgendwo in der Mitte ist der Punkt",
+    282,
     287,
-    5.21,
-    16
+    4.64,
+    8
    ],
    [
-    "passieren",
-    "Tages wird es passieren. Eines Tages",
-    718,
-    726,
-    4.78,
+    "konkret",
+    "konkret? Beschreibe einfach einen Tag. Was machst du?",
+    819,
+    827,
+    4.27,
+    6
+   ],
+   [
+    "erzählt",
+    "Also, wenn ich das jetzt erzählt habe",
+    694,
+    698,
+    4.71,
+    5
+   ],
+   [
+    "dinge",
+    "warum erfüllen sich Dinge nicht, die wir",
+    39,
+    45,
+    4.49,
+    5
+   ],
+   [
+    "übung",
+    "versichern, diese Übung über diesen einen Punkt in der Zukunft, es können",
+    1092,
+    1101,
+    4.23,
+    5
+   ],
+   [
+    "eure",
+    "ich kenne eure Wünsche nicht, aber das",
+    1045,
+    1052,
+    4.65,
     4
    ],
    [
-    "machst",
-    "Und jetzt machst du bitte Folgendes.",
-    789,
-    793,
-    4.77,
-    4
+    "ähm",
+    "dir nichts Konkretes vor. Ähm, man kann",
+    757,
+    762,
+    4.12,
+    3
+   ],
+   [
+    "gedacht",
+    "und du dir gedacht hast, \"Ja, klar, natürlich, haha. Also, das",
+    696,
+    704,
+    4.11,
+    3
    ],
    [
     "fliessend",
     "",
     0,
     0,
-    3.63,
+    4.04,
     3
    ],
    [
-    "kurse",
-    "weil ihr alle kommt in meine Kurse und",
-    105,
-    110,
+    "grammatik",
+    "\"Ich glaube, ich habe zu wenig Grammatik",
+    109,
+    114,
+    3.99,
+    3
+   ],
+   [
+    "komplimente",
+    "Komplimente bekommen für meine Deutschkenntnisse, ich werde erfolgreich",
+    1303,
+    1312,
+    3.84,
+    3
+   ],
+   [
+    "manche",
+    "Kopf pflanzen. Manche pflanzen wir selbst. Manche pflanzen andere Menschen.",
+    392,
+    402,
     4.17,
     2
    ],
    [
-    "unterbewusstsein",
-    "Unterbewusstsein und so weiter. Es klingt vielleicht ein bisschen paradox,",
-    101,
-    109,
-    3.31,
-    3
-   ],
-   [
-    "überzeugungen",
-    "Überzeugungen und alle diese Glaubenssätze, heißen sie,",
-    382,
-    389,
+    "haus",
+    "Küche von unserem schönen neuen Haus wo",
+    969,
+    976,
     3.56,
     2
+   ],
+   [
+    "schimpft",
+    "und schimpft vor sich hin und sagt, ach,",
+    1187,
+    1195,
+    3.47,
+    2
+   ],
+   [
+    "fehlerfrei",
+    "fehlerfrei, akzentfrei und so weiter Deutsch zu sprechen und es klappt nicht.",
+    62,
+    70,
+    3.39,
+    2
+   ],
+   [
+    "barrieren",
+    "wenn man alle Barrieren aufräumt, die",
+    94,
+    102,
+    3.33,
+    2
+   ],
+   [
+    "irgendwelche",
+    "nicht irgendwelche politisch, gesellschaftlichen,",
+    161,
+    171,
+    3.21,
+    2
+   ],
+   [
+    "ungestört",
+    "ungestört bist durch Kinder, Ehemänner, Hunde und so weiter,",
+    797,
+    806,
+    3.59,
+    1
    ],
    [
     "zeitlinie",
@@ -6821,25 +6949,58 @@
     2
    ],
    [
-    "vorstellst",
-    "Erfahrung, wenn du dir das vorstellst,",
-    1289,
-    1297,
-    2.78,
+    "deutschkurs",
+    "in im Deutschkurs hat so was gesagt.",
+    414,
+    420,
+    2.76,
     2
+   ],
+   [
+    "präsens",
+    "So, und ihr schreibt entweder in Präsens",
+    874,
+    883,
+    2.94,
+    1
+   ],
+   [
+    "despot",
+    "ist ein Despot und ein ziemliches",
+    1202,
+    1209,
+    2.73,
+    1
+   ],
+   [
+    "conde",
+    "habe gestern ein Seminar von Ada Conde",
+    21,
+    26,
+    2.72,
+    1
+   ],
+   [
+    "unsportlich",
+    "hässlich, unsportlich, faul",
+    445,
+    454,
+    2.71,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.05998763141620284,
+  "vocv": 2,
   "tx": "Hallo meine Lieben, heute gibt es ein ungewöhnliches Format. Ihr hört es an meiner Stimme, es ist noch noch nicht die Zeit, in der ich normalerweise Videos aufnehme, aber ich möchte etwas mit euch teilen, dass ich gestern aus einem Seminar mitgenommen habe und der Gedanke ist auf jeden Fall sehr wertvoll. Ich habe gestern ein Seminar von Ada Conde angehört, das ist eine russische Psychologin unter anderem. Ich verlinke sie euch gerne. Sie hat einen YouTube-Kanal mit sehr vielen wertvollen Videos. Und da hat sie eine Sache gesagt, warum erfüllen sich Dinge nicht, die wir uns wünschen? Also, … nicht. Aber alles, was mit uns passiert, ist das Ergebnis von dem, wie wir uns eingestellt haben. Und ich meine damit nicht irgendwelche politisch, gesellschaftlichen, dramatischen Ereignisse, die uns vielleicht zwingen, in ein anderes Land umzuziehen oder andere Dinge zu tun. Das meine ich nicht. Also, es wäre auch sehr arrogant zu sagen, na ja, du musstest deine Heimat verlassen, also bist du selbst schuld, weil du es dir selbst sozusagen äh weil weil weil du dieses Ereignis selbst angezogen hast, ja? Also, du hast das psychisch irgendwie angezogen. Das möchte ich nicht sagen. Aber was … ist für die Vorstellung. Also, für die meisten von euch wird es schwierig sein, weil ihr es gewohnt seid und ihr wiederholt es höchstwahrscheinlich jeden Tag, mein Deutsch ist noch nicht so, wie ich es gerne hätte. Und meine Aussprache ist noch nicht so und ich mache viele Fehler und so weiter. Es ist nicht unbedingt schlecht, diese selbstkritische Haltung zu haben, aber das Problem ist, und das habe ich zu einigen von euch immer wieder gesagt, ihr müsst hören, wie ihr mit euch selbst sprecht. Alles, was ihr über euch selbst sagt, speichert euer Unterbewusstsein wie ein Schwamm. … im besten Alter ihres Lebens, die sich auf den Tag freut und die sehr attraktiv ist und ich habe aber auch die Möglichkeit, also es es gibt keinen kein Verbot oder es gibt keine Filter in meinem Bewusstsein, die mir verbieten zu sagen, ich sehe da und dann kommen alle möglichen negativen Begriffe, die ich jetzt nicht schon wieder äh nennen möchte, ja? Also, wie oft hast du in den Spiegel geschaut und hast nur die Dinge gesehen, die dir an dir nicht gefallen? Genauso ist das so. Es ist möglich, dein Deutsch in negative Aspekte zu zerlegen. Also, du läufst jetzt durchs Leben und erzählst dir … mit netten, freundlichen, hilfsbereiten Menschen und du kommst in die Arbeit und das erste, was du hörst, nachdem du guten Morgen gesagt hast, dann sagt dein Kollege: \"Wahnsinn, jetzt habe ich deinen guten Morgen gehört und es war ein perfektes, akzentfreies guten Morgen und vor einigen Jahren hätte ich mir das noch nicht vorstellen können, dass du akzentfrei sprechen wirst, aber ich bin so begeistert, wie viel besser deine Sprache geworden ist.\" So, das ist das erste, was du hörst, z.B. Und also, die Arbeit stimmt, du hast ein Sozialleben, du triffst dich mit Leuten, du hast … äh wann genau es passieren wird. Ich brauche jetzt von dir nur das Vertrauen, dass du dass du mir vertraust und du sagst, \"Okay, ich glaube dir, Maria, dass es eines Tages passieren wird.\" So. Und jetzt machst du bitte Folgendes. Wenn du dieses Video zu Ende gehört hast, dann setzt du dich hin, nimmst ein Blatt Papier, idealerweise, wenn du ungestört bist durch Kinder, Ehemänner, Hunde und so weiter, und du stellst dir vor, du bist in diesem Zeitpunkt in der Zukunft, ja? Egal, wann das genau sein wird. Und du schreibst, wie ist es dort? Wie ist dein Leben? Was passiert ganz konkret? … habe gerade einen Kurs angekündigt, der irgendwo in einer traumhaften Landschaft stattfindet, in einem schönen Hotel und da biete ich so einen ähnlichen Kurs wie für euch an, aber es ist ein Präsenzkurs, also kein Online-Kurs und es ist einfach, es ist eine Kombination aus einer Kur und und ja, nicht Deutschkurs, sondern eben eine Deutschkur. So, das war nur mein Beispiel. Das heißt, in diesem Moment in der Zukunft schreibt ihr, wie ist die Lage, was habe ich gerade zum Beispiel ich sitze in der Küche von unserem schönen neuen Haus wo ist das Haus? Du kannst das sagen, musst es aber nicht, … wird euch helfen und wie viel Zeit wird bis dahin vergehen. Das spielt überhaupt keine Rolle. Aber ich kann euch versichern, diese Übung über diesen einen Punkt in der Zukunft, es können immer unterschiedliche Punkte sein. Wenn du diese Übung schriftlich machst, in deiner Muttersprache, idealerweise, und du beschreibst konkrete Momente aus dieser Zukunft, so als wärst du dort, dort, ja? So als wärst du dort, ohne Pläne oder \"Es wäre schön, wenn\", sondern du bist schon dort und das ist nicht dein Job, zu überlegen, wie bist du dahin gekommen. Das ist so ein bisschen schwierig, aber man … zu machen. Du kannst es auch ignorieren, es ist kein Problem, es ist ein Angebot von mir, was ich für sehr sinnvoll halte, so zu arbeiten. Es hat nichts mit Fantasien zu tun, wobei Fantasien sind sehr, sehr hilfreich, denn das größte Problem, dass die meisten haben, die z.B. Deutsch lernen und nicht weiterkommen, ist nicht, dass sie talentfrei sind oder dass sie keine Sprachbegabung haben oder dass sie nicht genug irgendwas gelernt haben. Das größte Problem ist, sie können sich das nicht vorstellen, wie ist es denn, wie wäre es, wenn ich fließend frei, entspannt Deutsch sprechen … euch auf, nicht für YouTube oder so. Ich bin gespannt, was ihr sagt. Macht das auf jeden Fall, probiert es aus. Ihr müsst es mir nicht zeigen, es ist eine private Übung und macht es in der Sprache, in der es für euch am bequemsten ist. Also macht es auf Ukrainisch oder Russisch oder Litauisch oder Aserbaidschanisch oder also wie wie es für euch angenehm ist. Okay? Und erzählt mir gerne, wie es geklappt hat oder erzählt es mir nicht. Das ist mein Angebot an euch, eine Technik, die ich selbst sehr gerne mag. Genau. Und wenn irgendwas nicht klar ist, dann schreibt gerne im Chat. Also, bis dann.",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.05812807881773399,
-  "vocv": 2
+  "src": "auto"
  },
  "XfkeDWCNnjM": {
   "channel": "Deutsch mit Rieke",
   "lang": "de",
-  "checked": "2026-11-24T03:26:07+00:00",
+  "checked": "2026-11-29T21:19:34+00:00",
   "title": "sich lustig machen: 7 Verben im Vergleich (B2/C1)",
   "duration": 714,
   "published": "20260906",
@@ -6857,8 +7018,8 @@
     "Verb passt. Fangen wir mit einem sehr allgemeinen Ausdruck an: „sich über jemanden lustig machen“.",
     19,
     27,
-    4.88,
-    24
+    5.5,
+    27
    ],
    [
     "lustig",
@@ -6869,12 +7030,12 @@
     17
    ],
    [
-    "euch",
-    "Stellt euch vor, ein Freund macht einen Witz über meine Frisur. Im Deutschen haben wir viele Verben,",
-    0,
-    7,
+    "kommt",
+    "dann kann das verletzend sein. Es kommt also auf die Situation an. Hier ist ein Beispieldialog:",
+    53,
+    60,
     5.71,
-    9
+    8
    ],
    [
     "beispiel",
@@ -6889,24 +7050,16 @@
     "Wenn wir uns über jemanden lustig machen, machen wir Witze über diese Person. Wir",
     26,
     32,
-    4.24,
-    9
+    4.6,
+    12
    ],
    [
-    "böse",
-    "meistens freundlich und spielerisch gemeint, nicht böse. Schauen wir uns ein Beispiel an:",
-    112,
-    119,
-    4.74,
-    5
-   ],
-   [
-    "gemeint",
-    "meistens freundlich und spielerisch gemeint, nicht böse. Schauen wir uns ein Beispiel an:",
-    112,
-    119,
-    4.65,
-    5
+    "bedeutet",
+    "Das bedeutet: Hör auf, Witze über seine Frisur zu machen. Hör auf, darüber zu lachen. Oder:",
+    68,
+    76,
+    4.52,
+    8
    ],
    [
     "lachen",
@@ -6914,7 +7067,15 @@
     31,
     38,
     4.76,
-    3
+    7
+   ],
+   [
+    "böse",
+    "meistens freundlich und spielerisch gemeint, nicht böse. Schauen wir uns ein Beispiel an:",
+    112,
+    119,
+    4.74,
+    7
    ],
    [
     "verb",
@@ -6922,15 +7083,23 @@
     19,
     27,
     3.72,
-    11
+    13
    ],
    [
     "bemerkungen",
     "Das beschreibt, dass man jemanden ärgert, mit kleinen Witzen und Bemerkungen. Aber das ist",
     104,
     112,
-    3.71,
-    6
+    3.67,
+    8
+   ],
+   [
+    "gemeine",
+    "sie machen gemeine Witze über seine Brille. Und er kann sich nicht wehren. Hänseln passiert",
+    541,
+    550,
+    4.15,
+    5
    ],
    [
     "podcast",
@@ -6938,15 +7107,7 @@
     391,
     397,
     4.07,
-    4
-   ],
-   [
-    "meeting",
-    "- „Nach dem Meeting habe ich gehört, wie der Chef sich über meine Präsentation lustig gemacht hat.“",
-    75,
-    83,
-    3.81,
-    4
+    5
    ],
    [
     "aufziehen",
@@ -6954,15 +7115,7 @@
     185,
     193,
     3.43,
-    4
-   ],
-   [
-    "spott",
-    "an. Da steckt das Substantiv „der Spott“ drin. Was bedeutet das? Wenn ich mich in einer bösen",
-    439,
-    449,
-    3.58,
-    3
+    6
    ],
    [
     "verspottet",
@@ -6973,28 +7126,20 @@
     3
    ],
    [
-    "hanse",
-    "Gretel“ zu tun hat. Das ist aber nicht so. „Hänseln“ kommt von dem Wort „Hanse“. Eine",
-    577,
-    585,
-    3.25,
+    "substantiv",
+    "„Sticheleien“ – das ist das passende Substantiv zu „sticheln“. Die zwei Geschwister machen immer",
+    356,
+    364,
+    3.21,
     2
    ],
    [
-    "sticheln",
-    "dem Verb „sticheln“. Stellt euch vor, ihr kommt morgens ins Büro, und eine Kollegin sagt zu euch:",
-    274,
-    283,
-    2.34,
-    8
-   ],
-   [
-    "hänseln",
-    "– „Nicht so gut. Seine Mitschüler hänseln ihn wegen seiner Brille.“",
-    522,
-    529,
-    2.22,
-    6
+    "verhöhnt",
+    "- „Der Täter verhöhnt das Opfer.“",
+    659,
+    664,
+    3.09,
+    2
    ],
    [
     "necken",
@@ -7002,18 +7147,42 @@
     96,
     105,
     2.73,
-    5
+    10
    ],
    [
-    "neckt",
-    "mit denen wir so eine Situation beschreiben können. Macht er sich über mich lustig? Neckt",
-    6,
-    12,
-    2.31,
+    "sticheln",
+    "dem Verb „sticheln“. Stellt euch vor, ihr kommt morgens ins Büro, und eine Kollegin sagt zu euch:",
+    274,
+    283,
+    2.34,
+    9
+   ],
+   [
+    "hänseln",
+    "– „Nicht so gut. Seine Mitschüler hänseln ihn wegen seiner Brille.“",
+    522,
+    529,
+    2.22,
+    7
+   ],
+   [
+    "verhöhnen",
+    "machen weiter mit „jemanden verhöhnen“. Dieses Verb beschreibt ein sehr schlechtes Verhalten.",
+    616,
+    624,
+    2.78,
     5
    ]
   ],
   "kx": [
+   [
+    "anderen",
+    "wieder kleine böse Bemerkungen übereinander, und alle anderen sind davon genervt.",
+    363,
+    370,
+    5.0,
+    8
+   ],
    [
     "darüber",
     "es kann aber auch harmlos sein. Wenn ein Freund sich darüber lustig macht,",
@@ -7031,6 +7200,46 @@
     7
    ],
    [
+    "chef",
+    "- „Nach dem Meeting habe ich gehört, wie der Chef sich über meine Präsentation lustig gemacht hat.“",
+    75,
+    83,
+    4.92,
+    7
+   ],
+   [
+    "gemeint",
+    "meistens freundlich und spielerisch gemeint, nicht böse. Schauen wir uns ein Beispiel an:",
+    112,
+    119,
+    5.52,
+    6
+   ],
+   [
+    "hör",
+    "hör doch auf, dich immer über ihn lustig zu machen.“",
+    65,
+    69,
+    5.09,
+    6
+   ],
+   [
+    "beschreiben",
+    "mit denen wir so eine Situation beschreiben können. Macht er sich über mich lustig? Neckt",
+    6,
+    12,
+    4.33,
+    6
+   ],
+   [
+    "lieb",
+    "eher lieb gemeint. Bei „jemanden verspotten“ ist aber ganz klar, dass es sich um ein abwertendes,",
+    468,
+    476,
+    4.47,
+    4
+   ],
+   [
     "büro",
     "- „Marcel hat als einziger im Büro einen",
     118,
@@ -7039,19 +7248,51 @@
     3
    ],
    [
+    "passt",
+    "Verb passt. Fangen wir mit einem sehr allgemeinen Ausdruck an: „sich über jemanden lustig machen“.",
+    19,
+    27,
+    4.64,
+    3
+   ],
+   [
     "steckt",
     "„Was sich liebt, das neckt sich.“ Da steckt unser nächstes Verb drin: „jemanden necken“.",
     96,
     105,
-    4.66,
+    4.55,
     3
    ],
    [
-    "hunden",
-    "- „Meine Schwester zieht mich seit Jahren wegen meiner Angst vor Hunden auf.“",
-    192,
-    199,
-    3.94,
+    "weinten",
+    "- „Als die Spieler nach dem verlorenen Finale auf dem Platz standen und weinten,",
+    674,
+    681,
+    4.32,
+    3
+   ],
+   [
+    "ärgern",
+    "ihn nicht beleidigen. Sie wollen ihn einfach nur ein bisschen ärgern und lustig sein.",
+    136,
+    144,
+    3.92,
+    4
+   ],
+   [
+    "meeting",
+    "- „Nach dem Meeting habe ich gehört, wie der Chef sich über meine Präsentation lustig gemacht hat.“",
+    75,
+    83,
+    3.81,
+    4
+   ],
+   [
+    "geschwister",
+    "Man neckt oft Menschen, die man mag: Freunde, Geschwister, nette Kollegen,",
+    143,
+    149,
+    4.07,
     3
    ],
    [
@@ -7063,28 +7304,68 @@
     3
    ],
    [
-    "substantiv",
-    "„Sticheleien“ – das ist das passende Substantiv zu „sticheln“. Die zwei Geschwister machen immer",
-    356,
-    364,
-    3.21,
+    "einzelne",
+    "Sinn gibt jemand immer wieder einzelne, kleine Bemerkungen oder Kommentare von sich. Jede",
+    334,
+    342,
+    4.19,
     2
    ],
    [
-    "witzen",
-    "Das beschreibt, dass man jemanden ärgert, mit kleinen Witzen und Bemerkungen. Aber das ist",
-    104,
-    112,
-    3.1,
+    "marcel",
+    "- „Marcel hat als einziger im Büro einen",
+    118,
+    122,
+    4.18,
     2
    ],
    [
-    "verhöhnen",
-    "machen weiter mit „jemanden verhöhnen“. Dieses Verb beschreibt ein sehr schlechtes Verhalten.",
-    616,
-    624,
-    2.78,
-    3
+    "abwertende",
+    "Der Chef macht abwertende Bemerkungen über die Frage und macht ihn lächerlich. Er stellt die",
+    504,
+    512,
+    3.04,
+    2
+   ],
+   [
+    "unregelmässig",
+    "",
+    0,
+    0,
+    3.59,
+    1
+   ],
+   [
+    "sinn",
+    "Sinn gibt jemand immer wieder einzelne, kleine Bemerkungen oder Kommentare von sich. Jede",
+    334,
+    342,
+    3.56,
+    1
+   ],
+   [
+    "abonniert",
+    "YouTube-Videos. Wenn das interessant für euch klingt, dann abonniert den Podcast",
+    415,
+    420,
+    3.51,
+    1
+   ],
+   [
+    "ergehen",
+    "fiese Späße über sich ergehen lassen. Genau das nannte man „hänseln“. Früher ging es also darum,",
+    597,
+    605,
+    3.5,
+    1
+   ],
+   [
+    "fiese",
+    "fiese Späße über sich ergehen lassen. Genau das nannte man „hänseln“. Früher ging es also darum,",
+    597,
+    605,
+    3.5,
+    1
    ],
    [
     "verspotten",
@@ -7092,15 +7373,56 @@
     431,
     440,
     2.76,
+    3
+   ],
+   [
+    "spott",
+    "an. Da steckt das Substantiv „der Spott“ drin. Was bedeutet das? Wenn ich mich in einer bösen",
+    439,
+    449,
+    2.74,
+    3
+   ],
+   [
+    "unordentlich",
+    "dass Marcels Schreibtisch immer so unordentlich ist. Sie meinen das aber nicht böse. Sie wollen",
+    130,
+    137,
+    2.94,
     2
+   ],
+   [
+    "sse",
+    "Frage als peinlich oder dumm dar und tut so, als mü sse man sie nicht ernst nehmen. - „Und,",
+    511,
+    519,
+    2.95,
+    1
+   ],
+   [
+    "akkusativ",
+    "es nicht. Es kann aber mit „gegen“ plus Akkusativ stehen. Zum Beispiel:",
+    374,
+    381,
+    2.91,
+    1
+   ],
+   [
+    "mail",
+    "aber nicht in eine förmliche E-Mail. Das Verb ist trennbar und unregelmäßig:",
+    263,
+    269,
+    2.86,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.11271133375078271,
+  "vocv": 2,
   "tx": "Stellt euch vor, ein Freund macht einen Witz über meine Frisur. Im Deutschen haben wir viele Verben, mit denen wir so eine Situation beschreiben können. Macht er sich über mich lustig? Neckt er mich, verspottet er mich oder zieht er mich auf? In diesem Video schauen uns an, wann welches Verb passt. Fangen wir mit einem sehr allgemeinen Ausdruck an: „sich über jemanden lustig machen“. Wenn wir uns über jemanden lustig machen, machen wir Witze über diese Person. Wir lachen über sie, vielleicht imitieren wir sie auch. Das ist manchmal sehr gemein, es kann aber auch harmlos sein. Wenn ein Freund … Frisur zu machen. Hör auf, darüber zu lachen. Oder: - „Nach dem Meeting habe ich gehört, wie der Chef sich über meine Präsentation lustig gemacht hat.“ Der Chef hat also Witze über mich oder meine Präsentation gemacht. Das war für mich sehr unangenehm und vom Chef sehr unprofessionell. Wir haben im Deutschen ein Sprichwort. Das geht so: „Was sich liebt, das neckt sich.“ Da steckt unser nächstes Verb drin: „jemanden necken“. Das beschreibt, dass man jemanden ärgert, mit kleinen Witzen und Bemerkungen. Aber das ist meistens freundlich und spielerisch gemeint, nicht böse. Schauen wir uns ein … Partner oder seine Partnerin … Und daher kommt auch das Sprichwort: „Was sich liebt, das neckt sich“. Es bedeutet: „Menschen, die sich lieben oder gernhaben, ärgern sich manchmal auch ein bisschen.“ Das gehört dazu. Hier ist noch ein Beispiel: - „Meine Großmutter neckt meinen Vater bis heute damit, dass er mit dreißig noch nicht kochen konnte.“ Meine Oma erinnert meinen Vater also immer wieder scherzhaft an diese alte Geschichte, und die ganze Familie hat dann Spaß. Wir haben noch ein Verb, das etwas ganz Ähnliches beschreibt wie „jemanden necken“. Und das ist „jemanden aufziehen“: - „Meine … eine Eigenschaft, eine Schwäche oder einen Fehler. Hier im ersten Beispiel war es meine Angst vor Hunden. Schauen wir uns noch ein Beispiel an: - „Seit ich einmal in einem Meeting eingeschlafen bin, zieht mich mein Chef damit auf. Ich fürchte, er wird nie damit aufhören.“ Hier war mein Fehler, dass ich mal in einem Meeting eingeschlafen bin. Mein Chef erinnert mich jetzt immer wieder lachend an diesen einen peinlichen Moment und macht Witze darüber. „Jemanden aufziehen“ ist umgangssprachlich. Es passt also gut in lockere Gespräche, aber nicht in eine förmliche E-Mail. Das Verb ist … ist aber eine Ausnahme. Das, was die Kollegin hier macht, nennt man „sticheln“: Man sagt dabei nicht offen, klar und deutlich, was man denkt. Stattdessen versteckt man seine Kritik in einer kleinen, scheinbar harmlosen Bemerkung. Oft bedeutet „sticheln“, dass man immer wieder solche kleinen Bemerkungen macht. In dem Verb „sticheln“ steckt das Wort „stechen“. Wenn man stichelt, sticht man immer wieder mit einem spitzen Gegenstand irgendwo rein. Im übertragenen Sinn gibt jemand immer wieder einzelne, kleine Bemerkungen oder Kommentare von sich. Jede einzelne Bemerkung wirkt nicht so schlimm, … Zum Beispiel: - „Musst du ständig gegen deinen Bruder sticheln?“ Also: Musst du immer wieder solche kleinen bösen c Bemerkungen über deinen Bruder machen? Ihr Lieben, ich habe eine Neuigkeit für euch: In wenigen Tagen startet mein neuer Podcast. Ich werde wöchentlich eine neue Folge veröffentlichen und in jeder Folge einen Ausdruck oder ein nützliches Wort aus dem Alltag besprechen. Die Folgen sind kurz – etwa 5 Minuten – sodass ihr sie wunderbar nebenbei hören könnt. Das ist also ein anderes Format als meine sehr ausführlichen YouTube-Videos. Wenn das interessant für euch klingt, … nennt man das „Spott“: Ich verspotte die Person. „Sich über jemanden lustig machen“ kann vieles bedeuten. Das kann ein liebevoller Scherz unter Freunden sein oder ein gemeiner Kommentar. „Jemanden necken“ und „jemanden aufziehen“ sind eher lieb gemeint. Bei „jemanden verspotten“ ist aber ganz klar, dass es sich um ein abwertendes, gemeines Verhalten handelt. Spott ist nie lieb gemeint. Ein Beispielsatz: - „Mein Vater wurde früher in der Schule wegen seines Dialekts verspottet.“ Das bedeutet: Die anderen Schüler haben böse Witze über seinen Dialekt gemacht. Sie wollten ihm wehtun mit ihren … ganz klar negatives Verb. An „hänseln“ ist nichts gut oder lustig. Hier im Beispiel sage ich: Die anderen Kinder machen sich immer wieder über ihn lustig, sie machen gemeine Witze über seine Brille. Und er kann sich nicht wehren. Hänseln passiert immer wieder, nicht nur einmal. Es trifft jemanden, der sich schlecht wehren kann, oft ein Kind. Und oft ist es eine Gruppe gegen einen. Es sind häufig Kinder, die gehänselt werden. Bei Erwachsenen benutzt man dieses Wort weniger. Die Entstehungsgeschichte dieses Verbs ist ganz interessant. Wenn man das so liest, könnte man denken, dass es … Gruppe aufzunehmen. Heute geht’s darum, jemanden aus einer Gruppe auszuschließen. Aber dass man sich über jemanden lustig macht und über ihn lacht, ist heute noch so geblieben. Wir machen weiter mit „jemanden verhöhnen“. Dieses Verb beschreibt ein sehr schlechtes Verhalten. Wenn ich jemanden verhöhne, mag ich die Person nicht. Ich denke, dass ich besser bin als die Person. Und ich will sie verletzen, indem ich mich über sie lustig mache. Was oft auch noch dazu kommt, ist Schadenfreude. Wenn es einer anderen Person richtig schlecht geht und ich mich darüber freue und dann noch Witze darüber … aus dem Sport: - „Als die Spieler nach dem verlorenen Finale auf dem Platz standen und weinten, wurden sie von den gegnerischen Fans verhöhnt.“ Das bedeutet: Die Spieler waren gerade sehr traurig und weinten, und genau in diesem Moment haben die Fans der anderen Mannschaft gejubelt und sich über sie lustig gemacht. Sie haben sich über ihr Unglück gefreut. Genau das ist Verhöhnen. Wenn euch dieses Video gefallen hat, schaut euch doch als nächstes mein Video über Synonyme für „lachen“ an. Ich verlinke es euch hier und in der Videobeschreibung. Vielen Dank fürs Zuschauen und bis nächste Woche!",
   "gist": "s",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.1074468085106383,
-  "vocv": 2
+  "src": "cc"
  },
  "PqJz6WTJgf8": {
   "channel": "Chill German",
@@ -9507,7 +9829,7 @@
  "9tKAPBnyoVg": {
   "channel": "Deutsch mit Benjamin",
   "lang": "de",
-  "checked": "2026-11-24T00:38:12+00:00",
+  "checked": "2026-11-29T21:14:57+00:00",
   "title": "Wortschatz & Aussprache verbessern mit TV-Nachrichten & Videos – Deutsch B2/C1/C2",
   "duration": 1725,
   "published": "20250126",
@@ -9526,15 +9848,23 @@
     241,
     245,
     5.68,
-    26
+    46
    ],
    [
-    "euch",
-    "Wenn euch das interessiert, dann bleibt dran, wir",
-    54,
-    57,
-    5.71,
-    25
+    "halten",
+    "Wahlplakate auf und halten Reden, um die Menschen",
+    220,
+    223,
+    5.34,
+    27
+   ],
+   [
+    "wort",
+    "und ihr sollt mal versuchen, das fehlende Wort",
+    118,
+    122,
+    5.22,
+    22
    ],
    [
     "sondern",
@@ -9545,12 +9875,20 @@
     21
    ],
    [
-    "wort",
-    "und ihr sollt mal versuchen, das fehlende Wort",
-    118,
-    122,
-    5.22,
-    16
+    "anhängern",
+    "Anhängern ordentlich ein, mit grünen Kernthemen wie Mobilität",
+    796,
+    801,
+    4.57,
+    19
+   ],
+   [
+    "euer",
+    "Ihr werdet euer Hörverständnis von echtem, authentischem Deutsch",
+    19,
+    24,
+    4.65,
+    17
    ],
    [
     "ordentlich",
@@ -9569,22 +9907,6 @@
     13
    ],
    [
-    "gehalten",
-    "Oder du hast ein Referat gehalten, ich habe",
-    247,
-    251,
-    4.78,
-    9
-   ],
-   [
-    "anhänger",
-    "Der Anhänger. Hier haben wir wieder einen Ang-Laut und",
-    948,
-    952,
-    4.57,
-    9
-   ],
-   [
     "aussprache",
     "eure Aussprache verbessern, viel über die natürliche Aussprache",
     45,
@@ -9593,20 +9915,20 @@
     13
    ],
    [
-    "anhängern",
-    "Anhängern ordentlich ein, mit grünen Kernthemen wie Mobilität",
-    796,
-    801,
-    3.85,
-    10
-   ],
-   [
     "auftakt",
     "Unter einem Auftakt versteht man einen wichtigen oder",
     735,
     739,
     4.0,
     9
+   ],
+   [
+    "schmutzig",
+    "Man sagt schmutzig mit Ich-Laut am Ende",
+    668,
+    672,
+    3.7,
+    8
    ],
    [
     "mobilität",
@@ -9621,8 +9943,8 @@
     "In seiner Rede heizt Kanzlerkandidat Robert Habeck seinen",
     793,
     797,
-    3.19,
-    12
+    3.55,
+    13
    ],
    [
     "kanzlerkandidat",
@@ -9641,12 +9963,12 @@
     8
    ],
    [
-    "kerne",
-    "Weintrauben können zum Beispiel Kerne haben oder auch",
-    1348,
-    1351,
-    3.38,
-    6
+    "melonen",
+    "Melonen. Also ich persönlich mag das überhaupt nicht.",
+    1350,
+    1354,
+    3.18,
+    7
    ],
    [
     "anhänglich",
@@ -9669,34 +9991,74 @@
     "Weintrauben können zum Beispiel Kerne haben oder auch",
     1348,
     1351,
-    2.98,
+    2.37,
     7
    ],
    [
-    "melonen",
-    "Melonen. Also ich persönlich mag das überhaupt nicht.",
-    1350,
-    1354,
-    2.96,
+    "kernthemen",
+    "Anhängern ordentlich ein, mit grünen Kernthemen wie Mobilität",
+    796,
+    801,
+    2.52,
     6
    ]
   ],
   "kx": [
    [
-    "beispiel",
-    "Also ihr könnt zum Beispiel sagen, dass ihr",
-    241,
-    245,
-    5.35,
-    15
+    "gibt",
+    "gibt an den Schulen in Dresden oder generell",
+    321,
+    325,
+    5.6,
+    20
    ],
    [
     "rede",
     "muttersprachlichen Sprechgeschwindigkeit rede. Wenn du das Gefühl hast, dass ich zu",
     62,
     66,
-    5.0,
-    15
+    5.14,
+    20
+   ],
+   [
+    "sprechen",
+    "Weise, wie wir Muttersprachler normalerweise sprechen.",
+    71,
+    74,
+    5.13,
+    20
+   ],
+   [
+    "wollt",
+    "Wenn ihr die Wörter nicht nur verstehen wollt,",
+    555,
+    558,
+    5.71,
+    17
+   ],
+   [
+    "hören",
+    "Wir hören den Satz dreimal, zweimal hört ihr",
+    515,
+    519,
+    5.09,
+    17
+   ],
+   [
+    "natürlich",
+    "den Medien und ich habe mich natürlich, die",
+    104,
+    107,
+    5.62,
+    16
+   ],
+   [
+    "vorträge",
+    "Vorträge, Präsentationen, Referate und eben Reden, die hält",
+    235,
+    241,
+    4.47,
+    9
    ],
    [
     "robert",
@@ -9707,19 +10069,35 @@
     8
    ],
    [
-    "wollt",
-    "Wenn ihr die Wörter nicht nur verstehen wollt,",
-    555,
-    558,
-    4.7,
+    "bitte",
+    "Hier bitte auf die A-Schwa-Laute achten.",
+    480,
+    484,
+    4.51,
     8
    ],
    [
-    "vorträge",
-    "Vorträge, Präsentationen, Referate und eben Reden, die hält",
-    235,
-    241,
-    4.08,
+    "vertritt",
+    "Er vertritt die Position, ein Weiterbetrieb der Atomkraftwerke",
+    1557,
+    1561,
+    4.77,
+    7
+   ],
+   [
+    "beginnen",
+    "Wir beginnen mit einem kurzen Hörverständnistraining.",
+    57,
+    61,
+    4.69,
+    7
+   ],
+   [
+    "benutzen",
+    "Also im Deutschen benutzen wir hier tatsächlich nicht",
+    226,
+    229,
+    4.67,
     6
    ],
    [
@@ -9731,12 +10109,52 @@
     6
    ],
    [
-    "sprecht",
-    "langsam sprecht, aber trotzdem reduziert, dann klingt eure",
-    471,
-    477,
-    3.32,
+    "akzent",
+    "erste Silbe davon, und sie setzt diesen Akzent",
+    140,
+    143,
+    3.89,
+    5
+   ],
+   [
+    "verb",
+    "das Verb haben, sondern das Verb halten.",
+    228,
+    231,
+    3.72,
+    5
+   ],
+   [
+    "medien",
+    "den Medien und ich habe mich natürlich, die",
+    104,
+    107,
+    4.15,
     4
+   ],
+   [
+    "riesig",
+    "Sie setzt den Primärakzent auf »riesig«, also die",
+    136,
+    141,
+    4.04,
+    4
+   ],
+   [
+    "klimaschutz",
+    "und Klimaschutz, aber auch mit Seitenheben an die",
+    800,
+    804,
+    3.96,
+    4
+   ],
+   [
+    "kerne",
+    "Weintrauben können zum Beispiel Kerne haben oder auch",
+    1348,
+    1351,
+    3.13,
+    7
    ],
    [
     "silbe",
@@ -9744,15 +10162,47 @@
     140,
     143,
     3.3,
+    5
+   ],
+   [
+    "vokal",
+    "Das A-Schwa ist ein Vokal, der auch",
+    490,
+    493,
+    3.2,
+    5
+   ],
+   [
+    "assimilation",
+    "progressiven Assimilation. Das bedeutet, dass ohnehin stimmlose t macht den",
+    164,
+    170,
+    3.14,
+    5
+   ],
+   [
+    "hause",
+    "dann auch mal alleine zu Hause lassen?",
+    1087,
+    1089,
+    3.56,
     4
    ],
    [
-    "kernthemen",
-    "Anhängern ordentlich ein, mit grünen Kernthemen wie Mobilität",
-    796,
-    801,
-    2.71,
-    6
+    "vielversprechender",
+    "ein vielversprechender Auftakt, auch hier bitte wieder a",
+    760,
+    764,
+    3.45,
+    4
+   ],
+   [
+    "eingeheizt",
+    "Publikum richtig eingeheizt. Also die Bands und Musiker haben dem Publikum",
+    1182,
+    1188,
+    2.6,
+    5
    ],
    [
     "kernkompetenz",
@@ -9761,14 +10211,47 @@
     1461,
     2.91,
     4
+   ],
+   [
+    "konsonanten",
+    "Konsonanten danach, also das r, auch stimmlos.",
+    169,
+    174,
+    2.48,
+    4
+   ],
+   [
+    "stichelt",
+    "Er stichelt gegen sie. Bitte nicht Stichelt gegen sie, sondern Stichelt gegen",
+    1314,
+    1322,
+    2.34,
+    3
+   ],
+   [
+    "muttersprachler",
+    "Weise, wie wir Muttersprachler normalerweise sprechen.",
+    71,
+    74,
+    2.82,
+    2
+   ],
+   [
+    "nachgeguckt",
+    "Unterlagen früher beantragen müssen und als ich nachgeguckt",
+    94,
+    97,
+    2.78,
+    2
    ]
   ],
+  "kxv": 2,
+  "voc": 0.11292147544693369,
+  "vocv": 2,
   "tx": "Willkommen bei Deutsch mit Benjamin. Nach dem Ampelaus finden ja nun im Februar 2025 vorgezogene Neuwahlen statt und dieses aktuelle Thema habe ich zum Anlass genommen, dieses Video hier zu produzieren. Ihr werdet euer Hörverständnis von echtem, authentischem Deutsch trainieren, denn wir werden uns gleich ein paar Clips aus dem deutschen Fernsehen anschauen, dort werden wir uns dann genau anschauen, was gesagt wurde, wie es gesagt wurde, d.h. ihr werdet nicht nur euer Hörverständnis trainieren können, sondern auch euren Wortschatz erweitern, den Wortschatz automatisieren, damit ihr ihn auch … gebildet werden. In solchen Fällen spricht man nur den zweiten aus, in diesem Fall hier also das d, aber eben stimmlos aufgrund der progressiven Assimilation. Der Wahlkampf. Häufig sagt man auch nur »Wahlkampf«. In dem Fernsehbeitrag hört man das auch so. Das ist die Zeit vor einer Wahl, in der die Parteien versuchen, so viele Stimmen wie möglich zu bekommen. Wenn euch dieses Video bis hierher gefällt, dann würde ich mich sehr freuen, wenn ihr einen Daumen nach oben geben könntet und abonniert auch gerne meinen Kanal, am besten mit Benachrichtigung, um neue Videos nicht zu verpassen und … diese Folie bringen und dann der Klasse durch diese, über diesen Polyluchs eben zeigen. Dann wurde das an die Wand geworfen und dann konnten das alle sehen, was man da erzählt hat oder was man da zeigen wollte und erklären wollte. Und später gab es dann PowerPoint natürlich. Also da ging das dann langsam los, dass man auch Computer benutzt hat und PowerPoint-Präsentationen vorbereiten musste. Und mir hat das immer Spaß gemacht. Also ich habe total gerne Vorträge gehalten, Präsentationen gehalten. Ich fand das immer richtig gut, das alles auszuarbeiten, vielleicht auch ein Quiz für die … das Wort wieder vergessen habt. Also wenn ihr in der Lage sein wollt, die Wörter auch später spontan anzuwenden, dann stellt sicher, dass ihr sie nicht einzeln lernt, also nicht einfach nur Wahlkampf zum Beispiel, sondern eben in Kollokationen oder Mehrwortausdrücken oder sogar ganzen Sätzen, wie hier im Video gezeigt. Also die drei Sätze, die wir gerade gesehen haben, die könnt ihr als jeweils eine Vokabel betrachten, nicht nur das Wort an sich, sondern den ganzen Satz, die Kollokation oder einen Mehrwortausdruck. So stellt ihr sicher, dass das Wort sich in eurem Gedächtnis verankert und … Ang-Laut, das ist dann ein erfolgreicher Start. Man kann auch von einem vielversprechenden Auftakt sprechen, ein vielversprechender Auftakt, auch hier bitte wieder a -Schwa, viel-fa-fa, vielversprechender, ein vielversprechender Auftakt, das ist also ein Start, der uns Hoffnung gibt, dass das Ereignis erfolgreich wird. Und ich habe gehört, dass dieses Buch der Auftakt einer Reihe ist. Der Auftakt in die heiße Phase des Weihnachtsgeschäfts hat viele Einzelhändler enttäuscht. Machen wir mit dem nächsten Satz weiter, auch hier gibt es wieder viel interessantes Vokabular und ihr sollt wieder … die Nase gesprochen wird. Also ordentlich. Und t-l ergibt tl, ordentlich. Zu dieser Lautkombination, also d plus l oder t plus l, kann ich gerne auch mal ein Video machen. Wenn euch das interessiert, dann schreibt mir das gerne in die Kommentare. Der Anhänger. Hier haben wir wieder einen Ang-Laut und ein a-Schwa am Ende. Also passt auf, dass ihr hier nicht einfach ein n und ein g sprecht, sondern wirklich nur ein Ang-Laut. Also nicht sowas wie Anhänger, sondern Anhänger. Und damit ist hier eine Person gemeint, die eine bestimmte Partei, Idee, Religion oder eben auch ein Politiker … verlangt es den Dativ. Hier in dieser Schlagzeile steht zum Beispiel, dem Publikum richtig eingeheizt. Also die Bands und Musiker haben dem Publikum richtig eingeheizt. Man könnte auch im Passiv sagen, dass dem Publikum richtig eingeheizt wurde. Das Verb hat aber auch eine andere Bedeutung. Die ursprüngliche, die hat natürlich mit heizen zu tun, also mit Wärme. Nun wird der spezielle Pressluftölbrenner eingeheizt. Dann folgt der Akkusativ. Der Arbeiter heizt den Brenner ein. In seiner Rede heizt Kanzlerkandidat Robert Habeck seinen Anhängern ordentlich ein, mit grünen Kernthemen wie … Wir haben zwar einen Weinberg und da haben wir natürlich dementsprechend viele Weintrauben. Aber die haben alle Kerne und deswegen esse ich davon kaum welche. Ein paar esse ich natürlich, weil das würde einem ja sonst leid tun. Aber die meisten nehmen wir tatsächlich, um Wein draus zu machen. Und dann kaufe ich Weintrauben lieber im Supermarkt. Da steht ja dann auch immer da, kernlos. Dann nehme ich natürlich die. Und bei Melonen dasselbe. Also Melonen im Sommer ist, also das ist was ganz ganz Leckeres. Ich bin großer Fan davon. Im Winter muss ich ehrlich sagen, so in der kalten Jahreszeit, … also um meine zwei Kernthemen. Digitalisierung steht immer irgendwo da drin. Und das hier ist ein Kernkraftwerk oder auch Atomkraftwerk. Da ist eine Tür mitten in der Höhle, die führt auf das Gelände vom Kernkraftwerk. Wir brauchen ein Durchsuchungsprofil, vielleicht ist Michael da durch. Die bevorzugte Energiequelle ist dabei die Kernenergie. Und damit liegt er offenbar ganz auf Linie der Union, die nämlich das Thema Atomstrom auch für den Bund nicht abschreiben will. Noch eine Kollokation, die man häufig in Debatten und in den Medien hören kann, die Position vertreten. In einem … der Migrationspolitik um die Stimmen der Wähler. Was war für euch die wertvollste Information, die ihr heute aus diesem Video für euch mitnehmt? Der größte Mehrwert oder der größte Aha-Moment? Schreibt mir das doch mal bitte in die Kommentare, denn das hilft mir nämlich zu verstehen, was euch am meisten interessiert beziehungsweise am meisten hilft, was ihr einfach sehen wollt, was ihr braucht und so kann ich dann mehr ähnliche Inhalte für euch produzieren. Danke, dass ihr heute zugeschaut habt. Ihr lernt Deutsch mit Benjamin auf YouTube und ich freue mich auf euch im nächsten Video.",
   "gist": "s",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.0981012658227848,
-  "vocv": 2
+  "src": "cc"
  },
  "E7_1wKhTzpg": {
   "channel": "Deutsch mit Rieke",
@@ -19115,7 +19598,7 @@
  "hF5eJd9Xr-0": {
   "channel": "Chill German",
   "lang": "de",
-  "checked": "2026-11-24T03:41:45+00:00",
+  "checked": "2026-11-29T22:09:35+00:00",
   "title": "My morning vlog in EASY and SLOW German / Beginner German Comprehensible Input A1",
   "duration": 511,
   "published": "20260905",
@@ -19129,28 +19612,28 @@
   "tokens": 422,
   "kw": [
    [
-    "meinen",
-    "Heute zeige ich euch meinen Morgen.",
-    80,
-    87,
-    5.52,
-    5
-   ],
-   [
-    "mache",
-    "und jetzt mache ich das Frühstück für",
-    214,
-    222,
-    4.97,
-    5
+    "muss",
+    "muss heute Jam aufwecken. Jam schläft immer noch und ich wecke sie",
+    7,
+    20,
+    5.78,
+    6
    ],
    [
     "gehe",
     "Als erstes gehe ich ins Badezimmer.",
     86,
     96,
-    4.95,
+    5.65,
     5
+   ],
+   [
+    "fertig",
+    "So, die Dusche ist fertig. Jetzt muss ich mich nur noch anziehen",
+    386,
+    395,
+    5.02,
+    4
    ],
    [
     "fast",
@@ -19161,6 +19644,14 @@
     3
    ],
    [
+    "sauber",
+    "Die Küche ist nicht sauber. Ich muss die Küche aufräumen und sauber",
+    139,
+    150,
+    4.46,
+    7
+   ],
+   [
     "küche",
     "Als Nächstes gehe ich in die Küche.",
     126,
@@ -19169,28 +19660,20 @@
     6
    ],
    [
-    "sauber",
-    "Die Küche ist nicht sauber. Ich muss die Küche aufräumen und sauber",
-    139,
-    150,
-    4.46,
-    5
-   ],
-   [
-    "nehme",
-    "Ich nehme das dreckige Geschirr",
-    193,
-    205,
-    4.71,
+    "beine",
+    "meine Beine. Heute trainiere ich meine",
+    330,
+    344,
+    4.32,
     3
    ],
    [
-    "haare",
-    "meine Haare machen. Und",
-    394,
-    405,
-    4.62,
-    3
+    "räume",
+    "Jetzt räume ich den sauberen Geschirrspüler aus.",
+    149,
+    161,
+    4.3,
+    2
    ],
    [
     "laptop",
@@ -19209,20 +19692,20 @@
     4
    ],
    [
-    "badezimmer",
-    "Badezimmer. Das ist das Badezimmer.",
-    90,
-    98,
-    3.9,
+    "haare",
+    "meine Haare machen. Und",
+    394,
+    405,
+    4.1,
     3
    ],
    [
-    "schrank",
-    "Schrank. Das ist der Schrank.",
-    176,
-    183,
-    4.14,
-    2
+    "dusche",
+    "unter die Dusche. ",
+    376,
+    380,
+    4.04,
+    3
    ],
    [
     "jam",
@@ -19230,6 +19713,14 @@
     7,
     20,
     3.4,
+    3
+   ],
+   [
+    "dehne",
+    "Sport und ich dehne mich. Das mache ich",
+    315,
+    326,
+    3.24,
     3
    ],
    [
@@ -19249,19 +19740,11 @@
     3
    ],
    [
-    "packe",
-    "und packe das Ladekabel in meinen",
-    458,
-    467,
-    3.36,
-    2
-   ],
-   [
     "spiegeleier",
     "Wir essen Spiegeleier. Palina und ich, wir essen zwei",
     221,
     232,
-    2.47,
+    2.82,
     3
    ],
    [
@@ -19271,14 +19754,6 @@
     285,
     2.11,
     3
-   ],
-   [
-    "dehne",
-    "Sport und ich dehne mich. Das mache ich",
-    315,
-    326,
-    2.47,
-    2
    ],
    [
     "palina",
@@ -19291,6 +19766,22 @@
   ],
   "kx": [
    [
+    "nehme",
+    "Ich nehme das dreckige Geschirr",
+    193,
+    205,
+    5.45,
+    3
+   ],
+   [
+    "arbeite",
+    "Ich arbeite heute in einem Café.",
+    432,
+    443,
+    5.4,
+    3
+   ],
+   [
     "essen",
     "Wir essen Spiegeleier. Palina und ich, wir essen zwei",
     221,
@@ -19299,27 +19790,91 @@
     3
    ],
    [
-    "fertig",
-    "So, die Dusche ist fertig. Jetzt muss ich mich nur noch anziehen",
-    386,
-    395,
-    5.02,
+    "erster",
+    "Es war mein erster Versuch. Ich habe vorher niemals Bananenbrot",
+    286,
+    297,
+    5.76,
+    2
+   ],
+   [
+    "ins",
+    "Als erstes gehe ich ins Badezimmer.",
+    86,
+    96,
+    5.68,
+    2
+   ],
+   [
+    "morgen",
+    "Guten Morgen. Es ist jetzt fast 8 Uhr",
+    0,
+    8,
+    5.43,
+    2
+   ],
+   [
+    "café",
+    "Ich arbeite heute in einem Café.",
+    432,
+    443,
+    4.23,
+    2
+   ],
+   [
+    "packe",
+    "und packe das Ladekabel in meinen",
+    458,
+    467,
+    4.23,
+    2
+   ],
+   [
+    "hoffe",
+    "Und ich hoffe, dass wir uns im nächsten Video",
+    491,
+    499,
+    4.67,
+    1
+   ],
+   [
+    "leer",
+    "leer. Ich nehme",
+    191,
+    200,
+    4.6,
+    1
+   ],
+   [
+    "nächsten",
+    "dass wir uns im nächsten Video",
+    493,
+    499,
+    4.55,
+    1
+   ],
+   [
+    "bedeutet",
+    "Das bedeutet, ich muss duschen. Ich gehe zurück ins Badezimmer",
+    365,
+    377,
+    4.52,
+    1
+   ],
+   [
+    "badezimmer",
+    "Badezimmer. Das ist das Badezimmer.",
+    90,
+    98,
+    3.9,
     3
    ],
    [
-    "beine",
-    "meine Beine. Heute trainiere ich meine",
-    330,
-    344,
-    4.58,
-    3
-   ],
-   [
-    "frühstück",
-    "und jetzt mache ich das Frühstück für",
-    214,
-    222,
-    4.5,
+    "schrank",
+    "Schrank. Das ist der Schrank.",
+    176,
+    183,
+    4.14,
     2
    ],
    [
@@ -19339,19 +19894,67 @@
     2
    ],
    [
-    "sauberen",
-    "Jetzt räume ich den sauberen Geschirrspüler aus.",
-    149,
-    161,
-    3.52,
+    "gebacken",
+    "gebacken. Es war mein erster Versuch.",
+    284,
+    295,
+    3.82,
+    2
+   ],
+   [
+    "dreckig",
+    "ist dreckig. Ich räume das saubere Geschirr",
+    165,
+    177,
+    3.7,
+    2
+   ],
+   [
+    "frühstück",
+    "und jetzt mache ich das Frühstück für",
+    214,
+    222,
+    3.57,
+    2
+   ],
+   [
+    "zahnbürste",
+    "mit der Zahnbürste und der",
+    101,
+    111,
+    3.43,
     1
    ],
    [
-    "dreckige",
-    "das dreckige Geschirr und ich lege es in den Geschirrspüler.",
-    196,
-    205,
-    3.45,
+    "ciao",
+    "Ciao out.",
+    500,
+    505,
+    3.39,
+    1
+   ],
+   [
+    "zahnpasta",
+    "Zahnpasta. ",
+    107,
+    116,
+    3.31,
+    1
+   ],
+   [
+    "chill",
+    "Chill German. Mein Name ist Jam.",
+    59,
+    72,
+    3.29,
+    1
+   ],
+   [
+    "arbeit",
+    "Und jetzt gehe ich zur Arbeit.",
+    481,
+    487,
+    3.16,
     1
    ],
    [
@@ -19363,20 +19966,21 @@
     1
    ],
    [
-    "schwitze",
-    "und ich schwitze. ",
-    363,
-    370,
-    2.93,
+    "aufwecken",
+    "muss heute Jam aufwecken. Jam schläft immer noch und ich wecke sie",
+    7,
+    20,
+    2.85,
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.12796208530805686,
+  "vocv": 2,
   "tx": "Guten Morgen. Es ist jetzt fast 8 Uhr und ich muss heute Jam aufwecken. Jam schläft immer noch und ich wecke sie auf. Hallo und herzlich willkommen zu einer neuen Folge von Chill German. Mein Name ist Jam. Ich spreche langsam und ihr lernt schnell. Heute ui Heute zeige ich euch meinen Morgen. Als erstes gehe ich ins Badezimmer. Das ist das Badezimmer. Hier putze ich meine Zähne mit der Zahnbürste und der Zahnpasta. Als Nächstes gehe ich in die Küche. Das ist die Küche. Die Küche ist unordentlich. Die Küche ist nicht sauber. Ich muss die Küche aufräumen und sauber machen. Jetzt räume ich den sauberen Geschirrspüler aus. Dieses Geschirr ist sauber. Dieses Geschirr ist dreckig. Ich räume das saubere Geschirr in den Schrank. Das ist der Schrank. Jetzt ist der Geschirrspüler leer. Ich nehme das dreckige Geschirr und ich lege es in den Geschirrspüler. Die Küche ist endlich wieder sauber und jetzt mache ich das Frühstück für mich und Palina. Wir essen Spiegeleier. Palina und ich, wir essen zwei Spiegeleier. Zusammen vier Eier. Was machst du da? Ja, na klar. Ich mache den Kaffee, nicht du. Das ist unser Frühstück. Zwei Spiegeleier, ein Stück Bananenbrot und ein Kaffee. Ich habe das Bananenbrot selber gebacken. Es war mein erster Versuch. Ich habe vorher niemals Bananenbrot gebacken. Es ist nicht perfekt, aber es ist trotzdem lecker. Nach dem Essen mache ich ein bisschen Sport und ich dehne mich. Das mache ich fast jeden Tag. Das ist Dehnen. Ich dehne meine Beine. Heute trainiere ich meine Beine. Ich hebe meine Beine. Jetzt bin ich außer Atem und ich schwitze. Das bedeutet, ich muss duschen. Ich gehe zurück ins Badezimmer und ich mache mich sauber. Ich gehe unter die Dusche. Und dann ist dieses Video fast vorbei. So, die Dusche ist fertig. Jetzt muss ich mich nur noch anziehen und meine Haare machen. Und das ist das fertige Outfit. Meine Haare sind nass. Sie müssen trocknen, aber meine Haare sind fertig. Das ist mein Outfit. Ich bin fertig für den Tag. Heute muss ich arbeiten. Das ist mein Arbeitsoutfit. Ich arbeite heute in einem Café. Ich arbeite mit meinem Laptop. Das ist mein Laptop. Ich nehme den Laptop in das Café. Ich nehme mein Ladekabel und packe das Ladekabel in meinen Rucksack. Meinen Laptop packe ich auch in meinen Rucksack. Das ist alles, was ich brauche. Meinen Laptop und mein Ladekabel. Und jetzt gehe ich zur Arbeit. Vielen Dank fürs Zuschauen. Und ich hoffe, dass wir uns im nächsten Video wiedersehen. Bis dahin, Ciao out.",
   "gist": "w",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.12796208530805686,
-  "vocv": 2
+  "src": "auto"
  },
  "RoHoM_FIwb4": {
   "channel": "Kathrin Shechtman (Story Listening)",
@@ -20570,7 +21174,7 @@
  "-88-O--G-ss": {
   "channel": "comprehensible GERMANi",
   "lang": "de",
-  "checked": "2026-11-24T03:39:13+00:00",
+  "checked": "2026-11-29T21:28:36+00:00",
   "title": "Warum kein Familienticket? | Easy German Story for Beginners (A1)",
   "duration": 411,
   "published": "20260628",
@@ -20588,7 +21192,7 @@
     "sagt Henry. \"Ja, heute ist es warm. Schwimmen ist",
     104,
     116,
-    5.59,
+    5.68,
     13
    ],
    [
@@ -20596,16 +21200,8 @@
     "Kinder wollen schwimmen gehen. Ist das eine Familie?",
     6,
     15,
-    5.6,
-    11
-   ],
-   [
-    "klasse",
-    "die Klasse im Pool. Henry, das ist der Sohn von Familie",
-    33,
-    46,
-    5.16,
-    11
+    5.27,
+    13
    ],
    [
     "wollen",
@@ -20613,7 +21209,15 @@
     6,
     15,
     5.71,
-    9
+    12
+   ],
+   [
+    "gehen",
+    "Kinder wollen schwimmen gehen. Ist das eine Familie?",
+    6,
+    15,
+    5.65,
+    11
    ],
    [
     "lehrerin",
@@ -20622,14 +21226,6 @@
     72,
     4.24,
     18
-   ],
-   [
-    "ticket",
-    "Ticket, wenn du in die in das Schwimmbad",
-    128,
-    134,
-    4.27,
-    11
    ],
    [
     "schwimmen",
@@ -20648,6 +21244,14 @@
     8
    ],
    [
+    "wünsche",
+    "Ich wünsche dir ganz viel Spaß beim",
+    398,
+    406,
+    4.77,
+    2
+   ],
+   [
     "verkäufer",
     "Verkäufer. Also, wie viele Personen hat die Gruppe?",
     135,
@@ -20656,62 +21260,20 @@
     10
    ],
    [
-    "pool",
-    "die Klasse im Pool. Henry, das ist der Sohn von Familie",
-    33,
-    46,
-    4.14,
-    7
-   ],
-   [
-    "kompletten",
-    "Das Ticket ist für den kompletten Tag,",
-    256,
-    262,
+    "erwachsene",
+    "Zwei Erwachsene und 26 Kinder wollen schwimmen gehen.",
+    1,
+    15,
     4.11,
-    7
+    4
    ],
    [
     "schülerinnen",
     "zwölf Schüler und 14 Schülerinnen.\" erklärt die Lehrerin.",
     189,
     204,
-    4.07,
+    3.82,
     3
-   ]
-  ],
-  "kx": [
-   [
-    "gehen",
-    "Kinder wollen schwimmen gehen. Ist das eine Familie?",
-    6,
-    15,
-    5.65,
-    7
-   ],
-   [
-    "tag",
-    "Das Ticket ist für den kompletten Tag,",
-    256,
-    262,
-    5.69,
-    6
-   ],
-   [
-    "fragt",
-    "\"Wie viele Personen?\" fragt der Verkäufer.",
-    133,
-    142,
-    4.69,
-    5
-   ],
-   [
-    "erwachsene",
-    "Zwei Erwachsene und 26 Kinder wollen schwimmen gehen.",
-    1,
-    15,
-    4.41,
-    4
    ],
    [
     "fantastisch",
@@ -20722,20 +21284,159 @@
     2
    ],
    [
+    "ticket",
+    "Ticket, wenn du in die in das Schwimmbad",
+    128,
+    134,
+    3.46,
+    11
+   ],
+   [
+    "spass",
+    "",
+    0,
+    0,
+    2.84,
+    3
+   ]
+  ],
+  "kx": [
+   [
+    "klasse",
+    "die Klasse im Pool. Henry, das ist der Sohn von Familie",
+    33,
+    46,
+    5.16,
+    11
+   ],
+   [
+    "kompletten",
+    "Das Ticket ist für den kompletten Tag,",
+    256,
+    262,
+    4.95,
+    9
+   ],
+   [
+    "tag",
+    "Das Ticket ist für den kompletten Tag,",
+    256,
+    262,
+    5.16,
+    6
+   ],
+   [
+    "frau",
+    "Frau Weiß und Herr Weiß haben einen Sohn",
+    45,
+    54,
+    5.66,
+    5
+   ],
+   [
+    "weiss",
+    "",
+    0,
+    0,
+    5.55,
+    5
+   ],
+   [
+    "fragt",
+    "\"Wie viele Personen?\" fragt der Verkäufer.",
+    133,
+    142,
+    5.47,
+    5
+   ],
+   [
+    "zwölf",
+    "zwölf Schüler und 14 Schülerinnen.\" erklärt die Lehrerin.",
+    189,
+    204,
+    4.62,
+    2
+   ],
+   [
+    "nächsten",
+    "Deutsch lernen und bis zum nächsten Mal.",
+    401,
+    409,
+    4.55,
+    1
+   ],
+   [
+    "rufen",
+    "Das ist fantastisch, rufen die Kinder.",
+    310,
+    319,
+    4.52,
+    1
+   ],
+   [
+    "warm",
+    "\"Ja, heute ist es warm. Schwimmen ist",
+    106,
+    116,
+    4.51,
+    1
+   ],
+   [
+    "herzlich",
+    "Hallo, herzlich willkommen. Ich bin Katrin und wir lernen natürlich Deutsch.",
+    17,
+    31,
+    4.43,
+    1
+   ],
+   [
+    "nachher",
+    "nachher, gehen wir wieder nach Hause.",
+    336,
+    345,
+    4.4,
+    1
+   ],
+   [
     "tschüss",
     "Tschüss!",
     405,
     409,
     3.96,
     1
+   ],
+   [
+    "schwimmbad",
+    "Ticket, wenn du in die in das Schwimmbad",
+    128,
+    134,
+    3.83,
+    1
+   ],
+   [
+    "katrin",
+    "Katrin und wir lernen natürlich Deutsch.",
+    21,
+    31,
+    3.76,
+    1
+   ],
+   [
+    "hause",
+    "nachher, gehen wir wieder nach Hause.",
+    336,
+    345,
+    3.56,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.0299625468164794,
+  "vocv": 2,
   "tx": "Zwei Erwachsene und 26 Kinder wollen schwimmen gehen. Ist das eine Familie? Hallo, herzlich willkommen. Ich bin Katrin und wir lernen natürlich Deutsch. Heute gibt es wieder eine Geschichte. Und die Geschichte heißt die Klasse im Pool. Henry, das ist der Sohn von Familie Weiß. Also Henry Weiß. Frau Weiß und Herr Weiß haben einen Sohn und der Sohn heißt Henry. Henry ist der Sohn der Familie Weiß. Er ist ein Schüler und er geht in die Klasse 3B. Die Klasse 3B hat eine Lehrerin und die Lehrerin heißt Frau Rot. Frau Rot ist die Lehrerin der Klasse 3B. Und Henry ist ein Kind in der Klasse 3B. Heute wollen die Kinder oder heute will die Lehrerin in den Pool gehen. Heute will die komplette Klasse in den Pool gehen. Die Kinder wollen schwimmen lernen. Die Kinder wollen schwimmen lernen. \"Schwimmen ist fantastisch!\" sagt Henry. \"Ja, heute ist es warm. Schwimmen ist toll!\" sagt sein Freund, ein anderes Kind aus der Klasse 3b. Genau. Die Lehrerin will Tickets kaufen. Wenn du in den Pool gehst, brauchst du ein Ticket, wenn du in die in das Schwimmbad gehst. \"Wie viele Personen?\" fragt der Verkäufer. Also, wie viele Personen hat die Gruppe? \"26 Kinder und zwei Erwachsene.\" sagt die Lehrerin. \"Das sind zu viele Personen für ein Familienticket.\" sagt der Verkäufer. Also, der Verkäufer sagt, ein Familienticket, das sind zwei Erwachsene und zwei Kinder oder drei Kinder, aber nicht 26 Kinder. Das sind zu viele Personen für ein Familienticket. \"Wir wollen kein Familienticket. Wir sind keine Familie.\" sagt die Lehrerin. \"Wir sind eine Klasse aus der Schule. Wir sind zwei Lehrer, zwölf Schüler und 14 Schülerinnen.\" erklärt die Lehrerin. Wir sind zwei Lehrer, zwölf Schüler und 14 Schülerinnen. Zwei Erwachsene und 26 Kinder. \"Haben Sie ein Gruppenticket?\" fragt die Lehrerin. Und was sagt der Verkäufer? Ah, er versteht es. Ah, okay, ihr seid keine Familie. Ihr seid eine Klasse. Aha, okay. Der Verkäufer versteht Ja, wir haben Gruppentickets. Wie viel kostet das Ticket? Fragt die Lehrerin. Sie gibt dem Verkäufer das Geld. Die Lehrerin gibt dem Verkäufer das Geld. Und der Verkäufer gibt der Lehrerin das Ticket. Das Ticket ist für den kompletten Tag, erklärt er. Das Ticket ist für den kompletten Tag. Die Schülerinnen und Schüler gehen zum Pool. Warum bekommen wir kein Ticket? Fragt Henry. Henry hat kein Ticket. Warum? Keine Ahnung. Die Lehrerin hat nur ein Ticket, sagt der Freund. Und der Freund fragt die Lehrerin: Lehrerin, ist das Ticket Nein, er sagt nicht Lehrerin, er sagt: Frau Rot, Frau Rot, ist das Ticket für die komplette Klasse? Und die Lehrerin sagt: Ja, das Ticket ist für alle Kinder und den kompletten Tag. Das ist fantastisch, rufen die Kinder. Wir wollen den kompletten Tag schwimmen. Wir wollen den kompletten Tag im Pool bleiben. Aber die Lehrerin sagt: Das ist keine gute Idee. Die Schule ist nicht den kompletten Tag. Jetzt gehen wir schwimmen. Und später, nachher, gehen wir wieder nach Hause. Das Wasser ist toll. Jetzt wollen wir in den Pool gehen. Jetzt wollen wir schwimmen. Viel Spaß! Wünscht der Verkäufer. Viel Spaß! Sagt der Verkäufer der kompletten Gruppe. Und die Klasse geht schwimmen. Ich wünsche dir ganz viel Spaß beim Deutsch lernen und bis zum nächsten Mal. Tschüss!",
   "gist": "w",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.0299625468164794,
-  "vocv": 2
+  "src": "auto"
  },
  "PnxqmL6GHTY": {
   "channel": "Chill German",
@@ -23409,7 +24110,7 @@
  "xnROCttQjLI": {
   "channel": "Kathrin Shechtman (Story Listening)",
   "lang": "de",
-  "checked": "2026-11-24T03:45:54+00:00",
+  "checked": "2026-11-29T22:13:18+00:00",
   "title": "Remote lesson 9 (Geschichte 76): Der Rabe und der Fuchs",
   "duration": 683,
   "published": "20200421",
@@ -23427,7 +24128,7 @@
     "wunderschön ist deine stimme deine stimme",
     443,
     462,
-    5.56,
+    5.46,
     12
    ],
    [
@@ -23435,8 +24136,8 @@
     "wunderschön ist deine stimme deine stimme",
     443,
     462,
-    5.02,
-    10
+    4.96,
+    11
    ],
    [
     "schön",
@@ -23444,129 +24145,15 @@
     462,
     481,
     5.52,
-    7
+    8
    ],
    [
     "wollte",
     "bestohlenen kaeser er wollte seine beute",
     165,
     177,
-    5.5,
-    6
-   ],
-   [
-    "käse",
-    "taten der rabe hat einen käse gestohlen",
-    78,
-    93,
-    4.33,
-    19
-   ],
-   [
-    "fuchs",
-    "fuchs der rabe und der fuchs",
-    12,
-    41,
-    4.21,
-    17
-   ],
-   [
-    "baum",
-    "bankiers der baum und hier sitzt der",
-    135,
-    145,
-    4.62,
+    5.71,
     7
-   ],
-   [
-    "gestohlen",
-    "taten der rabe hat einen käse gestohlen",
-    78,
-    93,
-    4.23,
-    5
-   ],
-   [
-    "schnabel",
-    "und er hatte den käse im schnabel",
-    92,
-    102,
-    3.64,
-    7
-   ],
-   [
-    "beute",
-    "bestohlenen kaeser er wollte seine beute",
-    165,
-    177,
-    4.16,
-    6
-   ],
-   [
-    "federn",
-    "hatte federn das ist der wahre der rabe ist schwarz",
-    48,
-    60,
-    3.88,
-    5
-   ],
-   [
-    "lachte",
-    "fuchs aus dem käse auf und lachte und",
-    661,
-    680,
-    3.64,
-    3
-   ],
-   [
-    "rabe",
-    "der name der farben ist der rabe und der",
-    6,
-    34,
-    3.42,
-    9
-   ],
-   [
-    "komplimente",
-    "komplimente er machte dem rahmen komplimente teurer",
-    408,
-    429,
-    3.34,
-    5
-   ],
-   [
-    "raben",
-    "den raben mit dem kekse der bekommt es",
-    284,
-    297,
-    3.34,
-    2
-   ],
-   [
-    "schweinen",
-    "schweinen wenn man steigt dann ist es",
-    237,
-    248,
-    3.34,
-    2
-   ]
-  ],
-  "kx": [
-   [
-    "bist",
-    "du bist ein wunderschöner vogel du bist",
-    437,
-    455,
-    5.61,
-    5
-   ],
-   [
-    "rahmen",
-    "alles im rahmen ist schwarz nicht weiß",
-    57,
-    65,
-    5.09,
-    5
    ],
    [
     "farbe",
@@ -23574,6 +24161,22 @@
     0,
     7,
     4.73,
+    4
+   ],
+   [
+    "lachte",
+    "fuchs aus dem käse auf und lachte und",
+    661,
+    680,
+    4.76,
+    3
+   ],
+   [
+    "singen",
+    "dich singen hören sie doch bitte habe",
+    551,
+    559,
+    4.56,
     3
    ],
    [
@@ -23585,6 +24188,160 @@
     3
    ],
    [
+    "schnabel",
+    "und er hatte den käse im schnabel",
+    92,
+    102,
+    3.64,
+    7
+   ],
+   [
+    "federn",
+    "hatte federn das ist der wahre der rabe ist schwarz",
+    48,
+    60,
+    3.88,
+    5
+   ],
+   [
+    "komplimente",
+    "komplimente er machte dem rahmen komplimente teurer",
+    408,
+    429,
+    3.84,
+    5
+   ],
+   [
+    "gestohlen",
+    "taten der rabe hat einen käse gestohlen",
+    78,
+    93,
+    3.83,
+    5
+   ],
+   [
+    "rabe",
+    "der name der farben ist der rabe und der",
+    6,
+    34,
+    3.42,
+    11
+   ],
+   [
+    "beute",
+    "bestohlenen kaeser er wollte seine beute",
+    165,
+    177,
+    2.54,
+    6
+   ]
+  ],
+  "kx": [
+   [
+    "schwarz",
+    "vogel und der rabe ist ganz schwarz hier",
+    40,
+    52,
+    5.01,
+    6
+   ],
+   [
+    "rahmen",
+    "alles im rahmen ist schwarz nicht weiß",
+    57,
+    65,
+    5.09,
+    5
+   ],
+   [
+    "gesagt",
+    "mitgenommen er hat gesagt ja gesagt habe",
+    176,
+    185,
+    5.68,
+    4
+   ],
+   [
+    "hörte",
+    "und so hörte ein fuchs ein fuchs der",
+    250,
+    262,
+    5.09,
+    4
+   ],
+   [
+    "stolz",
+    "komplimente er war sehr stolz ja immer",
+    573,
+    584,
+    4.88,
+    4
+   ],
+   [
+    "oben",
+    "fuchs schaut jetzt noch nach oben",
+    372,
+    385,
+    5.27,
+    3
+   ],
+   [
+    "ruhig",
+    "ruhig das ist schweinen er konnte nicht schweigen",
+    242,
+    256,
+    4.76,
+    2
+   ],
+   [
+    "flog",
+    "es war gestohlen käse mit dem käse flog",
+    124,
+    136,
+    4.66,
+    2
+   ],
+   [
+    "vogel",
+    "vogel und der rabe ist ganz schwarz hier",
+    40,
+    52,
+    4.45,
+    2
+   ],
+   [
+    "schweigen",
+    "er konnte nicht schweigen ja reden oder",
+    227,
+    238,
+    4.43,
+    2
+   ],
+   [
+    "rat",
+    "der rat hatte den käse gestundet",
+    116,
+    133,
+    4.29,
+    2
+   ],
+   [
+    "wunderschön",
+    "wunderschön ist deine stimme deine stimme",
+    443,
+    462,
+    4.27,
+    2
+   ],
+   [
+    "schweinen",
+    "schweinen wenn man steigt dann ist es",
+    237,
+    248,
+    4.11,
+    2
+   ],
+   [
     "fox",
     "hier unten lief hier weil der fox ja",
     255,
@@ -23593,12 +24350,44 @@
     2
    ],
    [
-    "flog",
-    "es war gestohlen käse mit dem käse flog",
-    124,
-    136,
-    3.97,
+    "ruhe",
+    "ruhe ruhe er wollte aber der habe konnte nicht so",
+    203,
+    225,
+    3.92,
     2
+   ],
+   [
+    "stück",
+    "das ist ein stück käse hier ein stück",
+    97,
+    109,
+    3.92,
+    2
+   ],
+   [
+    "vögel",
+    "der könig der vögel ja du bist ein könig der vögel wenn",
+    532,
+    545,
+    3.88,
+    2
+   ],
+   [
+    "mancher",
+    "hier war der fuchs mancher fuchses",
+    262,
+    270,
+    4.17,
+    1
+   ],
+   [
+    "haus",
+    "sagte ist deine stimme im haus so schön",
+    499,
+    509,
+    3.56,
+    1
    ],
    [
     "wright",
@@ -23617,11 +24406,27 @@
     1
    ],
    [
-    "singst",
-    "wenn du singst sind allein ist ein stimm",
-    455,
-    462,
-    2.82,
+    "filtern",
+    "filtern wenn deine stimme habe denn deine stimme",
+    508,
+    525,
+    3.48,
+    1
+   ],
+   [
+    "logan",
+    "ja das ist logan das hast du sehr gut",
+    426,
+    437,
+    3.47,
+    1
+   ],
+   [
+    "bankiers",
+    "bankiers der baum und hier sitzt der",
+    135,
+    145,
+    3.16,
     1
    ],
    [
@@ -23633,11 +24438,11 @@
     1
    ],
    [
-    "blättert",
-    "hier ist er ja die sind blättert war das",
-    151,
-    166,
-    2.76,
+    "kram",
+    "hier war der fuchs und kram vorbei er",
+    269,
+    285,
+    2.62,
     1
    ],
    [
@@ -23657,20 +24462,29 @@
     1
    ],
    [
-    "aufmachte",
-    "aufmachte da er macht den schnabel",
-    622,
-    637,
-    2.55,
+    "krächzte",
+    "nicht ruhig sein und der farbe krächzte",
+    289,
+    304,
+    2.4,
+    1
+   ],
+   [
+    "blamabler",
+    "sprechen blamabler ist das gegenteil von",
+    234,
+    243,
+    2.1,
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.09353507565337002,
+  "vocv": 2,
   "tx": "die nächste geschichte ist eine farbe der name der farben ist der rabe und der fuchs der rabe und der fuchs es war einmal ein rabe ein rabe ist ein vogel und der rabe ist ganz schwarz hier hatte federn das ist der wahre der rabe ist schwarz alles im rahmen ist schwarz nicht weiß wenn cindy saleen füße sind jetzt aber erst ganz schwarz ja ein rabe ist ein schwarzer kugel ganz schwarz wie die taten der rabe hat einen käse gestohlen ja er hatte einen käse gestohlen und er hatte den käse im schnabel das ist ein stück käse hier ein stück käse und der babbel hatte den käse nicht gekauft für geld die ihm gestohlen ja er hat den weg genommen er hatte ihn gestohlen der rat hatte den käse gestundet es war gestohlen käse mit dem käse flog gerade auf einem bauernhof einen bankiers der baum und hier sitzt der rahmen mit dem käse auf dem 2 das ist ein 2 von einem baum hier ist er war da vielleicht für ein tier drin hier ist er ja die sind blättert war das ist der baum war besaß auf den 2 mit dem bestohlenen kaeser er wollte seine beute der käse erhalten die den käse mitgenommen er hat gesagt ja gesagt habe und dann war der käfer seine beute das war seine beute sowie luis die beute von dem schnaps dabei ja weil er beim bau der war die beute und der rabe flog auf dem baum und wollte seine beute in ruhe ruhe er wollte aber der habe konnte nicht so sein er konnte nicht still sein und essen er konnte nicht schweigen ja reden oder sprechen blamabler ist das gegenteil von schweinen wenn man steigt dann ist es ruhig das ist schweinen er konnte nicht schweigen und so hörte ein fuchs ein fuchs der hier unten lief hier weil der fox ja hier war der fuchs mancher fuchses orange hier war der fuchs und kram vorbei er ging des weges er kam vorbei und hörte den raben mit dem kekse der bekommt es nicht ruhig sein und der farbe krächzte mit dem käse im schnabel wunderbar käse wunderbar wunderbar charakter so gut so lag der fuchs den käse ein käse gut unterwegs um den käse und ehrlich schnell einig oder schnell zum baum ja und hier ist der fuchs oder fuchs schaut jetzt noch nach oben hier ist der fuchs und der fox schaut nach oben zu rahmen der fuchskaute nach oben zum rahmen und erstand unter dem baum und er fing an dem rahden komplimente er machte dem rahmen komplimente teurer ja das ist logan das hast du sehr gut gemacht das ist der fuchs sagte du bist ein wunderschöner vogel du bist wunderschön ist deine stimme deine stimme wenn du singst sind allein ist ein stimm genanntes so schön ist seine stimme so schön wie deine fehler die fehlt anders sind hier ja der hat er hat viel dann ja das sind das sieht aus wie ein blatt er hat eine farbe hat fehler ja das sind die federn hier das sind die federn und der fuchs sagte ist deine stimme im haus so schön genau gleich gleich schön wie deine filtern wenn deine stimme habe denn deine stimme wenn deine stimme genauso schön ist wie du dann bist du wohl dann bist du wohl der könig der vögel ja du bist ein könig der vögel wenn deine stimme so schön ist wie deine federn aber habe dann muss ich muss es dich singen hören sie doch bitte habe ist deine stimme genauso schön deine federn der rat saß auf dem baum und er hört zu der warme worte zu haben diese komplimente ja auch so schöne komplimente er war sehr stolz ja immer stolz er ein stolzer hole die komplimente machten ihn stolz und er wollte dem fuchs seine stimme zeigen er wollte für den fuchs singen und er machte den schlager will den schnabel er machte den schnabel weit auf und wollte sie doch mal den schnabel am wald aufmachte da er macht den schnabel wright auf dann 2 buch ganz bald da fiel der käse dem raben aus dem schnabel und auf den boden direkt vor dem fuchs der fuchs wartete nicht der fuchs aus dem käse auf und lachte und lachte und lachte über den dummen haben danach habe",
   "gist": "w",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.09353507565337002,
-  "vocv": 2
+  "src": "auto"
  },
  "BxYzO5PK5tE": {
   "channel": "Authentic German Learning",
