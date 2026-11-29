@@ -1067,7 +1067,7 @@
  "1Au3guz7zsg": {
   "channel": "Deutsch für Euch",
   "lang": "de",
-  "checked": "2026-11-22T03:05:12+00:00",
+  "checked": "2026-11-29T02:46:33+00:00",
   "title": "Hazing in German | Vokabelspritze || Deutsch Für Euch",
   "duration": 443,
   "published": "20220715",
@@ -1081,36 +1081,52 @@
   "tokens": 929,
   "kw": [
    [
-    "bedeutet",
-    "vertraut sind: „Hazing“ bedeutet, jemanden in einen ziemlich exklusiven",
-    36,
-    42,
-    5.09,
-    6
+    "wort",
+    "dieses Wort jemals gehört hat. Kommen",
+    28,
+    32,
+    5.22,
+    5
    ],
    [
     "gehört",
     "dieses Verb jemals gehört habe, und",
     22,
     25,
-    5.46,
+    5.09,
+    5
+   ],
+   [
+    "finde",
+    ". Ich finde, das spiegelt ganz gut",
+    137,
+    142,
+    5.6,
     4
+   ],
+   [
+    "geben",
+    "Und ihnen auch das Gefühl zu geben,",
+    61,
+    64,
+    5.6,
+    4
+   ],
+   [
+    "bedeutet",
+    "vertraut sind: „Hazing“ bedeutet, jemanden in einen ziemlich exklusiven",
+    36,
+    42,
+    4.52,
+    6
    ],
    [
     "dinge",
     "Militär. Dinge, denen man neue Rekruten aussetzt. Es geht im Grunde",
     54,
     62,
-    5.22,
-    4
-   ],
-   [
-    "wort",
-    "dieses Wort jemals gehört hat. Kommen",
-    28,
-    32,
-    5.22,
-    4
+    4.49,
+    5
    ],
    [
     "gemeinschaft",
@@ -1121,27 +1137,11 @@
     4
    ],
    [
-    "grunde",
-    "Rekruten aussetzt. Es geht im Grunde",
-    57,
-    62,
-    4.5,
-    3
-   ],
-   [
-    "teufel",
-    "Ähnelte es dem Wort Teufel? Teufel",
-    310,
-    314,
-    4.39,
-    3
-   ],
-   [
-    "schlacht",
-    "die erste Schlacht eines Soldaten, die",
-    231,
-    235,
-    4.29,
+    "verwandt",
+    "miteinander verwandt. Feuer bedeutet einfach Feuer und Taufe bedeutet eben",
+    328,
+    336,
+    4.63,
     3
    ],
    [
@@ -1153,27 +1153,51 @@
     5
    ],
    [
-    "taufe",
-    "Initiationsritus, was eine Taufe ja auch ist. Eine Taufe ist im Grunde die",
-    142,
-    147,
-    3.87,
-    5
-   ],
-   [
-    "verb",
-    "dieses Verb jemals gehört habe, und",
-    22,
-    25,
-    3.72,
-    3
+    "begriff",
+    "Begriff in mindestens diesen zwei Sprachen gibt, auf etwas Bestimmtem",
+    201,
+    210,
+    4.07,
+    4
    ],
    [
     "irgendeine",
     "irgendeine Art von Männerclub. Das wären dann, wie die Person sagte,",
     41,
     49,
-    4.18,
+    4.17,
+    3
+   ],
+   [
+    "soldaten",
+    "die erste Schlacht eines Soldaten, die",
+    231,
+    235,
+    4.15,
+    3
+   ],
+   [
+    "taufe",
+    "Initiationsritus, was eine Taufe ja auch ist. Eine Taufe ist im Grunde die",
+    142,
+    147,
+    3.36,
+    5
+   ],
+   [
+    "sinn",
+    "absolut nicht in den Sinn kam. Danke,",
+    187,
+    191,
+    3.56,
+    2
+   ],
+   [
+    "feuer",
+    "miteinander verwandt. Feuer bedeutet einfach Feuer und Taufe bedeutet eben",
+    328,
+    336,
+    3.47,
     2
    ],
    [
@@ -1205,11 +1229,19 @@
     "entweder Studentenverbindungen oder irgendeine Art von Sportverein oder",
     47,
     53,
-    2.61,
+    2.64,
     2
    ]
   ],
   "kx": [
+   [
+    "weiss",
+    "",
+    0,
+    0,
+    5.55,
+    4
+   ],
    [
     "ziemlich",
     "an Orten mit ziemlich strikten Hierarchien wie Schulen, Universitäten",
@@ -1219,20 +1251,52 @@
     4
    ],
    [
-    "natürlich",
-    "hängt natürlich noch viel mehr dran,",
-    150,
-    155,
-    5.62,
+    "muss",
+    "man durchlaufen muss, bevor man irgendwo reinkommt, oder? Das sind",
+    114,
+    120,
+    5.78,
     3
    ],
    [
-    "soldaten",
+    "erste",
     "die erste Schlacht eines Soldaten, die",
     231,
     235,
-    4.79,
-    2
+    5.76,
+    3
+   ],
+   [
+    "kam",
+    "absolut nicht in den Sinn kam. Danke,",
+    187,
+    191,
+    5.71,
+    3
+   ],
+   [
+    "willst",
+    "über Kohlen laufen willst oder was",
+    346,
+    350,
+    5.71,
+    3
+   ],
+   [
+    "teufel",
+    "Ähnelte es dem Wort Teufel? Teufel",
+    310,
+    314,
+    4.39,
+    3
+   ],
+   [
+    "danke",
+    "absolut nicht in den Sinn kam. Danke,",
+    187,
+    191,
+    4.2,
+    3
    ],
    [
     "dumm",
@@ -1243,27 +1307,75 @@
     2
    ],
    [
+    "unterstützen",
+    "unterstützen. Patreon ist eine Möglichkeit, diese Episoden zu",
+    371,
+    377,
+    4.76,
+    2
+   ],
+   [
+    "jemals",
+    "dieses Verb jemals gehört habe, und",
+    22,
+    25,
+    4.57,
+    2
+   ],
+   [
+    "dahinter",
+    "Sinn dahinter ist, oder? Je brutaler",
+    271,
+    274,
+    4.45,
+    2
+   ],
+   [
     "episode",
     "Ende der Episode möchte ich allen",
     368,
     372,
     4.14,
-    2
+    3
    ],
    [
-    "aufzunehmen",
-    "Club aufzunehmen. Meistens ist es irgendeine Art von Männerclub. Das",
-    40,
-    46,
-    4.19,
-    1
+    "schlacht",
+    "die erste Schlacht eines Soldaten, die",
+    231,
+    235,
+    3.78,
+    3
+   ],
+   [
+    "verb",
+    "dieses Verb jemals gehört habe, und",
+    22,
+    25,
+    3.72,
+    3
+   ],
+   [
+    "liste",
+    "Liste, wie jeder, der aktuell schon",
+    403,
+    407,
+    4.09,
+    2
    ],
    [
     "neutralen",
     "ziemlich langweiligen und neutralen Wörtern wie Initiationsritus oder",
     87,
     96,
-    3.59,
+    3.89,
+    2
+   ],
+   [
+    "streams",
+    "der Punkt dieses Streams. Wie immer am",
+    364,
+    369,
+    4.19,
     1
    ],
    [
@@ -1272,6 +1384,14 @@
     49,
     56,
     3.59,
+    1
+   ],
+   [
+    "ähnelte",
+    "Ähnelte es dem Wort Teufel? Teufel",
+    310,
+    314,
+    3.55,
     1
    ],
    [
@@ -1291,19 +1411,19 @@
     1
    ],
    [
-    "englischsprachigen",
-    "englischsprachigen Kontext nicht vertraut sind: „Hazing“ bedeutet,",
-    34,
-    40,
-    3.52,
+    "abdeckt",
+    "nach abdeckt. Aber abgesehen von so",
+    82,
+    89,
+    3.53,
     1
    ],
    [
-    "unschuldigen",
-    "tun, bei denen man Unschuldigen Schmerz",
-    353,
-    358,
-    3.51,
+    "hierarchien",
+    "Hierarchien wie Schulen, Universitäten oder beim Militär. Das Einzige, was",
+    10,
+    19,
+    3.53,
     1
    ],
    [
@@ -1315,20 +1435,53 @@
     2
    ],
    [
+    "linguistisch",
+    "aber nein. Das ist linguistisch nicht",
+    325,
+    330,
+    2.44,
+    2
+   ],
+   [
     "gefügig",
     "darum, sie gefügig zu machen, oder?",
     60,
     63,
     2.93,
     1
+   ],
+   [
+    "draufsteht",
+    "draufsteht, aber ihr bekommt auch zusätzliches Lernmaterial, wie zum",
+    405,
+    411,
+    2.89,
+    1
+   ],
+   [
+    "schikaniert",
+    "passiert, aber man vorher schikaniert werden könnte, damit man schon Teil",
+    262,
+    269,
+    2.88,
+    1
+   ],
+   [
+    "erstsemester",
+    "einen Erstsemester verprügeln musste. Ja, das ist die Art von Zeug, wie wenn",
+    340,
+    346,
+    2.87,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.12917115177610333,
+  "vocv": 2,
   "tx": "Wie würdet ihr „hazing“ übersetzen? Also die Aufnahmerituale an Orten mit ziemlich strikten Hierarchien wie Schulen, Universitäten oder beim Militär. Das Einzige, was ich dazu gefunden habe, war „gauchen “. Ich kann nicht sagen, dass ich dieses Verb jemals gehört habe, und ich wage mal zu behaupten, dass es das nicht ist. Denn ich glaube nicht, dass irgendein Deutscher, den ich kenne, dieses Wort jemals gehört hat. Kommen wir zurück zu unserer kleinen Sache hier. Also „hazing“–für diejenigen unter euch, die im englischsprachigen Kontext nicht vertraut sind: „Hazing“ bedeutet, jemanden in einen ziemlich exklusiven Club aufzunehmen. Meistens ist es irgendeine Art von Männerclub. Das wären dann, wie die Person sagte, entweder Studentenverbindungen oder irgendeine Art von Sportverein oder andere Männerclubs und auch das Militär. Dinge, denen man neue Rekruten aussetzt. Es geht im Grunde darum, sie gefügig zu machen, oder? Und ihnen auch das Gefühl zu geben, Teil der Gruppe zu sein. Das ist das große Ganze. Soziologisch ist das sehr interessant, aber ich beschränke mich auf den linguistischen Teil. Okay, „ hazing“. Es gibt ein Verb: jemanden „hazen“. Wir haben tatsächlich kein Verb, das dies meiner Kenntnis nach abdeckt. Aber abgesehen von so ziemlich langweiligen und neutralen Wörtern wie Initiationsritus oder Aufnahmeprüfung–obwohl mir das etwas zu akademisch klingt, aber vielleicht könnte man das sagen. Das bedeutet einfach nur Initiationsriten und Aufnahmeprüfung. Also das Ding, das man durchlaufen muss, bevor man irgendwo reinkommt, oder? Das sind allerdings sehr unspezifische Begriffe. Wir haben dieses schöne Wort, das, soweit ich weiß, normalerweise dafür verwendet wird, nämlich „die Feuertaufe“, was bedeutet: Feuertaufe . Ich finde, das spiegelt ganz gut wider, worum es geht, oder? Es ist ein Initiationsritus, was eine Taufe ja auch ist. Eine Taufe ist im Grunde die Aufnahme eines Kindes in die christliche Gemeinschaft, oder? Da hängt natürlich noch viel mehr dran, wie die Rettung der Seele usw. Aber soziologisch gesehen ist eine Taufe das Überreichen der offiziellen Papiere für die Zugehörigkeit zu einer Gemeinschaft, in diesem Fall der religiösen Gemeinschaft, der Glaubensgemeinschaft. Ähm, „baptism by fire“(Feuertaufe). Oh, ja. Stimmt. Also, das füge ich hinzu. Das stimmt. Das habe ich schon mal gehört. Ich habe das Gefühl, ich höre es seltener als „hazing“, weshalb mir das absolut nicht in den Sinn kam. Danke, King Borgard. Aber, ähm, ja, die Feuertaufe. Genau das ist es. Eigentlich würde ich jetzt gerne wissen, ob die Feuertaufe, da es den Begriff in mindestens diesen zwei Sprachen gibt, auf etwas Bestimmtem basiert. Ursprünglich bezeichnete der Begriff die erste Schlacht eines Soldaten, die ihn sozusagen zum richtigen Soldaten machte. Das Problem bei Studentenverbindungen ist: Was ist die gefährliche Handlung, die du als Verbindungsstudent ausführst? Ist es die erste Party, auf der du dich nicht komplett besinnungslos trinkst? Was ist also dein Initiationsritus, oder? Deshalb, und natürlich weil sie wählerisch sein wollen, und weil die erste Schlacht als Soldat ohnehin passiert, aber man vorher schikaniert werden könnte, damit man schon Teil der Gemeinschaft ist. Was ja der ganze Sinn dahinter ist, oder? Je brutaler das Schikanieren ist, desto stärker bindet es einen tendenziell an die Gruppe. Es ist im Grunde eine künstliche Traumabindung. Das ist irgendwie ziemlich krass. Aber ähm ja. Das ist die ganze Idee dahinter. Und ich finde, Feuertaufe ist ein sehr bildhafter Begriff dafür. Anscheinend kommt es tatsächlich davon, in einer Schlacht gewesen zu sein, und sogar noch davor vom Verbrennen auf dem Scheiterhaufen als Märtyrer. Die Leute machen so seltsame Dinge. Wie dem auch sei, die Feuertaufe. Das ist das Wort, das ich am ehesten verwenden würde, das nicht nur ein langweiliger, neutraler Initiationsritus ist. Ähnelte es dem Wort Teufel? Teufel bedeutet tatsächlich Teufel. Äh, aber es hat nichts mit der Feuertaufe zu tun . Ähm, das ist wahr. Da sind zwar einige der gleichen Buchstaben drin, aber nein. Das ist linguistisch nicht miteinander verwandt. Feuer bedeutet einfach Feuer und Taufe bedeutet eben Taufe. Äh, ich stimme dem zu. Ich habe von einem Freund gehört, der in einem nicht-studentischen Club war, dass er einen Erstsemester verprügeln musste. Ja, das ist die Art von Zeug, wie wenn du dich selbst die Treppen eines Fußballstadions hinunterstürzen oder über Kohlen laufen willst oder was auch immer. Ich halte es immer noch für dumm, aber bitte. Aber Dinge zu tun, bei denen man Unschuldigen Schmerz zufügt. Äh, das ist für mich einfach hirnverbrannt. Es ist so verdammt dumm. Aber wie dem auch sei, das ist nicht der Punkt dieses Streams. Wie immer am Ende der Episode möchte ich allen danken, die DFE auf Patreon unterstützen. Patreon ist eine Möglichkeit, diese Episoden zu finanzieren und mich einigermaßen unabhängig von Sponsoren zu halten. Also, vielen herzlichen Dank an alle, die hier völlig freiwillig mithelfen. Ich, ihr wisst schon, ich werde nicht müde zu betonen, wie großartig ich das finde und wie geehrt ich mich fühle und wie, nun ja, ich weiß nicht . Es fühlt sich einfach gut an, okay? Wie auch immer, ihr könnt dort vorbeischauen, wenn ihr DFE unterstützen wollt. Ihr könnt außerdem ein paar Belohnungen erhalten . Natürlich landet ihr dann auf dieser Liste, wie jeder, der aktuell schon draufsteht, aber ihr bekommt auch zusätzliches Lernmaterial, wie zum Beispiel meine Grammatikskripte und andere Dinge. Ähm, das steht alles dort. Ich habe es extra aufgeschrieben, damit ich nicht alles im Kopf behalten muss. Äh, aber wie auch immer, ja. Danke an alle. Und ein besonderer Dank geht an die zweite kleine Liste, die durch den zusätzlichen Abstand getrennt ist, denn das sind die Leute, die besonders großzügig sind und jeder Episode einen zusätzlichen Schub geben. Schaut euch das Patreon von DFE an. Es steht in der Beschreibung. Dankeschön.",
   "gist": "w",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.12917115177610333,
-  "vocv": 2
+  "src": "auto"
  },
  "VkcmiPEW2EU": {
   "channel": "Deutsch für Euch",
@@ -6181,7 +6334,7 @@
  "5Boqikl_u9E": {
   "channel": "Sloeful German",
   "lang": "de",
-  "checked": "2026-11-22T03:25:21+00:00",
+  "checked": "2026-11-29T03:05:00+00:00",
   "title": "A Weekend in Berlin | Simple & Slow German Conversation (B1 German)",
   "duration": 371,
   "published": "20240317",
@@ -6195,28 +6348,12 @@
   "tokens": 817,
   "kw": [
    [
-    "gemacht",
-    "gemacht gestern Abend war in Berlin die",
-    2,
-    9,
-    5.65,
-    6
-   ],
-   [
     "abend",
     "gemacht gestern Abend war in Berlin die",
     2,
     9,
     5.32,
     6
-   ],
-   [
-    "freunde",
-    "Freunde zu Besuch in Berlin und habe",
-    202,
-    209,
-    5.18,
-    5
    ],
    [
     "nacht",
@@ -6227,19 +6364,165 @@
     4
    ],
    [
+    "echt",
+    "echt gute Zeit viele Museen in der",
+    33,
+    39,
+    5.34,
+    4
+   ],
+   [
+    "wollten",
+    "gemacht sie wollten unbedingt das berghhein sehen also sind wir ins",
+    212,
+    221,
+    5.71,
+    3
+   ],
+   [
+    "museen",
+    "Lange Nacht der Museen der Abend bei dem",
+    5,
+    11,
+    4.71,
+    7
+   ],
+   [
+    "freunde",
+    "Freunde zu Besuch in Berlin und habe",
+    202,
+    209,
+    4.71,
+    6
+   ],
+   [
     "ausstellung",
     "Nationalgalerie wo wir eine Ausstellung über moderne Kunst eine andere über den",
     105,
     115,
     4.69,
+    5
+   ],
+   [
+    "werk",
+    "kwitz ist eine Künstlerin deren Werk ich",
+    153,
+    160,
+    4.27,
+    5
+   ],
+   [
+    "schlange",
+    "getrunken haben als wir in der Schlange",
+    87,
+    93,
+    4.11,
+    3
+   ],
+   [
+    "künstlerische",
+    "zu der Zeit für künstlerische Individualität eingesetzt haben das",
+    137,
+    146,
+    3.69,
+    2
+   ],
+   [
+    "strasse",
+    "",
+    0,
+    0,
+    3.15,
+    2
+   ],
+   [
+    "spass",
+    "",
+    0,
+    0,
+    2.84,
     4
    ],
    [
-    "werke",
-    "viele Werke des Österreich kstl Gustav",
-    118,
+    "nationalgalerie",
+    "Nationalgalerie in jedem Museum gab es",
+    51,
+    57,
+    2.94,
+    2
+   ]
+  ],
+  "kx": [
+   [
+    "gesehen",
+    "Impressionismus gesehen haben dort waren viele Werke des Österreich kstl Gustav",
+    114,
     125,
-    4.75,
+    5.69,
+    3
+   ],
+   [
+    "berlin",
+    "gemacht gestern Abend war in Berlin die",
+    2,
+    9,
+    5.68,
+    3
+   ],
+   [
+    "stadt",
+    "ganzen Stadt haben bei der Aktion",
+    36,
+    41,
+    5.66,
+    3
+   ],
+   [
+    "gegangen",
+    "berghhein gegangen und wie hat es Ihnen",
+    217,
+    224,
+    5.65,
+    3
+   ],
+   [
+    "gab",
+    "Nationalgalerie in jedem Museum gab es",
+    51,
+    57,
+    5.6,
+    3
+   ],
+   [
+    "gefunden",
+    "gefunden solange in der Schlange zu",
+    232,
+    238,
+    5.6,
+    3
+   ],
+   [
+    "getanzt",
+    "Techno getanzt haben also jeder für sich",
+    295,
+    303,
+    4.4,
+    4
+   ],
+   [
+    "künstlern",
+    "über diese neue Welle von Künstlern zu",
+    129,
+    135,
+    4.78,
+    2
+   ],
+   [
+    "getrunken",
+    "getrunken haben als wir in der Schlange",
+    87,
+    93,
+    4.76,
     2
    ],
    [
@@ -6259,93 +6542,27 @@
     2
    ],
    [
-    "museen",
-    "Lange Nacht der Museen der Abend bei dem",
-    5,
-    11,
-    4.09,
-    6
-   ],
-   [
-    "schlange",
-    "getrunken haben als wir in der Schlange",
-    87,
-    93,
-    4.11,
-    3
-   ],
-   [
-    "getanzt",
-    "Techno getanzt haben also jeder für sich",
-    295,
-    303,
-    3.63,
-    3
-   ],
-   [
-    "künstlern",
-    "über diese neue Welle von Künstlern zu",
-    129,
-    135,
-    3.98,
+    "besuch",
+    "Freunde zu Besuch in Berlin und habe",
+    202,
+    209,
+    4.67,
     2
    ],
    [
-    "nationalgalerie",
-    "Nationalgalerie in jedem Museum gab es",
-    51,
-    57,
-    2.94,
-    2
-   ]
-  ],
-  "kx": [
-   [
-    "echt",
-    "echt gute Zeit viele Museen in der",
-    33,
-    39,
-    5.34,
-    4
-   ],
-   [
-    "spass",
-    "",
-    0,
-    0,
-    5.22,
-    4
-   ],
-   [
-    "james",
-    "total Spaß gemacht James mein anderer",
-    273,
-    280,
-    4.54,
-    2
-   ],
-   [
-    "aktion",
-    "ganzen Stadt haben bei der Aktion",
-    36,
-    41,
-    4.79,
+    "entschuldigt",
+    "durften ich habe mich dann entschuldigt",
+    264,
+    270,
+    4.15,
     1
    ],
    [
-    "teilgenommen",
-    "50.000 Menschen daran teilgenommen haben ja es war sehr voll ich hatte aber eine",
-    26,
-    37,
-    3.95,
-    2
-   ],
-   [
-    "gestanden",
-    "lange in der Schlange gestanden als wir",
-    251,
-    258,
-    4.19,
+    "nirgendwo",
+    "Club nirgendwo Spiegel gibt er hat",
+    279,
+    285,
+    4.12,
     1
    ],
    [
@@ -6353,7 +6570,31 @@
     "gelegen das klingt nach einem gelungenen",
     362,
     368,
-    3.59,
+    4.1,
+    1
+   ],
+   [
+    "welle",
+    "über diese neue Welle von Künstlern zu",
+    129,
+    135,
+    4.09,
+    1
+   ],
+   [
+    "gustav",
+    "viele Werke des Österreich kstl Gustav",
+    118,
+    125,
+    4.07,
+    1
+   ],
+   [
+    "beeindruckend",
+    "beeindruckend waren ich glaube das Werk in der neuen",
+    171,
+    180,
+    4.06,
     1
    ],
    [
@@ -6365,11 +6606,11 @@
     1
    ],
    [
-    "müttern",
-    "den Schmerz von Müttern und Frauen ich",
-    164,
-    170,
-    3.58,
+    "hause",
+    "aufzugeben und nach Hause zu gehen oh",
+    237,
+    245,
+    3.56,
     1
    ],
    [
@@ -6377,6 +6618,14 @@
     "abdecken sollten bevor sie in den Club",
     262,
     268,
+    3.53,
+    1
+   ],
+   [
+    "ausgestellt",
+    "Klimt ausgestellt und wir haben an einer",
+    121,
+    127,
     3.53,
     1
    ],
@@ -6397,35 +6646,11 @@
     1
    ],
    [
-    "informative",
-    "Veranstaltungen also informative Führung Tanzaufführungen und interaktive",
-    56,
-    68,
-    2.97,
-    1
-   ],
-   [
-    "totem",
-    "Skulptur mit dem Titel Mutter mit totem",
-    185,
-    192,
-    2.96,
-    1
-   ],
-   [
     "klimt",
     "Klimt ausgestellt und wir haben an einer",
     121,
     127,
     2.92,
-    1
-   ],
-   [
-    "auszuruhen",
-    "auszuruhen meine Freunde wollten während ihres Kurztrips das Beste aus der Stadt",
-    339,
-    347,
-    2.89,
     1
    ],
    [
@@ -6435,19 +6660,52 @@
     125,
     2.86,
     1
+   ],
+   [
+    "tripp",
+    "Tripp und nach der perfekten Art und",
+    365,
+    373,
+    2.86,
+    1
+   ],
+   [
+    "kurztrips",
+    "ihres Kurztrips das Beste aus der Stadt",
+    341,
+    347,
+    2.82,
+    1
+   ],
+   [
+    "gras",
+    "den größten Teil des Nachmittags im Gras",
+    359,
+    366,
+    2.76,
+    1
+   ],
+   [
+    "museumsinsel",
+    "entschieden in der Nähe der Museumsinsel",
+    40,
+    46,
+    2.64,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.08445532435740515,
+  "vocv": 2,
   "tx": "was hast du am Wochenende gemacht gestern Abend war in Berlin die Lange Nacht der Museen der Abend bei dem Meer Reihe von verschiedenen Museen in Berlin bis spät in die Nacht geöffnet haben ah ja das kenne ich wie war es denn ich habe gehört dass gestern Abend sehr viele Leute dort hingegangen sind ich habe im Internet gelesen dass über 50.000 Menschen daran teilgenommen haben ja es war sehr voll ich hatte aber eine echt gute Zeit viele Museen in der ganzen Stadt haben bei der Aktion mitgemacht aber wir haben uns entschieden in der Nähe der Museumsinsel zu bleiben wo viele der größten Museen sind z.B das Pergamonmuseum und die Alte Nationalgalerie in jedem Museum gab es ein Programm mit interessanten Veranstaltungen also informative Führung Tanzaufführungen und interaktive Aktivitäten für Kinder in den Museen die wir besucht haben war es unfassbar voll und auch auf den Straßen gab es auch viele Menschen bei den essenständen und den Konzerten im Freien ich war mit ein paar Freunden unterwegs und es hat echt Spaß gemacht wir haben eine Flasche Wein mitgenommen die wir dann zusammen getrunken haben als wir in der Schlange zu den Museen standen es war ein wirklich schöner Abend welche Ausstellungen oder Erlebnisse haben dir am meisten Spaß gemacht hm wir waren in der Alten Nationalgalerie wo wir eine Ausstellung über moderne Kunst eine andere über den Jugendstil und eine weitere über den Impressionismus gesehen haben dort waren viele Werke des Österreich kstl Gustav Klimt ausgestellt und wir haben an einer Führung durch die Ausstellung teilgenommen es war interessant mehr über diese neue Welle von Künstlern zu erfahren die sich gegen die Traditionen der Kunstakademien auflehnten und sich zu der Zeit für künstlerische Individualität eingesetzt haben das Ergebnis war eine dynamische Ausstellung eine Sammlung von Werken von Künstlern mit ganz unterschiedlichen und künstlerischen Handschriften kete kwitz ist eine Künstlerin deren Werk ich sehr bewundere sie hat die Auswirkungen von Hunger und Krieg auf die Arbeiterklasse dargestellt und oft auch den Schmerz von Müttern und Frauen ich habe auch einige ihre Werke in der Ausstellung gesehen die ziemlich beeindruckend waren ich glaube das Werk in der neuen Wache in der Straße Unter den Linden welches man kostenlos besichtigen kann ist auch von kete kolwitz es ist eine Skulptur mit dem Titel Mutter mit totem Sohn oder ja das ist richtig aber jetzt haben wir auch genug von meinem Wochenende geredet was ist mit dir was hast du so am Wochenende gemacht ich hatte ein paar Freunde zu Besuch in Berlin und habe ihnen ein bisschen die Stadt gezeigt oh cool was hast du ihnen gezeigt was habt ihr gemacht sie wollten unbedingt das berghhein sehen also sind wir ins berghhein gegangen und wie hat es Ihnen gefallen hatten sie eine gute Zeit ja ich glaube meine Freunde haben gestern Abend echt viel Spaß gehabt mein Freund Assem hat es nicht so toll gefunden solange in der Schlange zu stehen und zu warten und war kurz davor aufzugeben und nach Hause zu gehen oh aber er hat nicht aufgegeben nein wir haben ihn überredet noch eine Viertelstunde zu warten ich kann das aber auch total verstehen wir haben echt lange in der Schlange gestanden als wir dann irgendwann an der Tür waren waren meine Freunde etwas überrascht dass sie ihre Handykameras mit Aufklebern abdecken sollten bevor sie in den Club durften ich habe mich dann entschuldigt dass ich total vergessen habe ihn das vorher zu sagen im Club hat es dann aber total Spaß gemacht James mein anderer Freund hat schnell bemerkt dass es im Club nirgendwo Spiegel gibt er hat überall nach einem Spiegel gesucht weil er seine Kontaktlinsen überprüfen wollte und hat aber keinen gefunden er hat dann am Ende sein Handy benutzt James fand es auch interessant wie die Menschen zu Techno getanzt haben also jeder für sich und zum DJ gerichtet und er meinte zu mir dass er das nicht gewohnt ist und das so gar nicht kennt er hat sich aber sehr schnell daran gewöhnt jedenfalls haben meine Freunde die Musik sehr genossen viel getanzt und sich mit vielen Leuten unterhalten wir haben wirklich einen guten Abend gehabt als wir hierhergezogen sind ist mir auch aufgefallen dass die Leute oft auf eine bestimmte Art und Weise zur Technomusik tanzen sie marschieren som Tag ihr müsst ein gutes Training gehabt haben weil ihr die ganze Nacht getanzt habt habt ihr den Tag den Nacht dann damit verbracht euch auszuruhen meine Freunde wollten während ihres Kurztrips das Beste aus der Stadt machen also sind wir am nächsten Tag zum thaark gegangen das ist ein Straßenmarkt der von der thailändischdeutschen Gemeinschaft hier betrieben wird und fantastisches Essen und Trinken anbietet wir haben ein pattei gegessen und dann den größten Teil des Nachmittags im Gras gelegen das klingt nach einem gelungenen Tripp und nach der perfekten Art und Weise so eine Reise ausklingen zu lassen",
   "gist": "w",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.08445532435740515,
-  "vocv": 2
+  "src": "auto"
  },
  "WwxstzuJksI": {
   "channel": "Natürlich German",
   "lang": "de",
-  "checked": "2026-11-22T03:28:41+00:00",
+  "checked": "2026-11-29T03:08:06+00:00",
   "title": "Retelling & reacting to the funniest reddit stories│Advanced German",
   "duration": 1755,
   "published": "20230527",
@@ -6461,6 +6719,22 @@
   "tokens": 3763,
   "kw": [
    [
+    "weiss",
+    "",
+    0,
+    0,
+    5.55,
+    29
+   ],
+   [
+    "gesagt",
+    "gesagt also habe ich dann gefragt",
+    243,
+    252,
+    5.68,
+    28
+   ],
+   [
     "bisschen",
     "bisschen erschrocken ein bisschen nervös ein bisschen schüchtern",
     78,
@@ -6469,44 +6743,36 @@
     18
    ],
    [
-    "euch",
-    "für euch heute erzähle ich euch ein paar",
-    7,
-    12,
-    5.71,
-    17
+    "muss",
+    "fangen wir an erste Geschichte ich muss",
+    59,
+    66,
+    5.78,
+    16
    ],
    [
-    "frau",
-    "Chefin meiner Frau zum Abendessen eingeladen genau Frau eigentlich nicht",
-    1193,
-    1201,
-    5.66,
-    14
+    "erzählt",
+    "Betroffenen selbst auf Reddit erzählt wurden ich sitze gemütlich Moment",
+    11,
+    20,
+    4.71,
+    10
    ],
    [
-    "weiter",
-    "sehr schief gehen okay weiter geht's als",
-    142,
-    148,
-    5.75,
-    13
-   ],
-   [
-    "mädels",
-    "außerdem fand ich die Mädels irgendwie",
-    729,
-    737,
-    4.31,
-    8
+    "lachen",
+    "nicht lachen würden ich persönlich finde es aber lustig ich",
+    180,
+    186,
+    4.76,
+    7
    ],
    [
     "angefangen",
     "Quatsch den ich da angefangen habe und",
     419,
     426,
-    4.6,
-    6
+    4.66,
+    7
    ],
    [
     "freizeit",
@@ -6514,14 +6780,6 @@
     700,
     706,
     4.38,
-    6
-   ],
-   [
-    "wüsste",
-    "wüsste ich nicht was eine Kartoffel ist",
-    155,
-    162,
-    4.28,
     6
    ],
    [
@@ -6538,7 +6796,15 @@
     1249,
     1257,
     3.65,
-    20
+    22
+   ],
+   [
+    "mädels",
+    "außerdem fand ich die Mädels irgendwie",
+    729,
+    737,
+    3.84,
+    8
    ],
    [
     "chefin",
@@ -6549,110 +6815,174 @@
     6
    ],
    [
-    "lustige",
-    "lustige Geschichten die von den Betroffenen selbst auf Reddit erzählt",
-    9,
-    18,
-    4.12,
+    "scheisse",
+    "",
+    0,
+    0,
+    3.59,
+    9
+   ],
+   [
+    "verwirrt",
+    "auch ein bisschen verwirrt aber im",
+    185,
+    190,
+    3.43,
+    6
+   ],
+   [
+    "blutigen",
+    "ich komme auch mal mit einem blutigen",
+    1272,
+    1279,
+    3.48,
+    5
+   ],
+   [
+    "hause",
+    "Eltern nach Hause eingeladen ich war ein",
+    76,
+    82,
+    3.56,
     4
+   ],
+   [
+    "eltern",
+    "seine Freundin und dessen Eltern also",
+    55,
+    63,
+    2.53,
+    11
    ],
    [
     "furz",
     "längerer Zeit Furz Witze also bin ich in",
     871,
     877,
-    3.23,
+    2.82,
+    8
+   ],
+   [
+    "sechsten",
+    "als ich in der sechsten Klasse war haben",
+    602,
+    609,
+    2.55,
     4
    ],
    [
-    "geschissen",
-    "ich geschissen habe oh Gott Leute",
-    976,
-    986,
-    3.4,
-    3
-   ],
-   [
-    "übernachtet",
-    "übernachtet haben waren nach Klassenstufen getrennt also haben wir",
-    756,
-    766,
-    3.35,
-    3
-   ],
-   [
-    "gerannt",
-    "Kirchen Freizeit also bin ich gerannt",
-    1006,
-    1013,
-    3.49,
-    2
-   ],
-   [
-    "bratkartoffeln",
-    "ich gesehen habe dass es Bratkartoffeln",
-    145,
-    149,
-    2.99,
-    3
-   ],
-   [
-    "furzt",
-    "furzt und alle Mädels lachen ja also",
-    849,
-    857,
-    2.57,
-    3
-   ],
-   [
-    "ausgeglichene",
-    "ausgeglichene Jeansstoff also diese hellblaue",
-    793,
-    801,
-    2.99,
-    2
-   ],
-   [
-    "gebackene",
-    "oder eine gebackene Kartoffel wie es",
-    278,
-    286,
-    2.95,
+    "alleinstehende",
+    "meiner Frau ist eine alleinstehende Frau",
+    1213,
+    1220,
+    2.73,
     2
    ]
   ],
   "kx": [
    [
-    "hätte",
-    "so tun würde als hätte er noch nie in",
-    199,
-    204,
-    5.7,
+    "kommt",
+    "lustig da kommt es wirklich drauf an ich",
+    168,
+    174,
+    5.71,
+    16
+   ],
+   [
+    "geschichte",
+    "Geschichte und ich werde euch diese",
+    40,
+    45,
+    5.45,
+    16
+   ],
+   [
+    "lustig",
+    "lustig wäre wenn ich so tun würde als",
+    152,
+    158,
+    4.84,
+    16
+   ],
+   [
+    "frau",
+    "Chefin meiner Frau zum Abendessen eingeladen genau Frau eigentlich nicht",
+    1193,
+    1201,
+    5.66,
+    15
+   ],
+   [
+    "gehen",
+    "kann sehr gut gehen das kann aber auch",
+    140,
+    146,
+    5.65,
+    15
+   ],
+   [
+    "weiter",
+    "sehr schief gehen okay weiter geht's als",
+    142,
+    148,
+    5.75,
     13
    ],
    [
-    "gesagt",
-    "gesagt also habe ich dann gefragt",
-    243,
-    252,
-    5.43,
-    13
+    "hütte",
+    "dann dann war ich in meiner Hütte und",
+    769,
+    774,
+    4.22,
+    6
    ],
    [
-    "lachen",
-    "nicht lachen würden ich persönlich finde es aber lustig ich",
-    180,
-    186,
-    4.76,
+    "rannte",
+    "ich rannte zurück in die Hütte wo ich",
+    1110,
+    1116,
+    4.78,
     5
    ],
    [
-    "geschichten",
-    "lustige Geschichten die von den Betroffenen selbst auf Reddit erzählt",
-    9,
-    18,
-    4.65,
+    "witz",
+    "schlechten Witz gemacht habe nein bitte",
+    318,
+    326,
+    4.6,
     5
+   ],
+   [
+    "punkt",
+    "machen muss ich wusste der Punkt würde",
+    86,
+    92,
+    4.64,
+    4
+   ],
+   [
+    "bitte",
+    "oh mein Gott oh bitte nicht",
+    157,
+    167,
+    4.51,
+    4
+   ],
+   [
+    "fangen",
+    "also fangen wir an mit der ersten",
+    37,
+    43,
+    4.26,
+    4
+   ],
+   [
+    "zugeben",
+    "wenn ich jetzt zugeben würde dass ich",
+    313,
+    319,
+    4.17,
+    4
    ],
    [
     "jeans",
@@ -6663,19 +6993,59 @@
     4
    ],
    [
-    "sechsten",
-    "als ich in der sechsten Klasse war haben",
-    602,
-    609,
-    4.05,
+    "blick",
+    "Planeten dieser Blick verwandelte sich dann langsam in einen",
+    1447,
+    1454,
+    4.17,
+    3
+   ],
+   [
+    "medium",
+    "normalerweise bevorzuge ich Medium aber ich komme auch mal mit einem blutigen",
+    1269,
+    1279,
+    4.15,
+    3
+   ],
+   [
+    "abendessen",
+    "hatte hat mich zum Abendessen zu ihren",
+    73,
+    79,
+    4.14,
+    3
+   ],
+   [
+    "abholen",
+    "würden und mich dann abholen würden und",
+    767,
+    772,
+    4.1,
+    3
+   ],
+   [
+    "scherz",
+    "nicht kapiert dass ich einen Scherz",
+    299,
+    304,
+    3.11,
     4
    ],
    [
-    "blöder",
-    "blöder waren blöder Scherz oder ich habe",
-    360,
-    365,
-    3.42,
+    "übernachtet",
+    "übernachtet haben waren nach Klassenstufen getrennt also haben wir",
+    756,
+    766,
+    3.35,
+    3
+   ],
+   [
+    "roh",
+    "war weil es eigentlich halb roh war",
+    1657,
+    1662,
+    3.51,
     2
    ],
    [
@@ -6684,6 +7054,22 @@
     636,
     646,
     3.41,
+    2
+   ],
+   [
+    "blut",
+    "entkommen während ich das Blut am",
+    1575,
+    1580,
+    3.37,
+    2
+   ],
+   [
+    "britney",
+    "Britney Spears Baby one more time und er",
+    648,
+    657,
+    3.27,
     2
    ],
    [
@@ -6701,19 +7087,52 @@
     1005,
     2.62,
     2
+   ],
+   [
+    "sandalen",
+    "Socken in Sandalen das erinnert mich an",
+    820,
+    825,
+    2.5,
+    2
+   ],
+   [
+    "tollpatsch",
+    "ein Tollpatsch ich weiß auch nicht ich",
+    1541,
+    1549,
+    2.28,
+    2
+   ],
+   [
+    "gerannt",
+    "Kirchen Freizeit also bin ich gerannt",
+    1006,
+    1013,
+    2.22,
+    2
+   ],
+   [
+    "wiederbeleben",
+    "wiederbeleben können wenn ich es versucht hätte stattdessen saß ich da",
+    1289,
+    1299,
+    2.98,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.0935423863938347,
+  "vocv": 2,
   "tx": "hallöchen und willkommen zurück mein Name ist Anna ich komme aus Deutschland und ich mach comprehensible Input Videos für euch heute erzähle ich euch ein paar lustige Geschichten die von den Betroffenen selbst auf Reddit erzählt wurden ich sitze gemütlich Moment den Hebel wollte ich gar nicht ich wollte den Hebel uh jetzt sitze ich gemütlich und ich habe meinen Tee also ich bin bereit für ein paar lustige Geschichten lehnt euch zurück holt euch auch eine Tasse Tee oder Kaffee und genießt diese Geschichten also fangen wir an mit der ersten Geschichte und ich werde euch diese Geschichten so … lustig finden würden die das vielleicht gar nicht kapieren würden und dann auch nicht lachen würden ich persönlich finde es aber lustig ich wäre wahrscheinlich im ersten Moment auch ein bisschen verwirrt aber im Nachhinein fände ich dann irgendwie lustig weil es auch irgendwie total merkwürdig und komisch ist okay also er dachte es wäre eine gute Idee oder es wäre eine lustige lustige Idee wenn er so tun würde als hätte er noch nie in seinem Leben eine Kartoffel gesehen okay dann schreibt er nun ich kann euch sagen das ging nach hinten los ach was und jetzt erzähle ich euch wie als die … aber von hier aus hätte ich gesagt dass ich in dem Moment trotzdem trotz allem zugegeben hätte dass ich einen Witz gemacht habe und dann hätte ich auch in Kauf genommen dass die Eltern das nicht lustig fanden und und auch nicht gelacht hätten aber ich hätte dann trotzdem zugegeben ach komm ist ein blöder waren blöder Scherz oder ich habe versucht ein bisschen komisch zu sein oder keine Ahnung ich glaube ja das wäre vielleicht ein bisschen merkwürdig geworden aber das wäre ich glaube nicht so schlimm geworden wie das was jetzt noch kommt erstmal schlucktee sie haben mich also sehr … gewesen wäre dann hätte ich auch kurz meinen Freund mal zur Seite genommen irgendwie so von wegen kannst du mal kurz mit mir mitkommen oder kannst du mal kurz mir in der Küche helfen ja und dann am Ende hat der Vater schließlich gesagt dass ich verdammt noch mal aus seinem Haus verschwinden soll und ich sagte er sei irrational mich so zu behandeln nur weil ich noch nie etwas von einer Kartoffel gehört habe ja also er konnte keinen Rückzieher mehr machen er musste dann dazu stehen zu dieser Aussage ja und ich kann euch sagen dass er das nicht gut aufgenommen hat das glaube ich jetzt ist es … scheiß höre den sie überhaupt nicht kennen okay er hat also schwer versucht cool zu sein und die anderen Kinder zu beeindrucken dann geht's weiter als wir im Camp also auf bei der Freizeit bei der Kirchen Freizeit angekommen sind dachte ich okay ich muss schnell ein paar Freunde finden weil ich mit diesen Kids nicht reden kann also bin ich zum Pool gegangen und habe ein paar ältere Kinder aus der 8 Klasse kennengelernt da waren drei Mädchen und zwei Jungs und ich und wie gesagt die Waren aus der achten Klasse ich war in der sechsten Klasse deswegen waren die schon wirklich cool … seit längerer Zeit Furz Witze also bin ich in diesem Bereich sehr geübt ich weiß was ich tue dann macht das noch mal und der andere Kerl furzt und alle Mädels Lachen noch heftiger okay ich bin bereit ich kann das auch ich kann die Mädels auf meine Seite ziehen jetzt muss ich nur noch einen so großen Furz ablassen und dann werden die Mädels so heftig lachen dass sie mich eine nach der anderen küssen werden ich fange an mich vorzubereiten und meinen Bauch so fest wie möglich zusammen zu drücken ich laufe wie ein Neugeborenes Reh und dann spüre ich es oh da kommt der und er wird groß und … meinem Jeans short und den Doc Martens zurück zu den Hütten gerannt zu der Hütte wo ich übernachtet habe während die anderen Kinder mir gefolgt sind und die Übersetzung scheißhosen gerufen haben mir wäre das so peinlich gewesen wenn mir das passiert wäre aber da hört die Geschichte ja noch nicht mal auf es gibt noch einen kleinen Schlussteil und zwar ich rannte zurück in die Hütte wo ich übernachtet habe rannte zu meinem Bett und da bei meinem Bett fand ich all diese Musik Nerds mit denen ich hierher gefahren bin die meine CD Hüllen durchsucht haben und wie ihr wisst waren da nur zwei CDs … gegessen normalerweise bevorzuge ich Medium aber ich komme auch mal mit einem blutigen Steak zurecht kein Problem aber dieses Steak war nicht blutig gekocht das war ein paar Minuten auf dem heißen Grill ich hätte die Kuh wahrscheinlich wiederbeleben können wenn ich es versucht hätte stattdessen saß ich da zappelte mit meinem Messer und mit meiner Gabel herum und überlegte wie ich es schaffen könnte dieses Steak nicht zu essen okay also das klingt wirklich so als als hätte er keine andere Wahl als hätte er es wirklich nicht essen können und als wäre dieses Steak nicht essbar soll ich so tun … und auf einmal aus dem Nichts heraus Klatsch dein Freund sein Steak gegen das Fenster du wärst so verwirrt oder oh das ist aber mega lustig Erklärung bitte die Chefin meiner Frau hörte den Aufprall des Steaks auf der Fensterscheibe und kam schnell herbei sie sah sich die Szene an das Steak auf dem Fensterbrett die Blutspur am Fenster mein Lehrer Teller und warf mir dann einen verwirrten und fragenden Blick zu jetzt bin ich gespannt wie das endet ich wusste einfach nicht was ich sagen sollte ja das hätte ich auch nicht gewusst es fühlte sich an wie eine komplette Minute des Schweigens aber … ziemlich still die einzigen Worte die meine Frau seit diesem Vorfall zu mir gesagt hat waren mir geht's gut fantastisch auch eine Wahnsinnsgeschichte also das war's ich habe keine weiteren Geschichten für heute ich hoffe euch hat es gefallen ja ich hoffe ihr hattet ein bisschen Spaß und konntet eure Lachmuskeln ein bisschen strapazieren wenn es euch gefallen hat dann klickt einmal den Like-Button irgendwo hier abonnieren nicht vergessen die Glocke aktivieren damit ihr keine weiteren fortgeschrittenen Videos mehr verpasst dann sage ich tschüss schönen Tag noch und bis zum nächsten Mal tschüss",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.08741594620557157,
-  "vocv": 2
+  "src": "auto"
  },
  "dWwWfAR_cGw": {
   "channel": "Effortless German",
   "lang": "de",
-  "checked": "2026-11-22T03:46:44+00:00",
+  "checked": "2026-11-29T03:24:03+00:00",
   "title": "#8 - Die Schüssel ist auf dem Tisch - Comprehensible German for Beginners",
   "duration": 198,
   "published": "20221201",
@@ -6726,14 +7145,6 @@
   "speech_s": 186.6,
   "tokens": 272,
   "kw": [
-   [
-    "tisch",
-    "das ist ein Tisch wie viele Beine hat der Tisch",
-    71,
-    84,
-    4.83,
-    13
-   ],
    [
     "nein",
     "nein in dem Glas ist kein Cola",
@@ -6755,39 +7166,47 @@
     "sind das viele Äpfel oder weniger Äpfel",
     8,
     17,
-    5.42,
+    5.49,
     3
-   ],
-   [
-    "glas",
-    "das Glas ist das Glas auf dem Tisch ja das Glas",
-    90,
-    101,
-    4.61,
-    7
-   ],
-   [
-    "blaue",
-    "wie viele blaue Äpfel sind das",
-    45,
-    53,
-    4.3,
-    3
-   ],
-   [
-    "grüne",
-    "grüne Äpfel sind das ein grüner Apfel",
-    40,
-    46,
-    4.76,
-    2
    ],
    [
     "rote",
     "Äpfel wie viele rote Äpfel sind das",
     31,
     40,
+    4.93,
+    3
+   ],
+   [
+    "blaue",
+    "wie viele blaue Äpfel sind das",
+    45,
+    53,
     4.65,
+    5
+   ],
+   [
+    "grüne",
+    "grüne Äpfel sind das ein grüner Apfel",
+    40,
+    46,
+    4.75,
+    3
+   ],
+   [
+    "beine",
+    "wie viele Beine hat der Tisch",
+    74,
+    84,
+    4.32,
+    2
+   ],
+   [
+    "mäuse",
+    "Mäuse in der Schüssel sind weder Äpfel noch",
+    171,
+    182,
+    4.22,
     2
    ],
    [
@@ -6795,8 +7214,8 @@
     "was sind das das sind Äpfel",
     4,
     13,
-    3.86,
-    20
+    4.03,
+    22
    ],
    [
     "schüssel",
@@ -6811,7 +7230,7 @@
     "in der Schüssel sind Fische in der Schüssel sind viele Fische",
     138,
     146,
-    4.17,
+    3.86,
     7
    ],
    [
@@ -6821,6 +7240,14 @@
     113,
     4.09,
     2
+   ],
+   [
+    "tisch",
+    "das ist ein Tisch wie viele Beine hat der Tisch",
+    71,
+    84,
+    3.52,
+    13
    ]
   ],
   "kx": [
@@ -6841,49 +7268,58 @@
     2
    ],
    [
-    "beine",
-    "wie viele Beine hat der Tisch",
-    74,
-    84,
-    4.58,
+    "kleine",
+    "kleine Fische in der Schüssel sind",
+    184,
+    190,
+    4.94,
     2
    ],
    [
-    "blau",
-    "das ist blau da sind keine blauen Äpfel 0 blaue Äpfel",
-    52,
-    62,
-    4.65,
+    "sondern",
+    "nein in dem Glas ist kein Wasser sondern",
+    112,
+    118,
+    5.77,
     1
    ],
    [
-    "apfel",
-    "ein roter Apfel wie viele",
-    37,
-    46,
-    4.03,
-    2
+    "grosse",
+    "",
+    0,
+    0,
+    5.21,
+    1
    ],
    [
-    "mäuse",
-    "Mäuse in der Schüssel sind weder Äpfel noch",
-    171,
+    "weder",
+    "in der Schüssel sind weder Äpfel noch",
+    175,
     182,
-    3.7,
-    2
+    4.99,
+    1
+   ],
+   [
+    "bier",
+    "Bier das ist eine Schüssel ist der Tisch auf",
+    115,
+    125,
+    2.72,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.15441176470588236,
+  "vocv": 2,
   "tx": "was sind das das sind Äpfel sind das viele Äpfel oder weniger Äpfel das sind viele Äpfel wie viele Äpfel sind das das sind 1 2 3 4 5 6 Äpfel sind das viele oder weniger Äpfel das sind weniger Äpfel das sind 1 2 Äpfel wie viele rote Äpfel sind das ein roter Apfel wie viele grüne Äpfel sind das ein grüner Apfel wie viele blaue Äpfel sind das blaue Äpfel das ist blau da sind keine blauen Äpfel 0 blaue Äpfel aber eins zwei drei vier rote Äpfel und 1 2 grüne Äpfel was ist das das ist ein Tisch wie viele Beine hat der Tisch der Tisch hat eins zwei drei vier Beine die Äpfel sind auf dem Tisch das Glas ist das Glas auf dem Tisch ja das Glas ist auf dem Tisch ist in dem Glas Cola nein in dem Glas ist kein Cola ist in dem Glas Wasser nein in dem Glas ist kein Wasser sondern Bier das ist eine Schüssel ist der Tisch auf der Schüssel nein der Tisch ist nicht auf der Schüssel die Schüssel ist auf dem Tisch was ist in der Schüssel in der Schüssel sind Fische in der Schüssel sind viele Fische das ist eine Schüssel die Schüssel ist die Schüssel auf dem Tisch oder in dem Tisch nein die Schüssel ist auf dem Tisch was ist in der Schüssel sind in der Schüssel Äpfel oder Mäuse in der Schüssel sind weder Äpfel noch Mäuse in der Schüssel sind Fische sind in der Schüssel große Fische oder kleine Fische in der Schüssel sind kleine Fische die Fische sind im Wasser das Wasser ist in der Schüssel die Schüssel ist auf dem Tisch",
   "gist": "w",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.15441176470588236,
-  "vocv": 2
+  "src": "auto"
  },
  "-nosr3gcHCE": {
   "channel": "Learn German by Listening (DldH)",
   "lang": "de",
-  "checked": "2026-11-22T03:49:18+00:00",
+  "checked": "2026-11-29T03:26:22+00:00",
   "title": "#942 Schultüten | Lese- und Hörtexte zum Deutschlernen [Deutsch lernen durch Hören] @DldH B1-B2",
   "duration": 210,
   "published": "20261029",
@@ -6901,8 +7337,16 @@
     "Kinder und Eltern basteln sie häufig",
     97,
     104,
-    5.6,
-    4
+    5.27,
+    6
+   ],
+   [
+    "deutsche",
+    "eine deutsche Tradition. Wenn ein Schüler in Deutschland",
+    9,
+    17,
+    5.24,
+    6
    ],
    [
     "ersten",
@@ -6913,27 +7357,19 @@
     3
    ],
    [
-    "schule",
-    "in die Schule. In jüdischen Gemeinden",
-    63,
-    69,
-    5.34,
+    "geht",
+    "geht heute davon aus, dass die Deutschen",
+    71,
+    77,
+    5.65,
     3
-   ],
-   [
-    "ihnen",
-    "ihnen dann Freude und nehmen ihnen die",
-    147,
-    152,
-    5.74,
-    2
    ],
    [
     "geschenke",
     "Diese süßen Geschenke gab man Schulanfängern an ihrem ersten Tag mit",
     57,
     66,
-    4.27,
+    4.55,
     4
    ],
    [
@@ -6945,11 +7381,19 @@
     3
    ],
    [
-    "brauch",
-    "Woher kommt dieser Brauch und was ist",
-    36,
-    42,
-    4.47,
+    "start",
+    "ihm einen guten Start ermöglichen. Die beliebtesten Geschenke sind",
+    124,
+    134,
+    4.63,
+    2
+   ],
+   [
+    "süssen",
+    "",
+    0,
+    0,
+    4.48,
     2
    ],
    [
@@ -6961,11 +7405,19 @@
     3
    ],
    [
-    "süssen",
-    "",
-    0,
-    0,
-    4.03,
+    "füllen",
+    "füllen sie dann mit Süßigkeiten, Stiften, Büchern, Gutscheinen, Geld oder",
+    113,
+    123,
+    4.16,
+    2
+   ],
+   [
+    "eigene",
+    "Viele Kinder basteln ihre eigene Schultüte im Kindergarten. Die Eltern",
+    108,
+    116,
+    3.88,
     2
    ],
    [
@@ -6974,14 +7426,6 @@
     97,
     104,
     3.87,
-    2
-   ],
-   [
-    "beliebtesten",
-    "Die beliebtesten Geschenke sind Brotdosen, Turn- und Geldbeutel,",
-    128,
-    137,
-    3.78,
     2
    ],
    [
@@ -6998,15 +7442,23 @@
     16,
     26,
     2.61,
-    6
+    11
    ],
    [
-    "schultüten",
-    "Schultüten eine deutsche Tradition.",
-    7,
-    15,
-    2.05,
-    5
+    "eltern",
+    "Kinder und Eltern basteln sie häufig",
+    97,
+    104,
+    2.53,
+    2
+   ],
+   [
+    "schulanfänger",
+    "Schulanfänger Glück bringen sollen und ihm einen guten Start ermöglichen.",
+    122,
+    131,
+    2.43,
+    2
    ],
    [
     "schulstart",
@@ -7019,12 +7471,28 @@
   ],
   "kx": [
    [
-    "tag",
-    "Schulanfängern an ihrem ersten Tag mit",
-    59,
-    66,
-    5.69,
-    2
+    "gab",
+    "wurden, Zuckertüten, gab es erstmals im",
+    47,
+    55,
+    5.6,
+    3
+   ],
+   [
+    "wichtig",
+    "Warum ist sie den Deutschen so wichtig?",
+    41,
+    48,
+    5.29,
+    3
+   ],
+   [
+    "schule",
+    "in die Schule. In jüdischen Gemeinden",
+    63,
+    69,
+    4.8,
+    3
    ],
    [
     "ins",
@@ -7032,6 +7500,30 @@
     80,
     86,
     5.68,
+    2
+   ],
+   [
+    "genau",
+    "eine Schultüte genau? Warum ist sie den Deutschen so wichtig?",
+    39,
+    48,
+    5.65,
+    2
+   ],
+   [
+    "lang",
+    "ganzes Leben lang nie wieder vergessen",
+    182,
+    187,
+    5.33,
+    2
+   ],
+   [
+    "beliebtesten",
+    "Die beliebtesten Geschenke sind Brotdosen, Turn- und Geldbeutel,",
+    128,
+    137,
+    4.36,
     2
    ],
    [
@@ -7051,11 +7543,27 @@
     1
    ],
    [
-    "wichtiger",
-    "Schultüten sind also ein sehr wichtiger",
-    186,
-    193,
-    4.75,
+    "star",
+    "z.B. Schultüten mit Star Wars oder Hello",
+    165,
+    172,
+    4.74,
+    1
+   ],
+   [
+    "übernommen",
+    "übernommen haben. Die deutsche Geschichte der Schultüte",
+    76,
+    84,
+    4.71,
+    1
+   ],
+   [
+    "davor",
+    "davor. Die kleinen Geschenke machen ihnen dann Freude und nehmen ihnen die",
+    144,
+    152,
+    4.68,
     1
    ],
    [
@@ -7067,11 +7575,27 @@
     2
    ],
    [
-    "gefüllt",
-    "gebastelten Tüten, gefüllt mit Süßigkeiten, etwas Ungewohntes.",
-    30,
-    40,
+    "manche",
+    "schwer und manche haben auch Angst",
+    141,
+    148,
     4.17,
+    1
+   ],
+   [
+    "heben",
+    "Viele heben ihre Schultüte auch auf oder",
+    171,
+    178,
+    4.12,
+    1
+   ],
+   [
+    "gutscheinen",
+    "Stiften, Büchern, Gutscheinen, Geld oder anderem Schulmaterial, die dem",
+    115,
+    125,
+    4.11,
     1
    ],
    [
@@ -7079,7 +7603,23 @@
     "und lang bestehender deutscher Brauch. Sie gehören zum ersten Schultag einfach",
     189,
     199,
-    3.54,
+    4.05,
+    1
+   ],
+   [
+    "zweites",
+    "verwenden sie ein zweites Mal. Sie ist",
+    174,
+    181,
+    3.98,
+    1
+   ],
+   [
+    "gebastelten",
+    "gebastelten Tüten, gefüllt mit Süßigkeiten, etwas Ungewohntes.",
+    30,
+    40,
+    3.51,
     1
    ],
    [
@@ -7107,11 +7647,19 @@
     1
    ],
    [
-    "stiften",
-    "Stiften, Büchern, Gutscheinen, Geld oder anderem Schulmaterial, die dem",
-    115,
-    125,
-    3.42,
+    "turn",
+    "Brotdosen, Turn- und Geldbeutel, Glücksbringer, Trinkflaschen,",
+    130,
+    140,
+    3.5,
+    1
+   ],
+   [
+    "jüdischen",
+    "in die Schule. In jüdischen Gemeinden",
+    63,
+    69,
+    3.49,
     1
    ],
    [
@@ -7123,28 +7671,53 @@
     1
    ],
    [
-    "gutscheinen",
-    "Stiften, Büchern, Gutscheinen, Geld oder anderem Schulmaterial, die dem",
-    115,
-    125,
-    2.9,
-    1
-   ],
-   [
     "verzieren",
     "gemeinsam und verzieren sie aufwendig. Man kann auch schon fertige Tüten im",
     99,
     109,
     2.83,
     1
+   ],
+   [
+    "trinkflaschen",
+    "Glücksbringer, Trinkflaschen, Gummibärchen oder Kekse. Für viele",
+    133,
+    142,
+    2.73,
+    1
+   ],
+   [
+    "furcht",
+    "Furcht. Das Aussehen der Tüten hat sich auch",
+    149,
+    157,
+    2.71,
+    1
+   ],
+   [
+    "schulleben",
+    "Kinder ist der Start ins Schulleben",
+    139,
+    145,
+    2.66,
+    1
+   ],
+   [
+    "pappe",
+    "Schultüten sind häufig aus Pappe gefertigt. Meistens haben sie die Form",
+    88,
+    98,
+    2.45,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.15303430079155672,
+  "vocv": 2,
   "tx": "Deutsch lernen durch hören. Schultüten eine deutsche Tradition. Wenn ein Schüler in Deutschland eingeschult wird, dann sieht man ihn fast immer mit einer Schultüte. Das ist eine über 200 Jahre alte Tradition in Deutschland und vor allem für Menschen, die nicht in Deutschland geboren wurden, sind die aufwendig gebastelten Tüten, gefüllt mit Süßigkeiten, etwas Ungewohntes. Woher kommt dieser Brauch und was ist eine Schultüte genau? Warum ist sie den Deutschen so wichtig? Schultüten, oder wie sie früher genannt wurden, Zuckertüten, gab es erstmals im Osten Deutschlands. Genauer gesagt, im Gebiet des heutigen Sachsens. Diese süßen Geschenke gab man Schulanfängern an ihrem ersten Tag mit in die Schule. In jüdischen Gemeinden wurde Kindern schon lange vorher beim Schulstart Süßigkeiten geschenkt. Man geht heute davon aus, dass die Deutschen diese Tradition irgendwann einmal übernommen haben. Die deutsche Geschichte der Schultüte geht bis ins Jahr 1810 zurück. Doch ist man sich heute nicht ganz über die Herkunft der Schultüte einig. Schultüten sind häufig aus Pappe gefertigt. Meistens haben sie die Form eines Kegels oder einer Pyramide. Kinder und Eltern basteln sie häufig gemeinsam und verzieren sie aufwendig. Man kann auch schon fertige Tüten im Internet kaufen. Viele Kinder basteln ihre eigene Schultüte im Kindergarten. Die Eltern füllen sie dann mit Süßigkeiten, Stiften, Büchern, Gutscheinen, Geld oder anderem Schulmaterial, die dem Schulanfänger Glück bringen sollen und ihm einen guten Start ermöglichen. Die beliebtesten Geschenke sind Brotdosen, Turn- und Geldbeutel, Glücksbringer, Trinkflaschen, Gummibärchen oder Kekse. Für viele Kinder ist der Start ins Schulleben schwer und manche haben auch Angst davor. Die kleinen Geschenke machen ihnen dann Freude und nehmen ihnen die Furcht. Das Aussehen der Tüten hat sich auch über die Jahre verändert. Man kann heutzutage Tüten mit den beliebtesten Film- oder Serienfiguren kaufen oder mit dem eigenen Namen des Kindes. Es gibt z.B. Schultüten mit Star Wars oder Hello Kitty Aufdruck. Viele heben ihre Schultüte auch auf oder verwenden sie ein zweites Mal. Sie ist eine wichtige Erinnerung an den ersten Tag in der Schule, den man wohl sein ganzes Leben lang nie wieder vergessen wird. Schultüten sind also ein sehr wichtiger und lang bestehender deutscher Brauch. Sie gehören zum ersten Schultag einfach dazu und Kinder haben Freude daran, mit ihr zur Schule zu gehen. Die süßen Geschenke machen den Schulstart viel leichter und angenehmer.",
   "gist": "w",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.15303430079155672,
-  "vocv": 2
+  "src": "auto"
  },
  "xoCgEWJZjb8": {
   "channel": "Learn German with Anja",
@@ -7673,7 +8246,7 @@
  "MJqs3Wg08ds": {
   "channel": "Deutsch für Euch",
   "lang": "de",
-  "checked": "2026-11-22T03:05:17+00:00",
+  "checked": "2026-11-29T02:46:37+00:00",
   "title": "\"größer als ich\", not \"größer als mich\"? | Grammar || Deutsch Für Euch Snippets",
   "duration": 312,
   "published": "20220629",
@@ -7687,6 +8260,14 @@
   "tokens": 630,
   "kw": [
    [
+    "sagen",
+    "falsch, wie sie vielleicht sagen: \"Me",
+    136,
+    140,
+    5.68,
+    10
+   ],
+   [
     "and",
     "and him went to the store.\" Stimmt.",
     138,
@@ -7695,59 +8276,51 @@
     8
    ],
    [
-    "sagen",
-    "falsch, wie sie vielleicht sagen: \"Me",
-    136,
-    140,
-    5.68,
-    6
-   ],
-   [
-    "sollte",
-    "verwenden. \"It is I\" sollte der Fall",
-    169,
-    177,
-    5.76,
-    5
-   ],
-   [
-    "vielleicht",
-    "falsch, wie sie vielleicht sagen: \"Me",
-    136,
-    140,
-    5.72,
-    5
-   ],
-   [
-    "grösser",
-    "",
-    0,
-    0,
-    4.74,
-    6
-   ],
-   [
     "englischen",
     "Nominativ stehen, im Englischen aber im",
     7,
     11,
-    4.57,
-    4
+    4.89,
+    8
    ],
    [
-    "fälle",
-    "da dies einer der wenigen Fälle ist,",
-    121,
-    124,
-    4.7,
+    "deutsch",
+    "Deutsch-englischer Satz, er ist...wie war das? \"Bigger than her.\" Deutscher",
+    15,
+    23,
+    5.24,
+    6
+   ],
+   [
+    "benutzt",
+    "aber im Deutschen benutzt man \"sie\".",
+    13,
+    16,
+    4.67,
     3
    ],
    [
-    "normalerweise",
-    "oder? Ähm, aber normalerweise sagt man",
-    154,
-    161,
-    4.51,
+    "verwendet",
+    "verwendet, aber das ist der Grund. Okay",
+    124,
+    129,
+    4.63,
+    3
+   ],
+   [
+    "mag",
+    "größer als er. Es mag etwas",
+    43,
+    49,
+    4.7,
+    2
+   ],
+   [
+    "heissen",
+    "",
+    0,
+    0,
+    4.61,
     2
    ],
    [
@@ -7767,19 +8340,19 @@
     3
    ],
    [
+    "manche",
+    "würden, und manche dich vielleicht sogar korrigieren, besonders wenn sie",
+    241,
+    247,
+    4.17,
+    2
+   ],
+   [
     "ähm",
     "oder? Ähm, aber normalerweise sagt man",
     154,
     161,
     4.12,
-    2
-   ],
-   [
-    "store",
-    "and him went to the store.\" Stimmt.",
-    138,
-    142,
-    4.04,
     2
    ],
    [
@@ -7825,6 +8398,30 @@
   ],
   "kx": [
    [
+    "grösser",
+    "",
+    0,
+    0,
+    5.21,
+    6
+   ],
+   [
+    "vielleicht",
+    "falsch, wie sie vielleicht sagen: \"Me",
+    136,
+    140,
+    5.72,
+    5
+   ],
+   [
+    "sollte",
+    "verwenden. \"It is I\" sollte der Fall",
+    169,
+    177,
+    5.51,
+    5
+   ],
+   [
     "leute",
     "than she\" heißen. Leute machen es so",
     134,
@@ -7833,20 +8430,44 @@
     4
    ],
    [
-    "sagt",
-    "niemand sagt \"he is bigger than she\".",
-    149,
-    153,
-    5.59,
+    "her",
+    "Akkusativ? \"He is bigger than her\"–im",
+    9,
+    13,
+    5.25,
     4
    ],
    [
-    "wirkt",
-    "Leute wirkt man damit immer hochnäsig.",
-    275,
-    280,
-    4.79,
-    1
+    "falsch",
+    "falsch, wie sie vielleicht sagen: \"Me",
+    136,
+    140,
+    5.02,
+    4
+   ],
+   [
+    "funktioniert",
+    "funktioniert \"als\" nun mal. Wegen der",
+    48,
+    54,
+    4.51,
+    2
+   ],
+   [
+    "normalerweise",
+    "oder? Ähm, aber normalerweise sagt man",
+    154,
+    161,
+    4.51,
+    2
+   ],
+   [
+    "vergleich",
+    "muss, da es ein Vergleich zwischen zwei",
+    80,
+    83,
+    4.44,
+    2
    ],
    [
     "bewusst",
@@ -7857,11 +8478,27 @@
     1
    ],
    [
-    "englischer",
-    "Deutsch-englischer Satz, er ist...wie war das? \"Bigger than her.\" Deutscher",
-    15,
-    23,
-    3.84,
+    "wirkt",
+    "Leute wirkt man damit immer hochnäsig.",
+    275,
+    280,
+    4.75,
+    1
+   ],
+   [
+    "hoffe",
+    "Implikation, und ich hoffe, das ist",
+    52,
+    58,
+    4.67,
+    1
+   ],
+   [
+    "store",
+    "and him went to the store.\" Stimmt.",
+    138,
+    142,
+    4.04,
     2
    ],
    [
@@ -7873,6 +8510,38 @@
     1
    ],
    [
+    "überraschend",
+    "Englisch, was überraschend sein mag, da dies einer der wenigen Fälle ist,",
+    119,
+    124,
+    4.06,
+    1
+   ],
+   [
+    "angehen",
+    "deskriptiv angehen wollte, also beobachten, was ist, anstatt was sein",
+    255,
+    262,
+    4.02,
+    1
+   ],
+   [
+    "betont",
+    "Man könnte es vielleicht betont sagen,",
+    152,
+    156,
+    3.98,
+    1
+   ],
+   [
+    "zweite",
+    "sollte sich selbst an die zweite Stelle",
+    223,
+    228,
+    3.98,
+    1
+   ],
+   [
     "höflichkeit",
     "Höflichkeit. Es sollte äh...man sollte sich selbst an die zweite Stelle",
     220,
@@ -7881,27 +8550,11 @@
     1
    ],
    [
-    "hiesse",
-    "",
-    0,
-    0,
-    3.45,
-    1
-   ],
-   [
     "unbefriedigend",
     "unbefriedigend klingen, aber so funktioniert \"als\" nun mal. Wegen der",
     47,
     54,
     3.26,
-    1
-   ],
-   [
-    "nachgegangen",
-    "ihr selbst nie nachgegangen. Ähm, aber",
-    187,
-    192,
-    3.25,
     1
    ],
    [
@@ -7927,14 +8580,47 @@
     257,
     2.57,
     2
+   ],
+   [
+    "eingeworfen",
+    "die mein Gehirn gerade kurz eingeworfen",
+    90,
+    95,
+    2.96,
+    1
+   ],
+   [
+    "zusammengehören",
+    "zusammengehören. „Me and him went to",
+    214,
+    219,
+    2.75,
+    1
+   ],
+   [
+    "grammatikalisch",
+    "zum anderen: Grammatikalisch müsste es im Englischen eigentlich \"he is bigger",
+    131,
+    136,
+    2.71,
+    1
+   ],
+   [
+    "implikation",
+    "Implikation, und ich hoffe, das ist",
+    52,
+    58,
+    2.65,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.08038585209003216,
+  "vocv": 2,
   "tx": "Also, was hat es damit auf sich, dass Vergleichssubjekte im Deutschen im Nominativ stehen, im Englischen aber im Akkusativ? \"He is bigger than her\"–im Englischen steht \"her\" im Objektfall, aber im Deutschen benutzt man \"sie\". Deutsch-englischer Satz, er ist...wie war das? \"Bigger than her.\" Deutscher Satz: Er ist größer als sie. Wenn wir das umdrehen, nur zur Info, also wenn es hieße \"she is bigger than him\", äh , bleibt es gleich. Also: Sie ist größer als er. Es mag etwas unbefriedigend klingen, aber so funktioniert \"als\" nun mal. Wegen der Implikation, und ich hoffe, das ist hilfreich. Er ist größer als sie ist. Genauso bei \"ich bin größer als du bist\". Ich bin größer als du. Er ist größer als sie. Deshalb steht es im Nominativ. Es gibt also ein implizites Verb, das hier nicht benutzt werden muss, da es ein Vergleich zwischen zwei Personen ist, besonders weil es ein Vergleich mit \"sein\" ist, was ohnehin ein Hilfsverb ist. Die andere Sache, die mein Gehirn gerade kurz eingeworfen hat, ist, dass \"sie\" im Akkusativ natürlich auch \"sie\" bleibt, oder? Ob das nun für Nominativ rot oder für Akkusativ gelb markiert ist, das Wort bleibt gleich. Das gilt allerdings nicht für \"er\". In diesem Satz können wir es also deutlicher sehen, genauso wie bei \"du\" und \"ich\". Das ist einfach ein Unterschied zwischen Deutsch und Englisch, was überraschend sein mag, da dies einer der wenigen Fälle ist, in denen das Englische noch Fälle verwendet, aber das ist der Grund. Okay ? Oh, und King Bore God hat gerade im Chat hinzugefügt, noch ein Nachtrag zum anderen: Grammatikalisch müsste es im Englischen eigentlich \"he is bigger than she\" heißen. Leute machen es so falsch, wie sie vielleicht sagen: \"Me and him went to the store.\" Stimmt. Jetzt kommen wir zum ganzen Thema Deskriptivismus gegen Präskriptivismus . Ist es immer noch falsch, wenn die Leute es immer so benutzen, oder? Denn niemand sagt \"he is bigger than she\". Man könnte es vielleicht betont sagen, oder? Ähm, aber normalerweise sagt man \"he's bigger than her\", oder man sagt \" it is me\" statt \"it is I\", obwohl das korrekt wäre, da es keinen Grund gibt, bei \"to be\" den Akkusativ \"me\" zu verwenden. \"It is I\" sollte der Fall sein. Ich bin es. Das hat sich vielleicht teilweise so entwickelt. Ich weiß es nicht. Ich habe diese spezielle Sache nicht gelernt und bin ihr selbst nie nachgegangen. Ähm, aber es liegt vielleicht teilweise daran, dass man sich im Englischen gar nicht bewusst ist, dass Fälle überhaupt existieren, oder? Als englischer Muttersprachler denkt man eher, dass „me“ einfach nur ein weiteres Wort ist, das in diesen Satz gehört. Nicht unbedingt, dass es eine Variante von „I“ ist, obwohl sie natürlich zusammengehören. „Me and him went to the store“ ist aus zwei Gründen falsch. Erstens ist es eine Frage der Höflichkeit. Es sollte äh...man sollte sich selbst an die zweite Stelle setzen. Und dann ist da noch die Sache, dass es „he and I“ heißen sollte. Ein deutscher Sprecher würde also eher „he and I“ sagen. Die Frage ist dann, ob das jetzt falsch ist, weil die meisten Engländer es nicht so sagen würden, und manche dich vielleicht sogar korrigieren, besonders wenn sie wissen, dass du kein Muttersprachler bist, weil man es eben normalerweise nicht so verwendet. Deskriptiv betrachtet, oder? Wenn man das deskriptiv angehen wollte, also beobachten, was ist, anstatt was sein sollte, müsste man sagen, dass die meisten Leute „him and I“ sagen. Oder naja, nein. Er...er „him and me “, schätze ich. Also ja, und ob man nun „him and I“, „he and I“ oder was auch immer sagt, auf manche Leute wirkt man damit immer hochnäsig. Es ist interessant, wie Sprache auf diese Weise funktioniert. Wie dem auch sei, weiter geht's.",
   "gist": "w",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.08038585209003216,
-  "vocv": 2
+  "src": "auto"
  },
  "Y6IXJrrdCSI": {
   "channel": "MrWissen2go",
@@ -20217,7 +20903,7 @@
  "FsDr7Ov_b9s": {
   "channel": "Deutsch mit Lari",
   "lang": "de",
-  "checked": "2026-11-22T04:11:55+00:00",
+  "checked": "2026-11-29T03:45:11+00:00",
   "title": "Easy German Learning Vlog for Beginners (Learn German with Comprehensible Input)",
   "duration": 982,
   "published": "20251026",
@@ -20239,19 +20925,11 @@
     11
    ],
    [
-    "stück",
-    "Ich schneide ein Stück Geschenkpapier ab.",
-    436,
-    442,
-    5.09,
-    7
-   ],
-   [
-    "karte",
-    "Was brauche ich, um die Karte zu schreiben?",
-    780,
-    787,
-    4.85,
+    "geschrieben",
+    "Ich habe ein kleines Gedicht geschrieben:",
+    842,
+    848,
+    5.25,
     7
    ],
    [
@@ -20263,68 +20941,84 @@
     6
    ],
    [
+    "brauche",
+    "Ich brauche Geschenkpapier. Ich habe zwei Rollen Geschenkpapier,",
+    258,
+    267,
+    5.16,
+    5
+   ],
+   [
     "geschenk",
     "Das gelbe Geschenk, das rote Geschenk und das grüne Geschenk.",
     390,
     398,
     4.55,
-    8
+    15
+   ],
+   [
+    "karte",
+    "Was brauche ich, um die Karte zu schreiben?",
+    780,
+    787,
+    4.74,
+    7
    ],
    [
     "guck",
     "Oh wow, guck mal, eine Einladung.",
     113,
     121,
-    4.37,
+    4.48,
     7
-   ],
-   [
-    "geschenke",
-    "denn die Geschenke habe ich schon besorgt.",
-    246,
-    252,
-    4.27,
-    7
-   ],
-   [
-    "papier",
-    "also die Rolle und ich rolle das Papier aus.",
-    426,
-    433,
-    4.59,
-    4
    ],
    [
     "schneide",
     "Ich schneide ein Stück Geschenkpapier ab.",
     436,
     442,
-    3.63,
+    4.3,
     7
    ],
    [
-    "schere",
-    "natürlich auch eine Schere. Los geht's.",
-    306,
-    311,
-    3.78,
+    "stück",
+    "Ich schneide ein Stück Geschenkpapier ab.",
+    436,
+    442,
+    3.92,
+    7
+   ],
+   [
+    "klebe",
+    "und klebe es auf das Geschenkpapier.",
+    493,
+    499,
+    3.8,
+    5
+   ],
+   [
+    "falte",
+    "Und guck mal, ich falte das Papier.",
+    507,
+    518,
+    3.77,
     4
    ],
    [
-    "ziehe",
-    "Und jetzt ziehe ich es ab. abziehen",
-    736,
-    743,
-    4.09,
+    "abschneiden",
+    "abschneiden und klebe es auf das Geschenkpapier.",
+    489,
+    499,
+    3.88,
     3
    ],
    [
-    "stift",
-    "Genau, einen Stift. Ich muss also einen Stift holen.",
-    786,
-    794,
-    4.08,
-    3
+    "eingepackt",
+    "Das erste Geschenk ist eingepackt. So, jetzt bist du dran.",
+    553,
+    563,
+    3.52,
+    6
    ],
    [
     "klebeband",
@@ -20335,28 +21029,20 @@
     6
    ],
    [
-    "packe",
-    "Und jetzt packe ich das Geschenk ein.",
-    455,
-    463,
-    3.36,
+    "schere",
+    "natürlich auch eine Schere. Los geht's.",
+    306,
+    311,
+    3.48,
     4
    ],
    [
-    "geburtstagsfeier",
-    "wir laden euch herzlich zur Geburtstagsfeier von Timmy, 5 Jahre und Papa Andreas 37 Jahre ein.",
-    147,
-    162,
-    3.28,
+    "papier",
+    "also die Rolle und ich rolle das Papier aus.",
+    426,
+    433,
+    3.39,
     4
-   ],
-   [
-    "einpacken",
-    "Und fürs Einpacken brauchen wir Klebeband",
-    298,
-    304,
-    3.52,
-    3
    ],
    [
     "geschenkpapier",
@@ -20375,38 +21061,78 @@
     8
    ],
    [
+    "geburtstagskarten",
+    "Geburtstagskarten. Ich habe zwei Geburtstagskarten.",
+    266,
+    273,
+    2.4,
+    8
+   ],
+   [
     "timmy",
     "wir laden euch herzlich zur Geburtstagsfeier von Timmy, 5 Jahre und Papa Andreas 37 Jahre ein.",
     147,
     162,
     2.96,
     7
-   ],
-   [
-    "geburtstagskarten",
-    "Geburtstagskarten. Ich habe zwei Geburtstagskarten.",
-    266,
-    273,
-    2.04,
-    6
    ]
   ],
   "kx": [
+   [
+    "muss",
+    "Ich habe zwei Geburtstagskarten und ich muss die Geburtstagskarte schreiben.",
+    773,
+    781,
+    5.78,
+    4
+   ],
+   [
+    "kaffee",
+    "Ich lese ein Buch und trinke Kaffee.",
+    63,
+    72,
+    4.84,
+    4
+   ],
+   [
+    "sondern",
+    "sondern weniger als eine Stunde. Wir müssen uns also beeilen.",
+    224,
+    233,
+    5.77,
+    3
+   ],
+   [
+    "weisse",
+    "",
+    0,
+    0,
+    5.75,
+    3
+   ],
+   [
+    "komme",
+    "Mach mich auf den Weg, damit ich nicht zu spät komme.",
+    965,
+    971,
+    5.71,
+    3
+   ],
+   [
+    "natürlich",
+    "natürlich Haribo, aber nicht die süßen Haribo, sondern saure Haribo.",
+    290,
+    299,
+    5.62,
+    3
+   ],
    [
     "rolle",
     "ich rolle das Geschenkpapier aus, also die Rolle und ich rolle das Papier aus.",
     418,
     433,
-    5.16,
-    4
-   ],
-   [
-    "geschrieben",
-    "Ich habe ein kleines Gedicht geschrieben:",
-    842,
-    848,
-    5.0,
-    4
+    4.5,
+    5
    ],
    [
     "einladung",
@@ -20417,36 +21143,108 @@
     4
    ],
    [
-    "brauche",
-    "Ich brauche Geschenkpapier. Ich habe zwei Rollen Geschenkpapier,",
-    258,
-    267,
-    4.76,
+    "packe",
+    "Und jetzt packe ich das Geschenk ein.",
+    455,
+    463,
+    4.23,
+    4
+   ],
+   [
+    "andreas",
+    "wir laden euch herzlich zur Geburtstagsfeier von Timmy, 5 Jahre und Papa Andreas 37 Jahre ein.",
+    147,
+    162,
+    4.73,
     3
    ],
    [
-    "umschlag",
-    "Und das hier ist der Umschlag oder das Kuvert,",
-    885,
-    891,
-    3.68,
+    "blaue",
+    "Dieses hier, das blaue oder das weiße?",
+    329,
+    337,
+    4.65,
     3
    ],
    [
-    "lege",
-    "Jetzt lege ich das T-Shirt auf das Geschenkpapier.",
-    600,
-    609,
-    4.06,
+    "shirt",
+    "ein T-Shirt und einen Jogging Anzug",
+    281,
+    287,
+    4.33,
+    3
+   ],
+   [
+    "gemütlich",
+    "Das Sofa ist gemütlich und mein Tag ist sehr entspannt,",
+    52,
+    60,
+    4.12,
     2
    ],
    [
-    "eingepackt",
-    "Das erste Geschenk ist eingepackt. So, jetzt bist du dran.",
-    553,
-    563,
-    3.44,
+    "sofa",
+    "Das Sofa ist gemütlich und mein Tag ist sehr entspannt,",
+    52,
+    60,
+    4.15,
+    1
+   ],
+   [
+    "vorbereitet",
+    "Zum Glück aber bin ich vorbereitet,",
+    239,
+    244,
+    4.13,
+    1
+   ],
+   [
+    "gedicht",
+    "Ich habe ein kleines Gedicht geschrieben:",
+    842,
+    848,
+    4.11,
+    1
+   ],
+   [
+    "buch",
+    "Ich lese ein Buch und trinke Kaffee.",
+    63,
+    72,
+    4.07,
+    1
+   ],
+   [
+    "bunten",
+    "wie die bunten Luftballons. ein gelber Luftballon, ein grüner Luftballon und ein roter Luftballon.",
+    374,
+    386,
+    4.06,
+    1
+   ],
+   [
+    "geburtstagsfeier",
+    "wir laden euch herzlich zur Geburtstagsfeier von Timmy, 5 Jahre und Papa Andreas 37 Jahre ein.",
+    147,
+    162,
+    3.28,
+    4
+   ],
+   [
+    "stift",
+    "Genau, einen Stift. Ich muss also einen Stift holen.",
+    786,
+    794,
+    3.42,
     3
+   ],
+   [
+    "kuschle",
+    "Und ich kuschle mit Tako. Ich streichle Tako",
+    78,
+    85,
+    3.45,
+    2
    ],
    [
     "kugelschreiber",
@@ -20457,11 +21255,27 @@
     2
    ],
    [
-    "falte",
-    "Und guck mal, ich falte das Papier.",
-    507,
-    518,
-    2.98,
+    "durchsichtig",
+    "Es ist durchsichtig. Ich kann also durchsehen. Durchsichtig.",
+    477,
+    486,
+    3.22,
+    2
+   ],
+   [
+    "geburtstagsparty",
+    "Die Geschenke sind fertig, aber so kann ich nicht auf eine Geburtstagsparty.",
+    903,
+    916,
+    3.1,
+    2
+   ],
+   [
+    "luftballon",
+    "ein gelber Luftballon, ein grüner Luftballon und ein roter Luftballon.",
+    379,
+    386,
+    2.99,
     4
    ],
    [
@@ -20471,14 +21285,47 @@
     299,
     2.97,
     4
+   ],
+   [
+    "umschlag",
+    "Und das hier ist der Umschlag oder das Kuvert,",
+    885,
+    891,
+    2.78,
+    3
+   ],
+   [
+    "lari",
+    "hi, ich bin Lari und gemeinsam lernen wir hier auf diesem Kanal Deutsch",
+    33,
+    41,
+    2.34,
+    2
+   ],
+   [
+    "glück",
+    "Zum Glück aber bin ich vorbereitet,",
+    239,
+    244,
+    2.11,
+    2
+   ],
+   [
+    "glücksbringer",
+    "Marinkäfer sind Glücksbringer. Und hier auf dem weißen Geschenkpapier sind viele verschiedene Tiere drauf,",
+    350,
+    363,
+    2.99,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.14591439688715954,
+  "vocv": 2,
   "tx": "Wusstest du, dass du mit nur 1500 Wörtern 90% der deutschen Alltagssprache verstehen kannst? Dieses Video ist Teil der Comprehensible Input Serie, wo wir genau diese 1500 Wörter lernen. Und wenn du ganz neu hier bist, hi, ich bin Lari und gemeinsam lernen wir hier auf diesem Kanal Deutsch auf ganz natürliche Art und Weise. Ich genieße einen gemütlichen Tag. Das Sofa ist gemütlich und mein Tag ist sehr entspannt, denn heute habe ich nichts vor. Ich lese ein Buch und trinke Kaffee. Danke an all die Kaffee-Supporter. Vielen Dank für eure Unterstützung. Und ich kuschle mit Tako. Ich streichle … das gehört? Es hat an der Tür geklingelt. Ich gehe zur Tür. Oh wow, guck mal, eine Einladung. Ich habe eine Einladung bekommen. Eine Einladung wofür? Hm. Was für eine Überraschung. Ich öffne die Einladung. Liebe Lari und Familie, wir laden euch herzlich zur Geburtstagsfeier von Timmy, 5 Jahre und Papa Andreas 37 Jahre ein. Wann? - heute! Wo? - Bei uns zu Hause? Uhrzeit :13 Uhr. Wir freuen uns auf euer Kommen. Viele Grüße Geburtstagskinder und Familie. Wann findet die Geburtstagsfeier statt? Heute und um wie viel Uhr? Wann findet die Geburtstagsfeier statt? Um 13 Uhr. Wie spät ist es? Die … Uhr. Wir haben also nur noch eine Stunde Zeit. Eigentlich nicht einmal eine Stunde, sondern weniger als eine Stunde. Wir müssen uns also beeilen. Wir brauchen Geburtstagsgeschenke und müssen uns umziehen. Zum Glück aber bin ich vorbereitet, denn die Geschenke habe ich schon besorgt. Tako, die Geschenke sind nicht für dich. Ich brauche Geschenkpapier. Ich habe zwei Rollen Geschenkpapier, Geburtstagskarten. Ich habe zwei Geburtstagskarten. Eine Geburtstagskarte für Timmy und eine für Papa Andreas. Dann die Geschenke, ein T-Shirt und einen Jogging Anzug und Süßigkeiten natürlich Haribo, aber … Und fürs Einpacken brauchen wir Klebeband und natürlich auch eine Schere. Los geht's. Damit es heute ein bisschen schneller geht, nehme ich einen Schluck Kaffee und los geht's. Welches Geschenkpapier verwenden wir für Timmy? Dieses hier, das blaue oder das weiße? Guck mal, das blaue Geschenkpapier hat viele Marinkäfer. Der Marinkäfer. Marinenkäfer bringen Glück. Marinkäfer sind Glücksbringer. Und hier auf dem weißen Geschenkpapier sind viele verschiedene Tiere drauf, aber auch ein Kaktus, die Kakteen. Es gibt aber auch ein paar Geburtstagsmotive, wie die bunten Luftballons. ein gelber … Luftballon. Und dann gibt es hier auch Geschenke. Das gelbe Geschenk, das rote Geschenk und das grüne Geschenk. Was siehst du noch auf diesem Geschenkpapier? Soll ich für Timmy das weiße oder das blaue Geschenkpapier verwenden? Okay, ich rolle das Geschenkpapier aus, also die Rolle und ich rolle das Papier aus. Ich schneide ein Stück Geschenkpapier ab. Ich habe das Geschenkpapier nicht gerade abgeschnitten, sondern etwas schief. Und jetzt packe ich das Geschenk ein. einpacken. Dafür brauche ich ein Stück Tesa. Der Tesa oder das Klebeband. Und guck mal, das Klebeband ist transparent. Es … Durchsichtig. Ich schneide ein Stück Tesa ab. abschneiden und klebe es auf das Geschenkpapier. Guck mal, der Tesa klebt auf dem Papier und hält das Papier zusammen. Und guck mal, ich falte das Papier. Ich falte das Geschenkpapier und klebe es zusammen. Diese Seite ist fertig. Und diese Seite auch. Das erste Geschenk ist eingepackt. So, jetzt bist du dran. Was mache ich? genau Ich rolle das Geschenkpapier aus. Und was ist das? genau Die Schere. Das ist eine Schere. Und was mache ich mit der Schere? Genau. Ich schneide und jetzt schneide ich ein genau ein Stück Geschenkpapier abschneiden. … Ach, ich habe die Gummibären vergessen. Ich lege die Gummibären auf das T-Shirt und packe das Geschenk ein. Also, was mache ich? Einpacken. Genau, ich packe das Geschenk ein. Das Geschenkpapier ist ein bisschen zu groß. Also schneide ich noch ein kleines Stück ab. Und was ist das genau? Das ist ein Klebeband. Man sagt dazu auch Tesa. Tesa ist eigentlich die Marke. Wie Haribo eine Marke ist, so ist Tesa auch der Name einer Marke. Und was mache ich jetzt? Genau, Ich schneide ein Stück Tesa ab. oder ich schneide ein Stück Klebeband ab. Und jetzt klebe ich das Geschenkpapier zusammen. Und … hier ist ein Ende und das hier ist das andere Ende und ich falte die Enden. Und ich packe so das Geschenk ein. Und guck mal, das Klebeband klebt hier am Tisch. Und jetzt ziehe ich es ab. abziehen Und schon sind beide Geschenke eingepackt. Wie spät ist es? Es ist 5 vor halb eins. Was fehlt denn jetzt noch? Genau, die Geburtstagskarten. Ich habe zwei Geburtstagskarten und ich muss die Geburtstagskarte schreiben. Was brauche ich, um die Karte zu schreiben? Genau, einen Stift. Ich muss also einen Stift holen. So, der Stift, das hier ist ein Kugelschreiber. Der Kugelschreiber. Und jetzt … die Karte. Wollen wir diese Karte oder diese Karte für Timmy nehmen? Okay. Ich habe ein kleines Gedicht geschrieben: Wir wünschen dir ein Strahlen in den Augen, ein Lächeln im Gesicht und dass du nie vergisst, dass du etwas ganz Besonderes bist. Alles Gute zum vierten Geburtstag, lieber Timmy. Die erste Karte ist fertig. Die zweite wird jetzt geschrieben. Die Geburtstagskarten sind geschrieben. Das hier ist übrigens eine Karte, eine Glückwunschkarte. Und das hier ist der Umschlag oder das Kuvert, das Briefkuvert oder der Briefumschlag. Ich stecke die Karte in den Umschlag. und verschließe … so kann ich nicht auf eine Geburtstagsparty. Also ziehe ich mich jetzt um. Jetzt bin ich bereit für die Geburtstagsfeier. die Feier oder die Geburtstagsparty. Wir feiern den Geburtstag von Timmy und Andreas. Wir haben es geschafft, denn guck mal, es ist jetzt 10 vor eins. Also trinke ich noch schnell meinen Kaffee aus. Die Geschenke sind eingepackt. Die Geburtstagskarten sind geschrieben. Also ziehe ich jetzt Jacke und Schuhe an. Mach mich auf den Weg, damit ich nicht zu spät komme. Ich komme jetzt noch pünktlich. Ich hoffe, dass du viele neue Wörter gelernt hast und bis zum nächsten Mal.",
   "gist": "s",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.14151925078043703,
-  "vocv": 2
+  "src": "cc"
  },
  "GvX8Wqyi9AM": {
   "channel": "Bluey - Deutsch Offizieller Kanal",
@@ -57228,7 +58075,7 @@
  "-Uzw6fSTUGg": {
   "channel": "Nicos Weg (DW)",
   "lang": "de",
-  "checked": "2026-11-22T03:01:17+00:00",
+  "checked": "2026-11-29T02:42:48+00:00",
   "title": "Deutsch lernen mit Videos | Tafelspitz – ein Klassiker der Wiener Küche | mit deutschen Untertiteln",
   "duration": 283,
   "published": "20261112",
@@ -57242,11 +58089,27 @@
   "tokens": 562,
   "kw": [
    [
-    "mag",
-    "Wenn er gut gemacht ist, mag ich ihn sehr gerne.",
-    9,
-    12,
-    5.32,
+    "geben",
+    "Die geben eine schöne Farbe und einen guten Geschmack für die Suppe ab.",
+    84,
+    88,
+    5.6,
+    7
+   ],
+   [
+    "weg",
+    "Oder wenn ich einen Muskat nicht mag, dann lasse ich ihn weg.",
+    138,
+    142,
+    5.67,
+    3
+   ],
+   [
+    "andere",
+    "und andere traditionelle Rindfleischgerichte genießen. Tafelspitz ist vielleicht nicht so bekannt wie Schnitzel,",
+    259,
+    269,
+    5.0,
     3
    ],
    [
@@ -57258,22 +58121,6 @@
     2
    ],
    [
-    "dazu",
-    "Jetzt geben wir das Gemüse zum Fleisch dazu, in die kochende Suppe.",
-    103,
-    108,
-    5.71,
-    2
-   ],
-   [
-    "diesen",
-    "Lorbeer, Wacholderbeeren haben diesen erdigen Geschmack.",
-    122,
-    127,
-    5.71,
-    2
-   ],
-   [
     "fleisch",
     "Der Tafelspitz ist ein sehr mageres Stück Fleisch.",
     52,
@@ -57282,12 +58129,20 @@
     7
    ],
    [
-    "wiener",
-    "Das Wiener Schnitzel gilt als Aushängeschild der österreichischen Küche.",
-    0,
-    5,
-    4.75,
-    5
+    "typischen",
+    "Das sind die typischen Gewürze, die dann in eine Rindsuppe hineinkommen.",
+    112,
+    117,
+    4.36,
+    4
+   ],
+   [
+    "mag",
+    "Wenn er gut gemacht ist, mag ich ihn sehr gerne.",
+    9,
+    12,
+    4.7,
+    3
    ],
    [
     "tradition",
@@ -57298,12 +58153,12 @@
     3
    ],
    [
-    "geschmack",
-    "Die geben eine schöne Farbe und einen guten Geschmack für die Suppe ab.",
-    84,
-    88,
-    4.53,
-    3
+    "traditionellen",
+    "und serviert mit einer Auswahl an traditionellen Beilagen.",
+    26,
+    30,
+    4.15,
+    4
    ],
    [
     "knoblauch",
@@ -57314,27 +58169,19 @@
     4
    ],
    [
-    "suppe",
-    "Die geben eine schöne Farbe und einen guten Geschmack für die Suppe ab.",
-    84,
-    88,
-    3.99,
+    "verschiedene",
+    "über verschiedene Wege durch europäische Länder getrieben,",
+    179,
+    183,
+    4.03,
     3
    ],
    [
-    "serviert",
-    "und serviert mit einer Auswahl an traditionellen Beilagen.",
-    26,
-    30,
-    3.87,
-    2
-   ],
-   [
-    "schnitzel",
-    "Das Wiener Schnitzel gilt als Aushängeschild der österreichischen Küche.",
-    0,
-    5,
-    3.86,
+    "schmecken",
+    "aber hauptsächlich soll’s nach Gemüse oder Fleisch schmecken.",
+    99,
+    103,
+    4.17,
     2
    ],
    [
@@ -57346,27 +58193,27 @@
     4
    ],
    [
+    "suppe",
+    "Die geben eine schöne Farbe und einen guten Geschmack für die Suppe ab.",
+    84,
+    88,
+    3.11,
+    3
+   ],
+   [
     "gewürze",
     "Die Gewürze unterstützen dabei, aber hauptsächlich soll’s nach Gemüse oder Fleisch schmecken.",
     97,
     103,
-    3.47,
+    3.01,
     3
    ],
    [
-    "beilagen",
+    "serviert",
     "und serviert mit einer Auswahl an traditionellen Beilagen.",
     26,
     30,
-    3.2,
-    3
-   ],
-   [
-    "kümmel",
-    "Und der Kümmel, Kümmel ist immer gut für die Verdauung.",
-    128,
-    131,
-    3.04,
+    3.58,
     2
    ],
    [
@@ -57376,24 +58223,72 @@
     27,
     2.25,
     7
+   ],
+   [
+    "wiener",
+    "Das Wiener Schnitzel gilt als Aushängeschild der österreichischen Küche.",
+    0,
+    5,
+    2.61,
+    5
    ]
   ],
   "kx": [
+   [
+    "dazu",
+    "Jetzt geben wir das Gemüse zum Fleisch dazu, in die kochende Suppe.",
+    103,
+    108,
+    5.71,
+    2
+   ],
+   [
+    "natürlich",
+    "zwischen Fleischgeschmack und natürlich Gemüsegeschmack. Die Gewürze unterstützen dabei,",
+    93,
+    100,
+    5.62,
+    2
+   ],
+   [
+    "schöne",
+    "Das sind schöne Erinnerungen an die Kindheit.",
+    32,
+    36,
+    5.52,
+    2
+   ],
    [
     "steht",
     "Auch wenn das Fleisch im Mittelpunkt steht:",
     215,
     218,
-    5.68,
+    5.5,
     2
    ],
    [
-    "weg",
-    "Oder wenn ich einen Muskat nicht mag, dann lasse ich ihn weg.",
-    138,
-    142,
-    5.67,
+    "wichtigste",
+    "Geduld ist das Wichtigste: Fleisch, Gemüse und Gewürze",
+    145,
+    149,
+    5.29,
     2
+   ],
+   [
+    "wien",
+    "Jakob Lehne vom Wien Museum kann das am besten erklären.",
+    168,
+    174,
+    5.19,
+    2
+   ],
+   [
+    "geschmack",
+    "Die geben eine schöne Farbe und einen guten Geschmack für die Suppe ab.",
+    84,
+    88,
+    4.53,
+    3
    ],
    [
     "gemüse",
@@ -57412,20 +58307,92 @@
     2
    ],
    [
-    "schmecken",
-    "aber hauptsächlich soll’s nach Gemüse oder Fleisch schmecken.",
-    99,
-    103,
+    "verwenden",
+    "Wir verwenden die Schalotten mit der Schale.",
+    82,
+    85,
+    4.63,
+    2
+   ],
+   [
+    "gäste",
+    "Und so können die Gäste Tafelspitz",
+    257,
+    260,
+    4.59,
+    2
+   ],
+   [
+    "frisch",
+    "Das sind frisch geriebene saure Äpfel,",
+    229,
+    234,
+    4.58,
+    2
+   ],
+   [
+    "schnitzel",
+    "Das Wiener Schnitzel gilt als Aushängeschild der österreichischen Küche.",
+    0,
+    5,
+    3.86,
+    2
+   ],
+   [
+    "blick",
+    "lohnt sich zunächst ein Blick darauf, wie Rindfleisch überhaupt",
+    160,
+    164,
     4.17,
     1
    ],
    [
-    "traditionelle",
-    "und andere traditionelle Rindfleischgerichte genießen. Tafelspitz ist vielleicht nicht so bekannt wie Schnitzel,",
-    259,
-    269,
-    4.16,
+    "lebendig",
+    "dass die Wiener Tafelspitz-Tradition lebendig bleibt.",
+    40,
+    45,
+    4.12,
     1
+   ],
+   [
+    "oberen",
+    "Es ist typisch österreichisch und stammt aus dem oberen Teil der Rinderhüfte.",
+    66,
+    72,
+    4.11,
+    1
+   ],
+   [
+    "sorten",
+    "sehr viele verschiedene Sorten mit sehr vielen verschiedenen Beilagen.",
+    243,
+    247,
+    4.05,
+    1
+   ],
+   [
+    "äpfel",
+    "Das sind frisch geriebene saure Äpfel,",
+    229,
+    234,
+    4.03,
+    1
+   ],
+   [
+    "österreichisch",
+    "Es ist typisch österreichisch und stammt aus dem oberen Teil der Rinderhüfte.",
+    66,
+    72,
+    3.55,
+    2
+   ],
+   [
+    "kümmel",
+    "Und der Kümmel, Kümmel ist immer gut für die Verdauung.",
+    128,
+    131,
+    3.04,
+    2
    ],
    [
     "aufrechterhalten",
@@ -57436,11 +58403,35 @@
     1
    ],
    [
-    "österreichisch",
-    "Es ist typisch österreichisch und stammt aus dem oberen Teil der Rinderhüfte.",
-    66,
-    72,
-    3.55,
+    "schale",
+    "Wir verwenden die Schalotten mit der Schale.",
+    82,
+    85,
+    3.48,
+    1
+   ],
+   [
+    "soll’s",
+    "aber hauptsächlich soll’s nach Gemüse oder Fleisch schmecken.",
+    99,
+    103,
+    3.39,
+    1
+   ],
+   [
+    "europäische",
+    "durch europäische Länder getrieben, und einer der wichtigsten dieser Triebwege",
+    180,
+    185,
+    3.38,
+    1
+   ],
+   [
+    "gast",
+    "und das Fleisch wird vor dem Gast geschnitten.",
+    254,
+    257,
+    2.99,
     1
    ],
    [
@@ -57452,19 +58443,11 @@
     1
    ],
    [
-    "rundet",
-    "Knoblauch rundet das Ganze ein bisschen ab.",
-    120,
-    123,
-    2.94,
-    1
-   ],
-   [
-    "ausgewogenen",
-    "Eine gute Suppe soll einen ausgewogenen Geschmack haben",
-    90,
-    94,
-    2.91,
+    "geriebene",
+    "Das sind frisch geriebene saure Äpfel,",
+    229,
+    234,
+    2.97,
     1
    ],
    [
@@ -57482,19 +58465,28 @@
     152,
     2.84,
     1
+   ],
+   [
+    "abgeschmeckt",
+    "mit Zitronensaft und eben wieder frischem Kren abgeschmeckt.",
+    234,
+    239,
+    2.79,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.16903914590747332,
+  "vocv": 2,
   "tx": "Das Wiener Schnitzel gilt als Aushängeschild der österreichischen Küche. Aber wer Lust hat, mal etwas anderes zu probieren: Es gibt noch einen Klassiker! Wenn er gut gemacht ist, mag ich ihn sehr gerne. Ein richtiger Klassiker. Also, für Vegetarier vielleicht nicht geeignet. Das hat’s bei uns in der Familie recht oft gegeben als Sonntags- Feiertagsessen bei der Oma. Tafelspitz: zartes Rindfleisch, langsam in Brühe gekocht und serviert mit einer Auswahl an traditionellen Beilagen. Bei meiner Großmutter hat's das traditionell am Wochenende gegeben. Das sind schöne Erinnerungen an die Kindheit. Küchenchef Markus Waldhäusl und sein Team sorgen im Restaurant „Meissl& Schadn“ dafür, dass die Wiener Tafelspitz-Tradition lebendig bleibt. Der Tafelspitz ist ein sehr mageres Stück Fleisch. Das Fett ist nur oberflächlich, das kann man wegschneiden, dadurch sehr feines Fleisch. Falls ihr noch nie von diesem Teilstück gehört habt, seid ihr nicht allein: Es ist typisch österreichisch und stammt aus dem oberen Teil der Rinderhüfte. Und was macht dieses Gericht sonst noch so besonders? Wir verwenden die Schalotten mit der Schale. Die geben eine schöne Farbe und einen guten Geschmack für die Suppe ab. Eine gute Suppe soll einen ausgewogenen Geschmack haben zwischen Fleischgeschmack und natürlich Gemüsegeschmack. Die Gewürze unterstützen dabei, aber hauptsächlich soll’s nach Gemüse oder Fleisch schmecken. Jetzt geben wir das Gemüse zum Fleisch dazu, in die kochende Suppe. Das sind die typischen Gewürze, die dann in eine Rindsuppe hineinkommen. Pfeffer ist für die Schärfe. Liebstöckel ist für den typischen Suppengeschmack. Knoblauch rundet das Ganze ein bisschen ab. Lorbeer, Wacholderbeeren haben diesen erdigen Geschmack. Muskatnuss ist fürs Sanfte. Und der Kümmel, Kümmel ist immer gut für die Verdauung. Ein paar Knoblauchzehen. Man kann natürlich sagen, wenn ich keinen Knoblauch mag, dann gebe ich weniger Knoblauch oder gar keinen Knoblauch dazu. Oder wenn ich einen Muskat nicht mag, dann lasse ich ihn weg. Ist grundsätzlich kein Problem. Es schmeckt einfach anders. Geduld ist das Wichtigste: Fleisch, Gemüse und Gewürze müssen bis zu zwei Stunden lang köcheln. Während wir warten: Zeit für eine kleine Geschichtsstunde. Um die Bedeutung von Tafelspitz zu verstehen, lohnt sich zunächst ein Blick darauf, wie Rindfleisch überhaupt zum festen Bestandteil der Wiener Küche wurde. Jakob Lehne vom Wien Museum kann das am besten erklären. Ab dem späten Mittelalter wurden Rinderherden über verschiedene Wege durch europäische Länder getrieben, und einer der wichtigsten dieser Triebwege führte von Ungarn nach Süddeutschland. Wien lag auf dem Weg und war somit der erste wirklich große Knotenpunkt, an dem diese Tiere gehandelt werden konnten und an dem es einen großen Viehmarkt gab. Und durch diesen massiven Zustrom stand auch viel Rindfleisch zur Verfügung. Das hat sozusagen die Wiener Rindfleischkultur geprägt. Okay, Zeit, nach unserem Tafelspitz in der Restaurantküche zu sehen. Auch wenn das Fleisch im Mittelpunkt steht: Die traditionellen Beilagen runden das Gericht ab. Und typische Tafelspitzbeilage ist der Apfelkren. Das sind frisch geriebene saure Äpfel, mit Zitronensaft und eben wieder frischem Kren abgeschmeckt. Es wurde schon im 19. Jahrhundert das Rindfleisch im Meissl serviert, sehr viele verschiedene Sorten mit sehr vielen verschiedenen Beilagen. Und wir wollen diese Tradition aufrechterhalten und deshalb verwenden wir den Fleischwagen und fahren mit diesem Wagen zu den Gästen, und das Fleisch wird vor dem Gast geschnitten. Und so können die Gäste Tafelspitz und andere traditionelle Rindfleischgerichte genießen. Tafelspitz ist vielleicht nicht so bekannt wie Schnitzel, aber für viele Wiener steht er für Tradition und eine Verbindung zur Vergangenheit der Stadt.",
   "gist": "w",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.16903914590747332,
-  "vocv": 2
+  "src": "cc"
  },
  "_oqvPOMuuMY": {
   "channel": "Learn German with Anja",
   "lang": "de",
-  "checked": "2026-11-22T03:03:14+00:00",
+  "checked": "2026-11-29T02:44:47+00:00",
   "title": "Sitzen vs. Setzen, Stehen vs. Stellen, Liegen vs. Legen",
   "duration": 880,
   "published": "20261112",
@@ -57508,36 +58500,36 @@
   "tokens": 702,
   "kw": [
    [
-    "tisch",
+    "setze",
     "Ich setze mich an den Tisch. So, you",
     18,
     26,
+    5.1,
+    25
+   ],
+   [
+    "liege",
+    "And now ich liege auf dem Sofa. Now it's dative and the",
+    96,
+    107,
+    5.2,
+    19
+   ],
+   [
+    "sitze",
+    "that? Ich sitze am Tisch. So, now I'm",
+    45,
+    51,
+    4.9,
+    17
+   ],
+   [
+    "lege",
+    "down. Ich lege mich auf das Sofa. You",
+    76,
+    85,
     4.83,
-    18
-   ],
-   [
-    "fenster",
-    "Vor das Fenster. Ich stelle mich vor das Fenster.",
-    127,
-    137,
-    4.88,
-    10
-   ],
-   [
-    "the",
-    "just saw we use the accusative there,",
-    23,
-    29,
-    5.62,
-    8
-   ],
-   [
-    "bett",
-    "Ich lege mich ins Bett. Und was ist ins?",
-    487,
-    500,
-    4.94,
-    8
+    16
    ],
    [
     "stuhl",
@@ -57548,36 +58540,28 @@
     11
    ],
    [
-    "sitze",
-    "that? Ich sitze am Tisch. So, now I'm",
-    45,
-    51,
-    4.47,
-    9
+    "one",
+    "Sofa. Und the last one, do you remember?",
+    180,
+    190,
+    4.65,
+    5
    ],
    [
-    "liege",
-    "And now ich liege auf dem Sofa. Now it's dative and the",
-    96,
-    107,
-    4.29,
-    7
+    "just",
+    "just saw we use the accusative there,",
+    23,
+    29,
+    4.22,
+    5
    ],
    [
-    "stehe",
-    "Ich stehe vor dem Fenster.",
-    137,
-    144,
-    4.59,
-    6
-   ],
-   [
-    "setze",
-    "Ich setze mich an den Tisch. So, you",
-    18,
-    26,
-    4.15,
-    16
+    "not",
+    "just sitting. It's not reflexive anymore. Ich sitze am is the same as an",
+    49,
+    58,
+    4.68,
+    4
    ],
    [
     "now",
@@ -57596,12 +58580,28 @@
     11
    ],
    [
-    "lege",
-    "down. Ich lege mich auf das Sofa. You",
-    76,
-    85,
-    4.06,
-    9
+    "bett",
+    "Ich lege mich ins Bett. Und was ist ins?",
+    487,
+    500,
+    4.0,
+    8
+   ],
+   [
+    "it's",
+    "ja? Ich setze mich, I sit down. It's",
+    26,
+    33,
+    3.96,
+    7
+   ],
+   [
+    "tisch",
+    "Ich setze mich an den Tisch. So, you",
+    18,
+    26,
+    3.52,
+    18
    ],
    [
     "you're",
@@ -57617,7 +58617,7 @@
     106,
     114,
     3.22,
-    3
+    6
    ],
    [
     "would",
@@ -57625,14 +58625,6 @@
     40,
     46,
     3.5,
-    2
-   ],
-   [
-    "saw",
-    "just saw we use the accusative there,",
-    23,
-    29,
-    3.25,
     2
    ],
    [
@@ -57656,7 +58648,7 @@
     "reflexive. Ich setze mich an den Tisch.",
     28,
     36,
-    2.42,
+    2.38,
     4
    ],
    [
@@ -57670,12 +58662,36 @@
   ],
   "kx": [
    [
+    "stehe",
+    "Ich stehe vor dem Fenster.",
+    137,
+    144,
+    5.5,
+    15
+   ],
+   [
     "stelle",
     "Reflexive, ja? Ich stelle mich. Vor das Fenster.",
     121,
     132,
-    5.22,
-    7
+    5.38,
+    13
+   ],
+   [
+    "fenster",
+    "Vor das Fenster. Ich stelle mich vor das Fenster.",
+    127,
+    137,
+    4.88,
+    10
+   ],
+   [
+    "the",
+    "just saw we use the accusative there,",
+    23,
+    29,
+    5.62,
+    8
    ],
    [
     "you",
@@ -57686,28 +58702,60 @@
     7
    ],
    [
-    "one",
-    "Sofa. Und the last one, do you remember?",
-    180,
-    190,
-    4.65,
+    "and",
+    "you these verbs now and show you what I",
+    13,
+    19,
+    5.22,
     5
    ],
    [
-    "just",
-    "just saw we use the accusative there,",
-    23,
-    29,
-    4.22,
-    5
+    "ans",
+    "ans Fenster, ja? Ich stelle mich ans",
+    189,
+    198,
+    4.76,
+    2
    ],
    [
-    "it's",
-    "ja? Ich setze mich, I sit down. It's",
-    26,
+    "with",
+    "ja? I'm just lying here. Now with",
+    113,
+    122,
+    4.58,
+    1
+   ],
+   [
+    "that",
+    "That's accusative. Why? Because you're changing position. You're moving.",
     33,
-    3.96,
-    7
+    41,
+    4.56,
+    1
+   ],
+   [
+    "bitte",
+    "Bitte setz dich.",
+    684,
+    689,
+    4.51,
+    1
+   ],
+   [
+    "this",
+    "This one. Ich setze mich Ich setze mich auf",
+    845,
+    856,
+    4.51,
+    1
+   ],
+   [
+    "müde",
+    "Ich bin müde. Ich",
+    752,
+    763,
+    4.5,
+    1
    ],
    [
     "i'm",
@@ -57718,6 +58766,54 @@
     5
    ],
    [
+    "down",
+    "ja? Ich setze mich, I sit down. It's",
+    26,
+    33,
+    4.18,
+    4
+   ],
+   [
+    "because",
+    "That's accusative. Why? Because you're changing position. You're moving.",
+    33,
+    41,
+    3.63,
+    4
+   ],
+   [
+    "verb",
+    "verb changes as well. Ich liege, I'm",
+    103,
+    112,
+    3.72,
+    3
+   ],
+   [
+    "same",
+    "anymore. Ich sitze am is the same as an",
+    51,
+    58,
+    4.05,
+    2
+   ],
+   [
+    "here",
+    "Tisch. Now I'm sitting here already. Ich",
+    66,
+    74,
+    4.0,
+    2
+   ],
+   [
+    "saw",
+    "just saw we use the accusative there,",
+    23,
+    29,
+    3.25,
+    2
+   ],
+   [
     "that's",
     "That's accusative. Why? Because you're changing position. You're moving.",
     33,
@@ -57726,12 +58822,44 @@
     1
    ],
    [
-    "legst",
-    "Ich lege mich. Du legst dich. Er, sie,",
-    583,
-    593,
-    3.49,
+    "sit",
+    "ja? Ich setze mich, I sit down. It's",
+    26,
+    33,
+    3.45,
     1
+   ],
+   [
+    "table",
+    "sitting at the table. How would you say",
+    43,
+    50,
+    3.37,
+    1
+   ],
+   [
+    "standing",
+    "standing. Ich Ich mich vor das",
+    115,
+    127,
+    3.34,
+    1
+   ],
+   [
+    "remember",
+    "Sofa. Und the last one, do you remember?",
+    180,
+    190,
+    3.19,
+    1
+   ],
+   [
+    "schlüssel",
+    "lege mich ins Bett. Der Schlüssel auf",
+    757,
+    767,
+    2.94,
+    2
    ],
    [
     "changing",
@@ -57748,14 +58876,39 @@
     58,
     2.54,
     2
+   ],
+   [
+    "already",
+    "Tisch. Now I'm sitting here already. Ich",
+    66,
+    74,
+    2.79,
+    1
+   ],
+   [
+    "explain",
+    "stehen. Explained easily. I will explain",
+    10,
+    17,
+    2.34,
+    1
+   ],
+   [
+    "easily",
+    "stehen. Explained easily. I will explain",
+    10,
+    17,
+    2.27,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.09397944199706314,
+  "vocv": 2,
   "tx": "Die Verben sich setzen, sitzen, sich legen, liegen, sich stellen und stehen. Explained easily. I will explain you these verbs now and show you what I am doing. Los geht's. Ich setze mich an den Tisch. So, you just saw we use the accusative there, ja? Ich setze mich, I sit down. It's reflexive. Ich setze mich an den Tisch. That's accusative. Why? Because you're changing position. You're moving. Because I'm moving now. Ich setze mich an den Tisch. Now you would say I am sitting at the table. How would you say that? Ich sitze am Tisch. So, now I'm just sitting. It's not reflexive anymore. Ich sitze am is the same as an dem am Tisch. Now it's dative because you're not moving. You're not changing position. You're just sitting. So now it's dative, okay? Ich setze mich an den Tisch. Now I'm sitting here already. Ich sitze am oder an dem am Tisch. Now the same is true for lying down. Ich lege mich auf das Sofa. You saw I was just moving, ja? Ich lege mich. So it's reflexive again and now again accusative. Ich lege mich auf das Sofa. So I am lying down on the sofa. And now ich liege auf dem Sofa. Now it's dative and the verb changes as well. Ich liege, I'm lying down, auf dem Dativ, auf dem Sofa because now you're not moving anymore, ja? I'm just lying here. Now with standing. Ich Ich mich vor das Reflexive, ja? Ich stelle mich. Vor das Fenster. Ich stelle mich vor das Fenster. Ich stehe vor dem Fenster. Ich stehe. Ich stehe vor dem Fenster. Ich setze mich an den Tisch. Ich sitze am Tisch. Ich lege mich auf das Sofa. Ich liege auf dem Sofa. Und the last one, do you remember? Ich stelle mich an das Fenster oder ans Fenster, ja? Ich stelle mich ans Fenster. Ich stehe am oder an dem Fenster. Eine kurze Präsentation dazu. Los geht's. So. Sitzen, stehen und liegen. Sitzen, stehen und liegen. sich setzen Dann haben wir sich legen liegen Ich setze mich an den Tisch. So, ich setze mich an den Tisch. Ich sitze am or if it's long an dem Tisch. Der Stuhl Ich setze mich auf den Stuhl. den Stuhl auf den Stuhl Ich setze mich. Ich sitze auf dem Stuhl. Ich sitze auf dem Stuhl. dem Stuhl. Ich stelle mich an das Fenster. An das Fenster. Ich lege mich ins Bett. Und was ist ins? In das Bett. Ich liege im Bett. Und was ist im? In dem Bett. Ich sitze. Du sitzt. Er, sie, es sitzt. Wir sitzen. Ihr sitzt. Sie sitzen. Ich stehe. Du stehst. Er steht. Wir stehen. Ihr steht. Sie stehen. Ich liege. Du liegst. Er, sie, es liegt. Wir liegen. Ihr liegt. Und sie liegen. Ich setze mich. Du setzt dich. Er setzt sich. Wir setzen uns. Ihr setzt euch. Sie setzen sich. Ich stelle mich. Du stellst dich. Er oder sie oder es stellt sich. Wir stellen uns. Ihr stellt euch. Und sie stellen sich. Ich lege mich. Du legst dich. Er, sie, es legt sich. Wir legen uns. Ihr legt euch. Und sie legen sich. Ich stehe neben der Tür okay. auf den Stuhl neben die Tür in das Bett an den Tisch auf den Tisch ja der Stuhl Pillow Bitte setz dich. Ich setze mich. Du setzt dich. dem langen Spaziergang auf dem Sofa Ich auf dem Sofa. Setze ich mich auf das Sofa. hier Ich mich neben meinen Freund. Ich stelle mich neben meinen Freund. Ich bin müde. Ich lege mich ins Bett. Der Schlüssel auf dem Tisch, ja? Hier haben wir Dativ. Der Schlüssel liegt auf dem Tisch. Nach der Arbeit Setze ich mich auf das Sofa. Er steht vor der Tür und wartet. Das ist Dativ. Ich lege das Handy auf Ich lege das Handy auf den Tisch. Next one. Das Handy liegt auf Das Handy Das Handy liegt auf dem Tisch. Next one. Ich liege Ich liege im Bett oder in dem Bett. This one. Ich setze mich Ich setze mich auf auf den Stuhl. And the last one, ich sitze auf auf dem Stuhl. Danke schön und tschüss.",
   "gist": "w",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.09397944199706314,
-  "vocv": 2
+  "src": "auto"
  },
  "dkvBJernuKE": {
   "channel": "Easy German",
@@ -106679,7 +107832,7 @@
  "Kf9Ncfdi-rg": {
   "channel": "Miffy - Deutsch",
   "lang": "de",
-  "checked": "2026-11-22T03:56:29+00:00",
+  "checked": "2026-11-29T03:32:49+00:00",
   "title": "Miffy und das Quietschen | Miffy | Ganze Folge",
   "duration": 1081,
   "published": "20261115",
@@ -106693,12 +107846,12 @@
   "tokens": 1771,
   "kw": [
    [
-    "danke",
-    "Danke, Dan. Da ist es wieder.",
-    172,
-    179,
-    5.64,
-    10
+    "seh",
+    "Auf dem Bauernhof, was seh ich hier? Die",
+    263,
+    269,
+    5.69,
+    17
    ],
    [
     "bauen",
@@ -106706,23 +107859,23 @@
     726,
     733,
     4.81,
-    9
+    13
+   ],
+   [
+    "geht",
+    "das geht. Und ich setz mich dort drüben hin. Ruft",
+    499,
+    506,
+    5.65,
+    12
    ],
    [
     "sagt",
     "Kuh sagt Muh, muh, muh.",
     266,
     274,
-    5.59,
-    8
-   ],
-   [
-    "nein",
-    "Nein, meine ganzen Freunde treffen. Da sind sie ja.",
-    19,
-    29,
-    5.52,
-    8
+    5.68,
+    11
    ],
    [
     "burg",
@@ -106733,20 +107886,12 @@
     12
    ],
    [
-    "maus",
-    "still sein wie eine Maus. Eine Maus? Das bringt mich auf eine",
-    217,
-    224,
-    4.22,
-    12
-   ],
-   [
-    "seh",
-    "Auf dem Bauernhof, was seh ich hier? Die",
-    263,
-    269,
-    4.46,
-    8
+    "danke",
+    "Danke, Dan. Da ist es wieder.",
+    172,
+    179,
+    4.2,
+    10
    ],
    [
     "arm",
@@ -106754,6 +107899,14 @@
     146,
     154,
     4.74,
+    7
+   ],
+   [
+    "bitte",
+    "Kommt bitte alle rein. fast zu spät gekommen.",
+    46,
+    51,
+    4.51,
     7
    ],
    [
@@ -106765,6 +107918,14 @@
     20
    ],
    [
+    "geräusch",
+    "Was war das für ein Geräusch?",
+    68,
+    73,
+    3.93,
+    9
+   ],
+   [
     "bauernhof",
     "Auf dem Bauernhof, was seh ich hier? Die",
     263,
@@ -106773,27 +107934,19 @@
     8
    ],
    [
-    "geräusch",
-    "Was war das für ein Geräusch?",
-    68,
-    73,
-    3.93,
-    7
-   ],
-   [
     "kuh",
     "machen. Das erste Tier ist eine Kuh.",
     78,
     86,
     4.04,
-    5
+    7
    ],
    [
     "muscheln",
     "ist zu schwer. Ich gehe lieber Muscheln",
     869,
     875,
-    3.48,
+    3.21,
     9
    ],
    [
@@ -106805,101 +107958,11 @@
     6
    ],
    [
-    "muh",
-    "Muh. Nicht reinrufen Miffy. Melde dich, wenn",
-    87,
-    93,
-    3.13,
-    6
-   ],
-   [
     "mhm",
     "Mhm. Vielleicht spielen?",
     13,
     17,
     3.53,
-    3
-   ],
-   [
-    "sandburg",
-    "Sandburg zu bauen. Ich auch nicht.",
-    726,
-    733,
-    2.24,
-    6
-   ],
-   [
-    "quietschen",
-    "Und Kühe quietschen nicht. Sie Sie machen Muh.",
-    93,
-    105,
-    2.98,
-    5
-   ],
-   [
-    "bowlen",
-    "Melanie bowlen. Das klingt aber nach Spaß.",
-    366,
-    372,
-    2.38,
-    5
-   ],
-   [
-    "quietschenden",
-    "Miffy hat einen quietschenden Arm. Du hast recht, Granty. Nun, das ist ja",
-    146,
-    154,
-    2.43,
-    4
-   ]
-  ],
-  "kx": [
-   [
-    "bist",
-    "Du bist dran. Du kriegst dich nicht Granti.",
-    30,
-    35,
-    5.61,
-    7
-   ],
-   [
-    "hallo",
-    "Hallo zusammen. Hallo Miffy.",
-    38,
-    43,
-    5.06,
-    7
-   ],
-   [
-    "dan",
-    "Danke, Dan. Da ist es wieder.",
-    172,
-    179,
-    4.24,
-    6
-   ],
-   [
-    "guck",
-    "Ganz leicht, guck mal. Zuerst nimmt man die Kugel, so. Dann",
-    385,
-    396,
-    4.37,
-    5
-   ],
-   [
-    "melde",
-    "Nicht reinrufen Miffy. Melde dich, wenn",
-    88,
-    93,
-    4.12,
-    3
-   ],
-   [
-    "schwung",
-    "holt man Schwung. So, und dann lässt man",
-    391,
-    399,
-    3.88,
     3
    ],
    [
@@ -106911,12 +107974,246 @@
     2
    ],
    [
-    "klopf",
-    "Klopf, klopf. Hm, das sieht nicht wie eine Burg aus.",
+    "sandburg",
+    "Sandburg zu bauen. Ich auch nicht.",
+    726,
+    733,
+    2.24,
+    10
+   ],
+   [
+    "quietschen",
+    "Und Kühe quietschen nicht. Sie Sie machen Muh.",
+    93,
+    105,
+    2.98,
+    8
+   ],
+   [
+    "muh",
+    "Muh. Nicht reinrufen Miffy. Melde dich, wenn",
+    87,
+    93,
+    2.17,
+    6
+   ],
+   [
+    "bowlen",
+    "Melanie bowlen. Das klingt aber nach Spaß.",
+    366,
+    372,
+    2.38,
+    5
+   ]
+  ],
+  "kx": [
+   [
+    "deinen",
+    "Heb jetzt mal deinen Arm. Mhm.",
+    161,
+    171,
+    5.46,
+    11
+   ],
+   [
+    "nein",
+    "Nein, meine ganzen Freunde treffen. Da sind sie ja.",
+    19,
+    29,
+    5.52,
+    8
+   ],
+   [
+    "zeigen",
+    "Kannst du mir zeigen, wie du das gemacht",
+    573,
+    577,
+    5.29,
+    8
+   ],
+   [
+    "lass",
+    "Lass es mich mal versuchen. ",
+    187,
+    197,
+    5.76,
+    7
+   ],
+   [
+    "will",
+    "Pferd und wer will das Schaf sein?",
+    241,
+    246,
+    5.71,
+    7
+   ],
+   [
+    "hallo",
+    "Hallo zusammen. Hallo Miffy.",
+    38,
+    43,
+    5.06,
+    7
+   ],
+   [
+    "guck",
+    "Ganz leicht, guck mal. Zuerst nimmt man die Kugel, so. Dann",
+    385,
+    396,
+    4.48,
+    6
+   ],
+   [
+    "dan",
+    "Danke, Dan. Da ist es wieder.",
+    172,
+    179,
+    4.24,
+    6
+   ],
+   [
+    "tier",
+    "machen. Das erste Tier ist eine Kuh.",
+    78,
+    86,
+    4.61,
+    5
+   ],
+   [
+    "pferd",
+    "Geräusch macht ein Pferd? Nein Miffy, Pferde quietschen",
+    110,
+    122,
+    4.43,
+    5
+   ],
+   [
+    "stuhl",
+    "sondern dein Stuhl. Mein Stuhl?",
+    183,
+    192,
+    4.28,
+    5
+   ],
+   [
+    "mama",
+    "ganz für mich alleine. So wie Mama, als",
+    776,
     782,
-    793,
-    3.06,
+    4.68,
+    4
+   ],
+   [
+    "kugel",
+    "Zuerst nimmt man die Kugel, so. Dann",
+    387,
+    396,
+    3.92,
+    4
+   ],
+   [
+    "schaf",
+    "Geräusch ein Schaf macht? Nein, Miffy, Schafe quietschen nicht.",
+    128,
+    137,
+    3.73,
+    4
+   ],
+   [
+    "schuhe",
+    "Ihr braucht diese besonderen Schuhe zum",
+    461,
+    465,
+    4.06,
+    3
+   ],
+   [
+    "schwung",
+    "holt man Schwung. So, und dann lässt man",
+    391,
+    399,
+    3.88,
+    3
+   ],
+   [
+    "erwischt",
+    "Oh, du hast mich erwischt. Hallo zusammen.",
+    35,
+    42,
+    3.64,
+    3
+   ],
+   [
+    "mittagessen",
+    "Mittagessen. Kommt mit, Kinder. Ja, Mittagessen.",
+    615,
+    624,
+    4.14,
     2
+   ],
+   [
+    "hause",
+    "Ich wusste nicht, dass jemand zu Hause",
+    909,
+    914,
+    3.56,
+    1
+   ],
+   [
+    "diamant",
+    "Muscheln glänzen toll, wie ein Diamant",
+    895,
+    901,
+    3.54,
+    1
+   ],
+   [
+    "glänzen",
+    "Muscheln glänzen toll, wie ein Diamant",
+    895,
+    901,
+    3.54,
+    1
+   ],
+   [
+    "schmücken",
+    "nehmen, um deine Burg zu schmücken.",
+    961,
+    967,
+    3.49,
+    1
+   ],
+   [
+    "sichtweite",
+    "Okay. Bleib in Sichtweite. Oh.",
+    878,
+    888,
+    3.38,
+    1
+   ],
+   [
+    "türme",
+    "Ich mache auf meine ein paar mehr Türme.",
+    813,
+    821,
+    3.32,
+    1
+   ],
+   [
+    "quietschenden",
+    "Miffy hat einen quietschenden Arm. Du hast recht, Granty. Nun, das ist ja",
+    146,
+    154,
+    2.17,
+    5
+   ],
+   [
+    "spass",
+    "",
+    0,
+    0,
+    2.84,
+    3
    ],
    [
     "melanies",
@@ -106931,16 +108228,33 @@
     "Hallo, Herr Krabbe. Ich wusste nicht, dass jemand zu Hause",
     907,
     914,
-    2.94,
+    2.99,
+    2
+   ],
+   [
+    "poppy",
+    "Ja, Poppy fährt mit mir, Granti und",
+    363,
+    368,
+    2.73,
+    2
+   ],
+   [
+    "strand",
+    "Ich liebe den Strand. Ich kann es nicht erwarten, eine",
+    724,
+    729,
+    2.57,
     2
    ]
   ],
+  "kxv": 2,
+  "voc": 0.13043478260869565,
+  "vocv": 2,
   "tx": "Guten Morgen Miffy, gehst du zur Schule? Ja, ich kann es kaum erwarten. Was machst du am liebsten in der Schule? Malst du gern? Mhm. Vielleicht spielen? Mhm. Oder singen? Nein, meine ganzen Freunde treffen. Da sind sie ja. Ihr kriegt mich nicht. Lauf Granti. Hab dich. Uff. Du bist dran. Du kriegst dich nicht Granti. Oh, du hast mich erwischt. Hallo zusammen. Hallo Miffy. Hi Miffy. Du bist Kommt bitte alle rein. fast zu spät gekommen. fängt gleich an. Du bist wieder Granti. Du kriegst mich nicht. Aber fast. Setz dich bitte Granti. Entschuldigung. Es ist Zeit anzufangen. Oh. Was war das für ein … Pferd? Nein Miffy, Pferde quietschen nicht. sie ähm Melanie? Hüh! Das ist richtig, Melanie. Noch ein letztes. Also, wer kann mir sagen, was für ein Geräusch ein Schaf macht? Nein, Miffy, Schafe quietschen nicht. Und bitte melde dich, anstatt reinzurufen. Aber ich melde mich doch. Schauen Sie doch. Miffy hat einen quietschenden Arm. Du hast recht, Granty. Nun, das ist ja merkwürdig. Hm, ich habe noch nie von einem quietschenden Arm gehört. Steh mal auf, Miffy. Heb jetzt mal deinen Arm. Mhm. Hm, sie hat nicht gequietscht. Es ist weg. Hm. Danke, Dan. Da ist es wieder. Dachte mir schon, dass das … so still sein wie eine Maus. Eine Maus? Das bringt mich auf eine Idee. Da wir das Geräusch nicht verhindern können, machen wir es doch zu einem Teil des Unterrichts. Wie meinen Sie das? Ich bringe euch ein lustiges Lied bei, mit dem ihr euch merken könnt, welche Tiere welche Geräusche machen. Ja! Dan, du kannst die Kuh sein, Melanie das Pferd und wer will das Schaf sein? Ich! Sehr gut, Granty. Aber warte darauf, bis ich auf dich zeige. Seid ihr alle bereit? Entschuldigung, Sie haben Miffy noch gar kein Tier gegeben. Warte ab, Melanie. Wenn ich auf euch zeige, macht ihr das Geräusch eures … kommt. Ich finde, Dan sollte die Maus sein. Danke, Miffy. Oh ja, was für eine gute Idee, Miffy. Ich wollte die quietschende Maus auf dem quietschenden Stuhl sein. Jeder darf einmal auf dem quietschenden Stuhl sitzen. Bildet eine Reihe. Auf dem Bauernhof, was seh ich hier? Die Maus sagt zu mir. Auf dem Bauernhof, was seh ich hier? Die Maus sagt zu mir. Auf dem Bauernhof, was seh ich hier? Die Maus sagt zu mir. Auf dem Bauernhof, was seh ich hier? Die Maus sagt zu mir. Ja, das war großartig, Miffy. Können wir es noch einmal machen? Bist du heute früh in Eile, Miffy? Ja, Poppy fährt … Kugel bin ich besser. Oh, hallo Kinder! Hallo Poppy! Jetzt, wo ihr alle hier seid, lasst uns bowlen gehen. Ja! Ich kann's nicht erwarten. Schnuffi, ich kann's auch nicht erwarten. den Bus nicht verpassen. Ich fahre im Bus und ihr seid dabei. Guckt, wir ziehen an allem vorbei. Da ist ein Baum. Da ist eine Kuh. Und da ist Schnuffi, juhu! Wir sind im Bus und fahren herum. Wir singen ein Lied und sehen uns um. Eine Blume, schaut hin. Ein Pferd, schaut hin. Warum halten wir an? Na, weil wir da sind. Wir sind da, kommt! Vorsichtig. Guck mal! Ihr braucht diese besonderen Schuhe zum Bowlen. Oh, … schwer. Sehr gut, Miffy. Nicht schlecht. Jetzt bin ich dran. Bewege deinen Arm etwas mehr, Melanie. Ich kann das schon alleine. Danke, Granti. Oh, das war Pech, Melanie. Wenn Granti mich nicht abgelenkt hätte, hätte ich alle erwischt. Tut mir leid, Melanie. Ich wollte nur helfen. Du bist dran, Granti. Gleich müssen wir wieder hochhelfen. Wow! Sehr gut, Granti. Strike! Juhu! Strike? Das ruft man, wenn man alle auf einmal erwischt. Strike! Ich glaube, du hattest nur Glück. Kannst du mir zeigen, wie du das gemacht hast, Granti? Zuerst nimmt man die Kugel. So. Dann holt man Schwung. So. Und dann … Ich finde das schön. Sie hat etwas gefunden, worin sie gut ist. Aber muss sie so angeben und uns sagen, wie es geht? Das klebt fest. Schau mal, man muss es nicht aufschrauben, sondern aufklappen. So. Danke, Melanie. Das war sehr nett. Siehst du, du hast Granti gezeigt, wie es geht. Und ihr damit geholfen. Oh, ja. Ich habe ihr geholfen. Das war kein Angeben. Genau. Strike! Sehr gut, Niffy. Nur mit deiner Hilfe, Granti. Sehr gut, Niffy. Kannst du mir bitte zeigen, wie man so bowlt wie du, Granti? Klar, du holst mit dem Arm Schwung und dann lässt du los. Danke, Granti. Ha. Ja, Strike! … die so groß war wie ich. Ganz allein. Komm, Miffy. Das ist eine gute Stelle für eine Sandburg. Ich baue meine hier drüben. Und ich nenne sie Burg Miffy. Willst du nicht eine Sandburg gemeinsam mit Melanie bauen? Nein, ich will eine ganz für mich alleine. So wie Mama, als sie klein war. Klopf, klopf. Hm, das sieht nicht wie eine Burg aus. Oh. Sie fällt immer wieder zusammen. Sandburgen bauen ist schwierig. Sandburgen bauen macht Spaß. Nicht, wenn sie immer zusammenfällt. Ich mache auf meine ein paar mehr Türme. Das ist schön, Melanie. Hm, ich habe noch nicht mal einen Turm geschafft. … die gefallen mir sehr, wenn ich sie sehe hier am Meer. Diese Muscheln glänzen toll, wie ein Diamant so toll. Oh, ja. Wow. Uh. Oh. Hallo, Herr Krabbe. Ich wusste nicht, dass jemand zu Hause ist. I, i, i, i, i, i. Mach's gut, Herr Krabbe. Guck mal, Mama. Ich habe ganz viele Muscheln gefunden. Oh, wie schön. Aber ich dachte, ihr baut Sandburgen. es versucht, aber die fallen immer wieder zusammen. Ich werde nie eine hinkriegen, die so gut ist wie Melanies Burg. Soll ich dir helfen? Nein, danke, Mama. Es ist nicht dasselbe, wenn man sie nicht ganz alleine baut. Oh, Miffy, es tut mir leid. Ich … sie Melanies und Miffys Burg nennen. Hm. Melanie, können wir noch eine Burg gemeinsam bauen? Ich weiß ja jetzt, wie es geht. Ja, lass uns Muscheln dafür sammeln. Gemeinsam zu bauen macht mehr Spaß als alleine. Ja. Unsere Burg wird richtig schön, weil wir Glitzermuscheln nehmen. So sah sie eben nicht aus. Die war ganz platt und futsch. Oh, hallo Miffy. Du hattest so schön angefangen, da habe ich einfach weitergemacht. Ich hoffe, das macht dir nichts aus. Das macht mir nichts aus. Lass uns gemeinsam Muscheln an die Burg Ja. Oh. Oh, guck mal. Herr Krab hat ein neues Zuhause gefunden. Burg Krab.",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.1291547958214625,
-  "vocv": 2
+  "src": "auto"
  },
  "qQmFqnqdoEQ": {
   "channel": "tagesschau",
@@ -107613,7 +108927,7 @@
  "svtSFmcX9fo": {
   "channel": "Easy German",
   "lang": "de",
-  "checked": "2026-11-22T03:09:47+00:00",
+  "checked": "2026-11-29T02:50:30+00:00",
   "title": "Driving Lesson in Slow German",
   "duration": 1069,
   "published": "20261118",
@@ -107627,12 +108941,12 @@
   "tokens": 2101,
   "kw": [
    [
-    "okay",
-    "Okay, wunderbar. Dann wollen wir die",
-    118,
-    124,
-    4.97,
-    16
+    "muss",
+    "kennenlernen. Er muss ja Sitz einstellen, Spiegel einstellen und dann",
+    31,
+    39,
+    5.78,
+    25
    ],
    [
     "fahren",
@@ -107640,7 +108954,15 @@
     39,
     44,
     5.2,
-    15
+    21
+   ],
+   [
+    "okay",
+    "Okay, wunderbar. Dann wollen wir die",
+    118,
+    124,
+    4.97,
+    16
    ],
    [
     "nein",
@@ -107651,44 +108973,36 @@
     12
    ],
    [
-    "genau",
-    "Genau. Also, herzlich willkommen zu deiner",
-    96,
-    102,
-    5.65,
-    11
-   ],
-   [
-    "warte",
-    "Noch nicht, aber warte mal ab.",
-    669,
-    676,
-    4.62,
-    9
-   ],
-   [
     "guck",
     "Guck mal, das ist genau da müsst der weg",
     176,
     183,
-    4.37,
-    7
+    4.48,
+    12
    ],
    [
-    "nimm",
-    "Nimm mal beide Hände ans Lenkrad.",
-    186,
-    192,
-    4.45,
+    "linken",
+    "vom linken Spiegel zu haben. Genau.",
+    138,
+    148,
+    4.75,
     5
    ],
    [
-    "zufrieden",
-    "zufrieden mit deiner Fahrstunde? Ja, ich bin sehr zufrieden sogar. Ich",
-    969,
-    977,
-    4.78,
-    4
+    "einstellen",
+    "einstellen, Spiegel einstellen und dann kriegt er von mir eine Einweisung und",
+    34,
+    42,
+    4.33,
+    5
+   ],
+   [
+    "danke",
+    "es super. Oh, danke. Für die erste Fahrstund.",
+    764,
+    770,
+    4.2,
+    5
    ],
    [
     "abbiegen",
@@ -107696,15 +109010,15 @@
     304,
     311,
     3.61,
-    6
+    7
    ],
    [
     "bremse",
     "Bremse treten. Ja,",
     159,
     164,
-    3.69,
-    5
+    4.04,
+    6
    ],
    [
     "parken",
@@ -107712,7 +109026,7 @@
     205,
     216,
     3.97,
-    4
+    5
    ],
    [
     "führerschein",
@@ -107721,6 +109035,14 @@
     597,
     4.19,
     3
+   ],
+   [
+    "blinken",
+    "Indem wir blinken. Außerdem musst du",
+    247,
+    254,
+    3.21,
+    7
    ],
    [
     "mhm",
@@ -107739,19 +109061,11 @@
     4
    ],
    [
-    "blinken",
-    "Indem wir blinken. Außerdem musst du",
-    247,
-    254,
-    3.21,
-    4
-   ],
-   [
-    "vorfahrt",
-    "Vorfahrt. Okay, sehr gerne.",
-    354,
-    360,
-    3.44,
+    "losfahren",
+    "würdest, würden wir losfahren. Ja. Mit Schrittgeschwindigkeit.",
+    232,
+    238,
+    3.23,
     3
    ],
    [
@@ -107760,7 +109074,7 @@
     254,
     259,
     2.12,
-    11
+    12
    ],
    [
     "fahrstunde",
@@ -107771,30 +109085,30 @@
     7
    ],
    [
-    "30er",
-    "30er Zone. Ah ja,",
-    571,
-    575,
-    2.88,
-    2
+    "gas",
+    "geben Gas und bremsen nur mit rechts.",
+    167,
+    174,
+    2.99,
+    3
    ],
    [
-    "fahrschüler",
-    "Fahrschüler. Gerne. Ich bin gerne ein Fahrschüler.",
-    14,
-    22,
-    2.57,
-    2
+    "vokabeln",
+    "lernen. Neue Vokabeln, Autofahren, vielleicht müsst ihr neue Leute",
+    393,
+    402,
+    2.83,
+    3
    ]
   ],
   "kx": [
    [
-    "bist",
-    "Tolger. Tolger, du bist Fahlehrer. Ich bin Fahrlehrer. Ja.",
-    6,
-    15,
-    5.61,
-    10
+    "genau",
+    "Genau. Also, herzlich willkommen zu deiner",
+    96,
+    102,
+    5.65,
+    11
    ],
    [
     "gerne",
@@ -107805,11 +109119,43 @@
     10
    ],
    [
-    "gucken",
-    "Ja. und gucken. Genau. Also da sehe ich",
-    520,
-    528,
-    4.48,
+    "wichtig",
+    "na ja, anschneiden immer ganz wichtig.",
+    93,
+    98,
+    5.29,
+    10
+   ],
+   [
+    "rechts",
+    "geben Gas und bremsen nur mit rechts.",
+    167,
+    174,
+    5.09,
+    10
+   ],
+   [
+    "warte",
+    "Noch nicht, aber warte mal ab.",
+    669,
+    676,
+    5.01,
+    10
+   ],
+   [
+    "dürfen",
+    "Wir dürfen 50 fahren. Du bist ein wenig zu langsam.",
+    327,
+    335,
+    5.22,
+    9
+   ],
+   [
+    "zufrieden",
+    "zufrieden mit deiner Fahrstunde? Ja, ich bin sehr zufrieden sogar. Ich",
+    969,
+    977,
+    4.78,
     4
    ],
    [
@@ -107821,11 +109167,43 @@
     3
    ],
    [
-    "langsamer",
-    "Ich werde langsamer. Und",
+    "vorne",
+    "Schlüssel noch mal nach vorne drehst.",
+    182,
+    190,
+    4.73,
+    3
+   ],
+   [
+    "benutzt",
+    "Es wird nur das rechte Bein benutzt. Wir",
+    164,
+    171,
+    4.67,
+    3
+   ],
+   [
+    "wunderbar",
+    "Okay, wunderbar. Dann wollen wir die",
+    118,
+    124,
+    4.46,
+    3
+   ],
+   [
+    "vertrauen",
+    "zu vertrauen. Ja, ein Vertrauen muss man sich",
+    745,
+    751,
+    4.79,
+    2
+   ],
+   [
+    "vorfahrt",
+    "Vorfahrt. Okay, sehr gerne.",
+    354,
     360,
-    366,
-    4.08,
+    4.03,
     3
    ],
    [
@@ -107837,44 +109215,141 @@
     2
    ],
    [
-    "vokabeln",
-    "lernen. Neue Vokabeln, Autofahren, vielleicht müsst ihr neue Leute",
-    393,
-    402,
-    3.37,
-    3
-   ],
-   [
-    "losfahren",
-    "würdest, würden wir losfahren. Ja. Mit Schrittgeschwindigkeit.",
-    232,
-    238,
-    3.23,
-    3
-   ],
-   [
-    "tolga",
-    "Tolga, wie läuft die Fahrstunde bisher?",
-    782,
-    786,
-    2.28,
+    "ähm",
+    "ähm 30 fahren.",
+    500,
+    507,
+    4.12,
     2
    ],
    [
-    "repetition",
-    "Repetition wird in Seedling benutzt. Das",
-    448,
-    454,
-    2.18,
+    "gedacht",
+    "Also, ich habe tatsächlich gedacht, nach",
+    785,
+    792,
+    4.11,
+    2
+   ],
+   [
+    "store",
+    "im Google Play Store und im App Store",
+    471,
+    477,
+    4.04,
+    2
+   ],
+   [
+    "ampel",
+    "Ja. An der Ampel da vorne wollen wir",
+    541,
+    545,
+    3.97,
+    2
+   ],
+   [
+    "fahrlehrer",
+    "Ich bin Fahrlehrer. Ja. Und Janusch, du bist heute der",
+    10,
+    16,
+    3.05,
+    3
+   ],
+   [
+    "lenkrad",
+    "Nimm mal beide Hände ans Lenkrad.",
+    186,
+    192,
+    3.57,
+    2
+   ],
+   [
+    "gespannt",
+    "gespannt? Kannst du noch Auto fahren?",
+    55,
+    63,
+    3.45,
+    2
+   ],
+   [
+    "weiterfahren",
+    "Du kannst weiterfahren. Und ich kann weiterfahren.",
+    686,
+    692,
+    3.28,
+    2
+   ],
+   [
+    "gegenverkehr",
+    "wichtig, dass wir den Gegenverkehr rot",
+    691,
+    697,
+    3.2,
+    2
+   ],
+   [
+    "verlernt",
+    "Fahrrad fahren gelernt hat. Das verlernt",
+    68,
+    75,
+    3.18,
+    2
+   ],
+   [
+    "abstand",
+    "denn du musst mindestens 1,50 m Abstand",
+    621,
+    627,
+    2.07,
+    3
+   ],
+   [
+    "30er",
+    "30er Zone. Ah ja,",
+    571,
+    575,
+    2.88,
+    2
+   ],
+   [
+    "durchlassen",
+    "durchlassen. Ja,",
+    709,
+    716,
+    2.65,
+    2
+   ],
+   [
+    "fuss",
+    "",
+    0,
+    0,
+    2.63,
+    2
+   ],
+   [
+    "fahrschüler",
+    "Fahrschüler. Gerne. Ich bin gerne ein Fahrschüler.",
+    14,
+    22,
+    2.57,
+    2
+   ],
+   [
+    "resoluter",
+    "hier. Ja, ein resoluter resoluter Schüler.",
+    864,
+    874,
+    2.49,
     2
    ]
   ],
+  "kxv": 2,
+  "voc": 0.11137553545930509,
+  "vocv": 2,
   "tx": "Heute zeigen wir euch eine echte Fahrstunde in Deutschland. Bei uns ist Tolger. Tolger, du bist Fahlehrer. Ich bin Fahrlehrer. Ja. Und Janusch, du bist heute der Fahrschüler. Gerne. Ich bin gerne ein Fahrschüler. Tolgar Janusch hat heute seine erste Fahrstunde. Wie funktioniert das? Wie läuft das ab? Also generell läuft es so ab, dass wir erstmal ins Auto gehen und das kennenlernen. Er muss ja Sitz einstellen, Spiegel einstellen und dann kriegt er von mir eine Einweisung und dann fahren wir auch schon los. Wir werden wahrscheinlich ein paar Runden hier drehen und wenn er es gut macht, fahren … den mal so ein, dass du hinten alles siehst da. Ich glaube, das ist richtig gut. Okay, wunderbar. Dann wollen wir die Außenspiegel einstellen. Die sind aber elektrisch verstellbar. Das heißt, wir brauchen Strom. Du musst also einmal die Zündung anmachen. So, dieser Drehhebel, damit kannst du geh mal erstmal auf L, um die Verfügung vom linken Spiegel zu haben. Genau. Und jetzt auf R stellen, um das gleiche mit dem rechten zu machen. So, ist perfekt. GL. Wunderbar. Okay, wir fahren heute einen Automatikwagen. Okay, du musst bei allen Aktionen die Bremse treten. Ja, das ist bei einem … mal den Knopf und nimm mal auf D. Wenn du jetzt quasi die Bremse loslassen würdest, würden wir losfahren. Ja. Mit Schrittgeschwindigkeit. Ja. Konjunktiv. Mhm. Bevor wir aber losfahren, müssen wir den Menschen hinter uns Bescheid geben, dass wir losfahren. Ja. Mit dem Blinker. Indem wir blinken. Außerdem musst du dich absichern, dass niemand kommt. Ja. Mach mal einen Schulterblick nach links. Wunderbar. Ja, lass mal erstmal nur die Bremse los, ohne Gas zu geben. Wir versuchen mal hier im Kreis zu fahren. Mhm. Also nicht quer durch, sondern den Verlauf der Kurve. Nicht quer durch, sondern … Okay, sehr gerne. Also, ich blinke schon. Und wer hat V Ich werde langsamer. Und wie heißt dieses rechteckige dreieckige Verkehr? Das heißt, ich muss aufpassen auf die anderen. Die anderen haben Vorfahrt. Ich guck. Schulterblick, Linksblick, rechts, rechts, weil da könnte ein Fahrradfahrer stehen. Mach ein Schulterblick. Du hast die sehr gut. Ein bisschen zu spät. Ja, nächstes Mal geht's besser. Guck, guck. Hallo, wenn ihr neu in Deutschland seid, dann müsst ihr oft mehrere Dinge gleichzeitig lernen. Neue Vokabeln, Autofahren, vielleicht müsst ihr neue Leute kennenlernen. Und was wichtig … so gut ist, dann wird es öfter wiederholt. Das nennt man Spaced Repetition. Ist ein super System, um sich Vokabeln zu merken. Janusch, hast du Seedling schon auf dem Handy? Habe ich. Ja. Ihr könnt das runterladen im Google Play Store und im App Store von Apple nach Seedlank suchen und los geht's mit dem Vokabellern. Da vorne kommt eine abknickende Vorbartstraße nach links. Ja, wir wollen ihr folgen, müssen dafür blinken. Ja, ein bisschen langsamer. Ja, mach auch hier einen Schulterblick nach links. Aber wir haben Vorfahrt. Ja. Was glaubst du, Janusch, wie schnell dürfen wir hier fahren? … Ja. Und wir sind immer noch in der gleichen 30er Zone. Ah ja, es hat sich nicht geändert. Das heißt und schau mal. Ja, ich bin zu schnell. 35 der Bergabfahren. Ja, ich bremse ab. Ja, sehr gut. Gab es vor 40 Jahren noch keinen Schulterblick, als Janusch seinen Führerschein gemacht hat? In Wirklichkeit werde ich hier so ein bisschen dadurch verführt, dass ich ja sehe, dass ich alleine fahre. Guck mal ganz kurz, die 30er Zone ist jetzt vorbei, nicht? Ah ja, jetzt gehen wir jetzt dürfen wir wieder 50 fahren, aber ich denke die ja alles ist wichtig. Man kann nicht sagen, das ist wichtiger … ab. Er war wirklich sehr ungeduldig. Ja, an der kommenden Ampel wollen wir links abbiegen. Mhm. Sehr gerne. Jetzt muss ich hier schön gucken, was passiert. Ich kann schon blinken. Du kannst weiterfahren. Und ich kann weiterfahren. Beim Linkser abbiegen ist es ganz wichtig, dass wir den Gegenverkehr rot rot rot rot rot. Entschuldigung. Notbremsung. Beim Linksabbiegen ist es wichtig, dass du den Gegenverkehr durchlässt. Alle die von da kommen. Aber auch Fahrradfahrer und Fußgänger müssten wir rein theoretisch durchlassen. Ja, der grau PKW z.B. rechts abbiegen. Dann müssen wir gucken, dass wir … nach 30 Jahren wird es viel schlimmer laufen. Ja, aber er macht's gut. Au, ich finde ich freue mich. Der LKWfahrer kommt manchmal raus. Ja, aber es ist sehr viel besser als ich gedacht habe. Das freut mich. Und ihr sprecht beide sehr langsam und deutlich Deutsch. Ja, da freuen sich die Zuschauer. Alle sind froh, wenn du gleich abbiegst, du darfst dir den Fahrstreifen frei wählen. Okay. Nimm mal bitte den linken von allen. Okay. Und los. Wir wurden angehubt, weil Janisch zu langsam ist. Ich bin ein bisschen zu vorsichtig, aber okay. Vorsicht ist besser als Nachsicht. So sieht's aus. Ja, das … dann rückwärts. Guck mal. Jetzt gucken wir mal, wie Janus fragt. Link mal. Nein, nein, nein, nein, nein, nein. Beide Hände bleiben am Lenkrad. Sehr gerne. Es ist also doch einiges neu. Parken ist ganz anders als vor 30 Jahren. Ist aber auch gemein. Janusch bekommt keine Instruktionen von Tolger. Warte, warte, warte, warte, warte, warte, warte. Es geht ganz ziemlich gut. Janis, besser geht's gar nicht. Das ist immer ärgern. Ja, warte, wir müssen das Fahrzeug sichern, indem wir auf P hochziehen, Motor ausmachen. Ich finde, du stehst sehr gut. Danke sehr. Ja, sehr, sehr gut. Janusch, bist du … machen wollt, guckt einfach mal Toller zu. Ist ganz lustiger Content und dann lernt ihr gleichzeitig ein bisschen besser verstehen, wie so eine Fahrstunde abläuft. Ihr lernt die Vokabeln ganz automatisch bei dir und falls ihr jetzt noch Fragen habt, schreibt sie doch gerne unter dieses Video und vielleicht beantworten wir die dann demnächst in einem weiteren Video oder in den Kommentaren. Danke, Tolger. Sehr gerne. Hat sehr viel Spaß gemacht. sehr gut gefahren. Danke sehr. Bist du zufrieden mit Janus? Ich bin sehr zufrieden. Also wirklich. Hat er gut gemacht. Tschüss liebe Leute. Bis bald. เ",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.11416921508664628,
-  "vocv": 2
+  "src": "auto"
  },
  "oSXb--nHhgQ": {
   "channel": "tagesschau",
@@ -110067,7 +111542,7 @@
  "rGTLSHl61q0": {
   "channel": "Miffy - Deutsch",
   "lang": "de",
-  "checked": "2026-11-24T00:18:49+00:00",
+  "checked": "2026-11-29T03:32:45+00:00",
   "title": "Poppy Pig hilft Miffy | Miffy | Ganze Folge",
   "duration": 1002,
   "published": "20261122",
@@ -110085,16 +111560,16 @@
     "schönes Geschenk mitbringen, sagte die Mutter.",
     18,
     25,
-    5.48,
+    5.68,
     20
    ],
    [
-    "mutter",
-    "Mutter. Miffi überlegte, was für ein Geschenk",
-    20,
-    28,
-    5.26,
-    10
+    "schönes",
+    "schönes Geschenk mitbringen, sagte die Mutter.",
+    18,
+    25,
+    5.52,
+    11
    ],
    [
     "spielen",
@@ -110102,15 +111577,15 @@
     257,
     273,
     5.42,
-    9
+    11
    ],
    [
-    "wasser",
-    "Soll ich dir ein bisschen Wasser geben?",
-    542,
-    547,
-    5.32,
-    8
+    "mutter",
+    "Mutter. Miffi überlegte, was für ein Geschenk",
+    20,
+    28,
+    5.26,
+    11
    ],
    [
     "geburtstag",
@@ -110118,14 +111593,14 @@
     766,
     773,
     4.77,
-    12
+    13
    ],
    [
-    "garten",
-    "dass in ihrem Garten eine Menge bunter",
-    31,
-    37,
-    4.73,
+    "frische",
+    "Ich gebe dir ein paar frische Karotten",
+    121,
+    126,
+    4.58,
     6
    ],
    [
@@ -110137,12 +111612,12 @@
     5
    ],
    [
-    "fragte",
-    "Tante Alice pflücken? Fragte Miffi. Ja, natürlich, sagte ihre Mutter.",
-    38,
-    46,
-    4.46,
-    5
+    "küche",
+    "Miffi ging in die Küche. Sie ließ kaltes Wasser in eine Schüssel",
+    557,
+    569,
+    4.67,
+    4
    ],
    [
     "tante",
@@ -110169,36 +111644,28 @@
     9
    ],
    [
-    "fröhlich",
-    "Der kleine Hund wedelte fröhlich mit dem",
-    519,
-    524,
-    4.09,
-    3
+    "blumen",
+    "Blumen blühten. Darf ich im Garten ein paar Blumen für",
+    33,
+    42,
+    3.94,
+    7
+   ],
+   [
+    "haus",
+    "kam Miffi am Haus von Poppy Pig vorbei.",
+    86,
+    92,
+    3.56,
+    4
    ],
    [
     "karotten",
     "Ich gebe dir ein paar frische Karotten",
     121,
     126,
-    3.42,
+    3.01,
     3
-   ],
-   [
-    "kluger",
-    "Was für ein kluger Hund du bist,",
-    664,
-    669,
-    3.41,
-    2
-   ],
-   [
-    "überlegte",
-    "Miffi überlegte, was für ein Geschenk",
-    22,
-    28,
-    3.31,
-    2
    ],
    [
     "spielsachen",
@@ -110206,6 +111673,14 @@
     833,
     866,
     3.25,
+    2
+   ],
+   [
+    "wasserhahn",
+    "Wasserhahn zuzudrehen und das Wasser lief immer noch.",
+    657,
+    664,
+    3.23,
     2
    ],
    [
@@ -110225,30 +111700,38 @@
     13
    ],
    [
+    "garten",
+    "dass in ihrem Garten eine Menge bunter",
+    31,
+    37,
+    2.82,
+    6
+   ],
+   [
     "pig",
     "kam Miffi am Haus von Poppy Pig vorbei.",
     86,
     92,
     2.87,
-    4
-   ],
-   [
-    "wedelte",
-    "Der kleine Hund wedelte fröhlich mit dem",
-    519,
-    524,
-    2.19,
-    3
+    5
    ]
   ],
   "kx": [
    [
-    "kannst",
-    "Zeig mir, was du kannst, sagte Miffi.",
-    601,
-    608,
-    5.54,
-    7
+    "kleine",
+    "Kann ich meine kleine Nichte Grunty",
+    326,
+    330,
+    4.94,
+    11
+   ],
+   [
+    "wasser",
+    "Soll ich dir ein bisschen Wasser geben?",
+    542,
+    547,
+    5.32,
+    8
    ],
    [
     "hund",
@@ -110256,23 +111739,87 @@
     515,
     524,
     4.86,
+    8
+   ],
+   [
+    "sah",
+    "Sie schaute aus ihrem Fenster und sah,",
+    27,
+    34,
+    5.69,
     7
    ],
    [
-    "lief",
-    "Miffi lief zum Fenster und sah in die",
-    648,
-    656,
-    4.69,
+    "ging",
+    "Poppy ging mit Miffi in den Garten und",
+    141,
+    148,
+    5.65,
+    6
+   ],
+   [
+    "gab",
+    "Als Miffi bei Tante Alice ankam, gab sie",
+    188,
+    196,
+    5.6,
+    6
+   ],
+   [
+    "bestimmt",
+    "bestimmt sehr darüber freuen. Auf dem Weg zu ihrer Tante Alice",
+    70,
+    92,
+    4.38,
     4
    ],
    [
-    "küche",
-    "Miffi ging in die Küche. Sie ließ kaltes Wasser in eine Schüssel",
-    557,
-    569,
-    4.67,
+    "wunderschön",
+    "Es klingt bestimmt wunderschön, wenn du",
+    462,
+    467,
+    4.27,
     4
+   ],
+   [
+    "bild",
+    "Du kannst ein Bild von Schnuffi darauf",
+    887,
+    892,
+    4.72,
+    3
+   ],
+   [
+    "besuchen",
+    "um meine Tante Alice zu besuchen.",
+    6,
+    12,
+    4.67,
+    3
+   ],
+   [
+    "schwanz",
+    "Schwanz. Wie heißt du, kleiner Hund? Fragte",
+    521,
+    528,
+    4.53,
+    3
+   ],
+   [
+    "bitte",
+    "Kannst du machen und bitte bitte?",
+    610,
+    619,
+    4.51,
+    3
+   ],
+   [
+    "fröhlich",
+    "Der kleine Hund wedelte fröhlich mit dem",
+    519,
+    524,
+    4.09,
+    3
    ],
    [
     "mitbringen",
@@ -110283,19 +111830,35 @@
     3
    ],
    [
-    "blume",
-    "Miffi pflückte eine schöne blaue Blume,",
-    50,
-    56,
-    3.94,
+    "kekse",
+    "Und keiner kann ohne frische Kekse",
+    230,
+    235,
+    3.65,
     3
    ],
    [
-    "wasserhahn",
-    "Wasserhahn zuzudrehen und das Wasser lief immer noch.",
-    657,
+    "kluger",
+    "Was für ein kluger Hund du bist,",
     664,
-    3.23,
+    669,
+    4.11,
+    2
+   ],
+   [
+    "male",
+    "male ein schönes Bild von Schnuffi",
+    903,
+    909,
+    4.11,
+    2
+   ],
+   [
+    "bärs",
+    "ist ein Zeichen für Boris Bärs",
+    769,
+    773,
+    4.0,
     2
    ],
    [
@@ -110307,12 +111870,68 @@
     2
    ],
    [
-    "mutters",
-    "ein Zeichen für Mutters Geburtstag und",
-    777,
-    783,
-    2.73,
+    "pflücken",
+    "Tante Alice pflücken? Fragte Miffi. Ja, natürlich, sagte ihre Mutter.",
+    38,
+    46,
+    3.16,
+    2
+   ],
+   [
+    "blühten",
+    "Blumen blühten. Darf ich im Garten ein paar Blumen für",
+    33,
+    42,
+    3.59,
     1
+   ],
+   [
+    "geschleppt",
+    "Miffis Haus geschleppt hatte. Doch endlich hatten sie und Granti",
+    387,
+    401,
+    3.59,
+    1
+   ],
+   [
+    "kratzen",
+    "Kratzen an der Haustür. Was kann das sein? Überlegte sie.",
+    504,
+    516,
+    3.58,
+    1
+   ],
+   [
+    "tröstete",
+    "Poppy tröstete sie. Sei nicht traurig",
+    117,
+    124,
+    3.54,
+    1
+   ],
+   [
+    "wedelte",
+    "Der kleine Hund wedelte fröhlich mit dem",
+    519,
+    524,
+    2.92,
+    3
+   ],
+   [
+    "klavier",
+    "und sie kann Klavier spielen. ",
+    331,
+    342,
+    2.14,
+    3
+   ],
+   [
+    "zuzudrehen",
+    "Wasserhahn zuzudrehen und das Wasser lief immer noch.",
+    657,
+    664,
+    2.61,
+    2
    ],
    [
     "giesskanne",
@@ -110321,19 +111940,36 @@
     0,
     2.72,
     1
+   ],
+   [
+    "küchenfenster",
+    "Schnuffi sprang am Küchenfenster hoch und fing an zu bellen.",
+    641,
+    648,
+    2.65,
+    1
+   ],
+   [
+    "zusammenspielen",
+    "Jetzt konnten sie alle zusammenspielen. Und es klang wirklich wunderschön.",
+    466,
+    477,
+    2.46,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.16680567139282734,
+  "vocv": 2,
   "tx": "Es war ein wunderschöner Morgen und Miffi dachte, heute wäre ein guter Tag, um meine Tante Alice zu besuchen. schönes Geschenk mitbringen, sagte die Mutter. Miffi überlegte, was für ein Geschenk könnte ich meiner Tante mitbringen? Sie schaute aus ihrem Fenster und sah, dass in ihrem Garten eine Menge bunter Blumen blühten. Darf ich im Garten ein paar Blumen für Tante Alice pflücken? Fragte Miffi. Ja, natürlich, sagte ihre Mutter. Miffi pflückte eine schöne blaue Blume, dann eine gelbe Blume und eine rote Blume. Diese Blumen sind ein schönes Geschenk, dachte Miffi. Tante Alice wird sich … meiner Tante Alice einen Blumenstrauß, antwortete Miffi. Oh je, rief Poppy erschrocken. Hast du dir weh getan? Nein, sagte Miffi. Aber meine Blumen sind abgebrochen. Jetzt habe ich kein Geschenk für Tante Alice. Poppy tröstete sie. Sei nicht traurig Ich gebe dir ein paar frische Karotten aus meinem Garten. Über die wird sich deine Tante bestimmt freuen. Oh, das ist sehr nett von dir, Poppy. Du bist meine Freundin, Miffi, sagte Poppy. Und Freundinnen helfen einander. Poppy ging mit Miffi in den Garten und holte viele frische, saftige Karotten. Sie legte sie in einen Korb, damit Miffi … die frischen Karotten. Ihre Tante freute sich sehr. Miffi erzählte Tante Alice, wie Poppy ihr geholfen hatte. Miffi, sagte Tante Alice, du hast Glück, eine so gute Freundin zu haben. Ohne Freunde kann keiner glücklich sein. Und keiner kann ohne frische Kekse glücklich sein, sagte Tante Alice, als sie Miffi einen Teller voller warmer Kekse hinstellte. Sie kamen gerade frisch aus dem Hm, dachte Miffi. Meine Tante ist auch eine gute Freundin. Miffi liebte Musik. Deshalb lernte sie Flöte spielen. Du spielst sehr schön, Miffi, sagte die Mutter. Aber diese Melodie sollte man zu mehreren … die Mutter. Ich werde sie anrufen und fragen, ob sie mitspielen will. Natürlich komme ich, sagte Poppy am Telefon. Ich mache gerne Musik. Kann ich meine kleine Nichte Grunty mitbringen? Sie ist diese Woche bei mir zu Besuch und sie kann Klavier spielen. Oh je, sagte die Mutter. Wie schade. Wir haben kein Klavier, aber bring die kleine Grunty trotzdem mit. Wir werden schon etwas für sie finden. Bald darauf kam Aggie. Und nun konnten sie schon zweistimmig spielen. Es dauerte lange, bis Poppy Pig ihren großen Kontrabass den Hügel hinauf zu Miffis Haus geschleppt hatte. Doch endlich hatten … aber die kleine Granti war ein wenig traurig, denn sie hatte nichts, worauf sie mitspielen konnte. Wir haben kein richtiges Klavier, Granti, sagte Miffi, aber ich habe ein schönes Spielzeugklavier. Es klingt bestimmt wunderschön, wenn du darauf spielst. Jetzt konnten sie alle zusammenspielen. Und es klang wirklich wunderschön. Eines Morgens hörte Miffi ein seltsames Kratzen an der Haustür. Was kann das sein? Überlegte sie. Sie öffnete die Tür und sah einen niedlichen kleinen braunen Hund. Der kleine Hund wedelte fröhlich mit dem Schwanz. Wie heißt du, kleiner Hund? Fragte Miffi. Aber … Es ist heute sehr warm. Du musst durstig sein. Miffi ging in die Küche. Sie ließ kaltes Wasser in eine Schüssel laufen. Dankbar trank Schnuffi das Wasser. Miffi fragte möchtest du mit mir in unserem Garten spielen? Miffi nahm Schnuffi mit in den Garten. Zeig mir, was du kannst, sagte Miffi. Kannst du dich hinsetzen? Schnuffi setzte sich hin. Kannst du machen und bitte bitte? Schnuffi machte Männchen. Kannst du eine Rolle machen? Schnuffi machte eine Rolle. Was kannst du sonst noch alles? Plötzlich stellte Schnuffi die Ohren auf und fing an, ums Haus herum zu laufen. Was ist los? Fragte … los war. Sie sah, dass sie vergessen hatte, den Wasserhahn zuzudrehen und das Wasser lief immer noch. Was für ein kluger Hund du bist, Schnuffi, sagte Miffi. Als ich in die Küche ging, um Wasser für dich zu holen, habe ich vergessen, den Wasserhahn zuzudrehen. Schnell lief Miffi in die Küche und stellte das Wasser ab. Oh Schnuffi, sagte Miffi. Du bist wirklich ein kluger kleiner Hund. Jetzt bist du sicher hungrig. Ich gebe dir einen Keks. Machte Schnuffi fröhlich. Sie wedelte vor Freude mit ihrem kleinen Schwanz. Es war wirklich sehr nett von dir, mich zu besuchen. Du kannst jederzeit … Kalender. Darauf sind die Geburtstage von ihrer Familie und all ihren Freunden eingetragen. Sie will keinen einzigen Geburtstag vergessen. Da ist ein Zeichen für Boris Bärs Geburtstag und für Barbara Bärs Geburtstag, ein Zeichen für Poppi Pigs Geburtstag, ein Zeichen für Mutters Geburtstag und ein Zeichen für Vaters Geburtstag und da ist sogar ein Zeichen für Schnuffis Geburtstag und der ist heute. Es ist gut, dass ich meinen Geburtstagskalender habe, dachte Miffi. Es wäre schrecklich, wenn ich den Geburtstag eines lieben Freundes vergessen würde. Aber was könnte ich Schnuffi zum … sagte sie. Was könnte ich ihr schenken? Nun, sagte die Mutter, Hunde spielen gerne. Warum gibst du ihr nicht eins von deinen alten Spielzeugen? Du hast so viele. Miffi ging in ihr Zimmer und sah sich ihre schönen Spielsachen an. Miffi dachte, ich liebe alle meine Spielsachen, aber ich liebe auch Schnuffi. Was soll ich nur tun? Vielleicht sollte ich etwas selber machen, etwas nur für Schnuffi. Sie ging zu ihrer Mutter und fragte, was kann ich für Schnuffi machen? Ich habe eine hübsche Schüssel, sagte die Mutter. Du kannst ein Bild von Schnuffi darauf malen, dann hat sie eine schöne … und male ein schönes Bild von Schnuffi auf die Schüssel. Bald war die Schüssel fertig und sie war wirklich wunderschön. Miffi lief nach draußen und rief, Schnuffi, du hast Geburtstag. Hol dir dein Geschenk. Als Schnuffi die schöne kleine Schüssel mit ihrem Bild darauf sah, wedelte sie mit dem Schwanz und sprang vor Freude auf und ab. So ein hübsches Geburtstagsgeschenk. Miffi freute sich auch, denn sie hatte die Schüssel ganz bemalt. Sie nahm eine Gießkanne und füllte die Schüssel mit frischem Wasser. Und Schnuffi trank das Wasser aus ihrer neuen Schüssel. Was für ein schöner Geburtstag.",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.1590909090909091,
-  "vocv": 2
+  "src": "auto"
  },
  "7eNJ-Lzo6aA": {
   "channel": "Caillou Deutsch",
   "lang": "de",
-  "checked": "2026-11-24T00:18:53+00:00",
+  "checked": "2026-11-29T03:35:54+00:00",
   "title": "Caillous Spielzeugzug | Caillou auf Deutsch | Cartoons voor kinderen",
   "duration": 3590,
   "published": "20261122",
@@ -110347,36 +111983,36 @@
   "tokens": 3329,
   "kw": [
    [
-    "nein",
-    "Nein, rat weiter. Ein Astronaut.",
-    377,
-    391,
-    5.52,
-    17
-   ],
-   [
-    "okay",
-    "Oh. Äh, okay. Oh, und dann geht es hier hoch. Und dann",
-    87,
-    108,
-    4.97,
-    16
-   ],
-   [
     "gehen",
     "Süßigkeiten sammeln zu gehen. Ich bleibe",
     464,
     473,
     5.65,
-    13
+    28
    ],
    [
-    "bitte",
-    "freut mich wirklich. Kayu, bitte verwandel mich nicht in einen Frosch.",
-    527,
-    535,
-    5.7,
-    12
+    "kommt",
+    "Junge. Genau im richtigen Moment kommt",
+    749,
+    755,
+    5.71,
+    25
+   ],
+   [
+    "sieht",
+    "Sieht kompliziert aus. Die macht echt Spaß.",
+    30,
+    36,
+    5.69,
+    24
+   ],
+   [
+    "will",
+    "Ich will sie durch unser Haus fahren",
+    65,
+    69,
+    5.71,
+    21
    ],
    [
     "papa",
@@ -110403,20 +112039,12 @@
     17
    ],
    [
-    "opa",
-    "Opa! Womit spielst du denn da?",
-    21,
-    29,
-    4.21,
-    10
-   ],
-   [
-    "süsses",
-    "",
-    0,
-    0,
-    3.93,
-    6
+    "bitte",
+    "freut mich wirklich. Kayu, bitte verwandel mich nicht in einen Frosch.",
+    527,
+    535,
+    4.51,
+    12
    ],
    [
     "süssigkeiten",
@@ -110435,6 +112063,14 @@
     6
    ],
    [
+    "wellen",
+    "Wellen achten. Okay. ",
+    1439,
+    1447,
+    4.09,
+    5
+   ],
+   [
     "ups",
     "Ups. Oh, tut mir leid.",
     1720,
@@ -110451,12 +112087,206 @@
     24
    ],
    [
+    "haus",
+    "ganze Haus sausen lassen. Von der Kirche",
+    52,
+    60,
+    3.56,
+    18
+   ],
+   [
     "gilbert",
     "Staubsauger besiegt. Wir sind Gilbert gewachsen.",
     1097,
     1106,
     3.58,
     6
+   ],
+   [
+    "tisch",
+    "Kajo zum Tisch. Was möchtest du essen, Kaju? Lass mich",
+    754,
+    768,
+    3.52,
+    5
+   ],
+   [
+    "spass",
+    "",
+    0,
+    0,
+    2.84,
+    8
+   ],
+   [
+    "ros",
+    "Ros, ich bin's. Rosi fing an zu kichern. Sie",
+    648,
+    661,
+    2.98,
+    5
+   ],
+   [
+    "clementine",
+    "Das Monster ist Leo und Clementine ist",
+    580,
+    586,
+    2.79,
+    4
+   ],
+   [
+    "hinkel",
+    "K freute sich, dass Herr Hinkel ihn",
+    532,
+    537,
+    2.52,
+    4
+   ]
+  ],
+  "kx": [
+   [
+    "nein",
+    "Nein, rat weiter. Ein Astronaut.",
+    377,
+    391,
+    5.52,
+    17
+   ],
+   [
+    "okay",
+    "Oh. Äh, okay. Oh, und dann geht es hier hoch. Und dann",
+    87,
+    108,
+    4.97,
+    16
+   ],
+   [
+    "schnell",
+    "Nicht alle Züge fahren schnell, Ku.",
+    68,
+    74,
+    5.51,
+    13
+   ],
+   [
+    "dein",
+    "habe. So wie dein Papa auch.",
+    37,
+    43,
+    5.46,
+    13
+   ],
+   [
+    "grosser",
+    "",
+    0,
+    0,
+    5.21,
+    11
+   ],
+   [
+    "spielen",
+    "will lieber unter dem Tisch spielen.",
+    878,
+    885,
+    5.42,
+    10
+   ],
+   [
+    "mag",
+    "das stimmt. Geb mag den Staubsacker gar",
+    1230,
+    1235,
+    4.7,
+    11
+   ],
+   [
+    "opa",
+    "Opa! Womit spielst du denn da?",
+    21,
+    29,
+    4.21,
+    10
+   ],
+   [
+    "guck",
+    "Stimmt nicht. Guck mal die anderen an.",
+    1781,
+    1789,
+    4.48,
+    7
+   ],
+   [
+    "meer",
+    "Meer zu sehen. Sind wir schon da?",
+    1285,
+    1291,
+    4.72,
+    6
+   ],
+   [
+    "süsses",
+    "",
+    0,
+    0,
+    4.48,
+    6
+   ],
+   [
+    "leo",
+    "Das Monster ist Leo und Clementine ist",
+    580,
+    586,
+    4.27,
+    6
+   ],
+   [
+    "kostüm",
+    "Ku, weißt du, was für ein Kostüm ich dir",
+    366,
+    373,
+    3.89,
+    5
+   ],
+   [
+    "malen",
+    "Ja, ich kann gut malen. Ich mal oft in",
+    1874,
+    1882,
+    4.11,
+    4
+   ],
+   [
+    "zauberer",
+    "Besuch von einem echten Zauberer. Das",
+    524,
+    530,
+    3.71,
+    4
+   ],
+   [
+    "gezaubert",
+    "habe gezaubert und da war ein Riese und",
+    3582,
+    3588,
+    3.68,
+    4
+   ],
+   [
+    "tasse",
+    "wiederholst, wird eine Tasse daraus. Oh,",
+    1829,
+    1838,
+    4.06,
+    3
+   ],
+   [
+    "überrascht",
+    "Kaju war sehr überrascht. Er dachte zwar",
+    456,
+    462,
+    4.06,
+    3
    ],
    [
     "ketchup",
@@ -110475,85 +112305,11 @@
     4
    ],
    [
-    "ros",
-    "Ros, ich bin's. Rosi fing an zu kichern. Sie",
-    648,
-    661,
-    2.98,
-    5
-   ],
-   [
     "kau",
     "Wow, das ist viel. Kau Leo und",
     596,
     602,
-    2.96,
-    4
-   ],
-   [
-    "clementine",
-    "Das Monster ist Leo und Clementine ist",
-    580,
-    586,
-    2.79,
-    4
-   ],
-   [
-    "saures",
-    "Süßes oder saures? Hallo, du. Ich bekomme nicht jeden Tag",
-    520,
-    528,
-    2.96,
-    3
-   ]
-  ],
-  "kx": [
-   [
-    "sieht",
-    "Sieht kompliziert aus. Die macht echt Spaß.",
-    30,
-    36,
-    5.57,
-    12
-   ],
-   [
-    "schnell",
-    "Nicht alle Züge fahren schnell, Ku.",
-    68,
-    74,
-    5.51,
-    11
-   ],
-   [
-    "guck",
-    "Stimmt nicht. Guck mal die anderen an.",
-    1781,
-    1789,
-    4.37,
-    7
-   ],
-   [
-    "meer",
-    "Meer zu sehen. Sind wir schon da?",
-    1285,
-    1291,
-    4.72,
-    6
-   ],
-   [
-    "wellen",
-    "Wellen achten. Okay. ",
-    1439,
-    1447,
-    4.09,
-    4
-   ],
-   [
-    "kostüm",
-    "Ku, weißt du, was für ein Kostüm ich dir",
-    366,
-    373,
-    3.89,
+    3.35,
     4
    ],
    [
@@ -110565,11 +112321,51 @@
     4
    ],
    [
+    "geregnet",
+    "aber es hat geregnet und brauchte ihren",
+    2105,
+    2112,
+    3.59,
+    3
+   ],
+   [
     "staubsauger",
     "Der Staubsauger, er wird uns aufsaugen.",
     1035,
     1041,
     3.57,
+    3
+   ],
+   [
+    "sandburg",
+    "größte Sandburg jeher bauen. Vergiss aber nicht die Eiscreme.",
+    1295,
+    1303,
+    2.24,
+    4
+   ],
+   [
+    "sandig",
+    "aber es war ganz sandig. Es ist ganz sandig. Das schmeckt gar",
+    1467,
+    1477,
+    2.76,
+    3
+   ],
+   [
+    "kellner",
+    "ein Kellner mit einem Kindersitz für",
+    752,
+    759,
+    2.75,
+    3
+   ],
+   [
+    "hotdogs",
+    "Papa, guck! Hotdogs, kriege ich einen?",
+    2993,
+    3000,
+    2.68,
     3
    ],
    [
@@ -110581,20 +112377,21 @@
     3
    ],
    [
-    "sandburg",
-    "größte Sandburg jeher bauen. Vergiss aber nicht die Eiscreme.",
-    1295,
-    1303,
-    2.24,
+    "cou",
+    "Clementine, Leo und Cou verglichen alle",
+    590,
+    596,
+    2.09,
     3
    ]
   ],
+  "kxv": 2,
+  "voc": 0.1456893962150796,
+  "vocv": 2,
   "tx": "Ah! Hey! Opa! Womit spielst du denn da? Na, Murmelbahn. Sieht kompliziert aus. Die macht echt Spaß. Was ist da drin? Ein Spielzeug, mit dem ich mal gespielt habe. So wie dein Papa auch. Oh, eine Eisenbahn. Wow, die ist so cool. Opa. In deinem Alter habe ich die durchs ganze Haus sausen lassen. Von der Kirche ins Wohnzimmer bis in den Garten. Na ja, ich hätte sie nicht durchs Haus und in den Garten sausen lassen. Ich will sie durch unser Haus fahren lassen. Nicht alle Züge fahren schnell, Ku. Manchmal sind sie langsam und man genießt die Ausricht. H, wir bauen eine ruhige Strecke in einem … Etwas fehlt jedoch. Papa kam mit einem lustigen unechten Bart und einem gruselig aussehenden Buch herein. Dein Bart und dein Zauberspruchbuch. Oh ja. Bist du bereit etwas zu zaubern, Kaju? Beiner Papa Kadabra. Ja, Rosi, ich habe dein Clowns Kostüm hier drüben. Als Rosi Clowns Kostüm sah, wollte sie sich plötzlich nicht mehr verkleiden und rausgehen. Nein. Willst du nicht Süßes sammeln? Nein. Kaju war sehr überrascht. Er dachte zwar nicht, dass das Clowns Kostüm gruselig war, Rosi jedoch schon. Rusi hat Angst, Süßigkeiten sammeln zu gehen. Ich bleibe hier. Du kannst mit Papa raus. Ich … oder saures? Wen haben wir da? Einen Zauberer, Monster und eine Fee. Rosi hatte immer noch etwas Angst. Ros, ich bin's. Rosi fing an zu kichern. Sie hatte vom Verkleiden keine Angst mehr. Super Halloween. K zieht schnell seine schönen Sachen an. Heute Abend geht er mit Mami und Papi aus wie ein großer Junge. Rosi bleibt mit einem Babysitter zu Hause. Das Restaurant ist voller Menschen. Kai hält die Hand seines Papas und schaut sich um. Hier ist es ein bisschen dunkel. Kaju sieht keine anderen Kinder. Er ist sehr stolz unter Erwachsenen zu sein. Schau mal, Kaju, ein Aquarium. Kayu läuft … will nach Hause. Genau da kommt der Kellner mit einer fabelhaften Nachspeise zum Tisch. Kaju vergisst sofort, dass er heimgehen wollte. Ich habe Hunger. Kajo ist glücklich mit Mami und Papi, im Restaurant zu essen. Er fühlt sich wie ein richtig großer Junge. Was möchtest du machen, Rosi? Wollen wir Achtebahn fahren gehen oder schwimmen? Platsch! Oder in die Spielhalle? Quck. Nein, kommen später. Ich glaube, wir sollten. Was war das? Das ist lauf. Schnell verstecken wir uns hier. Hier sind wir vor Gilbit sicher. Aber jemand muss uns beschützen. Wer könnte das sein? Ah, Teddy. Ich weiß, Teddy. … Sandburg jeher bauen. Vergiss aber nicht die Eiscreme. K liebte Eis. Er konnte es gar nicht abwarten, alle Geschmacksorten auszuprobieren. M, lecker, lecker. Da ist es. Ich kann das Meer sehen. Als sie endlich angekommen waren, hüpfte Cou sofort aus dem Auto. Er rannte hinunter zum Strand. Der Sand ist so heiß. Bloß keine Sorge, Kaju. Die Sonne hat einfach nur den Sand aufgeheizt. Das macht gar nichts. K war überrascht, dass der Sand heiß war, aber ihm gefiel darin, seine Zähnen zu vergraben. Wow, das Meer. Das Meer war endlos weit. Es war größer als alles, was Kayi gesehen hat. Kaju, es … Ich möchte alle Sorten. Entscheide dich heute für eine Sorte und nächstes Mal für was anderes. Okay, aber wie kann man bei so vielen wählen? Der Eisverkäufer ließ KU verschiedene Sorten probieren, damit er sich entscheiden konnte. Die mag ich gern. Papa kaufte vier Eisbecher und machte sich auf den Rückweg zu Mama und Rosi. Zeig Rosi, wie man Sandburen baut. K war sehr aufgeregt und nahm einen Eimer und eine Schaufel. Schau Rosi, du nimmst den Eimer und machst dann das. Rosi kicherte und klatschte in die Hände. Sandburgen machen großen Spaß. Wow, das sieht toll aus. Aber keine Burg kann … allen. Plus keiner könnte etwas perfektes für deinen Papa machen. Das kannst nur du allein. Aber die Scheibe ist so schnell, ich kann den Ton nicht stillten. Nun, wir können eine Skulptur auch ganz anders machen. So ganz ohne eine Scheibe. Wie kannst du mir das nachmachen? Ich weiß nicht. Oha. Jetzt kannst du die Rolle hier drauf legen und wenn du das mehrmals wiederholst, wird eine Tasse daraus. Oh, das ist toll, Kaju. Und egal, was du auch machst, Papa wird es bestimmt lieben. Aber was, wenn es nicht so aussieht? Das muss es doch nicht. Es wird von dir kommen und darauf kommt es an. Ja, es … ein sehr weiter Weg zum Laden. Denkst du, du könntest mich mitnehmen? Der Dinosaurier rannte so schnell er konnte und Mama musste sich festhalten. Oh, dann sah Mama den Laden. Nein, was? Kein Laden. Okay. Oh, der Laden war von diesen Kobolden umzingelt. Aber Mama wusste, was zu tun war. Attacke. Wie Mama stark. Hallo. Oh nein, Rosi, gleich ist Zeit zu essen. Wie soll Mama nur rechtzeitig zu Hause sein? Oh, guter Plan, Rosi. Oh. H. Mama flug durch die Wolen. Sie war super schnell und hatte Pizza. Und dann kam sie. Ich bin zu Hause. Oh, rechtzeitig. Hallo, ihr zwei. Ich habe Pizza. Wo ist … aber. Und jetzt die Ringe. Hey, du dummes Kleid. Clem, liebe es, die Ringe. Oh ja, ich habe sie hier. Ding. Oh. Oh. Danke. K. Ich erkläre euch als verheiratet. ist der Tag aller Zeiten. Oh, bittte schön, Rosi. Guck her. Ups. Konfettikus. Lasst uns Fotos machen. Oh, Fotozeit. Kommt mit, ich will den guten Platz. Los geht's. Stopp, stopp, ich suche noch den perfekten Platz. Ups, Entschuldigung. Tada, hier ist perfekt. Alle sagen Hochzeit. Hochzeit. Oh nein. Ja, der beste Ausblick. Der beste Tag. Schnell, es ist jetzt Kuchenzeit. Das klingt super. Kuchen. Oh. Oh! Oh, nein! Kuchen im Gesicht … für den König. Was denn für Dinge? Nun, ich kümmere mich darum, dass es genug Essen für alle im Königreich gibt. Sie her. Wow, Ku, das war wirk Oh nein, schnell hier lang. Ups, ich muss wohl noch an dem Zauberspruch arbeiten. Oh! Oh! Wir werden angegriffen. Schnell Kaju, du musst etwas machen. Ich hab's, Leo. Ja, er ist weg. Kaj? Oh. Oh. Was geht denn hier vor sich? Ku, hallo. Entschuldige, Papi, du warst da in deiner eigenen Welt. Das stimmt. Ich war ein Zauberer und habe gezaubert und da war ein Riese und die magischen Spaghetti sind immer größer geworden und haben angefangen Leo zu jagen.",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.14189189189189189,
-  "vocv": 2
+  "src": "auto"
  },
  "Xfgph1uBIlo": {
   "channel": "tagesschau",
@@ -111929,7 +113726,7 @@
  "k5hSuMKaQ6s": {
   "channel": "Deutsch mit Rieke",
   "lang": "de",
-  "checked": "2026-11-25T16:35:06+00:00",
+  "checked": "2026-11-29T03:01:58+00:00",
   "title": "Kennst du alle Bedeutungen von „schon“? (Deutsch für Fortgeschrittene)",
   "duration": 1024,
   "published": "20261122",
@@ -111943,44 +113740,44 @@
   "tokens": 2338,
   "kw": [
    [
+    "sage",
+    "Ohne „schon“ sage ich nur, wie lange sie Spanisch lernt: ein Jahr. Mit „schon“ zeige ich:",
+    74,
+    82,
+    5.68,
+    26
+   ],
+   [
     "person",
     "Die zweite Person glaubt, dass die erste Person die Prüfung bestehen wird. Sie sagt deshalb:",
     216,
     223,
     5.29,
+    13
+   ],
+   [
+    "komm",
+    "ist „Komm schon!“. Hier müssen wir aber ein bisschen genauer hinschauen,",
+    444,
+    449,
+    5.71,
     12
    ],
    [
-    "euch",
-    "Video zeige ich euch, was „schon“ in ganz verschiedenen Alltagssituationen ausdrückt. Ihr",
-    20,
-    27,
-    5.71,
+    "geht",
+    "Ein Jahr finde ich ziemlich lang. Und jetzt hört euch diesen Satz an. Es geht wieder um ein Jahr,",
+    81,
+    90,
+    5.65,
+    11
+   ],
+   [
+    "möchte",
+    "Mit diesem „schon“ drückt man so ein bisschen Ungeduld aus. Ich sage hier: Ich möchte jetzt",
+    394,
+    401,
+    4.7,
     10
-   ],
-   [
-    "beispiel",
-    "der Zweifel hat. Hier ist noch ein Beispiel. Stellt euch vor,",
-    228,
-    233,
-    5.35,
-    9
-   ],
-   [
-    "sagt",
-    "Die zweite Person glaubt, dass die erste Person die Prüfung bestehen wird. Sie sagt deshalb:",
-    216,
-    223,
-    5.59,
-    8
-   ],
-   [
-    "sage",
-    "Ohne „schon“ sage ich nur, wie lange sie Spanisch lernt: ein Jahr. Mit „schon“ zeige ich:",
-    74,
-    82,
-    4.78,
-    13
    ],
    [
     "ausdruck",
@@ -111991,20 +113788,28 @@
     7
    ],
    [
-    "fahre",
-    "- „Wenn ich schon in die Stadt fahre, kann ich",
-    932,
-    935,
-    4.46,
-    5
+    "passieren",
+    "du keine Angst vor der OP?“ – „Nein. Was soll schon passieren? Ich vertraue meinem Arzt.“",
+    899,
+    908,
+    4.78,
+    6
    ],
    [
-    "brauche",
-    "brauche nicht mehr als den Gedanken an das Gespräch, damit ich nervös werde. Oder:",
-    172,
-    180,
-    4.76,
-    4
+    "bedeutet",
+    "Hier bedeutet „schon“ so viel wie „bereits“: Wir haben bis jetzt zwanzigtausend Euro bezahlt. In",
+    50,
+    58,
+    4.52,
+    6
+   ],
+   [
+    "zweite",
+    "Die zweite Person glaubt, dass die erste Person die Prüfung bestehen wird. Sie sagt deshalb:",
+    216,
+    223,
+    3.98,
+    6
    ],
    [
     "nervös",
@@ -112015,11 +113820,11 @@
     5
    ],
    [
-    "schaffst",
-    "glaube schon ... Aber ich bin schon nervös!“ – „Ach, du schaffst das schon!“",
-    8,
-    15,
-    4.13,
+    "bahn",
+    "- „Komm schon, die U-Bahn fährt gleich!“",
+    454,
+    458,
+    4.16,
     4
    ],
    [
@@ -112031,11 +113836,11 @@
     4
    ],
    [
-    "sofa",
-    "- „Wenn ich mir schon ein neues Sofa kaufe,",
-    969,
-    972,
-    4.15,
+    "beeil",
+    "Also: Los, beeil dich, zieh dir die Schuhe an. Ein Ausdruck, der auch Ungeduld ausdrücken kann,",
+    436,
+    445,
+    3.27,
     3
    ],
    [
@@ -112055,6 +113860,192 @@
     2
    ],
    [
+    "weglassen",
+    "Auch in diesem Satz können wir das „schon“ weglassen: Das stimmt,",
+    735,
+    740,
+    3.38,
+    2
+   ],
+   [
+    "spass",
+    "",
+    0,
+    0,
+    2.84,
+    3
+   ],
+   [
+    "arzttermin",
+    "ich muss in die Stadt fahren, weil ich dort einen Arzttermin habe. Dann fällt mir ein,",
+    922,
+    928,
+    2.71,
+    2
+   ],
+   [
+    "sojasauce",
+    "- „Gibt’s im Supermarkt an der Ecke Sojasauce?“ – „Ich denke schon.“",
+    590,
+    597,
+    2.66,
+    2
+   ],
+   [
+    "zwanzigtausend",
+    "da ich davon ausgehe, dass ihr sie „schon“ gut kennt. - „Wir haben schon zwanzigtausend",
+    39,
+    46,
+    2.25,
+    2
+   ]
+  ],
+  "kx": [
+   [
+    "satz",
+    "Ein Jahr finde ich ziemlich lang. Und jetzt hört euch diesen Satz an. Es geht wieder um ein Jahr,",
+    81,
+    90,
+    4.93,
+    11
+   ],
+   [
+    "muss",
+    "Ich stelle den Preis als günstig dar: Man muss weniger ausgeben, als man vielleicht erwartet.",
+    144,
+    152,
+    5.78,
+    10
+   ],
+   [
+    "soll",
+    "- „Soll ich deinen Koffer tragen?“ – „Nein danke, das geht schon.“",
+    341,
+    347,
+    5.51,
+    10
+   ],
+   [
+    "beispiel",
+    "der Zweifel hat. Hier ist noch ein Beispiel. Stellt euch vor,",
+    228,
+    233,
+    5.35,
+    10
+   ],
+   [
+    "fahre",
+    "- „Wenn ich schon in die Stadt fahre, kann ich",
+    932,
+    935,
+    5.2,
+    10
+   ],
+   [
+    "erste",
+    "Die zweite Person glaubt, dass die erste Person die Prüfung bestehen wird. Sie sagt deshalb:",
+    216,
+    223,
+    5.76,
+    8
+   ],
+   [
+    "drückt",
+    "„Schon“ steht in dieser Funktion übrigens nicht nur bei Zahlen. Es drückt ganz allgemein aus,",
+    151,
+    157,
+    4.45,
+    5
+   ],
+   [
+    "funktion",
+    "„Schon“ steht in dieser Funktion übrigens nicht nur bei Zahlen. Es drückt ganz allgemein aus,",
+    151,
+    157,
+    4.79,
+    4
+   ],
+   [
+    "bezahlt",
+    "Euro für die Renovierung der Wohnung bezahlt, und die Küche fehlt noch.“",
+    45,
+    51,
+    4.76,
+    4
+   ],
+   [
+    "aufgaben",
+    "Das kleine Wort „schon“ kann im Deutschen ganz viele Aufgaben übernehmen. In diesem",
+    15,
+    21,
+    4.26,
+    4
+   ],
+   [
+    "danke",
+    "- „Soll ich deinen Koffer tragen?“ – „Nein danke, das geht schon.“",
+    341,
+    347,
+    4.2,
+    4
+   ],
+   [
+    "erzähl",
+    "- „Mir ist gestern was total Tolles passiert.“ – „Echt, was denn? Erzähl schon!“",
+    386,
+    395,
+    4.71,
+    3
+   ],
+   [
+    "ausdrücke",
+    "„Ich glaube schon“ und „Ich denke schon“ sind sehr häufige Ausdrücke in der gesprochenen Sprache.",
+    603,
+    610,
+    4.06,
+    4
+   ],
+   [
+    "stück",
+    "- „Möchtest du ein Stück von dem Kuchen?“ – „Nein, danke.“ – „Ach,",
+    504,
+    511,
+    3.92,
+    4
+   ],
+   [
+    "sofa",
+    "- „Wenn ich mir schon ein neues Sofa kaufe,",
+    969,
+    972,
+    4.15,
+    3
+   ],
+   [
+    "betone",
+    "Hier betone ich mit „schon“, wie schnell sie die Prüfung bestanden hat: Ein Jahr hat dafür bereits",
+    98,
+    105,
+    3.98,
+    3
+   ],
+   [
+    "beruhigen",
+    "Mach dir keine Sorgen, du schaffst das. Mit diesem „schon“ will man jemanden beruhigen,",
+    222,
+    229,
+    3.94,
+    3
+   ],
+   [
+    "motivieren",
+    "Aber mit „Komm schon“ können wir auch eine andere Person motivieren und ermutigen. Stellt euch vor,",
+    466,
+    474,
+    3.71,
+    3
+   ],
+   [
     "louvre",
     "- „Wenn ich schon nach Paris fahre, dann will ich auch in den Louvre!“",
     987,
@@ -112071,96 +114062,6 @@
     2
    ],
    [
-    "beeil",
-    "Also: Los, beeil dich, zieh dir die Schuhe an. Ein Ausdruck, der auch Ungeduld ausdrücken kann,",
-    436,
-    445,
-    2.7,
-    3
-   ],
-   [
-    "sportschuhe",
-    "- „Gute Sportschuhe bekommt man schon für sechzig Euro.“",
-    132,
-    138,
-    2.96,
-    2
-   ],
-   [
-    "betone",
-    "Hier betone ich mit „schon“, wie schnell sie die Prüfung bestanden hat: Ein Jahr hat dafür bereits",
-    98,
-    105,
-    2.87,
-    2
-   ],
-   [
-    "sojasauce",
-    "- „Gibt’s im Supermarkt an der Ecke Sojasauce?“ – „Ich denke schon.“",
-    590,
-    597,
-    2.66,
-    2
-   ]
-  ],
-  "kx": [
-   [
-    "möchte",
-    "Mit diesem „schon“ drückt man so ein bisschen Ungeduld aus. Ich sage hier: Ich möchte jetzt",
-    394,
-    401,
-    5.49,
-    8
-   ],
-   [
-    "gleich",
-    "- „Wo ist Lena denn? Der Film fängt gleich an!“ – „Keine Sorge, sie wird schon kommen.“",
-    237,
-    245,
-    5.59,
-    7
-   ],
-   [
-    "drückt",
-    "„Schon“ steht in dieser Funktion übrigens nicht nur bei Zahlen. Es drückt ganz allgemein aus,",
-    151,
-    157,
-    4.22,
-    4
-   ],
-   [
-    "aufgaben",
-    "Das kleine Wort „schon“ kann im Deutschen ganz viele Aufgaben übernehmen. In diesem",
-    15,
-    21,
-    4.79,
-    3
-   ],
-   [
-    "motivieren",
-    "Aber mit „Komm schon“ können wir auch eine andere Person motivieren und ermutigen. Stellt euch vor,",
-    466,
-    474,
-    3.71,
-    3
-   ],
-   [
-    "spanisch",
-    "- „Sie lernt schon seit einem Jahr Spanisch.“",
-    70,
-    75,
-    4.19,
-    2
-   ],
-   [
-    "geklickt",
-    "- „Ich habe aus Versehen auf dieses Symbol geklickt, und schon war die ganze Nachricht weg.“",
-    530,
-    538,
-    3.28,
-    2
-   ],
-   [
     "weihnachtsgeschenk",
     "dass ich auch noch ein Weihnachtsgeschenk für meine Mutter kaufen muss. Ich sage:",
     927,
@@ -112169,28 +114070,85 @@
     2
    ],
    [
-    "zwanzigtausend",
-    "da ich davon ausgehe, dass ihr sie „schon“ gut kennt. - „Wir haben schon zwanzigtausend",
-    39,
-    46,
-    2.25,
+    "hundertprozentig",
+    "Christian hat gute Arbeit geleistet. Aber ich bin nicht hundertprozentig zufrieden, weil er",
+    745,
+    752,
+    3.23,
     2
    ],
    [
-    "aufforderungen",
-    "obwohl es nicht ideal ist. „Schon“ steht manchmal auch in Aufforderungen. So zum Beispiel:",
-    378,
-    387,
-    2.93,
+    "arbeit",
+    "- „Christian hat wirklich gute Arbeit gemacht!“ – „Ja, das stimmt schon,",
+    723,
+    730,
+    3.16,
+    2
+   ],
+   [
+    "ungeduld",
+    "Mit diesem „schon“ drückt man so ein bisschen Ungeduld aus. Ich sage hier: Ich möchte jetzt",
+    394,
+    401,
+    3.09,
+    2
+   ],
+   [
+    "studienjahre",
+    "„Ich finde, dass zwei zusätzliche Studienjahre nicht viel sind. Zwei Jahre sind nicht lang.“",
+    863,
+    871,
+    2.97,
+    1
+   ],
+   [
+    "stress",
+    "dir war.“ – „Schon gut. Ich weiß, dass du gerade viel Stress hast.“",
+    316,
+    323,
+    2.95,
+    1
+   ],
+   [
+    "bekräftige",
+    "„schon“ hier nicht unbedingt. Mit „schon“ bekräftige ich meine Einschätzung aber.",
+    718,
+    724,
+    2.94,
+    1
+   ],
+   [
+    "eintrittspreis",
+    "Also: Dieser Eintrittspreis ist wirklich hoch. Das ist echt viel Geld. Hier ist noch ein Beispiel:",
+    677,
+    686,
+    2.7,
+    1
+   ],
+   [
+    "rieke",
+    "gleich anwendet und übt. Für Mitglieder von Deutsch mit Rieke habe ich dazu interaktive",
+    626,
+    632,
+    2.67,
+    1
+   ],
+   [
+    "lesegerät",
+    "- „Du hältst dein Handy einfach vor das Lesegerät, und schon ist dein Einkauf bezahlt.“",
+    555,
+    562,
+    2.64,
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.05389221556886228,
+  "vocv": 2,
   "tx": "„Morgen ist meine Deutschprüfung.“ – „Morgen schon? Bist du gut vorbereitet?“ – „Ich glaube schon ... Aber ich bin schon nervös!“ – „Ach, du schaffst das schon!“ Das kleine Wort „schon“ kann im Deutschen ganz viele Aufgaben übernehmen. In diesem Video zeige ich euch, was „schon“ in ganz verschiedenen Alltagssituationen ausdrückt. Ihr kennt „schon“ bestimmt aus Sätzen wie „Ich habe schon gegessen“ oder „Warst du schon beim Arzt?“. Diese grundlegende zeitliche Bedeutung von „schon“ erkläre ich in diesem Video nicht im Detail, da ich davon ausgehe, dass ihr sie „schon“ gut kennt. - „Wir haben … dass ich ein Jahr lang finde – und im zweiten sage ich, dass ich ein Jahr kurz finde für das, was sie erreicht hat. Derselbe Zeitraum kann uns lang oder kurz vorkommen, je nachdem, worum es geht. Diese Bedeutung von „schon“ im Sinne von „man braucht weniger als erwartet“ sehen wir auch hier: - „Gute Sportschuhe bekommt man schon für sechzig Euro.“ Sechzig Euro reichen meiner Meinung nach bereits aus, wenn man sich gute Sportschuhe kaufen will. Ich stelle den Preis als günstig dar: Man muss weniger ausgeben, als man vielleicht erwartet. „Schon“ steht in dieser Funktion übrigens nicht nur … glaubt, dass die erste Person die Prüfung bestehen wird. Sie sagt deshalb: Mach dir keine Sorgen, du schaffst das. Mit diesem „schon“ will man jemanden beruhigen, der Zweifel hat. Hier ist noch ein Beispiel. Stellt euch vor, zwei Personen sitzen im Kino und warten auf ihre Freundin Lena: - „Wo ist Lena denn? Der Film fängt gleich an!“ – „Keine Sorge, sie wird schon kommen.“ Die erste Person macht sich Sorgen: Der Film fängt gleich an, wir sind verabredet, aber Lena ist noch nicht da. Die zweite Person beruhigt die erste Person und sagt: Keine Sorge, ich bin mir sicher, dass Lena noch kommt. … Es ist nicht so schlimm. Ein sehr praktischer Ausdruck, den man ständig hört. Noch ein weiterer nützlicher Ausdruck, den ihr auf jeden Fall kennen solltet, ist „Das geht schon“. Zum Beispiel: - „Soll ich deinen Koffer tragen?“ – „Nein danke, das geht schon.“ „Das geht schon“ bedeutet: Ich schaffe das allein. Ich brauche deine Hilfe nicht. Hier ist noch ein Beispiel: - „Ist es dir hier am Fenster zu kalt? Soll ich es zumachen?“ – „Nein danke, das geht schon.“ Hier bedeutet „Das geht schon“: Ich komme mit der Situation zurecht. Es ist vielleicht nicht besonders angenehm am Fenster, aber du … dir die Schuhe an. Ein Ausdruck, der auch Ungeduld ausdrücken kann, ist „Komm schon!“. Hier müssen wir aber ein bisschen genauer hinschauen, denn „Komm schon!“ kann auch eine andere Bedeutung haben. Ich könnte also sagen: - „Komm schon, die U-Bahn fährt gleich!“ Das heißt: Los, beeil dich. Wir müssen zur U-Bahn-Station laufen. Ich bin ungeduldig, und wir haben nicht viel Zeit. Aber mit „Komm schon“ können wir auch eine andere Person motivieren und ermutigen. Stellt euch vor, ein Freund von mir nimmt zum ersten Mal an einem Zehn-Kilometer-Lauf teil. Ich stehe am Rand der Straße und wenn er … ging. Oder wenn ich jemandem erklären will, wie man mit dem Handy im Laden bezahlen kann, kann ich sagen: - „Du hältst dein Handy einfach vor das Lesegerät, und schon ist dein Einkauf bezahlt.“ Hier sage ich: Du hältst das Handy vor das Gerät und bist direkt fertig. Es geht ganz schnell und einfach. Ein Satz, in dem man „schon“ ganz oft hört, ist: „Ich glaube schon“. Kennt ihr bestimmt: - „Kommt dein Bruder heute Abend auch?“ – „Ich glaube schon.“ Ich glaube schon heißt hier: Ich glaube, dass er kommt. Ich bin mir aber nicht ganz sicher. Genauso funktioniert „Ich denke schon“: - „Gibt’s … sie. Ich antworte: - „Ja, das ist schon beeindruckend, wie schnell Kinder eine neue Sprache lernen.“ Dieses „schon“ ist ein verstärkendes „schon“. Ich sage hier: Es ist wirklich beeindruckend, wie schnell Kinder lernen. Oder: - „Der Eintritt ins Museum kostet 50 Euro! Das ist schon viel.“ Also: Dieser Eintrittspreis ist wirklich hoch. Das ist echt viel Geld. Hier ist noch ein Beispiel: - „Bei mir kommt bei dieser Matheaufgabe immer etwas anderes heraus als im Lösungsbuch. Ist meine Rechnung wirklich falsch?“ – „Nein, die stimmt schon. Da ist ein Fehler im Lösungsbuch.“ Die erste Person … dir der neue Job Spaß?“ – „Ja, schon, aber die lange Fahrt mit der U-Bahn nervt mich.“ Also: Ja, der Job macht mir Spaß. Das ist meine grundsätzliche Aussage. Es gibt aber etwas, das den Spaß etwas kleiner macht. Das deute ich mit dem „schon“ an. Und dann sage ich im zweiten Teil des Satzes, was es ist. Die lange Fahrt mit der U-Bahn ist nicht so toll. Wir sehen „schon“ in dieser Funktion nicht nur in Verbindung mit „aber“, sondern auch mit anderen einschränkenden Wörtern. Hier, schaut mal: - „Freust du dich auf die Party am Samstag?“ – „Ja, schon … Nur leider kenne ich da fast niemanden.“ … “ – „Ach, was bringt das schon? Der antwortet nie auf meine E-Mails.“ „Was bringt das schon?“ Damit sage ich: Das bringt nichts. Es nützt nichts. Das kann ich mir sparen. Oder: - „Ich werde nächsten Monat an der Schulter operiert.“ – „Hast du keine Angst vor der OP?“ – „Nein. Was soll schon passieren? Ich vertraue meinem Arzt.“ „Was soll schon passieren?“ bedeutet: Es wird nichts Schlimmes passieren. Davon bin ich überzeugt. Daher habe ich keine Angst vor der OP. Schauen wir uns noch eine Verbindung an: „Wenn … schon, dann …“. Stellt euch vor, ich muss in die Stadt fahren, weil ich … gutes Sofa kaufen, nicht irgendeins. Oder: - „Wenn ich schon nach Paris fahre, dann will ich auch in den Louvre!“ Ich sage hier: Wenn ich nach Paris fahre, möchte ich die Reise auch nutzen, um etwas zu sehen, das mich besonders interessiert: den Louvre. Wenn euch dieses Video gefallen hat, dann freue ich mich sehr, wenn ihr mir einen Daumen nach oben gebt, und schreibt mir gerne in die Kommentare, zu welchem Thema ihr als Nächstes ein Video sehen möchtet. Zum Weiterschauen empfehle ich euch diese Videos von mir über „mal“ und „halt“. Danke fürs Zuschauen und bis nächste Woche! Macht's gut!",
   "gist": "s",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.0486815415821501,
-  "vocv": 2
+  "src": "cc"
  },
  "yaPOGFkbneY": {
   "channel": "tagesschau",
@@ -112727,7 +114685,7 @@
  "ytmFRtsGjBE": {
   "channel": "Peppa Pig Deutsch - Offizieller Kanal",
   "lang": "de",
-  "checked": "2026-11-26T20:35:30+00:00",
+  "checked": "2026-11-29T03:47:56+00:00",
   "title": "Peppa Wutz lernt BLOCKFLÖTE spielen! 🎶 | Musikstunde in der Spielgruppe | Neue Ganze Folgen",
   "duration": 2155,
   "published": "20261124",
@@ -112746,7 +114704,15 @@
     35,
     40,
     5.42,
-    20
+    38
+   ],
+   [
+    "kommt",
+    "Also, jetzt kommt die nächste Note der",
+    112,
+    118,
+    5.71,
+    21
    ],
    [
     "nein",
@@ -112757,20 +114723,12 @@
     19
    ],
    [
-    "kinder",
-    "Kinder, heute möchte ich euch gerne",
-    6,
-    12,
+    "gefunden",
+    "George hat Herrn Dinosaurier gefunden. Mit Herrn Dinosaurier kann man doch",
+    1945,
+    1954,
     5.6,
-    14
-   ],
-   [
-    "musik",
-    "einer solchen Blockflöte Musik macht? So, man pustet einfach rein.",
-    20,
-    27,
-    5.32,
-    14
+    17
    ],
    [
     "george",
@@ -112794,7 +114752,7 @@
     1082,
     1088,
     4.49,
-    16
+    17
    ],
    [
     "mama",
@@ -112802,15 +114760,31 @@
     356,
     363,
     4.68,
-    15
+    16
+   ],
+   [
+    "schmetterlinge",
+    "Schmetterlinge. Heute besucht Doktor Hamster die",
+    1348,
+    1354,
+    3.67,
+    13
    ],
    [
     "töne",
     "mit den Knöpfen nimmt man Töne auf.",
     365,
     371,
-    4.02,
+    3.65,
     10
+   ],
+   [
+    "höhle",
+    "eine Höhle. Warum nehmen Sie nicht Eimer und",
+    1685,
+    1690,
+    3.7,
+    7
    ],
    [
     "hurra",
@@ -112821,28 +114795,12 @@
     7
    ],
    [
-    "höhle",
-    "eine Höhle. Warum nehmen Sie nicht Eimer und",
-    1685,
-    1690,
-    4.15,
-    6
-   ],
-   [
-    "madame",
-    "Ja, Papa. Madame Gazelle hat gesagt, wir",
-    146,
-    152,
-    3.87,
-    6
-   ],
-   [
-    "wikinger",
-    "Ja, heute spielen wir Wikinger. Was ist das?",
-    1092,
-    1099,
-    3.44,
-    15
+    "raupe",
+    "Schaut her, es ist eine Raupe.",
+    1376,
+    1381,
+    3.31,
+    12
    ],
    [
     "steinzeit",
@@ -112853,19 +114811,19 @@
     9
    ],
    [
-    "musikinstrumente",
-    "Selbstgemachte Musikinstrumente. Peppa und ihre Freunde sind in der",
-    540,
-    547,
-    3.16,
-    9
+    "boot",
+    "nehmen stattdessen das Boot von Opa",
+    1197,
+    1203,
+    3.56,
+    8
    ],
    [
-    "schmetterlinge",
-    "Schmetterlinge. Heute besucht Doktor Hamster die",
-    1348,
-    1354,
-    3.59,
+    "trommel",
+    "Das hört sich an wie eine Trommel.",
+    623,
+    631,
+    3.56,
     7
    ],
    [
@@ -112885,23 +114843,39 @@
     32
    ],
    [
-    "blockflöte",
-    "zeigen, wie man Blockflöte spielt. Oh!",
-    8,
-    17,
-    2.94,
-    6
+    "wikinger",
+    "Ja, heute spielen wir Wikinger. Was ist das?",
+    1092,
+    1099,
+    2.55,
+    15
    ],
    [
-    "gazelle",
-    "Ja, Papa. Madame Gazelle hat gesagt, wir",
-    146,
-    152,
-    2.88,
-    6
+    "musikinstrumente",
+    "Selbstgemachte Musikinstrumente. Peppa und ihre Freunde sind in der",
+    540,
+    547,
+    2.75,
+    14
    ]
   ],
   "kx": [
+   [
+    "musik",
+    "einer solchen Blockflöte Musik macht? So, man pustet einfach rein.",
+    20,
+    27,
+    5.32,
+    14
+   ],
+   [
+    "kinder",
+    "Kinder, heute möchte ich euch gerne",
+    6,
+    12,
+    5.27,
+    14
+   ],
    [
     "hallo",
     "Hallo zusammen. Hallo Papa.",
@@ -112911,12 +114885,28 @@
     12
    ],
    [
-    "gefunden",
-    "George hat Herrn Dinosaurier gefunden. Mit Herrn Dinosaurier kann man doch",
-    1945,
-    1954,
-    5.29,
-    9
+    "muss",
+    "Papa Wutz muss gleich zur Arbeit.",
+    277,
+    282,
+    5.78,
+    11
+   ],
+   [
+    "unsere",
+    "Wir bauen unsere Musikinstrumente selbst.",
+    570,
+    577,
+    5.43,
+    11
+   ],
+   [
+    "suchen",
+    "Sachen suchen. Peppa und ihre Familie sind in der",
+    1887,
+    1894,
+    5.18,
+    10
    ],
    [
     "opa",
@@ -112927,12 +114917,60 @@
     15
    ],
    [
+    "lieben",
+    "Alle lieben es, Blockflöte zu spielen.",
+    265,
+    271,
+    4.47,
+    12
+   ],
+   [
+    "üben",
+    "Und denkt dran, üben, üben, üben.",
+    127,
+    133,
+    4.34,
+    12
+   ],
+   [
+    "blau",
+    "irgendetwas mit der Farbe Blau. Etwas Blaues? Okay.",
+    2069,
+    2079,
+    4.65,
+    10
+   ],
+   [
     "tee",
     "Tee und esst Kuchen. Von wegen Tee und Kuchen. Wir haben auch",
     1146,
     1154,
     4.45,
     10
+   ],
+   [
+    "klingt",
+    "Oh je, Peppas Geigenspiel klingt lausig.",
+    884,
+    891,
+    4.21,
+    10
+   ],
+   [
+    "hörner",
+    "denn ihr Helm keine Hörner? In Wirklichkeit, Peppa, hatten die",
+    1169,
+    1178,
+    4.09,
+    6
+   ],
+   [
+    "madame",
+    "Ja, Papa. Madame Gazelle hat gesagt, wir",
+    146,
+    152,
+    3.87,
+    6
    ],
    [
     "hungrig",
@@ -112943,20 +114981,28 @@
     6
    ],
    [
-    "schmetterling",
-    "Es ist ein Schmetterling. Die Raupe hat sich in einen",
-    1482,
-    1491,
-    3.67,
-    6
+    "eimer",
+    "Schorsch hat einen Eimer. Oh!",
+    682,
+    691,
+    3.85,
+    5
    ],
    [
-    "trommel",
-    "Das hört sich an wie eine Trommel.",
-    623,
-    631,
-    3.55,
-    7
+    "helme",
+    "gelebt. Sie trugen Helme und Schilde und",
+    1098,
+    1104,
+    4.07,
+    4
+   ],
+   [
+    "jagen",
+    "Na, wir könnten z.B. Wollmammuts jagen.",
+    1740,
+    1746,
+    4.02,
+    4
    ],
    [
     "akkordeon",
@@ -112967,6 +115013,62 @@
     7
    ],
    [
+    "quadrat",
+    "Quadrat. Ein Quadrat?",
+    1994,
+    2000,
+    3.48,
+    6
+   ],
+   [
+    "pusten",
+    "An den Eimer zu pusten macht keine",
+    688,
+    692,
+    3.07,
+    6
+   ],
+   [
+    "apfelkuchen",
+    "Apfelkuchen. Ist der Apfelkuchen jetzt schon fertig?",
+    1893,
+    1900,
+    3.01,
+    6
+   ],
+   [
+    "knöpfen",
+    "Nur mit Knöpfen. Wozu sind die Knöpfe da, Papa?",
+    310,
+    317,
+    3.08,
+    5
+   ],
+   [
+    "hause",
+    "nach Hause. Üben, üben und üben.",
+    256,
+    262,
+    3.56,
+    4
+   ],
+   [
+    "blockflöte",
+    "zeigen, wie man Blockflöte spielt. Oh!",
+    8,
+    17,
+    2.94,
+    8
+   ],
+   [
+    "gazelle",
+    "Ja, Papa. Madame Gazelle hat gesagt, wir",
+    146,
+    152,
+    2.88,
+    6
+   ],
+   [
     "spielgruppe",
     "Spielgruppe. Kinder, heute möchte ich euch gerne",
     5,
@@ -112975,20 +115077,37 @@
     6
    ],
    [
-    "steinzeitmenschen",
-    "Steinzeitmenschen. Gab es in der Steinzeit denn schon Tee?",
-    1700,
-    1711,
-    2.17,
-    6
+    "synthesizer",
+    "Das ist ein Synthesizer. Oh!",
+    293,
+    300,
+    2.88,
+    4
+   ],
+   [
+    "kokon",
+    "Dieses Ding ist ein Kokon. Das ist eine",
+    1431,
+    1437,
+    2.84,
+    4
+   ],
+   [
+    "schorsch",
+    "Schorsch hat einen Eimer. Oh!",
+    682,
+    691,
+    2.83,
+    4
    ]
   ],
-  "voc": 0.15092402464065707,
+  "kxv": 2,
+  "voc": 0.1576070452474947,
+  "vocv": 2,
   "tx": "Blockflöten. Peppa und ihre Freunde sind in der Spielgruppe. Kinder, heute möchte ich euch gerne zeigen, wie man Blockflöte spielt. Oh! Hier sind Flöten für alle. Also, weiß jemand von euch, wie man mit einer solchen Blockflöte Musik macht? So, man pustet einfach rein. Aber das ist keine Musik, Peppa. Das ist ein furchtbares Quietschgeräusch. Wenn wir Musik machen, spielen wir auf eine andere Art. So. Ähm, ohne Quietschen? Genau, Klaus. Funke, Funke, kleiner Stern. Wunderbar. Also, ihr hört, jede Musik besteht aus Noten. Und wir spielen die Noten in der richtigen Reihenfolge. Das ist ja … Arbeit. Wer kann das sein? Es ist Herr Zebra, der Postbote. Lieferung für Papa Wutz. Danke schön, Herr Zebra. Wiedersehen. Was ist das, Papa? Das ist ein Synthesizer. Oh! Was ist ein Synthesizer? Ich zeig's euch. Boah, das ist ja ein kleines Klavier. Ja. Es ist wie ein Klavier. Nur mit Knöpfen. Wozu sind die Knöpfe da, Papa? Weiß nicht genau. Oh, seht mal, hier ist eine Bedienungsanleitung. Das ist wohl doch ein bisschen komplizierter, als ich dachte. Keine Sorge, Papa. Wir lernen das heute alles und du gehst zur Arbeit. Danke, Peppa. Bis heute Abend. Wiedersehen. Kommt, wir spielen … Ich spiele auf der Triangel. Heute spielen wir aber nicht auf diesen Musikinstrumenten. Was? Wir bauen unsere Musikinstrumente selbst. Aber wir können keine Musikinstrumente bauen. Wir sind Kinder. Ihr sollt ja kein Klavier und keine Trompete bauen, Peppa. Wir basteln unsere Musikinstrumente aus diesem ganzen Krimskrams zusammen. Flaschen und Gummibänder? Ballons und Joghurtbecher? Man kann mit allem Musik machen, das einen Klang erzeugt. Ah. Wie macht ihr denn normalerweise Töne mit einem Musikinstrument? Ich schlage mit einem Stock drauf. Ich puste rein, ganz einfach. Oder schüttelt es. … beginne und dann macht ihr mit. Die Eltern lieben selbstgemachte Musikinstrumente. Alle lieben selbstgemachte Musikinstrumente. Mama und Papa Wutz sind gerade mit dem Hausputz fertig. Mama Wutz und ich haben was auf dem Dachboden entdeckt. Könnt ihr erraten, was drin ist? Hm. Nö. Sie ist voller Musikinstrumente. Sie sind ein bisschen alt und verstaubt. Auf der Geige habe ich gespielt, als ich noch klein war. Mama, kannst du uns was vorspielen? Ich habe schon lange mehr gespielt. Ach bitte Mama, spiel doch mal. Hoffentlich kann ich es noch. Bravo! Mama, kann ich auch mal spielen? Du musst … verbringen heute den Tag bei Oma und Opa Wutz. Opa Wutz, Oma Wutz. Hallo. Hallo Mama. Macht ihr wieder historische Rollenspiele? Ja, heute spielen wir Wikinger. Was ist das? Die Wikinger haben vor sehr langer Zeit gelebt. Sie trugen Helme und Schilde und sie rannten herum und schrien. Dürfen wir bitte auch Wikinger sein, Oma? Natürlich. Hier sind zwei Helme. Ich bin ein Wikinger. Wow. Wikinger, Wikinger, wow. Peppa und Georg lieben es, Wikinger zu sein. Bis später. Wow. Peppa und Georg, schaut mal, was ich für den Wikingertag gemacht habe. Oma Wutz hat einen großen Drachenkopf gebastelt. Oh. … das Picknick vergessen. Aber ich bin so hungrig. Ich auch. Hunger, Hunger, Hunger. Die Wikinger sind sehr hungrig. Wir brauchen was zu futtern. Schaut, was ist das? Es ist Frau Mümmels Imbissstand. Hunger. Wikinger. Vier Tee, zwei Säfte und Kuchen bitte. Oh, okay. Ah, da sind sie ja. Habe ich dich erwischt, Opa Wutz. Opa Wutz. Du kommst genau richtig. Ach ja? Ja, zu Tee und Kuchen. Tee und Kuchen, dagegen habe ich nichts. Wikinger lieben Tee und Kuchen. Alle lieben Theo und Fuko. Schmetterlinge. Heute besucht Doktor Hamster die Spielgruppe. Hallo zusammen. Hallo Doktor Hamster. Doktor … gerne eine von diesen Schmetterlingsflügeln verzieren? Ich, ich, ich. Alle Kinder basteln wunderschöne Schmetterlingsflügel. Ja. Wie hübsch. Können wir einen Schmetterlingstanz machen? Ja, aber zu Beginn sind wir noch keine Schmetterlinge, oder Kinder? Nein. Was war der Schmetterling, bevor er ein Schmetterling wurde? Er war eine Raupe. Das stimmt. Ihr solltet zuerst den Raupentanz tanzen. Ja. Also, ihr seid alle Raupen und kriecht auf dem Boden herum. Ich bin so raupig wie eine Raupe. Ich auch, ich bin eine super duper Raupe. Und jetzt wird es Zeit schlafen zu gehen. Seid … eine Höhle. Warum nehmen Sie nicht Eimer und Schaufel? Eimer und Schaufel gab es damals noch nicht. Wisst ihr, wir machen heute alles genauso wie die Leute in der Steinzeit. Heißer Tee für durstige Steinzeitmenschen. Gab es in der Steinzeit denn schon Tee? Äh, nicht wirklich. Aber ich bin sicher, wenn sie welchen gehabt hätten, hätten sie ihn auch getrunken. Äh, ja, ja. Die ganze Buddeleiv hat mich ziemlich hungrig gemacht. Mich auch. Lasst uns Beeren sammeln. Ja, Beeren. Erdbere. Oh, ihr esst ja all meine kostbaren Erdbeeren auf. Das machen Steinzeitmenschen so. Könnt ihr denn da nicht … Also genauso wie es in der Steinzeit war. Sachen suchen. Peppa und ihre Familie sind in der Küche. Mama Wutz backt einen Apfelkuchen. Ist der Apfelkuchen jetzt schon fertig? Nein, Peppa. Er muss erst noch in den Ofen. Tja, sieht so aus, als müssten wir noch warten. Ja. Was macht ihr da? Wir warten auf den Apfelkuchen. Tja, das Backen dauert aber ein bisschen. Warum wartet ihr nicht lieber woanders? Oh, okay. Was sollen wir jetzt tun? Ja, also ich wollte mein Kreuzworträtsel lösen, aber ich kann nichts zum Schreiben finden. Dann finden wir was für dich, Papa. Los, komm George. George, wir … nicht blau. Habt ihr was gefunden? Es gibt im ganzen Haus überhaupt nichts Blaues. Hm, habt ihr mal in den Spiegel geschaut? Papa, der Spiegel ist nicht blau. Blau. Was ist das, George? Blau. George ist blau. Das stimmt. Papa, George. Mama, Mama, wir haben Sachen gesucht. Oh, ich weiß auch was, was ihr suchen könnt. Was ist es, Mama? Es ist rund. Ein Ball. Rund und oben drauf flach, so ähnlich wie ein Hut. Ein Hut. Und es schmeckt köstlich. Der Apfelkuchen. Ja, der Apfelkuchen ist fertig. Hurra. Ich liebe es, Sachen zu suchen. Ich liebe es, Sachen zu finden. Am liebsten finde ich Apfelkuchen.",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "vocv": 2
+  "src": "auto"
  },
  "yT4LLkYeyUY": {
   "channel": "News Zentrale",
