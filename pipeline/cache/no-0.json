@@ -3972,7 +3972,7 @@
  "pds9nu8kWzM": {
   "channel": "Norwegian Input",
   "lang": "no",
-  "checked": "2026-11-22T06:19:46+00:00",
+  "checked": "2026-11-29T15:53:48+00:00",
   "title": "Learn Norwegian with daily life: Brushing my teeth | Beginner Norwegian",
   "duration": 650,
   "published": "20260122",
@@ -3994,44 +3994,36 @@
     20
    ],
    [
-    "mine",
-    "tenner og pusse tennene mine. Dette er tenner.",
-    9,
-    19,
-    5.64,
-    11
-   ],
-   [
     "bruke",
     "må jeg bruke tannkrem.",
     301,
     311,
     5.68,
-    9
+    18
    ],
    [
-    "bruker",
-    "Når jeg pustser tenner bruker jeg en",
-    186,
-    197,
-    5.65,
-    8
+    "barn",
+    "Og jeg har også barn. Det her er en tannbørste for barn. Den",
+    375,
+    385,
+    5.74,
+    5
    ],
    [
-    "tennene",
-    "tenner og pusse tennene mine. Dette er tenner.",
-    9,
-    19,
-    4.22,
-    29
+    "bør",
+    "Jeg bør bruke tantra hver dag også. Jeg",
+    574,
+    582,
+    5.73,
+    5
    ],
    [
-    "tenner",
-    "tenner og pusse tennene mine. Dette er tenner.",
-    9,
-    19,
-    4.46,
-    9
+    "flink",
+    "Jeg er flink til å pusse tenner med",
+    538,
+    546,
+    4.78,
+    7
    ],
    [
     "hull",
@@ -4042,12 +4034,28 @@
     7
    ],
    [
-    "flink",
-    "Jeg er flink til å pusse tenner med",
-    538,
-    546,
-    4.78,
+    "elektrisk",
+    "elektrisk tannbørste. Den går på strøm",
+    238,
+    248,
+    4.23,
+    5
+   ],
+   [
+    "mandag",
+    "hver dag. Mandag, tirsdag, onsdag, torsdag. fredag, lørdag og søndag.",
+    124,
+    138,
+    4.74,
     4
+   ],
+   [
+    "tennene",
+    "tenner og pusse tennene mine. Dette er tenner.",
+    9,
+    19,
+    3.75,
+    31
    ],
    [
     "pusse",
@@ -4055,15 +4063,15 @@
     0,
     15,
     3.9,
-    11
+    12
    ],
    [
-    "flinkere",
-    "Men jeg burde bli flinkere. Jeg burde",
-    527,
-    539,
-    4.17,
-    3
+    "tenner",
+    "tenner og pusse tennene mine. Dette er tenner.",
+    9,
+    19,
+    3.89,
+    9
    ],
    [
     "puster",
@@ -4074,27 +4082,19 @@
     3
    ],
    [
-    "nam",
-    "Nam nam nam. mat som sitter fast mellom",
-    455,
-    461,
-    3.83,
-    3
-   ],
-   [
     "tannbørste",
     "tannbørste. En tannbørste. Pusse, pusse, pusse.",
     111,
     125,
     3.27,
-    16
+    26
    ],
    [
     "pusser",
     "pusser jeg tennene hver dag.",
     79,
     90,
-    3.47,
+    3.38,
     8
    ],
    [
@@ -4103,7 +4103,7 @@
     304,
     316,
     3.18,
-    7
+    8
    ],
    [
     "borre",
@@ -4112,14 +4112,6 @@
     85,
     3.11,
     2
-   ],
-   [
-    "tannbørsten",
-    "Denne tannbørsten er av plast.",
-    201,
-    212,
-    2.85,
-    9
    ],
    [
     "tantra",
@@ -4140,28 +4132,52 @@
   ],
   "kx": [
    [
-    "ganger",
-    "to ganger hver dag. To ganger på mandag, to ganger på",
-    144,
-    157,
+    "sånn",
+    "vanlige tannbørster sånn som disse to.",
+    287,
+    295,
     5.6,
-    7
-   ],
-   [
-    "barn",
-    "Og jeg har også barn. Det her er en tannbørste for barn. Den",
-    375,
-    385,
-    5.74,
     5
    ],
    [
-    "mandag",
-    "hver dag. Mandag, tirsdag, onsdag, torsdag. fredag, lørdag og søndag.",
-    124,
-    138,
-    4.74,
+    "mat",
+    "For å ta ut mat som sitter fast mellom",
+    439,
+    448,
+    5.4,
     4
+   ],
+   [
+    "morgenen",
+    "morgenen etter at jeg står opp.",
+    91,
+    101,
+    5.33,
+    4
+   ],
+   [
+    "sove",
+    "og en gang på kvelden før jeg skal sove.",
+    163,
+    172,
+    4.86,
+    4
+   ],
+   [
+    "liten",
+    "enn liten tannbørste. Og",
+    384,
+    397,
+    5.54,
+    3
+   ],
+   [
+    "kvelden",
+    "og en gang på kvelden før jeg skal sove.",
+    163,
+    172,
+    5.46,
+    3
    ],
    [
     "onsdag",
@@ -4172,12 +4188,52 @@
     4
    ],
    [
-    "tann",
-    "borre i tann mi. Derfor",
-    72,
-    85,
-    3.75,
+    "tirsdag",
+    "hver dag. Mandag, tirsdag, onsdag, torsdag. fredag, lørdag og søndag.",
+    124,
+    138,
+    4.6,
+    4
+   ],
+   [
+    "torsdag",
+    "torsdag. fredag, lørdag og søndag. Alle dagene må jeg",
+    128,
+    141,
+    4.66,
+    3
+   ],
+   [
+    "plast",
+    "er av plast. Tannbørsten er laget av plast.",
+    203,
+    217,
+    4.42,
+    3
+   ],
+   [
+    "strøm",
+    "strøm med en knapp her. En elektrisk",
+    242,
+    253,
+    4.72,
     2
+   ],
+   [
+    "glemmer",
+    "Jeg hm glemmer det bort. Jeg glemmer",
+    564,
+    573,
+    4.68,
+    2
+   ],
+   [
+    "nam",
+    "Nam nam nam. mat som sitter fast mellom",
+    455,
+    461,
+    3.83,
+    3
    ],
    [
     "knapp",
@@ -4185,6 +4241,46 @@
     244,
     253,
     4.03,
+    1
+   ],
+   [
+    "tømmer",
+    "to tømmer. Mellom den tåen og den tan",
+    444,
+    452,
+    3.86,
+    1
+   ],
+   [
+    "videre",
+    "og så videre. Hver dag to ganger. En",
+    156,
+    164,
+    3.81,
+    1
+   ],
+   [
+    "vondt",
+    "mine og får au au vondt i tann og må gå",
+    595,
+    606,
+    3.72,
+    1
+   ],
+   [
+    "tannlegen",
+    "i tanna mi. Jeg vil ikke at tannlegen",
+    63,
+    73,
+    3.71,
+    1
+   ],
+   [
+    "tønnene",
+    "tønnene mine hver dag fordi jeg vil ikke ha hull i tennene",
+    32,
+    49,
+    3.55,
     1
    ],
    [
@@ -4216,20 +4312,22 @@
     "tannbørsten og litt vann. Åpne krana.",
     337,
     347,
-    2.78,
+    2.2,
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.12484076433121019,
+  "vocv": 2,
   "tx": "Hei. Nå skal jeg snakke om å pusse tenner og pusse tennene mine. Dette er tenner. Jeg må pusse tønnene mine hver dag fordi jeg vil ikke ha hull i tennene mine. Jeg vil ikke ha hull i tennene mine. Jeg vil ikke gå til tannleggen. Jeg vil ikke bare i tanna mi. Jeg vil ikke at tannlegen skal brz borre i tann mi. Derfor pusser jeg tennene hver dag. Jeg pustser tennene på morgenen etter at jeg står opp. Jeg sover i. Å, jeg våkner og jeg puster tennene. Pusser tennene med en tannbørste. En tannbørste. Pusse, pusse, pusse. Det er viktig å pusse tennene hver dag. Mandag, tirsdag, onsdag, torsdag. fredag, lørdag og søndag. Alle dagene må jeg pusse tennene mine. Jeg pustser tennene mine to ganger hver dag. To ganger på mandag, to ganger på tirsdag, to ganger på onsdag og så videre. Hver dag to ganger. En gang på morgenen og en gang på kvelden før jeg skal sove. Før først pusset tenner og så gå og legge meg i senga og sove. Så jeg pusser tennene godt hver dag. To ganger. Når jeg pustser tenner bruker jeg en tannbørste. Det her er en tannbørste. Denne tannbørsten er av plast. Tannbørsten er laget av plast. Jeg har også en annen tannbørste. Denne tannbørsten er laget av tre. Den tannbørsten er laget av tre. Og jeg har en tannbørste til. Det er denne. Det er en elektrisk tannbørste. Den går på strøm med en knapp her. En elektrisk tannbørste her. Hører på den. Det er en elektrisk tannbørste som går på strøm. Jeg bruker mest denne elektriske tannbørsten fordi den er best. Den pusser tennene best. Da blir tennene mine rene og fine. Men jeg brukte i mange år vanlige tannbørster sånn som disse to. Tannbørste i plast eller tandannbørste i tre. Og når jeg pusser tennene med tannbørsten må jeg bruke tannkrem. Jeg må ha tannkrem på tannbørsten for at tennene skal bli rene og ikke få hull i tennene, sånn at jeg ikke får hull i tennene mine. Så jeg bruker tannkrem. Ta på litt tannkrem her. Sånn. Lite grann. Oi der. Og pusser tenner med tannkrem på tannbørsten og litt vann. Åpne krana. Litt vann på tannbørsten og tannkremen og pusser. Jeg pustser tennene mine i to minutter. To minutter hver gang. Da blir tennene rene. Det er min tankrem for voksne. Jeg er voksen. Jeg er stor. Og jeg har også barn. Det her er en tannbørste for barn. Den er mindre enn liten tannbørste. Og jeg har tannkrem for barn. Tannkrem for barn som er små for mine barn. De pusser tennene sine med barnetannkrem og barnetannbørste. Og en annen viktig ting når du ikke vil ha hull i tennene dine er å bruke tanntråd. Det her er tanntrå. Det her er tantrø. Det er en tynn tråd her. En tynn tråd som skal mellom tennene. Mellom tennene. For å ta ut mat som sitter fast mellom to tømmer. Mellom den tåen og den tan for eksempel bruker jeg tra for å ta ut maten. For å ta ut mat. Am. Nam nam nam. mat som sitter fast mellom tennene bruker jeg en tanntral. Det er lurt å bruke så du slipper å få hull mellom tennene. Da bruker du en tanntrø. Så jeg pustser tennene hver dag to ganger. En gang om morgenen og en gang på kvelden. En gang etter at jeg står opp og står opp og så puster jeg tennene på morgenen og en gang til på kvelden puster tennene og så går jeg og legger meg og sover. Jeg bruker tantråd. ofte, men ikke hver dag. Ikke hver mandag, hver tirsdag, hver onsdag, hver torsdag. Men jeg burde bli flinkere. Jeg burde bli flinkere til å bruke tantra også. Jeg er flink til å pusse tenner med tannbørste. Jeg er flink til å pusse tenner med tannbørste hver dag. Men jeg er ikke så flink til å bruke tanttrå hver dag. Hver mandag, tirsdag, onsdag, torsdag, fredag. Jeg hm glemmer det bort. Jeg glemmer bort å bruke tantra hver dag. Det er dumt. Jeg bør bruke tantra hver dag også. Jeg bør pusse tenner hver dag. Og jeg bør bruke tantra hver dag for å ha friske og fine tenner. Og slik at jeg ikke får hull i tennene mine og får au au vondt i tann og må gå til tannleggen og bare jeg vil ikke gå til tannveggen og borre. Er du flink til å huske å bruke tanntråd flinkere enn meg? Og bruker du en vanlig tannbørste sånn som denne, eller har du en elektrisk tannbørste sånn som det her? Hva synes du er best? Vi snakkes. Ha det bra.",
   "gist": "w",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.12484076433121019
+  "src": "auto"
  },
  "UwGxBbLkMas": {
   "channel": "Norsk med Aria",
   "lang": "no",
-  "checked": "2026-11-22T16:26:12+00:00",
+  "checked": "2026-11-29T15:59:21+00:00",
   "title": "5 tips til deg som lærer norsk",
   "duration": 304,
   "published": "20260306",
@@ -4251,11 +4349,19 @@
     6
    ],
    [
+    "bruke",
+    "dine blant annet ved å bruke",
+    42,
+    47,
+    5.68,
+    5
+   ],
+   [
     "spiser",
     "for mye. Du sier kanskje jeg spiser mat",
     72,
     81,
-    4.97,
+    5.2,
     5
    ],
    [
@@ -4264,14 +4370,6 @@
     57,
     68,
     5.51,
-    3
-   ],
-   [
-    "lære",
-    "for mye. Du må lære deg å dempe rene",
-    38,
-    46,
-    5.28,
     3
    ],
    [
@@ -4287,23 +4385,23 @@
     "og jeg er på flyplassen. Men i disse",
     76,
     86,
-    4.51,
+    4.21,
     3
    ],
    [
-    "not",
-    "M A good time in Norwegian is not en god",
-    196,
-    206,
-    4.57,
+    "snille",
+    "Nordmenn er supposedly snille. Hm. Nordmenn er visst nok snille. Klarer du",
+    167,
+    183,
+    4.79,
     2
    ],
    [
-    "ordene",
-    "ordene må du bruke tonem 1. Ikke spiser,",
-    80,
-    89,
-    4.52,
+    "viss",
+    "Hun har til en viss grad rett.",
+    160,
+    174,
+    4.67,
     2
    ],
    [
@@ -4323,6 +4421,14 @@
     4
    ],
    [
+    "heter",
+    "heter den siste? Er det svak saus? Svak",
+    116,
+    126,
+    4.02,
+    2
+   ],
+   [
     "mild",
     ">> Det motsatte av sterk saus er mild saus.",
     130,
@@ -4339,6 +4445,14 @@
     3
    ],
    [
+    "penger",
+    "der. Ikke de har lite penger, men de har",
+    57,
+    68,
+    3.44,
+    2
+   ],
+   [
     "means",
     "Norwegian actually means to have plenty",
     214,
@@ -4348,6 +4462,14 @@
    ]
   ],
   "kx": [
+   [
+    "lære",
+    "for mye. Du må lære deg å dempe rene",
+    38,
+    46,
+    5.28,
+    3
+   ],
    [
     "sterk",
     "bestiller kebab. Ok, så du har sterk",
@@ -4365,6 +4487,46 @@
     3
    ],
    [
+    "barnet",
+    "Ikke barnet, men barnet. Ikke den er der, men den er der. Den er",
+    46,
+    63,
+    5.74,
+    2
+   ],
+   [
+    "vanskelig",
+    "er litt vanskelig å lære seg, men",
+    93,
+    101,
+    5.54,
+    2
+   ],
+   [
+    "ordene",
+    "ordene må du bruke tonem 1. Ikke spiser,",
+    80,
+    89,
+    5.39,
+    2
+   ],
+   [
+    "not",
+    "M A good time in Norwegian is not en god",
+    196,
+    206,
+    4.57,
+    2
+   ],
+   [
+    "motsatte",
+    "saus. Det motsatte av sterk eh er svak,",
+    121,
+    130,
+    4.51,
+    2
+   ],
+   [
     "good",
     "M A good time in Norwegian is not en god",
     196,
@@ -4373,11 +4535,27 @@
     2
    ],
    [
-    "motsatte",
-    "saus. Det motsatte av sterk eh er svak,",
-    121,
-    130,
-    4.35,
+    "sjokolade",
+    "Jeg spiser sjokolade occasionally.",
+    143,
+    156,
+    4.33,
+    2
+   ],
+   [
+    "flytende",
+    "flytende norsk enda. Nummer en. Du har",
+    2,
+    10,
+    4.27,
+    2
+   ],
+   [
+    "øve",
+    "brukt mye tid på å øve på lyder som er",
+    5,
+    14,
+    4.26,
     2
    ],
    [
@@ -4389,14 +4567,6 @@
     1
    ],
    [
-    "bestiller",
-    "bestiller kebab. Ok, så du har sterk",
-    110,
-    117,
-    4.04,
-    1
-   ],
-   [
     "munn",
     "bred munn her og si A med en smaln.",
     24,
@@ -4405,11 +4575,43 @@
     1
    ],
    [
+    "it's",
+    "of time. Just remember, it's not jeg",
+    225,
+    236,
+    3.95,
+    1
+   ],
+   [
+    "iblant",
+    "Hm. Jeg spiser sjokolade en gang iblant.",
+    148,
+    161,
+    3.94,
+    1
+   ],
+   [
+    "sulten",
+    "Veldig sulten. Skrubbsulten.",
+    255,
+    262,
+    3.94,
+    1
+   ],
+   [
     "gevinsten",
     "gevinsten er veldig høy. Og så finnes",
     96,
     103,
-    3.58,
+    3.92,
+    1
+   ],
+   [
+    "lyder",
+    "brukt mye tid på å øve på lyder som er",
+    5,
+    14,
+    3.55,
     1
    ],
    [
@@ -4477,16 +4679,18 @@
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.10161662817551963,
+  "vocv": 2,
   "tx": "Tre grunner til at du ikke snakker flytende norsk enda. Nummer en. Du har brukt mye tid på å øve på lyder som er nye for deg, som for eksempel U, ø kjydden. Men det er ingen som har fortalt deg at du også må øve på den norske a-lyden og ælyden. Si æ med en bred munn her og si A med en smaln. Har her har nummer to du bruker R alt for mye. Du må lære deg å dempe rene dine blant annet ved å bruke retroflekser. Ikke barnet, men barnet. Ikke den er der, men den er der. Den er der. Ikke de har lite penger, men de har lite penger. Har lite. Nummer 3. Du bruker det vi kaller for tonem 2. Alt for mye. Du sier kanskje jeg spiser mat og jeg er på flyplassen. Men i disse ordene må du bruke tonem 1. Ikke spiser, men spiser. Ikke flyplassen, men flyplassen. Tonemer er litt vanskelig å lære seg, men gevinsten er veldig høy. Og så finnes det selvfølgelig flere ting du kan gjøre for å bli mer flytende i norsk. Og hvis du vil lære mer om det, så send meg en melding. Husk på dette neste gang du bestiller kebab. Ok, så du har sterk saus, du har mediumsaus, eh men hva heter den siste? Er det svak saus? Svak saus. Det motsatte av sterk eh er svak, men det heter ikke svak saus. Mm. >> Mm. >> Det motsatte av sterk saus er mild saus. Mild saus. Klarer du disse vanskelige norske ordene? La oss prøve. Jeg spiser sjokolade occasionally. Hm. Jeg spiser sjokolade en gang iblant. Hun har to a degree rett. Hun har til en viss grad rett. Nordmenn er supposedly snille. Hm. Nordmenn er visst nok snille. Klarer du den siste? Skriv i kommentarfeltet. Du kunne least ha sagt ifra. Hm. Var det fint på hyttetur? Ja, vi hadde en god tid. M A good time in Norwegian is not en god tid. Så instead av vi hadde en god tid, try this. Vi hadde det fint. Vi hadde det gøy. Å ha god tid i Norwegian actually means to have plenty of time. For example, jeg hadde god tid means I had plenty of time or I had lots of time. Just remember, it's not jeg hadde en god tid, but just jeg hadde god tid. So, I had a good time is det and jeg hadde god tid is I had plenty of time. Veldig mett. Stappmett. Veldig sulten. Skrubbsulten. Veldig hvit. Kritthvit veldig mørkt bekmørkt veldig rask lynrask veldig tung blytung veldig svart kølsvart veldig varmt glvarmt. Veldig kaldt. Hm. Kan du >>",
   "gist": "w",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.10161662817551963
+  "src": "auto"
  },
  "zSiZ8QileGY": {
   "channel": "Norsklærer Karense",
   "lang": "no",
-  "checked": "2026-11-22T16:31:14+00:00",
+  "checked": "2026-11-29T16:04:01+00:00",
   "title": "Video 1248  A1 adjektiv og gradbøying",
   "duration": 197,
   "published": "20251209",
@@ -4499,6 +4703,14 @@
   "speech_s": 193.9,
   "tokens": 256,
   "kw": [
+   [
+    "fin",
+    "Hun har en fin bil. Hun har en stor bil.",
+    61,
+    72,
+    5.21,
+    8
+   ],
    [
     "hus",
     "Jeg har en blå bil. Jeg har et hus.",
@@ -4516,14 +4728,6 @@
     4
    ],
    [
-    "best",
-    "men jeg så en film som var bedre. Og så han så filmen som var best. Bra,",
-    132,
-    143,
-    5.38,
-    4
-   ],
-   [
     "form",
     "substantivet for å bruke riktig form.",
     89,
@@ -4536,7 +4740,15 @@
     "farger. Det som er viktig er at du må vite",
     24,
     30,
-    4.41,
+    4.61,
+    2
+   ],
+   [
+    "beskrive",
+    "Og så kan jeg bruke adjektiv til å fortelle om noe, beskrive noe.",
+    53,
+    62,
+    4.44,
     2
    ],
    [
@@ -4548,20 +4760,12 @@
     2
    ],
    [
-    "finere",
-    "finere, finest. Så vi har positiv form, komparativ form, superlativ form.",
-    110,
-    125,
-    3.97,
-    2
-   ],
-   [
     "bøye",
     "Når vi skal bøye adjektivet, gradbøye adjektivet, så er den",
     96,
     105,
     3.78,
-    2
+    4
    ],
    [
     "adjektiv",
@@ -4569,39 +4773,15 @@
     1,
     8,
     3.09,
-    7
-   ],
-   [
-    "bøyes",
-    "bøyes helt systematisk. Du hører bra, bedre, best.",
-    148,
-    157,
-    3.07,
-    2
-   ],
-   [
-    "adjektivet",
-    "artikkelen til substantivet og så putte inn adjektivet. Jeg starter",
-    29,
-    36,
-    2.25,
-    4
-   ],
-   [
-    "finest",
-    "finere, finest. Så vi har positiv form, komparativ form, superlativ form.",
-    110,
-    125,
-    2.68,
-    2
+    12
    ],
    [
     "substantivet",
     "artikkelen til substantivet og så putte inn adjektivet. Jeg starter",
     29,
     36,
-    2.54,
-    2
+    3.24,
+    3
    ]
   ],
   "kx": [
@@ -4622,11 +4802,43 @@
     3
    ],
    [
-    "yngre",
+    "høy",
+    "Men mange bøyes systematisk. Fin, finere, finest. Høy, høyere, høyest.",
+    156,
+    165,
+    5.37,
+    3
+   ],
+   [
+    "film",
+    "eksempel, jeg så en bra film,",
+    124,
+    132,
+    5.13,
+    3
+   ],
+   [
+    "lav",
+    "Lav, lavere, lavest. De adjektivene som ikke følger systemet,",
+    164,
+    173,
+    4.9,
+    3
+   ],
+   [
+    "ung",
     "hva hvordan du skal bøye adjektivet. Gammel, eldre, eldst, ung, yngre, yngst",
     176,
     188,
-    4.72,
+    4.88,
+    3
+   ],
+   [
+    "helt",
+    "bøyes helt systematisk. Du hører bra, bedre, best.",
+    148,
+    157,
+    4.78,
     1
    ],
    [
@@ -4646,11 +4858,11 @@
     1
    ],
    [
-    "beskriver",
-    "Adjektiv er ord som beskriver substantiv.",
-    1,
-    8,
-    4.69,
+    "blått",
+    "Jeg har et blått hus. Og så kan jeg bruke adjektiv til å fortelle om noe, beskrive noe.",
+    48,
+    62,
+    4.23,
     1
    ],
    [
@@ -4662,19 +4874,11 @@
     1
    ],
    [
-    "lavest",
-    "Lav, lavere, lavest. De adjektivene som ikke følger systemet,",
-    164,
-    173,
-    3.79,
-    1
-   ],
-   [
-    "substantiv",
-    "Adjektiv er ord som beskriver substantiv.",
-    1,
-    8,
-    3.24,
+    "videre",
+    "og så videre. Så det er en liten jobb, men adjektiv er viktig for å gi språket",
+    187,
+    195,
+    3.81,
     1
    ],
    [
@@ -4682,7 +4886,7 @@
     "hva hvordan du skal bøye adjektivet. Gammel, eldre, eldst, ung, yngre, yngst",
     176,
     188,
-    3.08,
+    3.35,
     1
    ],
    [
@@ -4692,29 +4896,15 @@
     125,
     2.71,
     1
-   ],
-   [
-    "yngst",
-    "hva hvordan du skal bøye adjektivet. Gammel, eldre, eldst, ung, yngre, yngst",
-    176,
-    188,
-    2.6,
-    1
-   ],
-   [
-    "adjektivene",
-    "Lav, lavere, lavest. De adjektivene som ikke følger systemet,",
-    164,
-    173,
-    2.05,
-    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.1171875,
+  "vocv": 2,
   "tx": "Adjektiv er ord som beskriver substantiv. Det er bra å bruke adjektiv for å gjøre teksten mer interessant eller for å gjøre det du sier mer interessant. adjektiv kan for eksempel være farger. Det som er viktig er at du må vite artikkelen til substantivet og så putte inn adjektivet. Jeg starter med noen farger. Jeg har en bil. Jeg har en blå bil. Jeg har et hus. Jeg har et blått hus. Og så kan jeg bruke adjektiv til å fortelle om noe, beskrive noe. Hun har en fin bil. Hun har en stor bil. Og så et hus eksempel. Hun har et fint hus. Hun har et stort hus. Og det finnes mange, mange adjektiv, men du må bare vite artikkelen til substantivet for å bruke riktig form. Når vi skal bøye adjektivet, gradbøye adjektivet, så er den vanlige måten å gjøre det på er eksempel fin, finere, finest. Så vi har positiv form, komparativ form, superlativ form. eksempel, jeg så en bra film, men jeg så en film som var bedre. Og så han så filmen som var best. Bra, bedre, best. Ikke alle adjektiv bøyes helt systematisk. Du hører bra, bedre, best. Men mange bøyes systematisk. Fin, finere, finest. Høy, høyere, høyest. Lav, lavere, lavest. De adjektivene som ikke følger systemet, bra, bedre, er best. Der må du bare lære deg hva hvordan du skal bøye adjektivet. Gammel, eldre, eldst, ung, yngre, yngst og så videre. Så det er en liten jobb, men adjektiv er viktig for å gi språket mer innhold.",
   "gist": "w",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.1171875
+  "src": "cc"
  },
  "zR3lu0dSWa8": {
   "channel": "Norwegian Teacher - Karin",

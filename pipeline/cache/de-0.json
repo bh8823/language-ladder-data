@@ -1364,7 +1364,7 @@
  "NM2uHvL3A0Y": {
   "channel": "Learn German with Anja",
   "lang": "de",
-  "checked": "2026-11-22T06:17:06+00:00",
+  "checked": "2026-11-29T15:51:29+00:00",
   "title": "Don’t Order Food Like This in Germany",
   "duration": 201,
   "published": "20260903",
@@ -1377,22 +1377,6 @@
   "speech_s": 169.3,
   "tokens": 360,
   "kw": [
-   [
-    "bitte",
-    "bitte. Wie man auf Deutsch richtig Essen",
-    2,
-    10,
-    5.7,
-    12
-   ],
-   [
-    "hätte",
-    "Ich hätte gern. For example, ich hätte",
-    35,
-    42,
-    5.7,
-    10
-   ],
    [
     "the",
     "die Bestellung ist the order. Ich hätte gern. For example, ich hätte",
@@ -1410,12 +1394,36 @@
     9
    ],
    [
+    "you",
+    "So, whatever you want and afterwards you",
+    117,
+    122,
+    4.84,
+    8
+   ],
+   [
     "nehme",
     "wir auch sagen ist, ich nehme.",
     52,
     57,
-    4.71,
-    5
+    5.45,
+    6
+   ],
+   [
+    "bitte",
+    "bitte. Wie man auf Deutsch richtig Essen",
+    2,
+    10,
+    4.51,
+    12
+   ],
+   [
+    "möchte",
+    "say ich hätte gern, ich möchte. Möchte,",
+    130,
+    136,
+    4.7,
+    8
    ],
    [
     "bestellen",
@@ -1423,23 +1431,15 @@
     27,
     35,
     4.43,
-    3
+    4
    ],
    [
-    "that",
-    "say bitte. That's actually the easiest",
-    118,
-    124,
-    4.56,
-    2
-   ],
-   [
-    "free",
-    "app. There I have some free courses,",
-    194,
-    198,
-    4.39,
-    2
+    "klingt",
+    "Das klingt höflicher. Klingen means to sound und höflich ist",
+    70,
+    79,
+    4.21,
+    4
    ],
    [
     "say",
@@ -1466,12 +1466,12 @@
     3
    ],
    [
-    "way",
-    "way. So, just remember ich will, don't",
-    121,
-    126,
-    4.0,
-    2
+    "höflicher",
+    "Das klingt höflicher. Klingen means to sound und höflich ist",
+    70,
+    79,
+    3.89,
+    3
    ],
    [
     "would",
@@ -1514,14 +1514,6 @@
     3
    ],
    [
-    "höflicher",
-    "Das klingt höflicher. Klingen means to sound und höflich ist",
-    70,
-    79,
-    2.82,
-    2
-   ],
-   [
     "polite",
     "polite. Ist more polite, ja. Das klingt",
     76,
@@ -1532,27 +1524,75 @@
   ],
   "kx": [
    [
-    "you",
+    "will",
+    "way. So, just remember ich will, don't",
+    121,
+    126,
+    5.71,
+    5
+   ],
+   [
+    "wasser",
+    "gern ein Glas Wasser oder ich hätte gern",
+    38,
+    47,
+    5.32,
+    5
+   ],
+   [
+    "and",
     "So, whatever you want and afterwards you",
     117,
     122,
-    4.84,
-    8
+    5.22,
+    4
    ],
    [
-    "möchte",
-    "say ich hätte gern, ich möchte. Möchte,",
-    130,
-    136,
-    5.49,
-    7
+    "for",
+    "Ich hätte gern. For example, ich hätte",
+    35,
+    42,
+    4.88,
+    4
    ],
    [
-    "like",
-    "also I would like to. You can also say",
-    135,
-    141,
-    4.26,
+    "grossen",
+    "",
+    0,
+    0,
+    5.21,
+    3
+   ],
+   [
+    "sagen",
+    "wir auch sagen ist, ich nehme.",
+    52,
+    57,
+    5.68,
+    2
+   ],
+   [
+    "that",
+    "say bitte. That's actually the easiest",
+    118,
+    124,
+    4.56,
+    2
+   ],
+   [
+    "free",
+    "app. There I have some free courses,",
+    194,
+    198,
+    4.39,
+    2
+   ],
+   [
+    "sound",
+    "Klingen means to sound und höflich ist",
+    73,
+    79,
+    4.22,
     2
    ],
    [
@@ -1564,11 +1604,27 @@
     1
    ],
    [
-    "order",
-    "bestellen. Bestellen means to order und",
-    27,
-    35,
-    3.89,
+    "trinken",
+    "und Trinken zu bestellen. Zum Beispiel,",
+    58,
+    64,
+    4.76,
+    1
+   ],
+   [
+    "link",
+    "the link in the description. Dankeschön",
+    197,
+    203,
+    4.75,
+    1
+   ],
+   [
+    "way",
+    "way. So, just remember ich will, don't",
+    121,
+    126,
+    4.0,
     2
    ],
    [
@@ -1578,6 +1634,38 @@
     198,
     3.81,
     2
+   ],
+   [
+    "please",
+    "the tomato soup, please? Für mich die",
+    159,
+    167,
+    3.71,
+    2
+   ],
+   [
+    "rotwein",
+    "einen Rotwein. Ich hätte gern. Ich hätte gern oder ich hätte gerne,",
+    41,
+    53,
+    3.63,
+    2
+   ],
+   [
+    "have",
+    "app. There I have some free courses,",
+    194,
+    198,
+    4.14,
+    1
+   ],
+   [
+    "don't",
+    "way. So, just remember ich will, don't",
+    121,
+    126,
+    4.1,
+    1
    ],
    [
     "remember",
@@ -1594,6 +1682,38 @@
     35,
     3.13,
     2
+   ],
+   [
+    "order",
+    "bestellen. Bestellen means to order und",
+    27,
+    35,
+    3.03,
+    2
+   ],
+   [
+    "like",
+    "also I would like to. You can also say",
+    135,
+    141,
+    3.0,
+    2
+   ],
+   [
+    "you're",
+    "also if you're interested check out my",
+    192,
+    196,
+    3.59,
+    1
+   ],
+   [
+    "fine",
+    "both fine. Beide sind richtig. Oder was",
+    49,
+    57,
+    3.58,
+    1
    ],
    [
     "rather",
@@ -1618,14 +1738,39 @@
     42,
     2.89,
     1
+   ],
+   [
+    "learned",
+    "comments one sentence you learned and",
+    190,
+    195,
+    2.71,
+    1
+   ],
+   [
+    "soup",
+    "the tomato soup, please? Für mich die",
+    159,
+    167,
+    2.54,
+    1
+   ],
+   [
+    "tomatensuppe",
+    "Tomatensuppe bitte. Or how would you say I would like",
+    164,
+    173,
+    2.45,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.21468926553672316,
+  "vocv": 2,
   "tx": "Für mich eine Apfelschorle, bitte. Wie man auf Deutsch richtig Essen bestellt. Wir nutzen andere Sätze, um zu bestellen. Bestellen means to order und die Bestellung ist the order. Ich hätte gern. For example, ich hätte gern ein Glas Wasser oder ich hätte gern einen Rotwein. Ich hätte gern. Ich hätte gern oder ich hätte gerne, both fine. Beide sind richtig. Oder was wir auch sagen ist, ich nehme. Aber wir sagen das ganz oft, um Essen und Trinken zu bestellen. Zum Beispiel, ich nehme einen Weißwein. Ich nehme ein Schnitzel. Ich nehme ein Wasser, bitte. Das klingt höflicher. Klingen means to sound und höflich ist polite. Ist more polite, ja. Das klingt höflicher. Für mich blablabla, bitte. Für mich ist for me. Zum Beispiel, für mich eine Apfelschorle, bitte. Für mich eine Apfelschorle, bitte. Für mich eine Ofenkartoffel, bitte. Einen Rotwein, bitte. Ein Wasser, bitte. So, whatever you want and afterwards you say bitte. That's actually the easiest way. So, just remember ich will, don't use it that much. It sounds very strong. Ja, es klingt sehr streng. Strict. Ja, ich will, ich will, ich will. No. Rather say ich hätte gern, ich möchte. Möchte, that's another way. Ja, ich möchte is also I would like to. You can also say that. Ich möchte ein Wasser mit Kohlensäure bitte. Kohlensäure. Das ist Kohlensäure. Oder ich möchte ein Wasser ohne Kohlensäure. So, always remember ich hätte gern, ich möchte, ich nehme or für mich, hm, bitte. Now, a little test. How would you say for me the tomato soup, please? Für mich die Tomatensuppe bitte. Or how would you say I would like the big salad, please? Ich hätte gern den großen Salat. Oder ich möchte den großen Salat. And also after these phrases always with the accusative. You heard how I said den großen Salat. So, möchten hätte gern always demand the accusative and nehmen to take as well. Okay? Write in the comments one sentence you learned and also if you're interested check out my app. There I have some free courses, some free material for you. I will leave the link in the description. Dankeschön und tschüss.",
   "gist": "w",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.21468926553672316,
-  "vocv": 2
+  "src": "auto"
  },
  "vX472XxRlOQ": {
   "channel": "Nicos Weg (DW)",
@@ -7743,7 +7888,7 @@
  "WninNBkt6MI": {
   "channel": "Easy German",
   "lang": "de",
-  "checked": "2026-11-22T16:22:33+00:00",
+  "checked": "2026-11-29T15:56:28+00:00",
   "title": "What 🇩🇪 Germans Think About 🇹🇷 Turks (Street Interviews)",
   "duration": 896,
   "published": "20261101",
@@ -7757,12 +7902,20 @@
   "tokens": 2167,
   "kw": [
    [
+    "deutschen",
+    "auch wichtig, was bei den Deutschen",
+    318,
+    324,
+    5.24,
+    25
+   ],
+   [
     "sagen",
     "Ich würde auch gerade sagen Essen, muss",
     151,
     155,
     5.68,
-    13
+    15
    ],
    [
     "kultur",
@@ -7770,31 +7923,15 @@
     37,
     43,
     5.02,
-    13
+    15
    ],
    [
-    "natürlich",
-    "Jetzt hast du es natürlich gebeist, weil",
-    58,
-    63,
-    5.62,
-    12
-   ],
-   [
-    "essen",
-    "Leckeres Essen. Haben Sie ein paar Beispiele?",
-    109,
-    115,
-    5.33,
-    11
-   ],
-   [
-    "türkische",
-    "wenn du an die türkische Kultur denkst?",
-    37,
-    43,
-    4.29,
-    13
+    "gibt",
+    "Halloumi z.B. oder auch mit Seitan gibt",
+    140,
+    147,
+    5.6,
+    14
    ],
    [
     "türken",
@@ -7802,7 +7939,7 @@
     24,
     32,
     4.31,
-    12
+    14
    ],
    [
     "türkei",
@@ -7813,12 +7950,28 @@
     11
    ],
    [
-    "türkischen",
+    "gucken",
+    "Filme und Serien gucken mit Untertiteln,",
+    409,
+    416,
+    4.48,
+    5
+   ],
+   [
+    "tanz",
     "An Tanz, an türkischen Tanz. Ah, das finde ich schön. Haben Sie da",
     92,
     99,
-    4.41,
+    4.4,
     4
+   ],
+   [
+    "türkische",
+    "wenn du an die türkische Kultur denkst?",
+    37,
+    43,
+    3.9,
+    26
    ],
    [
     "ähm",
@@ -7827,14 +7980,6 @@
     47,
     4.12,
     11
-   ],
-   [
-    "türkisch",
-    "dieses Video sehen wollt auf Türkisch,",
-    219,
-    225,
-    3.9,
-    6
    ],
    [
     "easy",
@@ -7853,19 +7998,11 @@
     4
    ],
    [
-    "moscheen",
-    "Ähm äh Moscheen. Sehr schöne Moscheen sogar. Waren Sie",
-    275,
-    282,
-    3.59,
-    2
-   ],
-   [
-    "leckeres",
-    "Leckeres Essen. Haben Sie ein paar Beispiele?",
-    109,
-    115,
-    3.55,
+    "hause",
+    "nach dem 12 Stunden nach Hause gekommen,",
+    291,
+    295,
+    3.56,
     2
    ],
    [
@@ -7885,6 +8022,14 @@
     2
    ],
    [
+    "untertiteln",
+    "Videos mit Untertiteln zum Sprachenlernen?",
+    381,
+    389,
+    3.21,
+    2
+   ],
+   [
     "turkish",
     "Turkish Team Heike Sammel dabei.",
     9,
@@ -7897,15 +8042,15 @@
     "Türkinnen und Türken, die hier leben.",
     210,
     216,
-    2.26,
-    3
+    2.87,
+    4
    ],
    [
-    "türkischem",
-    "Deutschland und Menschen mit türkischem Hintergrund interviewen und mal schauen,",
-    16,
-    25,
-    2.9,
+    "ausländische",
+    "ausländische Herkunft haben. Die sind ja",
+    814,
+    821,
+    2.43,
     2
    ],
    [
@@ -7919,11 +8064,43 @@
   ],
   "kx": [
    [
-    "deutschen",
-    "auch wichtig, was bei den Deutschen",
-    318,
-    324,
-    5.67,
+    "natürlich",
+    "Jetzt hast du es natürlich gebeist, weil",
+    58,
+    63,
+    5.62,
+    12
+   ],
+   [
+    "essen",
+    "Leckeres Essen. Haben Sie ein paar Beispiele?",
+    109,
+    115,
+    5.33,
+    12
+   ],
+   [
+    "menschen",
+    "Alltag. Wir werden gleich Menschen aus",
+    14,
+    20,
+    5.21,
+    11
+   ],
+   [
+    "kommt",
+    "Was kommt dir als erstes in den Kopf,",
+    35,
+    41,
+    5.71,
+    10
+   ],
+   [
+    "finde",
+    "Ah, das finde ich gut. Warst du schon",
+    46,
+    50,
+    5.6,
     10
    ],
    [
@@ -7935,6 +8112,14 @@
     9
    ],
    [
+    "feiern",
+    "wenn die Hochzeit feiern, da wird ja",
+    124,
+    131,
+    4.76,
+    3
+   ],
+   [
     "trinken",
     "Zeit habe Kaffee trinken, dann bedankt",
     117,
@@ -7943,19 +8128,43 @@
     3
    ],
    [
-    "erstes",
-    "Was kommt dir als erstes in den Kopf,",
-    35,
-    41,
-    4.75,
+    "ansonsten",
+    "es glaube ich. Ja, ansonsten würde ich",
+    143,
+    149,
+    4.62,
     3
    ],
    [
-    "hörst",
-    "Begriff hörst äh türkische Kultur?",
-    54,
-    59,
-    3.91,
+    "unterschiede",
+    "Welche kulturelle Unterschiede gibt es zwischen den Deutschen oder der",
+    451,
+    458,
+    4.52,
+    3
+   ],
+   [
+    "tee",
+    "du ja schon von türkischem Tee",
+    61,
+    64,
+    4.45,
+    3
+   ],
+   [
+    "freundlich",
+    "nett, freundlich, empathisch auch äh da sind die anderen Menschen einfach",
+    313,
+    322,
+    4.44,
+    3
+   ],
+   [
+    "moscheen",
+    "Ähm äh Moscheen. Sehr schöne Moscheen sogar. Waren Sie",
+    275,
+    282,
+    4.01,
     3
    ],
    [
@@ -7967,11 +8176,35 @@
     3
    ],
    [
-    "untertiteln",
-    "Videos mit Untertiteln zum Sprachenlernen?",
-    381,
-    389,
-    3.21,
+    "genial",
+    "Ja, das ist genial, einfach schlicht",
+    420,
+    424,
+    4.15,
+    2
+   ],
+   [
+    "gedacht",
+    "Ja, ich hatte auch an Börek gedacht.",
+    161,
+    165,
+    4.11,
+    2
+   ],
+   [
+    "mitbekommen",
+    "dem, was ich so mitbekommen habe, sind",
+    465,
+    472,
+    4.09,
+    2
+   ],
+   [
+    "besserung",
+    "Herzlichen äh nee, gute Besserung. Herzlichen Glückwunsch, Pauline, und",
+    869,
+    878,
+    4.08,
     2
    ],
    [
@@ -7983,6 +8216,46 @@
     2
    ],
    [
+    "aufgeschlossen",
+    "aufgeschlossen und da stand da auch was",
+    297,
+    302,
+    3.01,
+    2
+   ],
+   [
+    "fokussiert",
+    "zielgerichtet sein und sehr fokussiert und dann vielleicht so das Außenrum ein",
+    512,
+    518,
+    3.58,
+    1
+   ],
+   [
+    "letzten",
+    "letzten Jahr und meine kleinen Enkelkinder haben diese Baustelle",
+    750,
+    756,
+    3.58,
+    1
+   ],
+   [
+    "westdeutschland",
+    "Westdeutschland. Aber ich würde sagen heutzutage, ich",
+    702,
+    706,
+    3.57,
+    1
+   ],
+   [
+    "überwiegend",
+    "und es waren überwiegend türkischstämmige Arbeiter auch, die sind",
+    755,
+    761,
+    3.55,
+    1
+   ],
+   [
     "barbecue",
     "die machen halt Barbecue und so weiter.",
     829,
@@ -7991,20 +8264,53 @@
     1
    ],
    [
-    "lockert",
-    "vermischt haben, weil das lockert sich",
-    523,
-    527,
-    2.95,
+    "zweisprachige",
+    "zweisprachige Untertitel, aber mit echten Filmen und Serien aus der",
+    395,
+    405,
+    2.96,
+    1
+   ],
+   [
+    "schlüssel",
+    "gefreut. Der hat einen Schlüssel von",
+    301,
+    306,
+    2.94,
+    1
+   ],
+   [
+    "kebab",
+    "zuerst an den Döner Kebab denken.",
+    134,
+    138,
+    2.88,
+    1
+   ],
+   [
+    "unreflektiert",
+    "Jetzt ganz unreflektiert. Kulturelle Unterschiede.",
+    594,
+    603,
+    2.81,
+    1
+   ],
+   [
+    "türkischstämmige",
+    "türkischstämmige Arbeiter auch, die sind sehr freundlich auf die Kinder",
+    756,
+    762,
+    2.79,
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.07844946931241348,
+  "vocv": 2,
   "tx": "Deutschland und die Türkei haben eine lange Geschichte der Zusammenarbeit und deshalb wollen wir heute mal mit dem Easy German Team und mit Damla vom Easy Turkish Team Heike Sammel dabei. rausfinden, wie das funktioniert im Alltag. Wir werden gleich Menschen aus Deutschland und Menschen mit türkischem Hintergrund interviewen und mal schauen, wie funktioniert das im Alltag? Kommen Deutsche und Türken zusammen miteinander klar? Was lernen sie voneinander? Ich bin gespannt auf diese Episode. Ich auch. Los geht's. Was kommt dir als erstes in den Kopf, wenn du an die türkische Kultur denkst? Ähm … Erfahrungen mit? Nee, ich hab generell nicht viele türkische Leute bei mir im Freundeskreis, aber irgendwie fällt mir Tanzen ein. Keine Ahnung. Gastfreundschaft. Leckeres Essen. Haben Sie ein paar Beispiele? Meine Nachbarin, da gehe ich ja wenn ich Zeit habe Kaffee trinken, dann bedankt die dafür, dass ich zum Kaffee trinken komme. Da ist ja schon ein bisschen besonders, wenn die Hochzeit feiern, da wird ja viel gebacken, auch Süßes, viel mit Hühnchen, Reis oder auch wenn die mal grillen. Hm, also in Berlin würde ich natürlich zuerst an den Döner Kebab denken. Absolut, ja. Ja. Also ich … auch Türke. Auch wenn er Deutscher sind oder beide Deutsche sind. Übrigens, dieses Video heute ist eine Kooperation mit Easy Turkish. Das ist Damla. Merhaba. Und sie ist die Moderatorin von Easy Turkish und sie stellt übrigens ähnliche Fragen jetzt gerade in Berlin, aber an Türkinnen und Türken, die hier leben. Sie fragt sie auch zum Zusammenleben, welche Vorurteile gibt es und was vermisst ihr an der Türkei? Wenn ihr dieses Video sehen wollt auf Türkisch, guckt mal hier oben. Was kommt dir in den Kopf, wenn du den Begriff türkische Kultur hörst? Äh, viele Dinge tatsächlich. Erzähl mal. … Ich Ich auch. In Deutschland nicht, aber in Istanbul Es gab mal so eine Situation, ich bin nach dem 12 Stunden nach Hause gekommen, habe gedacht, boah, jetzt die Tür aufschließen, müsste was zu Essen stehen. Ja, ich habe die Tür aufgeschlossen und da stand da auch was zu Essen da. Habe ich mich riesig gefreut. Der hat einen Schlüssel von mir, weil sie auch so äh wenn jemand was abliest oder so, dass sie dann so rein kann und so. Dafür darf sie halt auch Stühle von mir nehmen, was sie so braucht. Das ist total super äh nett, freundlich, empathisch auch äh da sind die anderen Menschen einfach … Es gibt die Plattform Lingopie. Die machen etwas Ähnliches wie wir, zweisprachige Untertitel, aber mit echten Filmen und Serien aus der Zielsprache. Lingopie gibt es in acht Sprachen und unter anderem kann man damit Deutsch lernen, also deutsche Filme und Serien gucken mit Untertiteln, wie bei uns, aber man kann auch draufklicken, jedes Wort übersetzen und man kann das später wiederholen. Ja, das ist genial, einfach schlicht genial, ja. Wenn ihr euch über unseren Link anmeldet, dann bekommt ihr erstmal sieben Tage komplett gratis Zugang zum Testen und wenn ihr dann dabei bleibt, könnt ihr … allgemein gesprochen, sind vielleicht die türkischen Leute ein bisschen chaotischer, aber auf eine sympathische Art. Also irgendwie auf so eine süße Art. Und Deutsche können manchmal sehr zielgerichtet sein und sehr fokussiert und dann vielleicht so das Außenrum ein bisschen vergessen und so ein bisschen das, keine Ahnung, mal hier, mal dort, aber hat beides sein Gutes. Ich finde es auch gut, dass sich die zwei Kulturen vermischt haben, weil das lockert sich gegenseitig so ein bisschen auf. An sich würde ich sagen, dass die türkisch-deutsche Community sehr viel Wert auf so Gastfreundschaft … besoffen. Es gab zwar für einen etwas, aber für die anderen nicht und die haben getanzt, aber nicht alleine, alle zusammen. Und äh trotzdem ich jetzt ja kein Türkisch kann, es waren da am Tisch welche, die Deutsch konnten, da hat man schon geguckt, also fand ich total toll. Jetzt ganz unreflektiert. Kulturelle Unterschiede. Ich wollte mal die Gemeinsamkeiten auch sagen. Ja. Beide haben was Gefasstes, aber ich würde sagen, äh ein türkischer Mensch, mit dem ich mich unterhalte. Wir haben, wir Deutschen haben unser Herz im Kopf und türkische Menschen sind auch intelligent, aber sie haben ihr … der Art und Weise, von dem Verständnis vielleicht auch für Nachbarschaft. Also das war zum Beispiel in unserem alten Wohnort so, dass es auch auf einem Verständnis von meinem nachbarschaftlichen, also einem Bedürfnis von man hilft sich, man ist füreinander da. Also natürlich in der Vergangenheit kann man viel über Gastarbeiter reden, dass sie also der deutschen Industrie und vor allem dem Bau sehr viel gebracht haben. Ich würde sagen Aber ich bin sehr stolz auf dich, weil das ist das Wichtigste, aber viele Leute vergessen, sie haben geholfen, Deutschland aufzubauen. Genau, also vor allem … intensiv beäugt und es waren überwiegend türkischstämmige Arbeiter auch, die sind sehr freundlich auf die Kinder zugegangen, haben die auch mal Bagger fahren lassen und sowas. Fand ich ganz toll. Oder wenn die Müllabfuhr kommt, dann werden immer die Kinder begrüßt. Ja? Es wird ihnen gewinkt oder so. Das ist auffallend, dass das eher die ausländischen Mitarbeiter machen und weniger die Deutschen. In Deutschland gibt es sehr viele Türken. In Berlin gibt es super viele Türken, ja? Und was glaubst du, was haben die Türken und die türkische Kultur für die Deutschen und für die deutsche … Zusammenleben in Deutschland und Berlin? Wir freuen uns wie immer auf eure Kommentare und wir laden euch ein, jetzt das Video von Easy Turkish zu gucken. Unsere Partner waren heute in Berlin unterwegs und haben Interviews mit Türkinnen und Türken auf Türkisch gemacht. Das Video seht ihr hier. Danke fürs Zusehen und danke übrigens auch an Pauline, deine Co-Moderatorin, die auch Interviews gemacht hat für dieses Video, aber heute leider nicht dabei war, weil sie krank war. Herzlichen äh nee, gute Besserung. Herzlichen Glückwunsch, Pauline, und gute Besserung. Tschüss und bis bald. Ciao.",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.09362139917695474,
-  "vocv": 2
+  "src": "auto"
  },
  "9tKAPBnyoVg": {
   "channel": "Deutsch mit Benjamin",
@@ -11918,7 +12224,7 @@
  "pmSeJRqry6c": {
   "channel": "Natürlich German",
   "lang": "de",
-  "checked": "2026-11-22T16:41:55+00:00",
+  "checked": "2026-11-29T16:13:31+00:00",
   "title": "Advanced German Listening Practice: German Kneipe vs English Pub",
   "duration": 1194,
   "published": "20230506",
@@ -11932,12 +12238,12 @@
   "tokens": 3179,
   "kw": [
    [
-    "bier",
-    "und wie man in Deutschland Bier",
-    61,
-    68,
-    4.82,
-    39
+    "gehst",
+    "gehst du an deinen Tisch und dann ist",
+    254,
+    260,
+    5.65,
+    29
    ],
    [
     "eigentlich",
@@ -11948,20 +12254,20 @@
     25
    ],
    [
-    "okay",
-    "Familie sprechen okay wie einige von",
-    27,
-    33,
-    4.97,
-    17
+    "muss",
+    "muss man üblicherweise sein Getränk selbst an der Bar holen und dann direkt",
+    72,
+    81,
+    5.78,
+    22
    ],
    [
-    "natürlich",
-    "Stadtmitte oder so kannst natürlich auch",
-    297,
-    302,
-    5.62,
-    13
+    "gesagt",
+    "aber wie gesagt es ist nicht so üblich",
+    456,
+    461,
+    5.68,
+    21
    ],
    [
     "england",
@@ -11972,6 +12278,22 @@
     31
    ],
    [
+    "bezahlt",
+    "bezahlt man alles auf einmal aber nach",
+    232,
+    239,
+    4.76,
+    21
+   ],
+   [
+    "trinken",
+    "mit deinen Freunden was trinken gehen",
+    83,
+    90,
+    4.76,
+    14
+   ],
+   [
     "bar",
     "selbst an der Bar holen und dann direkt",
     75,
@@ -11980,28 +12302,12 @@
     10
    ],
    [
-    "gehst",
-    "gehst du an deinen Tisch und dann ist",
-    254,
-    260,
-    4.35,
-    10
-   ],
-   [
-    "bezahlt",
-    "bezahlt man alles auf einmal aber nach",
-    232,
-    239,
-    4.72,
-    9
-   ],
-   [
     "kneipe",
     "Kneipe die deutsche Kneipe auch sehr",
     47,
     53,
     3.83,
-    18
+    23
    ],
    [
     "getränk",
@@ -12009,7 +12315,7 @@
     72,
     81,
     3.83,
-    16
+    19
    ],
    [
     "bedienung",
@@ -12036,6 +12342,22 @@
     16
    ],
    [
+    "tisch",
+    "Tisch und ihr setzt euch hin und dann",
+    178,
+    186,
+    3.52,
+    10
+   ],
+   [
+    "pub",
+    "schon automatisch dabei und in einem Pub",
+    607,
+    613,
+    3.51,
+    9
+   ],
+   [
     "theke",
     "Person hinter der Theke Theke heißt es",
     314,
@@ -12044,36 +12366,20 @@
     8
    ],
    [
-    "pub",
-    "schon automatisch dabei und in einem Pub",
-    607,
-    613,
-    3.51,
-    7
-   ],
-   [
-    "kneipen",
-    "mal englische PUs mit deutschen Kneipen",
-    52,
-    58,
-    3.51,
-    5
+    "bier",
+    "und wie man in Deutschland Bier",
+    61,
+    68,
+    2.72,
+    41
    ],
    [
     "ausgeschenkt",
     "dieser Kneipe ausgeschenkt wird ja und",
     776,
     782,
-    2.73,
+    2.45,
     5
-   ],
-   [
-    "konntet",
-    "für heute ich hoffe ihr konntet es",
-    1118,
-    1123,
-    2.9,
-    4
    ],
    [
     "schräges",
@@ -12084,45 +12390,117 @@
     3
    ],
    [
-    "pupp",
-    "jetzt nicht alleine in den Pupp geht und",
-    420,
-    425,
-    2.0,
-    3
+    "kellner",
+    "kommt der Kellner zu dem Tisch oder die",
+    181,
+    189,
+    2.75,
+    2
    ]
   ],
   "kx": [
    [
-    "direkt",
-    "selbst an der Bar holen und dann direkt",
-    75,
-    81,
-    5.34,
-    12
+    "okay",
+    "Familie sprechen okay wie einige von",
+    27,
+    33,
+    4.97,
+    17
    ],
    [
-    "euch",
-    "euch vielleicht wissen habe ich lange in",
-    30,
-    35,
+    "kommt",
+    "was rauskommt kommt raus fast schon so",
+    22,
+    28,
     5.71,
-    11
+    16
    ],
    [
-    "bezahlen",
-    "bezahlen in Deutschland nicht es ist",
-    77,
-    84,
-    4.76,
+    "jeden",
+    "bezahlen muss das ist auf jeden Fall ein",
+    204,
+    209,
+    5.62,
+    16
+   ],
+   [
+    "willst",
+    "trinken willst ob alles okay ist und",
+    261,
+    266,
+    5.71,
+    14
+   ],
+   [
+    "natürlich",
+    "Stadtmitte oder so kannst natürlich auch",
+    297,
+    302,
+    5.62,
+    13
+   ],
+   [
+    "gibt",
+    "willkommen zurück heute gibt's mal wieder ein fortgeschrittenes Video das",
+    1,
+    8,
+    5.6,
+    13
+   ],
+   [
+    "unterschied",
+    "an mit Unterschied Nummer 1 in England",
+    70,
+    76,
+    4.52,
+    10
+   ],
+   [
+    "bestellst",
+    "du gehst an die Theke du bestellst dir",
+    365,
+    371,
+    4.43,
     8
    ],
    [
-    "trinken",
-    "mit deinen Freunden was trinken gehen",
-    83,
+    "runde",
+    "mal eine Runde übernimmt ne also dass",
+    431,
+    436,
+    4.43,
+    8
+   ],
+   [
+    "möchtest",
+    "Freitagabend in Deutschland du möchtest mit deinen Freunden was trinken gehen",
+    80,
     90,
-    4.76,
+    4.7,
+    7
+   ],
+   [
+    "nächste",
+    "holt und dann die nächste Runde da",
+    435,
+    440,
+    4.55,
+    6
+   ],
+   [
+    "freunden",
+    "als würde ich mit Freunden oder mit",
+    25,
+    31,
+    4.71,
+    5
+   ],
+   [
+    "toiletten",
+    "dann finde ich die Toiletten meistens",
+    1064,
+    1070,
+    4.13,
     7
    ],
    [
@@ -12134,6 +12512,14 @@
     7
    ],
    [
+    "treppe",
+    "sich die Toiletten meistens die Treppe",
+    1079,
+    1084,
+    4.19,
+    6
+   ],
+   [
     "eck",
     "schräges Eck ja gibt's wirklich schräges",
     92,
@@ -12142,27 +12528,67 @@
     6
    ],
    [
-    "bezahlst",
-    "Getränk bezahlst hast du mehr oder",
-    349,
-    356,
-    3.33,
+    "ausgeben",
+    "mal eine Runde ausgeben ne also man man",
+    447,
+    453,
+    4.07,
     4
    ],
    [
-    "bestellst",
-    "du gehst an die Theke du bestellst dir",
-    365,
-    371,
-    3.04,
-    4
+    "unfassbar",
+    "und auf der Theke sind einfach unfassbar",
+    662,
+    668,
+    4.06,
+    3
    ],
    [
-    "pubs",
-    "Servicegebühr aber in manchen Pubs vor",
-    621,
-    626,
-    2.81,
+    "letzten",
+    "eigentlich in dem letzten Teil schon",
+    512,
+    517,
+    3.58,
+    3
+   ],
+   [
+    "hallöchen",
+    "hallöchen hallöchen hallöchen und willkommen zurück heute gibt's mal",
+    0,
+    7,
+    3.1,
+    3
+   ],
+   [
+    "radler",
+    "Deutschland ist weil Radler wird wirklich nicht überall gesagt also ich",
+    747,
+    754,
+    3.59,
+    2
+   ],
+   [
+    "abonnieren",
+    "Kommentar da lassen abonnieren falls ihr",
+    1167,
+    1173,
+    3.51,
+    2
+   ],
+   [
+    "table",
+    "wenn man da table service also",
+    596,
+    602,
+    3.37,
+    2
+   ],
+   [
+    "limo",
+    "als ratler bezeichnet ist Bier und Limo",
+    741,
+    748,
+    3.23,
     2
    ],
    [
@@ -12172,19 +12598,60 @@
     109,
     2.58,
     2
+   ],
+   [
+    "zapfhähne",
+    "viele Zapfhähne na ja unfassbar viele",
+    664,
+    669,
+    2.52,
+    2
+   ],
+   [
+    "schlürfen",
+    "schaumwand schlürfen aber ja so ist das",
+    1046,
+    1051,
+    2.92,
+    1
+   ],
+   [
+    "weile",
+    "schon seit einer Weile da und der andere",
+    1012,
+    1017,
+    2.89,
+    1
+   ],
+   [
+    "randvoll",
+    "bekommst dann ist das Glas randvoll da",
+    916,
+    924,
+    2.88,
+    1
+   ],
+   [
+    "mitgekriegt",
+    "da was ihr nicht mitgekriegt habt aber",
+    1151,
+    1156,
+    2.81,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.09216734822271154,
+  "vocv": 2,
   "tx": "hallöchen hallöchen hallöchen und willkommen zurück heute gibt's mal wieder ein fortgeschrittenes Video das heißt ich werde heute ein bisschen schneller reden nein also ich werde heute ein bisschen schneller reden und die übliche Umgangssprache benutzen und na ja ich werde allgemein nicht mehr so da drauf achten was ich sage sondern das was rauskommt kommt raus fast schon so als würde ich mit Freunden oder mit Familie sprechen okay wie einige von euch vielleicht wissen habe ich lange in England gelebt und auch lange in Deutschland gelebt deswegen gibt es heute mal wieder ein Video wo ich … ne die Namen von den Paps in England und von den Kneipen in Deutschland ja aber ich wollte ja eigentlich anfangen eine ganz andere Szene darzustellen und zwar es ist Freitagabend du möchtest mit deinen Freunden in die Kneipe gehen und wie haben wir die Kneipe jetzt genannt schräges Eck okay ihr verabredet euch für 19 Uhr im schrägen Eck und dann kommt ihr an und was macht ihr wenn ihr in die Kneipe geht ihr sucht euch einen Tisch und ihr setzt euch hin und dann kommt der Kellner zu dem Tisch oder die Bedienung kommt zu dem Tisch und fragt euch was ihr trinken möchtet und dann bestellt ihr … die Aufmerksamkeit von der Bedienung versuchen zu bekommen und dann kommt die Bedienung und dann nimmt die Bedienung wieder die Bestellung auf und dann geht die Bedienung wieder zurück und ja aber in England wenn du dann ein zweites Getränk haben willst stehst du einfach auf gehst an die Bar und holst dir es und wenn da nicht viel los ist an der Bar ich meine wenn du jetzt in London bist so in der Stadtmitte oder so kannst natürlich auch sein dass du dann an der Bar warten musst aber eigentlich theoretisch kannst du dein Getränk sofort bekommen also du kannst dein Getränk dann … bestellst du einfach immer weiter und am Ende bekommst du dann den Gesamtbetrag am Ende wenn du gehen willst dann bezahlst du und wenn du jetzt nicht unbedingt die ganze Zeit mitgezählt hast wie viel du getrunken hast und was du getrunken hast und wie viel das kostet dann hast du eigentlich keinen Überblick darüber wie viel du dann am Ende bezahlen musst obwohl man ja natürlich auch dazu sagen muss dass man in England vor allem also wenn man jetzt nicht alleine in den Pupp geht und mit Freunden in den Pupp geht dass man ja eigentlich immer in Runden bezahlt also in England ist es ja … ich ja eigentlich in dem letzten Teil schon drei verschiedene Unterschiede glaube ich genannt habe aber gut und Unterschied Nummer 2 ist das Trinkgeld oder die Servicegebühr die es in England gibt also wir sind zurück in der was habe ich gesagt irgendwas mit Ecke im schrägen Eck Freitagabend du bist im schrägen Eck und hast ein paar kühle Getränke zu dir genommen und irgendwann wollt ihr gehen ihr wollt bezahlen ihr ruft natürlich wieder die Bedienung an den Tisch und dann sagt ihr wir würden gern zahlen und dann sagt die Bedienung ja okay ich komme gleich dann holt die Bedienung den … doch auch berechnet also wenn man jetzt in England in den Papp geht und nur was trinkt dann gibt man eigentlich kein Trinkgeld in Deutschland aber schon Unterschied Nummer 3 ist das Bier das in den Pubs oder in den Kneipen verkauft wird wenn ich an das Innere von einem Pub in England denke dann ja denke ich natürlich an ja Gemütlichkeit und irgendwie alles dunkel und so aber vor habe ich ein Bild von der Theke im Kopf und auf der Theke sind einfach unfassbar viele Zapfhähne na ja unfassbar viele vielleicht nicht aber auf jeden Fall mehrere es sei denn du bist in London in einem sehr großen … nicht ganz so da gibt es wie gesagt mehrere Biere und vorne an der Theke sind mehrere Zapfhähne mit dem Etikett vorne drauf sodass man sehen kann welches Bier in dieser Kneipe ausgeschenkt wird ja und dann sucht man sich sein Bier aus z.B fostes oder so und dann sagt man ja ein Pint von fostes also wenn du z.B als Deutscher nach England gehst und in einen Pub gehst und dann einfach nur sagst ein großes Bier bitte ja dann wirst du sehr wahrscheinlich noch gefragt welches Bier du denn möchtest genau also in England in einem Pub gibt es verschiedene Biere von denen man sich eins … warum ich verstehe es nicht warum muss der SCH da oben drauf und dann hat sie den Schaum runter gepustet und die Deutschen die das Bier ausgeschenkt haben haben nur so geguckt völlig fassungslos so hä was was passiert hier gerade ja sehr lustig also wenn du in England Bier in der Kneipe bekommst dann ist das Glas randvoll da ist kein Platz mehr für Schaum und selbst wenn der mal Schaum oben auf dem Bier sein sollte dann wird der vorher runter gemacht bevor er dann übergeben bevor das Bier dann übergeben wird aber ja wie gesagt der Schaum auf dem Bier die wunderschöne Schaumkrone auf dem … da kein Schaum oben drauf ist zweitens wird in Deutschland z.B die Schaumkrone als was Schönes gesehen das Bier sieht dann sehr schön aus und in England weiß ich nicht ob das der Fall ist und ohne Schaum muss man sich vor dem Trinken natürlich nicht durch eine schaumwand schlürfen aber ja so ist das okay dann kommen wir jetzt auch schon zu dem letzten Punkt zu dem letzten Unterschied den ich Euch heute mitteilen werde okay ein bisschen random ein bisschen willkürlich der letzte Punkt aber wenn ich in England in einen Pub gehe und ich muss auf die Toilette gehen dann finde ich die Toiletten … zu schauen wenn ihr aber diesem Video gut folgen konntet und gut verstanden hab was ich euch heute erzählt habe und ja vielleicht war da mal ein Wort hier oder da was ihr nicht mitgekriegt habt aber das ist auch okay dann ist das wahrscheinlich das richtige Level für euch auf jeden Fall wünsche ich euch jetzt noch einen schönen Tag und wenn ihr mir helfen wollt und mich irgendwie unterstützen wollt dann könnt ihr einmal auf den like bututton klicken einen Kommentar da lassen abonnieren falls ihr noch nicht abonniert habt und die Glocke aktivieren dann sage ich bis zum nächsten Mal und tschüss",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.09056603773584905,
-  "vocv": 2
+  "src": "auto"
  },
  "D5uPm7d3Udg": {
   "channel": "Natürlich German",
   "lang": "de",
-  "checked": "2026-11-22T16:41:59+00:00",
+  "checked": "2026-11-29T16:13:34+00:00",
   "title": "Can you guess the MOVIE? - super simple German│Total Beginner German",
   "duration": 1007,
   "published": "20230429",
@@ -12214,20 +12681,28 @@
     13
    ],
    [
-    "junge",
-    "älter als er der Junge hat einen Vater",
-    99,
-    111,
-    5.31,
-    11
-   ],
-   [
     "könig",
     "retten es gibt einen König es gibt einen",
     693,
     706,
     5.02,
     11
+   ],
+   [
+    "müssen",
+    "müssen eine Prinzessin eine Prinzessin retten es gibt einen König es gibt einen",
+    687,
+    706,
+    5.78,
+    10
+   ],
+   [
+    "junge",
+    "älter als er der Junge hat einen Vater",
+    99,
+    111,
+    4.7,
+    18
    ],
    [
     "prinzessin",
@@ -12246,12 +12721,166 @@
     8
    ],
    [
+    "reise",
+    "die zwei gehen auf eine lange Reise sie",
+    678,
+    694,
+    4.68,
+    7
+   ],
+   [
+    "nervig",
+    "boah nervig super nervig",
+    3,
+    12,
+    3.86,
+    5
+   ],
+   [
+    "wacht",
+    "wacht nicht auf die Familie wacht nicht",
+    371,
+    380,
+    3.77,
+    5
+   ],
+   [
+    "cousins",
+    "Cousins eine Cousine und Cousins insgesamt hat er fünf Cousinen und",
+    126,
+    142,
+    3.85,
+    4
+   ],
+   [
+    "cousine",
+    "Cousins eine Cousine und Cousins insgesamt hat er fünf Cousinen und",
+    126,
+    142,
+    3.75,
+    4
+   ],
+   [
+    "dachboden",
+    "Dachboden schlafen auf dem Dachboden so",
+    269,
+    278,
+    3.5,
+    4
+   ],
+   [
+    "haus",
+    "ist weg es gibt keinen Strom im Haus der",
+    341,
+    350,
+    3.56,
+    3
+   ],
+   [
+    "bewacht",
+    "bewacht die Burg wird von einem Drachen",
+    773,
+    785,
+    3.44,
+    2
+   ],
+   [
+    "hektisch",
+    "hektisch hektisch hin und her hin und",
+    415,
+    427,
+    3.4,
+    2
+   ],
+   [
+    "spass",
+    "",
+    0,
+    0,
+    2.84,
+    2
+   ]
+  ],
+  "kx": [
+   [
+    "person",
+    "Person eine männliche Person und diese",
+    545,
+    553,
+    5.29,
+    10
+   ],
+   [
+    "weg",
+    "Stromausfall der Strom ist weg die",
+    333,
+    342,
+    5.67,
+    9
+   ],
+   [
+    "gehen",
+    "die zwei gehen auf eine lange Reise sie",
+    678,
+    694,
+    5.65,
+    8
+   ],
+   [
+    "nein",
+    "funktioniert nicht nein der Wecker funktioniert nicht und am nächsten",
+    349,
+    362,
+    5.52,
+    7
+   ],
+   [
+    "allein",
+    "allein das gefällt dem Jungen gar nicht er hat",
+    277,
+    288,
+    5.34,
+    7
+   ],
+   [
+    "andere",
+    "ohne andere ohne andere Personen ohne",
+    561,
+    573,
+    5.0,
+    7
+   ],
+   [
+    "film",
+    "erraten viel Spaß Film Nummer eins es",
+    35,
+    43,
+    4.37,
+    7
+   ],
+   [
+    "mag",
+    "mag ihn nicht er findet ihn",
+    629,
+    639,
+    4.7,
+    6
+   ],
+   [
     "retten",
     "retten es gibt einen König es gibt einen",
     693,
     706,
     4.6,
     6
+   ],
+   [
+    "freunde",
+    "Freunde ohne Familie er liebt er liebt es alleine zu sein",
+    572,
+    592,
+    4.71,
+    5
    ],
    [
     "weihnachten",
@@ -12262,19 +12891,11 @@
     5
    ],
    [
-    "nervig",
-    "boah nervig super nervig",
-    3,
-    12,
-    3.86,
-    4
-   ],
-   [
-    "wacht",
-    "wacht nicht auf die Familie wacht nicht",
-    371,
-    380,
-    3.82,
+    "burg",
+    "Burg und diese Burg wird bewacht die Burg wird von einem Drachen",
+    767,
+    785,
+    4.38,
     4
    ],
    [
@@ -12294,85 +12915,11 @@
     3
    ],
    [
-    "dachboden",
-    "Dachboden schlafen auf dem Dachboden so",
-    269,
-    278,
-    3.5,
-    4
-   ],
-   [
-    "cousins",
-    "Cousins eine Cousine und Cousins insgesamt hat er fünf Cousinen und",
-    126,
-    142,
-    3.33,
-    4
-   ],
-   [
-    "möchtet",
-    "ihr hattet Spaß möchtet möchtet ihr mit",
-    961,
-    971,
-    3.44,
-    3
-   ],
-   [
-    "bewacht",
-    "bewacht die Burg wird von einem Drachen",
-    773,
-    785,
-    3.44,
-    2
-   ],
-   [
-    "cousinen",
-    "Tanten und Onkel und er hat Cousinen und",
-    120,
-    132,
-    2.94,
-    2
-   ]
-  ],
-  "kx": [
-   [
-    "weg",
-    "Stromausfall der Strom ist weg die",
-    333,
-    342,
-    5.67,
-    9
-   ],
-   [
-    "person",
-    "Person eine männliche Person und diese",
-    545,
-    553,
-    5.29,
-    8
-   ],
-   [
-    "burg",
-    "Burg und diese Burg wird bewacht die Burg wird von einem Drachen",
-    767,
-    785,
-    4.38,
-    4
-   ],
-   [
-    "heiraten",
-    "heiraten ja und die zwei müssen die Prinzessin",
-    706,
-    722,
-    4.26,
-    3
-   ],
-   [
-    "schläft",
-    "Familie schläft die Familie wacht nicht",
-    385,
-    396,
-    4.13,
+    "tanten",
+    "und eine Mutter und er hat auch Tanten",
+    114,
+    127,
+    4.18,
     2
    ],
    [
@@ -12384,20 +12931,68 @@
     2
    ],
    [
-    "hektisch",
-    "hektisch hektisch hin und her hin und",
-    415,
-    427,
-    3.4,
+    "geschwister",
+    "deine Geschwister ohne deine Geschwister ohne deine Cousine und deine Cousins",
+    252,
+    265,
+    4.07,
     2
    ],
    [
-    "tanten",
-    "und eine Mutter und er hat auch Tanten",
-    114,
-    127,
-    3.14,
+    "drachen",
+    "bewacht die Burg wird von einem Drachen",
+    773,
+    785,
+    3.94,
     2
+   ],
+   [
+    "erraten",
+    "erraten viel Spaß Film Nummer eins es",
+    35,
+    43,
+    3.55,
+    1
+   ],
+   [
+    "unruhig",
+    "die Mutter ist unruhig ich weiß nicht",
+    509,
+    518,
+    3.54,
+    1
+   ],
+   [
+    "elektrizität",
+    "Elektrizität ist weg es gibt keinen Strom im Haus der",
+    338,
+    350,
+    3.53,
+    1
+   ],
+   [
+    "egoistisch",
+    "egoistisch und Böse und Bach also",
+    737,
+    752,
+    3.48,
+    1
+   ],
+   [
+    "konversation",
+    "Konversation haben dann bucht eine Stunde auf meiner Webseite alles klar",
+    975,
+    992,
+    3.46,
+    1
+   ],
+   [
+    "stur",
+    "Nacht gibt es einen stur und der Sturm",
+    323,
+    334,
+    3.44,
+    1
    ],
    [
     "shrek",
@@ -12428,16 +13023,17 @@
     "klar es ist Shrek der tollkühne hält",
     949,
     962,
-    2.26,
+    2.31,
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.060829493087557605,
+  "vocv": 2,
   "tx": "er findet ihn boah nervig super nervig hallo willkommen zurück hier auf meinem YouTube-Kanal ich bin Anna und heute spielen wir ein Spiel heute müsst ihr Filme erraten viel Spaß Film Nummer eins es ist dezember in den Vereinigten Staaten von Amerika in den USA in dem Film geht es um einen kleinen Jungen er ist acht Jahre alt und er hat eine große Familie er hat zwei Brüder und zwei Schwestern 1 und 2 er ist der jüngste so er ist der jüngste seine Brüder und seine Schwestern sind älter vielleicht zehn oder 13 Jahre alt ja älter als er der Junge hat einen Vater und eine Mutter Mama und Papa … Vater und eine Mutter er hat einen Vater und eine Mutter und er hat auch Tanten Tanten und Onkel und er hat Cousinen und Cousins eine Cousine und Cousins insgesamt hat er fünf Cousinen und Cousins der Junge hat eine große Familie bald sehr bald ist Weihnachten bald ist der 25 oder der 24 Dezember bald ist Weihnachten die Familie will über Weihnachten nach Paris fahren nach Frankreich die Familie will Weihnachten in Paris feiern die Familie will über Weihnachten nach Paris fahren der Junge und sein großer Bruder sein großer Bruder streiten sich oft die zwei streiten sich sehr viel immer und … wieder streiten sie sich der Junge und sein großer Bruder streiten sich schon wieder und die Mutter und die Mutter wird böse die Mutter sagt hört auf hört auf euch zu streiten und die Mutter sagt zu dem Jungen so nicht mein Freund heute heute Nacht heute Nacht musst du komplett alleine schlafen alleine ohne deine Familie ohne deine Geschwister ohne deine Geschwister ohne deine Cousine und deine Cousins heute Nacht musst du oben auf dem Dachboden schlafen auf dem Dachboden so wie hier ganz allein das gefällt dem Jungen gar nicht er hat Angst vor dem Dachboden und der Junge sagt ich … ich hätte keine Familie ihr seid doof ich will keine Familie ich wünschte ich hätte keine Familie und die Mutter sagt pass auf was du dir wünschst und die Mutter macht die Tür zu in der Nacht gibt es einen stur und der Sturm führt zu einem Stromausfall der Strom ist weg die Elektrizität ist weg es gibt keinen Strom im Haus der Wecker der Wecker funktioniert nicht nein der Wecker funktioniert nicht und am nächsten Morgen am nächsten morgen klingelt der Wecker nicht und die Familie die Familie wacht nicht auf die Familie wacht nicht auf oh nein die Familie muss doch nach Paris fliegen aber … Familie schläft die Familie wacht nicht pünktlich auf die Mutter und der Vater wachen auf und sind ganz erschrocken oh nein wir sind zu spät schnell schnell schnell die ganze Familie hat Panik die ganze Familie läuft hektisch hektisch hin und her hin und her aber der Junge der Junge auf dem Dachboden hört nichts er schläft weiter und die ganze Familie vergisst den jungen sie denken nicht an den jungen sie packen schnell ihre ihre Koffer sie steigen schnell in die Autos und sie fahren zum Flughafen die Familie ist weg nur der Junge ist im Haus irgendwann wacht der Junge auf der Junge sucht … Familie aber die Familie ist weg und der Junge denkt cool meine Familie ist weg mein Wunsch hat sich erfüllt später sitzt die Familie im Flugzeug die Mutter die Mutter ist die Mutter ist unruhig ich weiß nicht irgendwas haben wir vergessen oder oh mein Gott Kevin und wisst ihr welcher Film das ist klar es ist Kevin allein zu Haus okay also Film Nummer 2 in diesem Film geht es um eine Person eine männliche Person und diese Person lebt hier ganz allein er lebt hier allein ohne andere ohne andere Personen ohne andere Leute ohne andere Personen ohne Freunde ohne Familie er liebt er liebt es … zu sein er hat keine Freunde er hat keine Familie er ist ganz allein doch dann trifft er eine andere Person er trifft eine andere Person ja er trifft oh hallo hallo ich bin Piep wer bist du er trifft eine andere Person diese Person ist auch allein er hat auch keine Freunde keine Freunde doch er mag ihn nicht er findet ihn nervig super nervig er redet viel der viel und er mag das nicht nein er mag Ruhe aber er geht nicht weg er geht nicht weg nein er bleibt er bleibt bei ihm denn er will einen Freund haben aber eher nicht die zwei gehen auf eine lange Reise sie müssen eine Prinzessin eine … retten es gibt einen König es gibt einen König in dem Land und der König will die Prinzessin heiraten ja und die zwei müssen die Prinzessin retten sie müssen die Prinzessin für ihn retten der König der König ist faul der König ist faul und arrogant und egoistisch und Böse und Bach also gehen die zwei auf eine lange Reise auf eine lange Reise um die Prinzessin zu retten für den König die Prinzessin lebt in einer Burg und diese Burg wird bewacht die Burg wird von einem Drachen bewacht von einem Drachen die Rettung ist gefährlich aber die zwei schaffen es sie können die Prinzessin … sie schaffen es sie retten die Prinzessin und jetzt ist der Drache der Drache in der Burg ganz allein und jetzt müssen die drei auf die lange Reise zurückgehen zurück zurück zum König der König wartet wo ist meine Prinzessin okay die drei gehen also auf den Weg Sie gehen auf den langen Weg zurück und er und die Prinzessin streiten sie streiten sich oft sie streiten sich viel du bist doof nein du bist doof aber auf der langen Reise zurück auf der langen Reise zurück verlieben verlieben sie sich sie verlieben sich ineinander und er ja die die nervige Person er und er werden Freunde auf der … Reise alles gut aber nein erstens hat die Prinzessin ein geheimes und zweitens muss die Prinzessin den König heiraten tamtamt ja gut aber am Ende hat er kein Problem mit ihrem Geheimnis und sie muss auch nicht den König heiraten also alles gut ach ja und das ist ein Oger und das ist ein Esel na habt ihr eine Idee welcher Film das ist klar es ist Shrek der tollkühne hält alles klar das was für heute ich hoffe ihr hattet Spaß möchtet möchtet ihr mit mir sprechen möchtet ihr mit mir eine Konversation haben dann bucht eine Stunde auf meiner Webseite alles klar dann bis zum nächsten Mal tschüss",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.06133828996282528,
-  "vocv": 2
+  "src": "auto"
  },
  "p0aJuplT72M": {
   "channel": "Authentic German Learning",
@@ -31102,7 +31698,7 @@
  "yduENVCk728": {
   "channel": "MrWissen2go",
   "lang": "de",
-  "checked": "2026-11-22T05:31:38+00:00",
+  "checked": "2026-11-29T15:58:27+00:00",
   "title": "Niederlage für Trump und Republikaner bei Midterms! Und jetzt? | #analyse",
   "duration": 762,
   "published": "20261104",
@@ -31116,6 +31712,14 @@
   "tokens": 2075,
   "kw": [
    [
+    "präsident",
+    "in der politischen Karriere von US-Präsident Donald Trump.",
+    1,
+    5,
+    4.97,
+    17
+   ],
+   [
     "usa",
     "Bei den Zwischenwahlen, den sogenannten Midterms in den USA,",
     4,
@@ -31124,28 +31728,20 @@
     14
    ],
    [
-    "präsident",
-    "in der politischen Karriere von US-Präsident Donald Trump.",
-    1,
-    5,
-    4.97,
-    9
-   ],
-   [
-    "könnte",
-    "Und welche Folgen könnte das haben?",
-    19,
-    21,
-    5.69,
-    6
+    "gab",
+    "Eine Sensation gab es zum Beispiel in Texas,",
+    252,
+    256,
+    5.6,
+    10
    ],
    [
     "beiden",
     "dass die Demokraten in beiden Kammern die Mehrheit erobert haben.",
     79,
     84,
-    5.58,
-    6
+    5.38,
+    9
    ],
    [
     "trump",
@@ -31169,23 +31765,15 @@
     10,
     16,
     4.23,
-    17
+    18
    ],
    [
-    "mehrheit",
-    "die Mehrheit, künftig werden es die Demokraten sein.",
-    69,
-    72,
-    4.73,
-    10
-   ],
-   [
-    "demokraten",
-    "die Demokraten gewinnen im Repräsentantenhaus und im Senat.",
-    38,
-    43,
-    4.0,
-    13
+    "senat",
+    "Sowohl im Senat als auch im Repräsentantenhaus.",
+    12,
+    16,
+    4.25,
+    11
    ],
    [
     "republikaner",
@@ -31193,15 +31781,23 @@
     8,
     11,
     3.86,
-    11
+    17
    ],
    [
     "kammern",
     "beide Kammern im Kongress. Sowohl im Senat als auch im Repräsentantenhaus.",
     10,
     16,
-    3.6,
-    10
+    4.18,
+    11
+   ],
+   [
+    "bundesstaaten",
+    "wobei aus bevölkerungsreichen Bundesstaaten mehr Abgeordnete kommen als aus kleineren.",
+    118,
+    124,
+    3.9,
+    6
    ],
    [
     "amtszeit",
@@ -31212,6 +31808,14 @@
     4
    ],
    [
+    "demokraten",
+    "die Demokraten gewinnen im Repräsentantenhaus und im Senat.",
+    38,
+    43,
+    3.37,
+    14
+   ],
+   [
     "repräsentantenhaus",
     "Sowohl im Senat als auch im Repräsentantenhaus.",
     12,
@@ -31220,28 +31824,20 @@
     11
    ],
    [
-    "republikanern",
-    "Das, was Donald Trump und den Republikanern jetzt passiert ist,",
-    226,
-    230,
-    3.1,
-    6
-   ],
-   [
-    "bundesstaaten",
-    "wobei aus bevölkerungsreichen Bundesstaaten mehr Abgeordnete kommen als aus kleineren.",
-    118,
-    124,
-    3.53,
-    4
-   ],
-   [
-    "senatoren",
-    "stellt jeder Bundesstaat genau zwei Senatoren.",
-    125,
-    128,
-    3.42,
+    "präsidentschaftswahl",
+    "Das könnte für die nächste US-Präsidentschaftswahl",
+    692,
+    696,
+    3.28,
     3
+   ],
+   [
+    "spekulationen",
+    "Und es gab schon im Vorfeld der Wahlen jetzt Spekulationen,",
+    610,
+    614,
+    3.59,
+    2
    ],
    [
     "midterms",
@@ -31260,6 +31856,216 @@
     6
    ],
    [
+    "republikanische",
+    "der republikanische US-Präsident Donald Trump. Dessen Zustimmungswerte in den Vereinigten Staaten",
+    300,
+    307,
+    2.59,
+    3
+   ],
+   [
+    "aussenpolitischen",
+    "",
+    0,
+    0,
+    2.98,
+    2
+   ]
+  ],
+  "kx": [
+   [
+    "gesagt",
+    "Wie vorhin schon gesagt, noch ist nicht alles ausgezählt.",
+    75,
+    78,
+    5.68,
+    8
+   ],
+   [
+    "wahl",
+    "Das wird nach dieser Wahl anders sein.",
+    197,
+    200,
+    5.19,
+    8
+   ],
+   [
+    "ergebnis",
+    "Was ist da genau passiert? Womit hängt das Ergebnis zusammen?",
+    16,
+    20,
+    4.99,
+    8
+   ],
+   [
+    "weitere",
+    "Dazu kommen weitere bisher lange von den Republikanern dominierte Staaten",
+    271,
+    275,
+    5.4,
+    7
+   ],
+   [
+    "wichtige",
+    "wichtige Personalentscheidungen wie Minister oder Richter.",
+    155,
+    159,
+    5.29,
+    7
+   ],
+   [
+    "kommen",
+    "Damit kommen wir zur ersten Frage, ganz einfach:",
+    48,
+    51,
+    5.71,
+    6
+   ],
+   [
+    "mehrheit",
+    "die Mehrheit, künftig werden es die Demokraten sein.",
+    69,
+    72,
+    4.73,
+    10
+   ],
+   [
+    "möchte",
+    "Wenn der US-Präsident Gesetze auf den Weg bringen möchte,",
+    540,
+    544,
+    4.7,
+    4
+   ],
+   [
+    "politische",
+    "haben viele politische Rechte. Und sie sind auch dafür da, den Präsidenten zu kontrollieren.",
+    173,
+    178,
+    4.61,
+    4
+   ],
+   [
+    "nächste",
+    "Das könnte für die nächste US-Präsidentschaftswahl",
+    692,
+    696,
+    4.55,
+    4
+   ],
+   [
+    "niederlage",
+    "Die Niederlage heute für die Republikaner",
+    236,
+    239,
+    4.47,
+    4
+   ],
+   [
+    "künftig",
+    "die Mehrheit, künftig werden es die Demokraten sein.",
+    69,
+    72,
+    4.37,
+    4
+   ],
+   [
+    "vorfeld",
+    "die im Vorfeld versucht hatten, sich möglichst stark von Trump zu distanzieren.",
+    479,
+    483,
+    4.16,
+    3
+   ],
+   [
+    "senatoren",
+    "stellt jeder Bundesstaat genau zwei Senatoren.",
+    125,
+    128,
+    3.98,
+    3
+   ],
+   [
+    "zweiten",
+    "Und in der zweiten Kammer, im Senat,",
+    123,
+    126,
+    3.98,
+    3
+   ],
+   [
+    "einzelnen",
+    "Noch sind nicht in jedem einzelnen US-Bundesstaat",
+    29,
+    33,
+    4.19,
+    2
+   ],
+   [
+    "regionale",
+    "Natürlich gab es viele regionale, viele individuelle Gründe,",
+    286,
+    290,
+    4.16,
+    2
+   ],
+   [
+    "arbeitsplätze",
+    "Nämlich die Inflation und Preisentwicklung, Arbeitsplätze,",
+    398,
+    403,
+    4.14,
+    2
+   ],
+   [
+    "carolina",
+    "Oder in South Carolina, wo Donald Trump bei den Präsidentschaftswahlen 2024",
+    265,
+    270,
+    3.56,
+    2
+   ],
+   [
+    "vereinigten",
+    "sondern im Kongress, dem Parlament der Vereinigten Staaten,",
+    59,
+    63,
+    3.38,
+    2
+   ],
+   [
+    "zeitfenster",
+    "Das Zeitfenster für wichtige Entscheidungen für Donald Trump ist klein.",
+    595,
+    600,
+    3.24,
+    2
+   ],
+   [
+    "symbolischen",
+    "Vielleicht auch nur aus symbolischen Gründen.",
+    687,
+    690,
+    3.59,
+    1
+   ],
+   [
+    "beliebte",
+    "und beliebte Politikerinnen und Politiker aufgestellt hat.",
+    503,
+    507,
+    3.58,
+    1
+   ],
+   [
+    "sensation",
+    "Eine Sensation gab es zum Beispiel in Texas,",
+    252,
+    256,
+    3.58,
+    1
+   ],
+   [
     "zweidrittelmehrheit",
     "braucht es im Senat eine Zweidrittelmehrheit,",
     166,
@@ -31274,79 +32080,13 @@
     49,
     2.71,
     2
-   ]
-  ],
-  "kx": [
-   [
-    "beispiel",
-    "Eine Sensation gab es zum Beispiel in Texas,",
-    252,
-    256,
-    5.35,
-    6
    ],
    [
-    "bisher",
-    "Dort hatten bisher die Republikaner, die Partei von Donald Trump,",
-    66,
-    69,
-    5.26,
-    6
-   ],
-   [
-    "senat",
-    "Sowohl im Senat als auch im Repräsentantenhaus.",
-    12,
-    16,
-    4.25,
-    10
-   ],
-   [
-    "präsidenten",
-    "in der Mitte der Amtszeit eines US-Präsidenten statt.",
-    95,
-    98,
-    4.58,
-    8
-   ],
-   [
-    "vorfeld",
-    "die im Vorfeld versucht hatten, sich möglichst stark von Trump zu distanzieren.",
-    479,
-    483,
-    4.16,
-    3
-   ],
-   [
-    "arbeitsplätze",
-    "Nämlich die Inflation und Preisentwicklung, Arbeitsplätze,",
-    398,
-    403,
-    4.19,
-    2
-   ],
-   [
-    "carolina",
-    "Oder in South Carolina, wo Donald Trump bei den Präsidentschaftswahlen 2024",
-    265,
-    270,
-    3.56,
-    2
-   ],
-   [
-    "republikanische",
-    "der republikanische US-Präsident Donald Trump. Dessen Zustimmungswerte in den Vereinigten Staaten",
-    300,
-    307,
-    3.29,
-    2
-   ],
-   [
-    "personalentscheidungen",
-    "wichtige Personalentscheidungen wie Minister oder Richter.",
-    155,
-    159,
-    2.46,
+    "ausgezählt",
+    "alle Stimmen ausgezählt. Aber zum jetzigen Zeitpunkt steht schon fest:",
+    32,
+    36,
+    2.69,
     2
    ],
    [
@@ -31356,14 +32096,31 @@
     307,
     2.21,
     2
+   ],
+   [
+    "mittwochmorgen",
+    "Ich drehe dieses Video hier am frühen Mittwochmorgen.",
+    27,
+    30,
+    2.89,
+    1
+   ],
+   [
+    "einwanderungspolitik",
+    "Mehr Zustimmung bekommen seine Einwanderungspolitik und seine Politik, was die Bekämpfung von Verbrechen angeht.",
+    425,
+    432,
+    2.88,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.1108433734939759,
+  "vocv": 2,
   "tx": "Es ist eine der schwersten Niederlagen in der politischen Karriere von US-Präsident Donald Trump. Bei den Zwischenwahlen, den sogenannten Midterms in den USA, verliert seine Partei, verlieren die Republikaner beide Kammern im Kongress. Sowohl im Senat als auch im Repräsentantenhaus. Was ist da genau passiert? Womit hängt das Ergebnis zusammen? Und welche Folgen könnte das haben? Mehr dazu jetzt. (Helle Klänge) Zu Beginn, wie so oft an dieser Stelle, ein kurzer Hinweis. Ich drehe dieses Video hier am frühen Mittwochmorgen. Noch sind nicht in jedem einzelnen US-Bundesstaat alle Stimmen … ist, dass die Demokraten in beiden Kammern die Mehrheit erobert haben. Das steht jetzt schon fest. Herausgekommen ist das bei den Zwischenwahlen in den USA. Die haben gestern stattgefunden, heute kommen die Ergebnisse rein. Und diese Wahlen werden auch Midterms genannt. Was ist das? Die Midterms finden etwa in der Mitte der Amtszeit eines US-Präsidenten statt. Es sind Wahlen, bei denen viele Positionen im Land neu besetzt werden. Konkret das komplette Repräsentantenhaus, ein Drittel des Senats, mehrere Gouverneursämter und viele Sitze in regionalen und kommunalen Parlamenten. Das … zur Einleitung von Amtsenthebungsverfahren eines US-Präsidenten eine einfache Mehrheit reicht, braucht es im Senat eine Zweidrittelmehrheit, um den Präsidenten tatsächlich abzusetzen. Das heißt, die beiden Kammern haben viele politische Rechte. Und sie sind auch dafür da, den Präsidenten zu kontrollieren. \"Checks and Balances\" wird das in den USA genannt. Es ist also wichtig für einen Präsidenten, den Kongress auf seiner Seite zu haben. Bisher hatten die Republikaner in beiden Kammern eine knappe Mehrheit. Donald Trump konnte also durchregieren und hatte mehr oder weniger freie … bisher selten dagewesen. Nämlich vor allem deshalb, weil die Demokraten gleich in mehreren Bundesstaaten Senatssitze gewonnen haben, die eigentlich als klassisch republikanisch gelten. Eine Sensation gab es zum Beispiel in Texas, wo der konservative Demokrat James Talarico die Mehrheit bekommen hat. Es ist das erste Mal seit 38 Jahren, dass in Texas ein Kandidat von den Demokraten gewinnen konnte. Oder in South Carolina, wo Donald Trump bei den Präsidentschaftswahlen 2024 noch knapp 60 Prozent geholt hatte. Dazu kommen weitere bisher lange von den Republikanern dominierte Staaten wie Kansas, … aus, den wir heute mit positiven Dingen wie dem Marshallplan oder der Berliner Luftbrücke verbinden, der wegen des Koreakriegs, Korruptionsskandalen in seiner Regierung und anderen Problemen allerdings 1952 bei nur noch 32 Prozent lag. Nur noch unterboten von Richard Nixon, der 1974 über den Watergate-Skandal gestolpert und als bisher einziger US-Präsident zurückgetreten war. Das als kurzer historischer Ausflug. Also, die aktuellen Zustimmungswerte von Donald Trump sind zwar nicht wirklich gut, allerdings gab es auch schon Präsidenten vor ihm, die ähnlich oder noch schlechter dastanden. … Die Menschen in den USA treibt um, dass Produkte immer teurer werden, dass Arbeitsplätze wegfallen, oder dass sie nicht genau wissen, wie sie Rechnungen vom Arzt bezahlen sollen. In all diesen Bereichen schneidet Donald Trump unterm Strich eher schlecht ab. Auch wenn die Wirtschaft im Aufwind ist. Mehr Zustimmung bekommen seine Einwanderungspolitik und seine Politik, was die Bekämpfung von Verbrechen angeht. Aber insgesamt sieht es bei den für die US-Amerikaner zentralen Themen nicht gut aus für Donald Trump. Dabei muss man auch sagen, einige der Probleme, wie hohe Spritpreise zum … Unabhängigkeit von Trump betont hatte, am Ende aber trotzdem in Maine keine Mehrheit bekommen konnte. Meinungsforscher in den USA sind sich deshalb nach der Wahl sicher, der große Sieg jetzt für die Demokraten kommt nicht unbedingt nur daher, dass die Partei so viele starke und beliebte Politikerinnen und Politiker aufgestellt hat. Es war keine eindeutige Wahl pro Demokraten, sondern es war viel eher eine Wahl gegen die Republikaner. Durchgesetzt hat sich am Ende die Unzufriedenheit mit US-Präsident Donald Trump und auch mit seiner Partei. Auch das ist eine wichtige Erkenntnis jetzt bei … Beispiel beim Haushalt oder bei anderen wichtigen Gesetzen, die Donald Trump eventuell auf den Weg bringen möchte. Trump kann zwar mit Dekreten regieren, aber die sind nur eingeschränkt. Und wenn er dauerhaft wirklich etwas verändern möchte, dann braucht er den Kongress, und dann braucht er auch die Mitwirkung des Kongresses. Und das wird künftig enorm schwierig. Also, die nächsten zwei Jahre werden für Donald Trump nicht unbedingt einfacher. Der zweite Punkt hängt direkt damit zusammen. Das Zeitfenster für wichtige Entscheidungen für Donald Trump ist klein. Anfang Januar 2027 setzt sich der … Amtsenthebungsverfahren überstanden. Jetzt könnte es, dazu gibt es viele Spekulationen, möglicherweise ein drittes Amtsenthebungsverfahren gegen ihn geben. Im Repräsentantenhaus können die Demokraten das auf den Weg bringen, aber sie bräuchten, wie erwähnt, im Senat eine Zweidrittelmehrheit, und die werden sie auch künftig nicht haben. Das heißt, sie müssten Senatoren der Republikaner für sich und für diese Initiative gewinnen und könnten dann Donald Trump des Amtes entheben. Ob das am Ende gelingt, das steht völlig in den Sternen. Aber es ist nicht ausgeschlossen, dass die Demokraten … das Ergebnis der Wahl an, schreibt aber zum Beispiel in seinem Netzwerk True Social sinngemäß, hätte er auf dem Wahlzettel gestanden, dann wäre es ein erdrutschartiger Sieg für Donald Trump gewesen. Er trennt also sich als Person und sich als US-Präsident vom Ergebnis der Republikaner. Weitere Infos, aktuelle Zahlen erfahrt ihr, wie gesagt, über den Link in der Infobox und in den Kommentaren. Neben mir findet ihr noch zwei weitere Videos rund um Donald Trump und die USA und auch rund um die Midterms. Schaut gerne mal rein. Danke fürs Zuschauen, bis zum nächsten Mal. © funk - von ARD und ZDF",
   "gist": "s",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.11210762331838565,
-  "vocv": 2
+  "src": "cc"
  },
  "K6R74mqE8P4": {
   "channel": "Deutsch mit Marija",
@@ -38449,7 +39206,7 @@
  "pFurq2StcwQ": {
   "channel": "Deutsch verstehen",
   "lang": "de",
-  "checked": "2026-11-22T06:01:10+00:00",
+  "checked": "2026-11-29T16:24:48+00:00",
   "title": "Mia geht zur Schule in 2021",
   "duration": 631,
   "published": "20261108",
@@ -38462,6 +39219,14 @@
   "speech_s": 565.2,
   "tokens": 1546,
   "kw": [
+   [
+    "will",
+    "Sei leise! Ich will schlafen! Wie wecke ich Mia auf?",
+    22,
+    26,
+    5.71,
+    23
+   ],
    [
     "maria",
     "Was geht dich das an, Maria?",
@@ -38487,14 +39252,6 @@
     18
    ],
    [
-    "wahrheit",
-    "Ich sage die Wahrheit! Du wolltest bei mir abschreiben!",
-    379,
-    383,
-    4.94,
-    16
-   ],
-   [
     "schmidt",
     "Merkt das Herr Schmidt nicht? Nein, wir sehen fast gleich aus!",
     62,
@@ -38507,23 +39264,23 @@
     "Ich schreibe den Test für dich!",
     60,
     62,
-    4.74,
+    4.37,
     12
    ],
    [
-    "single",
-    "Da ist eine Single Mutter! Wo? Ich bin ein Single Lehrer!",
-    329,
-    334,
-    4.56,
-    3
+    "bitte",
+    "Bitte mach keinen Unsinn in der Klasse!",
+    143,
+    146,
+    4.51,
+    6
    ],
    [
-    "wach",
-    "Wach auf, Mia! Du schreibst gleich einen Mathetest!",
-    0,
-    4,
-    4.46,
+    "minuten",
+    "Es klingelt in 5 Minuten! Kannst du mich fahren?",
+    5,
+    9,
+    4.79,
     3
    ],
    [
@@ -38535,28 +39292,28 @@
     43
    ],
    [
-    "freundinnen",
-    "Hä? Wir sind doch beste Freundinnen!",
-    194,
-    197,
-    4.05,
-    5
-   ],
-   [
-    "wolltest",
-    "Ich sage die Wahrheit! Du wolltest bei mir abschreiben!",
-    379,
-    383,
-    4.04,
+    "klingelt",
+    "Es klingelt in 5 Minuten! Kannst du mich fahren?",
+    5,
+    9,
+    3.69,
     4
    ],
    [
-    "redest",
-    "Wie redest du mit mir? Ich bin ein Lehrer!",
-    175,
-    178,
-    3.93,
-    4
+    "klauen",
+    "Aber du wirst mir Emre bald klauen wollen!",
+    524,
+    528,
+    4.0,
+    3
+   ],
+   [
+    "döner",
+    "Mia, es gibt Döner mit Bubble Tea!",
+    25,
+    29,
+    3.77,
+    3
    ],
    [
     "abschreiben",
@@ -38564,7 +39321,23 @@
     307,
     312,
     3.32,
-    6
+    8
+   ],
+   [
+    "hause",
+    "Nein, die 7c darf nach Hause gehen!",
+    439,
+    442,
+    3.56,
+    4
+   ],
+   [
+    "gespannt",
+    "Ich bin gespannt auf meine Klasse von 2021!",
+    158,
+    163,
+    3.45,
+    2
    ],
    [
     "tea",
@@ -38572,14 +39345,6 @@
     25,
     29,
     3.44,
-    2
-   ],
-   [
-    "bubble",
-    "Mia, es gibt Döner mit Bubble Tea!",
-    25,
-    29,
-    3.41,
     2
    ],
    [
@@ -38605,9 +39370,33 @@
     210,
     2.96,
     2
+   ],
+   [
+    "geschummelt",
+    "Also hast du beim Test geschummelt, Mia!",
+    586,
+    589,
+    2.95,
+    2
    ]
   ],
   "kx": [
+   [
+    "sagen",
+    "Willst du etwas sagen, Max? Äh, nein!",
+    69,
+    72,
+    5.68,
+    16
+   ],
+   [
+    "wahrheit",
+    "Ich sage die Wahrheit! Du wolltest bei mir abschreiben!",
+    379,
+    383,
+    4.94,
+    16
+   ],
    [
     "warum",
     "Warum redest du so mit mir?",
@@ -38617,100 +39406,229 @@
     11
    ],
    [
-    "hast",
-    "Was hast du denn? Ich schreibe gleich einen Mathetest!",
-    41,
-    45,
-    5.75,
+    "geht",
+    "Gut, das geht noch! Krass, dass du in die 11. Klasse gekommen bist!",
+    103,
+    108,
+    5.65,
+    11
+   ],
+   [
+    "muss",
+    "Mia muss heute nachsitzen! Sie kommt also später nach Hause!",
+    489,
+    494,
+    5.78,
+    10
+   ],
+   [
+    "getan",
+    "Warum habt ihr das getan? Maria hat gesagt, ich soll ihre Aufgaben machen!",
+    370,
+    376,
+    5.58,
     9
    ],
    [
-    "schreibe",
-    "Ich schreibe gleich einen Mathetest! Ja, und?",
-    42,
-    46,
-    4.38,
+    "single",
+    "Da ist eine Single Mutter! Wo? Ich bin ein Single Lehrer!",
+    329,
+    334,
+    4.56,
     3
    ],
    [
-    "aufgaben",
-    "Warum sind die Aufgaben so schwer, Herr Schmidt?",
-    276,
-    280,
-    4.79,
+    "wach",
+    "Wach auf, Mia! Du schreibst gleich einen Mathetest!",
+    0,
+    4,
+    4.46,
+    3
+   ],
+   [
+    "passiert",
+    "Was passiert denn dann? Ich bekomme 6 Monate Hausarrest!",
+    49,
+    54,
+    4.78,
     2
    ],
    [
-    "klauen",
-    "Aber du wirst mir Emre bald klauen wollen!",
-    524,
-    528,
-    4.0,
-    3
+    "bus",
+    "Fahr mit dem Bus! Und nimm Mia 2026 mit!",
+    12,
+    17,
+    4.72,
+    2
    ],
    [
-    "döner",
+    "jungen",
+    "Ich habe noch nie einen Jungen getroffen!",
+    519,
+    522,
+    4.7,
+    2
+   ],
+   [
+    "hoffe",
+    "Ich hoffe, Mia aus 2026 schafft den Test!",
+    268,
+    273,
+    4.67,
+    2
+   ],
+   [
+    "toilette",
+    "Äh, eben auf der Toilette! Bist du abgehauen?",
+    477,
+    481,
+    4.13,
+    2
+   ],
+   [
+    "frech",
+    "Mia war schon immer frech! Aber so frech war sie noch nie..",
+    242,
+    246,
+    3.84,
+    2
+   ],
+   [
+    "blick",
+    "Ich habe euch genau im Blick!",
+    325,
+    328,
+    4.17,
+    1
+   ],
+   [
+    "erledigt",
+    "Ich bin erledigt! Warum sind die Aufgaben so schwer, Herr Schmidt?",
+    275,
+    280,
+    4.17,
+    1
+   ],
+   [
+    "anziehen",
+    "Nein, ich kann anziehen was ich will!",
+    80,
+    83,
+    4.16,
+    1
+   ],
+   [
+    "part",
+    "Gib einen Daumen, wenn du Part 4 willst!",
+    626,
+    629,
+    4.15,
+    1
+   ],
+   [
+    "bubble",
     "Mia, es gibt Döner mit Bubble Tea!",
     25,
     29,
-    3.77,
-    3
-   ],
-   [
-    "abgeschrieben",
-    "Ich will die Wahrheit wissen, wer vom wem abgeschrieben hat!",
-    446,
-    450,
-    3.42,
-    1
-   ],
-   [
-    "geklingelt",
-    "Es hat geklingelt! Ich hoffe, es ist alles gut gegangen!",
-    363,
-    368,
-    3.3,
-    1
+    3.41,
+    2
    ],
    [
     "chill",
     "Chill mal, Schmidti! Mia hat Herr Schmidt Schmidti genannt!",
     169,
     173,
+    3.29,
+    2
+   ],
+   [
+    "umgekehrt",
+    "Nein! Das war genau umgekehrt! Bitte glauben Sie mir, Herr Schmidt!",
+    382,
+    388,
+    3.32,
+    1
+   ],
+   [
+    "anhat",
+    "Schaut mal, was Mia anhat! Süß, oder?",
+    164,
+    168,
+    3.29,
+    1
+   ],
+   [
+    "hausarrest",
+    "Ich bekomme 6 Monate Hausarrest! Papa 2021 übertreibt echt!",
+    50,
+    57,
     3.27,
     1
    ],
    [
-    "schummeln",
-    "Sonst weiß Herr Schmidt, dass wir schummeln beim Test!",
-    136,
-    140,
+    "schiefgegangen",
+    "Oh nein! Etwas ist schiefgegangen! Was meinst du?",
+    484,
+    489,
+    3.27,
+    1
+   ],
+   [
+    "schultasche",
+    "Brauchen wir keine Schultasche? Nur Streber nehmen Schultaschen mit!",
+    96,
+    101,
+    2.59,
+    2
+   ],
+   [
+    "stress",
+    "Weil du wieder Stress willst mit mir!",
+    192,
+    195,
     2.95,
     1
    ],
    [
-    "wecke",
-    "Wie wecke ich Mia auf? Mia, es gibt Döner mit Bubble Tea!",
-    24,
-    29,
-    2.85,
+    "spass",
+    "",
+    0,
+    0,
+    2.84,
     1
    ],
    [
-    "gechillt",
-    "Verdammt! Herr Schmidt war ja früher nicht so gechillt!",
-    178,
-    182,
-    2.83,
+    "lügnerin",
+    "Nein, du Lügnerin! Was ist los mit dir?",
+    401,
+    405,
+    2.76,
+    1
+   ],
+   [
+    "fuss",
+    "",
+    0,
+    0,
+    2.63,
+    1
+   ],
+   [
+    "aylin",
+    "Oh! Lange nicht gesehen, Aylin! Wie redest du mit mir?",
+    173,
+    177,
+    2.55,
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.08538163001293661,
+  "vocv": 2,
   "tx": "Wach auf, Mia! Du schreibst gleich einen Mathetest! Was schreist du so? Es klingelt in 5 Minuten! Kannst du mich fahren? Nein, ich komme zu spät zur Arbeit! Fahr mit dem Bus! Und nimm Mia 2026 mit! Wach auf, Mia! Jetzt wach auf! Was stimmt nicht mit dieser Mia, Alter? Sei leise! Ich will schlafen! Wie wecke ich Mia auf? Mia, es gibt Döner mit Bubble Tea! Döner mit Bubble Tea? Das ist so verrückt, Alter! Steh schnell auf, Mia! Dein Fuß riecht nach Käse! Zieh dich an! Wir müssen fahren! Ich will nicht zur Schule in 2021! Was hast du denn? Ich schreibe gleich einen Mathetest! Ja, und? Dieser … Haha! Willst du etwas sagen, Max? Äh, nein! Los, lass uns zur Schule fahren! Danke, Mia! Los, wir ziehen uns schnell um! Ist dein Outfit nicht zu heiß für die Schule? Nein, ich kann anziehen was ich will! 2026 ist echt krass! Sei froh, dass ich nicht nackt gehe! Wir sehen uns später, Max! Okay, ich versuche herauszufinden, wie wir Mama retten können! Okay, gut! Lass uns gehen! Brauchen wir keine Schultasche? Nur Streber nehmen Schultaschen mit! Wir sind schon 20 Minuten zu spät! Gut, das geht noch! Krass, dass du in die 11. Klasse gekommen bist! Da kommt der Bus! Willst du etwas über … ohne mich reingehen! Sonst weiß Herr Schmidt, dass wir schummeln beim Test! Dann warte auf mich hier! Ich schreibe schnell den Test! Bitte mach keinen Unsinn in der Klasse! Das würde ich niemals machen! Gut! Ich will nicht nachsitzen wegen dir! Wann wechseln wir wieder? Direkt nach dem Test bitte, also wenn es klingelt! Okay, bis später! Ich bin gespannt auf meine Klasse von 2021! Halle, alte Klasse! Schaut mal, was Mia anhat! Süß, oder? Du bist zu spät, Mia! Chill mal, Schmidti! Mia hat Herr Schmidt Schmidti genannt! Oh! Lange nicht gesehen, Aylin! Wie redest du mit mir? Ich bin ein … vergessen! Was hast du vergessen? Äh, nichts! Das war nur Spaß, Maria! Also sind wir noch beste Freundinnen? Ja klar, Maria! Wo sind eigentlich Emre und Fatima? Wer sind Emre und Fatima? Setz dich sofort hin! Wir schreiben gerade den Test! Lol! Du bekommst jetzt auch deinen Test! Ihr habt jetzt noch 30 Minuten! Ich habe nichtmal angefangen! Du bist ja auch zu spät gekommen! Warum sind Sie so streng? Ich möchte, dass ihr gut in der Schule seid! Herr Schmidt aus 2026 ist besser! Dem ist mittlerweile alles egal! Was redest du da? Ich werde niemals so ein schlechter Lehrer werden! Haha! Dann … So, dann wollen wir mal diesen Test schreiben! Das wird so einfach! Das ist so einfach! Ich hoffe, Mia aus 2026 schafft den Test! Ja, bestimmt! Sie ist doch 11. Klässlerin! Ich bin erledigt! Warum sind die Aufgaben so schwer, Herr Schmidt? Wir haben das alles geübt, Mia! Ja, vor 5 Jahren oder so! Vor 5 Jahren warst du in der Grundschule! Nö, ich war in der 7. Klasse! Und in Klasse 11 rechnen wir jetzt mit Buchstaben! Vielleicht sollte ich YouTuber oder so werden! Dann sehe ich Mia nie wieder! Nein! Diese Schüler brauchen mich! Mia darf keine 6 bekommen! Du bist doch Mia, du Verrückte! Wer … Danke, meine Süße! Das war einfach! Ich habe euch genau im Blick! Schauen Sie aus dem Fenster, Herr Schmidt! Da ist eine Single Mutter! Wo? Ich bin ein Single Lehrer! Jetzt, Maria! Sehr interessant! Hä? Da ist keine Single Mutter! Nur unser Hausmeister Herr Dummgesicht! Herr Schmidt guckt mich wieder an! Ich glaube, er steht auf mich! Herr Dummgesicht guckt mich schon wieder so an! Ich glaube, er steht wirklich auf mich! Was tust du da, Mia? Äh.. Schreibst du grade von Maria ab? Äh äh.. Der Test ist vorbei! Geht in die Pause! Mia und Maria bleiben hier! Oh nein! Es hat geklingelt! Ich hoffe, … Nein! Sie müssen mir glauben! Wisst ihr, was? Was? Ihr werdet beide nachsitzen! Warum denn? Ihr sagt mir nicht die Wahrheit! Ihr werdet nachsitzen, bis ihr die Wahrheit sagt! Sag die Wahrheit, Maria! Du wolltest bei mir abschreiben! Nein, du Lügnerin! Was ist los mit dir? Ich musste noch nie nachsitzen! Setz dich auch hin, Mia! Außer du willst mir die Wahrheit sagen! Ich habe die Wahrheit schon gesagt! Wegen dir müssen wir nachsitzen! Lass mich in Ruhe, Mia! Wenn ihr bereit seid, die Wahrheit zu sagen, kommt zu mir! Herr Schmidt ist ganz schön sauer! Warum hast du das getan, Mia? Ich … hat! Jetzt geht nach Hause! Bester Lehrer! Ich sollte die Eltern der beiden Mädchen anrufen! Wie kannst du mir das antun? Ich weiß immer noch nicht, was du meinst! Du wolltest bei mir abschreiben, Mia! Nö, du wolltest das! Das stimmt doch gar nicht! Warum sagst du Herr Schmidt nicht die Wahrheit? Ich kann dir einfach nicht verzeihen, Maria! Was? Was habe ich getan? Hä? Was machst du hier, Mia? Und wann hast du dich umgezogen? Äh, eben auf der Toilette! Bist du abgehauen? Nein, warum? Herr Schmidt hat gesagt, du musst nachsitzen! Oh nein! Etwas ist schiefgegangen! Was meinst du? … nie einen Jungen getroffen! Stimmt! Das ist ja noch gar nicht passiert! Aber du wirst mir Emre bald klauen wollen! Du hast mich so enttäuscht, Maria! Bist du irgendwie verrückt geworden? Es ist die Wahrheit, Maria! Ich würde dir niemals einen Jungen wegnehmen! Ich bin doch deine beste Freundin! Hm.. Ich muss dir etwas sagen, Maria.. Was denn? Ich bin aus 2026.. Ich muss irgendwie mit Mia tauschen! Was machst du hier, Mia? Äh, ich war auf der Toilette! Hattest du nicht etwas Anderes an? Nein! Sie werden alt, Herr Schmidt! Willst du mir jetzt die Wahrheit sagen? Welche Wahrheit? Geh sofort … Mia 2021! Also hast du beim Test geschummelt, Mia! Äh, nein! Ich war es, Herr Schmidt! Ich wollte bei Mia abschreiben! Was? Ist das echt die Wahrheit? Ja! Nein! Doch, Mia 2026! Du bekommst eine 6, Maria! Warum hast du das getan, Maria? Es tut mir so leid, Mia! Ich hätte Emre nicht klauen sollen! Jetzt verstehe ich es! Willst du wieder meine Freundin sein, Maria? Ja, bitte! Ich werde mit Maria 2026 reden! Was hast du, Maria? Ich muss gerade irgendwie an Mia denken! Geht es dir denn gut? Ja, mein Herz ist so warm gerade! Gib einen Daumen, wenn du Part 4 willst! Und klickt dann auf dieses Video!",
   "gist": "s",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.0883495145631068,
-  "vocv": 2
+  "src": "cc"
  },
  "pVyNB0oJE3c": {
   "channel": "Kathrin Shechtman (Story Listening)",

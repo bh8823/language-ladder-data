@@ -526,7 +526,7 @@
  "-xLT7AMY_B4": {
   "channel": "Learn German with Anja",
   "lang": "de",
-  "checked": "2026-11-22T06:17:03+00:00",
+  "checked": "2026-11-29T15:51:26+00:00",
   "title": "How Do People Live in Germany? Berlin Apartment Tour",
   "duration": 342,
   "published": "20260917",
@@ -540,6 +540,14 @@
   "tokens": 695,
   "kw": [
    [
+    "schön",
+    "schön flauschig. Flauschig. Und hier siehst du noch eine",
+    84,
+    93,
+    5.52,
+    9
+   ],
+   [
     "wohnung",
     "Wohnung gebucht in Berlin und diese",
     22,
@@ -548,27 +556,19 @@
     8
    ],
    [
-    "schön",
-    "schön flauschig. Flauschig. Und hier siehst du noch eine",
-    84,
-    93,
-    5.52,
-    5
-   ],
-   [
     "berlin",
     "Hallo und willkommen in Berlin. Komm mal",
     13,
     23,
     5.68,
-    4
+    5
    ],
    [
-    "kannst",
-    "Kannst du das glauben? Da kann man sich",
-    268,
-    274,
-    5.54,
+    "siehst",
+    "Flauschig. Und hier siehst du noch eine",
+    87,
+    93,
+    5.69,
     4
    ],
    [
@@ -596,11 +596,11 @@
     3
    ],
    [
-    "siehst",
-    "Flauschig. Und hier siehst du noch eine",
-    87,
-    93,
-    4.65,
+    "stühle",
+    "Stühle, sehr sehr schöne Stühle. Und",
+    142,
+    147,
+    4.28,
     3
    ],
    [
@@ -620,6 +620,14 @@
     4
    ],
    [
+    "duschen",
+    "kannst du dich hier duschen. Sogar",
+    286,
+    290,
+    4.04,
+    4
+   ],
+   [
     "kamin",
     "hat auch einen Kamin. Der Kamin und was",
     65,
@@ -628,12 +636,12 @@
     4
    ],
    [
-    "duschen",
-    "kannst du dich hier duschen. Sogar",
-    286,
-    290,
-    4.04,
-    3
+    "tisch",
+    "Esstisch, ein großer Tisch und schau",
+    52,
+    59,
+    3.52,
+    4
    ],
    [
     "ziegel",
@@ -657,14 +665,6 @@
     89,
     97,
     3.55,
-    2
-   ],
-   [
-    "erinnerst",
-    "auch sehr schön. Erinnerst du dich, do",
-    209,
-    215,
-    3.51,
     2
    ],
    [
@@ -692,21 +692,29 @@
     2
    ],
    [
-    "höh",
-    "das Wasser, Schwänzchen in die Höh.",
-    8,
-    14,
-    2.87,
+    "stylisch",
+    "stylisch, sagen wir, sehr stylisch. So",
+    150,
+    156,
+    2.8,
     2
    ]
   ],
   "kx": [
    [
+    "schau",
+    "Wohnzimmer und schau mal, das ist",
+    34,
+    40,
+    4.96,
+    4
+   ],
+   [
     "kleine",
     "auch eine kleine Schnapsbar oder ist das",
     92,
     99,
-    5.42,
+    4.94,
     4
    ],
    [
@@ -714,15 +722,31 @@
     "Wohnung. Das Bad ist mitten in der",
     106,
     113,
-    5.06,
+    4.85,
     4
    ],
    [
-    "nachbarn",
-    "Hey, Berlin, Berlin, Nachbarn, Nachbarn, kannst du dich hier duschen. Sogar",
-    283,
-    290,
-    4.61,
+    "see",
+    "See, schwimmen auf dem See. Köpfchen in",
+    3,
+    14,
+    4.8,
+    4
+   ],
+   [
+    "weiter",
+    "Weiter geht's. Das ist das Beste an der",
+    104,
+    111,
+    5.75,
+    3
+   ],
+   [
+    "gehen",
+    "eingerichtet und jetzt gehen wir noch,",
+    204,
+    210,
+    5.65,
     3
    ],
    [
@@ -734,11 +758,51 @@
     2
    ],
    [
-    "stühle",
-    "Stühle, sehr sehr schöne Stühle. Und",
-    142,
-    147,
-    3.79,
+    "weisst",
+    "",
+    0,
+    0,
+    4.76,
+    2
+   ],
+   [
+    "erinnerst",
+    "auch sehr schön. Erinnerst du dich, do",
+    209,
+    215,
+    4.75,
+    2
+   ],
+   [
+    "leer",
+    "leer, leer, empty. Keine Ahnung. Ich",
+    98,
+    105,
+    4.6,
+    2
+   ],
+   [
+    "pflanzen",
+    "viele Pflanzen. Überall auf der Dachterrasse sind schöne, schöne",
+    255,
+    263,
+    4.59,
+    2
+   ],
+   [
+    "wunderschön",
+    "wunderschön. Man hat da noch die",
+    37,
+    43,
+    4.27,
+    2
+   ],
+   [
+    "nachbarn",
+    "Hey, Berlin, Berlin, Nachbarn, Nachbarn, kannst du dich hier duschen. Sogar",
+    283,
+    290,
+    4.13,
     3
    ],
    [
@@ -750,11 +814,35 @@
     2
    ],
    [
-    "natürliches",
-    "natürliches Licht rein, natürliches Licht, weil wir ganz oben sind. Okay,",
-    184,
-    193,
-    3.5,
+    "beeindruckt",
+    "Wir sind total beeindruckt, total beeindruckt. Hier ist erstmal das",
+    28,
+    38,
+    4.13,
+    2
+   ],
+   [
+    "teppich",
+    "weicher Teppich. Der Teppich, der ist",
+    82,
+    87,
+    4.11,
+    2
+   ],
+   [
+    "höh",
+    "das Wasser, Schwänzchen in die Höh.",
+    8,
+    14,
+    3.99,
+    2
+   ],
+   [
+    "kissen",
+    "Sitzkissen. Ein Kissen ist eigentlich zum Schlafen, aber das ist ein Kissen",
+    74,
+    83,
+    3.95,
     2
    ],
    [
@@ -766,11 +854,51 @@
     2
    ],
    [
-    "stylisch",
-    "stylisch, sagen wir, sehr stylisch. So",
-    150,
-    156,
-    2.8,
+    "wand",
+    "die Wand und das sind echte Ziegel. Ist",
+    46,
+    53,
+    3.33,
+    2
+   ],
+   [
+    "köpfchen",
+    "See, schwimmen auf dem See. Köpfchen in",
+    3,
+    14,
+    3.26,
+    2
+   ],
+   [
+    "geschirrspüler",
+    "hier noch ein Geschirrspüler, Geschirrspüler.",
+    166,
+    174,
+    3.05,
+    2
+   ],
+   [
+    "mikrowelle",
+    "Geräte, eine Mikrowelle, ein Ofen und",
+    162,
+    169,
+    3.52,
+    1
+   ],
+   [
+    "ready",
+    "Boah, die du bereit? Are you ready? Hier",
+    233,
+    240,
+    3.47,
+    1
+   ],
+   [
+    "liegestühle",
+    "Hier haben wir Liegestühle zum Liegen. Stühle, Chairs, zum Liegen.",
+    241,
+    251,
+    2.75,
     2
    ],
    [
@@ -780,14 +908,47 @@
     9,
     2.52,
     2
+   ],
+   [
+    "schwänzchen",
+    "das Wasser, Schwänzchen in die Höh.",
+    8,
+    14,
+    2.42,
+    2
+   ],
+   [
+    "quietschen",
+    "dieses Quietscheentchen. Quietschen ist das",
+    121,
+    127,
+    2.98,
+    1
+   ],
+   [
+    "chairs",
+    "zum Liegen. Stühle, Chairs, zum Liegen.",
+    243,
+    251,
+    2.91,
+    1
+   ],
+   [
+    "bier",
+    "Bier? Ach, die Flaschen sind ja alle",
+    96,
+    101,
+    2.72,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.11976911976911978,
+  "vocv": 2,
   "tx": "Alle meine Entchen, schwimmen auf dem See, schwimmen auf dem See. Köpfchen in das Wasser, Schwänzchen in die Höh. Hallo und willkommen in Berlin. Komm mal rein. Wir haben für diese Nacht eine Wohnung gebucht in Berlin und diese Wohnung ist unglaublich. Wir sind total beeindruckt, total beeindruckt. Hier ist erstmal das Wohnzimmer und schau mal, das ist wunderschön. Man hat da noch die Holzbalken. Das sind Holzbalken. Und hier sind noch die alten Ziegel. Das ist die Wand und das sind echte Ziegel. Ist total cool. Und hier ist erstmal ein Esstisch, ein großer Tisch und schau mal, das ist alles alles offen, alles komplett offen. Eine super große Couch. Hier haben wir noch mehr Holzbalken und was genial ist, diese Wohnung hat auch einen Kamin. Der Kamin und was ist das? Wie nennt man das auf Deutsch? Das ist ein Sitzkissen. Ein Kissen ist eigentlich zum Schlafen, aber das ist ein Kissen zum Sitzen. Und hier ist noch ein ganz weicher Teppich. Der Teppich, der ist schön flauschig. Flauschig. Und hier siehst du noch eine Dekoration und da sind noch Bilder und auch eine kleine Schnapsbar oder ist das Bier? Ach, die Flaschen sind ja alle leer, leer, empty. Keine Ahnung. Ich glaube, die sind auch zur Dekoration. Weiter geht's. Das ist das Beste an der Wohnung. Das Bad ist mitten in der Wohnung. Siehst du das? Das Bad ist mitten in der Wohnung. Hier hat man auch einen Spiegel und so weiter und mein Highlight von der Wohnung ist dieses Quietscheentchen. Quietschen ist das Quietscheentchen, die Ente und eine kleine Ente ist ein Entchen, ein Quietscheentchen. Hier sind noch mehr Quietscheentchen und hier ist noch ein Tisch, ja und sehr schöne Stühle, sehr sehr schöne Stühle. Und siehst du, der Tisch, der ist so ein bisschen oval, oval. Ist echt sehr stylisch, sagen wir, sehr stylisch. So und jetzt, pass auf, die Küche ist auch mitten in der Wohnung. Hier ist der Kühlschrank, Kühlschrank und hier sind die ganzen Geräte, eine Mikrowelle, ein Ofen und hier noch ein Geschirrspüler, Geschirrspüler. Und hier ist das Waschbecken, der Herd und hier ist eine kleine Kücheninsel, sehr sehr schön. Und weißt du, was auch cool ist? Wir sind ganz oben, wir sind im Dachgeschoss und hier kommt natürliches Licht rein, natürliches Licht, weil wir ganz oben sind. Okay, weiter geht's. Hier ist das Schlafzimmer, schau mal, und auch mega schön und auch mit Kamin. Hier ist ein Kamin im Schlafzimmer. Und ja, wunderschön, sehr schön eingerichtet und jetzt gehen wir noch, ach, hier ist noch ein Bad. Das Bad ist auch sehr schön. Erinnerst du dich, do you remember, erinnerst du dich? Was ist das auf Deutsch? Der Ziegel. Hier hast du auch die original Ziegel noch in der Wand, echt genial, genial. Ich mach dann das Licht aus, so und jetzt gehen wir hoch auf die Dachterrasse. Dach ist the roof, Dachterrasse. Boah, die du bereit? Are you ready? Hier ist die Dachterrasse. Ist unglaublich, wirklich unglaublich. Hier haben wir Liegestühle zum Liegen. Stühle, Chairs, zum Liegen. Liegestühle. Hier ist noch so eine Kugel zum Sitzen. Klasse. Das ist einfach genial. Und schau mal, hier sind ganz viele Pflanzen. Überall auf der Dachterrasse sind schöne, schöne Pflanzen. Weißt du, was das ist? Was denkst du? Was ist das? Das ist eine Sauna. Hier ist eine Sauna auf der Terrasse. Kannst du das glauben? Da kann man sich hier reinsetzen und auf den Dächern Berlins saunieren. Ich finde das unglaublich. Und hier haben wir noch eine Außendusche. Ja, das ist eine Dusche und du kannst dich hier draußen Hey, Berlin, Berlin, Nachbarn, Nachbarn, kannst du dich hier duschen. Sogar nackig. Du könntest hier nackig duschen, weil dich sieht niemand. Ja, hier sind nicht wirklich Nachbarn. Also kannst du hier einfach dich ausziehen und nackig duschen. Und hier haben wir noch einen Tisch und ja, das war's. So und jetzt noch mal zum Abschluss. Was ist das? Das ist eine Ente. Die Ente oder das Ändchen, eine kleine Ente. So und wie geht das Lied? Alle meine Ändchen schwimmen auf dem See, schwimmen auf dem See, Köpfchen in das Wasser, Schwänzchen in die Höh. Und tschüss.",
   "gist": "w",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.11976911976911978,
-  "vocv": 2
+  "src": "auto"
  },
  "WK3FURDApZw": {
   "channel": "Deutsch für Euch",
@@ -801,7 +962,7 @@
  "OZ875m7bx0g": {
   "channel": "Get Germanized",
   "lang": "de",
-  "checked": "2026-11-22T05:26:46+00:00",
+  "checked": "2026-11-29T15:54:35+00:00",
   "title": "Is Life Better in Germany or the USA? (An Honest Review)",
   "duration": 570,
   "published": "20261010",
@@ -815,6 +976,14 @@
   "tokens": 1477,
   "kw": [
    [
+    "deutsche",
+    "Mythologie. Deutsche sind misstrauischer gegenüber Hype. Wir",
+    119,
+    124,
+    5.24,
+    11
+   ],
+   [
     "vielleicht",
     "prägen Ihr Leben vielleicht mehr als",
     78,
@@ -823,28 +992,20 @@
     8
    ],
    [
-    "besser",
-    "besser? Ich bin Deutscher, und meine",
-    33,
-    37,
-    5.66,
-    6
+    "gibt",
+    ", dass jedes Land einem etwas gibt,",
+    27,
+    30,
+    5.6,
+    7
    ],
    [
-    "deutsche",
-    "Mythologie. Deutsche sind misstrauischer gegenüber Hype. Wir",
-    119,
-    124,
-    5.57,
-    6
-   ],
-   [
-    "davon",
-    "simpel. Es hängt davon ab, was Sie am",
-    37,
-    42,
-    5.58,
-    5
+    "fragt",
+    "die Psychologie. Amerika fragt: „Was willst du werden?“ Deutschland fragt:",
+    141,
+    147,
+    5.47,
+    7
    ],
    [
     "amerika",
@@ -863,20 +1024,28 @@
     8
    ],
    [
-    "fühlt",
-    "schuldig fühlt, bis sie einen Stempel",
-    130,
-    134,
-    4.76,
-    4
+    "risiken",
+    "Risiken zu vergleichen, ist, als würde",
+    180,
+    183,
+    4.64,
+    5
    ],
    [
-    "fragt",
-    "die Psychologie. Amerika fragt: „Was willst du werden?“ Deutschland fragt:",
-    141,
-    147,
-    4.69,
-    4
+    "unterschied",
+    "zu bauen. Dieser Unterschied verändert die Psychologie. Amerika fragt: „Was",
+    139,
+    145,
+    4.52,
+    5
+   ],
+   [
+    "gesetzliche",
+    "Bevölkerung sind über das gesetzliche System abgedeckt. Das schafft eine",
+    243,
+    249,
+    4.13,
+    3
    ],
    [
     "zugehörigkeit",
@@ -895,11 +1064,165 @@
     3
    ],
    [
+    "bewahren",
+    "bewahren. Und je nach deiner Geschichte",
+    474,
+    478,
+    4.19,
+    2
+   ],
+   [
+    "amerikanische",
+    "erhalten hat. Das amerikanische System kann in bestimmten Berufen ein viel",
+    132,
+    137,
+    3.46,
+    5
+   ],
+   [
+    "anfühlen",
+    "anfühlen. Es kann sich aber auch teuer",
+    203,
+    207,
+    3.28,
+    5
+   ],
+   [
+    "arbeit",
+    "mehr? Zweites Kapitel: Arbeit, Ehrgeiz und Neuanfang. Fangen wir mit der",
+    94,
+    104,
+    3.16,
+    3
+   ],
+   [
+    "komfort",
+    "Platz und einen Komfort, durch den",
+    172,
+    176,
+    3.57,
+    2
+   ],
+   [
+    "urlaub",
+    "Urlaub, umfassende Krankenversicherung und stärkerer Schutz, wenn im Leben",
+    3,
+    9,
+    2.72,
+    3
+   ],
+   [
+    "bruttogehalt",
+    "Bruttogehalt gegen Bruttogehalt. Es ist die Freiheit, mehr vom Gewinn zu",
+    210,
+    216,
+    2.29,
+    2
+   ],
+   [
+    "kompliziert",
+    "können Zugehörigkeit kompliziert machen. Amerika hat eine kraftvolle",
+    449,
+    455,
+    2.18,
+    2
+   ]
+  ],
+  "kx": [
+   [
+    "lassen",
+    "Lassen Sie mich Ihnen eine Wahl lassen.",
+    0,
+    3,
+    5.76,
+    5
+   ],
+   [
+    "davon",
+    "simpel. Es hängt davon ab, was Sie am",
+    37,
+    42,
+    5.58,
+    5
+   ],
+   [
+    "neu",
+    "oder jemand, der mit 50 noch einmal neu",
+    66,
+    70,
+    5.36,
+    5
+   ],
+   [
     "höheres",
     "höheres Potenzial bieten. Das deutsche System versucht, einen stärkeren Boden",
     135,
     141,
-    3.74,
+    5.28,
+    5
+   ],
+   [
+    "müssen",
+    "vergleichen, müssen wir aufhören so zu tun, als würde \"besser\" für jeden",
+    55,
+    60,
+    5.78,
+    4
+   ],
+   [
+    "sollte",
+    "Niemand sollte das leugnen. Was man",
+    190,
+    194,
+    5.51,
+    4
+   ],
+   [
+    "wirken",
+    "wirken. Dann kann ein einziger Anruf",
+    289,
+    293,
+    4.75,
+    4
+   ],
+   [
+    "öffentliche",
+    "ungleiche öffentliche Dienste und der Traum vom Eigenheim, der zur teuren",
+    406,
+    412,
+    4.72,
+    4
+   ],
+   [
+    "einzige",
+    "eine einzige Erfahrung. Das ländliche Bayern ist nicht Berlin. New York ist",
+    70,
+    76,
+    4.44,
+    4
+   ],
+   [
+    "vergleichen",
+    "vergleichen, müssen wir aufhören so zu tun, als würde \"besser\" für jeden",
+    55,
+    60,
+    4.44,
+    4
+   ],
+   [
+    "mag",
+    ", mag dieser Unterschied theoretisch wirken. Dann kann ein einziger Anruf",
+    287,
+    293,
+    4.7,
+    3
+   ],
+   [
+    "steuern",
+    "fressen Steuern und Sozialabgaben einen beträchtlichen Teil des Gehalts auf.",
+    185,
+    192,
+    4.62,
     3
    ],
    [
@@ -911,69 +1234,11 @@
     2
    ],
    [
-    "anfühlen",
-    "anfühlen. Es kann sich aber auch teuer",
-    203,
-    207,
-    3.28,
-    4
-   ],
-   [
-    "komfort",
-    "Platz und einen Komfort, durch den",
-    172,
-    176,
-    3.57,
-    2
-   ],
-   [
-    "bruttogehalt",
-    "Bruttogehalt gegen Bruttogehalt. Es ist die Freiheit, mehr vom Gewinn zu",
-    210,
-    216,
-    2.29,
-    2
-   ]
-  ],
-  "kx": [
-   [
-    "unterschied",
-    "zu bauen. Dieser Unterschied verändert die Psychologie. Amerika fragt: „Was",
-    139,
-    145,
-    4.84,
-    5
-   ],
-   [
-    "idee",
-    "unmögliche Idee sieht und sagt: „",
-    15,
-    18,
-    5.2,
-    4
-   ],
-   [
-    "amerikanische",
-    "erhalten hat. Das amerikanische System kann in bestimmten Berufen ein viel",
-    132,
-    137,
-    4.52,
-    4
-   ],
-   [
-    "amerikaner",
-    "vermuten lässt. Die meisten Amerikaner haben eine Krankenversicherung. Die",
-    256,
-    261,
-    4.56,
-    3
-   ],
-   [
-    "gesetzliche",
-    "Bevölkerung sind über das gesetzliche System abgedeckt. Das schafft eine",
-    243,
-    249,
-    4.12,
+    "potenzial",
+    "höheres Potenzial bieten. Das deutsche System versucht, einen stärkeren Boden",
+    135,
+    141,
+    4.0,
     2
    ],
    [
@@ -981,7 +1246,47 @@
     "Urlaub, umfassende Krankenversicherung und stärkerer Schutz, wenn im Leben",
     3,
     9,
-    4.11,
+    3.92,
+    2
+   ],
+   [
+    "krankenversicherung",
+    "Urlaub, umfassende Krankenversicherung und stärkerer Schutz, wenn im Leben",
+    3,
+    9,
+    3.91,
+    2
+   ],
+   [
+    "versichert",
+    "2024 ganz oder teilweise versichert, aber die Art spielt eine Rolle. Job,",
+    261,
+    268,
+    3.87,
+    2
+   ],
+   [
+    "ehrgeiz",
+    "mehr? Zweites Kapitel: Arbeit, Ehrgeiz und Neuanfang. Fangen wir mit der",
+    94,
+    104,
+    3.69,
+    2
+   ],
+   [
+    "vereinigten",
+    "den Vereinigten Staaten tatsächlich besser? Ich bin Deutscher, und meine",
+    32,
+    37,
+    3.38,
+    2
+   ],
+   [
+    "schiefgehen",
+    "„Was könnte schiefgehen und wie verhindern wir es?“ Ich bewundere die",
+    145,
+    151,
+    3.27,
     2
    ],
    [
@@ -993,6 +1298,14 @@
     1
    ],
    [
+    "beliebten",
+    "es nicht. In vielen beliebten deutschen",
+    390,
+    394,
+    3.58,
+    1
+   ],
+   [
     "facharzt",
     "Facharzt kurzfristig erinnert einen daran, dass das deutsche",
     234,
@@ -1001,19 +1314,27 @@
     1
    ],
    [
-    "mythologie",
-    "Mythologie. Deutsche sind misstrauischer gegenüber Hype. Wir",
-    119,
-    124,
+    "klischees",
+    "jenseits der Klischees kennenlernen willst, abonniere den Kanal, um „",
+    549,
+    554,
     3.58,
     1
    ],
    [
-    "versteckten",
-    "man Flugpreise vor den versteckten Gebühren vergleichen. In Deutschland",
-    181,
-    187,
-    3.58,
+    "gas",
+    "einem eher die Erlaubnis, Gas zu geben.",
+    346,
+    350,
+    2.99,
+    1
+   ],
+   [
+    "berechenbare",
+    "berechenbare Freizeit, umfassende soziale Absicherung, öffentliche",
+    494,
+    499,
+    2.98,
     1
    ],
    [
@@ -1025,27 +1346,11 @@
     1
    ],
    [
-    "bezahlter",
-    "Auf der einen Seite mehr bezahlter",
-    1,
-    5,
+    "begehbaren",
+    "begehbaren Stadtvierteln, Zugang zu öffentlichen Verkehrsmitteln,",
+    380,
+    385,
     2.94,
-    1
-   ],
-   [
-    "zurückhaltender",
-    "zurückhaltender und schwerer zu durchschauen sein. Doch sobald die",
-    440,
-    446,
-    2.92,
-    1
-   ],
-   [
-    "sozialabgaben",
-    "fressen Steuern und Sozialabgaben einen beträchtlichen Teil des Gehalts auf.",
-    185,
-    192,
-    2.91,
     1
    ],
    [
@@ -1055,14 +1360,23 @@
     525,
     2.89,
     1
+   ],
+   [
+    "patriotisch",
+    "Antwort ist weder patriotisch noch simpel. Es hängt davon ab, was Sie am",
+    35,
+    42,
+    2.87,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.14150304671631686,
+  "vocv": 2,
   "tx": "Lassen Sie mich Ihnen eine Wahl lassen. Auf der einen Seite mehr bezahlter Urlaub, umfassende Krankenversicherung und stärkerer Schutz, wenn im Leben etwas schiefgeht. Auf der anderen Seite mehr Raum zur Selbstverwirklichung, schnellere Dienste, größere Gewinnchancen und eine Kultur, die eine unmögliche Idee sieht und sagt: „ Warum eigentlich nicht?“ Sie dürfen nur eines behalten. Das ist das Argument Deutschland gegen Amerika im Kleinen. Und die unbequeme Wahrheit ist , dass jedes Land einem etwas gibt, indem es einem etwas anderes nimmt. Ist das Leben also in Deutschland oder in den … der mit 50 noch einmal neu anfängt. Keines der beiden Länder ist eine einzige Erfahrung. Das ländliche Bayern ist nicht Berlin. New York ist nicht Iowa. Ihr Wohnort, Einkommen, Beruf, Ihre Gesundheit und Familie prägen Ihr Leben vielleicht mehr als eine Flagge, aber es gibt dennoch Muster. Und das deutlichste Muster ist dieses. Deutschland ist sehr gut darin, das normale Leben zu schützen. Amerika ist sehr gut darin, ein außergewöhnliches Leben greifbar zu machen. Die Frage ist: Was brauchen Sie mehr? Zweites Kapitel: Arbeit, Ehrgeiz und Neuanfang. Fangen wir mit der Arbeit an, denn … neue Idee schuldig fühlt, bis sie einen Stempel erhalten hat. Das amerikanische System kann in bestimmten Berufen ein viel höheres Potenzial bieten. Das deutsche System versucht, einen stärkeren Boden zu bauen. Dieser Unterschied verändert die Psychologie. Amerika fragt: „Was willst du werden?“ Deutschland fragt: „Was könnte schiefgehen und wie verhindern wir es?“ Ich bewundere die amerikanische Frage. Deutschland könnte mehr von diesem Optimismus vertragen, aber ein hohes Potenzial ist nur dann aufregend, wenn man keine Angst davor hat, durch den Boden zu fallen. Drittes Kapitel: Geld und … einen beträchtlichen Teil des Gehalts auf. Niemand sollte das leugnen. Was man dafür kauft, ist Vorhersehbarkeit. In Amerika bleibt einem vielleicht mehr Geld zur freien Verfügung. Das kann fantastisch sein, wenn man gut verdient und nichts Katastrophales passiert. Deutschland trifft mehr Entscheidungen kollektiv. Das kann sich sicher anfühlen. Es kann sich aber auch teuer und schmerzhaft langsam anfühlen. Der echte Vergleich ist also nicht einfach Bruttogehalt gegen Bruttogehalt. Es ist die Freiheit, mehr vom Gewinn zu behalten, versus der Schutz vor mehr Risiken. Kapitel 4, … abgedeckt. Das schafft eine gewisse grundlegende Gelassenheit. Krank zu werden ist beängstigend. Die Rechnung ist meist nicht das erste, was Angst macht. Das amerikanische Bild ist komplizierter, als es das Internet vermuten lässt. Die meisten Amerikaner haben eine Krankenversicherung. Die letzte Volkszählung zeigt: 92%waren 2024 ganz oder teilweise versichert, aber die Art spielt eine Rolle. Job, staatliches Netzwerk und Selbstbehalt bestimmen, was eine Krankheit kostet. 27,1 Millionen Menschen waren zu keinem Zeitpunkt in diesem Jahr versichert. Diese Unsicherheit beeinflusst, ob man … mindestens 20 bezahlte Urlaubstage bei einer 5- Tage-Woche. Viele Arbeitnehmer erhalten mehr. Die USA haben keine gesetzliche Vorgabe für bezahlten Urlaub. Viele US-Arbeitgeber bieten ihn an, teils großzügig, aber es ist eine freiwillige Leistung, kein gesetzlicher Mindeststandard. Dieser rechtliche Unterschied wird zu einem kulturellen Unterschied. In Deutschland ist ein langer Urlaub völlig normal. Der Sonntag wehrt sich immer noch dagegen, ein weiterer Einkaufstag zu werden, selbst wenn der Kühlschrank leer ist. In Amerika läuft die Arbeit schneller und Dienstleistungen sind immer … gelangen, ein Zuhause zu finden und ein kleines Problem zu lösen, ohne dass Verzweiflung aufkommt. Amerika gewinnt oft bei Service, Öffnungszeiten, digitalem Komfort und Platzangebot. Guter amerikanischer Kundenservice kann auf einen Deutschen fast magisch wirken . Deutschland gewinnt oft bei begehbaren Stadtvierteln, Zugang zu öffentlichen Verkehrsmitteln, Mieterschutz und der Normalität des Mietens. Man braucht kein Einfamilienhaus, damit das Leben erwachsen wirkt. Aber romantisieren wir es nicht. In vielen beliebten deutschen Städten herrscht Wohnraummangel. Züge sind längst nicht mehr … je nachdem, ob man Nähe oder Raum bevorzugt. Kapitel sieben: Zugehörigkeit. Die am schwersten zu messende Kategorie ist Zugehörigkeit. Wenn Amerikaner ihr Bestes geben, sind sie brillant in ungezwungener Freundlichkeit. Ein Fremder spricht einen an. Ein Kollege lädt einen ein. Menschen zeigen schnell Interesse. Deutsche können langsamer, zurückhaltender und schwerer zu durchschauen sein. Doch sobald die Beziehung echt wird, ist sie oft verlässlich. Für Einwanderer bieten beide Länder Chancen, und beide können Zugehörigkeit kompliziert machen. Amerika hat eine kraftvolle Sprache der … acht: Mein ehrliches Urteil. Ist das Leben also in Deutschland oder den USA besser? Wenn du gesund, sehr ehrgeizig und flexibel bist und bereit, für mehr Chancen auch ein höheres Risiko einzugehen, fühlt sich Amerika lebendiger an. Wenn du berechenbare Freizeit, umfassende soziale Absicherung, öffentliche Infrastruktur schätzt und die Sicherheit willst, dass ein schweres Jahr nicht gleich alles zerstört, fühlt sich Deutschland besser an. Meine persönliche Antwort? Nun, ich würde Deutschland als Basis wählen, aber ich würde mir sofort einige amerikanische Eigenschaften aneignen. Den … du gerade beantwortet haben musst. Jetzt möchte ich deine Antwort hören. Deutschland oder die Vereinigten Staaten? Und was wärst du bereit aufzugeben, um das Leben zu führen, das du dir wünschst? Schreib es mir in die Kommentare. Und wenn du Deutschland jenseits der Klischees kennenlernen willst, abonniere den Kanal, um „ Germanized“ zu werden. Erwäge außerdem, Patron oder Kanalmitglied zu werden, um den Kanal zu unterstützen und frühen Zugang zu meinen Inhalten zu erhalten. Abgesehen davon, vielen Dank fürs Zuschauen. Vergiss nicht, dich „germanizen“ zu lassen. Auf Wiedersehen und goodbye.",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.1386255924170616,
-  "vocv": 2
+  "src": "auto"
  },
  "1Au3guz7zsg": {
   "channel": "Deutsch für Euch",
@@ -2029,7 +2343,7 @@
  "ByRX3I1anBk": {
   "channel": "Deutsch mit Marija",
   "lang": "de",
-  "checked": "2026-11-22T16:30:10+00:00",
+  "checked": "2026-11-29T16:03:06+00:00",
   "title": "Die wichtigste Fähigkeit | Deutsch Sprechen B2 C1 C2",
   "duration": 455,
   "published": "20261021",
@@ -2048,14 +2362,14 @@
     43,
     49,
     5.22,
-    12
+    13
    ],
    [
     "heisst",
     "",
     0,
     0,
-    5.48,
+    4.83,
     9
    ],
    [
@@ -2067,12 +2381,36 @@
     7
    ],
    [
-    "ins",
-    "wenn ich ins Schleudern gerate, das ist",
-    279,
-    285,
-    5.68,
+    "müssen",
+    "In dieser Woche müssen wir uns entweder",
+    85,
+    93,
+    5.78,
     6
+   ],
+   [
+    "merke",
+    "und ich merke, okay, vor lauter",
+    228,
+    234,
+    4.42,
+    6
+   ],
+   [
+    "geraten",
+    "Schleudern geraten, stellt euch vor, ein Auto fährt sehr schnell über die",
+    284,
+    294,
+    4.42,
+    5
+   ],
+   [
+    "beschreibe",
+    "egal, wie ich es beschreibe. Ich",
+    199,
+    205,
+    4.33,
+    4
    ],
    [
     "fähigkeit",
@@ -2083,30 +2421,6 @@
     4
    ],
    [
-    "geraten",
-    "Schleudern geraten, stellt euch vor, ein Auto fährt sehr schnell über die",
-    284,
-    294,
-    4.42,
-    3
-   ],
-   [
-    "üben",
-    "werden wir auf jeden Fall auch üben, das",
-    109,
-    114,
-    4.34,
-    3
-   ],
-   [
-    "fährt",
-    "ein Auto fährt sehr schnell über die",
-    287,
-    294,
-    4.78,
-    2
-   ],
-   [
     "ähm",
     "es um um ähm einen besonderen Geschmack",
     190,
@@ -2115,28 +2429,28 @@
     5
    ],
    [
-    "merke",
-    "und ich merke, okay, vor lauter",
-    228,
-    234,
-    4.04,
-    4
-   ],
-   [
     "irgendein",
     "irgendein Küchengerät oder sowas und mir",
     121,
     128,
     4.17,
-    3
+    4
    ],
    [
-    "bewerben",
-    "andere Stelle bewerben und ich muss die",
-    55,
-    61,
-    4.18,
-    2
+    "begriff",
+    "in diesem Moment keinen Begriff parat",
+    35,
+    42,
+    4.07,
+    4
+   ],
+   [
+    "verschiedene",
+    "verschiedene Levels oder verschiedene Niveaus von Formalität an. Denn wenn ich",
+    166,
+    176,
+    4.03,
+    3
    ],
    [
     "umschreiben",
@@ -2144,7 +2458,7 @@
     38,
     45,
     3.23,
-    12
+    13
    ],
    [
     "schleudern",
@@ -2163,38 +2477,30 @@
     4
    ],
    [
-    "nasse",
-    "auf nasse Fahrbahn und kommt ins",
-    293,
-    299,
-    3.54,
-    2
-   ],
-   [
-    "gerate",
-    "wenn ich ins Schleudern gerate, das ist",
-    279,
-    285,
-    2.94,
-    2
-   ],
-   [
-    "umgangssprachliche",
-    "weiter. Das ist eine umgangssprachliche Art, Dinge umzuschreiben, zu",
-    102,
-    110,
-    2.52,
+    "formelle",
+    "gibt auch formelle Situationen, wo wir etwas umschreiben müssen, ohne",
+    211,
+    222,
+    3.46,
     2
    ]
   ],
   "kx": [
    [
-    "müssen",
-    "In dieser Woche müssen wir uns entweder",
-    85,
-    93,
-    5.78,
-    4
+    "ins",
+    "wenn ich ins Schleudern gerate, das ist",
+    279,
+    285,
+    5.68,
+    6
+   ],
+   [
+    "wichtige",
+    "wichtige Fähigkeit, die du unbedingt nicht nur",
+    12,
+    21,
+    5.29,
+    6
    ],
    [
     "sagen",
@@ -2202,22 +2508,118 @@
     95,
     101,
     5.68,
-    4
+    5
    ],
    [
-    "fragt",
-    "mich fragt. Egal auf welchem Niveau,",
-    5,
+    "gibt",
+    "Deutschlernen, aber es gibt eine wichtige Fähigkeit, die du unbedingt",
     10,
-    4.69,
-    2
+    18,
+    5.6,
+    5
+   ],
+   [
+    "weiss",
+    "",
+    0,
+    0,
+    5.55,
+    5
    ],
    [
     "brauchst",
     "und dann brauchst du dieses Gewürz. Wie",
     185,
     191,
-    4.59,
+    5.16,
+    5
+   ],
+   [
+    "passiert",
+    "ist das, was mit dem Auto passiert, wenn",
+    307,
+    313,
+    4.78,
+    3
+   ],
+   [
+    "möchte",
+    "möchte ich mich auf einen auf eine",
+    53,
+    58,
+    4.7,
+    3
+   ],
+   [
+    "üben",
+    "werden wir auf jeden Fall auch üben, das",
+    109,
+    114,
+    4.34,
+    3
+   ],
+   [
+    "entwickelt",
+    "Das ist eine Fähigkeit, die entwickelt",
+    20,
+    25,
+    4.63,
+    2
+   ],
+   [
+    "niveau",
+    "mich fragt. Egal auf welchem Niveau,",
+    5,
+    10,
+    4.57,
+    2
+   ],
+   [
+    "bedeuten",
+    "kann auch bedeuten, ich werde immer",
+    342,
+    348,
+    4.52,
+    2
+   ],
+   [
+    "bewerben",
+    "andere Stelle bewerben und ich muss die",
+    55,
+    61,
+    4.18,
+    2
+   ],
+   [
+    "unsicher",
+    "jetzt ist sie unsicher oder er. Ähm,",
+    271,
+    278,
+    4.16,
+    2
+   ],
+   [
+    "nasse",
+    "auf nasse Fahrbahn und kommt ins",
+    293,
+    299,
+    4.13,
+    2
+   ],
+   [
+    "bewerbung",
+    "Bewerbung umschreiben. Also, wir wissen, die Bewerbungen werden immer an die",
+    58,
+    66,
+    4.12,
+    2
+   ],
+   [
+    "formulierungen",
+    "verschiedenen Formulierungen üben. Diese bekommst du von mir",
+    159,
+    167,
+    4.02,
     2
    ],
    [
@@ -2229,28 +2631,52 @@
     2
    ],
    [
-    "vergesse",
-    "einer Präsentation ein Wort vergesse, wenn ich im Vorstellungsgespräch ein",
-    402,
-    411,
-    3.77,
+    "umgangssprachliche",
+    "weiter. Das ist eine umgangssprachliche Art, Dinge umzuschreiben, zu",
+    102,
+    110,
+    3.41,
     2
    ],
    [
-    "dings",
-    "sie immer, das Dings da, kannst du mir",
-    97,
-    103,
-    3.27,
-    2
+    "separat",
+    "separat üben. Zum einen müssen wir die",
+    155,
+    162,
+    3.56,
+    1
    ],
    [
-    "formelle",
-    "gibt auch formelle Situationen, wo wir etwas umschreiben müssen, ohne",
-    211,
-    222,
-    3.19,
-    2
+    "sinn",
+    "mir würde nie in den Sinn kommen, mich",
+    137,
+    144,
+    3.56,
+    1
+   ],
+   [
+    "anforderungen",
+    "neuen Anforderungen. Etwas umschreiben",
+    76,
+    86,
+    3.47,
+    1
+   ],
+   [
+    "spannend",
+    "Und das wird spannend. Das heißt, wir",
+    372,
+    377,
+    3.45,
+    1
+   ],
+   [
+    "googeln",
+    "irgendwie danach zu googeln oder oder",
+    205,
+    212,
+    3.41,
+    1
    ],
    [
     "stellenanzeige",
@@ -2269,33 +2695,50 @@
     1
    ],
    [
-    "verfolgst",
-    "egal welches Ziel du verfolgst beim",
-    7,
-    13,
-    2.77,
-    1
-   ],
-   [
     "tricky",
     "Wort nicht einfällt und das ist tricky.",
     221,
     227,
     2.74,
     1
+   ],
+   [
+    "formalität",
+    "Niveaus von Formalität an. Denn wenn ich",
+    169,
+    176,
+    2.62,
+    1
+   ],
+   [
+    "besonderen",
+    "es um um ähm einen besonderen Geschmack",
+    190,
+    198,
+    2.56,
+    1
+   ],
+   [
+    "stammeln",
+    "dann fange ich an zu stammeln, also ähm",
+    349,
+    354,
+    2.44,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.07251908396946564,
+  "vocv": 2,
   "tx": "Wir beschäftigen uns in dieser Woche mit einem der wichtigsten Themen, wenn ihr mich fragt. Egal auf welchem Niveau, egal welches Ziel du verfolgst beim Deutschlernen, aber es gibt eine wichtige Fähigkeit, die du unbedingt nicht nur haben, sondern eher trainieren solltest. Das ist eine Fähigkeit, die entwickelt sich mit der Zeit, aber du musst dir dessen bewusst sein, dass es eine wichtige Fähigkeit ist. Also, ich mache kein Geheimnis draus. Es geht um die Fähigkeit, alles, wofür du in diesem Moment keinen Begriff parat hast, zu umschreiben. Und hier ganz wichtiger Unterschied, du kennst … umschreiben, z.B. ich habe meinen Lebenslauf für diese Stellenanzeige geschrieben, aber jetzt möchte ich mich auf einen auf eine andere Stelle bewerben und ich muss die Bewerbung umschreiben. Also, wir wissen, die Bewerbungen werden immer an die Anzeige angepasst, je nachdem, wo wir uns bewerben. Falls es jemand nicht wusste, spätestens jetzt wisst ihr's. Also, das heißt, das ist umschreiben, etwas neu schreiben mit neuen Anforderungen. Etwas umschreiben bedeutet mit anderen Worten beschreiben. In dieser Woche müssen wir uns entweder wie die Kinder fühlen, also vielleicht sowohl als … deswegen sagen sie immer, das Dings da, kannst du mir mal das Dings da geben, das und so weiter. Das ist eine umgangssprachliche Art, Dinge umzuschreiben, zu umschreiben, Entschuldigung. Und die werden wir auf jeden Fall auch üben, das brauchen wir für den Alltag. Also, wenn ich mit Familie oder mit meinem Partner Deutsch spreche und ich brauche spontan in der Küche irgendwas und es ist irgendein Küchengerät oder sowas und mir fällt spontan nicht ein, wie es heißt. Kann übrigens in jeder Sprache passieren, nur in der Muttersprache machen wir es ganz natürlich. Wenn ich etwas nicht weiß, … kommen, mich deswegen schlecht zu fühlen, weil ich auf Russisch irgendein Wort nicht kenne. Ich würde einfach irgendwie sagen, gib mir mal das Ding, das man braucht, um zu tun. So. Das heißt, in Deutsch müssen wir das separat üben. Zum einen müssen wir die verschiedenen Formulierungen üben. Diese bekommst du von mir in dieser Woche und zwar schauen wir uns verschiedene Levels oder verschiedene Niveaus von Formalität an. Denn wenn ich z.B. mit einer Freundin spreche und ich möchte ihr ein Kochrezept z.B. ans Herz legen und mir fällt irgendwas nicht ein. Also und dann sage ich, ja und dann … mal? Das ist du brauchst es um um ähm einen besonderen Geschmack zu erzeugen und das sieht so und so aus und so weiter. Also da ist es relativ egal, wie ich es beschreibe. Ich beschreibe es einer Freundin und wahrscheinlich habe ich auch die Zeit irgendwie danach zu googeln oder oder sie hilft mir da beim Wort suchen. Es gibt auch formelle Situationen, wo wir etwas umschreiben müssen, ohne dass unser Gegenüber merkt, dass uns das Wort nicht einfällt und das ist tricky. Wenn ich z.B. in einem Vorstellungsgespräch bin und ich merke, okay, vor lauter Aufregung habe ich irgendeinen wichtigen … Projekt, in dem ich gearbeitet habe und dann fragt man mich, ja, worum ging es genau in diesem Projekt und ich merke, dass mir das Wort entfallen ist, wie wie man das genau beschreibt. Also, mir fällt jetzt kein gutes Beispiel ein, aber es war ein Projekt, in dem wir etwas Bestimmtes entwickelt haben und ich habe einen kompletten Blackout, ich habe keine Ahnung, wie das heißt. So, das heißt, wie kann ich ein Wort, einen Begriff, ein Phänomen umschreiben, so, dass mein Gegenüber nicht merkt, okay, jetzt ist sie unsicher oder er. Ähm, denn stellt euch die Situation vor in einem … das ist ein sehr nützlicher Begriff. Ins Schleudern geraten, stellt euch vor, ein Auto fährt sehr schnell über die Autobahn und kommt z.B. auf nasse Fahrbahn und kommt ins Schleudern oder nasse Fahrbahn oder da ist eine Eisschicht auf der Autobahn, also niemand möchte in dieser Situation sein, aber damit ihr den Ausdruck versteht, ins Schleudern geraten, das ist das, was mit dem Auto passiert, wenn das zu schnell über Eis fährt und dann kann es, also dann verliert der Fahrer die Kontrolle über das Fahrzeug. So, das ist die klassische Bedeutung. Ähm, ich kann das aber auch nutzen, wenn … Vorstellungsgespräch, wenn ich merke, okay, ich bekomme Fragen, ich habe sie irgendwie nicht gut oder nicht klar, nicht eindeutig beantwortet. Ich merke, dass mein Gegenüber entweder unzufrieden ist oder vielleicht enttäuscht ist über die Antworten und ins Schleudern geraten kann auch bedeuten, ich werde immer unsicherer, also ich ich verliere irgendwie den Faden vom Gespräch und dann fange ich an zu stammeln, also ähm äh äh und dann in dem Moment habe ich eigentlich schon verloren. Das heißt, der Trick ist, wie kann ich in jeder Situation, egal, ob ich ausreichend Wortschatz habe oder … um das zu sagen, was ich sagen will. So. Und das wird spannend. Das heißt, wir wir schauen uns diese zwei Ebenen hauptsächlich an. Das umgangssprachliche Umschreiben, wenn wir in einer entspannten Situation sind. Wir sprechen mit dem Partner, mit Freunden, mit Kollegen, aber z.B. in der Kaffeepause und es hängt nicht unsere Karriere an der Tatsache, ob wir das richtige Wort finden oder nicht. So, das ist die eine Möglichkeit. Die zweite Möglichkeit ist das formelle Umschreiben, wenn ich äh in einer Präsentation ein Wort vergesse, wenn ich im Vorstellungsgespräch ein Wort vergesse, wenn ich … der vor dem Europäischen Parlament halte äh und dann fällt mir ein Wort nicht ein. Also, was was kann man da tun? Man kann auf jeden Fall einiges tun, aber das Wichtigste ist, nicht die Ruhe zu verlieren und nicht krampfhaft, also so nach dem einen Wort zu suchen. Es passiert mir auch immer wieder und wenn ich das das eine Wort nicht finde, dann überlege ich schnell, wie könnte ich das anders umschreiben. Und wie das genau geht, das besprechen wir jetzt nach und nach in den weiteren Materialien dieser Woche. Und es gibt natürlich auch eine praktische Aufgabe, auf die ihr euch freuen könnt.",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.0681586978636826,
-  "vocv": 2
+  "src": "auto"
  },
  "89mqFRQkY8o": {
   "channel": "Deutsch mit Rieke",
   "lang": "de",
-  "checked": "2026-11-22T05:41:34+00:00",
+  "checked": "2026-11-29T16:07:24+00:00",
   "title": "Gefühle ausdrücken: 7 Redewendungen mit Herz (Deutsch B2/C1)",
   "duration": 686,
   "published": "20261025",
@@ -2313,8 +2756,16 @@
     "“Herz in sich”. Mir blutet das Herz, mir geht das Herz auf, mir wird schwer ums Herz … Ich",
     10,
     18,
-    5.03,
-    41
+    4.81,
+    51
+   ],
+   [
+    "sieht",
+    "wenn man sieht, dass es einer anderen Person sehr",
+    73,
+    77,
+    5.69,
+    18
    ],
    [
     "beispiel",
@@ -2325,20 +2776,12 @@
     15
    ],
    [
-    "herzen",
-    "zeige euch heute sieben Ausdrücke mit dem Herzen, die euer Deutsch abwechslungsreicher",
-    17,
-    23,
-    4.81,
-    10
-   ],
-   [
-    "sieht",
-    "wenn man sieht, dass es einer anderen Person sehr",
-    73,
-    77,
-    5.57,
-    7
+    "geht",
+    "“Herz in sich”. Mir blutet das Herz, mir geht das Herz auf, mir wird schwer ums Herz … Ich",
+    10,
+    18,
+    5.65,
+    11
    ],
    [
     "traurig",
@@ -2365,12 +2808,20 @@
     8
    ],
    [
-    "stein",
-    "es ist also nichts Schlimmes passiert. Da ist mir echt ein Stein vom Herzen gefallen.“",
-    347,
-    355,
-    4.66,
-    5
+    "bricht",
+    "allein die Treppe hochzugehen. Es bricht mir das Herz, ihn so zu sehen.“",
+    405,
+    412,
+    4.31,
+    8
+   ],
+   [
+    "ausdrücke",
+    "zeige euch heute sieben Ausdrücke mit dem Herzen, die euer Deutsch abwechslungsreicher",
+    17,
+    23,
+    4.06,
+    6
    ],
    [
     "mitleid",
@@ -2381,27 +2832,19 @@
     4
    ],
    [
-    "erleichtert",
-    "Wenn einem „ein Stein vom Herzen fällt“, dann ist man sehr erleichtert. Man hatte",
-    354,
-    359,
-    4.19,
-    3
-   ],
-   [
-    "schlimmes",
-    "in die Hose gerutscht, weil ich dachte, dass irgendwas Schlimmes passiert ist.",
-    287,
-    292,
-    3.83,
-    3
+    "gerutscht",
+    "vor meiner Tür. Da ist mir sofort das Herz in die Hose gerutscht.“",
+    268,
+    273,
+    3.63,
+    4
    ],
    [
     "empfindet",
     "des Hochwassers zu sehen. Wenn man diese Bilder sieht, empfindet man großes Mitleid.",
     98,
     106,
-    3.69,
+    4.11,
     3
    ],
    [
@@ -2409,24 +2852,8 @@
     "“Herz in sich”. Mir blutet das Herz, mir geht das Herz auf, mir wird schwer ums Herz … Ich",
     10,
     18,
-    3.32,
+    3.37,
     9
-   ],
-   [
-    "ausdrücke",
-    "zeige euch heute sieben Ausdrücke mit dem Herzen, die euer Deutsch abwechslungsreicher",
-    17,
-    23,
-    3.48,
-    4
-   ],
-   [
-    "gerutscht",
-    "vor meiner Tür. Da ist mir sofort das Herz in die Hose gerutscht.“",
-    268,
-    273,
-    3.34,
-    3
    ],
    [
     "portemonnaie",
@@ -2437,12 +2864,28 @@
     2
    ],
    [
+    "garten",
+    "und ausdrucksstärker machen. - „Meine Oma hat diesen Garten vierzig Jahre lang gepflegt. Der",
+    22,
+    30,
+    2.82,
+    4
+   ],
+   [
     "vorbeigebracht",
     "haben mir nur ein Portemonnaie vorbeigebracht, das ich verloren hatte – das war also total",
     295,
     301,
-    2.35,
+    2.63,
     3
+   ],
+   [
+    "berührend",
+    "Das bedeutet: Es ist schön und berührend zu sehen,",
+    185,
+    190,
+    2.94,
+    2
    ],
    [
     "wehmütig",
@@ -2455,28 +2898,52 @@
   ],
   "kx": [
    [
+    "sagen",
+    "„Mir blutet das Herz“ – das sagen wir, wenn uns etwas sehr wehtut. Aber nicht körperlich,",
+    36,
+    43,
+    5.68,
+    10
+   ],
+   [
+    "schönes",
+    "und Zuneigung. Man fühlt sich glücklich. Das ist also ein sehr positives, schönes Gefühl.",
+    159,
+    166,
+    5.52,
+    10
+   ],
+   [
     "schwer",
     "“Herz in sich”. Mir blutet das Herz, mir geht das Herz auf, mir wird schwer ums Herz … Ich",
     10,
     18,
     5.29,
+    8
+   ],
+   [
+    "denke",
+    "hat mir meine Nachbarin jeden Tag Suppe vor die Tür gestellt. Wenn ich daran denke,",
+    138,
+    144,
+    5.23,
     7
    ],
    [
-    "diesen",
-    "und ausdrucksstärker machen. - „Meine Oma hat diesen Garten vierzig Jahre lang gepflegt. Der",
-    22,
-    30,
-    5.71,
-    6
+    "situation",
+    "Die zweite Situation, in der wir diesen Ausdruck gut benutzen können, ist,",
+    68,
+    74,
+    5.01,
+    7
    ],
    [
-    "bricht",
-    "allein die Treppe hochzugehen. Es bricht mir das Herz, ihn so zu sehen.“",
-    405,
-    412,
-    4.31,
-    5
+    "unser",
+    "ist. - „Unser Hund ist vierzehn Jahre alt und schafft es nicht mehr,",
+    400,
+    406,
+    5.43,
+    6
    ],
    [
     "schlimm",
@@ -2484,6 +2951,46 @@
     449,
     454,
     4.78,
+    7
+   ],
+   [
+    "stein",
+    "es ist also nichts Schlimmes passiert. Da ist mir echt ein Stein vom Herzen gefallen.“",
+    347,
+    355,
+    4.66,
+    5
+   ],
+   [
+    "bedeutet",
+    "Das bedeutet: Es ist schön und berührend zu sehen,",
+    185,
+    190,
+    4.52,
+    5
+   ],
+   [
+    "schwester",
+    "wie liebevoll mein Sohn mit seiner kleinen Schwester umgeht.“",
+    181,
+    186,
+    4.77,
+    4
+   ],
+   [
+    "eure",
+    "Wie könnt ihr im Deutschen eure Emotionen, eure Gefühle ausdrücken? Das funktioniert",
+    0,
+    6,
+    4.65,
+    4
+   ],
+   [
+    "schmerz",
+    "Natürlich blutet das Herz nicht wirklich. Aber man kann sich diesen inneren Schmerz",
+    105,
+    111,
+    4.53,
     4
    ],
    [
@@ -2491,7 +2998,23 @@
     "wir jetzt zu einem Gefühl, das nicht ganz so schön ist: dem Schreck oder dem Schock.",
     259,
     266,
-    3.68,
+    4.03,
+    3
+   ],
+   [
+    "erleichtert",
+    "Wenn einem „ein Stein vom Herzen fällt“, dann ist man sehr erleichtert. Man hatte",
+    354,
+    359,
+    3.97,
+    3
+   ],
+   [
+    "liebevoll",
+    "wie liebevoll mein Sohn mit seiner kleinen Schwester umgeht.“",
+    181,
+    186,
+    3.9,
     3
    ],
    [
@@ -2503,11 +3026,59 @@
     2
    ],
    [
+    "berührt",
+    "Wenn einem „warm ums Herz“ wird, dann berührt einen etwas emotional – zum Beispiel eine",
+    146,
+    153,
+    4.04,
+    2
+   ],
+   [
+    "emotional",
+    "wie eine Wunde vorstellen. Der Ausdruck klingt sehr emotional. In einem ernsten",
+    110,
+    117,
+    4.03,
+    2
+   ],
+   [
+    "letzten",
+    "Link findet ihr in der Videobeschreibung. - „Als ich letzten Winter so krank war,",
+    132,
+    139,
+    3.58,
+    1
+   ],
+   [
+    "erschrickt",
+    "erschrickt. Mir ist das mal passiert: Es hat an der Tür geklingelt, ich hab aufgemacht,",
+    278,
+    284,
+    3.57,
+    1
+   ],
+   [
     "erschreckt",
     "Also: Wir haben uns alle furchtbar erschreckt, als plötzlich dieses Tier vor uns stand. Wie",
     326,
     334,
     3.56,
+    1
+   ],
+   [
+    "inneren",
+    "Natürlich blutet das Herz nicht wirklich. Aber man kann sich diesen inneren Schmerz",
+    105,
+    111,
+    3.55,
+    1
+   ],
+   [
+    "operiert",
+    "- „Nach dem Unfall wurde mein Mann zwei Stunden lang operiert. Als der Arzt kam und uns sagte,",
+    380,
+    386,
+    3.54,
     1
    ],
    [
@@ -2519,44 +3090,61 @@
     1
    ],
    [
-    "berührend",
-    "Das bedeutet: Es ist schön und berührend zu sehen,",
-    185,
-    190,
-    2.94,
+    "abschied",
+    "Abschied oder wenn etwas Schönes zu Ende geht. Noch ein Beispiel:",
+    617,
+    623,
+    2.0,
+    2
+   ],
+   [
+    "schock",
+    "wir jetzt zu einem Gefühl, das nicht ganz so schön ist: dem Schreck oder dem Schock.",
+    259,
+    266,
+    2.91,
     1
    ],
    [
-    "erschrickt",
-    "erschrickt. Mir ist das mal passiert: Es hat an der Tür geklingelt, ich hab aufgemacht,",
-    278,
-    284,
-    2.84,
+    "hochzugehen",
+    "allein die Treppe hochzugehen. Es bricht mir das Herz, ihn so zu sehen.“",
+    405,
+    412,
+    2.88,
     1
    ],
    [
-    "abwechslungsreicher",
-    "zeige euch heute sieben Ausdrücke mit dem Herzen, die euer Deutsch abwechslungsreicher",
-    17,
-    23,
-    2.74,
+    "kaputtgeht",
+    "etwas kaputtgeht oder beschädigt wird, das einem wichtig ist. Hier im Beispiel der Garten der Oma.",
+    49,
+    57,
+    2.6,
     1
    ],
    [
-    "übungsaufgaben",
-    "die Übungsaufgaben und meine Videos ohne Werbung. Seit neuestem bekommen Mitglieder auch Extras zu",
-    660,
-    667,
-    2.58,
+    "besondere",
+    "liebe Geste oder eine schöne Erinnerung. Man empfindet dann eine besondere Wärme",
+    152,
+    160,
+    2.56,
+    1
+   ],
+   [
+    "sprachgefühl",
+    "was die Bedeutung angeht. Nach meinem Sprachgefühl ist aber der Satz „Es bricht",
+    512,
+    519,
+    2.39,
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.06227967097532315,
+  "vocv": 2,
   "tx": "Wie könnt ihr im Deutschen eure Emotionen, eure Gefühle ausdrücken? Das funktioniert besonders gut mit festen Ausdrücken und Redewendungen. Viele davon haben das Wort “Herz in sich”. Mir blutet das Herz, mir geht das Herz auf, mir wird schwer ums Herz … Ich zeige euch heute sieben Ausdrücke mit dem Herzen, die euer Deutsch abwechslungsreicher und ausdrucksstärker machen. - „Meine Oma hat diesen Garten vierzig Jahre lang gepflegt. Der neue Besitzer des Hauses hat jetzt alle Bäume und Blumen entfernt. Da blutet mir das Herz.“ „Mir blutet das Herz“ – das sagen wir, wenn uns etwas sehr wehtut. … können, ist, wenn man sieht, dass es einer anderen Person sehr schlecht geht. Man drückt damit dann sein Mitleid aus. So zum Beispiel: - „Hast du die Fotos von den Familien gesehen, die beim Hochwasser alles verloren haben?“ – „Ja. Da blutet einem das Herz.“ Ich sage hier: Diese Familien tun mir furchtbar leid. Es tut weh, diese Bilder von den Opfern des Hochwassers zu sehen. Wenn man diese Bilder sieht, empfindet man großes Mitleid. Natürlich blutet das Herz nicht wirklich. Aber man kann sich diesen inneren Schmerz wie eine Wunde vorstellen. Der Ausdruck klingt sehr emotional. In … dann berührt einen etwas emotional – zum Beispiel eine liebe Geste oder eine schöne Erinnerung. Man empfindet dann eine besondere Wärme und Zuneigung. Man fühlt sich glücklich. Das ist also ein sehr positives, schönes Gefühl. Hier im Beispiel hat sich die Nachbarin um mich gekümmert, als es mir schlecht ging. Diese liebevolle Geste hat mich sehr berührt und glücklich gemacht. Und ich kriege heute noch ein gutes Gefühl, wenn ich daran denke. Noch ein Beispiel: - „Mir wird ganz warm ums Herz, wenn ich sehe, wie liebevoll mein Sohn mit seiner kleinen Schwester umgeht.“ Das bedeutet: Es ist … oder daran, dass jemand etwas sehr Liebes macht. Mit „Mir geht das Herz auf“ betont man eher die Freude, die man empfindet, wenn man etwas sieht. Die Ausdrücke sind sich aber sehr ähnlich. Stellt euch eine Blume vor, die sich in der Sonne öffnet. So öffnet sich hier das Herz, wenn man etwas Schönes, Berührendes sieht. Noch ein Beispiel: - „Hast du dieses Video gesehen, in dem ein alter Mann im Pflegeheim mit einem Hund spielt?“ – „Ja! Da geht einem echt das Herz auf.“ Also: Das Video ist so süß und rührend. Man freut sich, wenn man es sieht. Kommen wir jetzt zu einem Gefühl, das nicht … passiert ist. Sonst würde ja die Polizei nicht kommen. Letztendlich war es nichts Schlimmes. Die haben mir nur ein Portemonnaie vorbeigebracht, das ich verloren hatte – das war also total nett. Aber im ersten Moment hatte ich einfach diesen großen Schreck in mir. Der Ausdruck ist umgangssprachlich und klingt manchmal scherzhaft. Er passt gut zu einem kurzen Schreck, bei dem am Ende alles gut ausgeht. So wie in meinem Beispiel hier. Hier ist noch ein Satz: - „Beim Wandern stand auf einmal ein Wildschwein mitten auf dem Weg vor uns. Da ist uns allen das Herz in die Hose gerutscht.“ Also: … hatte Angst oder Sorgen, und plötzlich sind sie weg. Noch ein Beispiel: - „Unsere Katze war zwei Tage lang verschwunden. Als sie heute Morgen vor der Tür saß, ist mir ein riesiger Stein vom Herzen gefallen.“ Also: Ich hatte große Angst um meine Katze, und jetzt bin ich unglaublich erleichtert. Oder: - „Nach dem Unfall wurde mein Mann zwei Stunden lang operiert. Als der Arzt kam und uns sagte, dass er wieder ganz gesund wird, ist uns allen ein Stein vom Herzen gefallen.“ Dieses „Mir fällt ein Stein vom Herzen“ ist also so eine spontane Reaktion darauf, dass die Ängste und Sorgen auf einmal … in uns erzeugt. Also eine Situation, in der jemand traurig ist, Schmerzen hat, ein Unglück erfährt oder sowas. Man sieht das und kann nicht wirklich etwas daran ändern. Deshalb fühlt man sich traurig, gleichzeitig hilflos und man hat großes Mitleid. Hier ist noch ein Beispiel dafür: - „Meine Tochter hat so schlimm geweint, als ich sie in den Kindergarten gebracht habe und gegangen bin. Das hat mir fast das Herz gebrochen.“ Also: Meine Tochter so traurig und verzweifelt zu sehen, hat mich unglaublich traurig gemacht. Ich fand die Situation richtig schlimm. Mit dem kleinen Wort „fast“ … euch jetzt: Was ist denn der Unterschied zu „Mir blutet das Herz“? In vielen Situationen gibt es eigentlich keinen großen Unterschied, was die Bedeutung angeht. Nach meinem Sprachgefühl ist aber der Satz „Es bricht mir das Herz“ noch stärker als „Mir blutet das Herz“. Er drückt noch größeren Schmerz aus. Und dann gibt es noch ein wichtiges Detail: Wir können sagen, dass eine Person einer anderen Person das Herz bricht. In diesem Ausdruck geht es dann um die Liebe. Wir sagen zum Beispiel: - „Dein Bruder sieht so traurig aus. Was ist mit ihm?“ – „Seine Freundin hat mit ihm Schluss gemacht. … dann ist man traurig und bedrückt. Oft ist man dabei wehmütig. Stellt euch vor, ihr denkt an etwas Schönes, von dem ihr aber wisst, dass es bald vorbei ist. Dann ist man wehmütig und dann kann einem schwer ums Herz werden. Hier im Beispiel denke ich an meine Freundin, die ich sehr mag und mit der ich gerne Zeit verbringe. Das kann ich bald aber nicht mehr, weil sie ins Ausland zieht. Dann sehe ich sie nicht mehr so oft. Deshalb bin ich traurig. Mir ist schwer ums Herz. Das Bild ist ganz einfach: Das Herz fühlt sich schwer an, so als würde etwas Schweres darauf liegen. Typisch ist dieser … klingen, aber etwas ganz anderes bedeuten: „Etwas liegt mir am Herzen“, „Etwas liegt mir auf dem Herzen“ und „Ich lege dir etwas ans Herz“. Im Mitgliederbereich findet ihr wie immer auch das Skript zu diesem Video, die Übungsaufgaben und meine Videos ohne Werbung. Seit neuestem bekommen Mitglieder auch Extras zu meinen Podcastfolgen. Mehr dazu findet ihr auf deutsch-mit-rieke.de/mitglied. Gibt es in eurer Sprache auch so viele Ausdrücke mit dem Herzen? Oder benutzt ihr für diese Gefühle ganz andere Bilder? Schreibt's mir gern in die Kommentare. Danke fürs Zuschauen und bis nächste Woche!",
   "gist": "s",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.06438631790744467,
-  "vocv": 2
+  "src": "cc"
  },
  "ErU0UsVKeSM": {
   "channel": "Nicos Weg (DW)",
@@ -4730,7 +5318,7 @@
  "JP4E113LU6Q": {
   "channel": "Deutsch mit Benjamin",
   "lang": "de",
-  "checked": "2026-11-22T16:27:41+00:00",
+  "checked": "2026-11-29T16:00:44+00:00",
   "title": "Deutsche Aussprache lernen: Reduktionen und Betonung (mit Shadowing)",
   "duration": 1284,
   "published": "20250831",
@@ -4744,6 +5332,14 @@
   "tokens": 3355,
   "kw": [
    [
+    "sagen",
+    "ganz schön verrückt, muss man sagen. Sie hat eine sehr angenehme",
+    19,
+    23,
+    5.68,
+    34
+   ],
+   [
     "eigentlich",
     "Aussprache eigentlich aus? Zum Beispiel diese Professorin hier. Dass man eine",
     3,
@@ -4752,28 +5348,20 @@
     32
    ],
    [
-    "sagen",
+    "sprechen",
+    "Art zu sprechen. Sie artikuliert sehr",
+    22,
+    25,
+    5.13,
+    21
+   ],
+   [
+    "muss",
     "ganz schön verrückt, muss man sagen. Sie hat eine sehr angenehme",
     19,
     23,
-    5.68,
-    27
-   ],
-   [
-    "schön",
-    "ganz schön verrückt, muss man sagen. Sie hat eine sehr angenehme",
-    19,
-    23,
-    5.52,
-    16
-   ],
-   [
-    "natürlich",
-    "natürlich etwas für den Außenraum ist, dass man das in einen geschlossenen Raum im regnerischen",
-    11,
-    17,
-    5.62,
-    15
+    5.78,
+    19
    ],
    [
     "verrückt",
@@ -4782,6 +5370,14 @@
     23,
     4.37,
     14
+   ],
+   [
+    "geschlossenen",
+    "ist, dass man das in einen geschlossenen Raum im regnerischen",
+    14,
+    17,
+    4.72,
+    9
    ],
    [
     "architektur",
@@ -4797,14 +5393,6 @@
     8,
     12,
     4.74,
-    8
-   ],
-   [
-    "buchstaben",
-    "ja, wir schreiben es, wir schreiben den Buchstaben",
-    283,
-    286,
-    4.29,
     8
    ],
    [
@@ -4824,12 +5412,12 @@
     12
    ],
    [
-    "geschlossenen",
-    "ist, dass man das in einen geschlossenen Raum im regnerischen",
-    14,
-    17,
-    4.11,
-    9
+    "buchstaben",
+    "ja, wir schreiben es, wir schreiben den Buchstaben",
+    283,
+    286,
+    3.67,
+    8
    ],
    [
     "akzent",
@@ -4840,118 +5428,20 @@
     7
    ],
    [
-    "vokal",
-    "jeden Vokal, jeden Konsonanten ganz präzise",
-    38,
-    41,
-    3.2,
-    13
-   ],
-   [
     "silbe",
     "das fest? Heißt das, dass sie jede Silbe,",
     35,
     39,
     3.3,
-    11
+    19
    ],
    [
-    "silben",
-    "betonten Silben sind im Deutschen die unbetonten",
-    246,
-    250,
-    3.22,
-    8
-   ],
-   [
-    "konsonanten",
+    "vokal",
     "jeden Vokal, jeden Konsonanten ganz präzise",
     38,
     41,
-    3.07,
-    7
-   ],
-   [
-    "regnerischen",
-    "ist, dass man das in einen geschlossenen Raum im regnerischen",
-    14,
-    17,
-    2.77,
-    8
-   ],
-   [
-    "schwa",
-    "Reduktion im Deutschen anschauen. Und das ist die e-Schwa-Tilgung.",
-    273,
-    278,
-    2.49,
-    8
-   ],
-   [
-    "aussenraum",
-    "",
-    0,
-    0,
-    2.3,
-    8
-   ],
-   [
-    "artikuliert",
-    "Art zu sprechen. Sie artikuliert sehr",
-    22,
-    25,
-    2.83,
-    3
-   ]
-  ],
-  "kx": [
-   [
-    "sprechen",
-    "Art zu sprechen. Sie artikuliert sehr",
-    22,
-    25,
-    5.13,
-    15
-   ],
-   [
-    "gruppe",
-    "ist diese hier, besteht nur aus einer Gruppe.",
-    97,
-    101,
-    5.25,
-    11
-   ],
-   [
-    "aussage",
-    "sie der Aussage mehr Gewicht verleiht. Und das",
-    1034,
-    1038,
-    4.68,
-    5
-   ],
-   [
-    "akademie",
-    "dann lade ich dich ein, Mitglied meiner Online Akademie",
-    467,
-    470,
-    4.39,
-    5
-   ],
-   [
-    "rhythmus",
-    "so funktioniert unser Rhythmus. Und an dieser Stelle",
-    265,
-    272,
-    4.02,
-    5
-   ],
-   [
-    "präzise",
-    "jeden Vokal, jeden Konsonanten ganz präzise",
-    38,
-    41,
-    3.85,
-    4
+    3.2,
+    16
    ],
    [
     "assimilation",
@@ -4970,6 +5460,248 @@
     5
    ],
    [
+    "regnerischen",
+    "ist, dass man das in einen geschlossenen Raum im regnerischen",
+    14,
+    17,
+    2.73,
+    8
+   ],
+   [
+    "schwa",
+    "Reduktion im Deutschen anschauen. Und das ist die e-Schwa-Tilgung.",
+    273,
+    278,
+    2.49,
+    8
+   ],
+   [
+    "konsonanten",
+    "jeden Vokal, jeden Konsonanten ganz präzise",
+    38,
+    41,
+    2.48,
+    8
+   ],
+   [
+    "aussenraum",
+    "",
+    0,
+    0,
+    2.3,
+    8
+   ]
+  ],
+  "kx": [
+   [
+    "schön",
+    "ganz schön verrückt, muss man sagen. Sie hat eine sehr angenehme",
+    19,
+    23,
+    5.52,
+    16
+   ],
+   [
+    "natürlich",
+    "natürlich etwas für den Außenraum ist, dass man das in einen geschlossenen Raum im regnerischen",
+    11,
+    17,
+    5.62,
+    15
+   ],
+   [
+    "deutschen",
+    "auch, nicht nur im Deutschen. Aber was typisch",
+    196,
+    200,
+    5.24,
+    15
+   ],
+   [
+    "wort",
+    "liegt er auf dem Wort Berlin auf der zweiten Silbe.",
+    182,
+    186,
+    5.22,
+    15
+   ],
+   [
+    "jede",
+    "das fest? Heißt das, dass sie jede Silbe,",
+    35,
+    39,
+    5.62,
+    13
+   ],
+   [
+    "deine",
+    "Und deine erste Aufgabe besteht jetzt darin,",
+    100,
+    103,
+    5.46,
+    13
+   ],
+   [
+    "klingt",
+    "und man hört ihr gerne zu. Also das klingt wirklich alles",
+    27,
+    31,
+    4.21,
+    7
+   ],
+   [
+    "nächsten",
+    "Und wenn du bereit bist, in den nächsten Monaten aktiv",
+    446,
+    450,
+    4.55,
+    6
+   ],
+   [
+    "aussage",
+    "sie der Aussage mehr Gewicht verleiht. Und das",
+    1034,
+    1038,
+    4.61,
+    5
+   ],
+   [
+    "akademie",
+    "dann lade ich dich ein, Mitglied meiner Online Akademie",
+    467,
+    470,
+    4.39,
+    5
+   ],
+   [
+    "entsteht",
+    "Überraschung entsteht ja auch da hinten, genau",
+    943,
+    946,
+    4.76,
+    4
+   ],
+   [
+    "möchtest",
+    "gerne souverän auf Deutsch auftreten möchtest,",
+    54,
+    58,
+    4.7,
+    4
+   ],
+   [
+    "zweite",
+    "oder vier rhythmischen Gruppen. Die zweite Intonationsphrase",
+    93,
+    98,
+    3.98,
+    6
+   ],
+   [
+    "rhythmus",
+    "so funktioniert unser Rhythmus. Und an dieser Stelle",
+    265,
+    272,
+    4.02,
+    5
+   ],
+   [
+    "verleihen",
+    "der Aussage mehr Gewicht verleihen. Hier einmal der",
+    1083,
+    1087,
+    3.98,
+    5
+   ],
+   [
+    "stück",
+    "im Wort „Stück, Stück, Stück. Der ist fast wie „Ö\", fast. Es ist",
+    764,
+    770,
+    3.92,
+    5
+   ],
+   [
+    "markiert",
+    "groß markiert und habe ein paar Bemerkungen dazu. Jede Gruppe, wie",
+    149,
+    155,
+    3.76,
+    5
+   ],
+   [
+    "betont",
+    "hier nicht betont. Der Akzent liegt auf dem Ist.",
+    744,
+    748,
+    3.98,
+    4
+   ],
+   [
+    "gaumen",
+    "Zunge am weichen (!) Gaumen, am hinteren Gaumen.",
+    905,
+    909,
+    3.27,
+    4
+   ],
+   [
+    "kon",
+    "Fällen liegt der Akzent auf dem Kon.",
+    202,
+    205,
+    3.27,
+    3
+   ],
+   [
+    "letzten",
+    "Hauptakzent der letzten Gruppe. In dem Fall",
+    179,
+    183,
+    3.58,
+    2
+   ],
+   [
+    "abspielen",
+    "Ich werde sie jetzt hier im Video nur einmal abspielen, kann",
+    119,
+    123,
+    3.52,
+    2
+   ],
+   [
+    "phrase",
+    "mehrmals zurück zum Anfang der Phrase oder zum Anfang",
+    124,
+    128,
+    3.37,
+    2
+   ],
+   [
+    "tilgung",
+    "Reduktion im Deutschen anschauen. Und das ist die e-Schwa-Tilgung.",
+    273,
+    278,
+    3.29,
+    2
+   ],
+   [
+    "präzise",
+    "jeden Vokal, jeden Konsonanten ganz präzise",
+    38,
+    41,
+    2.24,
+    5
+   ],
+   [
+    "artikuliert",
+    "Art zu sprechen. Sie artikuliert sehr",
+    22,
+    25,
+    2.83,
+    3
+   ],
+   [
     "dreissigsten",
     "",
     0,
@@ -4978,20 +5710,37 @@
     3
    ],
    [
-    "einhält",
-    "einhält, dass man den Redefluss aufrecht erhält natürlich,",
-    421,
-    425,
-    2.93,
+    "angeglichen",
+    "Ja, stattdessen zusammen angeglichen aneinander. Eigentlich.",
+    923,
+    930,
+    2.67,
+    2
+   ],
+   [
+    "mitsprechen",
+    "nicht mitsprechen, dann natürlich kein doppeltes N oder so sprechen, ja. Doppelte",
+    357,
+    363,
+    2.52,
+    2
+   ],
+   [
+    "anlaut",
+    "den beiden ist. Ja, es ist der Anlaut in dem Fall,",
+    864,
+    868,
+    2.06,
     2
    ]
   ],
+  "kxv": 2,
+  "voc": 0.10342771982116244,
+  "vocv": 2,
   "tx": "Was macht eine gute, verständliche und authentische Aussprache eigentlich aus? Zum Beispiel diese Professorin hier. Dass man eine Architektur, die eigentlich von ihrem Konzept natürlich etwas für den Außenraum ist, dass man das in einen geschlossenen Raum im regnerischen Berlin bringt, das ist eigentlich schon ganz schön verrückt, muss man sagen. Sie hat eine sehr angenehme Art zu sprechen. Sie artikuliert sehr deutlich, sehr klar, man versteht sie sehr gut und man hört ihr gerne zu. Also das klingt wirklich alles sehr, sehr schön, sehr, sehr angenehm. Die Frage ist jetzt, was genau heißt das … so oft wie nötig anzuhören. Dass man eine Architektur, die eigentlich von ihrem Konzept natürlich etwas für den Außenraum ist, dass man das in einen geschlossenen Raum im regnerischen Berlin bringt. Das ist eigentlich schon ganz schön verrückt, muss man sagen. Ich habe jetzt jede Silbe mit Hauptakzent groß markiert und habe ein paar Bemerkungen dazu. Jede Gruppe, wie gesagt, hat nur einen Hauptakzent und jede Intonationsphrase hat auch nur einen Hauptakzent. Wenn jetzt also, wie hier eine Intonationsphrase aus mehreren Akzentgruppen besteht, dann hat eben jede Gruppe einen Hauptakzent. Aber … e, zum Beispiel hätten wir es hier, ja, wir schreiben es, wir schreiben den Buchstaben e, aber wenn in der Aussprache kein Vokal zu hören ist. Deine zweite Aufgabe besteht jetzt also darin, dir die Passage noch ein paar mal anzuhören. Ich werde sie wieder nur einmal abspielen, aber wie gesagt, wenn nötig, hör sie dir mehr. Mals an und es wird wahrscheinlich nötig sein, denn du sollst jetzt alle Stellen identifizieren, in denen hier ein E geschrieben wird, aber kein E oder kein Vokal zu hören ist. Dass man eine Architektur, die eigentlich von ihrem Konzept natürlich etwas für den … klar und deutlich sprechen wollen, dass man uns gerne zuhört und so weiter. Dann geht es nicht darum, dass wir jeden einzelnen Laut ganz präzise artikulieren. Das ist nicht das, was die deutsche Sprache ausmacht und was man unter verständlicher oder klarer Aussprache versteht, sondern es geht darum, dass man den Rhythmus einhält, dass man den Redefluss aufrecht erhält natürlich, das ist in jeder Sprache so, und dass man den Rhythmus einhält, die Regeln des Rhythmus beachtet. Das heißt, in jeder Gruppe gibt es nur einen Hauptakzent und die unbetonten Silben müssen wir reduzieren. Ansonsten … Gruppe oder einer bestimmten Anzahl von Mitgliedern auf einmal arbeiten und am dreißigsten September schließt die Anmeldung dann wieder für einige Monate. Ich kann noch nicht genau sagen, wann die Online Akademie dann wieder öffnen wird. Wenn du jetzt also nach dem Sommer, nach der Urlaubszeit das Gefühl hast, jetzt ist der richtige Zeitpunkt, dann lade ich dich ganz herzlich ein, jetzt beizutreten. Klick einfach auf den Link, den ich hier unter dem Video geteilt habe, oder geh direkt auf deutschmitbenjamin Punkt com. Im nächsten Schritt wollen wir auf alle Vorkommen des Buchstaben R … werden. Aber in dem Fall liegt der Wortakzent ja nicht auf der Silbe und da ist es einfach nur ein kurzes A. Architektur. Interessant ist auch diese Stelle hier, denn ursprünglich hatten wir ja „Ihren\". So lernt man das normalerweise im Deutschkurs. „Ihren\", „Ihren\" und so weiter. Hier kommt es also infolge dieser E-Schwartilgung, also infolge dessen, dass wir dort das E nicht mitsprechen, keinen Vokal sprechen. Erst in dieser Folge, in der Folge dessen, kommt es erst dazu, dass wir auch den Buchstaben R nicht als Konsonanten R sprechen, sondern auch als Vokal, als A-Schwa: „iam\", „von … Öl, aber ganz, ganz kurz. Diese Dinge habe ich jetzt hier auch mal in der Schrift markiert. Architektur, Berlin oder verrückt und genauso hier natürlich für den Außenraum. So, hier haben wir jetzt noch was anderes Interessantes. Es kommt nämlich hier im Wort eigentlich in Folge der E-Schwa-Tilgung zu einer weiteren Assimilation. Also wir sprechen keinen Vokal zwischen G und N. Und aus den beiden Konsonanten, die hier potenziell noch übrig bleiben würden, G und N, wird jetzt nur einer. Die gleichen sich also aneinander an. Das nennt man Assimilation. Laute gleichen sich aneinander an. … wir lösen sie dort nicht und nehmen dann die Zungenspitze für das N, sondern wir sprechen das dann komplett da hinten sagen. Das Ganze sieht nun also so aus. Und nicht nur die Akzentuierung und die reduzierten, unbetonten Silben der Rhythmus, sondern auch die Melodie haben einen erheblichen Einfluss darauf, wie man deine Deutschkenntnisse beziehungsweise deine Aussprache wahrnimmt. Zum Beispiel hier hast du dir vielleicht auch schon die Frage gestellt, warum die Melodie hier am Ende dieses Satzteils nach unten geht. Denn man lernt ja normalerweise, mit fallender Melodie signalisiert man das … dass du hier, dass das wie vorgelesen klingt, dass das nicht authentisch klingt, dass du hier also ah mit dieser Melodie der Aussage nicht so viel Gewicht verleihst. Also das ist dann eigentlich was, ähm dem würde man nicht so gern zuhören. Und auch in der letzten Intonationsphrase haben wir was Interessantes mit der Melodie. Da drückt man nämlich auf diese Art Staunen und Nachdruck aus, dass man hier diesen Akzent weit nach oben setzt, das ist eigentlich schon ganz schön verrückt, muss man sagen. Verrückt, muss man sagen. Ja, also sie geht hier weit nach oben. Das ist ja eine ähm sehr … nach Anschauen dieses Videos ein bisschen verändert? Schreib mir das gerne in die Kommentare und wenn du bereit bist, intensiv in den nächsten Wochen und Monaten an deiner Aussprache, Prosodie und Sprechwirkung zu arbeiten, dann wie gesagt bis zum dreißigsten September kannst du noch Mitglied meiner Online-Akademie werden. Danach schließt die Anmeldung erst mal für ein paar Monate. Wann sie dann wieder öffnet, kann ich jetzt noch nicht sagen, aber es wird ein paar Monate dauern. Ich freue mich sehr, wenn du dabei bist und freue mich auch sehr, wenn du im nächsten Video wieder einschaltest.",
   "gist": "s",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.09844559585492228,
-  "vocv": 2
+  "src": "cc"
  },
  "2Be1tWyossM": {
   "channel": "Deutsch mit Rieke",
@@ -12593,7 +13342,7 @@
  "jjf6peil5uM": {
   "channel": "Sloeful German",
   "lang": "de",
-  "checked": "2026-11-22T16:38:32+00:00",
+  "checked": "2026-11-29T16:10:31+00:00",
   "title": "What surprised you about Berlin? | Simple German Conversation #2 (B1)",
   "duration": 353,
   "published": "20240211",
@@ -12615,36 +13364,36 @@
     14
    ],
    [
-    "ersten",
-    "von slowf Dialoges in der ersten Folge",
-    2,
-    9,
-    5.76,
-    4
-   ],
-   [
     "finde",
     "finde man kann diesen Kontrast hier in",
     191,
     198,
-    5.3,
-    4
+    5.6,
+    8
    ],
    [
-    "diesen",
-    "finde man kann diesen Kontrast hier in",
-    191,
-    198,
-    5.71,
-    3
+    "gesehen",
+    "öfter gesehen im Gegensatz bedeutet dass",
+    138,
+    146,
+    5.69,
+    6
    ],
    [
-    "überrascht",
-    "gesprochen was uns überrascht hat als",
-    8,
-    14,
-    4.64,
-    9
+    "gibt",
+    "ist und dass es viele Taschen gibt und",
+    111,
+    119,
+    5.6,
+    5
+   ],
+   [
+    "praktisch",
+    "sich praktisch zu kleiden und das hat",
+    87,
+    95,
+    4.62,
+    5
    ],
    [
     "england",
@@ -12655,12 +13404,12 @@
     4
    ],
    [
-    "praktisch",
-    "sich praktisch zu kleiden und das hat",
-    87,
-    95,
-    4.62,
-    3
+    "dialoges",
+    "von slowf Dialoges in der ersten Folge",
+    2,
+    9,
+    4.3,
+    4
    ],
    [
     "gegensatz",
@@ -12671,12 +13420,12 @@
     2
    ],
    [
-    "clubs",
-    "hergenommen wird Clubs sind hier sogar",
-    283,
-    290,
-    4.14,
-    4
+    "überrascht",
+    "gesprochen was uns überrascht hat als",
+    8,
+    14,
+    4.06,
+    10
    ],
    [
     "kreativ",
@@ -12695,11 +13444,11 @@
     3
    ],
    [
-    "episode",
-    "herzlich willkommen zur zweiten Episode von slowf Dialoges in der ersten Folge",
-    0,
-    9,
-    4.14,
+    "text",
+    "bist den kompletten Text zu diesem",
+    25,
+    31,
+    4.16,
     2
    ],
    [
@@ -12717,24 +13466,24 @@
     95,
     3.33,
     3
-   ],
-   [
-    "dialoges",
-    "von slowf Dialoges in der ersten Folge",
-    2,
-    9,
-    2.19,
-    2
    ]
   ],
   "kx": [
    [
-    "leute",
-    "sieht man die Leute oft in",
-    149,
-    155,
-    5.63,
-    3
+    "ersten",
+    "von slowf Dialoges in der ersten Folge",
+    2,
+    9,
+    5.76,
+    4
+   ],
+   [
+    "gekommen",
+    "wir zum ersten Mal nach Berlin gekommen",
+    11,
+    17,
+    5.71,
+    4
    ],
    [
     "oft",
@@ -12742,7 +13491,39 @@
     126,
     133,
     5.48,
+    4
+   ],
+   [
+    "hohen",
+    "besonders was für einen hohen Stellenwert das Nachtleben hier hat wenn",
+    230,
+    239,
+    5.28,
+    4
+   ],
+   [
+    "clubs",
+    "hergenommen wird Clubs sind hier sogar",
+    283,
+    290,
+    4.82,
+    4
+   ],
+   [
+    "gehen",
+    "Festival gehen das finde ich auch",
+    212,
+    221,
+    5.65,
     3
+   ],
+   [
+    "extrem",
+    "Nachtleben nicht so extrem das war die",
+    331,
+    338,
+    4.75,
+    2
    ],
    [
     "herbst",
@@ -12750,6 +13531,22 @@
     164,
     171,
     4.74,
+    2
+   ],
+   [
+    "bedeutet",
+    "Wert auf etwas legen bedeutet dass man",
+    100,
+    106,
+    4.52,
+    2
+   ],
+   [
+    "dinge",
+    "zwei Dinge sich stark voneinander unterscheiden ja das stimmt stattdessen",
+    142,
+    152,
+    4.49,
     2
    ],
    [
@@ -12761,11 +13558,43 @@
     2
    ],
    [
+    "funktion",
+    "hier legen großen Wert auf die Funktion",
+    105,
+    111,
+    4.79,
+    1
+   ],
+   [
+    "episode",
+    "herzlich willkommen zur zweiten Episode von slowf Dialoges in der ersten Folge",
+    0,
+    9,
+    4.14,
+    2
+   ],
+   [
     "podcast",
     "Text für diesen Podcast findet ihr",
     337,
     344,
     4.07,
+    2
+   ],
+   [
+    "zweite",
+    "zweite Episode von slowold Dialoges den",
+    334,
+    340,
+    3.98,
+    2
+   ],
+   [
+    "bemerkt",
+    "war habe ich bemerkt dass ich ganz",
+    81,
+    88,
+    3.88,
     2
    ],
    [
@@ -12777,19 +13606,19 @@
     2
    ],
    [
+    "manche",
+    "aufhaben dass manche Clubs sogar das",
+    295,
+    302,
+    4.17,
+    1
+   ],
+   [
     "techno",
     "man überall Techno hört ich finde all",
     306,
     312,
     3.59,
-    1
-   ],
-   [
-    "aktives",
-    "ein sehr aktives Nachtleben haben aber",
-    321,
-    328,
-    3.55,
     1
    ],
    [
@@ -12801,11 +13630,51 @@
     1
    ],
    [
+    "zumachen",
+    "ganze Wochenende lang nicht zumachen hat",
+    298,
+    304,
+    3.39,
+    1
+   ],
+   [
     "phrasen",
     "Wörter oder Phrasen nicht verstehen könnt oder euch nicht ganz sicher seid",
     34,
     46,
-    3.48,
+    3.37,
+    1
+   ],
+   [
+    "funktional",
+    "sich praktisch und funktional zu kleiden",
+    96,
+    103,
+    3.27,
+    1
+   ],
+   [
+    "hinkommen",
+    "Studenten die hier hinkommen um zu",
+    272,
+    279,
+    3.27,
+    1
+   ],
+   [
+    "abgenutzten",
+    "abgenutzten tunenschuhen zu kombinieren so ein bisschen so als würde man auf ein",
+    207,
+    217,
+    2.97,
+    1
+   ],
+   [
+    "mail",
+    "schreibt uns einfach eine E-mail viel",
+    54,
+    61,
+    2.86,
     1
    ],
    [
@@ -12817,27 +13686,19 @@
     1
    ],
    [
+    "spass",
+    "",
+    0,
+    0,
+    2.84,
+    1
+   ],
+   [
     "hergenommen",
     "hergenommen wird Clubs sind hier sogar",
     283,
     290,
-    2.62,
-    1
-   ],
-   [
-    "extremsten",
-    "extremsten selbst in London fand ich das",
-    328,
-    335,
-    2.59,
-    1
-   ],
-   [
-    "rucksäcken",
-    "ganz praktischen Rucksäcken und abgenutzten tunenschuhen zu kombinieren",
-    204,
-    213,
-    2.52,
+    2.77,
     1
    ],
    [
@@ -12849,17 +13710,18 @@
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.07350901525658807,
+  "vocv": 2,
   "tx": "herzlich willkommen zur zweiten Episode von slowf Dialoges in der ersten Folge haben wir schon ein bisschen darüber gesprochen was uns überrascht hat als wir zum ersten Mal nach Berlin gekommen sind in dieser Folge machen wir mit dieser Frage weiter und es ist eigentlich Teil 2 von was hat dich überrascht als du nach Berlin gekommen bist den kompletten Text zu diesem Dialog findet ihr wieder auf unserer Webseite auf slowfold.com und falls ihr irgendwelche Wörter oder Phrasen nicht verstehen könnt oder euch nicht ganz sicher seid was wir sagen könnt ihr einfach auf slowf.com/german/dialogs nachschauen was wir gesagt haben wir hoffen das hilft und falls Ihr Feedback habt oder Kritik schreibt uns einfach eine E-mail viel Spaß was hat dich in Berlin überrascht also ich komme ja aus Deutschland daher hat mich vielleicht vieles nicht so sehr überrascht dass andere Menschen die aus dem Ausland hierher kommmen vielleicht sehr überraschen würde aber als ich in England gewohnt habe und dann nach einer langen Zeit mal wieder in Deutschland war habe ich bemerkt dass ich ganz vergessen hatte wie beliebt es hier ist sich praktisch zu kleiden und das hat mich überrascht in Deutschland legen viele Menschen sehr viel Wert darauf sich praktisch und funktional zu kleiden Wert auf etwas legen bedeutet dass man etwas sehr wichtig findet viele Menschen hier legen großen Wert auf die Funktion ihrer Kleidung dass sie warm im Winter ist und dass es viele Taschen gibt und so weiter ja das war für mich auch eine Überraschung als ich aus England hierhergezogen bin habe ich schnell bemerkt dass viele Frauen hier sich nicht so oft schminken oder hohe Absätze tragen und auch Männer sehe ich hier in Berlin eigentlich fast nie im Anzug im Gegensatz dazu habe ich das in England öfter gesehen im Gegensatz bedeutet dass zwei Dinge sich stark voneinander unterscheiden ja das stimmt stattdessen sieht man die Leute oft in Funktionskleidung also viel Outdoorkleidung oder praktische Kleidung das was jemand zum Wandern oder Klettern tragen würde in England habe ich z.B selbst im Herbst noch viele junge Männer in kurzen Hosen gesehen das würde man in Deutschland im Herbst nicht sehen aber dann gibt es auch all die alternativen Leute in Berlin wie z.B Punks die of auch Klamotten tragen die sehr kreativ und dann nicht so praktisch sind das ist ein interessanter Kontrast den ich besonders mit Berlin verbinde ja ich finde man kann diesen Kontrast hier in Berlin auch im Nachtleben sehen die Leute kleiden sich oft sehr kreativ aber es ist auch ganz normal diesen Stil mit ganz praktischen Rucksäcken und abgenutzten tunenschuhen zu kombinieren so ein bisschen so als würde man auf ein Festival gehen das finde ich auch apropos Nachtleben in Berlin als ich zum ersten Mal in Berlin war und das ist jetzt schon echt lange her hat mich das Nachtleben besonders überrascht besonders was für einen hohen Stellenwert das Nachtleben hier hat wenn etwas einen hohen Stellenwert hat wird es sehr ernstgenommen und ist sehr wichtig das Nachtleben hat also einen hohen Stellenwert hier in Berlin und das geht glaube ich aber auch sehr vielen so die zum ersten Mal nach Berlin kommen dass sie davon sehr überrascht sind und darum ist Berlin auch so gefährlich Berlin kann eine Stadt sein die dir hilft wirklich kreativ zu sein und neue Dinge auszuprobieren aber es gibt auch viele Studenten die hier hinkommen um zu studieren und dann im Nachtleben einfach verloren gehen das hat mich auch überrascht wie ernst das Nachtleben hergenommen wird Clubs sind hier sogar offiziell als kulturelle Einrichtungen anerkannt Sowi z.B auch Theater dass die Clubs nachts so lange aufhaben dass manche Clubs sogar das ganze Wochenende lang nicht zumachen hat mich überrascht und auch wie viele verschiedene Clubs es hier gibt und dass man überall Techno hört ich finde all das zeigt wie wichtig das Nachtleben hier ist und wie ernst es genommen wird ja das finde ich auch es gibt zwar auch andere Städte in Deutschland die ein sehr aktives Nachtleben haben aber meiner Meinung nach ist Berlin da wirklich am extremsten selbst in London fand ich das Nachtleben nicht so extrem das war die zweite Episode von slowold Dialoges den Text für diesen Podcast findet ihr online auf slowf.com unter Podcast vielen Dank fürs zuhören und bis bald",
   "gist": "w",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.07350901525658807,
-  "vocv": 2
+  "src": "auto"
  },
  "yWHVg61WL3Q": {
   "channel": "comprehensible GERMANi",
   "lang": "de",
-  "checked": "2026-11-22T16:48:40+00:00",
+  "checked": "2026-11-29T16:19:36+00:00",
   "title": "Why Is Everyone Red? | Easy German Story for Beginners (A1)",
   "duration": 487,
   "published": "20260809",
@@ -12873,28 +13735,20 @@
   "tokens": 666,
   "kw": [
    [
-    "gehen",
-    "Wir wollen ins Wasser gehen. Wir wollen",
-    126,
-    133,
-    5.65,
-    10
+    "roten",
+    "Und die Geschichte heißt die roten",
+    36,
+    42,
+    4.93,
+    26
    ],
    [
-    "wasser",
-    "und wir testen das Wasser. Alles ist",
-    83,
-    91,
-    5.32,
-    10
-   ],
-   [
-    "sonne",
-    "Es ist Sommer, es gibt viel Sonne, aber",
-    0,
-    9,
-    4.85,
-    8
+    "mütter",
+    "Viele Mütter und viele Kinder. Also, wir sind eine",
+    69,
+    79,
+    5.26,
+    16
    ],
    [
     "wollen",
@@ -12902,15 +13756,15 @@
     123,
     133,
     5.71,
-    7
+    14
    ],
    [
-    "roten",
-    "Und die Geschichte heißt die roten",
-    36,
-    42,
-    4.71,
-    11
+    "gehen",
+    "Wir wollen ins Wasser gehen. Wir wollen",
+    126,
+    133,
+    5.65,
+    10
    ],
    [
     "sand",
@@ -12921,102 +13775,12 @@
     9
    ],
    [
-    "rote",
-    "Sonne. Du willst keine rote Nase haben",
-    166,
-    175,
-    4.65,
-    8
-   ],
-   [
-    "bauch",
-    "und keinen roten Bauch. Du willst keinen",
-    170,
-    177,
-    4.37,
-    8
-   ],
-   [
-    "creme",
-    "eine Creme. Sie bringt eine Creme.",
-    159,
-    167,
-    3.71,
-    8
-   ],
-   [
-    "schultern",
-    "will keine rote Schultern haben. Also, meine Mama macht meine Schultern",
-    226,
-    236,
-    4.06,
-    6
-   ],
-   [
-    "rotes",
-    "sehe ich etwas Rotes. Ich sehe etwas Rotes im Wasser, ein",
-    277,
-    288,
-    3.84,
-    3
-   ],
-   [
-    "roter",
-    "Ein roter Bauch tut weh. Aua, aua. Ein",
-    211,
-    220,
-    4.02,
-    2
-   ],
-   [
-    "müttern",
-    "mit vielen Müttern, also nicht eine",
-    62,
-    70,
-    3.58,
-    4
-   ],
-   [
-    "delfine",
-    "Muscheln finden. Wir wollen Delfine sehen.",
-    135,
-    144,
-    3.14,
-    2
-   ],
-   [
-    "sonnencreme",
-    "Sonnencreme. Das ist ein großes Problem. Das ist ein",
-    356,
-    368,
-    3.08,
-    2
-   ]
-  ],
-  "kx": [
-   [
-    "sehe",
-    "sehe ich etwas Rotes. Ich sehe etwas Rotes im Wasser, ein",
-    277,
-    288,
-    5.18,
-    7
-   ],
-   [
-    "weiss",
-    "",
-    0,
-    0,
-    5.75,
-    6
-   ],
-   [
-    "mütter",
-    "Viele Mütter und viele Kinder. Also, wir sind eine",
-    69,
-    79,
-    4.23,
-    7
+    "ruft",
+    "Ruft meine Mutter. Stopp! Komm zurück! Komm zurück! Ruft meine",
+    147,
+    158,
+    4.52,
+    5
    ],
    [
     "rennen",
@@ -13027,6 +13791,22 @@
     4
    ],
    [
+    "mama",
+    "Meine Mama macht meine Nase weiß.",
+    180,
+    191,
+    4.68,
+    4
+   ],
+   [
+    "schultern",
+    "will keine rote Schultern haben. Also, meine Mama macht meine Schultern",
+    226,
+    236,
+    4.06,
+    6
+   ],
+   [
     "golden",
     "Der Sand ist golden und warm. Der Sand",
     96,
@@ -13035,12 +13815,214 @@
     2
    ],
    [
-    "stopp",
-    "Stopp! Ruft meine Mutter. Stopp!",
-    145,
-    156,
-    3.87,
+    "perlen",
+    "Perlen vielleicht. Wir suchen Perlen.",
+    272,
+    278,
+    3.78,
     2
+   ],
+   [
+    "aua",
+    "Ein roter Bauch tut weh. Aua, aua. Ein",
+    211,
+    220,
+    3.76,
+    2
+   ],
+   [
+    "sonne",
+    "Es ist Sommer, es gibt viel Sonne, aber",
+    0,
+    9,
+    3.51,
+    8
+   ],
+   [
+    "hause",
+    "Ich finde, wir gehen nach Hause.",
+    401,
+    409,
+    3.56,
+    5
+   ],
+   [
+    "sonnencreme",
+    "Sonnencreme. Das ist ein großes Problem. Das ist ein",
+    356,
+    368,
+    3.08,
+    2
+   ],
+   [
+    "delfine",
+    "Muscheln finden. Wir wollen Delfine sehen.",
+    135,
+    144,
+    3.04,
+    2
+   ],
+   [
+    "creme",
+    "eine Creme. Sie bringt eine Creme.",
+    159,
+    167,
+    2.25,
+    8
+   ],
+   [
+    "fuss",
+    "",
+    0,
+    0,
+    2.63,
+    5
+   ]
+  ],
+  "kx": [
+   [
+    "wasser",
+    "und wir testen das Wasser. Alles ist",
+    83,
+    91,
+    5.32,
+    10
+   ],
+   [
+    "sehe",
+    "sehe ich etwas Rotes. Ich sehe etwas Rotes im Wasser, ein",
+    277,
+    288,
+    5.69,
+    9
+   ],
+   [
+    "kinder",
+    "und viele Kinder. Also, wir sind eine",
+    71,
+    79,
+    5.27,
+    8
+   ],
+   [
+    "anderen",
+    "Ich und die anderen Kinder wollen spielen und schwimmen.",
+    118,
+    130,
+    5.0,
+    7
+   ],
+   [
+    "gibt",
+    "Es ist Sommer, es gibt viel Sonne, aber",
+    0,
+    9,
+    5.6,
+    6
+   ],
+   [
+    "weiss",
+    "",
+    0,
+    0,
+    5.55,
+    6
+   ],
+   [
+    "nase",
+    "Sonne. Du willst keine rote Nase haben",
+    166,
+    175,
+    4.63,
+    3
+   ],
+   [
+    "warm",
+    "Es ist warm, es gibt Sonne",
+    48,
+    58,
+    4.51,
+    3
+   ],
+   [
+    "miteinander",
+    "Mütter sprechen miteinander. Sie sprechen miteinander.",
+    250,
+    260,
+    4.78,
+    2
+   ],
+   [
+    "with",
+    "curriculum Jumpstart with Cognates to guide you with comprehensible input",
+    466,
+    477,
+    4.58,
+    2
+   ],
+   [
+    "temperatur",
+    "Temperatur. Das Wasser hat die perfekte Temperatur.",
+    109,
+    119,
+    4.55,
+    2
+   ],
+   [
+    "weh",
+    "Ein roter Bauch tut weh. Aua, aua. Ein",
+    211,
+    220,
+    4.53,
+    2
+   ],
+   [
+    "but",
+    "in general, but need a little more",
+    460,
+    465,
+    4.05,
+    1
+   ],
+   [
+    "little",
+    "in general, but need a little more",
+    460,
+    465,
+    4.05,
+    1
+   ],
+   [
+    "tschüss",
+    "zum nächsten Mal. Tschüss. ",
+    479,
+    487,
+    3.96,
+    1
+   ],
+   [
+    "ozean",
+    "Wir, wir sind am Ozean, wir sind am",
+    41,
+    49,
+    3.91,
+    1
+   ],
+   [
+    "right",
+    "right up to A2 level. Ich wünsche dir",
+    471,
+    480,
+    3.85,
+    1
+   ],
+   [
+    "guide",
+    "guide you with comprehensible input right up to A2 level. Ich wünsche dir",
+    469,
+    480,
+    3.83,
+    1
    ],
    [
     "input",
@@ -13055,15 +14037,39 @@
     "Muscheln finden. Wir wollen Delfine sehen.",
     135,
     144,
-    3.48,
+    3.21,
     1
    ],
    [
-    "körpern",
-    "Körpern. in general, but need a little more",
-    446,
-    465,
-    3.28,
+    "structure",
+    "structure, check out the link in the",
+    462,
+    467,
+    3.19,
+    1
+   ],
+   [
+    "i've",
+    "description box, because I've built the",
+    464,
+    470,
+    3.14,
+    1
+   ],
+   [
+    "description",
+    "description box, because I've built the",
+    464,
+    470,
+    3.1,
+    1
+   ],
+   [
+    "curriculum",
+    "curriculum Jumpstart with Cognates to guide you with comprehensible input",
+    466,
+    477,
+    3.0,
     1
    ],
    [
@@ -13083,12 +14089,13 @@
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.07218045112781955,
+  "vocv": 2,
   "tx": "Es ist Sommer, es gibt viel Sonne, aber zu viel Sonne ist nicht gut. Hallo, herzlich willkommen. Ich bin Katrin und wir lernen natürlich Deutsch. Und die Geschichte heißt die roten Körper. Wir, wir sind am Ozean, wir sind am Meer. Es ist warm, es gibt Sonne und wir sind eine große Gruppe, wir sind eine große Gruppe mit vielen Kindern und mit vielen Müttern, also nicht eine Mutter und ein Kind, nein. Viele Mütter und viele Kinder. Also, wir sind eine große Gruppe. Wir testen den Sand und wir testen das Wasser. Alles ist perfekt. Alles ist perfekt, der Sand ist perfekt, das Wasser ist perfekt. Der Sand ist golden und warm. Der Sand ist golden und warm. Das Wasser ist nicht kalt und hat die perfekte Temperatur. Das Wasser hat die perfekte Temperatur. Das ist gut. Ich und die anderen Kinder wollen spielen und schwimmen. Wir wollen ins Wasser gehen. Wir wollen ins Wasser gehen. Wir wollen spielen. Wir wollen schwimmen. Wir wollen Muscheln finden. Wir wollen Delfine sehen. Wir rennen durch den Sand. Wir rennen durch den Sand. Stopp! Ruft meine Mutter. Stopp! Komm zurück! Komm zurück! Ruft meine Mutter. Sie bringt eine Creme. Sie bringt eine Creme. Es gibt zu viel Sonne. Es gibt zu viel Sonne. Du willst keine rote Nase haben und keinen roten Bauch. Du willst keinen roten Bauch haben. Du willst keine rote Nase haben. Hier, ich habe Creme. Meine Mama macht meine Nase weiß. Dann macht meine Mama meine Arme weiß. Und sie macht meine Beine weiß. Meine Mama macht den ganzen Körper weiß. Ich habe überall Creme. Bitte, mach meinen Bauch und meinen Rücken weiß. Sage ich. Ein roter Bauch tut weh. Aua, aua. Ein roter Bauch tut weh. Ich will keinen roten Bauch haben. Ich will Creme auf dem Bauch haben. Ich will keinen roten Bauch haben. Und ich will keine rote Schultern haben. Also, meine Mama macht meine Schultern weiß. Die anderen Mütter, die anderen Mütter, nicht meine Mutter, die anderen Mütter bringen keine Creme. Sie sitzen im Sand und sie sprechen blablablabla blablablabla. Die anderen Mütter sprechen miteinander. Sie sprechen miteinander. Und sie bringen keine Creme. Alle Kinder gehen ins Wasser. Wir spielen im Wasser und wir sehen Delfine und was machen wir noch? Wir suchen Perlen vielleicht. Wir suchen Perlen. Dann sehe ich etwas Rotes. Ich sehe etwas Rotes im Wasser, ein rotes Ding. Was ist das? Ich nehme das Ding in die Hand. Hey, das ist mein Fuß. Hey, das ist mein Fuß. Ruft ein anderes Kind. Du hast einen roten Fuß. Du hast einen roten Fuß, sage ich. Das ist nicht gut. Ich sehe auch zwei rote Schultern. Ich sehe auch zwei rote Schultern und einen roten Kopf. Ich sehe einen roten Kopf. Ich sehe einen roten Fuß und ich sehe zwei rote Schultern. Ihr, ihr, die anderen Kinder, ihr habt rote Schultern und rote Gesichter. Das ist ein großes Problem. Es gibt zu viel Sonne. Es gibt zu viel Sonne. Und ihr habt keine Creme. Ihr habt keine Sonnencreme. Das ist ein großes Problem. Das ist ein großes Problem. Ganz genau. Wir gehen zu unseren Müttern. Wir gehen zu unseren Müttern. Sie sind rot, sage ich. Ach, nein. Sie ist rot, sage ich. Sie hat keine Sonnencreme. Das ist nicht gut, sagt ihre Mutter. Ich finde, wir gehen nach Hause. Es ist zu viel Sonne. Es ist zu viel Sand. Wir gehen nach Hause. Wir gehen nach Hause, rufen die Mütter. Wir gehen nach Hause, rufen die Mütter. Die Kinder rennen aus dem Wasser. Sie rennen über den Sand und sie kommen zu den Müttern zurück. Und dann gehen wir alle nach Hause. Das ist die Geschichte von den roten Körpern. in general, but need a little more structure, check out the link in the description box, because I've built the curriculum Jumpstart with Cognates to guide you with comprehensible input right up to A2 level. Ich wünsche dir viel Erfolg beim Deutschlernen und bis zum nächsten Mal. Tschüss.",
   "gist": "w",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.07218045112781955,
-  "vocv": 2
+  "src": "auto"
  },
  "duQT6mN1sMU": {
   "channel": "Chill German",
@@ -13359,7 +14366,7 @@
  "ZQ3PTjcMDpo": {
   "channel": "Kathrin Shechtman (Story Listening)",
   "lang": "de",
-  "checked": "2026-11-22T16:56:35+00:00",
+  "checked": "2026-11-29T16:26:42+00:00",
   "title": "Experiment 3: Wasser stapeln",
   "duration": 1122,
   "published": "20200524",
@@ -13381,76 +14388,60 @@
     20
    ],
    [
-    "drei",
-    "und in das vierte glas machst du drei",
-    486,
-    494,
-    5.72,
-    10
-   ],
-   [
     "kleine",
     "du brauchst als erstes vier kleine",
     124,
     136,
-    5.42,
-    8
+    4.94,
+    13
    ],
    [
-    "bücher",
-    "ich habe gerade meine bücher das ist ein großer stapel bücher",
-    13,
-    27,
-    4.83,
-    8
-   ],
-   [
-    "glas",
+    "erste",
     "vorsicht das erste glas in das erste glas kommt kein zucker kein",
     419,
     435,
-    4.61,
-    37
-   ],
-   [
-    "zucker",
-    "brauchst auch zucker zucker ist süß zucker viel zucker ist in",
-    238,
-    264,
-    4.43,
-    29
-   ],
-   [
-    "brauchst",
-    "du brauchst als erstes vier kleine",
-    124,
-    136,
-    4.59,
-    7
-   ],
-   [
-    "erstes",
-    "du brauchst als erstes vier kleine",
-    124,
-    136,
-    4.75,
-    5
+    5.76,
+    12
    ],
    [
     "nimmst",
     "jetzt nimmst du die lebensmittelfarbe vier lebensmittelfarbe eine farbe für",
     587,
     608,
-    4.11,
-    7
+    5.45,
+    11
+   ],
+   [
+    "farbe",
+    "vier lebensmittelfarbe eine farbe für jedes glas ja nimmst du blau",
+    591,
+    608,
+    4.73,
+    8
    ],
    [
     "gläser",
     "gläser mit wasser vier kleine gläser",
     131,
     147,
-    3.91,
+    4.61,
     7
+   ],
+   [
+    "extra",
+    "oder einfach ein anderes extra kleines",
+    810,
+    820,
+    4.68,
+    5
+   ],
+   [
+    "blau",
+    "gelb blau farben die man essen kann man",
+    176,
+    185,
+    4.65,
+    5
    ],
    [
     "tropfen",
@@ -13458,6 +14449,22 @@
     624,
     652,
     4.15,
+    6
+   ],
+   [
+    "zweite",
+    "in das zweite glas machst du einen",
+    452,
+    463,
+    3.98,
+    6
+   ],
+   [
+    "spritze",
+    "optional ist auch eine kleine spritze",
+    288,
+    297,
+    3.87,
     6
    ],
    [
@@ -13477,6 +14484,14 @@
     14
    ],
    [
+    "stapel",
+    "hallo ich stapel ich habe gerade meine bücher",
+    10,
+    23,
+    3.25,
+    10
+   ],
+   [
     "optional",
     "viel zucker optional das du musst das",
     269,
@@ -13485,28 +14500,36 @@
     7
    ],
    [
-    "spritze",
-    "optional ist auch eine kleine spritze",
-    288,
-    297,
-    3.58,
-    6
+    "vierte",
+    "und in das vierte glas machst du drei",
+    486,
+    494,
+    3.27,
+    5
    ],
    [
-    "stapeln",
-    "das experiment ist wasser stapeln wasser stapeln ich hatte gerade einen",
-    43,
-    72,
-    3.25,
-    4
+    "zucker",
+    "brauchst auch zucker zucker ist süß zucker viel zucker ist in",
+    238,
+    264,
+    2.22,
+    29
    ],
    [
-    "lebensmittelfarbe",
-    "jetzt nimmst du die lebensmittelfarbe vier lebensmittelfarbe eine farbe für",
-    587,
-    608,
+    "lebensmittelfarben",
+    "brauchst du vier lebensmittelfarben lebensmittelfarben sind farben rot grün",
+    160,
+    181,
     2.37,
-    4
+    9
+   ],
+   [
+    "löffel",
+    "auch einen löffel einen teelöffel ein fehler",
+    194,
+    212,
+    2.88,
+    5
    ],
    [
     "reagenzglas",
@@ -13519,6 +14542,22 @@
   ],
   "kx": [
    [
+    "drei",
+    "und in das vierte glas machst du drei",
+    486,
+    494,
+    5.72,
+    10
+   ],
+   [
+    "bücher",
+    "ich habe gerade meine bücher das ist ein großer stapel bücher",
+    13,
+    27,
+    5.22,
+    8
+   ],
+   [
     "vier",
     "du brauchst als erstes vier kleine",
     124,
@@ -13527,44 +14566,124 @@
     7
    ],
    [
-    "erste",
-    "vorsicht das erste glas in das erste glas kommt kein zucker kein",
-    419,
-    435,
-    5.57,
-    5
+    "brauchst",
+    "du brauchst als erstes vier kleine",
+    124,
+    136,
+    5.16,
+    7
    ],
    [
-    "farbe",
-    "vier lebensmittelfarbe eine farbe für jedes glas ja nimmst du blau",
-    591,
-    608,
-    4.73,
-    5
+    "kommt",
+    "fertig dann kommt hier die anleitung die",
+    343,
+    356,
+    5.71,
+    6
    ],
    [
-    "extra",
-    "oder einfach ein anderes extra kleines",
-    810,
-    820,
-    4.68,
-    5
+    "warum",
+    "aber warum ist das passiert warum sind",
+    1085,
+    1100,
+    5.75,
+    3
    ],
    [
-    "löffel",
-    "auch einen löffel einen teelöffel ein fehler",
-    194,
-    212,
-    3.8,
-    5
+    "grün",
+    "lebensmittelfarben sind farben rot grün gelb blau farben die man essen kann man",
+    172,
+    185,
+    4.75,
+    3
    ],
    [
-    "stapel",
-    "hallo ich stapel ich habe gerade meine bücher",
-    10,
-    23,
-    3.66,
-    5
+    "letztes",
+    "als letztes nimmst du die kleine spritze",
+    776,
+    787,
+    4.7,
+    3
+   ],
+   [
+    "gelb",
+    "gelb blau farben die man essen kann man",
+    176,
+    185,
+    4.46,
+    3
+   ],
+   [
+    "vorsichtig",
+    "aber langsam und vorsichtig schütte langsam etwas wasser aus jedem",
+    863,
+    901,
+    4.44,
+    2
+   ],
+   [
+    "nächstes",
+    "mit wasser als nächstes als zweites",
+    151,
+    167,
+    4.23,
+    2
+   ],
+   [
+    "cool",
+    "glas wow cool oder aber warum ist das passiert warum sind",
+    1078,
+    1100,
+    4.79,
+    1
+   ],
+   [
+    "buch",
+    "stapel bücher ja hier ist ein buch und",
+    62,
+    77,
+    4.07,
+    4
+   ],
+   [
+    "anleitung",
+    "fertig dann kommt hier die anleitung die",
+    343,
+    356,
+    4.11,
+    3
+   ],
+   [
+    "tasse",
+    "kleiner löffel für eine tasse zum",
+    215,
+    223,
+    4.06,
+    3
+   ],
+   [
+    "mische",
+    "mische zucker in das wasser aber",
+    415,
+    426,
+    3.9,
+    2
+   ],
+   [
+    "schmales",
+    "du auch ein schmales glas nehmen",
+    786,
+    794,
+    3.7,
+    2
+   ],
+   [
+    "dritte",
+    "in das dritte glas machst du zwei",
+    472,
+    481,
+    3.67,
+    2
    ],
    [
     "gläsern",
@@ -13579,23 +14698,39 @@
     "schütte langsam etwas wasser aus jedem",
     887,
     901,
-    3.22,
+    3.16,
     2
    ],
    [
-    "gestapelt",
-    "ich habe die bücher gestapelt aber wir",
-    96,
-    113,
-    2.89,
+    "drittel",
+    "wir drei tropfen blau für das 2 drittel",
+    651,
+    664,
+    3.11,
     1
    ],
    [
-    "rühre",
-    "ein bisschen rühre ",
-    734,
-    761,
-    2.7,
+    "suppe",
+    "grosse löffel für suppe es ist ein",
+    211,
+    220,
+    3.11,
+    1
+   ],
+   [
+    "bonbons",
+    "bonbons oder in einem lolli oder in eis",
+    250,
+    264,
+    3.1,
+    1
+   ],
+   [
+    "fünftes",
+    "als fünftes als letztes nimmst du ein",
+    826,
+    838,
+    2.96,
     1
    ],
    [
@@ -13607,17 +14742,18 @@
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.1056701030927835,
+  "vocv": 2,
   "tx": "hallo ich stapel ich habe gerade meine bücher das ist ein großer stapel bücher na ja nicht so groß ich lege sie eben weg da wenn ich wieder heute machen wir ein experiment wir machen ein experiment das experiment ist wasser stapeln wasser stapeln ich hatte gerade einen stapel bücher ja hier ist ein buch und hier ist noch ein buch um noch ein buch noch ein buch und dass das ist ein stapel bücher ein stapel bücher ich habe die bücher gestapelt aber wir stapeln keine bücher wir stapeln heute wasser aber wie geht das du brauchst als erstes vier kleine gläser mit wasser vier kleine gläser mit wasser als nächstes als zweites brauchst du vier lebensmittelfarben lebensmittelfarben sind farben rot grün gelb blau farben die man essen kann man macht lebensmittelfarben in den kugeln in einen keks oder ein plätzchen das sind lebensmittelfarben und du brauchst auch einen löffel einen teelöffel ein fehler ist ein kleiner löffel es ist nicht der grosse löffel für suppe es ist ein kleiner löffel für eine tasse zum beispiel hier ist eine tasse und hier ist der löffel in der tasse er ist klein für ein café oder einen tee du brauchst einen teelöffel und du brauchst auch zucker zucker ist süß zucker viel zucker ist in bonbons oder in einem lolli oder in eis da ist viel zucker drin oder in cola ist viel zucker optional das du musst das nicht haben es ist optional optional optional ist auch eine kleine spritze eine kleine spritze das ist optional du brauchst vier kleine gläser mit wasser vier lebensmittelfarben einen teelöffel zucker und optional eine kleine spritze wenn du alles hast dann geht's los fertig dann kommt hier die anleitung die anleitung ist wie man das macht ja das ist was du brauchst und das ist wiegt man es macht wie macht man das experiment das ist die anleitung als erstes machst du wasser in alle vier gläser füllen die gläser mit wasser als zweites mischen wir zucker in das wasser mische zucker in das wasser aber vorsicht das erste glas in das erste glas kommt kein zucker kein zucker kein zucker in das erste glas keinen zucker in das zweite glas machst du einen teelöffel zucker das ist teelöffel einen teelöffel zucker in das dritte glas machst du zwei teelöffel zucker und in das vierte glas machst du drei teelöffel zucker jetzt hast du ein glas mit keinem zucker 0 zucker ein glas mit einem teelöffel zucker ein glas mit zwei teelöffel zucker und ein glas mit drei teelöffel zucker jetzt nimmst du die lebensmittelfarbe vier lebensmittelfarbe eine farbe für jedes glas ja nimmst du blau das sind drei teelöffel zucker plus blau vielleicht schreiben das hier als drittes lebensmittelfarbe in das wasser und vielleicht drei tropfen pro glas drei tropfen lebensmittelfarbe pro glas also für das vierte glas nehmen wir drei tropfen blau für das 2 drittel glas mit zwei teelöffel zucker nehmen wir drei tropfen rote farbe für das zweite glas mit einem teelöffel zucker nehmen wir drei tropfen gelbe farbe und für das erste glas mit keinen zucker drei tropfen grüne farbe und jetzt muss so ein bisschen mission ein bisschen rühre jetzt hast du viel gläser mit wasser drei gläser mit wasser und zucker und in allen gläsern ist eine farbe rot grün blau gelb als letztes nimmst du die kleine spritze oder wenn du keine spritze hast kannst du auch ein schmales glas nehmen das ist ein reagenzglas oder einfach ein anderes extra kleines glas als fünftes als letztes nimmst du ein extra glas ein reagenzglas oder ein anderes schmales glas oder noch ein kleines glas das ist egal du nimmst noch ein extra glas und schüttes ein bisschen wasser aus jedem glas in das extra glas aber langsam und vorsichtig schütte langsam etwas wasser aus jedem glas in das extra glas optional nimmst du die kleine spritze und schießt wasser aus den gläsern aber das ist wichtig als erstes nimmst du das vierte glas als erstes schüttes du wasser aus dem vierten glas das vierte glas kommt als erstes dann kommt das dritte glas als nächstes kommt das zweite glas und als letztes kommt das erste glas du schütte ist erst wasser aus dem ersten glas dann vorsichtig und langsam aus dem zweiten glas dann aus dem dritten und dann hier kann das glas ohne zucker beginn von viel zucker nach keinen zum na hat das experiment funktioniert hattest du am ende einen regenbogen im glas wow cool oder aber warum ist das passiert warum sind die farben das wasser aufeinander wie konnten wir das wasser starkl wie bücher warum weißt du die antwort",
   "gist": "w",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.1056701030927835,
-  "vocv": 2
+  "src": "auto"
  },
  "43BbswFlAT4": {
   "channel": "Effortless German",
   "lang": "de",
-  "checked": "2026-11-23T04:55:26+00:00",
+  "checked": "2026-11-29T16:28:28+00:00",
   "title": "#4 - Groß und klein - Comprehensible German for Beginners",
   "duration": 184,
   "published": "20221126",
@@ -13639,36 +14775,28 @@
     11
    ],
    [
+    "kleine",
+    "das ist ein kleiner Fisch der kleine",
+    124,
+    130,
+    4.94,
+    11
+   ],
+   [
+    "gross",
+    "",
+    0,
+    0,
+    5.21,
+    9
+   ],
+   [
     "rot",
     "der Apfel ist rot welche Farbe hat der Apfel",
     10,
     22,
     4.93,
-    8
-   ],
-   [
-    "welche",
-    "welche Farbe hat der Apfel ist der Apfel blau nein ist der Apfel",
-    13,
-    30,
-    5.55,
-    6
-   ],
-   [
-    "kleine",
-    "das ist ein kleiner Fisch der kleine",
-    124,
-    130,
-    5.42,
-    5
-   ],
-   [
-    "fisch",
-    "was ist das ein Fisch welche Farbe hat",
-    67,
-    74,
-    4.34,
-    21
+    9
    ],
    [
     "grün",
@@ -13676,7 +14804,7 @@
     21,
     30,
     4.75,
-    8
+    10
    ],
    [
     "farbe",
@@ -13692,7 +14820,23 @@
     17,
     30,
     4.65,
-    5
+    6
+   ],
+   [
+    "blatt",
+    "das ist ein Blatt welche Farbe hat das Blatt",
+    30,
+    39,
+    4.38,
+    3
+   ],
+   [
+    "fisch",
+    "was ist das ein Fisch welche Farbe hat",
+    67,
+    74,
+    3.86,
+    21
    ],
    [
     "apfel",
@@ -13721,68 +14865,45 @@
   ],
   "kx": [
    [
-    "grosse",
-    "",
-    0,
-    0,
-    5.55,
-    3
-   ],
-   [
-    "gross",
-    "",
-    0,
-    0,
-    5.21,
-    3
-   ],
-   [
-    "blatt",
-    "das ist ein Blatt welche Farbe hat das Blatt",
+    "welche",
+    "welche Farbe hat der Apfel ist der Apfel blau nein ist der Apfel",
+    13,
     30,
-    39,
-    4.38,
-    3
+    5.03,
+    6
    ],
    [
-    "maus",
-    "das ist eine Maus die Maus",
-    172,
-    182,
-    4.22,
-    3
+    "sondern",
+    "ist keine Birne sondern ein Apfel",
+    7,
+    14,
+    5.77,
+    2
    ],
    [
-    "gelbe",
-    "der gelbe Apfel ist klein der rote und grüne Apfel ist groß",
-    57,
+    "gelb",
+    "der Apfel ist gelb der gelbe Apfel ist klein",
+    54,
     68,
-    4.18,
-    1
+    4.46,
+    2
    ],
    [
-    "grüner",
-    "grüner Fisch was ist das",
-    81,
-    90,
-    3.98,
-    1
-   ],
-   [
-    "blauer",
-    "das ist ein blauer Fisch ist das ein kleiner oder ein großer",
-    104,
-    116,
-    3.75,
+    "katze",
+    "die Katze ist rot der Fisch ist grün",
+    137,
+    145,
+    4.49,
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.028688524590163935,
+  "vocv": 2,
   "tx": "was ist das ist das eine Birne nein das ist keine Birne sondern ein Apfel der Apfel ist rot welche Farbe hat der Apfel ist der Apfel blau nein ist der Apfel grün nein grün nein der Apfel ist rot das ist ein Blatt welche Farbe hat das Blatt das Blatt ist grün der Apfel ist rot und grün der Apfel ist groß der Apfel ist klein welche Farbe hat der Apfel der Apfel ist gelb der gelbe Apfel ist klein der rote und grüne Apfel ist groß was ist das ein Fisch welche Farbe hat der Fisch ist der Fisch blau nein der Fisch ist nicht blau sondern Grün das ist ein grüner Fisch was ist das das ist ein Fisch ist der Fisch rot nein der Fisch ist nicht rot der Apfel ist rot der Fisch blau das ist ein blauer Fisch ist das ein kleiner oder ein großer Fisch das ist ein großer Fisch ist das ein kleiner oder ein großer Fisch das ist ein kleiner Fisch der kleine Fisch ist rot nein nein nein nein nein der kleine Fisch ist grün die Katze ist rot der Fisch ist grün welche Farbe hat der große Fisch der große Fisch ist blau welche Farbe hat der kleine Fisch der kleine Fisch ist grün was ist das das ist ein Elefant der Elefant ist groß was ist das das ist eine Maus die Maus ist klein die kleine Maus und der große Elefant",
   "gist": "w",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.028688524590163935,
-  "vocv": 2
+  "src": "auto"
  },
  "8-_kqd_vJhQ": {
   "channel": "Learn German by Listening (DldH)",
@@ -31445,7 +32566,7 @@
  "XvepHldTyFg": {
   "channel": "Deutsch verstehen",
   "lang": "de",
-  "checked": "2026-11-22T16:54:30+00:00",
+  "checked": "2026-11-29T16:24:51+00:00",
   "title": "Mia trifft Mia aus 2021",
   "duration": 706,
   "published": "20261105",
@@ -31459,20 +32580,12 @@
   "tokens": 1621,
   "kw": [
    [
-    "bist",
-    "Wer bist du? Ich bin Mia!",
-    0,
-    2,
-    5.61,
-    18
-   ],
-   [
-    "hast",
-    "Hast du gerade einen Freund? Ja, Nico!",
-    53,
-    57,
-    5.75,
-    13
+    "dein",
+    "Ich bin Max, dein Bruder! Was?",
+    21,
+    25,
+    5.46,
+    14
    ],
    [
     "warum",
@@ -31483,12 +32596,20 @@
     12
    ],
    [
-    "nein",
-    "Nein! Ihr seid beide Mia Müller!",
-    32,
-    35,
-    5.52,
-    8
+    "will",
+    "Ich frage Nico morgen in der Schule, ob er mich betrügen will!",
+    146,
+    150,
+    5.71,
+    11
+   ],
+   [
+    "müssen",
+    "Ja, wir müssen ihn heiraten! Aber ich bin doch mit Nico zusammen!",
+    98,
+    103,
+    5.78,
+    10
    ],
    [
     "papa",
@@ -31547,11 +32668,11 @@
     4
    ],
    [
-    "redest",
-    "Du redest zu viel! Das ist gefährlich!",
-    113,
-    116,
-    3.93,
+    "marianne",
+    "Na wegen Marianne! Ist das eine Frau?",
+    381,
+    384,
+    3.9,
     3
    ],
    [
@@ -31568,7 +32689,7 @@
     133,
     136,
     3.48,
-    3
+    4
    ],
    [
     "follower",
@@ -31576,6 +32697,14 @@
     419,
     423,
     3.44,
+    2
+   ],
+   [
+    "arbeit",
+    "Paul kommt auch gleich von der Arbeit!",
+    174,
+    177,
+    3.16,
     2
    ],
    [
@@ -31605,6 +32734,22 @@
   ],
   "kx": [
    [
+    "sehen",
+    "Ich muss jetzt Mama sehen! Mir wird die Vergangenheit ändern!",
+    214,
+    219,
+    5.69,
+    9
+   ],
+   [
+    "nein",
+    "Nein! Ihr seid beide Mia Müller!",
+    32,
+    35,
+    5.52,
+    8
+   ],
+   [
     "los",
     "Ich glaube, ich weiß, was hier los ist!",
     18,
@@ -31613,11 +32758,27 @@
     8
    ],
    [
-    "deine",
-    "Aber ich bin doch deine Schwester!",
-    24,
-    27,
-    5.56,
+    "sollte",
+    "Warum sollte das gefährlich sein? Ist das echt mein Bruder?",
+    115,
+    120,
+    5.51,
+    7
+   ],
+   [
+    "reden",
+    "Können wir mal darüber reden, was hier los ist?",
+    89,
+    93,
+    5.14,
+    7
+   ],
+   [
+    "max",
+    "Ich bin Max, dein Bruder! Was?",
+    21,
+    25,
+    4.94,
     7
    ],
    [
@@ -31629,6 +32790,14 @@
     3
    ],
    [
+    "begonnen",
+    "Wo hat denn alles begonnen? Ich glaube, ich weiß es!",
+    458,
+    463,
+    4.69,
+    3
+   ],
+   [
     "komisch",
     "Mia? Das ist komisch! Bist du das, Papa?",
     496,
@@ -31637,11 +32806,35 @@
     3
    ],
    [
-    "marianne",
-    "Na wegen Marianne! Ist das eine Frau?",
-    381,
-    384,
-    3.9,
+    "retten",
+    "Aber Max und ich sind hier, um Mama zu retten!",
+    191,
+    195,
+    4.6,
+    3
+   ],
+   [
+    "schmidt",
+    "Kein Wunder, dass du so schlecht in Mathe bist, wenn Herr Schmidt übertreibt!",
+    261,
+    266,
+    4.6,
+    3
+   ],
+   [
+    "gucken",
+    "Hör auf, so gruselige Filme zu gucken!",
+    355,
+    358,
+    4.48,
+    3
+   ],
+   [
+    "zimmer",
+    "Geh in dein Zimmer! Du hältst dich heute sehr seltsam!",
+    399,
+    403,
+    3.79,
     3
    ],
    [
@@ -31649,15 +32842,47 @@
     "Hast du eine neue Puppe? Äh, ja! Eine Babypuppe!",
     649,
     654,
-    3.78,
+    3.74,
     3
    ],
    [
-    "augenbrauen",
-    "Dein Outfit, deine Augenbrauen, deine Stimme und du bist größer geworden!",
-    337,
-    342,
-    3.57,
+    "aufgepasst",
+    "Weil du nicht auf mich aufgepasst hast!",
+    239,
+    242,
+    4.15,
+    2
+   ],
+   [
+    "spielzeug",
+    "Das Spielzeug ist aber witzig! Was ist das?",
+    671,
+    678,
+    4.13,
+    2
+   ],
+   [
+    "mathe",
+    "Ich bin in der 7. Klasse, aber ich bin so schlecht in Mathe!",
+    154,
+    159,
+    4.12,
+    2
+   ],
+   [
+    "geräusch",
+    "So ein Geräusch hast du noch nie gemacht, Papa!",
+    682,
+    686,
+    3.93,
+    2
+   ],
+   [
+    "gefeuert",
+    "Ja, Herr Schmidt sollte gefeuert werden!",
+    266,
+    269,
+    3.47,
     1
    ],
    [
@@ -31677,6 +32902,38 @@
     1
    ],
    [
+    "verwirrt",
+    "Ich bin so verwirrt! Ich muss jetzt Mama sehen!",
+    212,
+    216,
+    3.43,
+    1
+   ],
+   [
+    "stift",
+    "Ich brauche ein Stift und Papier!",
+    86,
+    89,
+    3.42,
+    1
+   ],
+   [
+    "papier",
+    "Ich brauche ein Stift und Papier!",
+    86,
+    89,
+    3.39,
+    1
+   ],
+   [
+    "augenbrauen",
+    "Dein Outfit, deine Augenbrauen, deine Stimme und du bist größer geworden!",
+    337,
+    342,
+    2.95,
+    1
+   ],
+   [
     "mundgeruch",
     "Putz mal deine Zähne! Du hast Mundgeruch!",
     658,
@@ -31685,28 +32942,45 @@
     1
    ],
    [
-    "übertreib",
-    "Übertreib nicht, Mia! Herr Schmidt versucht sein Bestes!",
-    268,
-    273,
-    2.94,
+    "lieblingsessen",
+    "Was ist dein Lieblingsessen? Keine Ahnung! Nudeln oder so!",
+    296,
+    300,
+    2.87,
     1
    ],
    [
-    "änderst",
-    "Und du änderst die Vergangenheit gerade!",
-    122,
-    125,
-    2.93,
+    "kopfschmerzen",
+    "Ich habe seit ein paar Wochen immer Kopfschmerzen!",
+    317,
+    321,
+    2.82,
+    1
+   ],
+   [
+    "einzelkind",
+    "Krass! Ich dachte, ich würde ein Einzelkind bleiben!",
+    231,
+    235,
+    2.77,
+    1
+   ],
+   [
+    "mias",
+    "Was ist hier los? 2 Mias?",
+    689,
+    693,
+    2.37,
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.0919185687847008,
+  "vocv": 2,
   "tx": "Wer bist du? Ich bin Mia! Ich bin auch Mia! Warum siehst du aus wie ich? Ich weiß es nicht! Warum sagst du alles doppelt? Ich habe Angst! Wein doch nicht! Welches Jahr haben wir, Mia? 2021 2026 Hä? Ich glaube, ich weiß, was hier los ist! Wer ist dieses Baby? Ich bin Max, dein Bruder! Was? Aber ich bin doch deine Schwester! Ihr seid beide meine Schwestern! Ich verstehe gar nichts mehr! Also ich verstehe es! Echt? Nein! Ihr seid beide Mia Müller! Wir sind eine Person? Ja, Mia aus 2021 und Mia aus 2026! Krass! Wie alt bist du? Ich bin 13! Sind wir echt eine Person? Das finde ich jetzt heraus! … Max sind jetzt 1 einer Stunde in dieser Kugel! Ich habe Angst auch reinzugehen! Man kann DV nicht vertrauen! Aber ich könnte eine Nachricht für Mia in die Kugel werfen! Ich brauche ein Stift und Papier! Können wir mal darüber reden, was hier los ist? Warte, Max! Ich zeige Mia unseren hotten Freund! Er sieht so gut aus! Ja, wir müssen ihn heiraten! Aber ich bin doch mit Nico zusammen! Und ich liebe ihn! Das wird sich ändern, Mia! Was? Wieso? Nico wird.. Sei leise Mia 2026! Hä? Was ist Max? Du redest zu viel! Das ist gefährlich! Warum sollte das gefährlich sein? Ist das echt mein Bruder? Wir … Glaub mir! Nico ist ein Vollidiot! Ich frage Nico morgen in der Schule, ob er mich betrügen will! In welcher Klasse bist du gerade? Ich hoffe, Mia und Max bekommen meine Nachricht! Ich bin in der 7. Klasse, aber ich bin so schlecht in Mathe! Und morgen schreiben wir einen Test! Ich komme mit dir morgen! Hast du vergessen, warum wir hier sind, Mia? Ja, stimmt! Warum seid ihr nach 2021 gekommen? Mama ist kurz davor zu sterben! Aber meine Mama ist doch unten in der Küche! Paul kommt auch gleich von der Arbeit! Dann können wir essen! Mama ist unten? Ich bin so glücklich! Ja, aber was ist denn … erfunden hat.. Also wie Gott? Nein, Gott ist viel stärker als DV! Ich bin so verwirrt! Ich muss jetzt Mama sehen! Mir wird die Vergangenheit ändern! Hä? Hier steht nichts! Mia 2021 ist irgendwie witzig! Ich muss jetzt unbedingt Mama sehen! Du bist also echt mein Bruder? Ja, Papa und Mama wollten noch ein Kind! Krass! Ich dachte, ich würde ein Einzelkind bleiben! Und warum kannst du schon so gut reden? Ich bin mal auf meinen Kopf gefallen! Weil du nicht auf mich aufgepasst hast! Das tut mir leid! Du bist irgendwie anders als Mia 2026! Wie meinst du das? Hallo, Mama! Hallo, Schatz! Hattest du … Doch, das kann ich! Kannst du in die Zukunft sehen, oder was? Ja, das kann ich! So ein Unsinn, Mia! Und warum klingt deine Stimme so anders? Also ich finde sie klingt normal! Mia? Bist du das? Du bist anders als Mia 2026! Aber wie meinst du das? Du bist irgendwie ruhiger! Was ist dein Lieblingsessen? Keine Ahnung! Nudeln oder so! Das ist krass! Magst du keinen Döner? Hm, habe ich noch nie gegessen! Soll ich mal einen Döner probieren? Ja, das wird dein Leben verändern! Vertrau mir, Mia 2021! Okay, ich habe noch eine wichtige Frage! Los, frag! Ich habe seit ein paar Wochen immer … leben? Du bist ins Koma gefallen nach der Augenoperation! Hast du wieder einen Horrorfilm geguckt? Ich.. Du bist erst 13, Mia! Hör auf, so gruselige Filme zu gucken! Ich darf Filme ab 16 gucken! Willst du Hausarrest? Stimmt! Ihr habt mir 2021 immer Hausarrest gegeben! Wir haben doch 2021! Vielleicht müssen wir dich mal zur Psychiaterin bringen! Da war ich schon! Die hat wegen mir gekündigt! Hä? Das wüsste ich doch! Und Papa war auch bei der Psychiaterin! Warum sollte Papa zu einer Psychiaterin? Na wegen Marianne! Ist das eine Frau? Ja, irgendwie schon! Nein! Dein Vater würde mich niemals … mir Sorgen um Mia! Bin ich berühmt in 2026? Ja, du bist die Furzqueen aus Düsselstadt! Und du hast 400.000 Follower auf TikTok! Boah krass! Ich habe gerade nur 700 Follower! Wir müssen Mama retten! Wieso sollen wir das denn machen? Du bist fame auf TikTok? Ja, die Leute lieben mich! Krass, dann werde ich auch bald fame! Ihr geht mir auf die Nerven! Du weißt doch auch nicht, was DV geplant hat! Es muss hier aber Hinweise von DV geben! Nein! DV ist einfach ein Idiot! Was ist denn jetzt los? Da ist eine Nachricht an der Wand! Hä? Hast du das geschrieben? Nein, so gut kann ich noch nicht … Mia? Das ist komisch! Bist du das, Papa? Hallo, Schatz! Warum redest du so langsam und ruhig? Was hast du da an? Äh.. bauchfrei! Zieh dich sofort um! Ich bin alt genug und kann anziehen, was ich will! Du bist erst 13! Sag nicht alles doppelt! Oh Gott! Jetzt sage ich auch schon alles doppelt! Was ist hier los, Alter? Willst du Hausarrest? Ich bin schon 16! Du kannst mir kein Hausarrest mehr geben! Hä? Findest du Mia auch komisch heute? Ja, sie sieht auch anders aus! Ich bin hot, oder? Und Mia verhält sich so komisch! Jetzt hol mal Döner für mich! Okay, ich hole Döner mit Zwiebeln! Bist du … habe das so vermisst! Was macht Papa denn, wenn er böse auf dich ist? Er schreit mich immer voll laut an! Aber meistens sitzt er vorm Fernseher und schaut Marianne an! Wer ist diese Marianne? Seine Ex-Frau! Papa hat wirklich Mama betrogen? Ja, als erstes mit Julia! Wer ist Julia? Uh, das sollte ich dir nicht verraten! Bald beginnt deine 1. Staffel mit Julia zur Karibik! Was redest du da? Warte einfach ab! Wer ist das? Ich will mit dir reden, Mia! Das war nicht in Ordnung von dir! Papa will in mein Zimmer! Versteck dich schnell, Mia! Hä? Warum denn? Ich will nicht, dass Papa einen … ja! Eine Babypuppe! Mein Bauch tut weh! Die Puppe sieht ein bisschen aus wie ich! Putz mal deine Zähne! Du hast Mundgeruch! Was? Äh, das ist eine Puppe, die reden kann! Diese Spielzeuge werden immer verrückter! Deine Mama, äh, also meine Oma ist verrückt! Das Spielzeug ist aber witzig! Was ist das? Sowas Schlimmes habe ich noch nie gerochen! Üheuheu! So ein Geräusch hast du noch nie gemacht, Papa! Also hat Papa wegen mir angefangen mit diesem Geräusch! Was ist hier los? 2 Mias? Was ist das denn? Was passiert hier? Gib einen Daumen hoch, wenn du Part 3 willst! Und klickt dann auf dieses Video!",
   "gist": "s",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.09185606060606061,
-  "vocv": 2
+  "src": "cc"
  },
  "Aryr1DcltTc": {
   "channel": "Kathrin Shechtman (Story Listening)",
