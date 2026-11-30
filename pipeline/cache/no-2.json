@@ -16460,7 +16460,7 @@
  "DQDUT7JERKA": {
   "channel": "Ett Lite Bildeglimt",
   "lang": "no",
-  "checked": "2026-11-24T05:07:46+00:00",
+  "checked": "2026-11-30T03:03:17+00:00",
   "title": "#18: Hipp som happ (Norwegian Idioms)",
   "duration": 443,
   "published": "20230901",
@@ -16474,12 +16474,12 @@
   "tokens": 1181,
   "kw": [
    [
-    "betyr",
-    "Så hva betyr hipp? Ja, huff.",
-    10,
-    15,
-    5.54,
-    9
+    "tenker",
+    "Hipp tenker jeg. Hvis man tenker engelsk, så er det kult.",
+    21,
+    25,
+    5.41,
+    10
    ],
    [
     "begge",
@@ -16490,20 +16490,28 @@
     7
    ],
    [
-    "like",
-    "Hiphop er så like, men det er ikke med å fordele ting litt likt.",
-    143,
-    149,
-    5.77,
-    6
-   ],
-   [
     "glad",
     "Nei, jeg har disse to valgene, og de er jeg blir like glad for begge.",
     152,
     159,
     5.37,
     6
+   ],
+   [
+    "valg",
+    "Ja, men når når du gir noen valg",
+    231,
+    239,
+    5.32,
+    6
+   ],
+   [
+    "betyr",
+    "Så hva betyr hipp? Ja, huff.",
+    10,
+    15,
+    4.54,
+    10
    ],
    [
     "restaurant",
@@ -16514,11 +16522,11 @@
     4
    ],
    [
-    "populært",
-    "Populært, ja, noe som er populært nå i tiden nå.",
-    71,
-    76,
-    4.56,
+    "helt",
+    "akkurat nå, og det er helt på kanten av det som er det nyeste ferskeste.",
+    103,
+    109,
+    4.78,
     3
    ],
    [
@@ -16526,16 +16534,8 @@
     "Har du hørt uttrykket? Det er hipp som happ.",
     0,
     4,
-    4.39,
+    4.77,
     3
-   ],
-   [
-    "kongen",
-    "Det er fordi kongen på bildet av kongen er på denne siden, men han har ikke krone på seg.",
-    418,
-    425,
-    4.78,
-    2
    ],
    [
     "mynt",
@@ -16551,7 +16551,7 @@
     383,
     392,
     4.17,
-    4
+    5
    ],
    [
     "stilig",
@@ -16559,7 +16559,7 @@
     86,
     92,
     4.04,
-    4
+    5
    ],
    [
     "mote",
@@ -16567,7 +16567,7 @@
     65,
     68,
     3.94,
-    4
+    5
    ],
    [
     "hipp",
@@ -16586,20 +16586,20 @@
     5
    ],
    [
-    "enklest",
-    "Så de vil at det skal være det som er enklest for deg.",
-    294,
-    299,
-    3.4,
-    3
-   ],
-   [
     "preferanse",
     "preferanse, så er det lettere for meg, for da vet jeg hva hvilken preferanse de har.",
     255,
     261,
     3.12,
     3
+   ],
+   [
+    "hamp",
+    "Er ikke et vanlig ord på norsk, og hamp er heller ikke et vanlig ord på norsk.",
+    36,
+    43,
+    3.07,
+    2
    ],
    [
     "happ",
@@ -16624,9 +16624,25 @@
     397,
     2.65,
     2
+   ],
+   [
+    "mynten",
+    "Når du slenger mynten i lufta, fanger den",
+    402,
+    405,
+    2.57,
+    2
    ]
   ],
   "kx": [
+   [
+    "like",
+    "Hiphop er så like, men det er ikke med å fordele ting litt likt.",
+    143,
+    149,
+    4.97,
+    6
+   ],
    [
     "sånn",
     "Det er en sånn en som vi gjør sånn med. Nei.",
@@ -16636,12 +16652,76 @@
     5
    ],
    [
-    "tenker",
-    "Hipp tenker jeg. Hvis man tenker engelsk, så er det kult.",
-    21,
-    25,
-    5.41,
+    "vet",
+    "Jeg vet ikke hvor det kommer fra.",
+    29,
+    31,
+    5.35,
     5
+   ],
+   [
+    "hvilken",
+    "Og så spør noen Hvilken rute vil du kjøre? D Hipp som happ.",
+    183,
+    189,
+    5.28,
+    5
+   ],
+   [
+    "spise",
+    "Og samme hvis vi skal ut og spise på restaurant.",
+    196,
+    200,
+    5.2,
+    5
+   ],
+   [
+    "likt",
+    "Høres veldig likt ut. Så kanskje det har med å fordele ting veldig jevnt.",
+    118,
+    125,
+    5.77,
+    4
+   ],
+   [
+    "enklest",
+    "Så de vil at det skal være det som er enklest for deg.",
+    294,
+    299,
+    4.71,
+    3
+   ],
+   [
+    "bryr",
+    "Men det er det at de er så like at jeg bryr meg ikke.",
+    148,
+    153,
+    4.67,
+    3
+   ],
+   [
+    "avgjørelse",
+    "ta en avgjørelse, for jeg tar så mange avgjørelser hver dag.",
+    324,
+    331,
+    4.37,
+    3
+   ],
+   [
+    "populært",
+    "Populært, ja, noe som er populært nå i tiden nå.",
+    71,
+    76,
+    4.37,
+    3
+   ],
+   [
+    "sant",
+    "Så i hvert fall det som var stilig I19801990 er veldig stilig, ikke sant?",
+    91,
+    100,
+    4.27,
+    3
    ],
    [
     "bestemme",
@@ -16652,19 +16732,11 @@
     2
    ],
    [
-    "aner",
-    "Jeg aner ikke hva det betyr. Ikke heller.",
-    18,
-    22,
-    4.59,
-    2
-   ],
-   [
-    "valgene",
-    "Nei, jeg har disse to valgene, og de er jeg blir like glad for begge.",
-    152,
-    159,
-    4.0,
+    "heter",
+    "Man kan jo også bare hva det heter når man tar en mynt og så velger krone eller mynt.",
+    383,
+    392,
+    4.02,
     3
    ],
    [
@@ -16676,35 +16748,59 @@
     3
    ],
    [
-    "mynten",
-    "Når du slenger mynten i lufta, fanger den",
-    402,
-    405,
-    3.27,
+    "fordele",
+    "Så kanskje det har med å fordele ting veldig jevnt.",
+    119,
+    125,
+    3.64,
+    3
+   ],
+   [
+    "italiensk",
+    "Og vil du spise på italiensk restaurant eller indisk restaurant?",
+    200,
+    205,
+    4.06,
     2
    ],
    [
-    "hamp",
-    "Er ikke et vanlig ord på norsk, og hamp er heller ikke et vanlig ord på norsk.",
-    36,
-    43,
-    3.07,
+    "indisk",
+    "Og vil du spise på italiensk restaurant eller indisk restaurant?",
+    200,
+    205,
+    3.88,
     2
    ],
    [
-    "kron",
-    "Den er rund og flat, og kron og mynt er.",
-    398,
-    403,
-    2.59,
+    "hop",
+    "Hipp hipp, kan være dårlig engelsk for hip hop.",
+    56,
+    62,
+    3.87,
+    2
+   ],
+   [
+    "koreansk",
+    "Men et koreansk drama er ikke sant.",
+    354,
+    358,
+    3.52,
     1
    ],
    [
-    "ferskeste",
-    "akkurat nå, og det er helt på kanten av det som er det nyeste ferskeste.",
-    103,
-    109,
-    2.32,
+    "penge",
+    "Så en mynt, Det er en liten penge, men ikke en seddel seddel.",
+    391,
+    397,
+    3.44,
+    1
+   ],
+   [
+    "lufta",
+    "Når du slenger mynten i lufta, fanger den",
+    402,
+    405,
+    3.3,
     1
    ],
    [
@@ -16712,15 +16808,17 @@
     "og så putter den på håndbaken på den, vanligvis på den andre hånda.",
     404,
     410,
-    2.02,
+    2.31,
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.07959356477561388,
+  "vocv": 2,
   "tx": "Har du hørt uttrykket? Det er hipp som happ. Ja, dette uttrykket, det bruker jeg. Ja, jeg bruker også dette uttrykket. Så hva betyr hipp? Ja, huff. Hvis det er hipp som happ. Det er veldig godt spørsmål. Jeg aner ikke hva det betyr. Ikke heller. Hipp tenker jeg. Hvis man tenker engelsk, så er det kult. Ja, men hipp og happ. Ja, aner ikke hva betyr. Jeg vet ikke hvor det kommer fra. Nei, og jeg aldri tenkt over det. Nei. Aldri tenkt over det, og det er hipp. Er ikke et vanlig ord på norsk, og hamp er heller ikke et vanlig ord på norsk. Det er ikke noe vi tenker og en hamp. Det er en sånn en som vi gjør sånn med. Nei. Så hvis du ikke visste hva det betydde, hva kunne du tenke at det betyr? Ja, og da ville jeg igjen gått sånn. Hipp hipp, kan være dårlig engelsk for hip hop. Så det er noe som er kult. Nymotens? Så hva betyr mote? Ja, mote. Det er noe som er. Populært, ja, noe som er populært nå i tiden nå. Så en mote moten forandrer seg. Vi snakker om klesmoter. Så hva er nyeste mote? Da er det de klærne som er stilige akkurat nå. Men men, det som var stilig i fjor, det er ikke stilig nå lenger. Så i hvert fall det som var stilig I19801990 er veldig stilig, ikke sant? Så nymotens? Det er en måte å si at det er populært akkurat nå, og det er helt på kanten av det som er det nyeste ferskeste. Så du kunne tenke at det er hipp som happ. Det er kult og det er nymotens. Det er ikke det altså. Det jeg tenkte på er hip hop. Høres veldig likt ut. Så kanskje det har med å fordele ting veldig jevnt. Så hip på den ene siden og har på den andre siden så får alle helt likt. Ja, det er heller ikke det det betyr. Nei. Så hva betyr det da? Det betyr at ja, det er det samme for meg. Ja, fordi det går nesten sånn som det å fordele likt. Hiphop er så like, men det er ikke med å fordele ting litt likt. Men det er det at de er så like at jeg bryr meg ikke. Nei, jeg har disse to valgene, og de er jeg blir like glad for begge. Ja, men du får ikke begge. Du får bare én. Du får bare én. Ja, så det var et eksempel på noe som er hipp som happ. Ja, så hvis jeg bor i en by og vi skal kjøre fra huset vårt til butikken og det er to eller tre veier man kan kjøre. Det tar cirka lang tid. Og så spør noen Hvilken rute vil du kjøre? D Hipp som happ. Ja, kan jeg si det gjør du gjør meg ikke noe. Vi kan gå hvilken som helst vei. Ja, alt er like bra. Alt er like bra. Og samme hvis vi skal ut og spise på restaurant. Og vil du spise på italiensk restaurant eller indisk restaurant? Nei, det er hipp som happ. Alt er godt. Det er hipp som happ. Jeg blir glad hvis vi stikker og spiser indisk, og jeg blir glad hvis vi stikker å spise på italiensk restaurant. Og men men det du Du blir glad for begge deler. Så det er ikke det at du ikke bryr deg. At nei, på en måte nei, for du, du vil jo hektar en av de. Men de er begge okay. Ja, begge valgene er helt fine. Ja, men når når du gir noen valg og de sier hipp som happ hva? Hva tenker du? Blir du? Er du glad for å høre? Hipp som happ? Nei, nei, hvorfor ikke? Fordi jeg vil gjerne vite. Altså, det er to ting her. Det ene er at hvis de har faktisk har en preferanse, så er det lettere for meg, for da vet jeg hva hvilken preferanse de har. Jeg stoler ikke alltid på at folk sier det de mener hvis de sier hipp som happ. Vil du te eller kaffe? Ja, det samme for meg. Hipp som happ. Så så, tenker jeg. Men har de virkelig ikke en preferanse vil vil de prøver de bare å være høflige sånn at jeg kan få det jeg helst vil hektar. Men jeg, jeg vil gjerne vinne og vite hva de helst vil hektar. Eller kanskje hvis de har kommet på besøk, og de vil ikke hektar noe å gjøre, at det er mer bry mer arbeid for deg. Så de vil at det skal være det som er enklest for deg. Så de sier istedenfor å si si at ja, det som er enklest. Så bare sier de begge deler hipp som happ. Men hvis de sier det som er enklest, da da? Da hjelper det litt. Men jeg tror ofte hvis jeg spør noen vil du hektar det eller det, så så er det fordi at jeg er litt sliten. Jeg har ikke lyst å måtte ta en avgjørelse, for jeg tar så mange avgjørelser hver dag. Ja, jeg må bestemme så mye hver dag. Så hvis jeg spør hva. Hva skal vi spise eller hva skal vi se på? Kanskje jeg ikke har gitt noe valg. Kanskje vi skal se på film? Hva vil du se på? Det er hipp som happ. Og nå må du bestemme. Nå må du finne ut, og det er så mange muligheter. Skal vi se en norsk film, en amerikansk film, en kinesisk film. Men et koreansk drama er ikke sant. Det er så mange muligheter. Skal vi se noe spennende eller noe trist eller noe nytt, noe gammelt? Skal vi se noe vi har sett før? Alt for mange, alt for mange. Fryktelig slitsomt. Så av og til. Selv om noen sier ja, det er hipp som happ, så kan man kanskje bare. Kan du ikke bare velge en så som du vil tvinge fram et valg? Ja, ja, ikke sant? Man kan jo også bare hva det heter når man tar en mynt og så velger krone eller mynt. Så en mynt, Det er en liten penge, men ikke en seddel seddel. Det er papir, men en mynt. Den er rund og flat, og kron og mynt er. Når du slenger mynten i lufta, fanger den og så putter den på håndbaken på den, vanligvis på den andre hånda. Og så ser du hvilken side kom fram. Og på norsk så er den ene siden til krone og den andre siden heter mynt. Og så heter det krone. Det er fordi kongen på bildet av kongen er på denne siden, men han har ikke krone på seg. Ikke i mynten der nei. Så interessant, ja. Kjempeinteressant. Så ja, det er hipp som happ. Det betyr at man blir like glad for begge for et hvilket som helst av de valgene man har. Men det gjør da altså at noen andre må ta en avgjørelse.",
   "gist": "w",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.07959356477561388
+  "src": "cc"
  },
  "cjoAUDzcrqI": {
   "channel": "Norwegian with Ilys",
@@ -17520,7 +17618,7 @@
  "96g4V5gnlGA": {
   "channel": "Comprehensible Norwegian",
   "lang": "no",
-  "checked": "2026-11-24T03:13:11+00:00",
+  "checked": "2026-11-30T02:45:59+00:00",
   "title": "Simple Norwegian Story: På ferie. Lær norsk med bilder og historier",
   "duration": 459,
   "published": "20240414",
@@ -17534,44 +17632,44 @@
   "tokens": 826,
   "kw": [
    [
+    "flyet",
+    "Han skal ha med ryggsekken inn i flyet.",
+    130,
+    135,
+    5.02,
+    12
+   ],
+   [
     "legger",
     "Han legger alle tingene i kofferten.",
     62,
     66,
-    5.32,
-    7
-   ],
-   [
-    "finner",
-    "Etter sikkerhetskontrollen finner han en skjerm med informasjon.",
-    154,
-    160,
-    5.58,
-    4
+    5.47,
+    9
    ],
    [
     "bilder",
     "Han tar mange bilder. Han har med seg en selfiestang",
     342,
     347,
-    5.3,
-    4
+    5.21,
+    6
    ],
    [
     "setter",
     "Han legger bagasjen i bagasjerommet og setter seg inn i bilen.",
     97,
     104,
-    5.3,
-    4
+    5.43,
+    5
    ],
    [
-    "flyet",
-    "Han skal ha med ryggsekken inn i flyet.",
-    130,
-    135,
-    4.6,
-    10
+    "gate",
+    "Han må gå til utgang/gate nummer femti.",
+    160,
+    167,
+    4.77,
+    3
    ],
    [
     "halv",
@@ -17590,36 +17688,12 @@
     3
    ],
    [
-    "døra",
-    "Mons går ned trappa og åpner døra.",
-    75,
-    80,
-    4.6,
+    "hotellet",
+    "Han henter kofferten sin og tar en taxi til hotellet.",
+    279,
+    284,
+    4.61,
     3
-   ],
-   [
-    "lander",
-    "Han må huske å hente kofferten når han lander i Paris.",
-    140,
-    146,
-    3.88,
-    3
-   ],
-   [
-    "skifter",
-    "Han vasker seg og skifter klær.",
-    310,
-    314,
-    4.12,
-    2
-   ],
-   [
-    "låser",
-    "Han låser døra og går til taxien.",
-    93,
-    97,
-    3.92,
-    2
    ],
    [
     "bagasje",
@@ -17627,6 +17701,30 @@
     137,
     146,
     3.81,
+    4
+   ],
+   [
+    "lander",
+    "Han må huske å hente kofferten når han lander i Paris.",
+    140,
+    146,
+    4.01,
+    3
+   ],
+   [
+    "setet",
+    "Ha finner setet sitt. Han legger bagasjen sin i bagasjehylla over setet.",
+    222,
+    230,
+    4.0,
+    2
+   ],
+   [
+    "klokka",
+    "Det skal gå klokka ti på halv tolv i stedet for ti på halv elleve.",
+    183,
+    190,
+    3.97,
     2
    ],
    [
@@ -17634,48 +17732,40 @@
     "Han pakker kofferten sin. Han har en trillekoffert.",
     42,
     48,
-    3.48,
+    3.25,
     8
-   ],
-   [
-    "resepsjonen",
-    "Han går inn i resepsjonen. Det står ei dame i skranken.",
-    283,
-    289,
-    3.46,
-    2
-   ],
-   [
-    "slukker",
-    "Han slukker lyset før han går ut døra.",
-    86,
-    90,
-    3.17,
-    2
-   ],
-   [
-    "skranken",
-    "Han viser pass til en mann bak skranken.",
-    115,
-    119,
-    3.06,
-    2
    ],
    [
     "ryggsekken",
     "Han legger pass og lommebok i ryggsekken.",
     69,
     73,
-    2.88,
-    5
+    3.11,
+    6
    ],
    [
-    "suvenirer",
-    "Han går på museum, og kjøper noen suvenirer.",
-    361,
-    366,
-    2.98,
+    "slukker",
+    "Han slukker lyset før han går ut døra.",
+    86,
+    90,
+    3.57,
     2
+   ],
+   [
+    "forsinket",
+    "Flyet til Paris er forsinket. Det skal gå klokka ti på halv tolv i stedet for ti på halv elleve.",
+    179,
+    190,
+    3.19,
+    2
+   ],
+   [
+    "bråk",
+    "Det er mye bråk på flyet.",
+    238,
+    241,
+    2.58,
+    3
    ],
    [
     "sightseeing",
@@ -17686,21 +17776,53 @@
     2
    ],
    [
-    "sikkerhetskontrollen",
-    "Så går han gjennom sikkerhetskontrollen. Han må legge håndbagasjen sin i en liten boks.",
-    146,
-    155,
-    2.79,
+    "skranken",
+    "Han viser pass til en mann bak skranken.",
+    115,
+    119,
+    2.74,
+    2
+   ],
+   [
+    "buss",
+    "Ta buss? Kjøre?",
+    17,
+    22,
+    2.61,
     2
    ]
   ],
   "kx": [
    [
+    "finner",
+    "Etter sikkerhetskontrollen finner han en skjerm med informasjon.",
+    154,
+    160,
+    5.74,
+    4
+   ],
+   [
+    "kjøper",
+    "Han kjøper en flaske vann og slapper av.",
+    201,
+    205,
+    5.56,
+    4
+   ],
+   [
+    "fin",
+    "Han har hatt en fin dag.",
+    444,
+    447,
+    5.21,
+    4
+   ],
+   [
     "gleder",
     "Han gleder seg til å komme frem.",
     204,
     208,
-    4.86,
+    4.89,
     4
    ],
    [
@@ -17712,12 +17834,28 @@
     3
    ],
    [
-    "hotellet",
-    "Han henter kofferten sin og tar en taxi til hotellet.",
-    279,
-    284,
-    4.54,
+    "mannen",
+    "Han får ombordstigningskort av mannen. Så leverer Mons kofferten sin.",
+    118,
+    126,
+    5.62,
     3
+   ],
+   [
+    "taxien",
+    "Taxien venter utenfor. Han låser døra og går til taxien.",
+    90,
+    97,
+    4.35,
+    3
+   ],
+   [
+    "hånda",
+    "Han har trillekofferten i den ene hånda",
+    79,
+    84,
+    4.79,
+    2
    ],
    [
     "kaffe",
@@ -17725,6 +17863,30 @@
     257,
     262,
     4.74,
+    2
+   ],
+   [
+    "ferie",
+    "Han er veldig glad, for han skal på ferie.",
+    3,
+    7,
+    4.69,
+    2
+   ],
+   [
+    "pass",
+    "Han legger pass og lommebok i ryggsekken.",
+    69,
+    73,
+    4.65,
+    2
+   ],
+   [
+    "bord",
+    "Mons går om bord i flyet.",
+    220,
+    223,
+    4.63,
     2
    ],
    [
@@ -17736,12 +17898,44 @@
     2
    ],
    [
-    "setet",
-    "Ha finner setet sitt. Han legger bagasjen sin i bagasjehylla over setet.",
-    222,
-    230,
-    3.78,
+    "låser",
+    "Han låser døra og går til taxien.",
+    93,
+    97,
+    3.74,
     2
+   ],
+   [
+    "slitsom",
+    "Mons forteller at flyturen var slitsom.",
+    397,
+    402,
+    3.6,
+    2
+   ],
+   [
+    "bygninger",
+    "Han beundrer Eiffeltårnet og andre kjente bygninger og statuer.",
+    336,
+    342,
+    4.13,
+    1
+   ],
+   [
+    "hjul",
+    "Trillekofferten har fire hjul, så han kan trille den.",
+    48,
+    54,
+    4.13,
+    1
+   ],
+   [
+    "skjerm",
+    "Etter sikkerhetskontrollen finner han en skjerm med informasjon.",
+    154,
+    160,
+    4.12,
+    1
    ],
    [
     "smørbrød",
@@ -17752,19 +17946,27 @@
     2
    ],
    [
-    "taxien",
-    "Taxien venter utenfor. Han låser døra og går til taxien.",
-    90,
-    97,
-    3.0,
-    2
+    "stelle",
+    "Han gleder seg til å se byen, men først må han stelle seg litt.",
+    304,
+    311,
+    3.59,
+    1
    ],
    [
-    "servitøren",
-    "Servitøren er hyggelig og Mons snakker med ham.",
-    392,
-    398,
-    2.93,
+    "parfyme",
+    "De selger kaffe, smørbrød, sjokolade og parfyme.",
+    257,
+    262,
+    3.49,
+    1
+   ],
+   [
+    "sola",
+    "Sola skinner og det er mange turister i gatene.",
+    330,
+    335,
+    3.49,
     1
    ],
    [
@@ -17772,15 +17974,73 @@
     "De kjefter og klager. Men ikke Mons.",
     196,
     202,
-    2.91,
+    3.48,
+    1
+   ],
+   [
+    "flyturen",
+    "Mons forteller at flyturen var slitsom.",
+    397,
+    402,
+    3.46,
+    1
+   ],
+   [
+    "håndbagasje",
+    "Ryggsekken er håndbagasje. Kofferten er innsjekket bagasje.",
+    134,
+    141,
+    2.54,
+    2
+   ],
+   [
+    "resepsjonen",
+    "Han går inn i resepsjonen. Det står ei dame i skranken.",
+    283,
+    289,
+    2.48,
+    2
+   ],
+   [
+    "sikkerhetskontrollen",
+    "Så går han gjennom sikkerhetskontrollen. Han må legge håndbagasjen sin i en liten boks.",
+    146,
+    155,
+    2.47,
+    2
+   ],
+   [
+    "suvenirer",
+    "Han går på museum, og kjøper noen suvenirer.",
+    361,
+    366,
+    2.34,
+    2
+   ],
+   [
+    "grønnsaker",
+    "Han bestiller biff med grønnsaker, et glass vin og et kakestykke til dessert.",
+    385,
+    392,
+    2.98,
+    1
+   ],
+   [
+    "bagasjerommet",
+    "Han legger bagasjen i bagasjerommet og setter seg inn i bilen.",
+    97,
+    104,
+    2.8,
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.11027568922305764,
+  "vocv": 2,
   "tx": "Dette er Mons. Han er veldig glad, for han skal på ferie. Han skal reise til Frankrike. Hvordan skal han reise til Frankrike? Skal han gå? Sykle? Ta tog? Ta buss? Kjøre? Nei. Han skal ta fly. Han skal fly til Paris. Hvor lenge skal han være borte? Han har fri i sju dager. En uke. Sju dager. Han skal være borte i sju dager. Han pakker kofferten sin. Han har en trillekoffert. Trillekofferten har fire hjul, så han kan trille den. Hva må han ha med seg i kofferten? Han må ha med seg klær, solkrem og solbriller. Han legger alle tingene i kofferten. Han skal også ha med seg en liten ryggsekk. Han legger pass og lommebok i ryggsekken. Mons går ned trappa og åpner døra. Han har trillekofferten i den ene hånda og ryggsekken i den andre hånda. Han slukker lyset før han går ut døra. Taxien venter utenfor. Han låser døra og går til taxien. Han legger bagasjen i bagasjerommet og setter seg inn i bilen. Så kjører de til flyplassen. Mons er fremme på flyplassen. Han må sjekke inn. Han viser pass til en mann bak skranken. Han får ombordstigningskort av mannen. Så leverer Mons kofferten sin. Han skal sende kofferten, men ikke ryggsekken. Han skal ha med ryggsekken inn i flyet. Ryggsekken er håndbagasje. Kofferten er innsjekket bagasje. Han må huske å hente kofferten når han lander i Paris. Så går han gjennom sikkerhetskontrollen. Han må legge håndbagasjen sin i en liten boks. Etter sikkerhetskontrollen finner han en skjerm med informasjon. Han må gå til utgang/gate nummer femti. Han går til gaten. Han setter seg og venter. Flyet går ti på halv elleve. Men plutselig får han en beskjed. Flyet til Paris er forsinket. Det skal gå klokka ti på halv tolv i stedet for ti på halv elleve. Det er en time forsinket. Mange passasjerer blir stresset. De bli sinte. De kjefter og klager. Men ikke Mons. Han kjøper en flaske vann og slapper av. Han gleder seg til å komme frem. Han gleder seg til å se Paris. Mannen som sitter ved siden av Mons, er heller ikke sint. Han leser avisen. Mons går om bord i flyet. Ha finner setet sitt. Han legger bagasjen sin i bagasjehylla over setet. Så setter han seg. Han fester sikkerhetsbeltet. Flyet letter. Mons er på vei. Det er mye bråk på flyet. Det er slitsomt. En liten baby griner. Noen barn bråker. De ler og roper. Folk snakker høyt med hverandre. Flyvertinnene går frem og tilbake hele tiden. De selger kaffe, smørbrød, sjokolade og parfyme. Alt mulig. Mons kjøper en kopp kaffe og et smørbrød. Mons ser på klokka. Det er to timer igjen til de lander. Han prøver å sove. Flyet lander. Mons går ut av flyet. Han henter kofferten sin og tar en taxi til hotellet. Han går inn i resepsjonen. Det står ei dame i skranken. Han sjekker inn og betaler. Han får nøkkel til rommet sitt. Rommet hans er i tredje etasje. Mons har mye bagasje, så han tar heis opp. Han finner rommet sitt, låser opp og går inn. Han gleder seg til å se byen, men først må han stelle seg litt. Han vasker seg og skifter klær. Så tar han heis ned til resepsjonen og går ut av hotellet. Han tar buss til sentrum. Mons er på sightseeing. Han ser seg rundt i byen. Det er mye spennende å se på. Sola skinner og det er mange turister i gatene. Han vandrer rundt. Han beundrer Eiffeltårnet og andre kjente bygninger og statuer. Han tar mange bilder. Han har med seg en selfiestang så han kan ta fine bilder av seg selv med attraksjonene i bakgrunnen. Han tar mange bilder. Han legger de fineste bildene ut på Instagram. Han går på museum, og kjøper noen suvenirer. Mons har lært fransk, så han snakker fransk med folk. Det er kveld og Mons er sulten. Han har ikke spist siden han satt på flyet. Han finner en koselig restaurant og setter seg ved et ledig bord. Han sitter ute. Han bestiller biff med grønnsaker, et glass vin og et kakestykke til dessert. Servitøren er hyggelig og Mons snakker med ham. Mons forteller at flyturen var slitsom. Det var mye bråk på flyet. Så forteller han om hva han har gjort i Paris. Han forteller at han har vært på sightseeing. Han har tatt mange bilder. Han har kjøpt suvenirer og han har besøkt et museum. Mons tar bilde av middagen sin For et blinkskudd! Han legger det ut på instagram med en gang. Så betaler han regninga og går tilbake til hotellet. Mons er tilbake på hotellrommet. Han er trøtt og sliten. Han må legge seg. Han skifter til pysjamas og pusser tennene. Han har hatt en fin dag. Han gleder seg til neste dag. Det kommer til å bli en fin ferie. Han legger seg i senga. Han slukker lyset og sovner med en gang.",
   "gist": "w",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.11027568922305764
+  "src": "cc"
  },
  "olAlTFG9EkQ": {
   "channel": "Simple Norwegian",
@@ -20835,7 +21095,7 @@
  "DSBb0smugVU": {
   "channel": "Comprehensible Norwegian",
   "lang": "no",
-  "checked": "2026-11-24T03:13:15+00:00",
+  "checked": "2026-11-30T02:46:01+00:00",
   "title": "Simple Norwegian Story: Hos tannlegen (At the dentist) Enkel norsk A2",
   "duration": 421,
   "published": "20240412",
@@ -20849,20 +21109,28 @@
   "tokens": 658,
   "kw": [
    [
-    "vondt",
-    "Han er lei seg fordi han har vondt.",
-    11,
-    15,
-    5.0,
-    17
-   ],
-   [
     "time",
     "Han må bestille time hos tannlegen.",
     51,
     55,
     5.11,
-    6
+    7
+   ],
+   [
+    "betale",
+    "Han går til skranken for å betale.",
+    344,
+    348,
+    5.15,
+    5
+   ],
+   [
+    "setter",
+    "Han går inn i stua og setter seg i sofaen.",
+    46,
+    52,
+    5.43,
+    4
    ],
    [
     "glad",
@@ -20871,22 +21139,6 @@
     10,
     5.37,
     4
-   ],
-   [
-    "setter",
-    "Han går inn i stua og setter seg i sofaen.",
-    46,
-    52,
-    5.3,
-    4
-   ],
-   [
-    "tennene",
-    "Tannlegen tar bilder av tennene. Røntgenbilder.",
-    220,
-    226,
-    4.22,
-    5
    ],
    [
     "hull",
@@ -20901,7 +21153,7 @@
     "Han ringer til tannklinikken for å bestille en tannlegetime.",
     57,
     62,
-    4.63,
+    4.65,
     3
    ],
    [
@@ -20913,43 +21165,43 @@
     3
    ],
    [
-    "tannlegen",
-    "Han må bestille time hos tannlegen.",
-    51,
-    55,
-    3.82,
-    19
-   ],
-   [
-    "nervøs",
-    "Gutten ser nervøs ut. Han er redd og nervøs.",
-    122,
-    129,
-    4.02,
-    3
-   ],
-   [
     "undersøker",
     "Tannlegen undersøker tennene hans. Undersøke betyr å studere, se på, se veldig nøye på tennene hans.",
     247,
     262,
-    4.1,
-    2
+    4.4,
+    3
    ],
    [
-    "tann",
-    "Han har vondt i ei tann.",
-    34,
-    39,
+    "tannlegen",
+    "Han må bestille time hos tannlegen.",
+    51,
+    55,
+    3.71,
+    20
+   ],
+   [
+    "vondt",
+    "Han er lei seg fordi han har vondt.",
+    11,
+    15,
+    3.72,
+    18
+   ],
+   [
+    "tennene",
+    "Tannlegen tar bilder av tennene. Røntgenbilder.",
+    220,
+    226,
     3.75,
-    2
+    7
    ],
    [
     "gruer",
     "Han gruer seg. Han gruer seg til å gå inn til tannlegen.",
     128,
     137,
-    3.4,
+    3.61,
     6
    ],
    [
@@ -20961,27 +21213,19 @@
     6
    ],
    [
-    "skranken",
-    "Han går til skranken for å betale.",
-    344,
-    348,
-    3.06,
-    3
-   ],
-   [
-    "tanna",
-    "Han har veldig vondt i tanna.",
-    39,
-    43,
-    2.65,
-    10
-   ],
-   [
     "venterommet",
     "Han setter seg på venterommet. Han må vente til det blir hans tur.",
     94,
     101,
-    2.68,
+    2.75,
+    3
+   ],
+   [
+    "skranken",
+    "Han går til skranken for å betale.",
+    344,
+    348,
+    2.74,
     3
    ],
    [
@@ -20989,18 +21233,26 @@
     "Røntgenbilder. Etterpå skal tannlegen se på røntgenbildene på skjermen.",
     223,
     230,
-    2.66,
-    2
+    2.24,
+    3
    ]
   ],
   "kx": [
    [
-    "betale",
-    "Han går til skranken for å betale.",
-    344,
-    348,
-    5.15,
+    "vente",
+    "Nå er klokka ti, så han må vente en time.",
+    86,
+    91,
+    5.04,
     4
+   ],
+   [
+    "finner",
+    "Han finner mobilen sin. Han ringer til tannklinikken for å bestille en tannlegetime.",
+    54,
+    62,
+    5.74,
+    3
    ],
    [
     "lei",
@@ -21011,20 +21263,84 @@
     3
    ],
    [
-    "forklarer",
-    "Han forklarer at han har vondt i ei tann.",
-    65,
-    70,
-    4.69,
-    2
+    "tur",
+    "Han må vente til det blir hans tur.",
+    98,
+    101,
+    5.24,
+    3
    ],
    [
     "dama",
     "Dama gruer seg ikke. Hun er rolig, glad og avslappet.",
     144,
     152,
-    4.46,
+    4.9,
+    3
+   ],
+   [
+    "stort",
+    "Tannlegen ser at Mons har et stort hull i tanna.",
+    267,
+    273,
+    5.76,
     2
+   ],
+   [
+    "pasient",
+    "Tannlegen kommer ut og henter neste pasient.",
+    176,
+    181,
+    4.24,
+    3
+   ],
+   [
+    "fikser",
+    "Hun fikser/reparerer tanna. Og Mons har det fint.",
+    316,
+    323,
+    4.51,
+    2
+   ],
+   [
+    "galt",
+    "Da kan tannlegen se om det er noe galt med tennene hans.",
+    229,
+    235,
+    4.41,
+    2
+   ],
+   [
+    "koster",
+    "Han er nervøs. Hva koster dette?",
+    382,
+    387,
+    4.4,
+    2
+   ],
+   [
+    "trenger",
+    "Han forklarer at han trenger en tannlegetime.",
+    69,
+    74,
+    4.39,
+    2
+   ],
+   [
+    "elleve",
+    "Han får time klokka elleve. Nå er klokka ti, så han må vente en time.",
+    82,
+    91,
+    4.36,
+    2
+   ],
+   [
+    "nervøs",
+    "Gutten ser nervøs ut. Han er redd og nervøs.",
+    122,
+    129,
+    4.02,
+    3
    ],
    [
     "bore",
@@ -21032,22 +21348,62 @@
     289,
     297,
     3.64,
+    3
+   ],
+   [
+    "klokka",
+    "Han får time klokka elleve. Nå er klokka ti, så han må vente en time.",
+    82,
+    91,
+    3.97,
     2
    ],
    [
-    "bladet",
-    "Han leser bladet mens han venter.",
-    173,
-    177,
-    4.19,
+    "hilser",
+    "Mons hilser på tannlegen og går inn på behandlingsrommet, der han skal få behandling.",
+    190,
+    202,
+    4.18,
     1
    ],
    [
-    "fikses",
-    "Tannlegen kan se om det er er noe feil, noe galt, noe som må fikses.",
-    234,
-    242,
-    3.43,
+    "skjermen",
+    "Etterpå skal tannlegen se på røntgenbildene på skjermen.",
+    225,
+    230,
+    4.12,
+    1
+   ],
+   [
+    "roper",
+    "Tannlegen roper opp Mons. Hun sier navnet hans.",
+    181,
+    187,
+    4.11,
+    1
+   ],
+   [
+    "stua",
+    "Han går inn i stua og setter seg i sofaen.",
+    46,
+    52,
+    3.56,
+    1
+   ],
+   [
+    "bukser",
+    "Hvite bukser. Og grønne sko.",
+    210,
+    214,
+    3.55,
+    1
+   ],
+   [
+    "arma",
+    "Har han vondt i arma? Har han vondt i skuldra?",
+    24,
+    30,
+    3.44,
     1
    ],
    [
@@ -21059,43 +21415,53 @@
     1
    ],
    [
-    "boret",
-    "Tannlegen boret et hull. Mons finner lommeboka si,",
-    404,
-    412,
-    3.32,
-    1
-   ],
-   [
-    "skuldra",
-    "Har han vondt i skuldra? Har han vondt i magen?",
-    26,
-    35,
-    2.96,
-    1
-   ],
-   [
     "ukeblader",
     "På venterommet er det mange ukeblader og aviser.",
     165,
     170,
-    2.8,
+    3.34,
     1
    ],
    [
-    "arma",
-    "Har han vondt i arma? Har han vondt i skuldra?",
-    24,
-    30,
-    2.76,
+    "borer",
+    "og så borer hun i tanna.",
+    313,
+    317,
+    3.1,
+    1
+   ],
+   [
+    "haster",
+    "Det haster! Han får time samme dag.",
+    78,
+    83,
+    2.64,
+    1
+   ],
+   [
+    "tannverk",
+    "Han har tannverk. Han går inn i stua og setter seg i sofaen.",
+    42,
+    52,
+    2.32,
+    1
+   ],
+   [
+    "tannklinikken",
+    "Han ringer til tannklinikken for å bestille en tannlegetime.",
+    57,
+    62,
+    2.16,
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.1265625,
+  "vocv": 2,
   "tx": "Han står på badet. Han gråter. Han er ikke glad. Han er lei seg. Hvorfor er han lei seg? Han er lei seg fordi han har vondt. Han har vondt. Hvor har han vondt? Har han vondt i hodet? Har han vondt i arma? Har han vondt i skuldra? Har han vondt i magen? Han har vondt i ei tann. Han har veldig vondt i tanna. Han har tannverk. Han går inn i stua og setter seg i sofaen. Han må bestille time hos tannlegen. Han finner mobilen sin. Han ringer til tannklinikken for å bestille en tannlegetime. Han snakker med en sekretær. Han forklarer at han har vondt i ei tann. Han forklarer at han trenger en tannlegetime. Han trenger en time så fort som mulig. Det haster! Han får time samme dag. Han får time klokka elleve. Nå er klokka ti, så han må vente en time. Kvart på elleve drar han til tannlegen. Han setter seg på venterommet. Han må vente til det blir hans tur. Det er ikke hans tur ennå. En annen person er inne hos legen, så Mons må vente litt. Det sitter to andre personer på venterommet. En liten gutt og ei voksen dame. Gutten ser nervøs ut. Han er redd og nervøs. Han gruer seg. Han gruer seg til å gå inn til tannlegen. Han gleder seg ikke. Han er ikke glad. Han gruer seg. Han er litt redd. Bekymret. Dama gruer seg ikke. Hun er rolig, glad og avslappet. Mons gruer seg heller ikke. Han har fortsatt veldig vondt. Han gleder seg til å få hjelp med den vonde tannen. På venterommet er det mange ukeblader og aviser. Mons tar et blad. Han leser bladet mens han venter. Tannlegen kommer ut og henter neste pasient. Tannlegen roper opp Mons. Hun sier navnet hans. Endelig! Endelig er det Mons sin tur. Mons hilser på tannlegen og går inn på behandlingsrommet, der han skal få behandling. Tannlegen har på seg en hvit frakk. Hvite bukser. Og grønne sko. Mons setter seg i tannlegestolen. Tannlegen tar bilder av tennene. Røntgenbilder. Etterpå skal tannlegen se på røntgenbildene på skjermen. Da kan tannlegen se om det er noe galt med tennene hans. Tannlegen kan se om det er er noe feil, noe galt, noe som må fikses. Mons gaper opp. Tannlegen undersøker tennene hans. Undersøke betyr å studere, se på, se veldig nøye på tennene hans. Tannlegen ser at Mons har et stort hull i tanna. Tannlegen undersøker tennene hans og ser at det er et stort hull i tanna. Derfor har han vondt. Mons har vondt i tanna fordi han har et hull i tanna. Tannlegen må bore i tanna. Tannlegen spør om Mons vil ha bedøvelse. Bedøvelse er bra. Hvis Mons får bedøvelse, kan tannlegen bore i tanna uten at det gjør vondt. Mons vil gjerne ha bedøvelse. Tannlegen setter bedøvelse, og så borer hun i tanna. Hun fikser/reparerer tanna. Og Mons har det fint. Han kjenner ingenting. Det gjør ikke vondt. Han koser seg. Litt etter er han ferdig, og han kan gå ut. Mons går ut av behandlingsrommet. Han har ikke vondt lenger. Han er veldig glad og fornøyd. Han går til skranken for å betale. En tannlegesekretær jobber i skranken. Hun tar telefonen når den ringer. Hun snakker med pasienter som ringer for å bestille time. Hun sjekker i systemet på datamaskinen for å finne ledige timer til pasientene. Dama bak skranken sier hvor mye Mons må betale. Hvor mye må han betale? Mons gruer seg til å høre prisen. Han er nervøs. Hva koster dette? Han vet at det kan være dyrt å gå til tannlege. Han ser hvor mye han må betale. Han ser prisen. Å nei! Er det sant? Koster det så mye? Hva gjorde han egentlig? Han tok røntgenbilder. Han fikk bedøvelse. Tannlegen boret et hull. Mons finner lommeboka si, og betaler med kort. Han er fornøyd. Han har ikke vondt i tanna lenger.",
   "gist": "w",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.1265625
+  "src": "cc"
  },
  "uClTkGZDvCE": {
   "channel": "Simple Norwegian",
@@ -49026,7 +49392,7 @@
  "GvzS5ZYpw1s": {
   "channel": "Erlend - Way 2 Norway",
   "lang": "no",
-  "checked": "2026-11-24T04:00:28+00:00",
+  "checked": "2026-11-30T03:24:44+00:00",
   "title": "Hvorfor dømmer vi folk etter hvordan de snakker? | Norwegian Listening Practice B1-B2 Ep. 77",
   "duration": 1471,
   "published": "20261007",
@@ -49045,23 +49411,23 @@
     60,
     69,
     5.0,
-    37
+    76
+   ],
+   [
+    "snakke",
+    "hverandre og slutter å snakke sammen,",
+    422,
+    428,
+    5.46,
+    30
    ],
    [
     "mennesker",
     "årevis på å hjelpe mennesker fra hele",
     41,
     47,
-    5.54,
-    22
-   ],
-   [
-    "finnes",
-    "finnes. Forholdet mellom språk og identitet. Og jeg lover deg en ting",
-    60,
-    69,
-    5.76,
-    20
+    4.84,
+    30
    ],
    [
     "ord",
@@ -49069,39 +49435,39 @@
     5,
     11,
     5.39,
-    20
+    29
    ],
    [
-    "språket",
-    "det dette. Det du føler om språket ditt",
-    49,
-    56,
-    4.58,
-    35
+    "helt",
+    "med helt nye ører. Og jeg tror du kommer",
+    75,
+    81,
+    4.78,
+    41
    ],
    [
-    "menneskene",
-    "noen få ord, har menneskene rundt deg",
-    5,
-    11,
-    4.67,
-    7
+    "betyr",
+    "betyr like mye som ordene du kan. Så i",
+    52,
+    58,
+    4.54,
+    12
    ],
    [
-    "episoden",
-    "aksangen din, så er denne episoden for",
-    31,
-    36,
-    4.3,
-    6
+    "tankene",
+    "bestemmer tankene dine. Den sier at",
+    1040,
+    1046,
+    4.78,
+    11
    ],
    [
-    "bestemmer",
-    "mening om hvor smart du er. De bestemmer",
-    13,
-    19,
-    4.74,
-    5
+    "forskjellige",
+    "menneskene mange forskjellige språk. De forsto ikke lenger hverandre. Arbeidet",
+    370,
+    378,
+    4.68,
+    9
    ],
    [
     "dialekt",
@@ -49109,15 +49475,7 @@
     664,
     670,
     4.03,
-    5
-   ],
-   [
-    "forsto",
-    "forsto hverandre perfekt. Og fordi de",
-    337,
-    343,
-    4.08,
-    4
+    12
    ],
    [
     "tårn",
@@ -49136,11 +49494,19 @@
     4
    ],
    [
-    "språkene",
-    "begynner språkene deres å sakte gli fra",
-    424,
-    429,
-    3.47,
+    "myte",
+    "ettiologisk myte. Det er et litt",
+    388,
+    394,
+    3.77,
+    3
+   ],
+   [
+    "lyder",
+    "lyder og språk etterlater ingen fossiler. Ordene som menneskene sa for 5",
+    163,
+    172,
+    3.55,
     4
    ],
    [
@@ -49152,19 +49518,35 @@
     4
    ],
    [
-    "sekundet",
-    "sekundet du åpner munnen og sier bare",
-    3,
-    8,
-    3.49,
+    "forfaller",
+    "at språket forfaller. Men det stemmer",
+    921,
+    927,
+    3.0,
     3
    ],
    [
-    "lydene",
-    "menneskene prøvde å herme etter lydene i",
-    215,
-    222,
-    3.36,
+    "mysteriene",
+    "et av de aller største mysteriene i hele",
+    135,
+    141,
+    3.5,
+    2
+   ],
+   [
+    "berømte",
+    "berømte historien om Babels tårn. For",
+    87,
+    94,
+    2.41,
+    3
+   ],
+   [
+    "fascinerende",
+    "fascinerende og mest befriende som finnes. Forholdet mellom språk og",
+    57,
+    66,
+    2.02,
     3
    ],
    [
@@ -49182,6 +49564,208 @@
     1072,
     2.89,
     2
+   ]
+  ],
+  "kx": [
+   [
+    "andre",
+    "det andre, har dyr også språk slik som",
+    90,
+    97,
+    5.6,
+    23
+   ],
+   [
+    "kommer",
+    "hvor du kommer fra. De danner seg en",
+    10,
+    16,
+    5.74,
+    22
+   ],
+   [
+    "finnes",
+    "finnes. Forholdet mellom språk og identitet. Og jeg lover deg en ting",
+    60,
+    69,
+    5.76,
+    20
+   ],
+   [
+    "faktisk",
+    "beskriver hvem vi er, men faktisk former",
+    102,
+    108,
+    5.64,
+    19
+   ],
+   [
+    "måte",
+    "naturlig og effektiv måte gjennom ekte",
+    111,
+    117,
+    5.48,
+    18
+   ],
+   [
+    "historien",
+    "berømte historien om Babels tårn. For",
+    87,
+    94,
+    5.14,
+    15
+   ],
+   [
+    "uttale",
+    "ikke en korrekt norsk uttale. La meg",
+    708,
+    714,
+    4.32,
+    8
+   ],
+   [
+    "bestemmer",
+    "mening om hvor smart du er. De bestemmer",
+    13,
+    19,
+    4.64,
+    7
+   ],
+   [
+    "episoden",
+    "aksangen din, så er denne episoden for",
+    31,
+    36,
+    4.6,
+    7
+   ],
+   [
+    "handler",
+    "handler ikke bare om interessant kunnskap. Når vi er ferdige kommer du",
+    68,
+    76,
+    4.76,
+    6
+   ],
+   [
+    "dømme",
+    "allerede begynt å dømme deg. De gjetter",
+    7,
+    13,
+    4.27,
+    6
+   ],
+   [
+    "farger",
+    "språket påvirker og farger hvordan du",
+    1043,
+    1049,
+    4.61,
+    5
+   ],
+   [
+    "grammatikk",
+    "da til nå til ekte språk med grammatikk",
+    279,
+    285,
+    3.74,
+    3
+   ],
+   [
+    "rop",
+    "Et rop som betyr leopard, ett som betyr",
+    491,
+    498,
+    3.67,
+    3
+   ],
+   [
+    "glir",
+    "skifter betydning. Og uttalen glir sakte",
+    843,
+    850,
+    3.66,
+    3
+   ],
+   [
+    "uendelig",
+    "Vi mennesker kan lage uendelig mange",
+    591,
+    597,
+    4.12,
+    2
+   ],
+   [
+    "kommuniserer",
+    "eksempler. For dyr kommuniserer faktisk på utrolig smarte måter. Vi kan starte",
+    480,
+    489,
+    4.08,
+    2
+   ],
+   [
+    "munnen",
+    "sekundet du åpner munnen og sier bare",
+    3,
+    8,
+    4.0,
+    2
+   ],
+   [
+    "ubevisst",
+    "seg nesten ubevisst for om de stoler på",
+    15,
+    22,
+    3.45,
+    2
+   ],
+   [
+    "basert",
+    "mening om dem. basert på dialekten",
+    1205,
+    1211,
+    3.44,
+    2
+   ],
+   [
+    "prestisje",
+    "prestisje. De knyttes til makt, til",
+    1215,
+    1221,
+    3.43,
+    2
+   ],
+   [
+    "abonner",
+    "abonner. Vil du få mest mulig ut av",
+    119,
+    125,
+    3.36,
+    2
+   ],
+   [
+    "befriende",
+    "fascinerende og mest befriende som finnes. Forholdet mellom språk og",
+    57,
+    66,
+    3.32,
+    2
+   ],
+   [
+    "lyseblå",
+    "forskjellige ord, ett for lyseblå og et",
+    1063,
+    1070,
+    3.24,
+    2
+   ],
+   [
+    "delfin",
+    "enkelt delfin sin egen spesielle lyd,",
+    540,
+    547,
+    2.81,
+    2
    ],
    [
     "forskyvning",
@@ -49192,106 +49776,50 @@
     2
    ],
    [
+    "apekatten",
+    "begrenset sett med signaler. Apekatten kan si leopard, men den kan ikke si jeg",
+    604,
+    613,
+    2.59,
+    2
+   ],
+   [
+    "vitser",
+    "oss er evnen til å dele drømmer, vitser,",
+    625,
+    632,
+    2.52,
+    2
+   ],
+   [
     "hørbar",
     "gjort hørbar. Og nå skal jeg fortelle",
     819,
     825,
     2.45,
     2
-   ]
-  ],
-  "kx": [
-   [
-    "faktisk",
-    "beskriver hvem vi er, men faktisk former",
-    102,
-    108,
-    5.64,
-    19
    ],
    [
-    "snakke",
-    "hverandre og slutter å snakke sammen,",
-    422,
-    428,
-    5.46,
-    16
-   ],
-   [
-    "snø",
-    "for snø. at fordi snø er så viktig for",
-    1120,
-    1127,
-    4.58,
-    5
-   ],
-   [
-    "ordene",
-    "betyr like mye som ordene du kan. Så i",
-    52,
-    58,
-    4.52,
-    5
-   ],
-   [
-    "dømmer",
-    "hvordan vi tenker og hvordan vi dømmer",
-    104,
-    110,
-    4.01,
-    3
-   ],
-   [
-    "dialekten",
-    "Der dialekten viser hvor du kommer fra.",
-    733,
-    740,
-    3.88,
-    3
-   ],
-   [
-    "norsken",
-    "norsken din og denne episoden på",
-    121,
-    128,
-    3.32,
-    3
-   ],
-   [
-    "uttalen",
-    "uttalen, altså hvordan du uttaler lydene. En dialekt er mer enn det. Den",
-    718,
-    727,
-    3.17,
-    3
-   ],
-   [
-    "abonner",
-    "abonner. Vil du få mest mulig ut av",
-    119,
-    125,
-    2.26,
-    2
-   ],
-   [
-    "spontane",
-    "Spontane lyder vi lager når vi føler noe",
-    235,
-    241,
-    2.97,
+    "strever",
+    "mennesker. Så neste gang du strever med",
+    633,
+    639,
+    2.96,
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.06369587109768379,
+  "vocv": 2,
   "tx": "Tenk på dette et øyeblikk. I det sekundet du åpner munnen og sier bare noen få ord, har menneskene rundt deg allerede begynt å dømme deg. De gjetter hvor du kommer fra. De danner seg en mening om hvor smart du er. De bestemmer seg nesten ubevisst for om de stoler på deg eller ikke. Og alt dette skjer på grunn av en eneste ting. Måten du snakker på. Hvis du noen gang har kjent på en klump i magen før du sier noe på norsk. redd for hva folk skal tenke om aksangen din, så er denne episoden for deg. Hei alle sammen og hjertelig velkommen til Way to Norway. Jeg heter Len. Jeg er norsk lærer og jeg … sa for 5 00 år siden forsvant i det sekundet de ble sagt. De finnes ingen steder lenger. Faktisk var dette spørsmålet så vanskelig og skapte så mye krangel at et stort lingvistisk selskap i Paris i 1866 rett og slett forbø folk å diskutere tema i det hele tatt. De mente det var umulig å løse, så det var ingen vits i å prøve. Men mennesker er veldig nysgjerrige. Så gjennom årene har forskere likevel kommet med noen teorier. Og noen av dem har fått ganske morsomme kallenavn. La meg gi deg fire av de mest kjente. Den første er Wow teorien. Ja, du hørte riktig. Woow. Tanken her er at … for å bygge noe enormt. En by med et tårn så høyt at det skulle nå helt opp til himmelen. De ville gjøre seg et navn og bli berømte. Men ifølge historien ble Gud bekymret. Han så hvor mektige menneskene var når de sto sammen og forsto hverandre. Hvis de kan få til dette, tenkte han, så finnes det ingen grense for hva de kan gjøre sammen. Så Gud gjorde en ting. Han forvirret språket deres. Plutselig snakket menneskene mange forskjellige språk. De forsto ikke lenger hverandre. Arbeidet stoppet helt opp, for ingen skjønte hva naboen sa. Og til slutt spredte menneskene seg utover hele jorden … ett som betyr ørn og ett som betyr slange. Og det utrolige er at de andre apene reagerer helt riktig på hvert enkelt rop. Hører de leopard, løper de opp i et tre. Hører de ørn, ser de opp mot himmelen og gjemmer seg. De forstår med andre ord eller ta bien når en bie har funnet mat flyr den tilbake til kuben og danser. Og måten den danser på forteller de andre byene nøyaktig hvilken retning maten ligger i og hvor langt unna den er. Det er nesten som et lite kart laget av dansing og bevegelser. Og så har vi delfiner og hver. De har noe som kalles signaturfløyt. Akkurat som oss mennesker så har … forklare dem en for en. Det første ordet kjenner du kanskje, det er dialekt. En dialekt er hvordan språket snakkes på et bestemt sted. Det handler altså om geografi, om hvor du kommer fra. Og her må du forstå noe veldig viktig om Norge. Vi er nemlig det man kan kalle et dialektparadis. I Norge er vi utrolig stolte av dialektene våre. Vi bruker dem overalt på TV, på radio og til og med i Stortinget der politikerne bestemmer landets lover. En politiker fra nord snakker nordnorsk, en fra Bergen snakker bergenskelt åpent og fritt. Og dette er kanskje det aller viktigste. Det finnes ingen eneste … identiteten din gjort hørbar. Og nå skal jeg fortelle deg noe som gjør mange mennesker ganske opprørte med, som egentlig er en av de mest beroliggende sannhetene om språk. Og det er dette. Språk er alltid endring hele tiden og ingen, absolutt ingen kan stoppe det. Tenk litt på det. Hver eneste generasjon forandrer språket litt. Nye ord kommer til. Gamle ord skifter betydning. Og uttalen glir sakte med sikkert i nye retninger. Ditt språk er ikke 100% likt besteforeldrene dines språk. Og barnebarna dine kommer til å snakke litt annerledes enn deg. Så la meg gi deg et morsomt eksempel. For … trenger ikke å jage etter en perfekt ren norsk, for den finnes rett og slett ikke. Du trenger bare å bli forstått. Det er nok. Det er mye mer nok. Nå skal vi inn på et litt dypere og tankevekkende spørsmål. Så spørsmålet er dette, kan språket du snakker styre hvordan du faktisk tenker? Kan det forme måten du ser hele verden på? Dette har et navn. Det kalles sapirwurf hypotesen. Eller med et litt enklere uttrykk, språklig relativitet. Og det finnes to versjoner av denne ideen. En sterk og en svak. Så la meg forklare begge. Den sterke versjonen sier at språket helt og holdent bestemmer … Og dette er en god påminnelse. Vær alltid litt kritisk til historier som høres litt for fine og perfekte ut. Så hva er konklusjonen? Jo, den er ganske nøkternen. Språket bestemmer ikke tankene våre, men det kan dytte oppmerksomheten vår i bestemte retninger. Og hvorfor er dette spennende for deg som lærer norsk? Fordi det betyr at når du lærer norsk, lærer du ikke bare nye ord for de samme tingene. Du lærer en ny måte å dele verden opp i på. Å lære et nytt språk gir deg faktisk et helt nytt sett med øyne å se verden med. Den viktigste delen begynner vi på nå. For nå skal alle trådene vi har … din feil. Men det er også en oppmuntrende side, forskningen viser faktisk noe fint. Positive holdninger til et språk henger sammen med å lære det bedre. La meg si det på en annen måte. Hvis du føler deg trygg når du snakker norsk, hvis du faktisk liker språket og hvis du føler at du har full rett til å snakke det, da lærer du det raskere og bedre. Tenk på hva det betyr. Å gi slipp på skammen er ikke bare godt for humøret ditt. Det gjør deg faktisk til en bedre språkbruker. Selvtilliten og læringen henger sammen, så skammen hjelper deg ikke. Den holder deg bare tilbake. Og stoltheten den … Har du noen gang blitt dømmet på grunn av måten du snakker på? Eller kanskje tatt deg selv i å dømme andre? Og det aller viktigste spørsmålet mitt til deg: er du stolt av din egen norske stemme? Det bør du være, synes jeg. Del gjerne tankene dine i kommentarfeltet, så leser jeg hver eneste en. Og husk du finner fullt manus til denne episoden, ordliste oppgavehefteet til denne episoden på nettsiden min waytonorway.com. Trykk gjerne liker og abonner hvis du vil ha mer. Knappene er under videoen. Tusen takk for at du lyttet helt til slutten. Ha det så lenge og lykke til videre med norsken din. ።",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.0663594470046083
+  "src": "auto"
  },
  "bSh3-EB799o": {
   "channel": "Erlend - Way 2 Norway",
   "lang": "no",
-  "checked": "2026-11-24T04:00:32+00:00",
+  "checked": "2026-11-30T03:24:48+00:00",
   "title": "Slik bruker du ChatGPT til å lære norsk | Norwegian Listening Practice B1-B2 Ep. 76",
   "duration": 1431,
   "published": "20260909",
@@ -49304,6 +49832,22 @@
   "speech_s": 1432.6,
   "tokens": 4075,
   "kw": [
+   [
+    "bruke",
+    "prøver å bruke kunstig intelligens til å",
+    3,
+    10,
+    5.68,
+    34
+   ],
+   [
+    "ord",
+    "eller Claud og skriver tre enkle ord.",
+    9,
+    17,
+    5.39,
+    30
+   ],
    [
     "ekte",
     "grammatikk til å øve på ekte samtaler.",
@@ -49318,39 +49862,23 @@
     0,
     6,
     5.68,
-    16
+    22
    ],
    [
-    "akkurat",
-    "akkurat denne episoden har jeg laget noe",
-    116,
-    121,
-    5.72,
+    "helt",
+    "snakke om noe helt nytt og noe som er",
+    28,
+    34,
+    4.78,
+    26
+   ],
+   [
+    "verktøy",
+    "kan overlate alt til. K er et verktøy og",
+    210,
+    218,
+    4.45,
     15
-   ],
-   [
-    "ord",
-    "eller Claud og skriver tre enkle ord.",
-    9,
-    17,
-    5.39,
-    15
-   ],
-   [
-    "ordene",
-    "ordene i et språk kan deles inn etter",
-    609,
-    614,
-    4.52,
-    14
-   ],
-   [
-    "episoden",
-    "Erlen. I dag og i denne episoden skal vi",
-    25,
-    31,
-    4.3,
-    12
    ],
    [
     "øve",
@@ -49358,15 +49886,15 @@
     67,
     73,
     4.26,
-    12
+    14
    ],
    [
-    "innhold",
-    "bruke K som en bro til ekte innhold. Og",
-    700,
-    706,
-    4.71,
-    10
+    "episoden",
+    "Erlen. I dag og i denne episoden skal vi",
+    25,
+    31,
+    4.6,
+    13
    ],
    [
     "ken",
@@ -49382,15 +49910,15 @@
     67,
     73,
     3.74,
-    8
+    11
    ],
    [
-    "forklar",
-    "meg norsk, men forklar meg hvordan jeg",
-    262,
-    269,
-    3.81,
-    5
+    "bro",
+    "bruke K som en bro til ekte innhold. Og",
+    700,
+    706,
+    4.11,
+    8
    ],
    [
     "forståelig",
@@ -49401,35 +49929,35 @@
     4
    ],
    [
-    "verbet",
-    "bøyer dette verbet. Ikke hjelp meg å bli",
-    265,
-    272,
-    3.47,
-    4
-   ],
-   [
-    "verktøyene",
-    "verktøyene kan være som en personlig",
-    42,
-    47,
-    3.31,
-    4
-   ],
-   [
     "ordforråd",
     "grunnleggende ordforråd. Det er selve grunnmuren. Og til akkurat dette er KI",
     450,
     459,
     3.17,
-    4
+    5
    ],
    [
     "fundamentet",
     "fundamentet med grammatikken og planen. For tenk på hvordan de fleste starter",
     438,
     445,
-    3.55,
+    3.53,
+    4
+   ],
+   [
+    "lærebok",
+    "det en vanlig lærebok i Norge forklarer",
+    466,
+    473,
+    3.52,
+    4
+   ],
+   [
+    "tålmodig",
+    "tålmodig og tilgjengelig døgnet rundt. Men bare hvis du bruker dem riktig, så i",
+    46,
+    55,
+    3.49,
     3
    ],
    [
@@ -49438,7 +49966,15 @@
     110,
     117,
     2.97,
-    3
+    6
+   ],
+   [
+    "verbet",
+    "bøyer dette verbet. Ikke hjelp meg å bli",
+    265,
+    272,
+    2.26,
+    4
    ],
    [
     "ehm",
@@ -49455,40 +49991,72 @@
     1330,
     2.88,
     2
-   ],
-   [
-    "bruksområdet",
-    "andre store bruksområdet. Og det her K",
-    587,
-    595,
-    2.62,
-    2
    ]
   ],
   "kx": [
+   [
+    "forklare",
+    "slett ikke fungerer. Og la meg forklare",
+    156,
+    164,
+    4.9,
+    18
+   ],
+   [
+    "viktigste",
+    "kanskje det aller viktigste jeg sier nå",
+    285,
+    293,
+    5.67,
+    17
+   ],
+   [
+    "språk",
+    "lære et språk. Når vi er ferdig i dag,",
+    76,
+    82,
+    5.0,
+    17
+   ],
    [
     "lære",
     "lære norsk. De åpner Chat JPT, Gemini",
     5,
     13,
     5.28,
+    16
+   ],
+   [
+    "akkurat",
+    "akkurat denne episoden har jeg laget noe",
+    116,
+    121,
+    5.72,
     15
    ],
    [
-    "bruke",
-    "prøver å bruke kunstig intelligens til å",
-    3,
-    10,
-    5.68,
+    "kommer",
+    "varsler når det kommer nye videoer. Og",
+    103,
+    108,
+    5.74,
     14
    ],
    [
-    "verktøy",
-    "kan overlate alt til. K er et verktøy og",
-    210,
-    218,
-    4.45,
-    9
+    "innhold",
+    "bruke K som en bro til ekte innhold. Og",
+    700,
+    706,
+    4.71,
+    11
+   ],
+   [
+    "enkel",
+    "Jo, den er egentlig ganske enkel.",
+    248,
+    256,
+    4.71,
+    10
    ],
    [
     "glemme",
@@ -49496,39 +50064,135 @@
     292,
     298,
     4.68,
-    6
+    8
    ],
    [
-    "bro",
-    "bruke K som en bro til ekte innhold. Og",
-    700,
-    706,
-    4.11,
+    "trenger",
+    "kanskje ikke trenger i det hele tatt. Du",
+    182,
+    187,
+    4.39,
+    8
+   ],
+   [
+    "konkrete",
+    "konkrete oppgavene som KI faktisk er",
+    61,
+    68,
+    4.41,
+    7
+   ],
+   [
+    "setninger",
+    "ordliste, der er noen setninger du",
+    180,
+    185,
+    4.24,
+    7
+   ],
+   [
+    "steg",
+    "konkret plan. Fem enkle steg som du kan",
+    1320,
+    1324,
+    4.08,
     4
    ],
    [
-    "feilene",
-    "feilene i verden om og om igjen. Og den",
-    792,
-    797,
-    3.62,
+    "videre",
+    "denne store faren. Før vi går videre til",
+    278,
+    283,
+    3.81,
     4
    ],
    [
-    "lærebok",
-    "det en vanlig lærebok i Norge forklarer",
-    466,
-    473,
-    3.52,
+    "heter",
+    "velkommen til Way to Norway. Jeg heter",
+    22,
+    29,
+    4.02,
     3
    ],
    [
-    "grammatikken",
-    "fundamentet med grammatikken og planen. For tenk på hvordan de fleste starter",
-    438,
-    445,
-    3.01,
+    "robot",
+    "robot resten av livet. Målet er at du en",
+    1034,
+    1041,
+    3.76,
     3
+   ],
+   [
+    "avslappet",
+    "akseptere helt avslappet at du kommer",
+    1180,
+    1187,
+    3.73,
+    3
+   ],
+   [
+    "resten",
+    "oppgavene skal vi se på resten av",
+    274,
+    279,
+    3.71,
+    3
+   ],
+   [
+    "bruksområdet",
+    "andre store bruksområdet. Og det her K",
+    587,
+    595,
+    3.18,
+    3
+   ],
+   [
+    "ferdighet",
+    "ferdighet som nesten ingen snakker om.",
+    1171,
+    1177,
+    3.14,
+    3
+   ],
+   [
+    "skinner",
+    "virkelig skinner. Ehm og bygge ordforråd",
+    589,
+    597,
+    3.43,
+    2
+   ],
+   [
+    "oppsummere",
+    "oppsummere denne artikkelen først så jeg",
+    1008,
+    1013,
+    3.42,
+    2
+   ],
+   [
+    "stresser",
+    "deg for norsk. Og jo mindre du stresser",
+    1223,
+    1229,
+    3.4,
+    2
+   ],
+   [
+    "abonner",
+    "videoen og abonner for å få tilgang og",
+    100,
+    106,
+    3.36,
+    2
+   ],
+   [
+    "grunnmuren",
+    "grunnmuren. Og til akkurat dette er KI",
+    452,
+    459,
+    2.7,
+    2
    ],
    [
     "podcaster",
@@ -49539,25 +50203,51 @@
     2
    ],
    [
-    "rollespillet",
-    "tilbakemelding etterpå. Når rollespillet er ferdig kan du skrive hva gjorde jeg",
-    853,
-    861,
-    2.54,
+    "samtalepartner",
+    "du en samtalepartner i butikken. Eller",
+    810,
+    816,
+    2.33,
     2
+   ],
+   [
+    "erfarende",
+    "erfarende folk som har brukt disse",
+    301,
+    307,
+    2.98,
+    1
+   ],
+   [
+    "legetime",
+    "Hvis du for eksempel har en legetime, da",
+    651,
+    656,
+    2.86,
+    1
+   ],
+   [
+    "snurrer",
+    "person sa, du bare snurrer på hjulene.",
+    192,
+    198,
+    2.85,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.06888068880688807,
+  "vocv": 2,
   "tx": "De aller fleste gjør en stor feil når de prøver å bruke kunstig intelligens til å lære norsk. De åpner Chat JPT, Gemini eller Claud og skriver tre enkle ord. Lær meg norsk. Og så sitter de der og dessverre så kaster de bort time etter time uten egentlig å bli noe særlig bedre. Hei alle sammen og hjertelig velkommen til Way to Norway. Jeg heter Erlen. I dag og i denne episoden skal vi snakke om noe helt nytt og noe som er jeg synes er utrolig nyttig. Hvordan du faktisk kan bruke kunst intelligens eller AI K i til å lære norsk på en smart måte. For sannheten er at disse verktøyene kan være som … den om å lære deg det? Problemet er at dette rett og slett ikke fungerer. Og la meg forklare hvorfor. Når du gir Ken en så stor og utydelig oppgave har den ingen retning. Den vet ikke hva du kan fra før. Den eh vet ikke hva målet ditt er. Den vet ikke hvilket nivå du er på. Så hva gjør den? Den gir deg tilfeldige løsdrevne biter. Litt grammatikk her. en tilfeldig ordliste, der er noen setninger du kanskje ikke trenger i det hele tatt. Du sitter og skriver fram og tilbake og det føles veldig produktivt. Det føles som om du jobber, men egentlig som en klok person sa, du bare snurrer på hjulene. … vi at den finner på ting. Den lager svar som høres helt riktig ut. som ser flott ut på skjermen, men som rett og slett er feil. Det kan være feil grammatikk, det kan være ord som ikke finnes på ekte, eller det kan være setninger som er teknisk mulige, men som ingen nordmann noensinne ville sagt. Og her er det farlige. KIN sier det med full selvtillit. Den skriver ikke, jeg er litt usikker på dette. Den bare presenterer det rolig og tydelig som om det er en fasit. Så hvis du ikke kan bedre selv, merker du det ikke. Og nå kommer det poenget som er spesielt viktig for oss som lærer akkurat … vanlig lærebok i Norge forklarer alt på norsk eller på engelsk. Men med K forklar meg hvordan verbet bøyes på norsk som om jeg er helt nybegynner. Og hvis du fortsatt ikke skjønner det kan du bare si forklar det enklere eller gi meg fem eksempler til. Den blir aldri lei. Den forklarer dem på nøyaktig den måten du trenger. Det andre K er god til er å ehm eh svare på hvorfor spørsmål. Og dette er gullvt. For vet du hva som er det mest frustrerende med å lære norsk? Og det er at alle de rare reglene som lærebøkene bare slår fast uten å forklare hvorfor heter det ett hus, men huset, hvorfor … du egentlig ikke k til. Men så har vi alle de sjeldnere ordene. Ordene som er knyttet til akkurat ditt liv, din jobb og dine interesser. Og disse er mye vanskeligere å plukke opp av seg selv fordi de dukker opp mye sjeldnere. Det er her K blir din beste venn. For K lage skreddeskydde ordlister for akkurat det du trenger. Så la meg gi deg noen konkrete eksempler du kan bruke. Hvis du for eksempel har en legetime, da kan du skrive til K: Gi meg de 20 viktigste ordene jeg trenger for å gå til legen i Norge med en eksempelsetning til hvert ord. Hvis du jobber i en barnehage, da kan du be … redd for å dumme deg ut. Tenk på hvor kraftig dette er. Den største grunnen til at folk aldri lærer å snakke et språk er at de er redde. Redde for å si noe feil. Redde for å bli flaue foran en ekte person. Men en ki dømmer deg ikke. Du kan gjøre alle feilene i verden om og om igjen. Og den bryr seg ikke. Den bare hjelper deg videre. Så la meg gi deg noen konkrete rollespill du kan sette i gang med. Du kan skrive lat som du er en ekspeditør i en norsk butikk. Jeg vil øve på å handle. Snakk på B-nivå og Vipps så har du en samtalepartner i butikken. Eller du kan øve det på noe skummelt som … og skrive og lese. Også her er KI et fantastisk verktøy hvis du bruker det riktig. La oss begynne med skriving. Den enkleste måten å bruke KI på her er å la den rette tekstene dine. Du skriver noe på norsk, en e-post, en dagbok, notat, en liten historie og så b du k se over det. Men her kommer det viktige trikset, så følg med nå. Ikke bare be den om å rette feilene dine. Be den om å forklare dem. Og det er nemlig en enorm forskjell. Hvis ken bare gir deg den korrekte teksten tilbake, lærer du nesten ingenting. Men hvis du skriver rett denne teksten og forklar feilene mine på en enkel måte, … hvor smart og avansert kunstig intelligens blir, så hviler all språklæring, absolutt all språklæring, på et enkelt fundament. Og det fundamentet er eldgammelt lenge før noen robot fantes. Det handler om noe vi kaller forståelig innhold. På engelsk sier man comprehensible input. Så la meg forklare hva det betyr. For det er selve hemmeligheten bak å lære et hvilket som helst språk. Forståelig innhold er ganske enkelt innhold. Noe du hører eller leser der du forstår nesten alt. Ikke alt, men nesten. Kanskje 90%. Det er akkurat passe vanskelig. Lett nok til at du henger med, men vanskelig nok … partner som aldri blir lei. Men magien skjer bare hvis du bruker det jevnt, avslappet over lang, lang tid. For verktøyet er splitter nytt. Men prinsippene bak forståelig innhold, tålmodighet og roen til å glemme å lære på nytt, de er ikke like gamle som språket selv. Så nå har vi kommet til slutten av episoden i dag. Vi har vært igjennom veldig, veldig mye i dag. Så la oss samle trådene til et enkelt tydelig system som du kan begynne å bruke med en gang. La oss først oppsummere de fire store bruksområdene vi har lært. For det første, KI som en grammatikklærer. Den forklarer reglene på … den første typen. Så nå vil jeg gjerne høre fra deg. Bruker du allerede KI til å lære norsk? Hva fungerer for deg? Og har du noen gang blitt lurt av en feil du har gjort? Del gjerne i kommentarfeltet så kan vi lære av hverandre. Og husk på nettsiden min waytunarorv.com finner du fullt manus, ordliste og oppgavehefte. Og til denne episoden har jeg altså laget en egen samling med ferdige KI- ting på norsk som du bare kan kopiere og ta i bruk. Trykk gjerne liker og abonner hvis du vil ha mer. Tusen takk for at du lyttet helt til slutten. Ha det så lenge og lykke til videre med norsken din. M.",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.06960352422907488
+  "src": "auto"
  },
  "LQi3KYfIHy0": {
   "channel": "Erlend - Way 2 Norway",
   "lang": "no",
-  "checked": "2026-11-24T04:00:40+00:00",
-  "title": "Millioner voksne kan ikke lese – og vet det ikke | Norwegian Listening B1-B2 Ep. 74",
+  "checked": "2026-11-30T03:24:55+00:00",
+  "title": "Millioner voksne kan ikke lese - og vet det ikke | Norwegian Listening B1-B2 Ep. 74",
   "duration": 1443,
   "published": "20260902",
   "spoken": "no",
@@ -49583,23 +50273,31 @@
     3,
     11,
     5.39,
-    21
+    38
    ],
    [
-    "leser",
-    "er altså en som ser ut som en leser, som",
-    45,
-    51,
-    4.97,
-    21
+    "barn",
+    "system for å lære å snakke. Et lite barn",
+    229,
+    235,
+    5.74,
+    33
    ],
    [
-    "faktisk",
-    "Forskere har faktisk et navn på dette.",
-    22,
-    29,
-    5.64,
-    16
+    "lære",
+    "som vil lære norsk på en naturlig og",
+    105,
+    110,
+    5.28,
+    27
+   ],
+   [
+    "helt",
+    "jeg nå lansert min aller eh min helt nye",
+    120,
+    126,
+    4.78,
+    45
    ],
    [
     "lyd",
@@ -49607,31 +50305,23 @@
     511,
     519,
     4.61,
-    12
-   ],
-   [
-    "hjernen",
-    "nøyaktig hva som skjer inni hjernen din",
-    96,
-    102,
-    4.59,
-    12
-   ],
-   [
-    "lærte",
-    "sa at du lærte å snakke helt naturlig?",
-    469,
-    475,
-    4.53,
-    8
+    19
    ],
    [
     "metoden",
     "Den første metoden kaller vi lydmetoden.",
     648,
     657,
-    4.25,
-    8
+    4.43,
+    11
+   ],
+   [
+    "handler",
+    "For det å kunne lese handler om så",
+    305,
+    311,
+    4.76,
+    9
    ],
    [
     "lesing",
@@ -49639,7 +50329,7 @@
     68,
     74,
     4.06,
-    20
+    24
    ],
    [
     "bokstav",
@@ -49647,15 +50337,15 @@
     264,
     272,
     3.91,
-    11
+    15
    ],
    [
-    "nøkkelen",
-    "hjemmet får den samme nøkkelen til",
-    368,
-    373,
-    4.15,
-    8
+    "hjernen",
+    "nøyaktig hva som skjer inni hjernen din",
+    96,
+    102,
+    3.84,
+    12
    ],
    [
     "gjette",
@@ -49663,7 +50353,23 @@
     722,
     728,
     4.07,
-    8
+    10
+   ],
+   [
+    "sviktet",
+    "med virket på kort sikt, men som sviktet",
+    950,
+    956,
+    3.16,
+    5
+   ],
+   [
+    "ferdigheten",
+    "det ble automatisk. Og denne ferdigheten",
+    588,
+    596,
+    3.14,
+    5
    ],
    [
     "oppfinnelse",
@@ -49674,19 +50380,11 @@
     4
    ],
    [
-    "lydene",
-    "disse lydene sammen. K, A, T.",
-    521,
-    529,
-    3.36,
-    3
-   ],
-   [
-    "norsken",
-    "få mest mulig ut av norsken din, så har",
-    118,
-    124,
-    3.32,
+    "lyder",
+    "dyr, kommuniserer gjennom tale og lyder.",
+    159,
+    164,
+    3.55,
     3
    ],
    [
@@ -49694,32 +50392,24 @@
     "strever og sliter hver eneste dag i det",
     984,
     990,
-    3.55,
-    2
-   ],
-   [
-    "lesingen",
-    "historier, så ville lesingen komme av",
-    741,
-    745,
-    2.67,
+    2.96,
     3
    ],
    [
-    "ferdigheten",
-    "det ble automatisk. Og denne ferdigheten",
-    588,
-    596,
-    2.46,
+    "memorer",
+    "eller memorer utseende på et ord, forene",
+    760,
+    767,
+    2.49,
     3
    ],
    [
-    "stavelser",
-    "stavelser for stavelser. Jeg husker når",
-    571,
-    578,
-    2.99,
-    2
+    "trykkpressen",
+    "oppfinnelse, trykkpressen. Før den måtte hver eneste bok skrives",
+    188,
+    197,
+    2.13,
+    3
    ],
    [
     "ordliste",
@@ -49732,52 +50422,148 @@
   ],
   "kx": [
    [
+    "leser",
+    "er altså en som ser ut som en leser, som",
+    45,
+    51,
+    4.97,
+    22
+   ],
+   [
+    "kommer",
+    "kommer fra gresk og det betyr uekte,",
+    38,
+    46,
+    5.74,
+    19
+   ],
+   [
     "lærer",
     "lærer å snakke nesten helt av seg selv.",
     232,
     237,
     5.06,
+    18
+   ],
+   [
+    "faktisk",
+    "Forskere har faktisk et navn på dette.",
+    22,
+    29,
+    5.64,
     16
    ],
    [
-    "barn",
-    "system for å lære å snakke. Et lite barn",
-    229,
-    235,
-    5.74,
-    15
+    "egentlig",
+    "egentlig ikke kan lese skikkelig, og at",
+    16,
+    23,
+    5.62,
+    14
+   ],
+   [
+    "snakke",
+    "Tenk på et muntlig språk. Det å snakke,",
+    153,
+    160,
+    5.46,
+    14
+   ],
+   [
+    "voksen",
+    "er en voksen person som teknisk sett",
+    969,
+    974,
+    4.63,
+    7
    ],
    [
     "episoden",
     "episoden skal du få vite tre ting. For",
     64,
     71,
-    4.3,
+    4.6,
+    7
+   ],
+   [
+    "betyr",
+    "kommer fra gresk og det betyr uekte,",
+    38,
+    46,
+    4.54,
+    7
+   ],
+   [
+    "rikeste",
+    "av verdens rikeste og mest moderne land",
+    13,
+    20,
+    4.52,
+    7
+   ],
+   [
+    "dyp",
+    "leser det på. Det vi kan kalle dyp",
+    1173,
+    1178,
+    4.29,
+    7
+   ],
+   [
+    "kritisk",
+    "folk som ikke kan lese kritisk kan ikke",
+    429,
+    434,
+    4.74,
     6
    ],
    [
-    "ordentlig",
-    "ordentlig. en slags falsk leser. Og",
-    52,
-    59,
-    4.79,
-    5
+    "nøkkelen",
+    "hjemmet får den samme nøkkelen til",
+    368,
+    373,
+    3.96,
+    10
    ],
    [
-    "sviktet",
-    "med virket på kort sikt, men som sviktet",
-    950,
-    956,
-    4.01,
-    5
-   ],
-   [
-    "koden",
-    "grunnleggende koden. Det er selve motoren i all lesing. Og for deg som er",
-    537,
-    545,
-    4.16,
+    "steg",
+    "bokstav, steg for steg. Det er hardt",
+    267,
+    274,
+    4.08,
     4
+   ],
+   [
+    "symbol",
+    "til hva som skjer her. Du går fra symbol",
+    532,
+    538,
+    4.08,
+    4
+   ],
+   [
+    "født",
+    "født til å lese. For det andre, hvorfor",
+    75,
+    83,
+    3.96,
+    4
+   ],
+   [
+    "skjerm",
+    "sånn vi leser på skjerm, er det vel? På",
+    1197,
+    1203,
+    4.12,
+    3
+   ],
+   [
+    "mektigste",
+    "rikeste og mektigste har alltid kunnet",
+    354,
+    359,
+    4.08,
+    3
    ],
    [
     "velfungerende",
@@ -49788,11 +50574,67 @@
     2
    ],
    [
-    "verktøyet",
-    "vanskelig ordet er du har verktøyet.",
-    700,
-    707,
-    3.49,
+    "abonner",
+    "Trykk gjerne liker på videoen og abonner",
+    113,
+    119,
+    3.36,
+    2
+   ],
+   [
+    "instinkt",
+    "Det er ikke den naturlige instinkt vi",
+    283,
+    287,
+    3.1,
+    2
+   ],
+   [
+    "evigheter",
+    "evigheter, og bøker var så dyre at",
+    196,
+    202,
+    3.56,
+    1
+   ],
+   [
+    "oppmuntret",
+    "oppmuntret til å gjette hva ordet er og",
+    722,
+    728,
+    3.56,
+    1
+   ],
+   [
+    "perm",
+    "lese den fra perm. Kunnskap var",
+    1140,
+    1145,
+    3.54,
+    1
+   ],
+   [
+    "grunnmur",
+    "bare et skolefag. Det er en grunnmur",
+    1293,
+    1298,
+    2.7,
+    2
+   ],
+   [
+    "stavelser",
+    "stavelser for stavelser. Jeg husker når",
+    571,
+    578,
+    2.69,
+    2
+   ],
+   [
+    "komplisert",
+    "komplisert tanke fra begynnelse til slutt og reflektere underveis og la",
+    1190,
+    1198,
+    2.6,
     2
    ],
    [
@@ -49804,19 +50646,29 @@
     2
    ],
    [
-    "abonner",
-    "Trykk gjerne liker på videoen og abonner",
-    113,
-    119,
-    2.26,
+    "skolefag",
+    "bare et skolefag. Det er en grunnmur",
+    1293,
+    1298,
+    2.24,
     2
+   ],
+   [
+    "ehm",
+    "La oss ehm først få plass ordet.",
+    318,
+    325,
+    2.95,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.06324110671936758,
+  "vocv": 2,
   "tx": "Du hører på meg akkurat nå og du forstår hvert eneste ord. Så klart kan du lese, ikke sant? Men hva om jeg fortalte deg at millioner av voksne mennesker i noen av verdens rikeste og mest moderne land egentlig ikke kan lese skikkelig, og at mange av dem ikke en gang vet det selv? Forskere har faktisk et navn på dette. De kaller det å være pseudoesere. Hei alle sammen og hjertelig velkommen til Way to Norway. Jeg heter en. La meg forklare det ordet jeg nettopp sa med en gang, pseudo, for det er nyttig. Pudo kommer fra gresk og det betyr uekte, falsk eller oppdiktet. Så en pseudoleser er altså … DNAet vårt. Men skrift, å skrive ordene ned med symboler, for eksempel en a eller tall eller et ikon, det er mye mye yngre. Og evnen for helt vanlige folk til å lese, ikke bare konger og prester, men alle sammen, det er enda nyere. Det store vendepunktet kom med en oppfinnelse, trykkpressen. Før den måtte hver eneste bok skrives for hånd, en etter en. Det tok evigheter, og bøker var så dyre at nesten ingen eide dem. Folk hadde ikke råd. Men da trykkpressen kom, kunne man plutselig lage mange bøker raskt og billig. Og for første gang i historien ble lesing noe andre enn de aller rikeste kunne … er nesten alltid blant de rikeste, tryggeste og mest velfungerende landene. Og det er ingen tilfeldighet. henger sammen. Men her kommer et fint og viktig poeng. Den største verdien av høy leseferdighet er ikke at eliten kan lese. De aller rikeste og mektigste har alltid kunnet lese i alle samfunn gjennom hele historien. Nei, den virkelige skatten er at alle kan lære og alle kan lese. At også barnet som er født i det fattigste hjemmet får den samme nøkkelen til kunnskap som barnet i den rikeste familien. Lesing er en vei ut av fattigdom og en vei til et bedre liv, men bare hvis alle … som du er nødt til å lære når du er liten. Så la meg vise deg det helt konkret. Se for deg ordet katt skrevet på et ark. Så fire bokstaver. K, A, T, T. Når du leser det ordet, gjør hjernen din lynraskt disse tingene. Først ser den symbolene, altså bokstavene. Så gjør den hver bokstav om til en lyd. K-lyden blir til K. A lyden blir til A. T blir til T. Deretter setter hjernen disse lydene sammen. K, A, T. Og plutselig der er det du hører ordet katt inni hodet ditt og ser kanskje for deg en katt til og med. Og legg merke til hva som skjer her. Du går fra symbol til lyd til mening. Og det er … akkurat det vi snakket om i sted. Barnet lærer hvilken lyd hver bokstav lager. Det lærer at K sier K og at A sier A. og så videre. Og så lærer barnet å sette lydene sammen og lydere seg gjennom ordet k, katt for eksempel. Og her er det geniale med denne metoden. Når du først har lært dette systemet, kan du lese hvilket som helst ord. Til og med ord du aldri har sett før i hele ditt liv. Ser du et langt fremmed ord, som det er mange av på norsk, unnskyld, kan du bare bryte det ned lyd for lyd og få det til. Du har fått en universal nøkkel. En nøkkel som åpner absolutt alle dører. Det spiller … pekte mot at lydmetoden faktisk fungerte? Dette er en fascinerende og egentlig litt frustrerende historie, forskningen var faktisk ganske tydelig. Studier og tester støttet lydmetoden. Bevisene var der. Og likevel tok helordsmetoden over klasserom i land etter land, i 10 år etter 10 år. Hvorfor det? Vel, en stor del av svaret er dette. Helorsmetoden ga gode resultater på kort sikt. La meg forklare hvorfor det er så lumsk. Se for deg en klasse med små barn som lærer med helorsmetoder. De får enkle bøker med store fine bilder og korte setninger. Og barna leser dem raskt. Du kjenner … som teknisk sett gikk på skolen i mange år. En person som kan kjenneeg igjen vanlige hverdagslige ord, som kan lese et skilt, en kort beskjed, en enkel setning, men som aldri egentlig lærte å lese ordentlig, som aldri fikk nøkkelen og som derfor strever og sliter hver eneste dag i det stille. Og nå kommer et tall som kommer til å overraske deg. I mange rike moderne land leser en overraskende stor andel av de voksne under det nivået de trenger for å fungere godt i samfunnet. Vi snakker ikke om noen få unntak. Vi snakker om en enorm gruppe mennesker. Så hva betyr det i praksis å være en … Bare muligheten til å ta tilbake noe som vært skulle vært ditt hele tiden. Og så langt har vi snakket om folk som aldri lærte å lese ordentlig. Men nå vil jeg snakke om noe som gjelder oss alle også deg som leser helt utmerket. For i vår tid har det dukket opp en helt ny trussel mot lesingen. Og den er veldig lumsk den også. La meg forklare hva som har endret seg. For bare noen tiår siden var den store utfordringen å få tak i informasjon. Ville du lære noe, måtte du dra til biblioteket, finne riktig bok og lese den fra perm. Kunnskap var vanskelig å få tak i, og det krevde tålmodighet. I … skille sant fra usant i en verden full av støy. Og den ferdigheten forsvinner ikke av seg selv hvis vi ikke passer på den. Den må trenes aktivt hver dag ved å faktisk sette seg ned av og til og lese noe langt, noe litt vanskelig og noe ekte. Og nå har vi kommet til slutten av denne episoden, så la oss samle trådene fra denne reisen gjennom lesingens verden. Vi begynte med en overraskelse at lesing ikke er et naturlig instinkt, men en oppfinnelse. Noe hvert eneste barn må lære fra bunn av bokstav for bokstav. Vi så at leseferdighet er langt viktigere enn bare et skolefag. Det er en grunnmur … hele språket ditt. Og nå vil jeg gjerne høre fra deg i kommentarfeltet, hvordan lærte du å lese med lyder eller med hel ord? Og en ærlig en, leser du fortsatt lange typer tekster, eller har det blitt mest korte ting på skjermen? Skriv gjerne i kommentarfeltet. Som jeg sa, du finner fullt manus, ordliste og oppgavehefte på nettsiden waytonorway.com. Og denne uka har jeg lagt inn en egen leseøvelse i oppgaveheftet som passer perfekte tema. Trykk gjerne liker og abonner hvis du vil ha mer som dette. Tusen takk for at du lyttet. Helt i slutten, ha det så lenge og lykke til videre med norsken din.",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.06613047363717604
+  "src": "auto"
  },
  "PRLeVVVmvx4": {
   "channel": "Ola Norwegian",
@@ -52745,7 +53597,7 @@
  "gj9X0qdOYYY": {
   "channel": "Norwegian Connect",
   "lang": "no",
-  "checked": "2026-11-24T03:51:51+00:00",
+  "checked": "2026-11-30T03:16:40+00:00",
   "title": "Naturlige norske dialoger – Lytt og øv | A1 A2 B1 | Norwegian Connect",
   "duration": 2256,
   "published": "20260627",
@@ -52759,12 +53611,150 @@
   "tokens": 2372,
   "kw": [
    [
+    "prøver",
+    "Det gjør det. Jeg prøver å redusere skjermtiden.",
+    548,
+    558,
+    5.42,
+    14
+   ],
+   [
     "takk",
     "Takk. Bare hyggelig.",
     372,
     379,
     5.71,
     13
+   ],
+   [
+    "bruker",
+    "Bruker du mye skjerm hver dag?",
+    520,
+    527,
+    5.68,
+    13
+   ],
+   [
+    "tror",
+    "Jeg tror det har skjedd en liten misforståelse på jobben.",
+    31,
+    40,
+    5.51,
+    13
+   ],
+   [
+    "spare",
+    "Spare Til Ferie Hei, Henrik. Har du planer for sommerferien?",
+    1360,
+    1371,
+    4.65,
+    11
+   ],
+   [
+    "mobilen",
+    "Jeg brukte mobilen veldig mye før jeg la meg.",
+    467,
+    476,
+    4.56,
+    9
+   ],
+   [
+    "håper",
+    "Da håper jeg misforståelsen blir løst raskt.",
+    423,
+    431,
+    4.68,
+    8
+   ],
+   [
+    "ferie",
+    "Spare Til Ferie Hei, Henrik. Har du planer for sommerferien?",
+    1360,
+    1371,
+    4.69,
+    7
+   ],
+   [
+    "skjerm",
+    "Bruker du mye skjerm hver dag?",
+    520,
+    527,
+    4.12,
+    7
+   ],
+   [
+    "misforståelse",
+    "Misforståelse På Jobben Hei, Henrik. Har du et øyeblikk?",
+    15,
+    26,
+    3.62,
+    6
+   ],
+   [
+    "kroner",
+    "Jeg tenker rundt ti tusen kroner.",
+    1010,
+    1017,
+    4.17,
+    4
+   ],
+   [
+    "kalenderen",
+    "Jeg hadde lest feil i kalenderen.",
+    269,
+    276,
+    3.82,
+    4
+   ],
+   [
+    "penger",
+    "Ja, men først må jeg spare litt penger.",
+    1397,
+    1404,
+    3.44,
+    6
+   ],
+   [
+    "laptop",
+    "Velge Ny Laptop Hei, Henrik. Har du tid til et spørsmål?",
+    905,
+    915,
+    3.27,
+    5
+   ],
+   [
+    "stressende",
+    "Det må ha vært stressende. Litt, men det ordnet seg.",
+    275,
+    286,
+    3.4,
+    2
+   ],
+   [
+    "avslappende",
+    "Kanskje du kan prøve. Det er ganske avslappende.",
+    647,
+    655,
+    3.12,
+    2
+   ]
+  ],
+  "kx": [
+   [
+    "fin",
+    "Ha en fin arbeidsdag videre. Takk, det samme til deg.",
+    434,
+    445,
+    5.21,
+    11
+   ],
+   [
+    "planen",
+    "Kanskje hun har misforstått planen. Det kan hende.",
+    91,
+    102,
+    4.9,
+    11
    ],
    [
     "hyggelig",
@@ -52775,165 +53765,99 @@
     10
    ],
    [
-    "bruker",
-    "Bruker du mye skjerm hver dag?",
-    520,
-    527,
-    5.65,
-    8
-   ],
-   [
-    "prøver",
-    "Det gjør det. Jeg prøver å redusere skjermtiden.",
-    548,
-    558,
-    5.53,
-    8
-   ],
-   [
-    "mobilen",
-    "Jeg brukte mobilen veldig mye før jeg la meg.",
-    467,
-    476,
-    4.57,
+    "jobb",
+    "Ja, egentlig. Jeg bruker datamaskin på jobb, og etter jobb ser jeg ofte på TV eller mobilen.",
+    526,
+    542,
+    5.56,
     9
    ],
    [
-    "planen",
-    "Kanskje hun har misforstått planen. Det kan hende.",
-    91,
-    102,
-    4.7,
+    "stor",
+    "Hvor stor skjerm ønsker du? Kanskje 14 tommer.",
+    1071,
+    1081,
+    5.76,
+    8
+   ],
+   [
+    "mindre",
+    "Jeg vil bruke mindre tid på mobilen om kvelden.",
+    810,
+    819,
+    5.54,
+    8
+   ],
+   [
+    "sant",
+    "Det er sant. Det viktigste er å snakke sammen.",
+    296,
+    306,
+    4.27,
+    7
+   ],
+   [
+    "modeller",
+    "Har du sett på noen modeller?",
+    1025,
+    1031,
+    4.56,
     6
    ],
    [
-    "spare",
-    "Spare Til Ferie Hei, Henrik. Har du planer for sommerferien?",
-    1360,
-    1371,
-    4.65,
-    6
-   ],
-   [
-    "ferie",
-    "Spare Til Ferie Hei, Henrik. Har du planer for sommerferien?",
-    1360,
-    1371,
-    4.69,
-    4
-   ],
-   [
-    "skjerm",
-    "Bruker du mye skjerm hver dag?",
-    520,
-    527,
-    4.12,
+    "hele",
+    "Nettopp. Men i e-posten sto det at jeg skulle gjøre hele rapporten alene.",
+    60,
+    72,
+    4.78,
     5
+   ],
+   [
+    "lurt",
+    "Det var lurt. Husker du møtet på mandag?",
+    112,
+    122,
+    4.69,
+    5
+   ],
+   [
+    "budsjettet",
+    "Nei, jeg vil gjerne holde budsjettet under kontroll.",
+    997,
+    1006,
+    4.38,
+    5
+   ],
+   [
+    "butikk",
+    "Skal du kjøpe den på nett eller i butikk?",
+    1245,
+    1252,
+    4.72,
+    4
    ],
    [
     "batteriet",
     "Hva med batteriet? Batteritid er viktig hvis du jobber uten lader.",
     1175,
     1188,
-    3.88,
+    3.98,
     3
    ],
    [
-    "kalenderen",
-    "Jeg hadde lest feil i kalenderen.",
-    269,
-    276,
-    3.73,
+    "klokka",
+    "En gang trodde jeg at et møte skulle starte klokka ni.",
+    248,
+    257,
+    3.97,
     3
    ],
    [
-    "misforståelse",
-    "Misforståelse På Jobben Hei, Henrik. Har du et øyeblikk?",
-    15,
-    26,
-    3.62,
-    3
-   ],
-   [
-    "laptop",
-    "Velge Ny Laptop Hei, Henrik. Har du tid til et spørsmål?",
-    905,
-    915,
-    3.27,
-    3
-   ],
-   [
-    "rådene",
-    "Takk for rådene, Emma. Bare hyggelig, Henrik.",
-    876,
-    885,
-    3.58,
-    2
-   ],
-   [
-    "ferier",
-    "Ferier kan bli ganske dyre. Det kan de absolutt.",
-    1408,
-    1418,
-    3.33,
-    2
-   ],
-   [
-    "avslappende",
-    "Kanskje du kan prøve. Det er ganske avslappende.",
-    647,
-    655,
-    3.12,
-    2
-   ],
-   [
-    "laptopen",
-    "Den gamle laptopen min begynner å bli veldig treg.",
-    934,
-    943,
-    2.95,
-    2
-   ]
-  ],
-  "kx": [
-   [
-    "håper",
-    "Da håper jeg misforståelsen blir løst raskt.",
-    423,
-    431,
-    5.49,
-    8
-   ],
-   [
-    "fin",
-    "Ha en fin arbeidsdag videre. Takk, det samme til deg.",
-    434,
-    445,
-    5.21,
-    8
-   ],
-   [
-    "posten",
-    "Nettopp. Men i e-posten sto det at jeg skulle gjøre hele rapporten alene.",
-    60,
-    72,
-    4.65,
-    4
-   ],
-   [
-    "rapporten",
-    "Jeg fikk en e-post om rapporten som skulle leveres i dag.",
-    44,
-    54,
-    4.64,
-    4
-   ],
-   [
-    "motivasjonen",
-    "Ja, motivasjonen blir større når jeg tenker på reisen.",
-    1701,
-    1710,
-    4.05,
+    "anmeldelsene",
+    "Hva sier anmeldelsene? Noen modeller får ros for batteriet, mens andre får ros for ytelsen.",
+    1219,
+    1236,
+    4.1,
     2
    ],
    [
@@ -52945,35 +53869,67 @@
     2
    ],
    [
-    "pauser",
-    "Legger du inn pauser i planen din?",
-    2096,
-    2102,
-    3.55,
+    "ros",
+    "Noen modeller får ros for batteriet, mens andre får ros for ytelsen.",
+    1224,
+    1236,
+    3.97,
+    2
+   ],
+   [
+    "måltidene",
+    "Planlegger du også måltidene? Ja, det sparer tid i løpet av uken.",
+    2021,
+    2033,
+    3.94,
+    2
+   ],
+   [
+    "oppfattet",
+    "Da kan vi forklare hvordan vi oppfattet oppgaven.",
+    339,
+    348,
+    3.58,
     1
    ],
    [
-    "tipsene",
-    "Takk for tipsene. Bare hyggelig.",
-    2208,
-    2215,
+    "sommerferien",
+    "Hei, Henrik. Har du planer for sommerferien?",
+    1363,
+    1371,
     3.54,
     1
    ],
    [
-    "anmeldelsene",
-    "Hva sier anmeldelsene? Noen modeller får ros for batteriet, mens andre får ros for ytelsen.",
-    1219,
-    1236,
-    2.99,
+    "arbeidsdag",
+    "Ha en fin arbeidsdag videre. Takk, det samme til deg.",
+    434,
+    445,
+    3.51,
     1
    ],
    [
-    "misforståelsen",
-    "Da håper jeg misforståelsen blir løst raskt.",
-    423,
-    431,
-    2.96,
+    "motivert",
+    "Nå føler jeg meg enda mer motivert til å spare.",
+    1792,
+    1800,
+    3.47,
+    1
+   ],
+   [
+    "studier",
+    "Mest til jobb, studier og litt underholdning.",
+    964,
+    974,
+    3.47,
+    1
+   ],
+   [
+    "sparingen",
+    "Da er det bare å fortsette sparingen.",
+    1696,
+    1702,
+    3.43,
     1
    ],
    [
@@ -52985,11 +53941,19 @@
     1
    ],
    [
-    "måltidene",
-    "Planlegger du også måltidene? Ja, det sparer tid i løpet av uken.",
-    2021,
-    2033,
-    2.84,
+    "turer",
+    "Jeg liker rolige ferier med natur og fine turer.",
+    1642,
+    1652,
+    2.93,
+    1
+   ],
+   [
+    "vent",
+    "Ja, vent litt. Ok.",
+    153,
+    161,
+    2.91,
     1
    ],
    [
@@ -52999,18 +53963,36 @@
     1459,
     2.8,
     1
+   ],
+   [
+    "batteritid",
+    "Batteritid er viktig hvis du jobber uten lader.",
+    1179,
+    1188,
+    2.62,
+    1
+   ],
+   [
+    "takeaway",
+    "For eksempel takeaway og impulskjøp. Det kan fort bli dyrt.",
+    1516,
+    1529,
+    2.46,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.04065040650406504,
+  "vocv": 2,
   "tx": "Velkommen! I denne videoen får du høre korte, naturlige samtaler på norsk. Hver dialog spilles to ganger, slik at du kan lytte og øve. Følg med og prøv å gjenta selv! La oss starte! Misforståelse På Jobben Hei, Henrik. Har du et øyeblikk? Hei, Emma. Ja, selvfølgelig. Hva skjer? Jeg tror det har skjedd en liten misforståelse på jobben. Å? Hva mener du? Jeg fikk en e-post om rapporten som skulle leveres i dag. Ja, den rapporten jobbet vi med i går. Nettopp. Men i e-posten sto det at jeg skulle gjøre hele rapporten alene. Det var rart. Jeg trodde vi skulle dele arbeidet. Det trodde jeg også. … Det er helt rimelig. Har du opplevd slike misforståelser før? Ja, noen ganger. Hva skjedde da? En gang trodde jeg at et møte skulle starte klokka ni. Men det gjorde det ikke? Nei, det startet klokka åtte. Oi. Jeg hadde lest feil i kalenderen. Det må ha vært stressende. Litt, men det ordnet seg. Det er bra. Misforståelser skjer på alle arbeidsplasser. Det er sant. Det viktigste er å snakke sammen. Enig. Mange problemer blir større når folk ikke spør. Ja, og noen ganger antar man ting uten å sjekke. Nettopp. Kanskje vi burde sende en felles e-post til lederen. Det kan vi gjøre. Da kan vi … Jeg så videoer og leste nyheter. Hvor lenge holdt du på? Kanskje til klokka ett om natta. Det er ganske sent. Ja, jeg vet. Jeg skulle bare se én video til, men så ble det mange. Det skjer ofte med meg også. Bruker du mye skjerm hver dag? Ja, egentlig. Jeg bruker datamaskin på jobb, og etter jobb ser jeg ofte på TV eller mobilen. Da blir det mange timer foran en skjerm. Det gjør det. Jeg prøver å redusere skjermtiden. Hvordan gjør du det? Jeg legger mobilen i et annet rom når jeg skal sove. Det høres smart ut. Det hjelper faktisk mye. Jeg burde kanskje prøve det samme. Har du merket noen … å tenke over det. Absolutt. Tiden går veldig fort. Har du prøvd å sette grenser for skjermbruk? Ikke egentlig. Mange telefoner har funksjoner som viser skjermtid. Det har min også. Du kan kanskje sette en daglig grense. Det er en god idé. Hva liker du å gjøre uten skjerm? Jeg liker å sykle og møte venner. Det høres hyggelig ut. Men noen ganger er det lettere å bli hjemme med mobilen. Ja, det krever litt innsats å endre vaner. Det stemmer. Hva er målet ditt? Jeg vil bruke mindre tid på mobilen om kvelden. Hvor mye mindre? Kanskje én time mindre hver dag. Det virker realistisk. Jeg tror det … og litt underholdning. Bruker du programmer som krever mye kraft? Ikke så mye. Jeg bruker nettleser, tekstbehandling og videomøter. Da trenger du kanskje ikke den dyreste modellen. Nei, jeg vil gjerne holde budsjettet under kontroll. Har du satt en makspris? Jeg tenker rundt ti tusen kroner. Det bør være nok for en god laptop. Det håper jeg. Har du sett på noen modeller? Ja, men det er så mange valg. Det er sant. Noen har større skjerm, mens andre er lettere. Hva er viktigst for deg? Jeg reiser en del, så lav vekt er viktig. Da ville jeg valgt en litt mindre og lettere modell. Det gir … anmeldelser på nettet. Det har jeg begynt med. Hva sier anmeldelsene? Noen modeller får ros for batteriet, mens andre får ros for ytelsen. Det handler ofte om prioriteringer. Ja, det virker slik. Skal du kjøpe den på nett eller i butikk? Jeg er ikke sikker ennå. I butikk kan du prøve tastaturet og skjermen først. Det er en fordel. På nett kan du noen ganger finne bedre priser. Det er sant. Kanskje du kan gjøre begge deler. Hva mener du? Se på modellene i butikk først, og sammenlign prisene etterpå. Det var faktisk en god idé. Når planlegger du å kjøpe den? Kanskje neste måned. Da … mål. Jeg håper å nå det før sommeren. Har du begynt å spare allerede? Ja, jeg satte inn penger på en egen sparekonto forrige måned. Det var lurt. Da er pengene lettere å holde adskilt fra resten av budsjettet. Enig. Jeg gjør det samme. Hvordan sparer du til ferie? Jeg setter av et fast beløp hver måned. Hvor mye? Vanligvis to tusen kroner. Det blir ganske mye over tid. Ja, litt etter litt. Jeg prøver også å bruke mindre penger på ting jeg ikke trenger. Som hva da? For eksempel takeaway og impulskjøp. Det kan fort bli dyrt. Ja, spesielt når man ikke tenker over det. Har du laget et … i sommer? Jeg vil gjerne besøke noen nye steder. Har du noen spesielle steder i tankene? Kanskje Lofoten eller Bergen. Begge steder er veldig flotte. Det har jeg hørt. Da er det bare å fortsette sparingen. Ja, motivasjonen blir større når jeg tenker på reisen. Det er sant. Hvor lenge sparer du vanligvis før en ferie? Ofte flere måneder. Det krever litt tålmodighet. Ja, men det er verdt det. Jeg liker tanken på å reise uten å bekymre meg for penger. Det gjør ferien mer avslappende. Absolutt. Hvor mye har du spart så langt? Omtrent fire tusen kroner. Det er en god start. Takk. Jeg er … Fungerer det bra? Ja, jeg liker å skrive ting for hånd. Det forstår jeg. Hva står på planen din neste uke? Jeg jobber fra mandag til fredag. Som vanlig, altså. Ja. I tillegg har jeg et møte på tirsdag. Er det et viktig møte? Ja, vi skal starte et nytt prosjekt. Spennende. Jeg håper det går bra. Det gjør det sikkert. Jeg skal også trene tre ganger neste uke. Har du faste dager? Ja, mandag, onsdag og fredag. Det er fint å ha en rutine. Det hjelper meg å holde motivasjonen oppe. Hva slags trening gjør du? Mest styrketrening og litt løping. Det høres bra ut. Hva med deg? Lager du … huske det. Hva er den største utfordringen din? Å følge planen hele uken. Ja, ting kan endre seg. Nettopp. Jeg prøver å se på planen som en guide, ikke som en regel. Det er en god måte å tenke på. Da blir man ikke skuffet hvis noe endrer seg. Sant. Føler du deg mer organisert når du lager en plan? Absolutt. Jeg får bedre oversikt. Det gjør jeg også. Og jeg glemmer færre ting. Det er en stor fordel. Nå ser planen min faktisk ganske bra ut. Så bra! Takk for tipsene. Bare hyggelig. Nå føler jeg meg klar for neste uke. Det er flott å høre. Ha en fin dag, Emma. Takk, Henrik. Ha en fin dag du også!",
   "gist": "s",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.034830430797433545
+  "src": "cc"
  },
  "nuZA1iTsf_g": {
   "channel": "Norwegian Connect",
   "lang": "no",
-  "checked": "2026-11-24T03:51:59+00:00",
+  "checked": "2026-11-30T03:16:47+00:00",
   "title": "Øv På Norsk Med Realistiske Dialoger | A1 A2 B1 B2 | Norwegian Connect",
   "duration": 1786,
   "published": "20260616",
@@ -53024,20 +54006,28 @@
   "tokens": 1754,
   "kw": [
    [
-    "vannet",
-    "Bål Ved Vannet Dette var en fin plass.",
-    210,
-    219,
-    4.83,
-    9
+    "kom",
+    "Det tok bare tretti sekunder før den første campingkrisen kom.",
+    108,
+    117,
+    5.74,
+    12
    ],
    [
-    "endelig",
-    "Endelig. Den sekken begynte å bli tung.",
-    37,
-    44,
-    5.11,
-    8
+    "fin",
+    "Telt, middag og fin utsikt. Det høres ut som en vellykket campingtur.",
+    194,
+    206,
+    5.21,
+    11
+   ],
+   [
+    "tror",
+    "Ja, jeg tror vi har nok ved.",
+    236,
+    242,
+    5.51,
+    10
    ],
    [
     "tur",
@@ -53045,15 +54035,23 @@
     190,
     195,
     5.24,
-    7
+    10
    ],
    [
-    "sant",
-    "Sant. Da kommer regnet med en gang.",
-    176,
-    184,
-    5.17,
-    7
+    "hele",
+    "Ja, hele parken er full av folk.",
+    399,
+    407,
+    4.78,
+    13
+   ],
+   [
+    "trenger",
+    "Man trenger egentlig ikke så mye mer.",
+    382,
+    389,
+    4.39,
+    8
    ],
    [
     "okei",
@@ -53064,35 +54062,27 @@
     8
    ],
    [
+    "sant",
+    "Sant. Da kommer regnet med en gang.",
+    176,
+    184,
+    4.27,
+    7
+   ],
+   [
     "sulten",
     "Bra. Jeg begynner å bli sulten.",
     149,
     155,
-    4.4,
+    3.94,
     6
    ],
    [
-    "pause",
-    "Hvis jeg får en ny pause senere.",
-    752,
-    758,
-    4.59,
-    4
-   ],
-   [
-    "sol",
-    "Det er sol i Norge. Alle har samme idé.",
-    1208,
-    1217,
-    4.49,
-    4
-   ],
-   [
-    "teltet",
-    "Ja, her er det flatt nok til teltet.",
-    31,
-    38,
-    3.81,
+    "bål",
+    "Bål Ved Vannet Dette var en fin plass.",
+    210,
+    219,
+    3.86,
     4
    ],
    [
@@ -53104,11 +54094,43 @@
     4
    ],
    [
-    "utsikten",
-    "Wow, se på utsikten! Ja, det var verdt turen opp hit.",
-    578,
-    590,
-    4.11,
+    "jordbær",
+    "Oi, du tok med jordbær også.",
+    540,
+    547,
+    3.89,
+    3
+   ],
+   [
+    "vannet",
+    "Bål Ved Vannet Dette var en fin plass.",
+    210,
+    219,
+    3.21,
+    9
+   ],
+   [
+    "sola",
+    "Alle kom ut så fort sola dukket opp.",
+    406,
+    413,
+    3.49,
+    4
+   ],
+   [
+    "teltet",
+    "Ja, her er det flatt nok til teltet.",
+    31,
+    38,
+    3.23,
+    4
+   ],
+   [
+    "iskaldt",
+    "Åh! Det er iskaldt! Jeg hørte det helt hit.",
+    1078,
+    1093,
+    3.47,
     3
    ],
    [
@@ -53116,8 +54138,178 @@
     "Ikke så mye. Kanskje en tur til stranda hvis været holder seg.",
     510,
     520,
-    3.95,
+    2.5,
     3
+   ],
+   [
+    "snart",
+    "Skal vi gå videre snart? Må vi?",
+    730,
+    738,
+    2.72,
+    2
+   ],
+   [
+    "slapp",
+    "Okei, slapp av. De må være her et sted.",
+    93,
+    101,
+    2.27,
+    2
+   ],
+   [
+    "campingtur",
+    "Campingtur Dette ser ut som en bra plass.",
+    25,
+    32,
+    2.15,
+    2
+   ]
+  ],
+  "kx": [
+   [
+    "begynner",
+    "Bra. Jeg begynner å bli sulten.",
+    149,
+    155,
+    5.2,
+    9
+   ],
+   [
+    "endelig",
+    "Endelig. Den sekken begynte å bli tung.",
+    37,
+    44,
+    5.11,
+    8
+   ],
+   [
+    "alltid",
+    "Du tenker alltid på mat. Noen må gjøre det.",
+    299,
+    309,
+    5.78,
+    6
+   ],
+   [
+    "hvert",
+    "Du sier det hvert år. Og hvert år har jeg rett.",
+    990,
+    1001,
+    5.73,
+    6
+   ],
+   [
+    "akkurat",
+    "Det er akkurat det jeg trengte.",
+    566,
+    573,
+    5.72,
+    6
+   ],
+   [
+    "faktisk",
+    "Der har du faktisk et poeng.",
+    62,
+    67,
+    5.64,
+    6
+   ],
+   [
+    "minutter",
+    "Du sier det nå, men om fem minutter er du sliten.",
+    488,
+    497,
+    4.58,
+    6
+   ],
+   [
+    "utsikt",
+    "Telt, middag og fin utsikt. Det høres ut som en vellykket campingtur.",
+    194,
+    206,
+    4.34,
+    6
+   ],
+   [
+    "kaldere",
+    "Det var kaldere enn jeg forventet.",
+    1018,
+    1025,
+    4.23,
+    5
+   ],
+   [
+    "håpe",
+    "Vi får håpe det går bra.",
+    257,
+    262,
+    4.68,
+    4
+   ],
+   [
+    "pause",
+    "Hvis jeg får en ny pause senere.",
+    752,
+    758,
+    4.59,
+    4
+   ],
+   [
+    "varme",
+    "Ja, men de ser ikke spesielt varme ut.",
+    1041,
+    1049,
+    4.54,
+    4
+   ],
+   [
+    "halvveis",
+    "Tror du vi er halvveis? Jeg håper vi er mer enn halvveis.",
+    896,
+    907,
+    4.14,
+    2
+   ],
+   [
+    "bade",
+    "Men jeg skal bade uansett. Modig.",
+    1027,
+    1036,
+    3.96,
+    2
+   ],
+   [
+    "sekken",
+    "Endelig. Den sekken begynte å bli tung.",
+    37,
+    44,
+    3.9,
+    2
+   ],
+   [
+    "pølsene",
+    "Pølsene begynner å bli klare. Endelig. Jeg begynte å bli sulten.",
+    347,
+    358,
+    3.89,
+    2
+   ],
+   [
+    "klassikere",
+    "Klassikere blir klassikere av en grunn.",
+    1678,
+    1685,
+    3.71,
+    2
+   ],
+   [
+    "førti",
+    "Kanskje førti minutter. Førti minutter?",
+    914,
+    923,
+    3.64,
+    2
    ],
    [
     "piknik",
@@ -53133,6 +54325,14 @@
     437,
     450,
     3.58,
+    2
+   ],
+   [
+    "fjellturer",
+    "fra fjellturer og stranddager til piknik i parken, camping og ferieplaner.",
+    8,
+    16,
+    3.33,
     2
    ],
    [
@@ -53152,101 +54352,19 @@
     2
    ],
    [
-    "iskaldt",
-    "Åh! Det er iskaldt! Jeg hørte det helt hit.",
-    1078,
-    1093,
-    2.97,
-    3
-   ],
-   [
-    "fjellturer",
-    "fra fjellturer og stranddager til piknik i parken, camping og ferieplaner.",
-    8,
-    16,
-    2.59,
-    2
-   ],
-   [
-    "campingtur",
-    "Campingtur Dette ser ut som en bra plass.",
-    25,
-    32,
-    2.15,
-    2
-   ]
-  ],
-  "kx": [
-   [
-    "alltid",
-    "Du tenker alltid på mat. Noen må gjøre det.",
-    299,
-    309,
-    5.78,
-    6
-   ],
-   [
-    "akkurat",
-    "Det er akkurat det jeg trengte.",
-    566,
-    573,
-    5.72,
-    6
-   ],
-   [
-    "parken",
-    "fra fjellturer og stranddager til piknik i parken, camping og ferieplaner.",
-    8,
-    16,
-    4.3,
-    4
-   ],
-   [
-    "hit",
-    "Kommer du ofte hit? Ikke så ofte som jeg burde.",
-    331,
-    339,
-    4.76,
-    3
-   ],
-   [
-    "jordbær",
-    "Oi, du tok med jordbær også.",
-    540,
-    547,
-    3.89,
-    3
-   ],
-   [
-    "bål",
-    "Bål Ved Vannet Dette var en fin plass.",
-    210,
-    219,
-    3.86,
-    3
-   ],
-   [
-    "lunsjen",
-    "Da du glemte lunsjen? Vi trenger ikke snakke om det.",
-    672,
-    681,
-    3.57,
+    "smelter",
+    "Fordi den smelter. Oi. Du har rett.",
+    1724,
+    1734,
+    3.58,
     1
    ],
    [
-    "benk",
-    "Ja, der borte er det en ledig benk.",
-    1701,
-    1708,
-    3.54,
-    1
-   ],
-   [
-    "pølsene",
-    "Pølsene begynner å bli klare. Endelig. Jeg begynte å bli sulten.",
-    347,
-    358,
-    2.98,
+    "vent",
+    "Vent... hvor er teltpluggene? Ikke si at du glemte dem.",
+    74,
+    84,
+    2.91,
     1
    ],
    [
@@ -53264,18 +54382,44 @@
     1588,
     2.82,
     1
+   ],
+   [
+    "vestkysten",
+    "Kanskje langs vestkysten. Jeg har alltid hatt lyst til å se flere fjorder.",
+    1434,
+    1445,
+    2.72,
+    1
+   ],
+   [
+    "boks",
+    "Da var isen i boks. Perfekt. Skal vi sette oss i parken?",
+    1691,
+    1702,
+    2.71,
+    1
+   ],
+   [
+    "definitivt",
+    "Wow. Det var definitivt verdt turen opp.",
+    809,
+    817,
+    2.63,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.05733944954128441,
+  "vocv": 2,
   "tx": "Hei og velkommen! I denne videoen skal vi bli med på hyggelige sommeropplevelser på norsk – fra fjellturer og stranddager til piknik i parken, camping og ferieplaner. Perfekt for å lære naturlige norske samtaler gjennom avslappede og hverdagslige situasjoner. La oss begynne! Campingtur Dette ser ut som en bra plass. Ja, her er det flatt nok til teltet. Endelig. Den sekken begynte å bli tung. Du sa jo at du skulle pakke lett. Jeg prøvde. Trengte du virkelig tre gensere? Man vet aldri med norsk vær. Der har du faktisk et poeng. Skal vi sette opp teltet først? Ja, det er kanskje lurt. Vent... … Så fort teltet er ferdig. Bra. Jeg begynner å bli sulten. Det skjer overraskende fort. Frisk luft gjør meg sulten. Vi var heldige med været også. Ja, ingen regn så langt. Ikke si det for høyt. Sant. Da kommer regnet med en gang. Der. Teltet er klart. Ikke dårlig. Vi blir bedre for hver tur. Telt, middag og fin utsikt. Det høres ut som en vellykket campingtur. Absolutt. Bål Ved Vannet Dette var en fin plass. Ja, vannet er helt stille. Og nesten ingen folk. Perfekt for en kveld ute. Skal vi tenne bålet? Ja, jeg tror vi har nok ved. Har du gjort dette mange ganger før? Noen ganger. Men … er utrolig fin. Dette er mye bedre enn å sitte inne. Helt klart. Kommer du ofte hit? Ikke så ofte som jeg burde. Kanskje vi burde gjøre dette oftere. Det hadde vært hyggelig. Pølsene begynner å bli klare. Endelig. Jeg begynte å bli sulten. Det tok ikke lang tid. Frisk luft gjør meg sulten. Samme her. For en kveld. Ja. Bål, mat og fin utsikt. Man trenger egentlig ikke så mye mer. Nei, ikke i dag. Piknik I Parken For en fin dag! Ja, hele parken er full av folk. Alle kom ut så fort sola dukket opp. Typisk Norge. Hva synes du om denne plassen? Perfekt. Litt skygge og god utsikt. Bra. Jeg … bedre form enn du tror. Klart du er. Har du planer resten av helga? Ikke så mye. Kanskje en tur til stranda hvis været holder seg. Det hadde vært fint. Det ser lovende ut. Man må nyte sola mens den er her. Absolutt. Man vet aldri hvor lenge den varer. Oi, du tok med jordbær også. Selvfølgelig. Dette begynner å ligne en skikkelig piknik. Det var planen. Ingen jobb, ingen stress og fint vær. Det er akkurat det jeg trengte. Samme her. På Tur I Fjellet Wow, se på utsikten! Ja, det var verdt turen opp hit. Absolutt. Men den siste bakken var tung. Jeg tenkte akkurat det samme. Hvor langt har vi … ikke snakke om det. Okei, greit. Vil du ha en brødskive? Ja, takk. Dette er egentlig den beste delen av turen. Matpausen? Matpausen. Vi var heldige med været også. Ja, jeg forventet faktisk regn. Det er alltid lurt å forvente regn i Norge. Sant nok. Skal vi gå videre snart? Må vi? Toppen ligger bare litt lenger opp. Okei. Bare litt til. Du klarer det. Hvis jeg får en ny pause senere. Avtale. Da fortsetter vi. Neste stopp: toppen. La oss håpe den er nærmere enn du sier. Pause Ved Utsikten Kan vi ta en liten pause? Jeg tenkte akkurat det samme. Bra. Den siste bakken var mye brattere enn jeg … Ingen telefoner som ringer. Og nesten ingen dekning. Enda bedre. Vil du ha litt vann? Ja, takk. Jeg begynte å bli tørst. Vær så god. Akkurat det jeg trengte. Tror du vi er halvveis? Jeg håper vi er mer enn halvveis. Det gjør jeg også. Hvor langt er det igjen til toppen? Kanskje førti minutter. Førti minutter? Det går fort. Det sier du alltid. Og likevel kommer vi fram hver gang. Det er sant. Skal vi fortsette? Ja. Etter ett minutt til. Jeg visste du kom til å si det. Nå er jeg klar. Da går vi. Toppen venter. La oss gjøre det. Første Badetur Endelig er det varmt nok til en badetur! Er du … Det er en del av opplevelsen. Hvor lenge tror du du klarer å være i vannet? Minst ti minutter. Jeg gir deg to. Vi får se. Okei, nå går du uti. Åh! Det er iskaldt! Jeg hørte det helt hit. Det blir bedre etter hvert. Blir det? Kanskje ikke. Der kom sannheten fram. Kom uti da! Absolutt ikke. Er du redd? Nei. Det virker sånn. Okei, greit. Nå går jeg uti. Det er riktig. Oi! Dette var en dårlig idé. Velkommen til årets første badetur. Hvorfor gjør vi dette mot oss selv? Fordi det er sommer. Det er faktisk et godt svar. Skal vi sole oss litt etterpå? Ja takk. Det høres mye bedre ut. Perfekt. Da er … Du sa akkurat det samme i fjor. Fordi vannet var iskaldt da også. Jeg går uti. Allerede? Hvis jeg tenker for lenge, gjør jeg det aldri. Hvordan er det? Helt fint. Du lyver. Litt. Jeg tror jeg blir her i sola først. Du går glipp av moroa! Jeg har det ganske bra her. Okei, jeg gir opp. Det var kaldere enn jeg trodde. Hva var det jeg sa? Du hadde rett. Vil du ha noe å spise? Hva har du med? Jordbær, drikke og litt snacks. Du er alltid forberedt. Noen må være det. For en dag. Ja. Sol, strand og ingen planer. Det er egentlig alt man trenger. Dette føles som sommer. Endelig. Ferieplaner Har … liker å være ute i naturen. Så lenge det ikke regner hele tiden. Det er risikoen med ferie i Norge. Absolutt. Reiser du alene? Nei, noen venner vurderer å bli med. Det blir sikkert hyggelig. Har du bestilt noe ennå? Nei, ikke ennå. Da bør du kanskje være litt rask. Hvorfor det? Prisene pleier å gå opp nærmere sommeren. Godt poeng. Hvor lenge skal du ha ferie? To uker, tror jeg. Det er ikke verst. Det blir godt å ta en pause fra jobb. Det trenger jeg også. Ingen vekkerklokke. Ingen møter. Det høres ut som ferie allerede. Nesten. Uansett hva du velger, blir det sikkert bra. Det håper jeg. … fem minutter og vet fortsatt ikke. Dette er et viktig valg. Selvfølgelig. Oi, de har pistasj også. Nå blir det aldri vår tur. Slapp av. Jeg bestemmer meg snart. Jeg tar vanilje. Vanilje? Så spennende. Klassikere blir klassikere av en grunn. Greit, det er faktisk sant. Da var isen i boks. Perfekt. Skal vi sette oss i parken? Ja, der borte er det en ledig benk. Åh, denne var god. Min også. Du må spise litt fortere. Hvorfor det? Fordi den smelter. Oi. Du har rett. Sommerproblemer. Bedre enn vinterproblemer. Helt klart. Sol, is og fri ettermiddag. Det er egentlig alt jeg trenger. Samme her. ❣️🎧❣️",
   "gist": "s",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.05339366515837104
+  "src": "cc"
  },
  "fzGq8fsyPTU": {
   "channel": "Norwegian Connect",
   "lang": "no",
-  "checked": "2026-11-24T03:52:09+00:00",
+  "checked": "2026-11-30T03:16:54+00:00",
   "title": "Naturlige norske dialoger – Lytt og øv | A1 A2  B1 | Norwegian Connect",
   "duration": 1851,
   "published": "20260531",
@@ -53289,20 +54433,20 @@
   "tokens": 1776,
   "kw": [
    [
+    "bilen",
+    "Krangel Om Musikken I Bilen Nei nei nei, hva er dette for musikk?",
+    8,
+    19,
+    5.26,
+    16
+   ],
+   [
     "faktisk",
     "Vent… okei. Denne var faktisk ikke dårlig.",
     169,
     178,
     5.64,
     14
-   ],
-   [
-    "bilen",
-    "Krangel Om Musikken I Bilen Nei nei nei, hva er dette for musikk?",
-    8,
-    19,
-    5.2,
-    12
    ],
    [
     "takk",
@@ -53313,12 +54457,12 @@
     9
    ],
    [
-    "seriøst",
-    "Seriøst? Har du ikke lader? Jo, men jeg glemte powerbanken hjemme.",
-    701,
-    714,
-    4.92,
-    6
+    "kommer",
+    "Slapp av. Nå kommer en bra sang.",
+    160,
+    170,
+    5.74,
+    7
    ],
    [
     "okei",
@@ -53334,7 +54478,15 @@
     950,
     959,
     4.74,
-    9
+    13
+   ],
+   [
+    "hele",
+    "Hele flyplassen er full av folk som lader allerede.",
+    721,
+    730,
+    4.78,
+    11
    ],
    [
     "telefonen",
@@ -53349,8 +54501,8 @@
     "Skjermen er knust, og touch fungerer ikke ordentlig.",
     206,
     215,
-    4.46,
-    5
+    4.12,
+    7
    ],
    [
     "overlever",
@@ -53361,109 +54513,11 @@
     6
    ],
    [
-    "kaffen",
-    "Kaffen Veltet I Bilen Åh nei nei nei!",
-    870,
-    879,
-    4.0,
-    4
-   ],
-   [
     "original",
     "Vil du ha original skjerm eller en rimeligere kopi?",
     299,
     308,
     3.95,
-    4
-   ],
-   [
-    "hjelpen",
-    "Perfekt, takk for hjelpen. Bare hyggelig.",
-    363,
-    372,
-    4.12,
-    3
-   ],
-   [
-    "snacks",
-    "Perfekt. Jeg fant kaffe… og altfor mye snacks.",
-    1150,
-    1159,
-    3.58,
-    2
-   ],
-   [
-    "automat",
-    "Vil du ha automat eller manuell bil?",
-    598,
-    606,
-    3.21,
-    2
-   ],
-   [
-    "servietter",
-    "Vent, jeg har servietter et sted.",
-    920,
-    926,
-    2.88,
-    2
-   ],
-   [
-    "reparasjonen",
-    "Mister jeg dataene mine under reparasjonen?",
-    278,
-    286,
-    2.82,
-    2
-   ],
-   [
-    "hodetelefonene",
-    "Jeg Glemte Hodetelefonene Nei… nei nei nei.",
-    1317,
-    1325,
-    2.78,
-    2
-   ],
-   [
-    "kaffemaskinen",
-    "Kaffemaskinen Er Ødelagt Vent… hvorfor står alle bare her?",
-    1482,
-    1492,
-    2.22,
-    2
-   ]
-  ],
-  "kx": [
-   [
-    "selvfølgelig",
-    "Ja, selvfølgelig. Du får melding så snart telefonen er klar.",
-    353,
-    364,
-    5.29,
-    5
-   ],
-   [
-    "perfekt",
-    "Perfekt, takk for hjelpen. Bare hyggelig.",
-    363,
-    372,
-    5.06,
-    5
-   ],
-   [
-    "glemte",
-    "Jo, men jeg glemte powerbanken hjemme.",
-    706,
-    714,
-    4.63,
-    4
-   ],
-   [
-    "mobilen",
-    "Nei, jeg bruker bare mobilen. Okei. Bilen må leveres tilbake med full tank.",
-    616,
-    630,
-    4.57,
     4
    ],
    [
@@ -53475,12 +54529,222 @@
     3
    ],
    [
+    "snacks",
+    "Perfekt. Jeg fant kaffe… og altfor mye snacks.",
+    1150,
+    1159,
+    3.58,
+    2
+   ],
+   [
+    "veltet",
+    "Kaffen Veltet I Bilen Åh nei nei nei!",
+    870,
+    879,
+    3.42,
+    2
+   ],
+   [
+    "avlyse",
+    "Neste uke da? Jeg lover å ikke avlyse.",
+    1778,
+    1788,
+    3.33,
+    2
+   ],
+   [
+    "automat",
+    "Vil du ha automat eller manuell bil?",
+    598,
+    606,
+    3.21,
+    2
+   ],
+   [
+    "snart",
+    "Du får melding så snart telefonen er klar.",
+    357,
+    364,
+    2.72,
+    3
+   ],
+   [
+    "servietter",
+    "Vent, jeg har servietter et sted.",
+    920,
+    926,
+    2.42,
+    2
+   ],
+   [
+    "kaffemaskinen",
+    "Kaffemaskinen Er Ødelagt Vent… hvorfor står alle bare her?",
+    1482,
+    1492,
+    2.25,
+    2
+   ]
+  ],
+  "kx": [
+   [
+    "tror",
+    "Jeg tror jeg går for original.",
+    340,
+    347,
+    5.51,
+    7
+   ],
+   [
+    "hjelp",
+    "Hei, jeg trenger hjelp med telefonen min.",
+    192,
+    200,
+    5.49,
+    6
+   ],
+   [
+    "prøver",
+    "Du prøver bare å være diplomatisk nå.",
+    126,
+    133,
+    5.42,
+    5
+   ],
+   [
+    "selvfølgelig",
+    "Ja, selvfølgelig. Du får melding så snart telefonen er klar.",
+    353,
+    364,
+    5.29,
+    5
+   ],
+   [
+    "kjører",
+    "Absolutt ikke. Det er jeg som kjører.",
+    41,
+    48,
+    5.23,
+    5
+   ],
+   [
+    "skjedde",
+    "Skjedde det nylig? Ja, jeg mistet den i går kveld.",
+    214,
+    226,
+    5.16,
+    5
+   ],
+   [
+    "trenger",
+    "Vi sitter i kø. Ingen trenger energi akkurat nå.",
+    102,
+    112,
+    4.39,
+    6
+   ],
+   [
+    "seriøst",
+    "Seriøst? Har du ikke lader? Jo, men jeg glemte powerbanken hjemme.",
+    701,
+    714,
+    4.25,
+    6
+   ],
+   [
+    "fungerer",
+    "Skjermen er knust, og touch fungerer ikke ordentlig.",
+    206,
+    215,
+    4.62,
+    5
+   ],
+   [
+    "senere",
+    "Ja, men teknikeren kommer visst ikke før senere.",
+    1533,
+    1541,
+    4.25,
+    5
+   ],
+   [
+    "glemte",
+    "Jo, men jeg glemte powerbanken hjemme.",
+    706,
+    714,
+    4.68,
+    4
+   ],
+   [
+    "mobilen",
+    "Nei, jeg bruker bare mobilen. Okei. Bilen må leveres tilbake med full tank.",
+    616,
+    630,
+    4.56,
+    4
+   ],
+   [
+    "beklager",
+    "Beklager, beklager. Åh, og buksa mi også… perfekt.",
+    908,
+    921,
+    3.88,
+    3
+   ],
+   [
+    "kafé",
+    "Skynd deg før bilen begynner å lukte kafé for alltid.",
+    925,
+    934,
+    3.83,
+    3
+   ],
+   [
     "lader",
     "Seriøst? Har du ikke lader? Jo, men jeg glemte powerbanken hjemme.",
     701,
     714,
     3.75,
     3
+   ],
+   [
+    "lukta",
+    "Ærlig talt? Ikke den verste lukta.",
+    998,
+    1005,
+    3.64,
+    3
+   ],
+   [
+    "kroner",
+    "Original koster rundt 3200 kroner, og kopi rundt 1800.",
+    329,
+    341,
+    4.17,
+    2
+   ],
+   [
+    "garanti",
+    "Har dere garanti på reparasjonen? Ja, du har garanti i seks måneder på den nye skjermen.",
+    468,
+    483,
+    4.16,
+    2
+   ],
+   [
+    "fryser",
+    "Ja. Folk spiser is, og jeg fryser.",
+    1710,
+    1719,
+    3.01,
+    2
+   ],
+   [
+    "reservasjon",
+    "Hei, jeg har en reservasjon på en bil.",
+    528,
+    536,
+    3.01,
+    2
    ],
    [
     "mind",
@@ -53499,6 +54763,14 @@
     1
    ],
    [
+    "buksa",
+    "Åh, og buksa mi også… perfekt.",
+    913,
+    921,
+    3.55,
+    1
+   ],
+   [
     "kvittering",
     "Eh… nei. Bare en gammel kvittering og tyggis.",
     1403,
@@ -53507,19 +54779,11 @@
     1
    ],
    [
-    "lukta",
-    "Ærlig talt? Ikke den verste lukta.",
-    998,
-    1005,
-    3.54,
-    1
-   ],
-   [
-    "dialoger",
-    "Bli med og lær norsk gjennom naturlige dialoger fra hverdagen.",
-    2,
-    7,
-    2.99,
+    "sølte",
+    "Ta med servietter også. Du sølte kaffe tidligere.",
+    1122,
+    1130,
+    2.98,
     1
    ],
    [
@@ -53529,13 +54793,47 @@
     1588,
     2.97,
     1
+   ],
+   [
+    "lysstyrke",
+    "Original skjerm har bedre kvalitet og lysstyrke, men den koster mer.",
+    311,
+    323,
+    2.86,
+    1
+   ],
+   [
+    "riper",
+    "Ja, noen små riper. De er registrert her i systemet.",
+    661,
+    670,
+    2.79,
+    1
+   ],
+   [
+    "bubble",
+    "En kaffe og bubble tea. Okei, da tilgir jeg deg kanskje.",
+    1755,
+    1771,
+    2.51,
+    1
+   ],
+   [
+    "sukker",
+    "Roadtrip-mat er alltid enten kaffe eller sukker.",
+    1086,
+    1097,
+    2.5,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.06353749284487693,
+  "vocv": 2,
   "tx": "Hei og velkommen! Bli med og lær norsk gjennom naturlige dialoger fra hverdagen. La oss starte! Krangel Om Musikken I Bilen Nei nei nei, hva er dette for musikk? Hva mener du? Dette er jo bra. Det høres ut som et gammelt treningssenter fra 2012. Okei, rolig nå. Jeg bytter. Absolutt ikke. Det er jeg som kjører. Så sjåføren bestemmer alt nå? Det er reglene. Praktisk regel du fant på selv. Funker fint for meg. Okei, hør på denne da. Hvorfor er det så trist? Det er ikke trist. Det er stemning. Jeg føler plutselig at vi kjører gjennom et breakup i regnet. Bedre enn gym-musikken din. Denne sangen … Til Reparasjon Hei, jeg trenger hjelp med telefonen min. Hei! Hva ser problemet ut til å være? Skjermen er knust, og touch fungerer ikke ordentlig. Skjedde det nylig? Ja, jeg mistet den i går kveld. Skjønner. Fungerer telefonen ellers normalt? Ja, egentlig. Det er bare skjermen som er problemet. Okei. Hvilken modell er det? Det er en iPhone 14. Har den vært reparert før? Nei, aldri. Vi kan bytte skjermen i dag hvis delen er på lager. Hvor lang tid tar det vanligvis? Rundt én til to timer. Mister jeg dataene mine under reparasjonen? Normalt ikke, men vi anbefaler alltid å ta backup … Telefonen Etter Reparasjon Hei, jeg fikk melding om at telefonen min er klar. Hei! Ja, den er ferdig reparert nå. Perfekt. Hvordan ser den ut? Skjermen er byttet, og alt fungerer normalt igjen. Kan jeg teste den litt først? Ja, selvfølgelig. Okei… touch fungerer mye bedre nå. Vi testet også kamera, lyd og Face ID. Nice. Det ser faktisk helt nytt ut. Det er alltid godt å høre. Ble alt gjort i dag? Ja, vi fikk delen tidligere enn forventet. Det gikk raskere enn jeg trodde. Totalprisen blir 3200 kroner. Okei, jeg betaler med kort. Supert. Har dere garanti på reparasjonen? Ja, du har garanti … bil for tre dager, stemmer det? Ja, det stemmer. Kan jeg få førerkortet ditt, takk? Ja, selvfølgelig. Har du kjørt i Norge før? Litt, men ikke så mye. Okei. Husk at mange veier har bompenger. Er det inkludert i prisen? Nei, det blir lagt til etterpå. Skjønner. Vil du ha automat eller manuell bil? Automat, helst. Det ordner vi. Trenger du GPS også? Nei, jeg bruker bare mobilen. Okei. Bilen må leveres tilbake med full tank. Hva skjer hvis jeg leverer den sent? Da kan det komme et ekstra gebyr. Okei, greit. Her er nøkkelen. Bilen står på plass B12 utenfor. Perfekt. Er det noen skader på bilen … borte kanskje? Åh, ja— nei. Den brukes også. Dette er faktisk moderne panikk. Boardingkortet mitt er på mobilen også. Okei, det er litt viktig faktisk. Jeg sa jo det! Har du screenshot av boardingkortet? Vent litt… ja, faktisk. Bra. Da overlever vi. Men hva hvis mobilen dør helt? Da får vi snakke med personalet. Jeg hater å være den personen. Personen med én prosent og panikk i blikket? Nettopp. Vent, jeg tror jeg har lader. Seriøst? Eh… nei. Det var gamle hodetelefoner. Fantastisk hjelp. Jeg prøvde. Okei, vi må finne strøm før gaten åpner. Der! En ledig plass. Løp. Dette er vår største … er det så mye rot her? Kanskje fordi noen bor i bilen sin. Det er organisert kaos. Dette er akkurat hvorfor jeg ikke burde drikke kaffe i bilen. Her. Ta disse. Endelig. Okei… det kunne faktisk vært verre. Verre? Hvordan da? Det kunne vært på meg. Utrolig egoistisk svar. Jeg beskytter bare sjåføren. Nå lukter hele bilen karamell-latte. Ærlig talt? Ikke den verste lukta. Gi det to timer i sola. Okei, da har vi et problem. Neste gang holder du kaffen. Absolutt ikke. Nå er jeg redd. Stopp På Bensinstasjonen Kan vi stoppe her litt? Ja, jeg må fylle bensin uansett. Endelig. Jeg har sittet i bilen … sølte kaffe tidligere. Det var én gang. Det var for tjue minutter siden. Små detaljer. Okei, bilen er full tanket nå. Perfekt. Jeg fant kaffe… og altfor mye snacks. Hvordan kjøpte du mer snacks enn vi har plass til? Talent. Klar for å kjøre videre? Ja. Nå overlever jeg resten av turen. Hytta Har Ikke Wi-Fi Vent… hvorfor fungerer ikke nettet? Å ja. Jeg glemte å si det. Si hva da? Hytta har ikke Wi-Fi. Ingen Wi-Fi? Jepp. Martin, vi er midt i skogen. Det er jo hele poenget. Jeg har ikke signal heller. Velkommen til ekte hyttehelg. Hvordan overlever folk her? De snakker med hverandre. Veldig … Hva skjedde? Jeg glemte hodetelefonene mine hjemme. Seriøst? På en fire timers togtur? Jeg vet. Livet er over. Du overlever nok. Du skjønner ikke. Nå må jeg høre på ekte mennesker. Skummelt. Han fyren bak oss tygger så høyt. Okei, det er litt ille faktisk. Og babyen foran oss begynner sikkert å gråte snart også. Du er veldig positiv i dag. Takk. Vent litt… jeg tror jeg har ekstra ørepropper. Seriøst? Eh… nei. Bare en gammel kvittering og tyggis. Fantastisk. Jeg prøvde i det minste. Okei. Kanskje jeg bare må sitte i stillhet som folk gjorde før. Veldig historisk opplevelse. Kanskje jeg blir … på knappen. Han nekter å gi opp. Har noen meldt fra? Ja, men teknikeren kommer visst ikke før senere. Så vi må jobbe uten kaffe? Jeg vet ikke om det er mulig. Hele kontoret kommer til å være stille i dag. Eller veldig irritert. Kanskje vi bare burde gå til kaféen ved siden av. Faktisk ikke en dårlig idé. Jeg trenger kaffe før jeg svarer på én eneste e-post. Samme her. Hjernen min er fortsatt offline. Okei, skal vi gå? Ja takk. Dette føles som en nødssituasjon. Kaffekrise på kontoret. Vi overlever kanskje ikke dette. Kom igjen før hele kontoret får samme idé. For sent. Se bak deg. Oi. Hele … spiser is, og jeg fryser. Det høres faktisk veldig norsk ut. Jeg hadde egentlig gledet meg til å henge i dag. Jeg også. Derfor føler jeg meg litt dårlig nå. Det går fint. Familie kommer først. Takk for at du forstår. Du skylder meg en kaffe nå. En kaffe og bubble tea. Okei, da tilgir jeg deg kanskje. Kanskje? Ikke press lykken din. Neste uke da? Jeg lover å ikke avlyse. Jeg trenger den avtalen skriftlig. Fair nok. Okei, jeg går inn på en kafé før jeg fryser i hjel. Send bilde av kaffen din senere. Selvfølgelig. Snakkes senere, Emma. Ja. Lykke til med flyttinga. Takk. Ha det. Ha det. ❣️🎧❣️",
   "gist": "s",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.05798479087452472
+  "src": "cc"
  },
  "stYXmNrcXpM": {
   "channel": "Norwegian Connect",
@@ -54070,7 +55368,7 @@
  "HYUjTlF90uk": {
   "channel": "Norsk Tolk | NTN Skole",
   "lang": "no",
-  "checked": "2026-11-24T03:57:18+00:00",
+  "checked": "2026-11-30T03:21:52+00:00",
   "title": "Norskprøven B1–B2 | Tema 4 – Klima, miljø og bærekraft | Øv på muntlig og lytteforståelse",
   "duration": 363,
   "published": "20251010",
@@ -54084,19 +55382,19 @@
   "tokens": 311,
   "kw": [
    [
-    "land",
-    "Mange land lover tiltak, men gjør for lite i praksis.",
-    78,
-    84,
-    5.55,
-    4
+    "tror",
+    "Jeg tror at utdanning er nøkkelen til mer miljøbevissthet.",
+    102,
+    108,
+    5.51,
+    5
    ],
    [
-    "synes",
-    "Jeg synes det er viktig å ta ansvar for framtidige generasjoner.",
-    66,
-    73,
-    5.54,
+    "store",
+    "Norge har store muligheter til å satse på fornybar energi.",
+    42,
+    49,
+    5.76,
     4
    ],
    [
@@ -54105,15 +55403,23 @@
     7,
     14,
     5.75,
-    3
+    4
    ],
    [
-    "ansvar",
-    "Jeg synes det er viktig å ta ansvar for framtidige generasjoner.",
-    66,
-    73,
-    5.14,
-    3
+    "land",
+    "Mange land lover tiltak, men gjør for lite i praksis.",
+    78,
+    84,
+    5.55,
+    4
+   ],
+   [
+    "mener",
+    "Jeg mener at vi må redusere bruken av fossile brensler.",
+    30,
+    37,
+    4.37,
+    5
    ],
    [
     "miljø",
@@ -54121,7 +55427,7 @@
     1,
     7,
     4.74,
-    3
+    4
    ],
    [
     "klima",
@@ -54129,14 +55435,14 @@
     1,
     7,
     4.67,
-    2
+    3
    ],
    [
-    "politikerne",
-    "Jeg mener at politikerne må ta mer ansvar for miljøet.",
-    150,
-    157,
-    4.24,
+    "handler",
+    "Jeg synes at bærekraft handler om balanse mellom mennesker og natur.",
+    187,
+    195,
+    4.76,
     2
    ],
    [
@@ -54148,29 +55454,53 @@
     3
    ],
    [
-    "klimaendringer",
-    "Klimaendringer er en av de største utfordringene i vår tid.",
-    7,
-    14,
-    4.07,
-    2
-   ],
-   [
     "vanene",
     "Selv om mange er bekymret, endrer ikke alle vanene sine.",
     19,
     25,
-    3.01,
+    3.94,
+    2
+   ],
+   [
+    "klimaendringer",
+    "Klimaendringer er en av de største utfordringene i vår tid.",
+    7,
+    14,
+    2.76,
     2
    ]
   ],
   "kx": [
    [
+    "synes",
+    "Jeg synes det er viktig å ta ansvar for framtidige generasjoner.",
+    66,
+    73,
+    5.54,
+    4
+   ],
+   [
+    "ansvar",
+    "Jeg synes det er viktig å ta ansvar for framtidige generasjoner.",
+    66,
+    73,
+    5.14,
+    3
+   ],
+   [
+    "endre",
+    "Selv om teknologi kan hjelpe, må vi også endre livsstilen vår.",
+    138,
+    145,
+    4.96,
+    3
+   ],
+   [
     "bør",
     "Vi bør spise mindre kjøtt for å redusere klimagassutslipp.",
     114,
     120,
-    5.8,
+    5.73,
     2
    ],
    [
@@ -54182,27 +55512,59 @@
     2
    ],
    [
-    "bedrifter",
-    "Mange bedrifter markedsfører seg som grønne uten å være det.",
-    227,
-    235,
+    "mindre",
+    "Vi bør spise mindre kjøtt for å redusere klimagassutslipp.",
+    114,
+    120,
+    5.54,
+    2
+   ],
+   [
+    "politikerne",
+    "Jeg mener at politikerne må ta mer ansvar for miljøet.",
+    150,
+    157,
+    4.62,
+    2
+   ],
+   [
+    "diskuterer",
+    "Mange diskuterer hva vi skal leve av etter oljen.",
+    55,
+    61,
     4.76,
     1
    ],
    [
-    "opplever",
+    "motsetninger",
     "Mange opplever at miljødebatten er full av motsetninger.",
     321,
     328,
-    4.75,
+    4.74,
     1
    ],
    [
-    "bidrar",
-    "Selv små handlinger kan ha stor betydning hvis mange bidrar.",
-    89,
-    97,
+    "kjøtt",
+    "Vi bør spise mindre kjøtt for å redusere klimagassutslipp.",
+    114,
+    120,
     4.73,
+    1
+   ],
+   [
+    "lover",
+    "Mange land lover tiltak, men gjør for lite i praksis.",
+    78,
+    84,
+    4.71,
+    1
+   ],
+   [
+    "glemmer",
+    "Mange glemmer at naturressurser ikke varer evig.",
+    275,
+    281,
+    4.68,
     1
    ],
    [
@@ -54214,43 +55576,19 @@
     1
    ],
    [
-    "diskuterer",
-    "Mange diskuterer hva vi skal leve av etter oljen.",
-    55,
-    61,
-    4.16,
+    "balanse",
+    "Jeg synes at bærekraft handler om balanse mellom mennesker og natur.",
+    187,
+    195,
+    4.12,
     1
    ],
    [
-    "nøkkelen",
-    "Jeg tror at utdanning er nøkkelen til mer miljøbevissthet.",
-    102,
-    108,
-    4.15,
-    1
-   ],
-   [
-    "klimaet",
-    "Jeg tror at samarbeid mellom land er nødvendig for å redde klimaet.",
-    181,
-    188,
-    4.13,
-    1
-   ],
-   [
-    "naturressurser",
-    "Mange glemmer at naturressurser ikke varer evig.",
-    275,
-    281,
-    3.51,
-    1
-   ],
-   [
-    "kombineres",
-    "Jeg mener at økonomisk vekst må kombineres med bærekraft.",
-    309,
-    316,
-    3.39,
+    "forbruket",
+    "Forbruket i rike land skaper store problemer globalt.",
+    162,
+    169,
+    4.11,
     1
    ],
    [
@@ -54258,6 +55596,38 @@
     "Selv om teknologi kan hjelpe, må vi også endre livsstilen vår.",
     138,
     145,
+    3.97,
+    1
+   ],
+   [
+    "nøkkelen",
+    "Jeg tror at utdanning er nøkkelen til mer miljøbevissthet.",
+    102,
+    108,
+    3.96,
+    1
+   ],
+   [
+    "fossile",
+    "Jeg mener at vi må redusere bruken av fossile brensler.",
+    30,
+    37,
+    3.93,
+    1
+   ],
+   [
+    "brensler",
+    "Jeg mener at vi må redusere bruken av fossile brensler.",
+    30,
+    37,
+    3.5,
+    1
+   ],
+   [
+    "framtidige",
+    "Jeg synes det er viktig å ta ansvar for framtidige generasjoner.",
+    66,
+    73,
     3.34,
     1
    ],
@@ -54270,6 +55640,14 @@
     1
    ],
    [
+    "avhenger",
+    "Fremtiden vår avhenger av valgene vi tar i dag.",
+    344,
+    350,
+    3.06,
+    1
+   ],
+   [
     "klimagassutslipp",
     "Vi bør spise mindre kjøtt for å redusere klimagassutslipp.",
     114,
@@ -54278,19 +55656,11 @@
     1
    ],
    [
-    "miljøproblemer",
-    "Jeg tror at teknologi kan løse mange miljøproblemer.",
-    240,
-    246,
-    2.7,
-    1
-   ],
-   [
-    "brensler",
-    "Jeg mener at vi må redusere bruken av fossile brensler.",
-    30,
-    37,
-    2.58,
+    "miljøpolitikken",
+    "Jeg mener at vi må tenke mer langsiktig i miljøpolitikken.",
+    215,
+    222,
+    2.98,
     1
    ],
    [
@@ -54298,15 +55668,15 @@
     "Selv om vi resirkulerer, produserer vi fortsatt altfor mye søppel.",
     201,
     209,
-    2.55,
+    2.77,
     1
    ],
    [
-    "miljøpolitikken",
-    "Jeg mener at vi må tenke mer langsiktig i miljøpolitikken.",
-    215,
-    222,
-    2.52,
+    "miljøproblemer",
+    "Jeg tror at teknologi kan løse mange miljøproblemer.",
+    240,
+    246,
+    2.37,
     1
    ],
    [
@@ -54318,11 +55688,13 @@
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.07741935483870968,
+  "vocv": 2,
   "tx": "Tema 4, klima, miljø og bærekraft. Klimaendringer er en av de største utfordringene i vår tid. Selv om mange er bekymret, endrer ikke alle vanene sine. Jeg mener at vi må redusere bruken av fossile brensler. Norge har store muligheter til å satse på fornybar energi. Mange diskuterer hva vi skal leve av etter oljen. Jeg synes det er viktig å ta ansvar for framtidige generasjoner. Mange land lover tiltak, men gjør for lite i praksis. Selv små handlinger kan ha stor betydning hvis mange bidrar. Jeg tror at utdanning er nøkkelen til mer miljøbevissthet. Vi bør spise mindre kjøtt for å redusere klimagassutslipp. Mange unge deltar i klimastreiker for å bli hørt. Selv om teknologi kan hjelpe, må vi også endre livsstilen vår. Jeg mener at politikerne må ta mer ansvar for miljøet. Jeg mener at politikerne må ta mer ansvar for miljø. Forbruket i rike land skaper store problemer globalt. Jeg tror at samarbeid mellom land er nødvendig for å redde klima. Jeg tror at samarbeid mellom land er nødvendig for å redde klimaet. Jeg synes at bærekraft handler om balanse mellom mennesker og natur. Selv om vi resirkulerer, produserer vi fortsatt altfor mye søppel. Jeg mener at vi må tenke mer langsiktig i miljøpolitikken. Mange bedrifter markedsfører seg som grønne uten å være det. Jeg tror at teknologi kan løse mange miljøproblemer. Likevel må vi endre vanene våre for at det skal ha effekt. Jeg synes det er viktig å støtte lokale og kortreiste produkter. Mange glemmer at naturressurser ikke varer evig. Jeg tror at klimaendringer vil skape flere konflikter i verden. Selv om vi vet mye, handler vi ikke raskt nok. Jeg mener at økonomisk vekst må kombineres med bærekraft. Mange opplever at miljødebatten er full av motsetninger. Jeg synes vi bør lære barna mer om miljø i skolen. Fremtiden vår avhenger av valgene vi tar i dag.",
   "gist": "w",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.07741935483870968
+  "src": "cc"
  },
  "5gNnq8nCAM8": {
   "channel": "Erlend - Way 2 Norway",
@@ -54592,7 +55964,7 @@
  "HLblRNs9utw": {
   "channel": "Ola Norwegian",
   "lang": "no",
-  "checked": "2026-11-24T05:33:27+00:00",
+  "checked": "2026-11-30T03:27:10+00:00",
   "title": "How I got completely rid of my snooze habit | Intermediate Norwegian listening practice 🇳🇴",
   "duration": 890,
   "published": "20250903",
@@ -54611,23 +55983,15 @@
     164,
     171,
     5.6,
-    16
+    17
    ],
    [
-    "minutter",
-    "ligge i senga i 5 minutter til alarmen",
-    84,
-    90,
-    5.28,
-    13
-   ],
-   [
-    "sant",
-    "utsetter alarmen, ikke sant. Da kan du",
-    80,
-    88,
-    5.17,
-    13
+    "morgenen",
+    "om morgenen. Og da mener jeg hvordan jeg",
+    41,
+    48,
+    5.33,
+    14
    ],
    [
     "stå",
@@ -54635,47 +55999,55 @@
     1,
     10,
     5.3,
+    13
+   ],
+   [
+    "problem",
+    "hvis du har samme problem som meg, altså",
+    47,
+    54,
+    5.16,
     11
+   ],
+   [
+    "minutter",
+    "ligge i senga i 5 minutter til alarmen",
+    84,
+    90,
+    4.58,
+    17
+   ],
+   [
+    "sant",
+    "utsetter alarmen, ikke sant. Da kan du",
+    80,
+    88,
+    4.27,
+    13
+   ],
+   [
+    "helt",
+    "enda dårligere enn deg. Altså helt",
+    13,
+    21,
+    4.78,
+    10
    ],
    [
     "senga",
     "ligge i senga i 5 minutter til alarmen",
     84,
     90,
-    4.41,
-    9
-   ],
-   [
-    "morgenen",
-    "om morgenen. Og da mener jeg hvordan jeg",
-    41,
-    48,
-    4.52,
-    8
-   ],
-   [
-    "ringer",
-    "alarmen ringer, så tror jeg faktisk",
-    53,
-    61,
-    4.63,
-    6
-   ],
-   [
-    "trykke",
-    "du enten skru av alarmen eller trykke på",
-    73,
-    81,
-    4.42,
-    6
+    4.37,
+    10
    ],
    [
     "alarmen",
     "alarmen ringer, så tror jeg faktisk",
     53,
     61,
-    3.88,
-    19
+    4.14,
+    24
    ],
    [
     "klok",
@@ -54686,12 +56058,12 @@
     13
    ],
    [
-    "alarm",
-    "kunne jeg finne på å sette på en alarm",
-    109,
-    117,
-    4.14,
-    5
+    "videre",
+    "minutter og så videre og så videre.",
+    93,
+    101,
+    3.81,
+    4
    ],
    [
     "respons",
@@ -54707,7 +56079,7 @@
     419,
     424,
     3.34,
-    4
+    7
    ],
    [
     "lampe",
@@ -54718,6 +56090,30 @@
     3
    ],
    [
+    "digg",
+    "deilig, helt sykt digg. Eh, og det er så",
+    102,
+    110,
+    3.16,
+    3
+   ],
+   [
+    "programmere",
+    "måtte på en måte da programmere inn en",
+    497,
+    504,
+    3.23,
+    2
+   ],
+   [
+    "repetisjon",
+    "Ok. Det var en repetisjon. Tjekk. Ok. Og",
+    567,
+    575,
+    2.9,
+    4
+   ],
+   [
     "ehm",
     "Ehm og utgjør egentlig de ekstra 5",
     184,
@@ -54726,39 +56122,23 @@
     3
    ],
    [
-    "repetisjon",
-    "Ok. Det var en repetisjon. Tjekk. Ok. Og",
-    567,
-    575,
-    2.9,
+    "fysiologisk",
+    "fysiologisk respons til lyden av alarmklokka.",
+    499,
+    511,
+    2.97,
     2
    ],
    [
-    "lesesalen",
-    "lesesalen og eller altså biblioteket da",
-    276,
-    285,
-    2.82,
-    2
-   ],
-   [
-    "repetisjoner",
-    "måte repetisjoner, akkurat som når du",
-    597,
-    601,
-    2.51,
+    "uvanen",
+    "hva jeg gjorde for å bli kvitt uvanen",
+    35,
+    42,
+    2.7,
     2
    ]
   ],
   "kx": [
-   [
-    "dagen",
-    "føler deg utvilt og opplagt den dagen.",
-    194,
-    205,
-    5.47,
-    10
-   ],
    [
     "eksempel",
     "alarmen ringer. For eksempel hvis vekkeklokka din ringer klok 8:00, så kan",
@@ -54766,6 +56146,62 @@
     79,
     5.46,
     9
+   ],
+   [
+    "kom",
+    "alltid. Men så i 2014 så kom jeg over en",
+    455,
+    464,
+    5.74,
+    8
+   ],
+   [
+    "måte",
+    "eller annen måte eh å integrere lyden",
+    437,
+    447,
+    5.48,
+    8
+   ],
+   [
+    "ekstra",
+    "jeg kunne da ha sette på en ekstra alarm",
+    136,
+    142,
+    5.17,
+    8
+   ],
+   [
+    "altså",
+    "enda dårligere enn deg. Altså helt",
+    13,
+    21,
+    5.52,
+    7
+   ],
+   [
+    "tidlig",
+    "Jeg er sykt dårlig på å stå opp tidlig.",
+    1,
+    10,
+    5.32,
+    7
+   ],
+   [
+    "ringer",
+    "alarmen ringer, så tror jeg faktisk",
+    53,
+    61,
+    4.65,
+    9
+   ],
+   [
+    "trykke",
+    "du enten skru av alarmen eller trykke på",
+    73,
+    81,
+    4.42,
+    6
    ],
    [
     "student",
@@ -54776,20 +56212,28 @@
     5
    ],
    [
+    "metoden",
+    "metoden som jeg nå skal fortelle om. Så",
+    472,
+    478,
+    4.43,
+    5
+   ],
+   [
     "søvn",
     "tenker på søvn, de ekstra 5 minuttene du",
     173,
     181,
     4.4,
-    4
+    5
    ],
    [
-    "digg",
-    "deilig, helt sykt digg. Eh, og det er så",
-    102,
-    110,
-    4.15,
-    3
+    "trene",
+    "Så det jeg gjorde var å trene på å stå",
+    505,
+    514,
+    4.68,
+    4
    ],
    [
     "heroin",
@@ -54800,10 +56244,50 @@
     3
    ],
    [
-    "logikken",
-    "logikken klok 10 ok nå er klok 10",
-    333,
-    339,
+    "forelesning",
+    "Oslo så hadde jeg av og til forelesning",
+    259,
+    265,
+    3.69,
+    3
+   ],
+   [
+    "utgjør",
+    "Ehm og utgjør egentlig de ekstra 5",
+    184,
+    192,
+    4.06,
+    2
+   ],
+   [
+    "funker",
+    "funker, om den er effektiv for deg. Så",
+    872,
+    877,
+    3.99,
+    2
+   ],
+   [
+    "klokka",
+    "den slummerknappen ikke sant og klokka",
+    319,
+    323,
+    3.97,
+    2
+   ],
+   [
+    "seminar",
+    "eller seminar til faste tider. Og jeg",
+    261,
+    267,
+    3.97,
+    2
+   ],
+   [
+    "fikse",
+    "fikse dette. Og det det prøvde jeg helt",
+    408,
+    415,
     3.57,
     1
    ],
@@ -54816,48 +56300,98 @@
     1
    ],
    [
-    "svingte",
+    "tommel",
+    "hvis du likte videoen, gi den en tommel",
+    873,
+    880,
+    3.51,
+    1
+   ],
+   [
+    "treningsøkt",
+    "en ny treningsøkt. Og så var jeg liksom",
+    682,
+    689,
+    3.5,
+    1
+   ],
+   [
+    "hal",
+    "på kloken hal:3. Men istedenfor da å",
+    776,
+    783,
+    3.48,
+    1
+   ],
+   [
+    "arm",
     "venstre arm til siden, svingte beina ut",
     558,
     568,
-    3.55,
+    3.44,
     1
    ],
    [
-    "observerte",
-    "måte observerte meg selv og det var",
-    627,
-    633,
-    3.52,
-    1
-   ],
-   [
-    "uvanen",
-    "hva jeg gjorde for å bli kvitt uvanen",
-    35,
-    42,
-    2.2,
+    "lesesalen",
+    "lesesalen og eller altså biblioteket da",
+    276,
+    285,
+    2.28,
     2
    ],
    [
-    "fysiologisk",
-    "fysiologisk respons til lyden av alarmklokka.",
-    499,
-    511,
+    "spillelisten",
+    "spillelisten her.",
+    887,
+    892,
     2.97,
+    1
+   ],
+   [
+    "responderte",
+    "alarmen to minutter fram, responderte på",
+    577,
+    584,
+    2.82,
+    1
+   ],
+   [
+    "slummer",
+    "minuttene eller mer hvis du slummer litt",
+    188,
+    195,
+    2.73,
+    1
+   ],
+   [
+    "dyna",
+    "stakk meg en gang, kastet dyna med",
+    554,
+    562,
+    2.66,
+    1
+   ],
+   [
+    "gardinene",
+    "klærne, jeg trakk for gardinene, jeg la",
+    530,
+    538,
+    2.48,
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.06997742663656885,
+  "vocv": 2,
   "tx": "Jeg er sykt dårlig på å stå opp tidlig. Og hvis du tenker, ja det er jeg også, så må jeg si det at eh nei eh jeg er nok enda dårligere enn deg. Altså helt seriøst. Eh, men eh og det er et stort og flott og positivt, men jeg har løst dette problemet for meg selv og det er over 10 år siden jeg løste dette problemet en gang for alle. Så i denne videoen så skal jeg fortelle nøyaktig hva jeg gjorde for å bli kvitt uvanen med å slumre om morgenen. Og da mener jeg hvordan jeg ble fullstendig kvitt denne uvanen. Og hvis du har samme problem som meg, altså at det er vanskelig å stå opp når alarmen … å slumre at da jeg var yngre så kunne jeg finne på å sette på en alarm tidlig på morgenen i helgene da, for eksempel på en lørdag, bare for å få følelsen av å vite, ah, nå må jeg ikke stå opp og nå kan jeg bare sove videre. Ah, så digg. Eh, så deilig er det da å kunne stå og kunne sove videre. om morgenen. Eh at jeg kunne da ha sette på en ekstra alarm for å liksom få den følelsen. Men altså heroin det er jo også deilig. Kokain er deilig. Amfetamin er digg. Jeg snakker ikke fra førstehåndserfaring her, men altså skjønner du skjønner du hvor jeg vil? Fordi det det finnes ganske mange ting … søvn. Og det gjør deg jo overhodet ikke mer opplagt. Så denne slumresøvnen eh er etter min mening, det er sånn jeg opplever det, den er etter min mening totalt bortkastet tid egentlig. Men ok, kanskje det ikke er noe problem for deg. Kanskje du klarer å slumre en gang for eksempel. Og hvis du klarer det så er det sånn, ja for deg, veldig bra for deg. Fordi fra 5 minutter fra eller til, det spiller jo ikke noe stor rolle. Og hvis man liksom trenger de 5 minuttene ekstra på å liksom våkne litt ekstra og så er man klar til å stå opp eller noe sånt, så er det jo helt ok. Men la meg nå fortelle … kunne jeg jo bare trykke på den slommelknappen. Eh, hvis jeg for eksempel hadde alarm klok 8:00, 5 minutter til, ikke sant? Og så 5 over så kunne jeg bare trykke på slummerknapp slummerknappen da også 10 over så kunne jeg også bare trykke på den slummerknappen ikke sant og klokka :30 er jo det samme ikke sant jeg kan bare trykke 5 minutter til eh klok 9 ok 5 minutter til ikke sant hva er forskjellen mellom klok 9 og 5 ikke sant det er jo bare 5 minutter og det samme logikken klok 10 ok nå er klok 10 spiller spiller Er det noen rolle om jeg står opp klok 10 eller 5? Det spiller ingen rolle. … er ikke en sånn person. Men jeg ble jo en sånn person. Eh, pluss at jeg fikk ødelagt søvnen min. Eh, altså det hadde jo vært mye bedre å ikke ha alarm i det hele tatt og bare si, \"Ok, jeg skal sove til klok 11 hv\" hvis jeg uansett skulle sove til klok 11, ikke sant? Så dette var et problem og jeg innså jo det. Så da prøvde jeg jo masse metoder for å fikse dette. Og det det prøvde jeg helt fra jeg var tenåring, for eksempel da å legge telefonen i andre enden av rommet, bla, bla bla. Men det skle alltid ut. Skli ut forresten, det er et veldig viktig verb, et fraseverb i denne konteksten. Det … fortelle om. Så men det problemet jeg hadde så trengte jeg mest av alt å kutte ut og liksom overstyre den delen av meg som tar beslutninger når jeg våkner opp om morgen. Eh altså denne delen som alltid finner en måte som manipulerer meg til å bli værende i senga. Den finner alltid en måte å bli værende i senga. Så jeg måtte på en måte da programmere inn en fysiologisk respons til lyden av alarmklokka. Så det jeg gjorde var å trene på å stå opp midt på dagen mange ganger. Ok. Så for eksempel klok 4 på ettermiddagen eller midt på dagen så var det sånn, ok, nå skal jeg trene på å stå opp. Nå … to minutter fram, responderte på alarmen på akkurat samme måte, reiste meg opp, ok, det var repetisjon nummer to, checkk, ikke sant? Og så repeterte jeg det igjen kanskje 78 ganger. 78 ganger til. Eh, og det er jo på en måte repetisjoner, akkurat som når du har repetisjoner på et treningssenter, ikke sant. Så jeg trente på dette og så kom neste morgen og alarmen ringte og jeg gjorde nøyaktig det det samme som jeg hadde gjort dagen før, midt på dagen. Og jeg var da ute av senga omtrent 5 sekunder etter at alarmen begynte å ringe. Det fungerte. Det funket. Eh, og den morgen så husker jeg, … noen sekunder ekstra og ignorere alarmen og så noen minutter ekstra og så enda mer og så begynte å skli ut. Så det skjedde noen ganger. Men da trengte jeg bare å korrigere dette igjen da ved å ta en ny treningsøkt. Og så var jeg liksom tilbake på spor igjen neste etter den økten. Og da tiden for å tenke på nyttårsforsetter kom i slutten av 2014, så var mitt nyttårsforsøtt for 2015, for neste år da, at jeg ikke skulle slumre en eneste gang det året. Og det klarte jeg faktisk. Jeg visste jo hvordan jeg skulle få det til. Eh, så det var et veldig realistisk forsett og jeg klarte det. Og jeg … her. Eh, for da jeg var student så hadde jeg fortsatt fortsatt problemer med å legge meg tidlig. Det var eh fortsatt et problem jeg hadde og det er et problem jeg fortsatt har den dag i dag. Så ofte la jeg meg i halv tiden og alarmen sto for eksempel på kloken hal:3. Men istedenfor da å slumre fra halv til 11, så kastet jeg i hvert fall ikke bort mange timer i bytte mot ubrukelig søvn, ikke sant. Og en siste ting jeg må nevne, det er at noe som har hjulpet meg veldig er en sånn wakeup lampe. Jeg tror ikke jeg hadde fått til å komme inn i den rutinen hvis det ikke hvis jeg ikke hadde hatt … har du ingen unnskyldning. Nå må du slutte å kaste bort tiden din. Ikke ta mer heroin. Eh, og hvis du ender opp med å prøve det, så ikke heroin, men hvis du ender opp med å prøve metoden min mener jeg, så må du komme tilbake til kommentarene under videoen her og fortelle om din erfaring. Ok, jeg er veldig spent på å høre hvordan det går med deg, om den funker, om den er effektiv for deg. Så hvis du likte videoen, gi den en tommel opp og abonner på kanalen. Og for flere videoer med lyttettrening på norsk om ulike interessante temaer slik som dette, så kan du trykke på denne spillelisten her.",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.06282271944922548
+  "src": "auto"
  },
  "gN7wjUkLjec": {
   "channel": "Ola Norwegian",
   "lang": "no",
-  "checked": "2026-11-24T05:33:41+00:00",
+  "checked": "2026-11-30T03:27:14+00:00",
   "title": "Det magiske ordet DET",
   "duration": 474,
   "published": "20250828",
@@ -54871,27 +56405,27 @@
   "tokens": 1228,
   "kw": [
    [
-    "sant",
-    "ikke på engelsk, ikke sant? Fordi på",
-    96,
-    102,
-    5.17,
-    8
+    "eksempel",
+    "naturlig. For eksempel er du fornøyd med",
+    144,
+    149,
+    5.46,
+    7
    ],
    [
     "ordet",
     "plasserer ordet ikke. Skal ikke stå",
     41,
     49,
-    5.01,
+    5.39,
     7
    ],
    [
-    "eksempel",
-    "naturlig. For eksempel er du fornøyd med",
-    144,
-    149,
-    5.46,
+    "kommer",
+    "Eller denne. Kommer du fra Norge? Ja,",
+    74,
+    81,
+    5.74,
     6
    ],
    [
@@ -54903,6 +56437,14 @@
     6
    ],
    [
+    "sant",
+    "ikke på engelsk, ikke sant? Fordi på",
+    96,
+    102,
+    4.27,
+    8
+   ],
+   [
     "trykk",
     "Her har vi ikke trykk på ordet jeg. Og",
     390,
@@ -54911,20 +56453,12 @@
     7
    ],
    [
-    "eksamen",
-    "eksamen? Da kan du svare ja det er jeg eller jeg",
-    147,
-    156,
-    4.55,
-    4
-   ],
-   [
-    "prinsippet",
-    "forklare prinsippet om hvordan vi plasserer ordet ikke. Skal ikke stå",
-    39,
-    49,
-    4.43,
-    4
+    "setningene",
+    "de absolutt vanligste setningene i muntlig norsk? Jo, det skal jeg fortelle",
+    16,
+    26,
+    4.24,
+    6
    ],
    [
     "fest",
@@ -54932,7 +56466,7 @@
     256,
     263,
     4.79,
-    3
+    4
    ],
    [
     "yes",
@@ -54943,6 +56477,22 @@
     4
    ],
    [
+    "prinsippet",
+    "forklare prinsippet om hvordan vi plasserer ordet ikke. Skal ikke stå",
+    39,
+    49,
+    3.97,
+    4
+   ],
+   [
+    "lenken",
+    "med dsetninger? Den første lenken du ser",
+    321,
+    327,
+    4.19,
+    3
+   ],
+   [
     "respons",
     "smalltalk som en respons. Det er ikke",
     143,
@@ -54951,27 +56501,11 @@
     3
    ],
    [
-    "lenken",
-    "med dsetninger? Den første lenken du ser",
-    321,
-    327,
-    3.92,
-    3
-   ],
-   [
-    "objekt",
-    "engelsk så trenger man ikke objekt eller",
-    99,
-    105,
-    3.74,
-    3
-   ],
-   [
-    "verbet",
-    "predikatet. Når vi bruker verbet å være,",
-    162,
-    168,
-    3.47,
+    "subjektet",
+    "foran eller etter subjektet. Svaret er",
+    45,
+    52,
+    3.1,
     6
    ],
    [
@@ -54980,15 +56514,15 @@
     377,
     388,
     3.2,
-    4
+    5
    ],
    [
-    "setningene",
-    "de absolutt vanligste setningene i muntlig norsk? Jo, det skal jeg fortelle",
-    16,
-    26,
-    3.16,
-    3
+    "refererer",
+    "refererer her til frasen fornøyd med",
+    171,
+    177,
+    3.57,
+    2
    ],
    [
     "formulere",
@@ -54999,12 +56533,12 @@
     2
    ],
    [
-    "subjektet",
-    "foran eller etter subjektet. Svaret er",
-    45,
-    52,
-    2.94,
-    5
+    "verbet",
+    "predikatet. Når vi bruker verbet å være,",
+    162,
+    168,
+    2.26,
+    7
    ],
    [
     "predikat",
@@ -55012,26 +56546,34 @@
     101,
     108,
     2.1,
-    4
+    6
    ],
    [
-    "shall",
-    "Vi kan ikke si eh that shall we på",
-    221,
-    228,
-    2.79,
-    2
+    "elliptiske",
+    "elliptiske dsetninger. Og jeg skal også",
+    35,
+    42,
+    2.03,
+    3
    ],
    [
-    "smalltalk",
-    "norsk småprat, altså smalltalk. Og det skal nærmere bestemt handle om",
-    29,
-    40,
-    2.43,
+    "modul",
+    "egentlig en hel modul fra kurset",
+    343,
+    350,
+    2.99,
     2
    ]
   ],
   "kx": [
+   [
+    "tror",
+    "fest i dag? Ja, det tror jeg. For",
+    272,
+    277,
+    5.51,
+    5
+   ],
    [
     "synes",
     "eksempel sammen med tror og synes bruker",
@@ -55049,12 +56591,36 @@
     4
    ],
    [
+    "foran",
+    "foran eller etter subjektet. Svaret er",
+    45,
+    52,
+    5.24,
+    4
+   ],
+   [
+    "fornøyd",
+    "naturlig. For eksempel er du fornøyd med",
+    144,
+    149,
+    4.96,
+    4
+   ],
+   [
     "videoen",
     "deg i denne videoen. Og her skal du få",
     21,
     30,
-    4.57,
-    3
+    4.87,
+    4
+   ],
+   [
+    "eksamen",
+    "eksamen? Da kan du svare ja det er jeg eller jeg",
+    147,
+    156,
+    4.55,
+    4
    ],
    [
     "that",
@@ -55065,19 +56631,83 @@
     3
    ],
    [
-    "setningen",
-    "setningen jeg er unaturlig på norsk.",
-    137,
-    144,
-    4.19,
+    "will",
+    "am, I have, I will. Hvorfor ikke? Og",
+    8,
+    17,
+    4.41,
+    3
+   ],
+   [
+    "gjelder",
+    "fornøyd med eksamen. Det samme gjelder",
+    193,
+    200,
+    4.24,
+    3
+   ],
+   [
+    "hel",
+    "egentlig en hel modul fra kurset",
+    343,
+    350,
+    4.78,
     2
    ],
    [
-    "refererer",
-    "refererer her til frasen fornøyd med",
-    171,
-    177,
+    "temaet",
+    "dette temaet med dsetninger for å skape",
+    53,
+    61,
+    4.78,
+    2
+   ],
+   [
+    "plasserer",
+    "plasserer ordet ikke. Skal ikke stå",
+    41,
+    49,
     4.1,
+    3
+   ],
+   [
+    "objekt",
+    "engelsk så trenger man ikke objekt eller",
+    99,
+    105,
+    3.74,
+    3
+   ],
+   [
+    "variere",
+    "det kan variere. Eh, jeg skal forklare",
+    48,
+    54,
+    4.07,
+    2
+   ],
+   [
+    "separat",
+    "separat. Du kan kjøpe denne modulen fra",
+    349,
+    354,
+    3.88,
+    2
+   ],
+   [
+    "unaturlig",
+    "setningen jeg er unaturlig på norsk.",
+    137,
+    144,
+    3.75,
+    2
+   ],
+   [
+    "talk",
+    "side du kan skrive inn sånne small talk",
+    326,
+    333,
+    3.72,
     2
    ],
    [
@@ -55085,44 +56715,86 @@
     "side du kan skrive inn sånne small talk",
     326,
     333,
-    3.47,
+    3.13,
     2
+   ],
+   [
+    "implisitt",
+    "kommuniserer implisitt. Eh ja, jeg er",
+    189,
+    197,
+    3.16,
+    1
+   ],
+   [
+    "øving",
+    "masse øving i å formulere slike",
+    353,
+    360,
+    3.08,
+    1
    ],
    [
     "frasen",
     "refererer her til frasen fornøyd med",
     171,
     177,
-    3.0,
+    2.84,
     2
    ],
    [
-    "elliptiske",
-    "elliptiske dsetninger. Og jeg skal også",
-    35,
-    42,
-    2.08,
+    "shall",
+    "Vi kan ikke si eh that shall we på",
+    221,
+    228,
+    2.79,
     2
    ],
    [
-    "modul",
-    "egentlig en hel modul fra kurset",
-    343,
+    "smalltalk",
+    "norsk småprat, altså smalltalk. Og det skal nærmere bestemt handle om",
+    29,
+    40,
+    2.43,
+    2
+   ],
+   [
+    "interaktive",
+    "mange ulike typer interaktive oppgaver. Så sjekk ut lenken nummer to under",
+    362,
+    372,
+    2.98,
+    1
+   ],
+   [
+    "spillelisten",
+    "denne spillelisten her.",
+    471,
+    476,
+    2.97,
+    1
+   ],
+   [
+    "response",
+    "Talk, implicit response. Dette er egentlig en hel modul fra kurset",
+    340,
     350,
-    2.99,
+    2.91,
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.07489711934156379,
+  "vocv": 2,
   "tx": "Ting vi ikke sier på norsk er jeg er, jeg gjør, jeg har. Som engelsk I do, I am, I have, I will. Hvorfor ikke? Og hvorfor er det er det det er det en av de absolutt vanligste setningene i muntlig norsk? Jo, det skal jeg fortelle deg i denne videoen. Og her skal du få en mini presentasjon om grammatikken i norsk småprat, altså smalltalk. Og det skal nærmere bestemt handle om elliptiske dsetninger. Og jeg skal også forklare prinsippet om hvordan vi plasserer ordet ikke. Skal ikke stå foran eller etter subjektet. Svaret er det kan variere. Eh, jeg skal forklare det, for dette er faktisk ganske … med dsetninger for å skape bedre flyt i samtaler med nordmenn og for å høres mer naturlig ut på norsk. Så se på disse eksemplene her. Er du fra Norge? Ja, det er jeg. Det er det samme som jeg er det. Ok. Eller denne. Kommer du fra Norge? Ja, det gjør jeg. Det gjør jeg. Eller jeg gjør det. Det er det samme. Eller har du vært i Norge? Ja, det har jeg. Ja, det har jeg. Eller jeg har det. Det betyr det samme. Ser du hvordan alle disse setningene bruker ordet det? Eh, jeg håper du ser det. Men dette skjer jo ikke på engelsk, ikke sant? Fordi på engelsk så trenger man ikke objekt eller predikat, … alltid, etter verbene to be, to do, to have og så videre. Men på norsk gjør vi det. Vi kan ikke si på norsk gjør vi ikke sant? Vi må si på norsk gjør vi det. Vi må ha ordet det som et setningsobjekt sammen med å gjøre. Ok. Eh, og det samme skjer med å være, men da kaller vi det ikke objekt. Da kaller vi det et predikat. Men ok, det er ikke så viktig hva det kalles, men uansett. Jeg er bare setningen jeg er unaturlig på norsk. Også i smallt som en spesielt i smalltalk som en respons. Det er ikke naturlig. For eksempel er du fornøyd med eksamen? Da kan du svare ja det er jeg eller jeg er det. … man bare yes I am. Man sier ikke yes I am that. Ikke sant? Men på norsk så må vi inkludere predikatet. Når vi bruker verbet å være, så kaller vi det et predikat. Og dette predikatet er d det det. Og eh det refererer her til frasen fornøyd med eksamen. I denne konteksten vi kan si at eh det ordet det gir en elliptisk referanse, altså at den refererer tilbake til frasen fornøyd med eksamen, slik at setningen ja, det er jeg kommuniserer implisitt. Eh ja, jeg er fornøyd med eksamen. Det samme gjelder også for eksempel verbet å ha. Eh for eksempel har du vært i Norge? Ja, det har jeg. Kan … Vi kan ikke si jeg har. Ja, jeg har. Nei, vi sier ikke det. Vi må ha med det. Og disse setningene finner vi ofte også med mange andre verb, sånne dsetninger. For eksempel modalverb. Se her. Skal dere på festen? Ja, det skal vi. Vi kan ikke si eh that shall we på engelsk eller that will på at engelsk trenger man ikke å tenke på noe objekt eller predikat. Bare yes we will, ikke sant? Yes we shall eller flere. Kan jeg få et glass vann? Ja, det kan du. Ikke sant? Det kan du ikke. Du kan eh Vil du være med på kino? Ja, det vil jeg ikke. Jeg vil. Mm. Eller vi må ta en kaffe en dag. Ja, det må … bare vi må Det er unaturlig. Eh, bør jeg ta på meg en jakke? Ja, det bør du ikke. Du bør eh blir det fest i dag? Ja, det blir det. Det blir det. Eh, vi sier ikke det blir. Verbet å bli er jo på en måte en fremtid av å være, så det er jo det samme egentlig som å være det samme verbet egentlig. Eh, blir det fest i dag? Ja, det tror jeg. For eksempel sammen med tror og synes bruker vi også eh det. Vi kan ikke si ja, jeg tror. Mm. Vi si jeg tror det. Eller det tror jeg. Eller var det en morsom fest? Ja, det synes jeg. Det synes jeg ikke. Jeg synes vi må ha med det. Eh, og dette prinsippet … verb som du kan se. Og så kommer det noe litt komplisert, nemlig når vi har setninger med ikke. Eh, og skal vi da ha ikke foran eller etter subjektet, før eller etter subjektet? Vel, det kommer an på. Det kommer an på. Men før jeg forklarer dette prinsippet, så må jeg nevne at jeg har to kule ting du nå kan sjekke ut. Nemlig en liten gratis test. Og testen er klarer du å formulere riktig respons med dsetninger? Den første lenken du ser under videoen, eh, den tar deg til en side du kan skrive inn sånne small talk på 20 forskjellige spørsmål på utsagnen. Ok. Og ikke nok med det, nå kan du … om akkurat dette temaet som heter The Grammar of Small Talk, implicit response. Dette er egentlig en hel modul fra kurset praktisk norsk som du nå kan kjøpe separat. Du kan kjøpe denne modulen fra praktisk norsk separat. Og her får du da masse øving i å formulere slike elliptiske dsetninger slik vi slik som vi prater om her eh nå. Og det gjennom mange ulike typer interaktive oppgaver. Så sjekk ut lenken nummer to under videoen her for å komme til minikurs. Og ok, så til slutt, hvordan plasserer vi da ordet ikke? Jo, det kan variere. Ikke plasseres foran trykksterkt pronomen og etter … Ok. Så er du fra USA? Nei, det er jeg ikke. Her har vi ikke trykk på ordet jeg. Og derfor sier vi det er jeg ikke. Vi sier ikke det er jeg ikke. Vi sier det er jeg ikke. Er jeg er jeg trykker jeg på er ikke jeg. Ok. Dette er trykk lett eh pronomen. Trykk lett subjekt. Da er ikke det som kommer etter subjektet. Ok. Men hvis du sier jeg er fra USA og jeg er fra Norge så sier jeg det er ikke jeg. Det er ikke jeg. Her har vi trykk på jeg. Og derfor må ikke stå foran jeg. Ok så da uttaler vi det sånn ikke sant. Det er er ikke eller er ikke så trykker Vi har ikke trykk på ordet ikke. Vi har trykk … altså verbet er verbet å være. Eh og så har vi trykk på subjektet ikke sant. eh pronomene. Og det samme prinsippet gjelder hvis vi ikke har pronomen, men når vi har substantiver, altså egennavn, for eksempel Kristoffer er fra USA, det er ikke Thomas. Så vi kan ikke si det er Thomas ikke. Det er feil. Ok, dette får du også øvd veldig mye på i dette minikurset. Så igjen, sjekk ut lenken nedenfor og så håper jeg å se deg på innsiden av kurset. Og hvis du vil sjekke ut flere videoer om dsetninger, fordi vi har veldig mange typer dsetninger på norsk, så kan du sjekke ut denne spillelisten her.",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.07457627118644068
+  "src": "auto"
  },
  "7bN80yUKmK0": {
   "channel": "Ola Norwegian",
   "lang": "no",
-  "checked": "2026-11-24T05:33:45+00:00",
+  "checked": "2026-11-30T03:27:17+00:00",
   "title": "10 faste uttrykk med \"å legge\" 🇳🇴 tilfeldig generert!",
   "duration": 805,
   "published": "20250813",
@@ -55141,7 +56813,7 @@
     16,
     22,
     5.47,
-    64
+    81
    ],
    [
     "eksempel",
@@ -55152,12 +56824,12 @@
     18
    ],
    [
-    "betyr",
-    "inn, hva betyr det? Jo, å legge inn, det betyr",
-    88,
-    99,
-    5.54,
-    17
+    "faste",
+    "studere noen faste uttrykk på norsk i",
+    6,
+    14,
+    5.23,
+    18
    ],
    [
     "altså",
@@ -55173,31 +56845,31 @@
     6,
     14,
     4.77,
-    16
+    18
    ],
    [
-    "faste",
-    "studere noen faste uttrykk på norsk i",
-    6,
-    14,
-    4.42,
-    12
+    "betyr",
+    "inn, hva betyr det? Jo, å legge inn, det betyr",
+    88,
+    99,
+    4.54,
+    18
    ],
    [
-    "videoen",
-    "av denne videoen tidligere med bare sånn",
-    49,
-    56,
-    4.57,
+    "sant",
+    "ikke sant. Da må jeg add more",
+    280,
+    286,
+    4.27,
+    8
+   ],
+   [
+    "avslutte",
+    "avslutte en telefonsamtale. Eh, jeg ringte henne, men hun bare la på",
+    488,
+    505,
+    4.35,
     5
-   ],
-   [
-    "pluss",
-    "Det neste er legge seg pluss adverb. Hm.",
-    305,
-    312,
-    4.71,
-    4
    ],
    [
     "verb",
@@ -55208,36 +56880,44 @@
     5
    ],
    [
-    "innlagt",
-    "nedlagt, vi har innlagt, vi har vedlagt",
-    735,
-    741,
-    3.99,
-    4
+    "generere",
+    "da skape eh eller eh generere eh disse",
+    63,
+    72,
+    3.6,
+    3
    ],
    [
-    "nedlagt",
-    "nedlagt. Nedlagt.",
-    567,
-    573,
-    3.99,
-    4
-   ],
-   [
-    "ferien",
-    "til ferien. Altså, vi sparer til en",
-    167,
-    171,
-    4.13,
+    "fotballspillere",
+    "ja 35 40 som regel. Fotballspillere",
+    241,
+    249,
+    4.17,
     2
    ],
    [
-    "verbet",
-    "basere oss på verbet å legge i dag. Så",
-    16,
-    22,
-    3.47,
-    8
+    "fabrikk",
+    "fabrikk. Henrik la ned virksomhet",
+    540,
+    552,
+    3.92,
+    2
+   ],
+   [
+    "penger",
+    "eksempel penger. Vi legger av eh litt",
+    159,
+    168,
+    3.44,
+    7
+   ],
+   [
+    "adjektiv",
+    "legger ned og da har vi ofte adjektiv",
+    565,
+    570,
+    3.09,
+    3
    ],
    [
     "add",
@@ -55248,14 +56928,6 @@
     3
    ],
    [
-    "formene",
-    "veldig viktig at vi husker alle formene.",
-    674,
-    678,
-    3.54,
-    2
-   ],
-   [
     "hjulet",
     "to. Vi snurrer hjulet igjen her",
     135,
@@ -55264,12 +56936,28 @@
     2
    ],
    [
+    "verbet",
+    "basere oss på verbet å legge i dag. Så",
+    16,
+    22,
+    2.26,
+    8
+   ],
+   [
+    "nedlagt",
+    "nedlagt. Nedlagt.",
+    567,
+    573,
+    2.98,
+    6
+   ],
+   [
     "snurre",
     "snurre dette lykkehjulet her og vi skal",
     13,
     20,
     2.85,
-    4
+    5
    ],
    [
     "adverb",
@@ -55277,72 +56965,160 @@
     305,
     312,
     2.73,
-    4
-   ],
-   [
-    "preposisjon",
-    "en Det var en preposisjon til vi skal ha",
-    353,
-    361,
-    2.24,
-    3
-   ],
-   [
-    "lykkehjulet",
-    "snurre dette lykkehjulet her og vi skal",
-    13,
-    20,
-    2.26,
-    2
+    5
    ]
   ],
   "kx": [
    [
-    "legger",
-    "eksempel penger. Vi legger av eh litt",
-    159,
-    168,
-    5.32,
-    8
+    "bruker",
+    "opp. Da bruker vi for eksempel å eh si",
+    224,
+    231,
+    5.68,
+    7
    ],
    [
-    "lagt",
-    "Kasper ble lagt inn på lørdag, for eksempel han hadde",
-    109,
-    118,
-    5.28,
-    8
+    "ofte",
+    "er ofte ikke intuitive fordi de ofte er",
+    37,
+    47,
+    5.61,
+    7
    ],
    [
-    "sykehuset",
-    "implisitt på sykehuset, men når de sier",
-    125,
-    130,
-    4.57,
+    "vanlig",
+    "vanlig stemme. Jeg prøvde et helt take",
+    47,
+    53,
+    5.35,
+    7
+   ],
+   [
+    "huske",
+    "Du må huske å bøye verbet. Og det er",
+    675,
+    680,
+    4.97,
+    7
+   ],
+   [
+    "hei",
+    "Hei hei hei og velkommen til dette",
+    0,
+    7,
+    5.3,
+    6
+   ],
+   [
+    "sykehus",
+    "å sende noen til sykehus. Og sende en pasient til en sykehus. Ikke",
+    95,
+    106,
+    4.83,
+    6
+   ],
+   [
+    "pluss",
+    "Det neste er legge seg pluss adverb. Hm.",
+    305,
+    312,
+    4.71,
+    4
+   ],
+   [
+    "planlegge",
+    "eh for eksempel ødelegge og planlegge",
+    705,
+    711,
+    4.3,
+    4
+   ],
+   [
+    "helt",
+    "vanlig stemme. Jeg prøvde et helt take",
+    47,
+    53,
+    4.78,
     3
    ],
    [
-    "avslutte",
-    "avslutte en telefonsamtale. Eh, jeg ringte henne, men hun bare la på",
-    488,
-    505,
-    4.35,
+    "håper",
+    "dag? Jeg håper det. For nå skal vi altså",
+    10,
+    17,
+    4.68,
     3
    ],
    [
-    "hang",
-    "knappen. Jeg legger på, altså hang, hang",
-    482,
-    493,
-    4.09,
+    "drift",
+    "avslutte drift. Avslutte driften i et selskap eller en",
+    535,
+    543,
+    4.67,
+    3
+   ],
+   [
+    "pasient",
+    "Og sende en pasient til en sykehus. Ikke",
+    98,
+    106,
+    4.24,
+    3
+   ],
+   [
+    "kombinere",
+    "vi skal kombinere alle disse preposisjonene og adverbene med verbet å",
+    19,
+    28,
+    3.89,
     2
    ],
    [
-    "setninger",
-    "setninger i kommentarene under videoen. Og da kan du jo bruke enten alle disse",
-    759,
-    770,
-    4.02,
+    "krangel",
+    "åpen krangel med noen, en offentlig",
+    412,
+    419,
+    3.89,
+    2
+   ],
+   [
+    "dagers",
+    "videoen. 30 dagers utfordring om faste",
+    787,
+    793,
+    4.16,
+    1
+   ],
+   [
+    "dropper",
+    "dropper det. Så hei igjen, velkommen.",
+    55,
+    62,
+    4.12,
+    1
+   ],
+   [
+    "non",
+    "noe er gammelt og ikke i drift ikke non",
+    575,
+    582,
+    4.1,
+    1
+   ],
+   [
+    "knappen",
+    "knappen. Jeg legger på, altså hang, hang",
+    482,
+    493,
+    4.03,
+    1
+   ],
+   [
+    "idrettsutøver",
+    "idrettsutøver gjør. Vi sier ikke det om",
+    217,
+    223,
+    3.37,
     2
    ],
    [
@@ -55350,15 +57126,71 @@
     "Vi spinner igjen her og får legge V. Et",
     426,
     435,
-    3.44,
+    3.29,
     2
    ],
    [
-    "uttrykkene",
-    "ulike faste uttrykkene. Så ser du her,",
-    68,
-    74,
-    3.25,
+    "vedlegg",
+    "også ordet vedlegg ikke sant vedlegg",
+    450,
+    457,
+    3.16,
+    2
+   ],
+   [
+    "put",
+    "side. Put aside. Put aside. Eh, for",
+    155,
+    164,
+    3.05,
+    2
+   ],
+   [
+    "tommel",
+    "videoen, gi den en tommel opp og abonner",
+    792,
+    797,
+    3.51,
+    1
+   ],
+   [
+    "interessert",
+    "også nevne at hvis du er interessert i å",
+    774,
+    779,
+    3.49,
+    1
+   ],
+   [
+    "preposisjon",
+    "en Det var en preposisjon til vi skal ha",
+    353,
+    361,
+    2.24,
+    4
+   ],
+   [
+    "adjektiver",
+    "Eh, og vi har også adjektiver som vi",
+    724,
+    730,
+    2.85,
+    2
+   ],
+   [
+    "intuitive",
+    "er ofte ikke intuitive fordi de ofte er",
+    37,
+    47,
+    2.63,
+    2
+   ],
+   [
+    "fabrikker",
+    "nedlagt det er mange nedlagte fabrikker",
+    581,
+    587,
+    2.4,
     2
    ],
    [
@@ -55378,16 +57210,18 @@
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.07990867579908675,
+  "vocv": 2,
   "tx": "Hei hei hei og velkommen til dette lingvistiske kasinoet. Er du klar for å studere noen faste uttrykk på norsk i dag? Jeg håper det. For nå skal vi altså snurre dette lykkehjulet her og vi skal basere oss på verbet å legge i dag. Så vi skal kombinere alle disse preposisjonene og adverbene med verbet å legge. Og med faste uttrykk så mener jeg altså at vi skaper nye betydninger av verbet på en måte som et verb. Derfor kan vi også kalle det et fraseverb eller partikkelverb. Og veldig viktig, disse er ofte ikke intuitive fordi de ofte er ganske idiomatiske og abstrakte. Og kanskje jeg nå skal … Vi skal nå snurre på dette. Og så skal vi kombinere det med dette verbet og legge legge et veldig viktig verb på norsk som vi kan ha mange faste uttrykk med. Så det første vi har her er legge inn. Legge inn, hva betyr det? Jo, å legge inn, det betyr å sende noen til sykehus. Og sende en pasient til en sykehus. Ikke en lege, men en pasient. pasient til sykehus. For eksempel ehm Kasper ble lagt inn på lørdag, for eksempel han hadde influensa og han måtte legges inn han ble lagt inn. Eh legen bestemte seg for å legge inn Kasper. Legge inn og det er jo implisitt på sykehuset, men når de sier … Altså, vi sparer til en ferien vi skal ha til Gran Canaria for eksempel. Da må vi legge av litt penger hver mån. Legger du av penger. Det kan være smart å legge av litt penger når man har litt til overs. Legge opp er neste her. Hva blir det? Jo, det blir eh åslutte en idrettskarriere. Så vi sier for eksempel at Cristiano Ronaldo han har ikke lagt opp enå. Selv om han er 40 år. Er han 40 år allerede? Jeg tror han er eh 39 eller 40. Så han har enda ikke lagt opp. Ok. som legge opp. Det er det en idrettsutøver gjør. Vi sier ikke det om for eksempel en direktør i et selskap. Eh, vi kan ikke si … det enklere å bare gi den engelske oversettelsen to add. Jeg vil legge til ekstra informasjon eller for eksempel jeg vil legge til flere Mm. Ja. Ekstra informasjon i e-posten for eksempel. Altså jeg vil legge til flere detaljer for eksempel ikke sant. Da må jeg add more information. veldig viktig fast uttrykk å legge. Og fra å legge til så har vi jo også tillegg, ikke sant? Vi har dette her i i tillegg kjempevanlig en kjempevanlig frase som du må kunne in addition, ikke sant? Tillegg det kommer fra legge til. Det neste er legge seg pluss adverb. Hm. Da må vi tenke ut et verb som vi kan … vil ikke kalle det et fast uttrykk fordi det er eh det er ikke idiomatisk. Det er noe du kan forstå intuitivt. Så det er på en måte ikke helt det samme som faste uttrykk. Eh legge seg til. Vent litt. Det var ikke en Det var ikke en Det var en preposisjon til vi skal ha et adverb. Legge seg ut. Legge seg ut. Det betyr det kan bety to ting. Det betyr å legge på seg og legge på seg for eksempel Ronaldinho igjen. Er det fotball hvis det er noen som husker Ronaldinho, fotballspilleren fra Brasil. Han la seg litt ut i slutten av karrieren før han la opp. La seg ut før han la opp. Her har vi … seg pluss adverb. Vi spinner igjen her og får legge V. Et veldig viktig fast uttrykk også. Å legge V noe. Og legge V det betyr to attach. Så jeg legger ved CV og søknad i e-posten for eksempel. Og fra ved fra å legge ved så har vi også ordet vedlegg ikke sant vedlegg attachment ikke sant der ser du hvordan dette partikkelverbet fungerer og vi kan lage nye ord i andre ordklasser men det kommer altså fra dette verbet å legge ved vi spinner igjen. Og her får vi på. Legge på. Hva betyr det? Vi kan lage en ny slide her og legge på. legge på. Det er det vi gjør med telefonen når vi trykker på … denne lille seansen. Jeg håper det er gøy å generere litt tilfeldig faste uttrykk. Det neste er å legge ned. Legge ned. Ja vel. Hva betyr det? Jo, det betyr å avslutte drift. Avslutte driften i et selskap eller en fabrikk. Henrik la ned virksomhet etter eh å ha fått økonomiske problemer. Så han hadde et selskap, men han avsluttet eh det selskapet fordi han klarte ikke. Ofte sier vi at en fabrikk legger ned og da har vi ofte adjektiv nedlagt. Nedlagt. kjempevanlig et kjempevanlig adjektiv da som betyr at noe er gammelt og ikke i drift ikke non operational ikke sant nedlagt det er mange … noe av det samme for eksempel som vi så på allerede, legge seg ut, det betyr det samme som å legge på seg. Å legge på seg så Men dette er litt vanligere å si. Legge på seg er vanligere å bruke når man går opp i vekt. Gå opp i vekt. Marianne hadde lagt på seg etter sommeren. Læreren kunne si at Marianne, oi, hun hadde lagt på seg veldig. Det betyr hun hadde blitt litt større, litt tykkere. Ok, så det er veldig vanlig å si legge på seg. Greit, da er vi ferdig med den. Og jeg ville bare nevne til slutt da at når vi bruker dette verbet å legge, så er det veldig viktig at vi husker alle formene. … Det er sikkert 30 40 veldig vanlige faste uttrykk med å legge som vi bruker. Og i tillegg så er det jo noen ord som eh for eksempel ødelegge og planlegge som også får de samme bøyningsmønstrene. Så vi har da ødelegge, ødelegger, ødel ødelagt, planlegge, planlegger, planla, har planlagt. Og vi har også flere andre verb som slutter med legge. Og da har vi naturligvis de samme bøyningsformene. Ok. Eh, og vi har også adjektiver som vi allerede har kommentert, som vi veldig ofte finner. Og disse disse adjektivene kommer ofte fra disse partikkelverbene. Legge ned. Da får vi adjektiveret … i kommentarene under videoen. Og da kan du jo bruke enten alle disse faste uttrykkene eller et av dem. Og så skal jeg gladelig kommentere dine setninger. Og så må jeg selvfølgelig også nevne at hvis du er interessert i å lære 230 sånne fraseverb i kontekst, så har jeg et kurs eh om dette. Eh og du kan da finne linket i beskrivelsen under videoen. 30 dagers utfordring om faste uttrykk. Og selvfølgelig hvis du likte videoen, gi den en tommel opp og abonner på kanalen. Og hvis du vil utforske flere tilfeldig genererte faste uttrykk sammen med meg, så kan du sjekke ut denne videoen her. M",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.08333333333333333
+  "src": "auto"
  },
  "LgZXXg2INmg": {
   "channel": "Ola Norwegian",
   "lang": "no",
-  "checked": "2026-11-24T05:33:52+00:00",
+  "checked": "2026-11-30T03:27:21+00:00",
   "title": "DET-setninger: UTBRYTING",
   "duration": 564,
   "published": "20250724",
@@ -55413,7 +57247,7 @@
     "bøker om kvelden. Det er en nøytral",
     77,
     82,
-    4.91,
+    5.46,
     23
    ],
    [
@@ -55430,7 +57264,23 @@
     49,
     55,
     5.46,
-    16
+    19
+   ],
+   [
+    "setningen",
+    "sant på en bestemt ting i setningen. Eh",
+    22,
+    28,
+    4.24,
+    27
+   ],
+   [
+    "sant",
+    "sant på en bestemt ting i setningen. Eh",
+    22,
+    28,
+    4.27,
+    15
    ],
    [
     "lege",
@@ -55441,52 +57291,20 @@
     7
    ],
    [
-    "videoen",
-    "Hallo alle sammen. I denne videoen skal",
-    0,
-    6,
-    4.57,
-    6
+    "trenger",
+    "fokuserer på det, da trenger vi ikke som",
+    216,
+    222,
+    4.39,
+    5
    ],
    [
-    "setning",
-    "setning. Altså vi har noe vi fokuserer",
-    16,
-    23,
-    4.24,
-    6
-   ],
-   [
-    "that",
-    "was yesterday that we traveled. It was",
-    286,
-    291,
-    4.51,
+    "objektet",
+    "objektet. Vi kan også fokusere på andre eh ting i",
+    235,
+    245,
+    3.74,
     4
-   ],
-   [
-    "setningen",
-    "sant på en bestemt ting i setningen. Eh",
-    22,
-    28,
-    4.19,
-    15
-   ],
-   [
-    "setninger",
-    "videoen. Men da kan vi få setninger slik",
-    47,
-    52,
-    4.02,
-    4
-   ],
-   [
-    "egentlige",
-    "egentlige subjektet i setningen. Ok. Se",
-    149,
-    156,
-    4.06,
-    3
    ],
    [
     "was",
@@ -55497,35 +57315,11 @@
     2
    ],
    [
-    "verbet",
-    "verbet kommer foran subjektet. Så det",
-    41,
-    48,
-    3.47,
-    7
-   ],
-   [
-    "subjekt",
-    "det som et foreløpig subjekt, preliminary subject. Og jeg er det",
-    143,
-    154,
-    3.1,
-    7
-   ],
-   [
-    "objektet",
-    "objektet. Vi kan også fokusere på andre eh ting i",
-    235,
-    245,
-    3.53,
-    3
-   ],
-   [
-    "magasiner",
-    "aviser eller magasiner, ikke sant? Eller",
-    104,
-    111,
-    3.5,
+    "elementene",
+    "alle elementene, så jeg håper du forstår",
+    524,
+    529,
+    4.01,
     2
    ],
    [
@@ -55533,82 +57327,8 @@
     "verbet kommer foran subjektet. Så det",
     41,
     48,
-    2.94,
-    10
-   ],
-   [
-    "intonasjon",
-    "norsk? Jo, vi kan jo bruke intonasjon.",
-    69,
-    76,
-    2.47,
-    2
-   ],
-   [
-    "yesterday",
-    "was yesterday that we traveled. It was",
-    286,
-    291,
-    2.39,
-    2
-   ],
-   [
-    "spørreord",
-    "kan gjøre dette med spørreord også. Nå",
-    367,
-    372,
-    2.23,
-    2
-   ]
-  ],
-  "kx": [
-   [
-    "sant",
-    "sant på en bestemt ting i setningen. Eh",
-    22,
-    28,
-    5.17,
-    15
-   ],
-   [
-    "altså",
-    "setning. Altså vi har noe vi fokuserer",
-    16,
-    23,
-    5.52,
-    7
-   ],
-   [
-    "hunden",
-    "er et subjekt. Ok. Hunden spiste",
-    181,
-    185,
-    4.66,
-    3
-   ],
-   [
-    "foreløpig",
-    "det som et foreløpig subjekt, preliminary subject. Og jeg er det",
-    143,
-    154,
-    4.6,
-    3
-   ],
-   [
-    "elementene",
-    "alle elementene, så jeg håper du forstår",
-    524,
-    529,
-    3.76,
-    2
-   ],
-   [
-    "framfor",
-    "vekt på noe framfor noe annet i en",
-    12,
-    19,
-    4.19,
-    1
+    3.1,
+    17
    ],
    [
     "formulere",
@@ -55627,12 +57347,246 @@
     2
    ],
    [
+    "verbet",
+    "verbet kommer foran subjektet. Så det",
+    41,
+    48,
+    2.26,
+    7
+   ],
+   [
     "predikat",
     "det er? Jo, det heter predikat,",
     257,
     263,
     2.1,
+    4
+   ],
+   [
+    "intonasjon",
+    "norsk? Jo, vi kan jo bruke intonasjon.",
+    69,
+    76,
+    2.47,
     2
+   ],
+   [
+    "yesterday",
+    "was yesterday that we traveled. It was",
+    286,
+    291,
+    2.39,
+    2
+   ]
+  ],
+  "kx": [
+   [
+    "bruker",
+    "dsetning som vi bruker når vi skal legge",
+    9,
+    17,
+    5.68,
+    9
+   ],
+   [
+    "altså",
+    "setning. Altså vi har noe vi fokuserer",
+    16,
+    23,
+    5.52,
+    7
+   ],
+   [
+    "nummer",
+    "nummer to. Eh, setningen er da er, ikke",
+    312,
+    320,
+    4.95,
+    7
+   ],
+   [
+    "plass",
+    "Så må vi her sette verbet på plass",
+    310,
+    316,
+    5.57,
+    6
+   ],
+   [
+    "fly",
+    "lege. Eller det er et fly. Det er det",
+    188,
+    195,
+    5.02,
+    6
+   ],
+   [
+    "videoen",
+    "Hallo alle sammen. I denne videoen skal",
+    0,
+    6,
+    4.87,
+    6
+   ],
+   [
+    "håper",
+    "Ok. Henger du med så langt? Håper det.",
+    274,
+    281,
+    4.68,
+    4
+   ],
+   [
+    "betyr",
+    "betyr det at det er ikke det er jeg, det",
+    86,
+    92,
+    4.54,
+    4
+   ],
+   [
+    "that",
+    "was yesterday that we traveled. It was",
+    286,
+    291,
+    4.51,
+    4
+   ],
+   [
+    "fokuserer",
+    "setning. Altså vi har noe vi fokuserer",
+    16,
+    23,
+    4.35,
+    4
+   ],
+   [
+    "spesielt",
+    "på disse setningene. Spesielt da når",
+    39,
+    45,
+    4.72,
+    3
+   ],
+   [
+    "hunden",
+    "er et subjekt. Ok. Hunden spiste",
+    181,
+    185,
+    4.71,
+    3
+   ],
+   [
+    "framfor",
+    "vekt på noe framfor noe annet i en",
+    12,
+    19,
+    4.19,
+    1
+   ],
+   [
+    "midnatt",
+    "kvelden? Er det klokka 11 eller midnatt",
+    389,
+    394,
+    4.13,
+    1
+   ],
+   [
+    "teoretisk",
+    "litt teoretisk, men som sagt, det er jo det er jo en",
+    513,
+    522,
+    4.12,
+    1
+   ],
+   [
+    "strukturen",
+    "Og du vil forstå strukturen i setningen.",
+    64,
+    70,
+    4.11,
+    1
+   ],
+   [
+    "nøytral",
+    "bøker om kvelden. Det er en nøytral",
+    77,
+    82,
+    4.09,
+    1
+   ],
+   [
+    "heter",
+    "det er? Jo, det heter predikat,",
+    257,
+    263,
+    4.02,
+    1
+   ],
+   [
+    "refererer",
+    "refererer her til Lamborghini. Men jeg",
+    453,
+    457,
+    3.57,
+    1
+   ],
+   [
+    "fremhever",
+    "fremhever alle elementene eh i de fem setningene du ser. Så for",
+    537,
+    546,
+    3.51,
+    1
+   ],
+   [
+    "settingen",
+    "Hvis vi starter settingen med ofte, da",
+    304,
+    311,
+    3.43,
+    1
+   ],
+   [
+    "abonner",
+    "selvfølgelig abonner på kanalen hvis du",
+    553,
+    558,
+    3.36,
+    1
+   ],
+   [
+    "lampe",
+    "kvelden? Altså bruker du lampe eller lys",
+    380,
+    387,
+    3.33,
+    1
+   ],
+   [
+    "grammatiske",
+    "grammatiske subjektet, ikke sant? Fordi det er veldig viktig at vi husker at",
+    331,
+    339,
+    3.06,
+    1
+   ],
+   [
+    "spørreord",
+    "kan gjøre dette med spørreord også. Nå",
+    367,
+    372,
+    2.23,
+    2
+   ],
+   [
+    "spillelisten",
+    "du sjekke ut denne spillelisten her. ።",
+    561,
+    566,
+    2.97,
+    1
    ],
    [
     "ehm",
@@ -55641,18 +57595,36 @@
     489,
     2.95,
     1
+   ],
+   [
+    "subject",
+    "preliminary subject. Og jeg er det",
+    146,
+    154,
+    2.73,
+    1
+   ],
+   [
+    "hodelykt",
+    "eller starinlys eller hodelykt eller hva",
+    383,
+    390,
+    2.29,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.06328279499011207,
+  "vocv": 2,
   "tx": "Hallo alle sammen. I denne videoen skal vi se på å diskutere utbrytingssetninger. Utbrytingssetninger det er en type dsetning som vi bruker når vi skal legge vekt på noe framfor noe annet i en setning. Altså vi har noe vi fokuserer mer på. Noe som får ekstra fokus ikke sant på en bestemt ting i setningen. Eh utbrytingssetninger er ekstremt vanlige på norsk. Og hvis du vil høres mer norsk ut når du snakker, så må du også bruke disse. Eh, og det er også litt nyttig å studere de litt mer avanserte eksemplene på disse setningene. Spesielt da når verbet kommer foran subjektet. Så det skal vi gjøre … oss nordmenn å si. Og du vil forstå strukturen i setningen. Men hvordan legger vi vekt på noe på norsk? Jo, vi kan jo bruke intonasjon. Det er en ting vi kan gjøre, ikke sant? Hvis du har en setning her, jeg leser bøker om kvelden. Det er en nøytral setning. Her har vi ikke trykk på noe spesielt ord. Men hvis du sier for eksempel jeg leser bøker om kvelden så betyr det at det er ikke det er jeg, det er ikke du for eksempel eller jeg leser bøker om kvelden. Det betyr at jeg ikke brenner bøker. Jeg skriver ikke bøker, men jeg jeg leser dem, ikke sant? Eller hvis jeg sier jeg leser bøker om … legge ekstra vekt på noe med å bruke en med en utbrytingssetning. Så nå viste jeg deg eksempler på intonasjon, men veldig ofte gjør vi i steden dette med utbrytingssetninger. For eksempel da med denne setningen jeg leser bøker om kvelden, så kan du isteden si det er jeg som leser bøker om kvelden, altså ikke sønnen min. I denne setningen så fungerer det. Ser du det første ordet det som et foreløpig subjekt, preliminary subject. Og jeg er det egentlige subjektet i setningen. Ok. Se her når det er subjektet i originalsetningen, ikke sant? Jeg leser bøker om kvelden. Det er originalsetningen. … Vi bruker sånn fordi det er Marianne som er et subjekt. Ok. Hunden spiste smørret. Det var hunden som spiste smørret. Han er lege. Det er han som er lege. Eller det er et fly. Det er det som er et fly. Ja. Hvis du peker på to objekter så er det sånn det er en båt, det er et fly og så kan Ja, det er ikke det som er et fly. Det er det som er et fly for eksempel. Men hvis vi legger vekt på andre deler av setningen, for eksempel bøker. Hvis vi går tilbake til den første setningen. Bøker er da setningsobjektet i denne setningen eller om kvelden. Det er setningsadverbial. Hvis vi lager … er feil. Fordi det er ikke subjektet vi fokuserer på. Det er objektet. Vi kan også fokusere på andre eh ting i setningen. Det var meg Marianne ringte. Meg er objektet. Ingen som eller det var smørret hunden spiste. Smørret er objektet også. Eller det er lege han er. Eh hvis vi sier han er lege. Vet du hva hva lege er? Hvilket eh settingselement det er? Jo, det heter predikat, men fortsatt ikke subjekt. Så vi kan ikke si det er lege som han er. Det er lege han er. Vi har ikke fokus på subjektet eller det er et fly. Det er altså ikke et helikopter, ikke en båt for eksempel. Det er også et … yesterday that we\", ikke sant? Det var i går vi reiste og videre. Eh, ofte bruker vi utbrytingssetninger med verbet foran subjektet også. Altså subjektverb, invasjon. For eksempel. Ofte er det jeg som leser bøker om kvelden. Hvis vi starter settingen med ofte, da er dette en setningsadverbial. Så må vi her sette verbet på plass nummer to. Eh, setningen er da er, ikke sant? Eller verbet er da er. Foreløpig subjekt, det må da komme etter verbet på plass nummer 3. Det eh men det er fortsatt en utbrytingssetning. Eh og det egentlige subjektet. Jeg kommer da på plass nummer 4 etter det … utbrytingssetninger. Eh, det er nesten like vanlig som å formulere standard spørsmålsformuleringer. For eksempel, er det du som leser bøker om kvelden? Er det bøker du leser om kvelden eller magasiner? Ikke sant? Eller er det om kvelden du leser bøker eller om morgenen? Ikke sant? Eller vi kan gjøre dette med spørreord også. Nå viste jeg deg og nei spørsmål, men vi kan også gjøre dette med spørreord. Hva er det du leser om kvelden? Eller hvem er det som leser om kvelden? Eller hvordan er det du leser om kvelden? Altså bruker du lampe eller lys eller starinlys eller … spørsmål. Ok. Ok. La oss si vi to, du og jeg, vi går nedover på gata. Kanskje ikke i Oslo, for der er det ikke så mange sånne biler, men i Monte Carlo, for eksempel. Og så ser eh eh så ser du en eh en bil. Det er en Lamborghini. Og så spør du meg, \"Hei, Ola, hvilken bil er det? Og så sier jeg det er en Lamborghini. Og så sier du eh ok er du sikker du tror det er en Ferrari eller noe sånt? Og så sier jeg ja det er en Lamborghini det er. Men jeg har allerede sagt ordet Lamborghini så isteden for å si ja det er en Lamborghini det er så sier jeg ja det er det det er. Fordi dette ordet det. Og da … da på plass nummer 1 verbet. Plass nummer 2 foreløpig subjekt som vi trenger i utbrytingssetninger. 3. Det er det egentlige subjektet som that, men det er det jeg snakket om at vi si vi trenger ikke å si Lamborghini fordi det er allerede implisitt. Og ehm vi trenger ikke som fordi vi har her fokus på det som er predikatet i setningen. Lamborghini eller det er her predikatet i setningen. Og eh nummer 4, den tredje DN her er da subjekt ledsetningen. Så da kan vi altså finne den setningen. Er det det det er dette? Er en helt naturlig setning for oss, men det ser jo veldig rart ut når vi … du forstår litt. I beskrivelsen under videoen så ser du fem setninger som du kan øve deg med med å lage utbrytingssettinger. Du kan skrive dem for eksempel i kommentarfeltet. Og da vil jeg at du fremhever alle elementene eh i de fem setningene du ser. Så for eksempel Maria så en film er originalsetningen. Da kan du skrive det var Maria som så en film for eksempel. Ok, det var det. Lik og del videoen hvis den var til hjelp for deg. Og selvfølgelig abonner på kanalen hvis du likte denne videoen. Og hvis du vil lære mer om ulike typer D setninger, så kan du sjekke ut denne spillelisten her. ።",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.06974637681159421
+  "src": "auto"
  },
  "wzVpB_Sd3cE": {
   "channel": "Ola Norwegian",
   "lang": "no",
-  "checked": "2026-11-24T05:34:03+00:00",
+  "checked": "2026-11-30T03:27:32+00:00",
   "title": "The year as a circle and time visualized | Intermediate Norwegian listening practice",
   "duration": 588,
   "published": "20250604",
@@ -55666,12 +57638,12 @@
   "tokens": 1453,
   "kw": [
    [
-    "året",
-    "eh og nummer to eh hvordan året er en analogi",
-    53,
-    59,
-    5.39,
-    15
+    "måte",
+    "denne sirkelen eller eh denne progresjonen på en måte går mot klokka",
+    130,
+    138,
+    5.48,
+    14
    ],
    [
     "liksom",
@@ -55682,35 +57654,43 @@
     14
    ],
    [
-    "klokka",
-    "denne sirkelen eller eh denne progresjonen på en måte går mot klokka",
-    130,
-    138,
-    4.82,
-    11
+    "kommer",
+    "visualisering av året men så kommer jeg på at det er jo ingen logikk i at",
+    176,
+    180,
+    5.74,
+    10
    ],
    [
-    "måte",
-    "denne sirkelen eller eh denne progresjonen på en måte går mot klokka",
-    130,
-    138,
-    5.48,
-    9
-   ],
-   [
-    "vinteren",
-    "jeg visualiserer året på eh det er med vinteren på",
-    106,
-    113,
-    4.58,
-    8
+    "tenkte",
+    "hallo hallo alle sammen og velkommen til min kanal i dag tenkte jeg å prate litt",
+    0,
+    9,
+    5.41,
+    10
    ],
    [
     "helgen",
     "i helgen eh og det betyr at for mange så er helgen noe man ser fram til man",
     296,
     303,
-    4.64,
+    4.55,
+    10
+   ],
+   [
+    "vinteren",
+    "jeg visualiserer året på eh det er med vinteren på",
+    106,
+    113,
+    4.62,
+    8
+   ],
+   [
+    "hele",
+    "liksom man ser fram til høken at nå er det nesten helg og nå har man hele",
+    314,
+    318,
+    4.78,
     7
    ],
    [
@@ -55718,16 +57698,16 @@
     "toppen og sommeren nederst eller jeg kan si vinteren øverst og sommeren nederst",
     112,
     122,
-    4.21,
+    4.39,
     6
    ],
    [
-    "mandag",
-    "er det jo mandag til fredag ikke sant det er jo da man jobber og så er det fri",
-    293,
-    297,
-    4.74,
-    4
+    "klokka",
+    "denne sirkelen eller eh denne progresjonen på en måte går mot klokka",
+    130,
+    138,
+    3.97,
+    14
    ],
    [
     "sirkel",
@@ -55735,23 +57715,15 @@
     35,
     43,
     3.95,
-    7
+    9
    ],
    [
-    "nederst",
-    "toppen og sommeren nederst eller jeg kan si vinteren øverst og sommeren nederst",
-    112,
-    122,
-    4.13,
-    5
-   ],
-   [
-    "klokke",
-    "juli jul det er på en måte litt sånn som klokka på en klokke liksom og så har du",
-    249,
-    259,
-    3.97,
-    3
+    "spesifikke",
+    "eh jeg tenkte å snakke om to spesifikke ting det ene er hvordan jeg personlig og",
+    21,
+    29,
+    4.02,
+    2
    ],
    [
     "klok",
@@ -55767,15 +57739,15 @@
     365,
     372,
     3.54,
-    2
+    3
    ],
    [
     "visualiserer",
     "visualiserer tid hvordan vi visualiserer tid",
     14,
     22,
-    2.16,
-    11
+    2.62,
+    13
    ],
    [
     "ehm",
@@ -55804,6 +57776,14 @@
   ],
   "kx": [
    [
+    "uke",
+    "til en uke fordi eh nå er vi i mai og for meg",
+    58,
+    65,
+    5.24,
+    9
+   ],
+   [
     "sånn",
     "hvorfor har jeg det sånn jeg aner ikke jeg har ikke peiling på hvorfor jeg gjør",
     150,
@@ -55820,11 +57800,59 @@
     8
    ],
    [
-    "merker",
-    "liksom å eh nærme seg slutten ikke sant du merker i mars at eh det begynner å",
-    492,
-    500,
-    4.66,
+    "altså",
+    "sirkel altså et år 365 dager ser jeg på i hodet mitt som en sirkel så nå når jeg",
+    35,
+    43,
+    5.52,
+    7
+   ],
+   [
+    "begynner",
+    "kanskje mai og første halvdel av juni til liksom sommerferien begynner hvis",
+    383,
+    389,
+    5.2,
+    7
+   ],
+   [
+    "sommeren",
+    "toppen og sommeren nederst eller jeg kan si vinteren øverst og sommeren nederst",
+    112,
+    122,
+    5.01,
+    7
+   ],
+   [
+    "sant",
+    "mellom altså Citt eller eh midtpunktet av de månedene er jo 15 januar ikke sant",
+    234,
+    244,
+    4.27,
+    6
+   ],
+   [
+    "nederst",
+    "toppen og sommeren nederst eller jeg kan si vinteren øverst og sommeren nederst",
+    112,
+    122,
+    4.29,
+    5
+   ],
+   [
+    "mandag",
+    "er det jo mandag til fredag ikke sant det er jo da man jobber og så er det fri",
+    293,
+    297,
+    4.74,
+    4
+   ],
+   [
+    "spesielt",
+    "uke ehm fordi spesielt da når man går på skolen og når man har en vanlig jobb så",
+    286,
+    294,
+    4.72,
     3
    ],
    [
@@ -55836,35 +57864,67 @@
     3
    ],
    [
-    "sirkelen",
-    "den sirkelen så jeg tenkte jeg ville fortelle hvordan jeg visualiserer dette",
-    47,
-    54,
-    3.62,
-    2
+    "høsten",
+    "eh og på venstre side så har vi våren og på høyre side har vi høsten det betyr at",
+    121,
+    131,
+    4.63,
+    3
    ],
    [
-    "månedene",
-    "mellom altså Citt eller eh midtpunktet av de månedene er jo 15 januar ikke sant",
-    234,
-    244,
-    4.13,
+    "bursdag",
+    "godt jeg har bursdag i august selv eh men jeg har aldri likt august og jeg",
+    424,
+    430,
+    4.12,
     1
    ],
    [
-    "perspektivet",
-    "man går på skolen hvis man tenker på fra perspektivet til den som går på skolen",
-    388,
-    394,
-    3.54,
+    "halvdel",
+    "kanskje mai og første halvdel av juni til liksom sommerferien begynner hvis",
+    383,
+    389,
+    4.05,
     1
    ],
    [
-    "fredagen",
-    "oppleve det du gleder deg til så fredagen er for veldig mange en eh en",
-    333,
-    340,
-    3.48,
+    "logikk",
+    "visualisering av året men så kommer jeg på at det er jo ingen logikk i at",
+    176,
+    180,
+    4.05,
+    1
+   ],
+   [
+    "tunnelen",
+    "seg du begynner å se helgen eh du begynner å se lyset i enden av tunnelen",
+    512,
+    518,
+    4.04,
+    1
+   ],
+   [
+    "hjørnet",
+    "er like rundt hjørnet det er liksom siste innspurt nå",
+    371,
+    377,
+    3.97,
+    1
+   ],
+   [
+    "kjernen",
+    "helgen foran seg så hele hele kjernen hele essensen er på en måte at du har",
+    317,
+    323,
+    3.88,
+    1
+   ],
+   [
+    "progresjonen",
+    "denne sirkelen eller eh denne progresjonen på en måte går mot klokka",
+    130,
+    138,
+    3.43,
     1
    ],
    [
@@ -55872,15 +57932,7 @@
     "helgen foran seg så hele hele kjernen hele essensen er på en måte at du har",
     317,
     323,
-    3.42,
-    1
-   ],
-   [
-    "hoveddelen",
-    "viktigste altså hoveddelen her er eh om hvordan året visualiseres så eh har du",
-    70,
-    80,
-    3.22,
+    3.11,
     1
    ],
    [
@@ -55896,7 +57948,23 @@
     "mellom altså Citt eller eh midtpunktet av de månedene er jo 15 januar ikke sant",
     234,
     244,
-    2.92,
+    3.02,
+    1
+   ],
+   [
+    "snart",
+    "nå kommer snart høsten altså akkurat som søndag nå kommer snart mandag ja det er",
+    435,
+    441,
+    2.72,
+    2
+   ],
+   [
+    "spillelisten",
+    "lyttetrening på norsk så kan du sjekke ut denne spillelisten her",
+    582,
+    590,
+    2.97,
     1
    ],
    [
@@ -55906,13 +57974,39 @@
     493,
     2.84,
     1
+   ],
+   [
+    "sommerdagen",
+    "og eh den midterste sommerdagen det blir jo da også 15",
+    243,
+    250,
+    2.82,
+    1
+   ],
+   [
+    "innspurt",
+    "er like rundt hjørnet det er liksom siste innspurt nå",
+    371,
+    377,
+    2.76,
+    1
+   ],
+   [
+    "oval",
+    "perfekt sirkel for noen er den kanskje mer oval eh jeg vet ikke eh men jeg tror",
+    93,
+    98,
+    2.72,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.04410751206064783,
+  "vocv": 2,
   "tx": "hallo hallo alle sammen og velkommen til min kanal i dag tenkte jeg å prate litt om et tema som jeg synes er litt fascinerende nemlig hvordan vi visualiserer tid hvordan vi visualiserer tid eh jeg tenkte å snakke om to spesifikke ting det ene er hvordan jeg personlig og jeg vet mange andre også hvordan jeg personlig eh visualiserer et år som en sirkel altså et år 365 dager ser jeg på i hodet mitt som en sirkel så nå når jeg lager denne videoen så er det mai og da er jeg liksom på et spesifikt punkt på den sirkelen så jeg tenkte jeg ville fortelle hvordan jeg visualiserer dette eh og nummer to … bare å nevne det også men eh det det viktigste altså hoveddelen her er eh om hvordan året visualiseres så eh har du det på samme måten at året liksom er en sirkel eller hvordan visualiserer du et år fordi for meg så er året som sagt en ganske ja jeg vil si det en ganske perfekt sirkel for noen er den kanskje mer oval eh jeg vet ikke eh men jeg tror de fleste har en sirkel og det som er interessant er at eh mitt år altså måten jeg visualiserer året på eh det er med vinteren på toppen og sommeren nederst eller jeg kan si vinteren øverst og sommeren nederst eh og på venstre side så har vi … mot klokka på norsk sier vi at noe går med klokka eller mot klokka og året mitt altså måten jeg visualiserer året det er mot klokka hvorfor har jeg det sånn jeg aner ikke jeg har ikke peiling på hvorfor jeg gjør det men det er bare noe jeg helt automatisk gjør og det var ikke noe jeg var bevisst på at jeg gjorde før for noen få år siden og så begynte jeg å tenke sånn ser andre på året på samme måte som meg eller gjør andre ikke det jeg tenkte det ville være veldig rart hvis noen andre ikke hadde samme visualisering av året men så kommer jeg på at det er jo ingen logikk i at vinteren skal … men at kanskje sommeren er øverst og vinteren er nederst og at dette går med klokka og de synes det er veldig rart at jeg sier at eh for meg så går det mot klokka så det er jo ingen fasit på dette så jeg tenkte bare jeg ville fortelle om det at ehm mitt år det går mot klokka og med vinteren øverst så det betyr at på en måte ehm så er for for meg så er 15 januar og 15 juli det som er på toppen og det som er nederst fordi jeg tenker liksom at det er tre vintermåneder på toppen og da må de på en måte være helt øverst og midt på vinteren altså midt mellom altså Citt eller eh midtpunktet av de … en måte litt sånn som klokka på en klokke liksom og så har du oktober det er liksom klokka 3 på en klokke og så er det som sagt 15 juli det er klok på en klokke og så er eh kanskje 15 april det er kanskje klok 9 ikke sant så det er mitt vår det er sånn jeg visualiserer det så det var det ene jeg ville fortelle om det andre jeg vil fortelle om det er hvordan eh året kan ses på eller for meg så er året litt som en uke ehm fordi spesielt da når man går på skolen og når man har en vanlig jobb så er det jo mandag til fredag ikke sant det er jo da man jobber og så er det fri i helgen eh og det … så er jo fredag ofte den beste dagen fordi liksom man ser fram til høken at nå er det nesten helg og nå har man hele helgen foran seg så hele hele kjernen hele essensen er på en måte at du har alt foran deg og det er noe med at når vi har alt har noe foran oss n når vi gleder oss til noe det er nesten enda bedre enn å oppleve det du gleder deg til så fredagen er for veldig mange en eh en veldig bra dag det er deres favoritt kanskje din også jeg vet ikke eh og det var definitivt min favorittdag også da jeg gikk på skolen spesielt eh og det er jo litt det samme med året så poenget mitt … kommer nå ikke sant det er rett før sommeren ok det er fortsatt ikke sommerferie det er fortsatt eh ikke helg men du vet at den er like rundt hjørnet det er liksom siste innspurt nå og da kan man si at for meg så er RFAL så er så er mai akkurat som fredag eh kanskje mai og første halvdel av juni til liksom sommerferien begynner hvis man går på skolen hvis man tenker på fra perspektivet til den som går på skolen og så er juli lørdag hvert fall i Norge så har vi jo sommerferie mest i juli og et par uker i juni et par uker i august men det er juli som liksom er lørdagen fordi da har man fri … egentlig liker ganske godt jeg har bursdag i august selv eh men jeg har aldri likt august og jeg likte ikke august da jeg var yngre fordi det var liksom en sånn påminnelse om at nå kommer snart høsten altså akkurat som søndag nå kommer snart mandag ja det er fortsatt helg ja det er fortsatt sommer men du vet liksom at det er det er ikke lenge nå før dette er over før moroa er over som vi sier så august det er søndag og så kommer september det er mandag åpenbart kanskje oktober også er mandag eh og så er eh november en tirsdag ok desember er litt unntak fordi du har jo ikke en sånn … så kommer januar februar vi kan se på januar og februar som onsdag er du enig og så er eh mars og april en torsdag en tors på torsdag begynner det liksom å eh nærme seg slutten ikke sant du merker i mars at eh det begynner å bli litt varmere i været du merker at det blir lysere du merker at ok nå kommer våren og akkurat på samme måte så kommer begynner liksom helgen å nærme seg du begynner å se helgen eh du begynner å se lyset i enden av tunnelen på en torsdag og så er det mai igjen og da er det fredag ikke sant og så kommer lørdag så dette er egentlig sånn jeg tenker på uka som en analogi … for deg er det en firkant er det en trekant eh går den med eller mot klokka eh er sommeren nederst eller øverst er vinteren hvor er vinteren hvor er høsten hvor er våren ehm eller har du andre måter å visualisere tid på en uke for eksempel er en uke noe du visualiserer for meg så er det ikke en uke noe jeg visualiserer det er bare en sånn flat linje på en måte kanskje det er en slags visualisering men det er ikke en sirkel så skriv i kommentarene og hvis du vil hvis du vil se flere videoer som dette som denne videoen her med lyttetrening på norsk så kan du sjekke ut denne spillelisten her",
   "gist": "s",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.0463038180341186
+  "src": "cc"
  },
  "FNvanLscldM": {
   "channel": "Norwegian Connect",
