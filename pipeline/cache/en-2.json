@@ -24318,7 +24318,7 @@
  "u9JLd63F7xI": {
   "channel": "Peppa Pig - Official Channel",
   "lang": "en",
-  "checked": "2026-11-23T06:09:39+00:00",
+  "checked": "2026-11-29T22:23:41+00:00",
   "title": "Peppa Pig Goes SWIMMING with MERMAID BABY EVIE! 🧜‍♀️ | Magical Adventure | New Peppa Pig Tales",
   "duration": 2176,
   "published": "20261013",
@@ -24340,6 +24340,14 @@
     30
    ],
    [
+    "food",
+    "without lunch? Heroes need their food to",
+    1128,
+    1133,
+    5.4,
+    28
+   ],
+   [
     "please",
     "please? We're being really patient.",
     277,
@@ -24348,28 +24356,20 @@
     20
    ],
    [
-    "help",
-    ">> I'll help you, George. It's not what it",
-    820,
-    829,
-    5.75,
-    14
-   ],
-   [
     "try",
     ">> Come on, let's try the next room.",
     768,
     774,
     5.5,
-    14
+    18
    ],
    [
-    "foods",
-    ">> Super Foods. >>",
-    1092,
-    1099,
-    4.41,
-    14
+    "heroes",
+    ">> Right, heroes. Time to get some lunch.",
+    1095,
+    1100,
+    4.68,
+    15
    ],
    [
     "hello",
@@ -24377,14 +24377,6 @@
     122,
     133,
     4.72,
-    11
-   ],
-   [
-    "heroes",
-    ">> Right, heroes. Time to get some lunch.",
-    1095,
-    1100,
-    4.35,
     11
    ],
    [
@@ -24396,12 +24388,28 @@
     9
    ],
    [
+    "surprise",
+    "surprise. >> Surprise!",
+    1897,
+    1905,
+    4.75,
+    8
+   ],
+   [
     "pig",
     ">> Peppa Pig and her friends are at the",
     176,
     182,
     4.14,
-    11
+    13
+   ],
+   [
+    "sandwich",
+    "veggie sandwich for Daddy Pig. >> Thank you.",
+    1138,
+    1145,
+    4.13,
+    10
    ],
    [
     "pearl",
@@ -24412,28 +24420,20 @@
     9
    ],
    [
-    "sandwich",
-    "veggie sandwich for Daddy Pig. >> Thank you.",
-    1138,
-    1145,
-    4.13,
-    9
-   ],
-   [
     "illusion",
     "illusion. >> What's an illusion?",
     734,
     743,
     3.94,
-    8
+    9
    ],
    [
     "pancakes",
     "the pancakes right at your table, and",
     2002,
     2007,
-    3.59,
-    8
+    3.35,
+    15
    ],
    [
     "mermaid",
@@ -24441,15 +24441,7 @@
     13,
     21,
     3.47,
-    7
-   ],
-   [
-    "pancake",
-    "is pancake day. So, Peppa and her family are eating at a",
-    1992,
-    2000,
-    3.35,
-    7
+    12
    ],
    [
     "oyster",
@@ -24460,20 +24452,12 @@
     6
    ],
    [
-    "mermaids",
-    "Mermaids are amazing. We're coming.",
-    31,
-    43,
-    2.87,
-    5
-   ],
-   [
     "piggies",
     ">> Come on, piggies. We're almost there.",
     495,
     501,
-    2.41,
-    4
+    3.3,
+    5
    ],
    [
     "baguette",
@@ -24484,78 +24468,12 @@
     3
    ],
    [
-    "bull's",
-    ">> Daddy Pig has eaten some of Mr. Bull's",
-    1572,
-    1578,
-    2.98,
-    2
-   ]
-  ],
-  "kx": [
-   [
-    "food",
-    "without lunch? Heroes need their food to",
-    1128,
-    1133,
-    5.4,
-    14
-   ],
-   [
-    "today",
-    ">> Today, Peppa and her family are with",
-    5,
-    12,
-    5.55,
-    13
-   ],
-   [
-    "surprise",
-    "surprise. >> Surprise!",
-    1897,
-    1905,
-    4.75,
-    8
-   ],
-   [
-    "cheese",
-    ">> Cheese. >>",
-    1,
-    9,
-    4.57,
-    8
-   ],
-   [
-    "spaghetti",
-    ">> Spaghetti. >> Spaghetti is Peppa and George's favorite",
-    1470,
-    1477,
-    3.65,
-    7
-   ],
-   [
-    "spicy",
-    "spicy. >> Spicy?",
-    1567,
-    1573,
-    3.8,
-    6
-   ],
-   [
-    "yummy",
-    ">> Yummy. Thanks for your order. Next",
-    1723,
-    1728,
-    3.54,
-    4
-   ],
-   [
-    "tickle",
-    ">> Let's tickle it open. >> Mermaid Peppa and mermaid Suzy are",
-    298,
-    307,
-    3.24,
-    4
+    "seahorses",
+    "and some seahorses. >>",
+    107,
+    119,
+    2.5,
+    3
    ],
    [
     "merci",
@@ -24574,11 +24492,255 @@
     2
    ]
   ],
+  "kx": [
+   [
+    "help",
+    ">> I'll help you, George. It's not what it",
+    820,
+    829,
+    5.75,
+    14
+   ],
+   [
+    "come",
+    ">> Come on, Eevee. Peppa's had a lovely",
+    65,
+    69,
+    5.78,
+    13
+   ],
+   [
+    "today",
+    ">> Today, Peppa and her family are with",
+    5,
+    12,
+    5.55,
+    13
+   ],
+   [
+    "order",
+    ">> Order up. >>",
+    1045,
+    1062,
+    5.49,
+    13
+   ],
+   [
+    "power",
+    ">> Actually, I hacked into the power",
+    607,
+    613,
+    5.52,
+    12
+   ],
+   [
+    "everyone",
+    ">> Everyone knows that being patient can be",
+    351,
+    358,
+    5.47,
+    10
+   ],
+   [
+    "cheese",
+    ">> Cheese. >>",
+    1,
+    9,
+    4.57,
+    8
+   ],
+   [
+    "explore",
+    "up and explore. >> Look, George.",
+    24,
+    30,
+    4.31,
+    7
+   ],
+   [
+    "magic",
+    ">> Don't worry, Chloe. A magic snowman will",
+    624,
+    631,
+    4.76,
+    6
+   ],
+   [
+    "lovely",
+    ">> Come on, Eevee. Peppa's had a lovely",
+    65,
+    69,
+    4.74,
+    6
+   ],
+   [
+    "patient",
+    "ready, so we'll just have to be patient.",
+    266,
+    275,
+    4.77,
+    5
+   ],
+   [
+    "stuck",
+    "Emily is stuck in baby jail.",
+    545,
+    553,
+    4.76,
+    5
+   ],
+   [
+    "spaghetti",
+    ">> Spaghetti. >> Spaghetti is Peppa and George's favorite",
+    1470,
+    1477,
+    3.65,
+    7
+   ],
+   [
+    "fairy",
+    ">> So, Chloe the spy and Peppa the fairy",
+    582,
+    589,
+    4.08,
+    6
+   ],
+   [
+    "beans",
+    ">> And these beans give me the power of um",
+    1159,
+    1165,
+    3.98,
+    6
+   ],
+   [
+    "spicy",
+    "spicy. >> Spicy?",
+    1567,
+    1573,
+    3.8,
+    6
+   ],
+   [
+    "tomato",
+    ">> My tomato-rific pasta makes me",
+    1151,
+    1160,
+    3.85,
+    5
+   ],
+   [
+    "ooh",
+    "Ooh, so pretty.",
+    98,
+    106,
+    3.76,
+    5
+   ],
+   [
+    "yummy",
+    ">> Yummy. Thanks for your order. Next",
+    1723,
+    1728,
+    3.54,
+    4
+   ],
+   [
+    "tickle",
+    ">> Let's tickle it open. >> Mermaid Peppa and mermaid Suzy are",
+    298,
+    307,
+    3.24,
+    4
+   ],
+   [
+    "wobbly",
+    "long wibbly wobbly legs. >> Actually, an octopus only has two wibbly",
+    190,
+    201,
+    3.03,
+    4
+   ],
+   [
+    "aquarium",
+    "Baby Eevee at the aquarium. >> Wow.",
+    8,
+    17,
+    3.56,
+    3
+   ],
+   [
+    "octopus",
+    "And look, it's octopus Evie.",
+    133,
+    139,
+    3.46,
+    3
+   ],
+   [
+    "goggles",
+    ">> No, we should use my laser goggles.",
+    670,
+    675,
+    3.35,
+    3
+   ],
+   [
+    "zap",
+    "zappity zap, that cute bot must go to sleep.",
+    599,
+    608,
+    2.96,
+    1
+   ],
+   [
+    "shazam",
+    ">> Whoosh! Shazam! Kazoo! >> But Chloe the spy has another.",
+    650,
+    662,
+    2.94,
+    1
+   ],
+   [
+    "voila",
+    ">> Eh, voila. One for each of you.",
+    1547,
+    1556,
+    2.93,
+    1
+   ],
+   [
+    "fermented",
+    "fermented cabbage called sauerkraut from Germany, and vegetable dumplings from",
+    1594,
+    1603,
+    2.85,
+    1
+   ],
+   [
+    "woohoo",
+    ">> Exactly. Woohoo! >> Miss Rabbit is very good at making",
+    2061,
+    2070,
+    2.78,
+    1
+   ],
+   [
+    "dumplings",
+    "Germany, and vegetable dumplings from China.",
+    1597,
+    1606,
+    2.67,
+    1
+   ]
+  ],
+  "kxv": 2,
+  "voc": 0.08657187993680884,
+  "vocv": 2,
   "tx": ">> Cheese. >> >> Today, Peppa and her family are with Baby Eevee at the aquarium. >> Wow. Follow that mermaid. >> Peppa and George are having lots of fun exploring. >> Fishy. >> But, it's quite tricky for Eevee to keep up and explore. >> Look, George. Mermaids are amazing. We're coming. >> Aw, thank you. What a mer-mazing audience you are. >> Oh, sorry, Eevee. We missed it. >> >> Great tail work, Eevee. You'd make a great mermaid. Anyhoo, best be off. >> >> I know. >> Miss Rabbit has given Peppa an idea. >> Come on, Eevee. Peppa's had a lovely idea. >> That's right, Eevee. We can explore the … have to be patient. >> I can't see the pearl. >> Excuse me, Mr. Oyster. Can you open, please? We're being really patient. >> Can you go like at the dentist? >> It's not working. It's so tickly. >> Let's tickle it open. >> Mermaid Peppa and mermaid Suzy are trying to tickle the oyster so it'll open. They tickle and tickle but the oyster still won't open. >> It's not working. We'll never see the pearl. >> We'll just have to wait. >> It's the pearl. >> It's so pretty. >> The oyster has finally opened. The pearl inside is very lovely indeed. >> Ribbit, ribbit, ribbit. But I want to see the pearl. … it's my turn to be patient. >> Ugh. >> Oh, no. Emily is stuck in baby jail. It was Mommy Miss Chief. >> We have to do something. >> Today, Peppa is playing with cousin Chloe, and they've got a very important mission. >> Fairies to the rescue. No, spies to the rescue. >> >> We can both save her. >> Yeah. >> So, Chloe the spy and Peppa the fairy set off to rescue baby Evie. But first, they must get past >> that cute bot. Leave this to me. >> Abracadabra, zappity zap, that cute bot must go to sleep. Yes, I did it. >> Actually, I hacked into the power system. >> My spell would have worked, … Mommy's using a mirror. See? >> >> The next room has a long bridge and lots of shiny lights. >> Wow! The bridge is wobbly. >> Oh, the bridge isn't moving at all, but the walls are spinning to make it seem like it is. >> >> I'll help you, George. It's not what it seems, remember? It's just an illusion. You did it, George. Dinosaur! Bubble show! >> >> Oh, no! A giant piggy! >> Oh, wow! Baby Evie looks very big. >> I know what this is. Mommy is far away, so she looks really small, but Evie is right here. >> >> You've got it. Come on, there's plenty more to see. >> Peppa and George find a … are hard, aren't they? >> You can say that again. >> I said, \"Midnight snacks are hard, aren't they?\" >> I'm trying to put the >> Everything okay, Peppa? >> Oh, there's too much going on. >> >> Oh, I understand. Sometimes things can be a bit overwhelming, can't they? When it is, we just need a little help. Like maybe you two help Peppa by moving your game over here. Great. >> Order up. >> >> Well, that's the relaxing part of the walk over then. >> We can help. We'll push the buggy so you can relax. >> Yeah. >> Sometimes we all need a little help. >> Everyone needs some help sometimes. >> … some ice cream. >> No, thank you. >> Really? >> We'd like some super vegetables, please. >> Away! >> >> Well, all right then. >> Peppa and her friends love eating vegetables because they make them feel super. >> We are the very excellent heroes. >> Today, Peppa and her friends are being super powered heroes at the park. >> >> Watch out, evildoers. >> I'm super strong Daisy. >> >> I'm Peppa, the flying pig. Ta-da! >> I'm Mega Pedro. I control the wind. >> And I'm Super Danny, the fastest in the world. >> Wow, I feel safer already. >> Sounds like someone needs our help. Very excellent heroes, … spaghetti? >> Well, yes, I suppose. But, >> Why don't we try some other foods whilst we look for the spaghetti? Okay. >> Mr. Rabbit is from Wales and he likes making Welsh food. >> Hello, Rebecca. >> Hello, Peppa. Do you have any spaghetti? >> Not here, I'm afraid. But, why don't you try some of our lovely Welsh rarebit with a nice cheese sauce and mushroom ketchup? >> But, what if I don't like it? >> Ah, but what if you do? >> Sometimes, Peppa, you've just got to try it and see. >> Mhm, that is delicious. >> My turn, my turn. >> Help yourself, Peppa. >> Mhm, that is delicious. >> >> Well, … a large water, please. >> Mommy Pig is very hungry. >> Well, I think I'd like to try the super lean bean burger and an orange juice, please. >> Great choice. >> Yes. >> One dino-licious dino meal. And what would you like, Peppa? >> Can I have um Hmm. >> Oh. Peppa can't decide what to eat. >> Maybe >> all day. I'm starving. >> Uh the uh super tasty tomato sandwich meal with chocolate sauce, strawberries, baked beans, and and and a fruit juice. >> Yummy. Thanks for your order. Next window, please. >> You see, it's so fast. >> Is this where we get our food? >> No, this is the window where … so yummy and cheesy. >> Now it's George's turn to pick his sandwich. >> >> Look, that children's meal comes with a special surprise. >> Surprise! >> Aha! George can't wait for his special surprise. Now it's Mommy Pig's turn to order. >> I'll just have my usual. Tomato and mushroom with six pickled onions, two cheese slices, olives, no cucumber, half a red pepper, and a sprinkle of chili sauce, and a whole wheat poppy seed baguette. >> Um did you say cucumber? >> Surprise! >> No, no, George, no! >> Surprise! >> Uh-oh. >> George, no! >> I suppose it's always good to try new things. >> Peppa … and lots of them. Ta-da. >> Yay. >> >> Want to help me flip? >> Yes. >> >> Now, on the count of three, we'll give them a gentle little flip. 1 2 >> Flip. >> Peppa and George have flipped their pancakes very high and onto Mr. Bull's plate. >> Oh, yummy. Mhm. Ta very much. Mhm. It's sweet. Mhm. And savory. Crunchy. And Ooh. Spicy. Ooh, delicious. >> It's a special surprise pancake. >> Oh. >> Mhm. >> Pancake. >> Peppa and George love making super special surprise pancakes. >> Looks like we'll have to make another for you, too. >> Yay. >> >> But they really love eating them when they're done.",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.09130913091309131
+  "src": "auto"
  },
  "K1s2lv4cpw0": {
   "channel": "Learn English with Bob the Canadian",
@@ -44106,7 +44268,7 @@
  "Ogf6MJPA4MQ": {
   "channel": "Speak English With Vanessa",
   "lang": "en",
-  "checked": "2026-11-24T00:36:01+00:00",
+  "checked": "2026-11-29T22:31:18+00:00",
   "title": "Real Life ENGLISH Around the House: Advanced Vocabulary Lesson",
   "duration": 2079,
   "published": "20260821",
@@ -44119,6 +44281,14 @@
   "speech_s": 2071.9,
   "tokens": 5178,
   "kw": [
+   [
+    "things",
+    "all sorts of things that are useful for",
+    10,
+    16,
+    5.72,
+    38
+   ],
    [
     "room",
     "let's go over to our dining room. It's",
@@ -44136,20 +44306,12 @@
     31
    ],
    [
-    "things",
-    "all sorts of things that are useful for",
-    10,
-    16,
-    5.74,
-    29
-   ],
-   [
     "house",
     "as I walk around my house and show you",
     7,
     13,
     5.71,
-    24
+    26
    ],
    [
     "toilet",
@@ -44181,7 +44343,7 @@
     1177,
     1182,
     4.46,
-    12
+    13
    ],
    [
     "vocabulary",
@@ -44197,7 +44359,7 @@
     934,
     939,
     4.13,
-    19
+    20
    ],
    [
     "drawer",
@@ -44205,14 +44367,22 @@
     1242,
     1250,
     3.78,
-    11
+    13
+   ],
+   [
+    "soap",
+    "laundry room, I keep my laundry soap.",
+    975,
+    982,
+    4.18,
+    6
    ],
    [
     "dining",
     "let's go over to our dining room. It's",
     502,
     509,
-    4.14,
+    3.49,
     8
    ],
    [
@@ -44229,14 +44399,6 @@
     679,
     687,
     3.54,
-    4
-   ],
-   [
-    "pillows",
-    "of that. And a bunch of pillows, because",
-    1268,
-    1274,
-    3.5,
     4
    ],
    [
@@ -44264,19 +44426,19 @@
     3
    ],
    [
+    "shelves",
+    "and shelves with various things. We eat",
+    253,
+    261,
+    2.39,
+    3
+   ],
+   [
     "voila",
     "and email address and voila, this",
     70,
     76,
     2.93,
-    2
-   ],
-   [
-    "mantel",
-    "living room, we also have a mantel. Most",
-    709,
-    715,
-    2.91,
     2
    ]
   ],
@@ -44287,7 +44449,15 @@
     115,
     122,
     5.66,
-    19
+    20
+   ],
+   [
+    "let's",
+    "house. Let's go. So, in the kitchen, the biggest thing",
+    146,
+    156,
+    5.6,
+    18
    ],
    [
     "kind",
@@ -44298,11 +44468,43 @@
     18
    ],
    [
+    "lot",
+    "to learn a lot of household vocabulary",
+    3,
+    11,
+    5.61,
+    14
+   ],
+   [
+    "call",
+    "Now, some people call the top the stove",
+    332,
+    341,
+    5.51,
+    14
+   ],
+   [
+    "come",
+    "Hello, come on in. Today you are going",
+    0,
+    8,
+    5.78,
+    13
+   ],
+   [
     "counter",
     "is the kitchen counter. Notice that the",
     155,
     162,
     4.56,
+    9
+   ],
+   [
+    "households",
+    "households as people are drinking herbal tea especially more often. I",
+    298,
+    306,
+    4.47,
     8
    ],
    [
@@ -44314,12 +44516,28 @@
     7
    ],
    [
-    "soap",
-    "laundry room, I keep my laundry soap.",
-    975,
-    982,
-    4.18,
+    "display",
+    "we have decided to display some little",
+    268,
+    275,
+    4.63,
     6
+   ],
+   [
+    "dry",
+    "any kind of dry goods. So, we have pasta",
+    564,
+    571,
+    4.74,
+    5
+   ],
+   [
+    "clothes",
+    "clothes, so I pour both of those into",
+    988,
+    994,
+    4.72,
+    5
    ],
    [
     "couch",
@@ -44330,6 +44548,54 @@
     5
    ],
    [
+    "laundry",
+    "the laundry room. This room is often",
+    927,
+    934,
+    4.06,
+    5
+   ],
+   [
+    "ours",
+    "ours is set up. We have a a baby lock on it",
+    390,
+    399,
+    4.16,
+    4
+   ],
+   [
+    "oven",
+    "and inside the oven. But really in the",
+    336,
+    344,
+    4.05,
+    4
+   ],
+   [
+    "pillows",
+    "of that. And a bunch of pillows, because",
+    1268,
+    1274,
+    3.96,
+    4
+   ],
+   [
+    "stove",
+    "have no eggs. And this is the stove.",
+    328,
+    337,
+    3.71,
+    4
+   ],
+   [
+    "pantry",
+    "a pantry, but also we have that in here as well.",
+    577,
+    586,
+    3.23,
+    4
+   ],
+   [
     "dresser",
     "dresser. This is a dresser, and there are",
     1344,
@@ -44338,12 +44604,44 @@
     3
    ],
    [
-    "pantry",
-    "a pantry, but also we have that in here as well.",
-    577,
-    586,
-    3.23,
+    "faucet",
+    "faucet and these are the hot and cold",
+    216,
+    224,
+    3.07,
     3
+   ],
+   [
+    "kettle",
+    "here we have my beloved tea kettle. This",
+    291,
+    297,
+    3.54,
+    2
+   ],
+   [
+    "inbox",
+    "practice will land in your email inbox.",
+    75,
+    81,
+    3.51,
+    2
+   ],
+   [
+    "pronunciation",
+    "This pronunciation trips up a lot of my",
+    1350,
+    1355,
+    3.51,
+    2
+   ],
+   [
+    "mantel",
+    "living room, we also have a mantel. Most",
+    709,
+    715,
+    2.91,
+    2
    ],
    [
     "nightstand",
@@ -44354,24 +44652,50 @@
     2
    ],
    [
-    "freezers",
-    "here is the freezer. Sometimes freezers",
-    381,
-    387,
-    2.64,
+    "houseplants",
+    "houseplants here. They are not doing so",
+    1967,
+    1973,
+    2.08,
     2
+   ],
+   [
+    "clogged",
+    "gets clogged, which is the term that we",
+    1860,
+    1867,
+    2.99,
+    1
+   ],
+   [
+    "duvet",
+    "made. Amazing. We have a duvet.",
+    1260,
+    1267,
+    2.99,
+    1
+   ],
+   [
+    "snob",
+    "I'm kind of a water snob,",
+    234,
+    241,
+    2.96,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.04529480671612651,
+  "vocv": 2,
   "tx": "Hello, come on in. Today you are going to learn a lot of household vocabulary as I walk around my house and show you all sorts of things that are useful for your daily life to know. If you want to increase your vocabulary and be able to express yourself about the world around you, this is the video that you want. If you're new here, hi, I'm Vanessa from speakenglishwithvanessa.com and I have been teaching real life English here on my YouTube channel for over the past 10 years to now more than 7 million of you. Thank you so much for learning English with me. Today you are going to also have a … are two sink basins here. There are some dirty breakfast dishes in the sink. This is a faucet and these are the hot and cold faucet handles. And we have installed something that is not in every American home, but this is for drinking water. So, under our counter, we have a filter and this is extra filtered water because I'm kind of a water snob, which means I love good quality water. And I'm not going to buy it. I don't want to buy plastic bottles of water, so we have it here. Thanks to my husband Dan for setting up this filter. I appreciate it. Uh here we have a coffee maker and shelves … some onions and our whole house started to smell like onions. So, I turned on this. And it helped a little bit. It's not super strong. So, I know in some countries you have a hood that comes down over the stove and that's really going to soak up a lot of uh steam and smells. This is not very strong, but it's all we have. All right, I'm going to show you one more thing right over here. This is our beloved dishwasher. Thank you, dishwasher. So, in here this is where we can wash put our dirty dishes at the end of the day and we usually just do this every night. Throw all the dirty … couple years ago. Very special pieces of art that we like to display. Over here is a centerpiece of our living room. In most American homes, the fireplace, which is this, is the centerpiece of the living room. Um right now it's summer, so >> >> I don't want to turn it on, but it is a gas fireplace, which means we don't need logs, we don't need to start the fire, there's no smoke, there's no ashes, it's very clean, and we can just flip a switch and it turns on. So cool. All right, well, in this area in the living room, we also have a mantel. Most people have a mantel above their fireplace. … it at IKEA. And again, there's another little side table so that you can put your coffee on it, put your drink on it, put your book on it. Very convenient. So, there are other words you could use to talk about this, but I think those are the most common. All right, are you ready to go into a room that I usually do not let people see? >> >> Let's go. >> >> Over here, you will see da da da the laundry room. This room is often times a big mess, so come on in, I guess. This is usually a little closet in American homes where people can do the laundry. In some big houses or more modern houses, … job. Speakers, microphones, cameras, hard drives, printers, lots of equipment. Over here I have some clothes that I use to film. I have lights that I use And another lovely window with some curtains. And you can see the landscaping maybe outside. I'm not sure if you can see that through the window, but Dan loves to landscape and he has been working hard to make this area outside of our new window really pretty and pleasant to look at. Um all right, now we are going to go down to my bedroom. We're going to go down the hall into my bedroom. We'll talk about some bedroom vocabulary, some … just sounds like a j. So, if this word is really tricky for you, just think of j o r. Drawer. Drawer. This is a drawer. It holds, for example, my husband's shorts. And these shorts are folded in the drawer. Usually you put folded things in the drawer. And let's go to the closet and then I'll take you into the bathroom for our finale. >> >> All right, this is our closet and there's a special word for it because this is the biggest bedroom in the house. This is called the master closet. This room is called the master bedroom because it's the biggest and this is also called a walk-in closet … looking to buy a house or possibly rent a house or an apartment, you'll probably see in the advertisement uh master bath, master bathroom, master closet, this type of thing. You'll You'll see that terminology. It's pretty common, especially when you're renting or buying a house. All right, so in the bathroom, we have some similar things that you probably saw in the kitchen. We have the faucet and we have the sink. And here we have some mirrors. Hi. >> >> And behind the mirror is a little secret. >> >> This is a >> for a second. >> medicine cabinet. Inside the medicine cabinet uh we can put … Um there are a couple things that go with the toilet if you want to come take a look. We have here >> Crouch down. >> We have here toilet paper. And I have a little spray cleaner here in case we need it. This is the handle, the toilet handle, or you could call it the flusher because what does it do? It flushes the toilet. Um beside a toilet, often times in homes, you will see a toilet brush. This is for cleaning the toilet. And you will see a plunger in case the toilet gets clogged, which is the term that we use if it is full and it will not flush. You need a plunger. Hopefully this … bonus speaking practice will land in your email inbox. It is my gift to you. Thank you so much for learning English with me, and I'll see you again next Friday for a new lesson here on my YouTube channel. Bye. But wait, do you want more? I recommend watching this video next where you will learn a lot of kitchen vocabulary. I go through every single cabinet, every single drawer, and I explain all of the vocabulary you need for the kitchen. This is extremely useful, and it's interesting culturally because maybe it's the same as your kitchen and maybe it's not. I'll see you there to find out.",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.050621669626998225
+  "src": "auto"
  },
  "Pop0Gtl-8Jw": {
   "channel": "English with Lucy",
   "lang": "en",
-  "checked": "2026-11-24T00:38:19+00:00",
+  "checked": "2026-11-29T22:33:12+00:00",
   "title": "Solve this 1 mistake → Solve 34% of English Errors",
   "duration": 659,
   "published": "20260904",
@@ -44393,20 +44717,20 @@
     8
    ],
    [
-    "used",
-    "1,5 years, it became delicious. Its even used to flavour Bloody Marys!' Did you spot what the 1 big",
-    69,
-    81,
-    5.8,
-    6
-   ],
-   [
     "left",
     "the Kellogg brothers left wheat dough out overnight at their sanatorium,",
     37,
     43,
     5.62,
     6
+   ],
+   [
+    "numbers",
+    "numbers are missing, but not before the 's'. In the not-too-distant past, it was common",
+    199,
+    207,
+    5.62,
+    5
    ],
    [
     "point",
@@ -44417,28 +44741,20 @@
     5
    ],
    [
+    "mistakes",
+    "Maybe you can't see any mistakes or maybe you can see multiple mistakes.",
+    8,
+    15,
+    4.67,
+    18
+   ],
+   [
     "sentence",
     "Okay, let's go through the text together, sentence by sentence.",
     121,
     126,
     4.58,
     13
-   ],
-   [
-    "mistakes",
-    "Maybe you can't see any mistakes or maybe you can see multiple mistakes.",
-    8,
-    15,
-    4.45,
-    10
-   ],
-   [
-    "mistake",
-    "There is only 1 mistake in this entire text. Can you spot it?",
-    0,
-    9,
-    4.67,
-    8
    ],
    [
     "sauce",
@@ -44449,11 +44765,35 @@
     5
    ],
    [
+    "tend",
+    "In speech, we tend to pause slightly before and after reading information in brackets.",
+    386,
+    393,
+    4.57,
+    4
+   ],
+   [
+    "brackets",
+    "First, we have square brackets used in a way that's not standard,",
+    360,
+    367,
+    3.84,
+    13
+   ],
+   [
     "foul",
     "an Indian sauce. At first, it smelt foul , but left in a barrel for about",
     58,
     69,
     4.05,
+    4
+   ],
+   [
+    "clauses",
+    "mistake is with the comma between 'sanatorium' and 'not'. Those are 2 independent clauses",
+    222,
+    232,
+    3.99,
     4
    ],
    [
@@ -44465,36 +44805,12 @@
     4
    ],
    [
-    "bracket",
-    "it smelt foul - square bracket - fishy - comma - sharp - comma - and acrid - close square bracket,",
-    336,
-    346,
-    3.84,
-    4
-   ],
-   [
-    "barrel",
-    "an Indian sauce. At first, it smelt foul , but left in a barrel for about",
-    58,
-    69,
-    4.17,
-    3
-   ],
-   [
     "comma",
     "'World's' is much faster to say. Next line: 'In the 1890's,—with an apostrophe '-s', comma—the",
     148,
     158,
     3.27,
-    26
-   ],
-   [
-    "brackets",
-    "First, we have square brackets used in a way that's not standard,",
-    360,
-    367,
-    3.59,
-    9
+    28
    ],
    [
     "punctuation",
@@ -44505,12 +44821,20 @@
     6
    ],
    [
-    "clauses",
-    "mistake is with the comma between 'sanatorium' and 'not'. Those are 2 independent clauses",
-    222,
-    232,
-    3.44,
+    "decimal",
+    "know what we use instead? A decimal point, which looks exactly the same as a full stop.",
+    499,
+    506,
+    3.28,
     4
+   ],
+   [
+    "fishy",
+    "it smelt foul - square bracket - fishy - comma - sharp - comma - and acrid - close square bracket,",
+    336,
+    346,
+    3.28,
+    3
    ],
    [
     "apostrophe",
@@ -44547,6 +44871,22 @@
   ],
   "kx": [
    [
+    "read",
+    "Let me read it to you. As I read, listen and read along with me.",
+    21,
+    26,
+    5.54,
+    5
+   ],
+   [
+    "text",
+    "There is only 1 mistake in this entire text. Can you spot it?",
+    0,
+    9,
+    5.01,
+    5
+   ],
+   [
     "next",
     "'World's' is much faster to say. Next line: 'In the 1890's,—with an apostrophe '-s', comma—the",
     148,
@@ -44555,28 +44895,84 @@
     4
    ],
    [
-    "read",
-    "Let me read it to you. As I read, listen and read along with me.",
-    21,
-    26,
-    5.54,
+    "tried",
+    "Worcestershire sauce was born from a failed experiment when two chemists tried to recreate",
+    51,
+    59,
+    5.5,
     4
    ],
    [
-    "world's",
+    "five",
+    "But you can say 'one point five'. And when we have a number like this one here, that",
+    523,
+    529,
+    5.45,
+    4
+   ],
+   [
+    "foods",
     "'Some of the world's most beloved foods exist thanks to happy accidents. In the 1890's,",
     29,
     38,
-    4.61,
+    5.4,
     4
    ],
    [
-    "tend",
-    "In speech, we tend to pause slightly before and after reading information in brackets.",
-    386,
-    393,
-    4.57,
-    4
+    "sharp",
+    "it smelt foul - square bracket - fishy - comma - sharp - comma - and acrid - close square bracket,",
+    336,
+    346,
+    4.48,
+    3
+   ],
+   [
+    "readers",
+    "'At first, it smelt foul.' But what if we think 'it' is unclear and our readers won't know what",
+    408,
+    416,
+    4.34,
+    3
+   ],
+   [
+    "rolled",
+    "not wanting to waste it, they rolled the stale dough into thin sheets and created cornflakes!",
+    42,
+    51,
+    4.75,
+    2
+   ],
+   [
+    "description",
+    "to download that, just click on the link in the description box or scan",
+    112,
+    117,
+    4.73,
+    2
+   ],
+   [
+    "exist",
+    "'Some of the world's most beloved foods exist thanks to happy accidents. In the 1890's,",
+    29,
+    38,
+    4.73,
+    2
+   ],
+   [
+    "quarter",
+    "halves and quarters, we tend to say 'one and a half' or 'seven and a quarter' and so on.",
+    517,
+    524,
+    4.72,
+    2
+   ],
+   [
+    "barrel",
+    "an Indian sauce. At first, it smelt foul , but left in a barrel for about",
+    58,
+    69,
+    4.17,
+    3
    ],
    [
     "beloved",
@@ -44595,12 +44991,28 @@
     3
    ],
    [
-    "fishy",
-    "it smelt foul - square bracket - fishy - comma - sharp - comma - and acrid - close square bracket,",
-    336,
-    346,
-    3.28,
+    "flavour",
+    "1,5 years, it became delicious. Its even used to flavour Bloody Marys!' Did you spot what the 1 big",
+    69,
+    81,
+    3.73,
     3
+   ],
+   [
+    "overnight",
+    "the Kellogg brothers left wheat dough out overnight at their sanatorium,",
+    37,
+    43,
+    4.19,
+    2
+   ],
+   [
+    "scan",
+    "to download that, just click on the link in the description box or scan",
+    112,
+    117,
+    4.07,
+    2
    ],
    [
     "recreate",
@@ -44608,6 +45020,46 @@
     51,
     59,
     3.52,
+    2
+   ],
+   [
+    "chemists",
+    "Worcestershire sauce was born from a failed experiment when two chemists tried to recreate",
+    51,
+    59,
+    3.51,
+    2
+   ],
+   [
+    "stale",
+    "not wanting to waste it, they rolled the stale dough into thin sheets and created cornflakes!",
+    42,
+    51,
+    3.43,
+    2
+   ],
+   [
+    "adjective",
+    "the sentence is fine. We capitalise Indian as it's an adjective meaning connected with India,",
+    292,
+    299,
+    3.34,
+    2
+   ],
+   [
+    "syllable",
+    "just 3 syllables: /ˈwʊstəʃə/, 'Worcestershire,' 'Worcestershire'. Stress is on the first syllable.",
+    318,
+    329,
+    3.32,
+    2
+   ],
+   [
+    "possessive",
+    "in '1890s'. It's a plural 's', not a possessive, so we don't use an apostrophe.",
+    182,
+    191,
+    3.17,
     2
    ],
    [
@@ -44619,19 +45071,53 @@
     3
    ],
    [
-    "commas",
-    "Commas just aren't strong enough to join 2 independent clauses,",
-    236,
-    242,
-    2.93,
+    "splice",
+    "and we can't join them with a comma. We call this mistake a comma splice.",
+    231,
+    237,
+    2.87,
     2
+   ],
+   [
+    "enclose",
+    "According to most style guides, we should use round brackets to enclose",
+    369,
+    376,
+    2.77,
+    1
+   ],
+   [
+    "grammatically",
+    "Remove fishy, sharp and acrid, and the sentence still makes sense grammatically.",
+    392,
+    399,
+    2.7,
+    1
+   ],
+   [
+    "parentheses",
+    "extra information in a sentence or passage. Round brackets are often called parentheses",
+    375,
+    383,
+    2.63,
+    1
+   ],
+   [
+    "halves",
+    "halves and quarters, we tend to say 'one and a half' or 'seven and a quarter' and so on.",
+    517,
+    524,
+    2.6,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.09985835694050992,
+  "vocv": 2,
   "tx": "There is only 1 mistake in this entire text. Can you spot it? Maybe you can't see any mistakes or maybe you can see multiple mistakes. Advanced English learners will know that there is 1 big mistake. Let me read it to you. As I read, listen and read along with me. Try to correct the mistake. If you know what it is. 'Some of the world's most beloved foods exist thanks to happy accidents. In the 1890's, the Kellogg brothers left wheat dough out overnight at their sanatorium, not wanting to waste it, they rolled the stale dough into thin sheets and created cornflakes! Worcestershire sauce was … There are several punctuation mistakes in this text, and a couple that could be considered quite major. They could limit understanding. Are you curious? We're going to go through the mistakes in this video. But if you really want to remember everything you learn. I've also created a free PDF to go with today's lesson. You'll see the full text, plus explanations of all the punctuation marks and, of course, some activities to really test your understanding. If you'd like to download that, just click on the link in the description box or scan that QR code there. You join my mailing … 'world' - apostrophe - 's,' to show possession. A longer form could be: 'The most beloved foods of the people in the world'. 'World's' is much faster to say. Next line: 'In the 1890's,—with an apostrophe '-s', comma—the Kellogg brothers left wheat dough out overnight at their sanatorium,—comma—not wanting to waste it,—comma—they rolled the stale dough into thin sheets and created cornflakes!'— exclamation mark. Okay, there are 2 mistakes in that part, though, the first is a little bit controversial. In modern English, most people say that there shouldn't be an apostrophe in '1890s'. It's a … would write 1930's with an apostrophe '-s', for example. For now, especially in exams and formal writing, I recommend not using an apostrophe. The second mistake is with the comma between 'sanatorium' and 'not'. Those are 2 independent clauses and we can't join them with a comma. We call this mistake a comma splice. Commas just aren't strong enough to join 2 independent clauses, so we need something with more muscle. Any ideas? Well, options include a full stop or a semicolon. Both can separate independent clauses. We could also replace the comma with a conjunction: 'and' or 'but'—both … level of English. Okay, ready for our next sentence? Are there any mistakes? 'Worcestershire sauce was born from a failed experiment when two chemists tried to recreate an Indian sauce.' No mistakes, the sentence is fine. We capitalise Indian as it's an adjective meaning connected with India, the country, just like we capitalise English or Australian. We also capitalise Worcestershire because it's the name of a place in England. Here, it happens to be at the start of a sentence and it looks very difficult to pronounce, but it's actually quite simple. It's usually pronounced with just 3 … comma - but left in a barrel for about 1 - comma - 5 years - comma - it became delicious.' Okay, that really doesn't sound very nice, does it? And punctuation-wise, there is a lot going on. First, we have square brackets used in a way that's not standard, though some people might find it acceptable. According to most style guides, we should use round brackets to enclose extra information in a sentence or passage. Round brackets are often called parentheses in North American English. They're just brackets to me here in the UK. In speech, we tend to pause slightly before and after … foul.' But what if we think 'it' is unclear and our readers won't know what 'it' is? Well, we can use square brackets. 'At first - comma, open square bracket - the source - close square bracket - smelt foul.' Using 'the source' instead of 'it' would make the reference clear to the readers. The square brackets show the reader that the original words have been changed. Okay, there's something else inside those brackets. 'Fishy - comma - sharp - comma - and acrid.' Yum! In British English, we don't tend to use a comma before and in a list of 3 or more things, it's called the Oxford comma. … a missing Oxford comma. It cost a company millions of dollars. Who said the punctuation wasn't important? What I think is important for you is that you choose whether to use it or not. You choose a style and you're consistent with it. We're not finished with that sentence yet. There is another mistake. 'Left in a barrel for about 1 - comma - 5 years.' We don't use a comma to show decimals in English. Do you know what we use instead? A decimal point, which looks exactly the same as a full stop. And don't quote me on the 1.5-year timeline, by the way. I saw that they left it for anywhere … be 'three-point-one-four'—lovely number. We do use commas in numbers sometimes in English. We tend to place a comma before every three digits. So 100,000 would have a comma in the middle. It makes big numbers easier to read. Now, I know that a lot of countries do it the other way around, using a point to separate hundreds and a comma for decimals. If you're asked to pay 'five - comma - three two one' in the UK, that's five thousand pounds, not five pounds and some confusing pennies. Okay, in our last sentence, we have another mistake. Can you see it? 'Its even used to flavour Bloody Marys.' … flavour from the fermentation process.' There, 'its' (i-t-s) is a possessive adjective like 'his' and we don't use an apostrophe. It's (it is) very confusing. And on that note, I think we're ready to end the video. Don't forget to download the PDF that goes with this lesson. The link is in the description box or you can scan that QR code there. You have a little bit of homework. I would love for you to write in the comments about similar food stories or just accidental inventions in general. Try to use some of the punctuation we've covered today. I will see you in the next video. Bye! Muah!",
   "gist": "s",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.09580838323353294
+  "src": "cc"
  },
  "_bX5hcyoGmk": {
   "channel": "Miss Jean Teaches",
@@ -57134,7 +57620,7 @@
  "TIijb_NQ7I8": {
   "channel": "Adept English",
   "lang": "en",
-  "checked": "2026-11-23T18:17:36+00:00",
+  "checked": "2026-11-29T22:28:19+00:00",
   "title": "Cash is making a comeback! [English Listening B2+]",
   "duration": 865,
   "published": "20260831",
@@ -57161,7 +57647,7 @@
     51,
     56,
     5.16,
-    12
+    14
    ],
    [
     "digital",
@@ -57184,40 +57670,32 @@
     "C-A-S-H, and payments, and money, and bank transactions.",
     48,
     54,
-    4.48,
-    8
-   ],
-   [
-    "disabled",
-    "looking at disabled people's experiences with money.",
-    326,
-    330,
-    4.29,
-    6
-   ],
-   [
-    "listening",
-    "Through Listening podcast. We help you learn English by",
-    28,
-    33,
     4.66,
-    5
-   ],
-   [
-    "cards",
-    "cards or watches, why are millions of people",
-    16,
-    21,
-    4.76,
-    4
+    12
    ],
    [
     "charities",
     "And that is charities. A 'charity', C-H-A-R-I-T-Y,",
     440,
     447,
-    3.83,
-    5
+    4.45,
+    6
+   ],
+   [
+    "survey",
+    "survey in April 2026, looking at disabled people's",
+    323,
+    329,
+    4.69,
+    4
+   ],
+   [
+    "tap",
+    "café, tap your phone, and walk out with",
+    5,
+    9,
+    4.28,
+    4
    ],
    [
     "wallet",
@@ -57225,6 +57703,22 @@
     249,
     255,
     4.15,
+    5
+   ],
+   [
+    "withdrawals",
+    "showed cash withdrawals from their ATMs or",
+    590,
+    594,
+    4.05,
+    4
+   ],
+   [
+    "withdrawn",
+    "and the most cash withdrawn ever in a year.",
+    606,
+    610,
+    4.05,
     4
    ],
    [
@@ -57236,20 +57730,20 @@
     3
    ],
    [
-    "withdrawn",
-    "and the most cash withdrawn ever in a year.",
-    606,
-    610,
-    3.9,
-    3
+    "disabled",
+    "looking at disabled people's experiences with money.",
+    326,
+    330,
+    3.52,
+    6
    ],
    [
-    "withdrawals",
-    "showed cash withdrawals from their ATMs or",
-    590,
-    594,
-    3.42,
-    4
+    "gone",
+    "And when it's gone, it's gone.",
+    694,
+    697,
+    3.07,
+    2
    ],
    [
     "atms",
@@ -57280,7 +57774,7 @@
     "And what about buskers? That's B-U-S-K-E-R. Buskers or",
     535,
     541,
-    2.16,
+    2.24,
     2
    ]
   ],
@@ -57294,6 +57788,22 @@
     10
    ],
    [
+    "giving",
+    "giving is spontaneous. It means 'it happens",
+    475,
+    479,
+    5.71,
+    8
+   ],
+   [
+    "lots",
+    "Listening to lots of English will help you pick up",
+    35,
+    38,
+    5.61,
+    8
+   ],
+   [
     "pay",
     "pay with our phones, cards or watches, why are",
     14,
@@ -57302,27 +57812,83 @@
     8
    ],
    [
-    "spending",
-    "what you're spending'. I've spoken to you many times",
-    661,
-    666,
-    4.71,
-    4
+    "card",
+    "a plastic card, or even just your smartphone,",
+    96,
+    100,
+    5.04,
+    8
    ],
    [
-    "payment",
-    "staff to take your payment, actual people at the checkout",
-    118,
-    123,
-    4.66,
-    4
+    "control",
+    "sense of control and security that an app just doesn't give.",
+    376,
+    382,
+    5.4,
+    6
    ],
    [
-    "affects",
-    "affects lots of other people too.",
-    516,
-    519,
-    4.16,
+    "regularly",
+    "payments regularly. That means payments where you",
+    388,
+    392,
+    4.52,
+    3
+   ],
+   [
+    "topic",
+    "And an interesting topic. We are looking today at the",
+    56,
+    62,
+    4.49,
+    3
+   ],
+   [
+    "infrastructure",
+    "'infrastructure'. That's I-N-F-R-A and",
+    808,
+    813,
+    4.46,
+    3
+   ],
+   [
+    "organisation",
+    "that's an organisation that collects money for good causes",
+    446,
+    450,
+    4.36,
+    3
+   ],
+   [
+    "disability",
+    "have a disability. You may use a wheelchair, you",
+    336,
+    341,
+    4.21,
+    3
+   ],
+   [
+    "transactions",
+    "money, and bank transactions. So this is really",
+    51,
+    56,
+    4.21,
+    3
+   ],
+   [
+    "scam",
+    "A 'scam', S-C-A-M is when people try",
+    359,
+    364,
+    3.94,
+    3
+   ],
+   [
+    "coins",
+    "spare coins in your pocket, you might just",
+    470,
+    473,
+    4.19,
     2
    ],
    [
@@ -57334,12 +57900,28 @@
     2
    ],
    [
-    "collects",
-    "collects money for good causes for people in need.",
-    447,
-    452,
-    3.59,
-    1
+    "musicians",
+    "street musicians. The world would be a sadder",
+    540,
+    544,
+    4.01,
+    2
+   ],
+   [
+    "sellers",
+    "While many sellers now have digital card readers,",
+    526,
+    530,
+    4.01,
+    2
+   ],
+   [
+    "supermarket",
+    "Waitrose supermarket with just my car keys and my phone.",
+    107,
+    112,
+    3.78,
+    2
    ],
    [
     "practise",
@@ -57358,27 +57940,27 @@
     1
    ],
    [
-    "busiest",
-    "Global showed that the busiest period for cash withdrawals,",
-    614,
-    619,
-    3.42,
+    "analysing",
+    "company somewhere, is analysing my data for marketing purposes,",
+    743,
+    749,
+    3.47,
     1
    ],
    [
-    "supermarkets",
-    "in supermarkets, and everyone just does less",
-    134,
-    138,
-    3.42,
+    "resurgence",
+    "something of a resurgence? Meaning a return to cash.",
+    568,
+    574,
+    3.31,
     1
    ],
    [
-    "sadder",
-    "The world would be a sadder",
-    541,
-    544,
-    2.95,
+    "unicef",
+    "Think of Oxfam, UNICEF, The Red",
+    451,
+    455,
+    3.23,
     1
    ],
    [
@@ -57388,18 +57970,44 @@
     617,
     2.86,
     1
+   ],
+   [
+    "authorising",
+    "into authorising payments, which were not legitimate, not",
+    313,
+    318,
+    2.79,
+    1
+   ],
+   [
+    "fascinated",
+    "I'd be fascinated to know what you think.",
+    842,
+    845,
+    2.51,
+    1
+   ],
+   [
+    "overspend",
+    "is so easy to overspend. You tap your card and suddenly",
+    698,
+    704,
+    2.23,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.031931069437404966,
+  "vocv": 2,
   "tx": "Remember this? This is cash! But you walk into a café, tap your phone, and walk out with your cup of coffee. Easy, isn't it? So why in a world where we can pay with our phones, cards or watches, why are millions of people returning to paper money, to cash? Welcome, I'm Hilary, and this is a Learn Through Listening podcast. We help you learn English by listening to interesting topics. Listening to lots of English will help you pick up lots of words naturally, mirroring how native speakers learn. So in this episode, lots of vocabulary around cash, C-A-S-H, and payments, and money, and bank … in an era where tapping a plastic card, or even just your smartphone, to pay for something is absolutely normal. It's very convenient. I can pop out to my local Waitrose supermarket with just my car keys and my phone. Great! And this means that payments in shops are much quicker. There's less need for actual staff to take your payment, actual people at the checkout and you just pay at a machine. And there is part of the problem. There's no need to speak to anyone. You just pay at the machine. This can mean staff lose their jobs, especially in supermarkets, and everyone just does less … you're at risk or in need of protection. Older people, those on very low incomes, or people with certain disabilities, can be vulnerable in our society. If a country went completely digital, there are people who would be left behind. Professor Alistair Milne from Loughborough University in the UK and Professor Marcus Zachariadis from Manchester University published a really interesting report in October 2025. They warned that the UK risks leaving people totally excluded, totally left out, from the economy. The digital revolution is great if you have a smartphone and you're part of it, but … out, there are around 1.1 million people in the UK who don't even have a bank account, let alone a smartphone or a digital wallet. Imagine your grandmother or your great-grandmother. She's probably not going to be using Apple Pay, is she? So Professor Milne talks about people getting left behind. And Professor Milne and Professor Zachariadis are also concerned about security and safety. In 2021, there was over £500 million worth of fraud in the UK. Times when people were tricked into authorising payments, which were not legitimate, not legal, and their money went to the wrong people. With … A scam is digital stealing, if you like. So managing physical money gives many disabled people a sense of control and security that an app just doesn't give. Having said that, the survey also showed that 72% of disabled people used contactless payments regularly. That means payments where you just put your card or phone near to the reader - and 72% of disabled people felt it was easier than using cash. But 44% used cash regularly and felt it was safer. If you want more English content to practise with, we have a great subscription service on adeptenglish.com. It gives you eight extra … all charities. And if you walk down a British high street, you often see someone with a collection box collecting cash for charities. Historically, if you had some spare coins in your pocket, you might just drop them in the box. This type of giving is spontaneous. It means 'it happens naturally in the moment'. But if you don't carry physical cash, you can't make one of these spontaneous donations. Research from the organisation Goodbox in October 2025 showed that charities are losing over £80 million per year because people aren't carrying cash. That is a massive loss for good causes. … without them. But if we don't have cash in our pockets, how do we reward them? If you were to make an automatic payment, you've immediately given your name, your bank details. I think that would put off a lot of people giving to street musicians. Whereas dropping a few coins into a hat is a low-risk type of giving. So is cash dead? Or are we seeing something of a resurgence? Meaning a return to cash. Human behaviour is always surprising. In 2025 and 2026, we did actually see a return to cash. Data from the Nationwide Building Society in the UK in early 2026 showed cash withdrawals from … in cash in that week. So why is this happening? Well, one of the themes that came up through all the surveys, all the data, people like to use cash as a way to budget. The verb 'to budget', B-U-D-G-E-T, means 'to keep a tight control on what you're spending'. I've spoken to you many times before about the cost of living crisis, the C-O-L-C. And I'm sure in your country too, things are just so much more expensive than they used to be. So if you're on low income, you don't have much money, or in the UK actually, even if you're on middle income, life, living is very expensive. And cash … to use it much. But sometimes I just feel that my data, information on what I like to buy, is being sold on and shared. Every bank payment I make, some company somewhere, is analysing my data for marketing purposes, so that they can decide how best to market their products to me. And let's face it, governments would love to get rid of cash. Partly to make it harder for criminals, of course, but also to have more control of us. And what sometimes gets lost in this argument is privacy. That's P-R-I-V-A-C-Y. Ordinary people want privacy. I don't want some data company knowing about my … So if we're using cash, we need physical banks and cash machines. ATMs. And companies accepting cash need to store it, count it, transport it, and bank it. So there is an overhead cost. But we need to keep all that infrastructure if we want to continue using cash. I'd be fascinated to know what you think. And if you enjoyed today's topic but you feel stuck at the point of understanding English but not being able to speak it, check out our course Activate Your Listening. That's available on our website at adeptenglish.com. It includes lots of English conversation and voices other than mine.",
   "gist": "s",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.02926829268292683
+  "src": "cc"
  },
  "CC2QY0Ls7iE": {
   "channel": "Speak English With Vanessa",
   "lang": "en",
-  "checked": "2026-11-24T03:18:59+00:00",
+  "checked": "2026-11-29T22:31:22+00:00",
   "title": "Understand FAST English Conversation",
   "duration": 1539,
   "published": "20260814",
@@ -57413,12 +58021,28 @@
   "tokens": 3964,
   "kw": [
    [
+    "words",
+    "Take a look at these three words. And",
+    449,
+    458,
+    5.26,
+    36
+   ],
+   [
     "let's",
     "my gift to you. All right, let's get",
     129,
     134,
-    5.16,
-    30
+    5.6,
+    31
+   ],
+   [
+    "drives",
+    ">> Yeah. It actually drives me insane to be",
+    179,
+    183,
+    5.13,
+    29
    ],
    [
     "seat",
@@ -57429,28 +58053,12 @@
     27
    ],
    [
-    "understand",
-    "understand exactly how you feel. When I",
-    15,
-    22,
-    5.37,
-    24
-   ],
-   [
-    "might",
-    "conversation. You might understand it in",
-    136,
-    142,
-    5.66,
-    22
-   ],
-   [
     "conversation",
     "for fast English conversation is that",
     67,
     74,
     4.75,
-    22
+    37
    ],
    [
     "sentence",
@@ -57458,23 +58066,23 @@
     350,
     354,
     4.58,
-    21
+    23
    ],
    [
-    "conversations",
-    "conversations and speak naturally, too. The side benefit to knowing these tricks",
-    61,
-    71,
-    4.3,
+    "tips",
+    "you're going to learn my top five tips",
+    56,
+    62,
+    4.55,
     15
    ],
    [
-    "drives",
-    ">> Yeah. It actually drives me insane to be",
+    "passenger",
+    "passenger seat. >> It's not a passive job to be in the",
+    174,
     179,
-    183,
-    4.28,
-    15
+    4.38,
+    14
    ],
    [
     "vocabulary",
@@ -57482,7 +58090,7 @@
     1073,
     1080,
     3.82,
-    7
+    8
    ],
    [
     "verb",
@@ -57493,20 +58101,28 @@
     4
    ],
    [
-    "reductions",
-    "these reductions all the time. Let's",
-    359,
-    365,
-    3.63,
-    4
+    "passive",
+    ">> It's not a passive job to be in the",
+    175,
+    179,
+    4.03,
+    3
    ],
    [
-    "emerging",
-    "emerging. Give them some more space.",
-    202,
-    208,
-    4.19,
+    "trickier",
+    "bit trickier because it is not written",
+    443,
+    450,
+    3.96,
     3
+   ],
+   [
+    "contraction",
+    "are, you're going to hear a contraction,",
+    302,
+    309,
+    3.46,
+    15
    ],
    [
     "backseat",
@@ -57517,20 +58133,12 @@
     11
    ],
    [
-    "contraction",
-    "are, you're going to hear a contraction,",
-    302,
-    309,
-    3.46,
-    9
-   ],
-   [
-    "contractions",
-    "contractions. Contractions are where you take a pronoun and you add a verb and",
-    216,
-    225,
-    3.19,
-    6
+    "pronunciation",
+    "you can also improve your pronunciation",
+    70,
+    76,
+    3.51,
+    4
    ],
    [
     "vowel",
@@ -57565,62 +58173,158 @@
     2
    ],
    [
-    "trickier",
-    "bit trickier because it is not written",
-    443,
-    450,
-    2.75,
+    "phrasal",
+    "conversation is a phrasal verb to point",
+    1199,
+    1207,
+    2.03,
     2
    ]
   ],
   "kx": [
+   [
+    "understand",
+    "understand exactly how you feel. When I",
+    15,
+    22,
+    5.37,
+    26
+   ],
    [
     "fast",
     "Why does English sound so fast? Have you",
     0,
     7,
     5.13,
-    21
-   ],
-   [
-    "words",
-    "Take a look at these three words. And",
-    449,
-    458,
-    5.25,
-    19
+    25
    ],
    [
     "listening",
     "have practiced your listening skills. Now, it's time to practice your speaking",
     396,
     402,
-    4.66,
-    14
+    5.06,
+    25
    ],
    [
-    "passenger",
-    "passenger seat. >> It's not a passive job to be in the",
-    174,
+    "help",
+    "I want to help you with that. So today,",
+    54,
+    60,
+    5.75,
+    24
+   ],
+   [
+    "might",
+    "conversation. You might understand it in",
+    136,
+    142,
+    5.66,
+    22
+   ],
+   [
+    "pointing",
+    "trouble not pointing it out to her.",
+    198,
+    203,
+    5.54,
+    22
+   ],
+   [
+    "driver",
+    "driving. Not because she's a bad driver,",
+    182,
+    187,
+    4.75,
+    13
+   ],
+   [
+    "insane",
+    ">> Yeah. It actually drives me insane to be",
     179,
-    4.38,
-    14
+    183,
+    4.4,
+    12
    ],
    [
-    "instances",
-    "go through all of the instances that",
-    706,
-    710,
-    4.06,
+    "skills",
+    "and speaking skills, so that when you go",
+    73,
+    78,
+    4.42,
+    9
+   ],
+   [
+    "phrase",
+    "phrase. Water bottle. Water",
+    867,
+    876,
+    4.3,
+    9
+   ],
+   [
+    "reduced",
+    "reduced even more. Your This is what",
+    308,
+    315,
+    4.73,
+    8
+   ],
+   [
+    "trouble",
+    "trouble not pointing it out to her.",
+    198,
+    203,
+    4.79,
+    7
+   ],
+   [
+    "emerging",
+    "emerging. Give them some more space.",
+    202,
+    208,
+    3.89,
     3
    ],
    [
-    "passive",
-    ">> It's not a passive job to be in the",
-    175,
-    179,
-    4.03,
+    "quiz",
+    "quiz at the bottom of the worksheet to",
+    110,
+    116,
+    3.82,
     3
+   ],
+   [
+    "pdf",
+    "every week I create a free PDF worksheet",
+    101,
+    108,
+    3.84,
+    2
+   ],
+   [
+    "surrounded",
+    "rule is that if there is a T surrounded",
+    924,
+    931,
+    3.79,
+    2
+   ],
+   [
+    "unwanted",
+    "you are giving lots of unwanted tips",
+    1164,
+    1172,
+    3.78,
+    2
+   ],
+   [
+    "beside",
+    "the person beside you is just giving you",
+    1175,
+    1181,
+    4.19,
+    1
    ],
    [
     "nada",
@@ -57639,32 +58343,58 @@
     4
    ],
    [
-    "phrasal",
-    "conversation is a phrasal verb to point",
-    1199,
-    1207,
-    2.03,
+    "inbox",
+    "it will land in your email inbox. It is",
+    127,
+    132,
+    3.51,
     2
    ],
    [
-    "d's",
-    "when T's change to D's. Listen to this",
-    862,
-    872,
-    2.99,
+    "pronoun",
+    "take a pronoun and you add a verb and",
+    218,
+    225,
+    3.17,
+    2
+   ],
+   [
+    "puff",
+    "mouth, but I'm not letting that puff of",
+    667,
+    674,
+    3.55,
+    1
+   ],
+   [
+    "learner",
+    "your ears as an English learner are",
+    693,
+    699,
+    3.35,
+    1
+   ],
+   [
+    "congratulations",
+    "congratulations on learning these five tips to help you understand fast English",
+    1385,
+    1393,
+    2.73,
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.028226841159866563,
+  "vocv": 2,
   "tx": "Why does English sound so fast? Have you ever been watching an English movie or a TV show and thought, \"I thought I knew English, but what is this?\" Well, don't worry. You're not alone. I understand exactly how you feel. When I first moved to France many years ago, I thought I could understand French. Okay. But then my French host family started talking and they told me about their jobs and their family and their life and I understood nothing. All I did was smile and nod. And then many months later when I could finally understand them, I didn't have the courage to go back and ask them, \"So … going through it because this conversation clip uses all five tips to help you understand fast English conversations. Let's watch and then we'll break it down together. Let's go. >> If given the ch the choice when we drive, you drive and I'm in the passenger seat. >> It's not a passive job to be in the passenger seat with kids. If you have kids, you know. >> Yeah. It actually drives me insane to be in the passenger seat while she's driving. Not because she's a bad driver, but because uh there might be an expression that you've heard of, uh I'm a backseat driver. >> Backseat driver. >> Yes. … contraction. I will becomesle. Now, this is the very clear contraction isle. But we can say this also even more reduced. That's right. If I'm speaking quickly, I might say, \"I'll go to the store. I'll go to the store.\" I'll go to the store. So, what I want you to do is we are going to now listen to all of these contractions in the conversation and then it's your turn to practice them. We're going to have a challenge sentence and I want you to try to say it out loud with me. But first, let's listen. I want you to realize I'm not lying. We actually use these contractions and these reductions … out the t in the word just all the time. And this is going to make English sound pretty fast because there's just whole sounds being thrown out, especially for these common words. You're just helping them. Um, so the word them in fast conversation often drops the th and we just say um, you're just helping them. Helping them. You're just helping them. And I'm here too. We have the word and that has the d completely taken off. So, it's going to sound like and. And I'm here too. And I'm here too. Listen to that full sentence again. And now you know about these reductions. So, I think you'll … was followed by the word pointing. Well, when we have this exact combination, a t that has a consonant next. Do you know what happens? You might know because of the name of this third tip. It is going to be stopped. Listen carefully when I say this. Seat while seat while not pointing. not pointing. I am making the T shape with my mouth. My tongue is at the top of my mouth, but I'm not letting that puff of air come out. It is stopped in my mouth. So when we say seat while seat while seat, my tongue is at the top of my mouth. And when we cut out T's like this at the end of words, it can … part of the sentence, don't forget we have those reduced words and and just and it might just be life. So don't forget and and just. But what's happening here? Might be. That is going to be our stopped T sound. Might be life. Might just be life. All right, let's say this full sentence all together. We're going to say it twice and I want you to try to say it out loud. Practice your pronunciation as well as your listening. We've dealt with problems and it might just be life. We've dealt with problems and it might just be life. Great work. My fourth tip to help you understand fast English … for me because I am a teacher. Let's take a look. I'm not a teacher and I might not notice some. So here at the beginning we have I'm our contraction. I'm not a This is the phrase we talked about that t is going to change to a d. I'm not a teacher. And don't forget that reduced word. And I might not. That's our stopped t. Might not. Notice. That is the t changing to a d. Noticeome. We can cut off the th because it is a reduced word as well. Do you see how this is making English seem faster and faster the more that you learn these tips and tricks? Let's try to say this sentence together … likes a backseat driver. But if you have ever been driving and the person beside you is just giving you lots of tips. Oh, watch out. He's merging. Oh, it looks like they're slowing down. Slow down. You can say, \"Stop being a backseat driver.\" It doesn't mean they're in the back seat, but it just means they're giving too many unwanted tips. And the third great vocabulary phrase that you need to know to understand this conversation is a phrasal verb to point out. But we often insert it in this phrase. Point it out. Point it out. So in the conversation, Dan said, \"I have trouble not pointing … word? We haven't specifically pointed out that word. Pointed out that word. But it has a key concept. We just talked about later. Later. It's that T changing to a D. You can do it. So, let's say the second half of the sentence together. But if you notice a problem, point it out now, not later. Okay, let's put it all together. We're going to say this full sentence and I want you to speak out loud exactly with my voice. Are you ready? Let's do it. He's just a backseat driver and it drives me insane. But if you notice a problem, point it out now, not later. Great work. Well, … on the link in the description, enter your name and email address, and voila, it will land in your email inbox. Well, thank you so much for learning English with me, and I'll see you again next Friday for a new lesson here on my YouTube channel. Bye. But wait, do you want more? I recommend watching this video next where you will be able to test your listening skills by listening to another native English speaker who's talking about something that makes a lot of people afraid, public speaking. Let's go to that lesson to help you be able to level up your listening skills. I'll see you there.",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.0259391771019678
+  "src": "auto"
  },
  "mzNcsRmuK7I": {
   "channel": "Easy British English",
   "lang": "en",
-  "checked": "2026-11-24T00:40:14+00:00",
+  "checked": "2026-11-29T22:34:45+00:00",
   "title": "CONVERSATIONS with COUPLES in BRIGHTON | Easy English 229",
   "duration": 606,
   "published": "20260617",
@@ -57699,7 +58429,7 @@
     85,
     88,
     5.27,
-    15
+    17
    ],
    [
     "quality",
@@ -57707,7 +58437,7 @@
     292,
     298,
     5.11,
-    11
+    12
    ],
    [
     "conversation",
@@ -57715,7 +58445,7 @@
     233,
     242,
     4.75,
-    5
+    7
    ],
    [
     "improve",
@@ -57734,11 +58464,11 @@
     4
    ],
    [
-    "skills",
-    "improve your English speaking skills. We",
-    242,
-    247,
-    4.77,
+    "boyfriend",
+    ">> I had a boyfriend then.",
+    108,
+    114,
+    4.59,
     3
    ],
    [
@@ -57747,14 +58477,6 @@
     126,
     132,
     4.18,
-    2
-   ],
-   [
-    "week's",
-    ">> Before we carry on this week's episode,",
-    224,
-    229,
-    4.05,
     2
    ],
    [
@@ -57772,14 +58494,6 @@
     363,
     3.9,
     2
-   ],
-   [
-    "opposites",
-    "opposites, chalk and cheese. >> Opposites attract.",
-    474,
-    479,
-    3.15,
-    2
    ]
   ],
   "kx": [
@@ -57792,20 +58506,44 @@
     9
    ],
    [
-    "she's",
-    "she's very resilient. She has a very strong will.",
-    342,
-    349,
-    5.26,
-    9
+    "together",
+    ">> Nice. And are you two together?",
+    46,
+    50,
+    5.46,
+    8
    ],
    [
-    "boyfriend",
-    ">> I had a boyfriend then.",
-    108,
-    114,
-    4.59,
-    3
+    "move",
+    ">> Oh yeah? You made the first move?",
+    93,
+    96,
+    5.35,
+    8
+   ],
+   [
+    "friends",
+    ">> Through friends on a beach.",
+    86,
+    88,
+    5.37,
+    7
+   ],
+   [
+    "wow",
+    ">> Wow. >> 44 years.",
+    53,
+    58,
+    4.96,
+    7
+   ],
+   [
+    "okay",
+    ">> Ah in Calais? Yeah. Okay. So you've come",
+    33,
+    38,
+    5.06,
+    6
    ],
    [
     "membership",
@@ -57816,19 +58554,91 @@
     3
    ],
    [
+    "skills",
+    "improve your English speaking skills. We",
+    242,
+    247,
+    4.42,
+    3
+   ],
+   [
+    "connection",
+    "your connection? >> We've just been friends a long time.",
+    172,
+    178,
+    4.76,
+    2
+   ],
+   [
+    "mistakes",
+    "atmosphere where mistakes are very much welcome. I truly believe that",
+    246,
+    253,
+    4.67,
+    2
+   ],
+   [
+    "holiday",
+    ">> And I just come back from holiday, and I",
+    190,
+    194,
+    4.66,
+    2
+   ],
+   [
+    "opposites",
+    "opposites, chalk and cheese. >> Opposites attract.",
+    474,
+    479,
+    4.62,
+    2
+   ],
+   [
     "cheers",
     "guys. Cheers. >> to meet you too.",
     566,
     571,
-    4.13,
+    4.06,
     1
    ],
    [
-    "qualities",
-    "These these are the three qualities I",
-    495,
-    498,
+    "tolerance",
+    ">> Very tolerance as well and very",
+    491,
+    496,
     4.06,
+    1
+   ],
+   [
+    "organized",
+    "Will's very organized, and he's done a",
+    299,
+    304,
+    3.98,
+    1
+   ],
+   [
+    "hers",
+    ">> And how about hers, her best quality?",
+    398,
+    403,
+    3.97,
+    1
+   ],
+   [
+    "inclusive",
+    "meet in a relaxed and inclusive",
+    245,
+    249,
+    3.97,
+    1
+   ],
+   [
+    "compassion",
+    ">> Her compassion and kindness, always",
+    501,
+    507,
+    3.95,
     1
    ],
    [
@@ -57856,19 +58666,27 @@
     1
    ],
    [
-    "rained",
-    "Don't get rained on. >>",
-    563,
-    566,
-    3.31,
-    1
-   ],
-   [
     "eloquent",
     "we're really sort of eloquent together",
     414,
     418,
     3.21,
+    1
+   ],
+   [
+    "grandchildren",
+    ">> Four children, five grandchildren. >> Wow. Wow, really? And what",
+    481,
+    489,
+    3.13,
+    1
+   ],
+   [
+    "tenacity",
+    ">> The tenacity, that's good. That's a good",
+    386,
+    392,
+    3.11,
     1
    ],
    [
@@ -57880,35 +58698,29 @@
     1
    ],
    [
-    "will's",
-    "Will's very organized, and he's done a",
-    299,
-    304,
-    2.84,
-    1
-   ],
-   [
-    "isaac's",
-    ">> Isaac's a very kind person. He's very",
-    440,
-    445,
-    2.5,
-    1
-   ],
-   [
     "telepathically",
     "telepathically-ish with him and like just like understand",
     432,
     437,
     2.46,
     1
+   ],
+   [
+    "verbalizing",
+    "him without verbalizing anything is sort of the same with with",
+    435,
+    441,
+    2.24,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.01875,
+  "vocv": 2,
   "tx": "Hi everybody. Welcome to a new episode of Easy English. So today, we're out again making conversations with people. We're talking about love. Here we go. Yeah. Hi. >> Hello. >> >> How's it going? >> Good. >> How are you two doing today? >> Good. We're fine. We're good. >> Yeah. What are you doing in Brighton? >> Uh we're here for a comedy show. >> We are from France in Calais. >> Ah in Calais? Yeah. Okay. So you've come over for the week uh for the week or >> Uh for 4 days. >> 4 days. Nice. You chose a good city to come to. >> Yeah. >> Shopping. >> Shopping. >> Need new wardrobe. >> Yeah. >> … Married 10. >> We've been together for 9 year and a half. >> How long have you two been together? >> that to the lady. >> >> Do you know? >> It's okay. >> Yeah. >> Okay. Nice. >> Quite relatively new. >> Yeah. >> Nearly 3 years. >> 3 years. That's quite nice. And um how did you two meet? >> Through friends on a beach. >> Yeah. >> Um >> the same class as well. >> Yeah, in the same classes and just talking and then I just asked her out. Yeah. >> Oh yeah? You made the first move? >> Yeah. Yes. >> At work. >> At work? >> Yeah, we met at an at a film festival we worked for. >> Oh wow. >> In … any clue that I was interested. >> Uh it's an online thing. >> >> Yeah. Dating app. >> Yeah. >> And who who like >> It was me that made the move. >> >> I I was playing hard to get for a while. It was my >> phone waiting >> >> Yeah, I kept my cards close to my chest. >> Nice. You were like making all the moves, and it we worked. >> Yeah, it did. It did work. >> And how did you two meet? >> Ooh. >> It was >> >> It was at school I think 17 years ago. >> Yeah. >> Wow. But but we are only a couple for 7 years now. >> How do you two know each other? What's your connection? >> We've just been … after work, and I went and joined them. And then I met her. >> Nice. >> Yeah. >> So who made the first move then? >> Oh, that was me. >> Totally made the first move. >> There was a party at the university. >> Nice. >> For international, and I was introduced to her, and >> That was it. >> Fortunately, I could say no, but >> Careful. >> >> Before we carry on this week's episode, if you're someone who's looking to improve their confidence speaking English, then look no further than our Easy English online conversation course on Zoom. We meet on a Tuesday night on Zoom to speak about preset … of our conversation membership, which you can access with the link up here. And you'll be joining myself, Easy, and all our other conversation members from all around the world who are looking to improve their speaking skills in English. If you're interested in joining our conversation membership, all you have to do is go to easyenglish.video/membership, and we'll see you in our online Zoom pub. Now, back to the episode. >> >> I don't mind you guys first. What would you say is like the best quality of the other person? You guys first. We have volunteers. >> Well, considering we're on a … well, and patience. >> Patience. Fun and patience. It's a good combination. Okay, what would you say is like the best quality of the other person? >> Wow. Uh >> >> So many. >> >> I don't know how to say it in English, but she's very resilient. She has a very strong will. Uh she's very powerful, I think. >> What would you say is like the best quality here? I don't mind who goes first or the other person. >> Your best quality is your kindness, I'd say. Yeah, he's really kind, really caring. >> Uh this one's just a beautiful and persistent. >> Yeah, yeah, yeah, >> >> persistent. Yes, yeah. >> … can't say something like that here. >> >> And how about hers, her best quality? >> I think it's it's a understanding. >> I think we have a good connection where it's she doesn't necessarily need to ask in order to like open up about so like we have like deep conversations and she's able to like give advice and then we're really sort of eloquent together and we can under- I think we can just understand each other really well. >> Yeah, really just like mind reading friendship now. >> Like actually, yeah. >> Like yeah. >> Yeah. Um something interesting is that I actually have a twin brother, … looks out for me. Um always always puts other people first and I find that very very admirable. >> What would you say is the best quality of the other person? >> What's her quality? >> He's he's got the serious mind and I've got the other side. >> Good cop, bad cop? >> More than that, yeah. Absolutely. Absolutely. >> Okay. >> We work very well. We are literally opposites, chalk and cheese. >> Opposites attract. >> that's why that's why we managed 44 years, my friend, so. >> 44 years? >> Four children, five grandchildren. >> Wow. Wow, really? And what would you say is her best quality? … she is a very great listener and she has the capacity to listen to you without you feeling judged in any way and so she's very warm and uh kind of and also has so many talents that it's insane. And so when that's one of the things that first drew me to her at the beginning. >> So, it's nice to meet you too. >> Yeah, nice to meet you. >> >> It was nice to meet you anyway. Have a nice rest of your time in Brighton. >> Thanks. >> You guys have really nice answers and English isn't even your first language. >> No, no, no, no. >> Wow, amazing. You speak better than most English people. Thank … you guys. Cheers. >> to meet you too. >> Nice. It's really nice to meet you too. >> nice to meet you as well. >> Couldn't have said it better myself. >> Yeah, absolutely. Hope it goes well. >> Thank you. >> >> Thank you for watching this week's episode. Let us know your stories of love and as always we'll see you in the next episode. Tara. So you got the big 10 coming out. Do you have plans? Is it secret? >> >> She's going to be in Berlin by then. So she's yeah for Erasmus. So she's coming. Yeah. That's good. >> >> We're going to celebrate in Berlin. That's great. What a crazy place to do it.",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.018072289156626505
+  "src": "auto"
  },
  "0ZYd66IGiX0": {
   "channel": "Easy English",
@@ -79649,7 +80461,7 @@
  "6eBEGgGegOE": {
   "channel": "BBC Learning English",
   "lang": "en",
-  "checked": "2026-11-23T18:19:15+00:00",
+  "checked": "2026-11-29T22:29:22+00:00",
   "title": "Hackers make freezers heat to 50C | BBC Learning English from the News",
   "duration": 466,
   "published": "20261104",
@@ -79662,6 +80474,14 @@
   "speech_s": 435.9,
   "tokens": 1123,
   "kw": [
+   [
+    "attacks",
+    "Supermarkets across Europe have been affected by cyber-attacks.",
+    43,
+    48,
+    5.09,
+    18
+   ],
    [
     "news",
     "This is Learning English from the News, our podcast about the news headlines.",
@@ -79679,20 +80499,12 @@
     9
    ],
    [
-    "food",
-    "across Europe, has forced stores to throw away lots of food.",
-    191,
-    196,
-    5.4,
+    "talk",
+    "Well, when we talk about food and drink,",
+    240,
+    243,
+    5.42,
     7
-   ],
-   [
-    "yes",
-    "Yes, on alert means to be watchful, attentive,",
-    125,
-    130,
-    5.5,
-    6
    ],
    [
     "alert",
@@ -79711,14 +80523,6 @@
     12
    ],
    [
-    "attacks",
-    "Supermarkets across Europe have been affected by cyber-attacks.",
-    43,
-    48,
-    4.68,
-    11
-   ],
-   [
     "bbc",
     "From BBC Learning English, This is Learning English from the News, our podcast about the news headlines.",
     0,
@@ -79727,12 +80531,12 @@
     5
    ],
    [
-    "spoiled",
-    "leaving food spoiled. Again, that headline from CBC.",
-    222,
-    228,
-    3.81,
-    13
+    "tech",
+    "of a supermarket freezer, how vulnerable is other tech?",
+    359,
+    363,
+    4.69,
+    3
    ],
    [
     "headline",
@@ -79740,15 +80544,15 @@
     85,
     92,
     4.03,
-    11
+    15
    ],
    [
-    "cyber",
-    "Supermarkets across Europe have been affected by cyber-attacks.",
-    43,
-    48,
-    3.98,
-    9
+    "spoiled",
+    "leaving food spoiled. Again, that headline from CBC.",
+    222,
+    228,
+    3.81,
+    15
    ],
    [
     "supermarket",
@@ -79756,15 +80560,15 @@
     91,
     97,
     3.78,
-    7
+    12
    ],
    [
-    "supermarkets",
-    "in supermarkets across Europe. Hello, I'm Neil.",
-    11,
-    19,
-    3.42,
-    5
+    "fridges",
+    "In this programme, hackers cause chaos by heating up fridges and freezers",
+    6,
+    12,
+    4.02,
+    10
    ],
    [
     "adjective",
@@ -79791,20 +80595,12 @@
     2
    ],
    [
-    "fridges",
-    "In this programme, hackers cause chaos by heating up fridges and freezers",
-    6,
-    12,
-    2.68,
-    9
-   ],
-   [
-    "freezers",
-    "In this programme, hackers cause chaos by heating up fridges and freezers",
-    6,
-    12,
-    2.64,
-    6
+    "appliances",
+    "Yes, from industrial machinery to domestic appliances, smart devices",
+    331,
+    337,
+    3.35,
+    2
    ],
    [
     "cyberattack",
@@ -79816,6 +80612,30 @@
    ]
   ],
   "kx": [
+   [
+    "food",
+    "across Europe, has forced stores to throw away lots of food.",
+    191,
+    196,
+    5.4,
+    7
+   ],
+   [
+    "mean",
+    "Neil, what does spoiled mean? Well, when we talk about food and drink,",
+    238,
+    243,
+    5.53,
+    6
+   ],
+   [
+    "yes",
+    "Yes, on alert means to be watchful, attentive,",
+    125,
+    130,
+    5.5,
+    6
+   ],
    [
     "means",
     "which means to make someone aware of a potential danger or situation,",
@@ -79833,43 +80653,107 @@
     6
    ],
    [
-    "attacked",
-    "A cyber-attack is when computer systems are attacked to cause disruption",
-    47,
-    53,
-    4.52,
-    4
+    "someone",
+    "which means to make someone aware of a potential danger or situation,",
+    113,
+    118,
+    5.63,
+    5
    ],
    [
-    "tech",
-    "of a supermarket freezer, how vulnerable is other tech?",
-    359,
-    363,
-    4.69,
+    "temperatures",
+    "The cyber-attack, which has increased temperatures in fridges and freezers",
+    187,
+    192,
+    4.64,
     3
+   ],
+   [
+    "phrase",
+    "We're going to look at the phrase on alert.",
+    108,
+    111,
+    4.3,
+    3
+   ],
+   [
+    "shut",
+    "Britain on alert as hackers shut down supermarket fridges across Europe.",
+    91,
+    97,
+    4.78,
+    2
+   ],
+   [
+    "raised",
+    "raised temperatures led to fires as well as food loss.",
+    209,
+    214,
+    4.75,
+    2
+   ],
+   [
+    "industrial",
+    "Yes, from industrial machinery to domestic appliances, smart devices",
+    331,
+    337,
+    4.71,
+    2
+   ],
+   [
+    "milk",
+    "For example, if I leave milk out of the fridge overnight it will spoil.",
+    247,
+    253,
+    4.66,
+    2
+   ],
+   [
+    "cyber",
+    "Supermarkets across Europe have been affected by cyber-attacks.",
+    43,
+    48,
+    3.98,
+    9
+   ],
+   [
+    "freezers",
+    "In this programme, hackers cause chaos by heating up fridges and freezers",
+    6,
+    12,
+    3.66,
+    8
    ],
    [
     "hackers",
     "In this programme, hackers cause chaos by heating up fridges and freezers",
     6,
     12,
-    3.71,
+    3.67,
     7
    ],
    [
-    "headlines",
+    "podcast",
     "This is Learning English from the News, our podcast about the news headlines.",
     2,
     7,
-    3.91,
-    4
+    4.15,
+    3
    ],
    [
-    "sweeps",
-    "Another cyberattack on supermarket fridges sweeps Europe,",
-    219,
-    223,
-    3.34,
+    "heating",
+    "In this programme, hackers cause chaos by heating up fridges and freezers",
+    6,
+    12,
+    4.18,
+    2
+   ],
+   [
+    "hacked",
+    "other smart technology is vulnerable or open to being hacked and controlled.",
+    394,
+    400,
+    4.05,
     2
    ],
    [
@@ -79881,6 +80765,38 @@
     2
    ],
    [
+    "gone",
+    "spoiled means that it's gone bad and is no longer safe to eat or drink.",
+    243,
+    248,
+    3.07,
+    2
+   ],
+   [
+    "urgency",
+    "This adds an extra layer of urgency to the phrase,",
+    149,
+    154,
+    3.55,
+    1
+   ],
+   [
+    "ikea",
+    "Ikea, the Swedish furniture chain, was among those affected.",
+    77,
+    82,
+    3.49,
+    1
+   ],
+   [
+    "spelt",
+    "That's because it can be pronounced with a /t/ and spelt with a 't'.",
+    290,
+    296,
+    3.18,
+    1
+   ],
+   [
     "worksheet",
     "as well as a free worksheet on our website, bbclearningenglish.com.",
     30,
@@ -79889,11 +80805,13 @@
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.09981515711645102,
+  "vocv": 2,
   "tx": "From BBC Learning English, This is Learning English from the News, our podcast about the news headlines. In this programme, hackers cause chaos by heating up fridges and freezers in supermarkets across Europe. Hello, I'm Neil. And I'm Becca. In this programme, we look at one big news story and the vocabulary in the headlines that will help you understand it. You can find all the vocabulary and headlines from this episode, as well as a free worksheet on our website, bbclearningenglish.com. So, let's hear more about this story. Supermarkets across Europe have been affected by cyber-attacks. A … or steal things. The attacks caused fridges and freezers to heat up. The temperature of freezers in several shops across Europe reportedly rose to as high as 50C. The attacks were on shops in Belgium, Sweden, Ireland, Luxembourg and Estonia. Just weeks after hundreds of grocery stores in France were hit. And it's not just supermarkets that are experiencing this problem. Ikea, the Swedish furniture chain, was among those affected. So far, it's unclear who is behind the attacks. Let's have our first headline. This headline is from The Telegraph, a newspaper from the UK. Britain on alert as … the Telegraph. Britain on alert as hackers shut down supermarket fridges across Europe. This headline is about Britain's reaction to these cyber-attacks. We're going to look at the phrase on alert. Now you might know the verb to alert, which means to make someone aware of a potential danger or situation, or the adjective alert, which means to be attentive or ready for that situation. The phrase on alert has a similar meaning. Yes, on alert means to be watchful, attentive, and prepared to deal with a potentially dangerous situation or emergency. It can be used in a business or sales … business deal. Yes, you can use on alert in many contexts. You might also hear it as on high alert or on red alert. This adds an extra layer of urgency to the phrase, which you'll often hear when talking about the authorities, police, or military. We've had on alert, watchful, attentive, and prepared. For example, drivers need to be on alert for slippery roads in winter. This is Learning English from the News, our podcast about the news headlines. Today we're talking about the recent cyber-attacks on European supermarkets. The cyber-attack, which has increased temperatures in fridges and … example, a store manager in Sweden told journalists that an attack occurred at 02:00, but was only noticed hours later, once all the food had been ruined. In the attacks last month on supermarkets in France, raised temperatures led to fires as well as food loss. Let's have our next headline. This headline is from CBC, a news organisation from Canada. Another cyberattack on supermarket fridges sweeps Europe, leaving food spoiled. Again, that headline from CBC. Another cyberattack on supermarket fridges sweeps Europe, leaving food spoiled. This headline is about the outcome of these … Well, when we talk about food and drink, spoiled means that it's gone bad and is no longer safe to eat or drink. For example, if I leave milk out of the fridge overnight it will spoil. That's the verb. And if we want to use the adjective, we can say that by the morning the milk will be spoiled. Yes, we can also use spoiled to talk about other things that have turned bad or negative. For example, my plan to go camping was spoiled by the rain or the surprise birthday party for my brother was spoiled because someone told him about it. We can also describe people, usually children, as spoiled. … to earn or work for it, and without really appreciating it. You might have noticed that we've said spoiled and spoilt. That's because it can be pronounced with a /t/ and spelt with a 't'. We've had spoiled, gone bad. For example, I don't think I should cook with this chicken. It's got a bad smell. I think it's spoiled. This is Learning English from the News, from BBC Learning English. We're talking about the cyber-attacks on fridges and freezers in Europe. Since these attacks on fridges and freezers, people are concerned about how much we rely on things that are connected to the internet. … are connected to the internet can potentially be attacked by hackers. Though this doesn't necessarily mean that hackers can easily take control of your own washing machine and central heating, it does mean that brands that use smart technology will have to consider cyber-security and the risk of hacks. So, to our next headline. If hackers can take control of a supermarket freezer, how vulnerable is other tech? That's from BBC News. And that headline again, from BBC News. If hackers can take control of a supermarket freezer, how vulnerable is other tech? This headline considers the … security for vulnerable tech. Yes, let's look at the word vulnerable. The adjective vulnerable means that something or someone is open to being physically, mentally, or emotionally hurt, attacked, or damaged. In this case, other smart technology is vulnerable or open to being hacked and controlled. Often when we talk about being physically vulnerable, we mean that someone is open to bodily harm, injury or disease. For example, older people are more vulnerable to diseases and infections. Yes. And when we talk about being emotionally vulnerable, we mean that someone has feelings, fears or … I find it easier to be vulnerable with my close friends, but not with people that I've just met. We've had vulnerable, open to being hurt, attacked or damaged. For example, her house is really close to a river, so it's vulnerable to flooding. That's it for this episode of Learning English from the News. But we'll be back next week with another news story. If you like our podcasts, sign up for our email newsletter to get the latest from BBC Learning English every week. There's a link in the notes to this episode, or you can go to our website, bbclearningenglish.com. Bye for now. Goodbye.",
   "gist": "s",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.09333333333333334
+  "src": "cc"
  },
  "l8YUAtZjxIo": {
   "channel": "Speak English With Vanessa",
@@ -87372,7 +88290,7 @@
  "SnqPxs8OFEo": {
   "channel": "Miss Jean Teaches",
   "lang": "en",
-  "checked": "2026-11-24T05:04:02+00:00",
+  "checked": "2026-11-29T22:39:32+00:00",
   "title": "Can we find 3 things in 3 colors? | BEGINNER ENGLISH listening practice vocabulary lesson",
   "duration": 429,
   "published": "20250804",
@@ -87402,20 +88320,20 @@
     16
    ],
    [
+    "book",
+    "This book is red. This is a red book.",
+    93,
+    109,
+    5.43,
+    12
+   ],
+   [
     "green",
     "green, green, and blue. Blue.",
     42,
     49,
     5.13,
     9
-   ],
-   [
-    "book",
-    "This book is red. This is a red book.",
-    93,
-    109,
-    5.43,
-    7
    ],
    [
     "cat",
@@ -87434,14 +88352,6 @@
     6
    ],
    [
-    "colors",
-    "Today we are going to look to look for colors.",
-    8,
-    20,
-    4.46,
-    5
-   ],
-   [
     "clothes",
     "These are my clothes. Clothes.",
     271,
@@ -87450,12 +88360,12 @@
     3
    ],
    [
-    "socks",
-    "These these are socks. These are socks.",
-    330,
-    342,
-    4.03,
-    5
+    "hello",
+    "Hello, hello. Welcome or welcome back.",
+    0,
+    6,
+    4.72,
+    2
    ],
    [
     "umbrella",
@@ -87463,6 +88373,14 @@
     311,
     319,
     3.89,
+    5
+   ],
+   [
+    "socks",
+    "These these are socks. These are socks.",
+    330,
+    342,
+    3.61,
     5
    ],
    [
@@ -87486,8 +88404,8 @@
     "Let's look at my bookshelves. These are books.",
     67,
     80,
-    2.69,
-    3
+    2.92,
+    4
    ]
   ],
   "kx": [
@@ -87500,19 +88418,43 @@
     6
    ],
    [
+    "colors",
+    "Today we are going to look to look for colors.",
+    8,
+    20,
+    4.91,
+    6
+   ],
+   [
     "let's",
     "Let's look. Let's look at my bookshelves.",
     64,
     76,
-    5.16,
+    5.6,
     5
    ],
    [
-    "hello",
-    "Hello, hello. Welcome or welcome back.",
-    0,
-    6,
-    4.72,
+    "things",
+    "We are going to look for three things.",
+    48,
+    56,
+    5.72,
+    4
+   ],
+   [
+    "today",
+    "Today we are going to look to look for colors.",
+    8,
+    20,
+    5.55,
+    3
+   ],
+   [
+    "next",
+    "Next time we will look for yellow, orange, and purple.",
+    388,
+    399,
+    5.7,
     2
    ],
    [
@@ -87522,6 +88464,46 @@
     201,
     4.48,
     2
+   ],
+   [
+    "yellow",
+    "Next time we will look for yellow, orange, and purple.",
+    388,
+    399,
+    4.69,
+    1
+   ],
+   [
+    "orange",
+    "Next time we will look for yellow, orange, and purple.",
+    388,
+    399,
+    4.62,
+    1
+   ],
+   [
+    "desk",
+    "Let's look at my desk. This is green.",
+    200,
+    210,
+    4.43,
+    1
+   ],
+   [
+    "bye",
+    "See you next time. Bye.",
+    398,
+    404,
+    4.39,
+    1
+   ],
+   [
+    "purple",
+    "Next time we will look for yellow, orange, and purple.",
+    388,
+    399,
+    4.32,
+    1
    ],
    [
     "closet",
@@ -87540,19 +88522,21 @@
     2
    ],
    [
-    "bookshelf",
-    "One bookshelf. Many bookshelves. I see red books.",
-    83,
-    94,
-    2.92,
+    "hmm",
+    "Hmm blue. What is blue? This is a shirt.",
+    283,
+    298,
+    4.11,
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.05017921146953405,
+  "vocv": 2,
   "tx": "Hello, hello. Welcome or welcome back. I'm Jean. It's nice to meet you. Today we are going to look to look for colors. These are colors. A color. Many colors. Today we are going to look for these three colors. Red, red, green, green, and blue. Blue. We are going to look for three things. Three red things, three green things, and three blue things. Let's look. Let's look at my bookshelves. These are books. These are bookshelves. One bookshelf. Many bookshelves. I see red books. This book is red. This is a red book. This book is red. This book is not red. This is not a red book. This book is red. These...these...these books are red. These books are red. These are red books. I see a cat. I see a cat there. This is a cat. This cat is reading. Reading. This cat has a book. This cat has red--red pants. This cat has red pants. Let's look at my desk. This is green. This is my iPad. iPad. This iPad is green. This--This mat--This mat is green. This mat is green. This is a notebook. This notebook is green. Let's look for something blue. Let's look at my closet. This is my closet. These are my clothes. Clothes. These are my clothes. Hmm blue. What is blue? This is a shirt. Shirt. This is a blue shirt. Shirt. This is an umbrella. An umbrella. Umbrella. This umbrella is blue. This is a blue umbrella. These these are socks. These are socks. These socks are blue. These are blue socks. These socks are light blue. This shirt--This shirt is dark blue. Light blue. Dark blue. Today we found three colors, red, green, and blue. Next time we will look for yellow, orange, and purple. See you next time. Bye.",
   "gist": "w",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.05017921146953405
+  "src": "cc"
  },
  "GgO4T_QGXzE": {
   "channel": "Easy English",

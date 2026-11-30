@@ -1270,7 +1270,7 @@
  "1ANxKyPE2BU": {
   "channel": "Nicos Weg (DW)",
   "lang": "de",
-  "checked": "2026-11-23T18:12:12+00:00",
+  "checked": "2026-11-29T22:23:34+00:00",
   "title": "Kündigungen | Deutsch im Job | B1 | DW Deutsch lernen",
   "duration": 170,
   "published": "20261021",
@@ -1292,27 +1292,27 @@
     3
    ],
    [
-    "hast",
-    "Puh, sehr gut. Hast du auch schon ein",
-    60,
-    66,
-    5.75,
+    "wochen",
+    "Kündigungsfrist von vier Wochen. Das stimmt. Aber ich hatte überhaupt",
+    45,
+    53,
+    5.38,
+    3
+   ],
+   [
+    "muss",
+    "Monat doppelte Miete zahlen muss. Meine",
+    22,
+    28,
+    5.78,
     2
    ],
    [
-    "klar",
-    "Na klar doch. Ihr hattet ja wirklich",
-    11,
-    16,
-    5.56,
-    2
-   ],
-   [
-    "fall",
-    "Ich würde auf jeden Fall um ein",
-    73,
-    79,
-    5.54,
+    "willst",
+    "Vielleicht willst du ja irgendwann noch",
+    78,
+    83,
+    5.71,
     2
    ],
    [
@@ -1336,7 +1336,23 @@
     "gekündigt hat, ihr gekündigt wurde oder",
     104,
     112,
-    3.95,
+    3.96,
+    2
+   ],
+   [
+    "zeugnis",
+    "Zeugnis fehlerhaft, kann man eine Korrektur verlangen.",
+    128,
+    136,
+    3.92,
+    2
+   ],
+   [
+    "vertrag",
+    "vierwöchige Frist in meinem Vertrag auf",
+    52,
+    59,
+    3.85,
     2
    ],
    [
@@ -1362,15 +1378,13 @@
     95,
     2.34,
     2
-   ]
-  ],
-  "kx": [
+   ],
    [
-    "wochen",
-    "Kündigungsfrist von vier Wochen. Das stimmt. Aber ich hatte überhaupt",
-    45,
-    53,
-    5.26,
+    "zeitarbeitsfirma",
+    "Zeitarbeitsfirma eigentlich alles geklappt?",
+    33,
+    40,
+    2.32,
     2
    ],
    [
@@ -1378,8 +1392,58 @@
     "Glück. Ich hätte nicht gedacht, dass ihr",
     13,
     18,
-    5.24,
+    2.11,
     2
+   ]
+  ],
+  "kx": [
+   [
+    "jedem",
+    "jedem Fall Anspruch auf ein schriftliches Arbeitszeugnis.",
+    96,
+    105,
+    5.62,
+    2
+   ],
+   [
+    "klar",
+    "Na klar doch. Ihr hattet ja wirklich",
+    11,
+    16,
+    5.56,
+    2
+   ],
+   [
+    "fall",
+    "Ich würde auf jeden Fall um ein",
+    73,
+    79,
+    4.95,
+    2
+   ],
+   [
+    "rot",
+    "sicher, dass du die Wand hier rot",
+    142,
+    147,
+    4.93,
+    2
+   ],
+   [
+    "lass",
+    "Na, dann lass uns loslegen.",
+    157,
+    162,
+    5.76,
+    1
+   ],
+   [
+    "wirklich",
+    "Na klar doch. Ihr hattet ja wirklich",
+    11,
+    16,
+    5.75,
+    1
    ],
    [
     "aussehen",
@@ -1387,6 +1451,22 @@
     111,
     120,
     4.78,
+    1
+   ],
+   [
+    "reicht",
+    "Reicht das nicht? Ich würde auf jeden Fall um ein",
+    71,
+    79,
+    4.74,
+    1
+   ],
+   [
+    "letzte",
+    "Ja, ich habe sie letzte Woche",
+    37,
+    41,
+    4.7,
     1
    ],
    [
@@ -1406,43 +1486,19 @@
     1
    ],
    [
-    "wand",
-    "sicher, dass du die Wand hier rot",
-    142,
-    147,
-    4.68,
+    "eure",
+    "eure WG findet. Ja, total. Nur doof, dass ich einen",
+    17,
+    26,
+    4.65,
     1
    ],
    [
-    "verpflichtet",
-    "eines Zeugnisses verpflichtet. Ist ein Zeugnis fehlerhaft, kann man eine",
-    125,
-    133,
-    4.59,
-    1
-   ],
-   [
-    "formuliert",
-    "klar und verständlich formuliert sein und von der Arbeitgeberin oder dem",
-    114,
-    123,
-    4.19,
-    1
-   ],
-   [
-    "geklappt",
-    "geklappt? Ja, ich habe sie letzte Woche",
-    36,
-    41,
-    4.16,
-    1
-   ],
-   [
-    "doppelte",
-    "Monat doppelte Miete zahlen muss. Meine",
-    22,
-    28,
-    4.15,
+    "unterschrieben",
+    "Arbeitgeber unterschrieben sein. Auch Zeitarbeitsfirmen sind zur Ausstellung",
+    119,
+    129,
+    4.17,
     1
    ],
    [
@@ -1451,6 +1507,46 @@
     144,
     152,
     4.14,
+    1
+   ],
+   [
+    "gesetzlichen",
+    "Übrigens hast du auch einen gesetzlichen",
+    84,
+    89,
+    4.13,
+    1
+   ],
+   [
+    "gedacht",
+    "Glück. Ich hätte nicht gedacht, dass ihr",
+    13,
+    18,
+    4.11,
+    1
+   ],
+   [
+    "frist",
+    "vierwöchige Frist in meinem Vertrag auf",
+    52,
+    59,
+    4.1,
+    1
+   ],
+   [
+    "kündigung",
+    "Hat mit deiner Kündigung bei der",
+    32,
+    36,
+    4.09,
+    1
+   ],
+   [
+    "ausgelaufen",
+    "der Vertrag ausgelaufen ist. Ein Arbeitszeugnis muss ordentlich aussehen,",
+    107,
+    118,
+    3.5,
     1
    ],
    [
@@ -1478,6 +1574,14 @@
     1
    ],
    [
+    "wand",
+    "sicher, dass du die Wand hier rot",
+    142,
+    147,
+    3.33,
+    1
+   ],
+   [
     "arbeitsverhältnis",
     "Arbeitsverhältnis endet, hat man als Arbeitnehmerin oder Arbeitnehmer in",
     91,
@@ -1486,19 +1590,19 @@
     1
    ],
    [
-    "hilfst",
-    "beim Renovieren hilfst. Na klar doch. Ihr hattet ja wirklich",
-    9,
-    16,
-    3.24,
+    "schirm",
+    "nicht mehr auf dem Schirm, dass sich die",
+    50,
+    55,
+    2.72,
     1
    ],
    [
-    "schriftliches",
-    "schriftliches Arbeitszeugnis. Es ist also egal, ob eine Person selbst",
-    98,
-    108,
-    2.91,
+    "hingehauen",
+    "das gerade noch so hingehauen. Puh, sehr gut. Hast du auch schon ein",
+    58,
+    66,
+    2.6,
     1
    ],
    [
@@ -1510,28 +1614,37 @@
     1
    ],
    [
-    "zeitarbeitsfirma",
-    "Zeitarbeitsfirma eigentlich alles geklappt?",
-    33,
-    40,
-    2.32,
+    "arbeitgeberin",
+    "und von der Arbeitgeberin oder dem",
+    117,
+    123,
+    2.28,
     1
    ],
    [
-    "hingehauen",
-    "das gerade noch so hingehauen. Puh, sehr gut. Hast du auch schon ein",
-    58,
-    66,
-    2.31,
+    "zwischenzeugnis",
+    "Aber ich habe ja das Zwischenzeugnis.",
+    68,
+    74,
+    2.25,
+    1
+   ],
+   [
+    "arbeitnehmerin",
+    "Arbeitnehmerin oder Arbeitnehmer in jedem Fall Anspruch auf ein",
+    94,
+    102,
+    2.24,
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.1270358306188925,
+  "vocv": 2,
   "tx": "Echt super nett, dass du Nala und mir beim Renovieren hilfst. Na klar doch. Ihr hattet ja wirklich Glück. Ich hätte nicht gedacht, dass ihr so schnell eine so tolle Wohnung für eure WG findet. Ja, total. Nur doof, dass ich einen Monat doppelte Miete zahlen muss. Meine alte Vermieterin besteht auf der Kündigungsfrist. Apropos Kündigungsfrist. Hat mit deiner Kündigung bei der Zeitarbeitsfirma eigentlich alles geklappt? Ja, ich habe sie letzte Woche eingereicht. Gerade noch rechtzeitig. Oh. Aber du hattest doch nur eine Kündigungsfrist von vier Wochen. Das stimmt. Aber ich hatte überhaupt nicht mehr auf dem Schirm, dass sich die vierwöchige Frist in meinem Vertrag auf das Monatsende bezieht. Zum Glück hat das gerade noch so hingehauen. Puh, sehr gut. Hast du auch schon ein Arbeitszeugnis beantragt? Ein Arbeitszeugnis? Nee. Aber ich habe ja das Zwischenzeugnis. Reicht das nicht? Ich würde auf jeden Fall um ein richtiges Arbeitszeugnis bitten. Vielleicht willst du ja irgendwann noch mal den Job wechseln. Dann kannst du es gut gebrauchen. Übrigens hast du auch einen gesetzlichen Anspruch darauf. Da hat Ayo Recht. Wenn ein Arbeitsverhältnis endet, hat man als Arbeitnehmerin oder Arbeitnehmer in jedem Fall Anspruch auf ein schriftliches Arbeitszeugnis. Es ist also egal, ob eine Person selbst gekündigt hat, ihr gekündigt wurde oder der Vertrag ausgelaufen ist. Ein Arbeitszeugnis muss ordentlich aussehen, klar und verständlich formuliert sein und von der Arbeitgeberin oder dem Arbeitgeber unterschrieben sein. Auch Zeitarbeitsfirmen sind zur Ausstellung eines Zeugnisses verpflichtet. Ist ein Zeugnis fehlerhaft, kann man eine Korrektur verlangen. Ah, danke für den Tipp, Ayo. Dann werde ich mich Montag direkt mal darum kümmern, dass ich noch ein Arbeitszeugnis bekomme. Äh, bist du sicher, dass du die Wand hier rot streichen willst? Absolut. Rot gibt Energie. Das kann ich gerade gut gebrauchen. In ein paar Wochen ist ja schon der Medizinertest. Na, dann lass uns loslegen.",
   "gist": "w",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.1270358306188925,
-  "vocv": 2
+  "src": "auto"
  },
  "QoqavumlcXM": {
   "channel": "Get Germanized",
@@ -3809,7 +3922,7 @@
  "1n9XGefiXBQ": {
   "channel": "Learn German with Anja",
   "lang": "de",
-  "checked": "2026-11-23T18:14:09+00:00",
+  "checked": "2026-11-29T22:25:22+00:00",
   "title": "How to Make German Fried Potatoes (Bratkartoffeln) + Vocabulary",
   "duration": 291,
   "published": "20260312",
@@ -3847,20 +3960,12 @@
     6
    ],
    [
-    "bisschen",
-    "ein bisschen glasig ist. Glasig ist like",
-    129,
-    135,
-    5.23,
+    "muss",
+    "Den Speck muss man ganz, ganz dünn",
+    87,
+    94,
+    5.78,
     5
-   ],
-   [
-    "like",
-    "So, literally like fried potatoes. Wie",
-    64,
-    70,
-    4.26,
-    8
    ],
    [
     "kochen",
@@ -3868,7 +3973,7 @@
     13,
     20,
     4.52,
-    4
+    6
    ],
    [
     "braun",
@@ -3877,6 +3982,14 @@
     193,
     4.51,
     4
+   ],
+   [
+    "german",
+    "the free trial of my German Academy.",
+    273,
+    280,
+    4.49,
+    3
    ],
    [
     "typisch",
@@ -3899,7 +4012,7 @@
     "Kartoffeln. Normale Kartoffeln. Ich würd' sogar",
     69,
     74,
-    4.12,
+    3.74,
     7
    ],
    [
@@ -3919,6 +4032,14 @@
     3
    ],
    [
+    "like",
+    "So, literally like fried potatoes. Wie",
+    64,
+    70,
+    3.0,
+    8
+   ],
+   [
     "durchsichtig",
     "durchsichtig. Durchsichtig ist das gleiche wie transparent. Durchsichtig.",
     136,
@@ -3927,36 +4048,20 @@
     3
    ],
    [
-    "cook",
-    "kochen. I will cook something for you.",
-    13,
-    20,
-    3.56,
-    2
+    "salz",
+    "ist das Salz und jetzt salze ich die",
+    194,
+    202,
+    3.16,
+    3
    ],
    [
-    "zwiebel",
-    "Zwiebel. Die werde ich auch schneiden.",
-    85,
-    90,
-    3.53,
+    "schmelzen",
+    "Schmelzen make to melt, keiner, das ist",
+    119,
+    126,
+    3.59,
     2
-   ],
-   [
-    "glass",
-    "like basically it gets like glass",
-    132,
-    136,
-    3.52,
-    2
-   ],
-   [
-    "bratkartoffeln",
-    "Bratkartoffeln mit Spiegelei.",
-    0,
-    8,
-    2.99,
-    5
    ],
    [
     "buttermilch",
@@ -3981,9 +4086,25 @@
     78,
     2.79,
     3
+   ],
+   [
+    "literally",
+    "So, literally like fried potatoes. Wie",
+    64,
+    70,
+    2.9,
+    2
    ]
   ],
   "kx": [
+   [
+    "bisschen",
+    "ein bisschen glasig ist. Glasig ist like",
+    129,
+    135,
+    5.23,
+    5
+   ],
    [
     "and",
     "Ahnung. I am not a professional cook and",
@@ -3993,12 +4114,36 @@
     5
    ],
    [
+    "kommt",
+    "kommt jetzt in die Pfanne. So. Und dann",
+    106,
+    113,
+    5.71,
+    4
+   ],
+   [
+    "deutschen",
+    "von einer richtigen deutschen Mutti. Na,",
+    47,
+    52,
+    5.24,
+    4
+   ],
+   [
     "gleiche",
     "gleiche wie transparent. Durchsichtig. So you can see through basically. Das",
     138,
     146,
-    4.91,
+    5.59,
     3
+   ],
+   [
+    "sondern",
+    "allein gemacht, sondern ich hatte Hilfe",
+    44,
+    51,
+    5.77,
+    2
    ],
    [
     "one",
@@ -4009,11 +4154,43 @@
     2
    ],
    [
-    "siehst",
-    "schneiden. Siehst du das? Ganz dünn. So.",
+    "meistens",
+    "wir die Bratkartoffeln? Meistens essen wir sie mit Ei, meistens Spiegel Ei und",
+    228,
+    239,
+    4.64,
+    2
+   ],
+   [
+    "this",
+    "more structured lessons just like this",
+    268,
+    274,
+    4.51,
+    2
+   ],
+   [
+    "love",
+    "As you already know, Germans love we",
+    73,
+    78,
+    4.46,
+    2
+   ],
+   [
+    "out",
+    "one and including exercises? Check out",
+    270,
+    277,
+    4.41,
+    2
+   ],
+   [
+    "schneiden",
+    "Zwiebel. Die werde ich auch schneiden.",
+    85,
     90,
-    97,
-    4.65,
+    4.3,
     2
    ],
    [
@@ -4025,12 +4202,60 @@
     3
    ],
    [
+    "zwiebel",
+    "Zwiebel. Die werde ich auch schneiden.",
+    85,
+    90,
+    3.82,
+    3
+   ],
+   [
     "pfanne",
     "wir die Pfanne. Die Pfanne. Da haben wir",
     99,
     104,
     3.79,
     3
+   ],
+   [
+    "braten",
+    "braun braten. Zuerst müssen wir die",
+    186,
+    193,
+    3.72,
+    3
+   ],
+   [
+    "dünn",
+    "Den Speck muss man ganz, ganz dünn",
+    87,
+    94,
+    4.09,
+    2
+   ],
+   [
+    "little",
+    "already a little bit like glass. Und da",
+    153,
+    159,
+    4.05,
+    2
+   ],
+   [
+    "cook",
+    "kochen. I will cook something for you.",
+    13,
+    20,
+    3.56,
+    2
+   ],
+   [
+    "glass",
+    "like basically it gets like glass",
+    132,
+    136,
+    3.52,
+    2
    ],
    [
     "something",
@@ -4049,12 +4274,20 @@
     2
    ],
    [
-    "literally",
-    "So, literally like fried potatoes. Wie",
-    64,
-    70,
-    2.9,
-    2
+    "them",
+    "try to fry them really nice and brown.",
+    207,
+    216,
+    3.56,
+    1
+   ],
+   [
+    "today",
+    "fast nie tue. I will do something today,",
+    7,
+    14,
+    3.56,
+    1
    ],
    [
     "säuerlich",
@@ -4063,14 +4296,55 @@
     254,
     2.55,
     2
+   ],
+   [
+    "ayran",
+    "deutsch. Vielleicht kennst du auch Ayran",
+    253,
+    259,
+    2.51,
+    2
+   ],
+   [
+    "basically",
+    "like basically it gets like glass",
+    132,
+    136,
+    2.37,
+    2
+   ],
+   [
+    "pfeffer",
+    "Kartoffeln. So. Und Pfeffer. So. Und",
+    198,
+    205,
+    2.37,
+    2
+   ],
+   [
+    "potatoes",
+    "So, literally like fried potatoes. Wie",
+    64,
+    70,
+    2.08,
+    2
+   ],
+   [
+    "almost",
+    "which I almost never do. Und zwar",
+    10,
+    17,
+    2.99,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.19431988041853512,
+  "vocv": 2,
   "tx": "Bratkartoffeln mit Spiegelei. Ich mache heute etwas, was ich sonst fast nie tue. I will do something today, which I almost never do. Und zwar kochen. I will cook something for you. Ich werde etwas für euch kochen. Ganz ehrlich, ich bin keine professionelle Köchin und ich habe nicht wirklich Ahnung. I am not a professional cook and I don't really have an idea. Aber mal schauen. Let's have a look. Äh, was brauche ich denn noch zum Kochen? Ah, eine Schürze. Wow! Na, jetzt kann's ja losgehen. Und übrigens habe ich das natürlich nicht allein gemacht, sondern ich hatte Hilfe von einer richtigen deutschen Mutti. Na, Malies, kochst du gern? Na klar. Ich geb's sogar an die Jugend weiter. Ah, sehr schön. Danke dir, Malies, für die Unterstützung. Was denkst du, was ich jetzt zubereite hier? What am I preparing now? What do you think? Bratkartoffeln. So, literally like fried potatoes. Wie du schon weißt, lieben wir Deutschen Kartoffeln. Normale Kartoffeln. Ich würd' sogar sagen, auf die Eins. As you already know, Germans love we love our potatoes. Also, hier haben wir die Kartoffeln. Und was ist das? Kennst du das? Was ist das? Das ist Speck. Der Speck. Und hier haben wir noch eine Zwiebel. Die werde ich auch schneiden. Den Speck muss man ganz, ganz dünn schneiden. Siehst du das? Ganz dünn. So. Jetzt stehe ich hier am Herd. Ja? I'm back at the stove. Der Herd. Hier haben wir die Pfanne. Die Pfanne. Da haben wir den Butterschmalz. Ja, das ist richtig fettig. Und das kommt jetzt in die Pfanne. So. Und dann kommt als Erstes der Speck. Das hier ist der Speck. Und jetzt zerläuft das Fett. Zerlaufen bedeutet, dass es schmilzt. Schmelzen make to melt, keiner, das ist auch zerlaufen und dann kommt der Speck rein. Und jetzt muss man warten, bis der Speck ein bisschen glasig ist. Glasig ist like like basically it gets like glass literally. Der wird ein bisschen durchsichtig. Durchsichtig ist das gleiche wie transparent. Durchsichtig. So you can see through basically. Das ist das gleiche wie transparent. Ja, also glasig, das ist das gleiche beim Kochen. So, jetzt siehst du schon, dass manche Stücken ein bisschen glasig sind. Well you can see that some pieces are already a little bit like glass. Und da wartet man. Und jetzt kommen die Zwiebeln dazu. Now we add the onions. Schön rühren to stir. Rühren. Und man muss immer ein bisschen aufpassen. You have to be a bit careful, weil es sehr spritzt. Und jetzt am besten etwas runterdrehen to lower the heat a little bit. So. Yeah. Und dann geht's rund. Und hier haben wir jetzt die Kartoffeln. Die sind schon gekocht. They're already cooked actually. Aber jetzt kann man die schön braun braten. Zuerst müssen wir die Kartoffeln noch salzen und pfeffern. Also wir haben dafür auch ein Verb. Das ist das Salz und jetzt salze ich die Kartoffeln. So. Und Pfeffer. So. Und jetzt schön langsam die Kartoffeln hier rein und dann schön braun braten. You try to fry them really nice and brown. Und jetzt langsam umrühren und dann muss man die braten lassen. Und hier haben wir die fertigen Bratkartoffeln mit Zwiebel und Speck und schön braun. Schön braun gebraten. So. Und wie essen wir die Bratkartoffeln? Meistens essen wir sie mit Ei, meistens Spiegel Ei und oft trinken wir Buttermilch dazu. Buttermilch. Das ist keine Milch mit Butter, sondern das heißt nur Buttermilch und das schmeckt ein bisschen säuerlich. Säuerlich. Ist interessant, aber ist sehr lecker und typisch, typisch deutsch. Vielleicht kennst du auch Ayran aus der Türkei. Buttermilch ist so ähnlich. It's very similar to Ayran. Okay, gut. Jetzt habt ihr viele Sachen gelernt. Das sind typisch deutsche Bratkartoffeln. Would you like to get more structured lessons just like this one and including exercises? Check out the free trial of my German Academy. There you get access to over 200 real-life dialogues just like this one. You get a transcript, subtitles in German and English, grammar explanations and tons of exercises. Check out the link in the description.",
   "gist": "w",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.19431988041853512,
-  "vocv": 2
+  "src": "auto"
  },
  "_LruuC4PdEg": {
   "channel": "Nicos Weg (DW)",

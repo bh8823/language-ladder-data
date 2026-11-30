@@ -10520,7 +10520,7 @@
  "A7hQvZl0Di8": {
   "channel": "Comprehensible Norwegian",
   "lang": "no",
-  "checked": "2026-11-24T00:29:47+00:00",
+  "checked": "2026-11-29T22:25:55+00:00",
   "title": "Simple Norwegian. Daily Routines. En vanlig dag. Norsk for begynnere A1-A2",
   "duration": 255,
   "published": "20240418",
@@ -10534,11 +10534,19 @@
   "tokens": 277,
   "kw": [
    [
+    "jobbe",
+    "Hun må jobbe. Hun går ut av soverommet og inn på badet.",
+    14,
+    22,
+    5.29,
+    4
+   ],
+   [
     "liker",
     "Hun liker å lage mat. Hun liker å prøve nye oppskrifter.",
     101,
     108,
-    5.67,
+    5.77,
     3
    ],
    [
@@ -10550,19 +10558,27 @@
     3
    ],
    [
-    "jobber",
-    "Hun jobber hjemmefra. Hun har hjemmekontor.",
-    65,
-    70,
-    5.41,
-    2
+    "lager",
+    "Hun lager kaffe. Hun setter seg ved bordet.",
+    50,
+    55,
+    5.39,
+    3
    ],
    [
-    "sitter",
-    "Hun sitter foran datamaskinen og jobber.",
-    69,
-    73,
-    5.37,
+    "vasker",
+    "Hun vasker seg med dusjgele. Hun vasker håret med sjampo og balsam.",
+    24,
+    31,
+    4.38,
+    3
+   ],
+   [
+    "handle",
+    "Etter jobb drar hun i butikken for å handle.",
+    79,
+    85,
+    4.76,
     2
    ],
    [
@@ -10582,43 +10598,27 @@
     2
    ],
    [
-    "håret",
-    "Hun vasker håret med sjampo og balsam.",
-    26,
-    31,
-    4.7,
-    2
-   ],
-   [
-    "trene",
-    "Etter middag pleier hun å trene",
-    108,
-    111,
-    4.68,
-    2
-   ],
-   [
-    "vasker",
-    "Hun vasker seg med dusjgele. Hun vasker håret med sjampo og balsam.",
-    24,
-    31,
-    4.0,
-    3
-   ],
-   [
     "tørker",
     "Så tørker hun seg. Hun tørker seg med håndduken.",
     30,
     36,
-    3.86,
+    4.13,
     3
+   ],
+   [
+    "badet",
+    "Hun går ut av soverommet og inn på badet.",
+    18,
+    22,
+    3.96,
+    2
    ],
    [
     "soverommet",
     "Hun går ut av soverommet og inn på badet.",
     18,
     22,
-    3.74,
+    3.79,
     2
    ]
   ],
@@ -10632,11 +10632,59 @@
     2
    ],
    [
-    "jobbe",
-    "Hun må jobbe. Hun går ut av soverommet og inn på badet.",
-    14,
-    22,
-    5.29,
+    "drar",
+    "Etter jobb drar hun i butikken for å handle.",
+    79,
+    85,
+    5.26,
+    2
+   ],
+   [
+    "foran",
+    "Hun sitter foran datamaskinen og jobber.",
+    69,
+    73,
+    5.24,
+    2
+   ],
+   [
+    "spise",
+    "Så går hun inn på kjøkkenet for å spise frokost.",
+    46,
+    51,
+    5.2,
+    2
+   ],
+   [
+    "sitter",
+    "Hun sitter foran datamaskinen og jobber.",
+    69,
+    73,
+    5.09,
+    2
+   ],
+   [
+    "drikker",
+    "Hun spiser en brødskive med egg og drikker appelsinjus,",
+    54,
+    59,
+    5.04,
+    2
+   ],
+   [
+    "håret",
+    "Hun vasker håret med sjampo og balsam.",
+    26,
+    31,
+    4.72,
+    2
+   ],
+   [
+    "trene",
+    "Etter middag pleier hun å trene",
+    108,
+    111,
+    4.68,
     2
    ],
    [
@@ -10648,11 +10696,27 @@
     2
    ],
    [
-    "drikker",
-    "Hun spiser en brødskive med egg og drikker appelsinjus,",
-    54,
-    59,
-    4.59,
+    "kler",
+    "Hun kler på seg. Hun tar på seg en t-skjorte og bukse.",
+    39,
+    45,
+    4.45,
+    2
+   ],
+   [
+    "frokost",
+    "Så går hun inn på kjøkkenet for å spise frokost.",
+    46,
+    51,
+    4.4,
+    2
+   ],
+   [
+    "bevege",
+    "Hun liker å trene og bevege kroppen.",
+    115,
+    120,
+    4.31,
     2
    ],
    [
@@ -10672,11 +10736,43 @@
     1
    ],
    [
+    "kjøkkenet",
+    "Så går hun inn på kjøkkenet for å spise frokost.",
+    46,
+    51,
+    4.11,
+    1
+   ],
+   [
     "kopp",
     "Så drikker hun en kopp kaffe.",
     59,
     62,
     4.04,
+    1
+   ],
+   [
+    "datamaskinen",
+    "Hun sitter foran datamaskinen og jobber.",
+    69,
+    73,
+    3.99,
+    1
+   ],
+   [
+    "klokka",
+    "Vekkerklokka ringer klokka sju. Lise våkner.",
+    2,
+    8,
+    3.97,
+    1
+   ],
+   [
+    "treningssenteret",
+    "Hun drar på treningssenteret eller jogger i parken.",
+    111,
+    116,
+    3.56,
     1
    ],
    [
@@ -10692,15 +10788,7 @@
     "Hun pusser tennene og vasker seg.",
     136,
     140,
-    3.47,
-    1
-   ],
-   [
-    "treningssenteret",
-    "Hun drar på treningssenteret eller jogger i parken.",
-    111,
-    116,
-    3.25,
+    3.38,
     1
    ],
    [
@@ -10720,11 +10808,11 @@
     1
    ],
    [
-    "jogger",
-    "Hun drar på treningssenteret eller jogger i parken.",
-    111,
-    116,
-    2.97,
+    "grønnsaker",
+    "Hun handler frukt, grønnsaker, brød, egg og jus.",
+    84,
+    90,
+    2.98,
     1
    ],
    [
@@ -10744,6 +10832,14 @@
     1
    ],
    [
+    "vekkerklokka",
+    "Vekkerklokka ringer klokka sju. Lise våkner.",
+    2,
+    8,
+    2.47,
+    1
+   ],
+   [
     "pysjamas",
     "Hun kler av seg og tar på seg pysjamas.",
     142,
@@ -10752,32 +10848,26 @@
     1
    ],
    [
-    "vekkerklokka",
-    "Vekkerklokka ringer klokka sju. Lise våkner.",
-    2,
-    8,
-    2.25,
-    1
-   ],
-   [
-    "sjokoladeplater",
-    "I dag er det tilbud på sjokolade, så Lise kjøper to sjokoladeplater.",
-    92,
-    99,
-    2.03,
+    "hårføneren",
+    "Hun tørker håret med hårføneren Hun kler på seg.",
+    36,
+    42,
+    2.11,
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.09090909090909091,
+  "vocv": 2,
   "tx": "Det er tidlig morgen. Vekkerklokka ringer klokka sju. Lise våkner. Hun må stå opp. Hun er veldig trøtt. Hun vil ikke stå opp, men hun må. Hun må jobbe. Hun går ut av soverommet og inn på badet. Hun tar en dusj. Hun vasker seg med dusjgele. Hun vasker håret med sjampo og balsam. Så tørker hun seg. Hun tørker seg med håndduken. Hun tørker håret med hårføneren Hun kler på seg. Hun tar på seg en t-skjorte og bukse. Så går hun inn på kjøkkenet for å spise frokost. Hun lager kaffe. Hun setter seg ved bordet. Hun spiser en brødskive med egg og drikker appelsinjus, Så drikker hun en kopp kaffe. Etter frokost må hun jobbe. Hun jobber hjemmefra. Hun har hjemmekontor. Hun sitter foran datamaskinen og jobber. Hun skriver e-poster og snakker i telefonen hele dagen. Etter jobb drar hun i butikken for å handle. Hun handler frukt, grønnsaker, brød, egg og jus. Noen ganger er det tilbud. I dag er det tilbud på sjokolade, så Lise kjøper to sjokoladeplater. Når hun kommer hjem, lager hun middag. Hun liker å lage mat. Hun liker å prøve nye oppskrifter. Etter middag pleier hun å trene Hun drar på treningssenteret eller jogger i parken. Hun liker å trene og bevege kroppen. Hun sitter for mye på jobb, så etter jobb må hun bevege seg, Om kvelden slapper hun av foran tv-en. Så går hun og legger seg. Hun går inn på badet. Hun pusser tennene og vasker seg. Så går hun inn på soverommet. Hun kler av seg og tar på seg pysjamas. Hun er veldig trøtt, så hun sovner med en gang.",
   "gist": "w",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.09090909090909091
+  "src": "cc"
  },
  "PQaQQxzN7H4": {
   "channel": "To Understand Norwegian",
   "lang": "no",
-  "checked": "2026-11-24T03:15:32+00:00",
+  "checked": "2026-11-29T22:28:26+00:00",
   "title": "My Taste in Music - Easy Norwegian",
   "duration": 829,
   "published": "20251214",
@@ -10791,20 +10881,20 @@
   "tokens": 1337,
   "kw": [
    [
+    "liker",
+    "Jeg liker ikke særlig godt rappmusikk",
+    205,
+    214,
+    5.77,
+    27
+   ],
+   [
     "musikk",
     "om hvilken type musikk jeg hører på.",
     21,
     30,
     5.18,
-    22
-   ],
-   [
-    "liker",
-    "Jeg liker ikke særlig godt rappmusikk",
-    205,
-    214,
-    5.67,
-    19
+    27
    ],
    [
     "høre",
@@ -10812,15 +10902,15 @@
     66,
     73,
     5.42,
-    10
+    20
    ],
    [
-    "type",
-    "om hvilken type musikk jeg hører på.",
-    21,
-    30,
-    5.04,
-    8
+    "sangene",
+    "radio. De sangene som var mest populære,",
+    85,
+    94,
+    4.83,
+    17
    ],
    [
     "rock",
@@ -10831,27 +10921,27 @@
     9
    ],
    [
-    "sanger",
-    "Kisha. Det var sanger jeg likte. Og så",
-    150,
-    157,
-    4.42,
-    8
-   ],
-   [
     "band",
     "snakket jeg om band som Lincoln Park, My",
     273,
     282,
     4.37,
-    6
+    7
    ],
    [
-    "musikken",
-    "Og jeg hørte på musikken som ble spilt",
-    78,
-    86,
-    4.65,
+    "hele",
+    "at jeg kan hele rapod uten at hele",
+    238,
+    248,
+    4.78,
+    5
+   ],
+   [
+    "synger",
+    "å høre hva artistene synger. Og for meg",
+    360,
+    369,
+    4.41,
     5
    ],
    [
@@ -10863,12 +10953,20 @@
     12
    ],
    [
-    "sangene",
-    "radio. De sangene som var mest populære,",
-    85,
-    94,
-    3.99,
-    8
+    "artister",
+    "Og da snakker jeg om artister som Kisha,",
+    97,
+    103,
+    3.88,
+    5
+   ],
+   [
+    "klassikerne",
+    "klassikerne som var før, rapperne som",
+    199,
+    206,
+    3.71,
+    4
    ],
    [
     "country",
@@ -10876,14 +10974,6 @@
     593,
     604,
     3.91,
-    3
-   ],
-   [
-    "heavy",
-    "musikk. Alt fra pop til heavy metal. Men",
-    42,
-    55,
-    3.64,
     3
    ],
    [
@@ -10903,11 +10993,11 @@
     3
    ],
    [
-    "artistene",
-    "å høre hva artistene synger. Og for meg",
-    360,
-    369,
-    3.54,
+    "lyder",
+    "sant? For å lage lyder nesten. Jeg liker",
+    382,
+    392,
+    3.55,
     2
    ],
    [
@@ -10919,20 +11009,12 @@
     2
    ],
    [
-    "klassikerne",
-    "klassikerne som var før, rapperne som",
-    199,
-    206,
-    2.98,
-    3
-   ],
-   [
     "popmusikk",
     "popmusikk. Popmusikk betyr egentlig bare populær",
     71,
     79,
     2.91,
-    3
+    5
    ],
    [
     "skriking",
@@ -10941,56 +11023,112 @@
     383,
     2.97,
     2
-   ],
-   [
-    "popmusikken",
-    "Jeg likte veldig godt popmusikken som",
-    121,
-    131,
-    2.17,
-    2
    ]
   ],
   "kx": [
    [
-    "hører",
+    "type",
     "om hvilken type musikk jeg hører på.",
     21,
     30,
-    5.24,
+    5.04,
+    8
+   ],
+   [
+    "andre",
+    "andre band jeg liker veldig godt er for",
+    526,
+    533,
+    5.6,
     6
    ],
    [
-    "likte",
-    "de sangene jeg likte. Og da snakker jeg om artister som Kisha,",
-    93,
-    103,
-    4.91,
+    "laget",
+    "som blir laget i dag. Jeg er ikke veldig",
+    209,
+    218,
+    5.39,
     6
    ],
    [
-    "hørte",
-    "musikk jeg hørte mest på og hvilken type",
-    54,
-    66,
+    "hvilken",
+    "om hvilken type musikk jeg hører på.",
+    21,
+    30,
+    5.28,
+    6
+   ],
+   [
+    "eldre",
+    "veldig godt det den eldre rappmusikken. Tupac og Biggy var to",
+    217,
+    230,
+    5.27,
+    6
+   ],
+   [
+    "synes",
+    "Og jeg synes disse sangene var pengende.",
+    116,
+    125,
+    5.54,
+    5
+   ],
+   [
+    "hoppe",
+    "dunking og for å danse til, hoppe til på",
+    580,
+    591,
+    4.45,
+    3
+   ],
+   [
+    "danse",
+    "dunking og for å danse til, hoppe til på",
+    580,
+    591,
+    4.39,
+    3
+   ],
+   [
+    "konsert",
+    "konsert med er da Volbeat, jeg har sett",
+    413,
+    422,
+    4.38,
+    3
+   ],
+   [
+    "spesiell",
+    "spesiell stemme, så jeg var litt",
+    456,
+    462,
     4.72,
-    4
-   ],
-   [
-    "synger",
-    "å høre hva artistene synger. Og for meg",
-    360,
-    369,
-    4.42,
-    4
-   ],
-   [
-    "feirer",
-    "feirer man russ. Man feirer russetiden.",
-    719,
-    729,
-    4.18,
     2
+   ],
+   [
+    "utenom",
+    "best. utenom Emin. Og fun fact om meg er",
+    232,
+    243,
+    4.67,
+    2
+   ],
+   [
+    "black",
+    "metal, death metal, black metal type",
+    348,
+    357,
+    4.52,
+    2
+   ],
+   [
+    "heavy",
+    "musikk. Alt fra pop til heavy metal. Men",
+    42,
+    55,
+    3.64,
+    3
    ],
    [
     "tyngre",
@@ -11001,19 +11139,83 @@
     2
    ],
    [
-    "konsertene",
-    "konsertene har vært veldig bra. Jeg",
-    424,
-    431,
-    3.56,
+    "heter",
+    "heter Paulsen. Han høres høres helt lik",
+    446,
+    455,
+    4.02,
+    2
+   ],
+   [
+    "russ",
+    "feirer man russ. Man feirer russetiden.",
+    719,
+    729,
+    3.98,
+    2
+   ],
+   [
+    "rap",
+    "moderne rap. Jeg synes ingenting om rappen som blir",
+    665,
+    675,
+    3.83,
+    2
+   ],
+   [
+    "antar",
+    "er er bra med det. Jeg antar at siden",
+    760,
+    770,
+    4.19,
     1
    ],
    [
-    "russen",
-    "russemusikk. Musikk som russen skal høre",
-    728,
-    736,
-    3.5,
+    "kjæreste",
+    "kjæreste som hørte mye på rock og metal,",
+    291,
+    302,
+    3.51,
+    2
+   ],
+   [
+    "sjangeren",
+    "rock sjangeren. Men så fikk jeg meg",
+    285,
+    297,
+    3.59,
+    1
+   ],
+   [
+    "avskyr",
+    "litt kjedelig. Jeg avskyr sanger som",
+    614,
+    626,
+    3.54,
+    1
+   ],
+   [
+    "mhm",
+    "rapod. Mhm. Det høres høres ikke bra ut,",
+    242,
+    251,
+    3.26,
+    1
+   ],
+   [
+    "tolererte",
+    "tolererte. Jeg liker ikke black metal, death metal",
+    368,
+    379,
+    3.21,
+    1
+   ],
+   [
+    "rappen",
+    "Jeg synes ingenting om rappen som blir",
+    667,
+    675,
+    3.16,
     1
    ],
    [
@@ -11031,13 +11233,47 @@
     28,
     2.89,
     1
+   ],
+   [
+    "rave",
+    "type musikken jeg kan tenke meg er rave",
+    570,
+    577,
+    2.72,
+    1
+   ],
+   [
+    "ekskjæresten",
+    "ekskjæresten min, med min tidligere kjæreste. Det er veldig mye rock, veldig",
+    473,
+    484,
+    2.7,
+    1
+   ],
+   [
+    "synging",
+    "balansen mellom synging og skriking eh",
+    405,
+    414,
+    2.68,
+    1
+   ],
+   [
+    "tupac",
+    "rappmusikken. Tupac og Biggy var to",
+    221,
+    230,
+    2.68,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.08699122106943336,
+  "vocv": 2,
   "tx": "Hei og velkommen til en ny video her på To understand Norwegian. I dag skal jeg fortelle dere om hvilken type musikk jeg hører på. Fordi min musiksmak har endret seg opp gjennom årene. Det vil si at jeg har likt masse ulik type musikk. Alt fra pop til heavy metal. Men la meg fortelle dere om hvilken type musikk jeg hørte mest på og hvilken type musikk jeg i dag hører mest på. Så som de fleste startet jeg med å høre på popmusikk. Popmusikk betyr egentlig bare populær musikk. Og jeg hørte på musikken som ble spilt på TV og radio. De sangene som var mest populære, som ble spilt mest på TV og … litt Drake til og med når han startet opp. Og jeg synes disse sangene var pengende. Jeg likte veldig godt popmusikken som var da jeg var ung. Jeg er ikke veldig glad i popmusikken som spilles i dag. Jeg husker at mine yndlingssanger på den tiden var Dynamite av Ty Cruise, Love Story av Taylor Swift og TikTok av Kisha. Det var sanger jeg likte. Og så litt senere utviklet musikmaken min seg. Jeg gikk fra å like popmusikk å like rapmikk. Jeg elsket rappikk da jeg var ung, da jeg var 12, 13 år, eh, 14 år gammel, noe sånt. Jeg likte aller bestemm så klart, men jeg likte også veldig godt eh … liker ikke særlig godt rappmusikk som blir laget i dag. Jeg er ikke veldig glad i ny rappmusikk, men jeg liker veldig godt det den eldre rappmusikken. Tupac og Biggy var to store artister for meg. Det var sikkert to av de rappartistene jeg likte aller best. utenom Emin. Og fun fact om meg er at jeg kan hele rapod uten at hele rapod. Mhm. Det høres høres ikke bra ut, men jeg kan det. Etter at rappperioden min var over, da jeg startet på videregående skole cirka, da jeg var 16 år gammel, byttet jeg over til å høre mer på punk rock. Eh, ikke tung rock, veldig enkel rock. Og da snakket jeg om … fikk jeg meg kjæreste som hørte mye på rock og metal, så han viste meg mange rock metal sanger. Og da fant jeg ut at jeg faktisk liker veldig godt den type musikk. I denne perioden hørte jeg allerede på Shinown, på Three Days Grace, på Skillet, men nå ble jeg introdusert til enda tyngre rock metal enn dette. Og det endte med at jeg begynte å høre på Five Finger Death Punch, Avenge Sevenfold, Metallica og ja litt sånn type musikk. Jeg prøvde også å høre på litt tyngre greier etter hvert, slik som for eksempel Slipnot som er mer heavy metal, death metal, black metal type musikk. Men jeg fant … hva jeg tolererte. Jeg liker ikke black metal, death metal som der det er mye skriking som jeg sier, der de ikke der de bruker halsen, sant? For å lage lyder nesten. Jeg liker veldig godt at det er noe av det i musikken. Det gjør meg ingenting, men jeg liker ikke at hele sangen er slik. Unsainted av Slipnot er et godt eksempel på hvordan jeg liker det, hvordan den balansen mellom synging og skriking eh er. Så ja, noen band jeg har vært på konsert med er da Volbeat, jeg har sett Mega Death, Breaking Benjamin, Five Finger Death Punch og synes alle konsertene har vært veldig bra. Jeg synes … som de synger i studio. Jeg var spesielt imponert over Voldbit der hovedartisten som synger han heter Paulsen. Han høres høres helt lik ut i virkeligheten som han gjør i sangene sine. Og han har en litt spesiell stemme, så jeg var litt overrasket over dette. Det jeg kan si er at musikken jeg i dag hører på er fortsatt veldig lik den jeg begynte å høre på med ekskjæresten min, med min tidligere kjæreste. Det er veldig mye rock, veldig mye metal og en del heavy metal. Ynglingsbandet mitt gjennom tidene er Avenge Sevenfold. Det er det bandet jeg liker aller best av alle band. Jeg blir aldri lei … litt. Så i dag hører jeg mye mer på band som Falling Inverse, Smash Into Pieces, Escape to Fate og sånne lignende band som det. I tillegg hører jeg mye på annen musikk også. Noen andre band jeg liker veldig godt er for eksempel Muse. Jeg er veldig glad i Muse. Jeg liker veldig godt 21 Pilots. Det er også et av yndlingsspennene mine. Avenge Sefold og 21 Pilots. Jeg liker godt Imagine Dragons. Jeg liker The Score. Score lager veldig god musikk og å trene til og ok, la oss snakke litt om musikk jeg ikke liker. Det er en del musikk jeg også ikke er så fan av som jeg ikke liker så godt å høre … til, hoppe til på fest. Det hører jeg aldri på utenom skrillex, gamle skrilleksanger. Det det det går fint. Jeg liker ikke country musikk. Beklager for det. Jeg vet at det finnes mye bra country musikk der ute. Det er bare ikke for meg. Jeg jeg liker ikke å høre på country musikk. Det er litt kjedelig. Jeg avskyr sanger som bare kopierer andre sanger. I dag er det veldig mange popsanger som bare er moderne versjoner av eldre sanger som Blue Daabadi. Hvilke andre? Dere vet de sangene som allerede er eh klassikere fra gammelt av der teksten allerede finnes. Og så bare synger de teksten på ny … og så moderne rap. Jeg synes ingenting om rappen som blir laget i dag. Alle disse Lill artistene eh hva de heter Lill Dicky, Lill Earth, Lill NAS, alle disse. Ehm Jeg vet ikke, jeg har tidligere vært veldig glad i rap som sagt, men den nye rapmusikken som de har laget i dag, den er jeg ikke fan av. Og så til slutt, russe musikk. Jeg har aldri likt russemusikk. Her i Norge er det tradisjon at når man er ferdig på videregående skole, når man er 18 år, så feirer man russ. Man feirer russetiden. Og i den anledning lages det russemusikk. Musikk som russen skal høre på. Og disse sangene er ofte … Og jeg bryr meg ikke så mye om det, men bare selve musikken i seg selv er vanvittig dårlig. Ingenting er er bra med det. Jeg antar at siden det som regel har en god en god rytme, så kan det være morsomme sanger å hoppe og danse til. Og jeg liker å hoppe og danse, men til andre sanger enn russemusikk. Jeg tror tror det er alt jeg kommer på akkurat nå. Det er sikkert mye mer jeg kunne sagt om dette temaet, men det får eventuelt bli en annen video. Men fortell meg, hvilken musikk liker du best, og hvilken musikk liker du ikke i det hele tatt? Skriv det i kommentarfeltet nedenfor. Vi snakkes.",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.08052434456928839
+  "src": "auto"
  },
  "FOD_9gkeYe0": {
   "channel": "Simple Norwegian",
@@ -13912,7 +14148,7 @@
  "MZ2AjLN17Pk": {
   "channel": "NRK",
   "lang": "no",
-  "checked": "2026-11-24T03:30:00+00:00",
+  "checked": "2026-11-29T22:40:20+00:00",
   "title": "Slik blir du glad i å løpe",
   "duration": 3233,
   "published": "20260328",
@@ -13926,6 +14162,14 @@
   "tokens": 11669,
   "kw": [
    [
+    "sånn",
+    "mange som går ut veldig hardt da, sånn",
+    158,
+    162,
+    5.6,
+    120
+   ],
+   [
     "liksom",
     "har alltid liksom vært aktiv. Jeg må jo",
     171,
@@ -13934,20 +14178,12 @@
     115
    ],
    [
-    "sånn",
-    "mange som går ut veldig hardt da, sånn",
-    158,
-    162,
-    5.6,
-    113
-   ],
-   [
     "måte",
     "måte å løpe på? Dagens gjest hevde",
     64,
     70,
     5.48,
-    112
+    113
    ],
    [
     "altså",
@@ -13971,23 +14207,23 @@
     80,
     86,
     4.71,
-    53
+    57
    ],
    [
-    "sko",
-    "sko har jo en viss levetid eh og selv om",
-    1136,
-    1141,
-    4.63,
-    14
+    "minutter",
+    "sjelden mange minutter med løping til",
+    47,
+    53,
+    4.58,
+    41
    ],
    [
-    "uka",
-    "med løping i uka etter på en måte.",
-    600,
-    606,
-    4.71,
-    13
+    "kjenner",
+    ">> Å fy fader, kjenner meg igjen.",
+    114,
+    118,
+    4.76,
+    31
    ],
    [
     "løping",
@@ -13995,15 +14231,23 @@
     4,
     8,
     3.91,
-    30
+    35
    ],
    [
-    "skoen",
-    "fort eh dempingen i skoen ødelagt.",
-    1146,
-    1153,
-    3.73,
-    10
+    "steg",
+    "steg, så du tar imot på en måte støtet i",
+    1661,
+    1665,
+    4.08,
+    12
+   ],
+   [
+    "vondt",
+    "erfaringer. Eh, de får vondt i akilles,",
+    393,
+    398,
+    3.72,
+    12
    ],
    [
     "asfalt",
@@ -14011,15 +14255,15 @@
     1347,
     1353,
     3.89,
-    9
+    11
    ],
    [
-    "løpt",
-    "og da er det flere år siden du har løpt",
-    374,
-    379,
-    3.88,
-    9
+    "mølla",
+    "litt med på mølla. Mm. Eh,",
+    470,
+    474,
+    3.0,
+    18
    ],
    [
     "jogge",
@@ -14027,30 +14271,22 @@
     420,
     427,
     3.32,
-    13
+    14
    ],
    [
-    "mølla",
-    "litt med på mølla. Mm. Eh,",
-    470,
-    474,
-    3.26,
-    9
+    "intervall",
+    "for eksempel og så en intervall i uka,",
+    1034,
+    1039,
+    3.07,
+    8
    ],
    [
-    "mølle",
-    ">> Ja, ikke sant. Og men ute, inne, mølle,",
-    451,
-    457,
-    3.0,
-    9
-   ],
-   [
-    "stigning",
-    "stigning for å beskytte knær og ditt og",
-    1479,
-    1484,
-    3.42,
+    "mestring",
+    "både få fremgang og oppleve mestring.",
+    343,
+    348,
+    3.48,
     7
    ],
    [
@@ -14070,94 +14306,12 @@
     7
    ],
    [
-    "løpingen",
-    "på da løpingen hvis man er helt ny? Du",
-    488,
-    494,
-    2.43,
-    5
-   ],
-   [
     "løpetur",
     "steg. Men hvis du skal ut på et løpetur",
     1803,
     1808,
     2.69,
     4
-   ]
-  ],
-  "kx": [
-   [
-    "minutter",
-    "sjelden mange minutter med løping til",
-    47,
-    53,
-    5.28,
-    33
-   ],
-   [
-    "komme",
-    "å komme deg gjennom de første 3",
-    13,
-    16,
-    5.74,
-    28
-   ],
-   [
-    "steg",
-    "steg, så du tar imot på en måte støtet i",
-    1661,
-    1665,
-    4.55,
-    12
-   ],
-   [
-    "kjenne",
-    "og jeg kan jo kjenne meg igjen i eh nå",
-    180,
-    185,
-    4.76,
-    11
-   ],
-   [
-    "halvtime",
-    "om det er en halvtime, så lenge jeg gjør",
-    776,
-    781,
-    3.96,
-    8
-   ],
-   [
-    "armene",
-    "armene, altså sånn alle de tingene",
-    1909,
-    1914,
-    4.03,
-    7
-   ],
-   [
-    "underlag",
-    "underlag da, fordi det er jo veldig",
-    1343,
-    1348,
-    3.18,
-    6
-   ],
-   [
-    "intervall",
-    "for eksempel og så en intervall i uka,",
-    1034,
-    1039,
-    3.07,
-    5
-   ],
-   [
-    "økter",
-    "økter. >> Ja.",
-    708,
-    712,
-    2.48,
-    3
    ],
    [
     "skadeforebyggende",
@@ -14168,11 +14322,255 @@
     3
    ]
   ],
+  "kx": [
+   [
+    "komme",
+    "å komme deg gjennom de første 3",
+    13,
+    16,
+    5.74,
+    57
+   ],
+   [
+    "tenker",
+    "kroner hvis de tenker ok men jeg skal jo",
+    9,
+    14,
+    5.41,
+    40
+   ],
+   [
+    "andre",
+    "seg jo med med andre da, altså med",
+    175,
+    181,
+    5.6,
+    32
+   ],
+   [
+    "uka",
+    "med løping i uka etter på en måte.",
+    600,
+    606,
+    5.24,
+    25
+   ],
+   [
+    "hvert",
+    "løping? Det er jo tungt altså, hvert",
+    144,
+    149,
+    5.73,
+    24
+   ],
+   [
+    "egentlig",
+    "løpekoden. Men hvordan gjør vi egentlig",
+    57,
+    65,
+    5.62,
+    19
+   ],
+   [
+    "helt",
+    "kjenner at det er helt forferdelig. Det",
+    225,
+    230,
+    4.78,
+    30
+   ],
+   [
+    "sko",
+    "sko har jo en viss levetid eh og selv om",
+    1136,
+    1141,
+    4.63,
+    28
+   ],
+   [
+    "kroppen",
+    "stivner i kroppen og så er det veldig",
+    156,
+    160,
+    4.54,
+    24
+   ],
+   [
+    "sant",
+    ">> Nei, ikke sant. Men hva tror du at",
+    201,
+    208,
+    4.27,
+    17
+   ],
+   [
+    "trenger",
+    "Hun skal lære oss alt vi trenger å vite",
+    78,
+    83,
+    4.39,
+    16
+   ],
+   [
+    "trene",
+    "den mil altså. Jeg må jeg må trene på",
+    388,
+    392,
+    4.68,
+    13
+   ],
+   [
+    "løpt",
+    "og da er det flere år siden du har løpt",
+    374,
+    379,
+    3.88,
+    9
+   ],
+   [
+    "halvtime",
+    "om det er en halvtime, så lenge jeg gjør",
+    776,
+    781,
+    3.96,
+    8
+   ],
+   [
+    "teknikk",
+    "tatt og vi fikk ikke noe teknikk eller",
+    250,
+    256,
+    4.19,
+    7
+   ],
+   [
+    "armene",
+    "armene, altså sånn alle de tingene",
+    1909,
+    1914,
+    4.13,
+    7
+   ],
+   [
+    "lande",
+    "man klarer å lande på hele foten, altså",
+    1697,
+    1702,
+    4.01,
+    6
+   ],
+   [
+    "forventninger",
+    "også at det var liksom forventninger til",
+    292,
+    297,
+    3.73,
+    6
+   ],
+   [
+    "stigning",
+    "stigning for å beskytte knær og ditt og",
+    1479,
+    1484,
+    3.42,
+    7
+   ],
+   [
+    "underlag",
+    "underlag da, fordi det er jo veldig",
+    1343,
+    1348,
+    3.18,
+    7
+   ],
+   [
+    "motivert",
+    ">> Altså hvis ikke folk ble motivert nå så",
+    17,
+    24,
+    3.47,
+    5
+   ],
+   [
+    "optimale",
+    "optimale på en måte noe sånt i minuttet.",
+    1785,
+    1790,
+    3.44,
+    4
+   ],
+   [
+    "joggesko",
+    "joggesko. >> Ja.",
+    1120,
+    1124,
+    3.16,
+    3
+   ],
+   [
+    "akilles",
+    "erfaringer. Eh, de får vondt i akilles,",
+    393,
+    398,
+    3.11,
+    3
+   ],
+   [
+    "hofte",
+    "for legg, kne, men også hofte og rygg",
+    1650,
+    1657,
+    2.99,
+    2
+   ],
+   [
+    "display",
+    "display foran deg. Men skal du ut og",
+    3021,
+    3026,
+    2.95,
+    2
+   ],
+   [
+    "assosiasjonen",
+    "er kanskje den assosiasjonen man har da.",
+    227,
+    231,
+    2.93,
+    2
+   ],
+   [
+    "knyt",
+    "knyt på deg skoa, kom deg ut døra og",
+    846,
+    852,
+    2.86,
+    2
+   ],
+   [
+    "ramler",
+    "ramler du aldri av da bare",
+    806,
+    811,
+    2.8,
+    2
+   ],
+   [
+    "selvbevisst",
+    ">> selvbevisst på løpingen sin og og holder",
+    2201,
+    2207,
+    2.74,
+    2
+   ]
+  ],
+  "kxv": 2,
+  "voc": 0.05629680640440733,
+  "vocv": 2,
   "tx": "En podcast fra NRK. Hvis du skal starte med løping så er det første du bør gjøre er å investere i et godt par i løpsko og det må ikke koste 3000 kroner hvis de tenker ok men jeg skal jo klare å løpe og så har du ikke sjans til å komme deg gjennom de første 3 kilometerene >> så har du ikke så veldig lyst til å prøve igjen. >> Altså hvis ikke folk ble motivert nå så skjønner ingenting. Det finnes få ting som er så brutalt som å begynne å løpe. Og jeg er neppe den eneste som har prøvd både en og to og 40 ganger. For selv om både motivasjon og lyst kan være skyhøy, så skal det sjelden mange … der innbyttepulsen. Du vil kjenne at det er tungt. Du vil stivne litt i kroppen. Men det er jo der folk liksom bommer litt da fordi de tenker ja men nå jeg må løpe den mil altså. Jeg må jeg må trene på første forsøk. >> Ja. Og det det ender med da er dårlige erfaringer. Eh, de får vondt i akilles, i kne, altså det blir ikke noe god opplevelse det. >> Nei. >> La oss egentlig kickstarte litt da med en av dine metoder. Fordi som du sier, det kan være at første gang du skal ut og løpe så trenger du kanskje ikke å løpe den før den milen uten å stoppe for første gang. >> M. Mm. >> Til helt nye … de tenker, \"Ok, men jeg skal jo klare å løpe mil og så har du ikke sjans til å komme deg gjennom de første 3 kilometerene, >> så har du ikke så veldig lyst til å prøve igjen. >> Nei, da føles jo veien veldig lang da. Mhm. >> Det er ikke så motiverende. >> Mm. >> Men når du da sier, fordi da hvis man også bare løper de tre øktene og kjenner sånn, det er jo noe med å også få en eller anna van og rutine og så hva tenker du, altså hvordan kan man legge til rette for å få >> løpingen gjort? >> Jeg pleier å snakke om en sånn minimumsvane. Altså at man har en for eksempel en dag i uka da som er … som på en måte er mest lystbetont hvis det er det å alltid løpe intervaller, gjør det. Hvis det er på en måte å bare komme i gang og kjenne på mestring, så må man starte rolig og bygge seg oppgradvis. Det beste med løping er jo at det er såpass tilgjengelig. Altså du kan bare gå ut døra, men så hvis man har vært på internett vinternatt før, så vet man jo også at man blir bombardert med info om alt du må ha av alt fra utstyr til ting du må huske på for å unngå ditt og datt å bli skadet. >> Mm. >> Eh, la oss rydde litt opp i det viktigste. Vi kan begynne med utstyr. >> Dersom man skal læres … som begynner å løpe som kanskje er litt tyngre på en måte. Vil det da være større risiko for at man blir skadet da? Eh, hvis man løper på asfaltves for eksempel i naturen da? >> Ja, altså når man på en måte er tyngre så vil det jo på en måte gi mer støt støtblastning på hardt underlag. Så da vil jeg jo også på en måte altså har du muligheten til å løpe på grus så er jo det bedre da sånn helt i starten. >> Ja. Eh, men det er ikke noe i veien for at du på en måte løper en del på asfalt i løpet av den økta på en måte. Eh, og hvis man bor midt i sentrum i Oslo da, så er det liksom skal du … litt interessant altså. Jo, men jeg har vært litt opptatt av det fordi at jeg jeg har jeg fikk en mye når jeg ble bevisst på skrittfens da som det kalles >> eh så ble det jo veldig mye enklere å løpe også fordi da ble det ikke så tungt >> at liksom 180 tror jeg var det det optimale på en måte noe sånt i minuttet. >> M. Mhm. >> Eh, og det er jo litt sånn da må du jo ha litt sånn avansert utstyr og sånn hvis du skal kunne følge med på det. >> Mhm. Men det er da bedre for løpsopplevelsen å løpe kortere steg. Det er det du sier? >> Ja. >> Og så er det naturlig at løper du veldig fort så vil du … i stillhet fordi da tar du innen. Du får en sen av det på et ekstra nivå. Mm. >> Men samtidig for meg som kanskje har hatt >> såpass mye negative erfaringer med løping fra barndommen. Mm. >> Så i starten så brukte da var det >> så høyt i hodet mitt >> Mm. >> at det var det gjorde til en ubehagelig opplevelse. >> Mhm. Så da trengte jeg å distrahere meg med noe annet. >> Mhm. Jeg er også veldig glad i å høre på lydbok. Så eh det å løpe langtur for eksempel med lydbok, da gleder jeg meg jo til den langturen. Da får jeg liksom fri sted. Jeg får hørt på boka. Den er litt spennende. Da har man jo … skjønne at ok, men det er da tirsdag klok da løper jeg på morgen og så vil det etter hvert bli lettere da. >> Ja. Så det og da er det tilbake til den minimumsvanen å ha en fast ivana også egentlig at du vet hva det er forutsigbart. Kroppen vet hva det er samme denne uka også. Mm. >> Ja. Noen og du var jo inne på det altså noen løper jo før frokost noen etter og mange er jo redde for dette her med sting og hold og sånn som jeg har forstått at vi ikke helt >> vet hva er for noe. Men eh hvordan hvordan prøver du å unngå det? >> Man bør jo legge til rette for at maten kanskje kan bli litt … >> Mhm. >> Hva skal til for å da opprettholde løpingen og løpegleden? >> Jeg ville tatt noen skritt tilbake hvis du på en måte det har vært noen uker nå hvor du på en måte har falt litt av da. Eh så ta det ned til et liksom et minimum. Ok da er det 20 minutter vi går litt vi jogger litt liksom. ta det derfra og så øke gradvis igjen, så vil du på en måte ganske raskt komme tilbake der du var da. >> Mhm. >> Ehm, jeg pleier å si at det er liksom det, det er tre uker. >> Ja. >> To, tre uker så vil du kjenne at du er på en måte er tilbake eller på en måte tar noen gode steg som gjør at du vil … er noe dere lurer på eller har lyst til å høre mer om i alle slags ja, tematikker om hva du vil høre episoder om og så videre. Men inntil det, lever han. >> En podcast fra NRK. >> Emil, hva tenker du når jeg sier blåtur? >> Nå er det på tide med ny humorpast. Vi er tre gode venner som skal komme med nye sketcher, karakterer full fart og fres. Og dere lyttere, dere vet ikke helt hvor dere skal hen, men dere blir med på reisen. >> Det er med meg Emil Bernsen. Det er med Kristian Nikkelsen og det er med Ola. >> Hei hei hei. >> En gang i uka. Det blir det blir artig. Hør blåtur i appen NRK radio.",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.052109181141439205
+  "src": "auto"
  },
  "WWQ9K24kmgk": {
   "channel": "June Gabrielsen",

@@ -7268,7 +7268,7 @@
  "MK88WzJhWgE": {
   "channel": "StoryTalks French",
   "lang": "fr",
-  "checked": "2026-11-23T06:09:24+00:00",
+  "checked": "2026-11-29T22:23:23+00:00",
   "title": "60 Minutes of Real French Conversations for Beginners (A1–A2) | Full Course",
   "duration": 3650,
   "published": "20260806",
@@ -7298,6 +7298,14 @@
     114
    ],
    [
+    "veux",
+    "Oui, je veux acheter des fruits.",
+    130,
+    134,
+    4.88,
+    53
+   ],
+   [
     "bonjour",
     "Bonjour. Excusez-moi.",
     12,
@@ -7306,19 +7314,19 @@
     45
    ],
    [
-    "bonne",
-    "Bonne journée. Merci.",
-    92,
-    98,
-    5.67,
-    39
+    "aime",
+    "Moi, j'aime les pommes. Tu vas où?",
+    138,
+    144,
+    4.65,
+    26
    ],
    [
-    "plaît",
-    "s'il vous plaît. Oui, 8 euros chaque billet.",
-    834,
-    842,
-    4.58,
+    "euros",
+    "Oui, 8 euros chaque billet. Voilà 20 euros.",
+    836,
+    844,
+    4.6,
     26
    ],
    [
@@ -7330,11 +7338,157 @@
     21
    ],
    [
+    "billet",
+    "Oui, 8 euros chaque billet. Voilà 20 euros.",
+    836,
+    844,
+    4.46,
+    13
+   ],
+   [
+    "plaît",
+    "s'il vous plaît. Oui, 8 euros chaque billet.",
+    834,
+    842,
+    4.15,
+    27
+   ],
+   [
+    "habite",
+    "Ta sœur habite où? Elle habite à Lyon.",
+    152,
+    159,
+    3.9,
+    14
+   ],
+   [
+    "ticket",
+    "Voilà le ticket. Merci.",
+    2331,
+    2337,
+    4.01,
+    9
+   ],
+   [
+    "adore",
+    "J'adore le piano! Et voilà le bus!",
+    504,
+    512,
+    3.67,
+    9
+   ],
+   [
+    "vacances",
+    "Tu es ici en vacances? Non, je suis ici pour le travail.",
+    235,
+    244,
+    3.55,
+    4
+   ],
+   [
+    "biscuit",
+    "D'accord, je prends un biscuit. Voilà votre thé et votre biscuit.",
+    3326,
+    3334,
+    3.43,
+    4
+   ],
+   [
+    "enchantée",
+    "Enchantée! Enchantée aussi.",
+    531,
+    538,
+    3.48,
+    3
+   ],
+   [
+    "corn",
+    "Tu veux du pop-corn? Oui, du petit pop-corn salé.",
+    860,
+    868,
+    3.47,
+    3
+   ],
+   [
+    "macarons",
+    "Vous avez des macarons? Oui, à la framboise et au citron.",
+    2429,
+    2437,
+    2.86,
+    2
+   ],
+   [
+    "sucres",
+    "Oui, deux sucres s’il vous plaît.",
+    2035,
+    2039,
+    2.53,
+    2
+   ]
+  ],
+  "kx": [
+   [
+    "voilà",
+    "Et voilà le bus! Enfin!",
+    507,
+    513,
+    5.25,
+    39
+   ],
+   [
+    "beaucoup",
+    "Merci beaucoup. Pas de problème.",
+    82,
+    89,
+    5.75,
+    37
+   ],
+   [
+    "ici",
+    "Je suis nouveau ici. Je comprends.",
+    32,
+    39,
+    5.71,
+    36
+   ],
+   [
+    "vais",
+    "Je vais à pied. Oui.",
+    58,
+    64,
+    5.61,
+    36
+   ],
+   [
+    "accord",
+    "D'accord. J'ai besoin d'aide.",
+    25,
+    30,
+    5.41,
+    28
+   ],
+   [
+    "quelle",
+    "Quelle adresse? La mairie.",
+    47,
+    53,
+    5.45,
+    24
+   ],
+   [
     "bus",
     "Attente du bus Bonjour, tu attends le bus?",
     440,
     448,
     4.74,
+    11
+   ],
+   [
+    "voyager",
+    "Je veux voyager en été. Où veux-tu aller?",
+    354,
+    360,
+    4.27,
     11
    ],
    [
@@ -7346,11 +7500,27 @@
     9
    ],
    [
-    "ticket",
-    "Voilà le ticket. Merci.",
-    2331,
-    2337,
-    4.01,
+    "revoir",
+    "Au revoir. Merci encore.",
+    97,
+    105,
+    4.7,
+    9
+   ],
+   [
+    "gare",
+    "Excusez-moi, je cherche la gare. Oui, bien sûr, vous êtes loin d'ici.",
+    922,
+    933,
+    4.63,
+    9
+   ],
+   [
+    "monnaie",
+    "Voici vos billets et la monnaie.",
+    845,
+    849,
+    4.56,
     9
    ],
    [
@@ -7378,80 +7548,6 @@
     8
    ],
    [
-    "habites",
-    "Tu habites toujours à Lyon? Non, maintenant j'habite à Paris.",
-    219,
-    228,
-    3.46,
-    4
-   ],
-   [
-    "cuisines",
-    "Tu cuisines quoi? Des pâtes à la sauce tomate.",
-    690,
-    698,
-    3.57,
-    3
-   ],
-   [
-    "travailles",
-    "Tu travailles dans quoi? Je suis professeur de français.",
-    243,
-    250,
-    3.56,
-    3
-   ],
-   [
-    "payez",
-    "Vous payez maintenant ou à la réception?",
-    1943,
-    1948,
-    3.51,
-    3
-   ],
-   [
-    "voyagez",
-    "Vous voyagez souvent? Pas très souvent, et vous?",
-    3463,
-    3470,
-    2.89,
-    2
-   ]
-  ],
-  "kx": [
-   [
-    "voilà",
-    "Et voilà le bus! Enfin!",
-    507,
-    513,
-    5.25,
-    39
-   ],
-   [
-    "beaucoup",
-    "Merci beaucoup. Pas de problème.",
-    82,
-    89,
-    5.75,
-    37
-   ],
-   [
-    "revoir",
-    "Au revoir. Merci encore.",
-    97,
-    105,
-    4.7,
-    9
-   ],
-   [
-    "gare",
-    "Excusez-moi, je cherche la gare. Oui, bien sûr, vous êtes loin d'ici.",
-    922,
-    933,
-    4.63,
-    9
-   ],
-   [
     "valise",
     "Vous avez une valise? Oui, une grande valise.",
     2764,
@@ -7465,54 +7561,70 @@
     1290,
     1297,
     4.17,
-    5
+    6
    ],
    [
-    "corn",
-    "Tu veux du pop-corn? Oui, du petit pop-corn salé.",
-    860,
-    868,
+    "boisson",
+    "Et comme boisson? Une grande bouteille d'eau.",
+    1454,
+    1461,
+    4.04,
+    6
+   ],
+   [
+    "légumes",
+    "Oui, au stand des légumes. On va voir?",
+    1636,
+    1642,
+    3.42,
+    3
+   ],
+   [
+    "désirez",
+    "Qu'est-ce que vous désirez? Je voudrais une pizza Margherita.",
+    1869,
+    1877,
+    3.58,
+    2
+   ],
+   [
+    "vanille",
+    "Parfait, j'aime la glace à la vanille.",
+    305,
+    311,
+    3.57,
+    2
+   ],
+   [
+    "embarquement",
+    "Voici votre carte d'embarquement. Merci.",
+    2796,
+    2802,
+    3.53,
+    2
+   ],
+   [
+    "fraises",
+    "Tu as vu le prix des fraises?",
+    1610,
+    1615,
+    3.52,
+    2
+   ],
+   [
+    "15h",
+    "L'embarquement commence à 15h. À 15h, d'accord.",
+    2812,
+    2821,
     3.47,
-    3
+    2
    ],
    [
-    "éclairs",
-    "Voulez-vous aussi des éclairs? Oui, deux éclairs au chocolat.",
-    2417,
-    2426,
-    3.37,
-    3
-   ],
-   [
-    "framboises",
-    "Deux framboises et deux citrons. Oui, c'est ça.",
-    2440,
-    2448,
-    2.99,
-    1
-   ],
-   [
-    "assois",
-    "Très bien, je m'assois. Oui, installez-vous.",
-    3438,
-    3446,
-    2.98,
-    1
-   ],
-   [
-    "descendez",
-    "Vous descendez à la gare? Oui, exactement.",
-    2963,
-    2970,
-    2.95,
-    1
-   ],
-   [
-    "asseyez",
-    "Asseyez-vous, s'il vous plaît. Merci.",
-    2883,
-    2889,
-    2.85,
+    "courgettes",
+    "Des tomates et des courgettes. Pour faire un couscous?",
+    1589,
+    1597,
+    2.97,
     1
    ],
    [
@@ -7522,18 +7634,36 @@
     1297,
     2.84,
     1
+   ],
+   [
+    "espresso",
+    "Moi, je prends un espresso. Tu viens souvent ici?",
+    1828,
+    1836,
+    2.78,
+    1
+   ],
+   [
+    "tiki",
+    "Voilà votre tiki. Merci.",
+    1979,
+    1986,
+    2.75,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.042234018001384724,
+  "vocv": 2,
   "tx": "Salutations, présentations et dialogues simples Demandez de l'aide. Bonjour. Excusez-moi. Oui? Je suis étranger. D'accord. J'ai besoin d'aide. Oui, dites-moi. Je suis nouveau ici. Je comprends. Je ne parle pas bien français. Ce n'est pas grave. Je cherche une adresse. Quelle adresse? La mairie. C'est loin. Je suis perdu. D'accord. Je vais à pied. Oui. C'est tout droit. D'accord. Puis à gauche. À gauche. Puis à droite. À droite. C'est près d'ici? Oui, près d'ici. Merci beaucoup. Pas de problème. Vous êtes gentille. Merci. Bonne journée. Merci. Au revoir. Merci encore. Avec plaisir. Rencontre … Oui, et il fait chaud. Tu veux voyager en avion? Non, en train. Moi, je préfère l'avion. Le train est plus tranquille. C'est vrai. Et tu veux voyager combien de jours? Peut-être dix jours. Moi aussi. Dix jours, c'est bien. On peut voyager ensemble. Oui, bonne idée. Super, alors vive les vacances! Attente du bus Bonjour, tu attends le bus? Oui, le numéro 12. Moi aussi, il est en retard. Oui, comme d'habitude. Tu vas où? Je vais au centre-ville. Et toi? Moi aussi, je travaille là-bas. À la librairie, les pages bleues. Merci. Et toi, tu travailles? Tu étudies quoi? Au conservatoire. Super! Tu … Merci Max! Allons au guichet. Bonjour madame, deux billets pour Le Grand Sourire, s'il vous plaît. Oui, 8 euros chaque billet. Voilà 20 euros. Merci. Voici vos billets et la monnaie. Merci madame! On entre tout de suite dans la salle? Oui, on a encore 10 minutes. Tu veux du pop-corn? Oui, du petit pop-corn salé. Moi, je prends un grand pop-corn sucré. Et des boissons? Oui, deux sodas. Parfait. Allons au comptoir. Voilà, on a tout. Super, cherchons nos places. On est rangé B, sièges 5 et 6. Très bien, c'est au milieu. J'adore aller au cinéma avec toi. Demandez son chemin. Bonjour madame. … près d'ici? Oui, en bas de la rue. Merci. De rien. Je suis étranger. D'accord. Je parle un peu français. C'est bien. Vous travaillez ici? Oui, je travaille ici. Bien. Vous avez besoin d'aide? Peut-être. N'hésitez pas. Merci beaucoup. Avec plaisir. Bonne journée. Au revoir. Discussions gourmandes : manger et commander Commander un café Bonjour, monsieur. Bonjour. Vous voulez boire quelque chose? Oui, je voudrais un café. Un café noir? Oui, un café noir. Avec du sucre? Non, sans sucre. Dans une petite tasse? Non, dans une grande tasse, s'il vous plaît. Très bien. Et à manger? Je voudrais … j'aime les raisins. Oh, regarde, il y a un nouveau vendeur. Oui, au stand des légumes. On va voir? D'accord. Bonjour monsieur, combien sont les tomates? Deux euros le kilo. Je prends un kilo, s'il vous plaît. Moi aussi. Tu veux aller au stand de fromage après? Oui, bonne idée. Tu cuisines ce midi? Non, je mange chez ma fille. C'est pratique. Oui, elle fait un tagine. J'adore ça. Tu veux venir aussi? Merci, mais j'ai déjà des invités. Une autre fois alors? Avec plaisir. Bon, je dois rentrer maintenant. Moi aussi. Bonne journée Amina. Toi aussi, à bientôt. Au café de l'université Bonjour! … voulez une table ? Oui, pour une personne. Par ici, s’il vous plaît. Merci. Voilà la carte. Merci beaucoup. Vous prenez un apéritif ? Non, juste un café. D'accord. Un café. Avec du sucre? Oui, deux sucres s’il vous plaît. Vous voulez aussi un croissant? Oui, bonne idée. Très bien, un café et un croissant. Merci. Voilà votre café. Merci, il sent bon. Et voilà le croissant. Mmm, il est chaud ! Oui, tout frais du matin. C’est délicieux. Vous aimez le café? Oui, il est très bon. Voulez-vous un peu d'eau? Oui, s'il vous plaît. Voilà. Merci beaucoup. Vous voulez autre chose ? Non, c'est parfait. … et deux éclairs. Vous avez des macarons? Oui, à la framboise et au citron. Je prends quatre macarons. Deux framboises et deux citrons. Oui, c'est ça. Autre chose? Non, c'est tout. Voulez-vous une boîte? Oui, une grande boîte. Je mets tout dedans. Merci beaucoup. Vous prenez une boisson aussi? Oui, un petit café. Très bien. Combien je vous dois? Quatorze euros cinquante. Voilà quinze euros. Merci, voici votre monnaie. Gardez la monnaie. Merci beaucoup. C'est très joli, votre boutique. Merci, madame. Merci pour tout. Avec plaisir. Bonne journée. Bonne journée, madame. En voyage : … D'accord, c'est possible. Merci beaucoup. Voici votre carte d'embarquement. Merci. La porte est numéro 5. C'est loin? Non, à droite et tout droit. Merci beaucoup. L'embarquement commence à 15h. À 15h, d'accord. Bon voyage, monsieur. Merci beaucoup. Au revoir. Achetez un ticket. Bonjour, monsieur. Bonjour, mademoiselle. Je veux un ticket, s'il vous plaît. Un ticket simple? Oui, un ticket simple. Voilà. Combien ça coûte? Deux euros. Voilà deux euros. Merci beaucoup. Merci à vous. Le bus part bientôt. À quelle heure? Dans deux minutes. Très bien. Vous allez où? Je vais au centre-ville. … ou aller-retour ? Allez simple. D'accord. Avez-vous une carte de réduction? Non, je n'en ai pas. Voilà votre billet. Merci. De quelle voie par le train? Voie cinq. Il faut valider le billet? Oui, avant de monter dans le train. Où est la machine s'il vous plaît? À gauche, près de l'entrée du quai. Merci beaucoup. Vous avez une valise? Oui, une grande valise bleue. Le train a un wagon bagage. Très bien. À quelle heure arrive-t-il à Lyon? À 17h20. Super. Et le quai à Dijon? Ce sera indiqué dans le train. Parfait. Merci et bonne journée. Thé et café Bonjour, madame. Bonjour, monsieur. … bien ici. Très bien, tout est en ordre. Merci beaucoup. Vous voyagez souvent en train? Non, pas très souvent. C'est votre première fois à Lyon? Non, j'y suis déjà allé. Vous aimez cette ville? Oui, j'adore Lyon. Moi aussi, c'est très joli. Merci, vous êtes gentil. Voulez-vous un plan de la ville? Oh oui, volontiers. Voilà, un petit plan gratuit. Merci beaucoup. Avec plaisir. Le train arrive à quelle heure? À 15h40. Parfait, ce n'est pas trop long. Non, environ 2h de voyage. Très bien, merci pour les informations. Pas de problème, c'est mon travail. Bonne journée. Bonne journée à vous aussi.",
   "gist": "s",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.053588516746411484
+  "src": "cc"
  },
  "6-d-jh9p7Aw": {
   "channel": "StoryTalks French",
   "lang": "fr",
-  "checked": "2026-11-23T18:12:04+00:00",
+  "checked": "2026-11-29T22:23:27+00:00",
   "title": "Shopping in Paris? 🇫🇷 Learn These Dialogues First (A1–A2)",
   "duration": 1171,
   "published": "20260802",
@@ -7571,12 +7701,20 @@
     17
    ],
    [
-    "bonne",
-    "Bonne journée. À vous aussi.",
-    104,
-    110,
-    5.67,
-    16
+    "peux",
+    "Je peux vous aider? Je cherche des lunettes de vue.",
+    14,
+    21,
+    5.5,
+    14
+   ],
+   [
+    "euros",
+    "Cent euros. C'est un peu cher.",
+    69,
+    75,
+    4.6,
+    13
    ],
    [
     "revoir",
@@ -7587,27 +7725,35 @@
     9
    ],
    [
+    "aimez",
+    "Vous l'aimez? Beaucoup.",
+    160,
+    166,
+    4.65,
+    6
+   ],
+   [
+    "chat",
+    "Achetez de la nourriture pour un chat.",
+    1042,
+    1049,
+    4.76,
+    4
+   ],
+   [
     "plaît",
     "Vanille, s'il vous plaît. Un ou deux parfums?",
     259,
     268,
-    4.58,
+    4.15,
     9
-   ],
-   [
-    "regardez",
-    "Regardez cette paire. Elle est jolie.",
-    31,
-    37,
-    4.78,
-    8
    ],
    [
     "coûte",
     "Combien coûte-t-elle? Cent euros.",
     66,
     72,
-    4.43,
+    3.89,
     6
    ],
    [
@@ -7627,6 +7773,144 @@
     4
    ],
    [
+    "fraises",
+    "Les fraises et les pommes. Regardez ces fraises.",
+    736,
+    743,
+    3.52,
+    4
+   ],
+   [
+    "parapluie",
+    "Achetez un parapluie à Paris. Bonjour.",
+    122,
+    132,
+    3.52,
+    4
+   ],
+   [
+    "lunettes",
+    "Achetez des lunettes. Bonjour.",
+    1,
+    12,
+    3.55,
+    2
+   ],
+   [
+    "barquette",
+    "Une barquette. Et les pommes?",
+    748,
+    754,
+    2.76,
+    2
+   ],
+   [
+    "croquettes",
+    "Croquettes ou pâtée ? Des croquettes.",
+    1067,
+    1074,
+    2.59,
+    2
+   ]
+  ],
+  "kx": [
+   [
+    "combien",
+    "Combien coûte-t-elle? Cent euros.",
+    66,
+    72,
+    4.98,
+    12
+   ],
+   [
+    "parfait",
+    "Parfait. Le prix est de quatre-vingt-dix euros.",
+    77,
+    84,
+    4.86,
+    11
+   ],
+   [
+    "prends",
+    "D'accord, je les prends. Vous payez par carte?",
+    83,
+    92,
+    5.62,
+    10
+   ],
+   [
+    "journée",
+    "Bonne journée. À vous aussi.",
+    104,
+    110,
+    5.3,
+    10
+   ],
+   [
+    "plaisir",
+    "Avec plaisir. Voilà le miroir.",
+    40,
+    46,
+    5.15,
+    10
+   ],
+   [
+    "aider",
+    "Je peux vous aider? Je cherche des lunettes de vue.",
+    14,
+    21,
+    5.09,
+    9
+   ],
+   [
+    "joli",
+    "Très joli. Il est de couleur noire.",
+    148,
+    154,
+    4.53,
+    4
+   ],
+   [
+    "bleu",
+    "Vous avez un bleu. Le voilà.",
+    153,
+    159,
+    4.75,
+    3
+   ],
+   [
+    "glace",
+    "Achetez une glace au centre de Paris.",
+    237,
+    245,
+    4.63,
+    3
+   ],
+   [
+    "vélo",
+    "Achetez un vélo. Bonjour.",
+    594,
+    603,
+    4.56,
+    3
+   ],
+   [
+    "fruits",
+    "Achetez des fruits au marché. Bonjour.",
+    714,
+    725,
+    4.38,
+    3
+   ],
+   [
+    "pommes",
+    "Les fraises et les pommes. Regardez ces fraises.",
+    736,
+    743,
+    4.22,
+    3
+   ],
+   [
     "terminal",
     "Voilà le terminal. Voilà, c'est fait.",
     93,
@@ -7643,94 +7927,36 @@
     3
    ],
    [
-    "payez",
-    "Vous payez par carte? Par carte.",
-    88,
-    94,
-    3.51,
-    7
-   ],
-   [
-    "parapluie",
-    "Achetez un parapluie à Paris. Bonjour.",
-    122,
-    132,
-    3.52,
-    4
-   ],
-   [
     "bananes",
     "Quatre bananes. Très bien.",
     759,
     764,
-    3.57,
+    3.8,
     3
    ],
    [
-    "croquettes",
-    "Croquettes ou pâtée ? Des croquettes.",
-    1067,
-    1074,
-    3.32,
-    2
-   ],
-   [
-    "barquette",
-    "Une barquette. Et les pommes?",
-    748,
-    754,
-    2.76,
-    2
-   ]
-  ],
-  "kx": [
-   [
-    "peux",
-    "Je peux vous aider? Je cherche des lunettes de vue.",
-    14,
-    21,
-    5.61,
-    13
-   ],
-   [
-    "euros",
-    "Cent euros. C'est un peu cher.",
-    69,
-    75,
-    5.06,
-    13
-   ],
-   [
-    "aimez",
-    "Vous l'aimez? Beaucoup.",
-    160,
-    166,
-    4.39,
-    5
-   ],
-   [
-    "chat",
-    "Achetez de la nourriture pour un chat.",
-    1042,
-    1049,
-    4.76,
-    4
-   ],
-   [
-    "fraises",
-    "Les fraises et les pommes. Regardez ces fraises.",
-    736,
-    743,
+    "kilo",
+    "Un kilo, s'il vous plaît. Autre chose?",
+    753,
+    760,
     3.63,
     3
    ],
    [
-    "faciles",
-    "Les freins sont faciles? Oui, très faciles.",
-    646,
-    653,
-    4.06,
+    "préfère",
+    "Je préfère la première. Bon choix.",
+    59,
+    67,
+    3.8,
     2
+   ],
+   [
+    "pouces",
+    "Écran de 15 pouces. La batterie est bonne?",
+    505,
+    513,
+    4.13,
+    1
    ],
    [
     "dégustation",
@@ -7749,6 +7975,38 @@
     1
    ],
    [
+    "cornet",
+    "Dans un cornet, s'il vous plaît.",
+    278,
+    283,
+    3.44,
+    1
+   ],
+   [
+    "pleut",
+    "Il pleut beaucoup aujourd'hui. Beaucoup.",
+    139,
+    146,
+    3.43,
+    1
+   ],
+   [
+    "roulettes",
+    "Les roulettes sont très pratiques. Combien coûte cette valise?",
+    986,
+    994,
+    3.33,
+    1
+   ],
+   [
+    "pressing",
+    "Récupérer un manteau au pressing Bonjour.",
+    353,
+    363,
+    3.26,
+    1
+   ],
+   [
     "pâtée",
     "Croquettes ou pâtée ? Des croquettes.",
     1067,
@@ -7757,16 +8015,18 @@
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.04655493482309125,
+  "vocv": 2,
   "tx": "Achetez des lunettes. Bonjour. Je peux vous aider? Je cherche des lunettes de vue. Vous avez une ordonnance? La voilà. Merci. De rien. Regardez cette paire. Elle est jolie. Vous voulez l'essayer? Avec plaisir. Voilà le miroir. Merci. Elles vous vont bien. Vous pensez? Très bien. Et cette paire? Elle est plus grande. Je préfère la première. Bon choix. Combien coûte-t-elle? Cent euros. C'est un peu cher. Il y a une réduction. Parfait. Le prix est de quatre-vingt-dix euros. D'accord, je les prends. Vous payez par carte? Par carte. Voilà le terminal. Voilà, c'est fait. Merci beaucoup. Merci à … Achetez un parapluie à Paris. Bonjour. Je peux vous aider? Je cherche un parapluie. Il pleut beaucoup aujourd'hui. Beaucoup. Regardez ce parapluie. Très joli. Il est de couleur noire. Vous avez un bleu. Le voilà. Très léger. Vous l'aimez? Beaucoup. Très solide. C'est important. C'est un excellent choix. Combien coûte-t-il? Vingt-cinq euros. C'est un bon prix. Vous le prenez? Je le prends. Vous payez comment? Par carte. Voilà le terminal. Merci. C'est à vous. Voilà, c'est fait. Parfait. Vous voulez un sac? Non, merci. Voilà votre parapluie. Merci beaucoup. Avec plaisir. Bonne journée. À … Au revoir. Achetez une glace au centre de Paris. Bonjour. Je peux vous aider? Je voudrais une glace. Quel parfum? Vanille, s'il vous plaît. Un ou deux parfums? Deux parfums. Quel est le deuxième? Fraise. Très bon choix. Dans un cornet, s'il vous plaît. Un petit ou un grand? Un grand. C'est noté. Je prépare ça. Merci beaucoup. Et voilà votre glace. Ça fait combien? Six euros, s'il vous plaît. D'accord. Vous payez comment? Par carte. Voilà le terminal. Merci. C'est à vous. Voilà. C'est fait. Parfait. Merci. C'est moi qui vous remercie. Bonne dégustation. Merci. Bonne journée. À vous aussi. … un manteau au pressing Bonjour. Je viens chercher mon manteau. Vous avez un ticket? Le voilà. Merci. De rien. Un instant, s'il vous plaît. D'accord. Voilà votre manteau. Merci. Vous voulez le vérifier? Avec plaisir. Tout est parfait? Tout est parfait. Très bien. Le nettoyage est terminé? Oui, complètement. Combien je vous dois? 20 euros, s'il vous plaît. D'accord. Vous payez en espèces? Oui. Merci. Voilà 20 euros. Parfait. Le reçu, s'il vous plaît. Le voilà. Merci beaucoup. Avec plaisir. Le manteau est comme neuf. Nous sommes contents. À la prochaine. Avec plaisir. Bonne journée. À … portable. Bonjour. Je peux vous aider? Je cherche un ordinateur portable. Pour le travail ou pour les études? Pour les études. Regardez ce modèle. Il est très beau. Écran de 15 pouces. La batterie est bonne? Oui, jusqu'à 10 heures. C'est parfait. Vous avez une autre couleur? Le gris, s'il vous plaît. Le voilà. Très bien. Combien coûte-t-il? 800 euros? 800 euros. C'est un bon prix. Vous le prenez? Je le prends. Vous payez comment? Par carte. Voilà le terminal. Merci. C'est à vous. Voilà, c'est fait. Parfait. La garantie est de combien de temps? Deux ans. Très bien. Voici votre ticket. … À vous aussi. Au revoir. Achetez un vélo. Bonjour. Je peux vous aider? Je cherche un vélo. Pour la ville ou pour le sport? Pour la ville. Regardez ce modèle. Très joli. Vous aimez le bleu? Beaucoup. Vous voulez l'essayer? Avec plaisir. Alors? Très confortable. La selle est bonne? Très bonne. Les freins sont faciles? Oui, très faciles. Vous aimez ce vélo? Beaucoup. Vous voulez le prendre aujourd'hui? Pas aujourd'hui. Vous voulez réfléchir? Un peu. Pas de problème. Je peux revenir demain? Bien sûr. Le magasin ouvre à quelle heure? À 9 heures. Parfait. À demain peut-être. Merci pour votre … Achetez des fruits au marché. Bonjour. Je peux vous aider? Je cherche des fruits. Vous aimez quels fruits? Les fraises et les pommes. Regardez ces fraises. Très belles. Vous prenez combien? Une barquette. Et les pommes? Un kilo, s'il vous plaît. Autre chose? Quatre bananes. Très bien. Les bananes sont mûres? Oui, elles sont très bonnes. Parfait. Combien je vous dois? Une barquette de fraises, un kilo de pommes et quatre bananes. Oui. Ça fait douze euros? Douze euros. D'accord. Vous payez comment? En espèces. Merci. Voilà. Voici votre monnaie. Merci beaucoup. Avec plaisir. Bonne journée. … à la mer. Bonjour. Je peux vous aider? Je cherche un voyage à la mer. Pour quelle période? En juillet. Combien de personnes? Deux personnes. Regardez cette offre. Très intéressante. Sept jours. L'hôtel est près de la plage? À cinq minutes. Le petit-déjeuner est compris? Oui, il est compris. Parfait. Combien coûte le voyage? Mille deux cents euros. D'accord. Je réserve le voyage? Je réfléchis encore. Pas de problème. Le prix reste le même demain? Oui, jusqu'à la fin de la semaine. C'est bien. Je peux garder cette offre? Merci beaucoup. Avec plaisir. Je reviens demain. Je vous attends. … Bonjour. Je peux vous aider? Je cherche une valise. Pour un grand voyage? Pour une semaine. Regardez ce modèle. Très joli. Vous aimez la couleur? Beaucoup. Nous avons aussi une valise noire? Je préfère la bleue. Elle est très légère. Je peux l'ouvrir? Bien sûr. Beaucoup de place. Les roulettes sont très pratiques. Combien coûte cette valise? Quatre-vingt-dix euros. C'est un bon prix. Vous la prenez? Je vais la prendre. Vous payez comment? En espèces. Merci. Voilà. Voici votre ticket. Merci beaucoup. Gardez-le, s'il vous plaît. D'accord. Bonne journée. Au revoir. Achetez de la nourriture … Je cherche de la nourriture pour mon chat. Quel âge a votre chat ? Deux ans. Croquettes ou pâtée ? Des croquettes. Regardez cette marque. Très bien. Votre chat aime le poulet ? Beaucoup. Ce paquet est au poulet. Quelle est la taille? Deux kilos. Combien coûte-t-il? Vingt euros. D'accord, je le prends. Vous avez une carte de fidélité? Pas encore. Je peux en faire une. Avec plaisir. Quel est-ce votre prénom? Sophie. Merci. De rien. Voilà votre carte. Merci beaucoup. Vous aurez une réduction la prochaine fois. C'est une bonne idée. Gardez bien votre carte. Bien sûr. Bonne journée. Au revoir.",
   "gist": "s",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.047337278106508875
+  "src": "cc"
  },
  "doXI1v3ick8": {
   "channel": "Apprends le français",
   "lang": "fr",
-  "checked": "2026-11-23T18:14:01+00:00",
+  "checked": "2026-11-29T22:25:19+00:00",
   "title": "I Lost My Son । Improve your French । Learn French with this simple story ( B1-B2 )",
   "duration": 2585,
   "published": "20260906",
@@ -7780,51 +8040,43 @@
   "tokens": 5002,
   "kw": [
    [
-    "puis",
-    "attendu. Dix minutes sont passées, puis vingt, puis trente. Quand j’ai enfin levé les yeux,",
-    447,
-    457,
-    5.67,
-    23
-   ],
-   [
-    "demandé",
-    "demandé. « J’ai eu une étoile aujourd’hui », a-t-il répondu. Il a levé son cahier.",
-    287,
-    296,
-    5.0,
-    22
-   ],
-   [
-    "téléphone",
-    "Mon téléphone sonnait sans arrêt. Les e-mails arrivaient tôt le matin.",
-    391,
-    399,
-    5.0,
-    20
-   ],
-   [
-    "besoin",
-    "d’argent de côté », a-t-il dit. « On pourra donner à Lionel tout ce dont il a besoin. »",
-    364,
-    374,
-    5.51,
-    18
+    "regardé",
+    "et je me souviens avoir regardé son visage en pleurant. Samuel se tenait à côté de moi. Lui",
+    165,
+    174,
+    5.03,
+    47
    ],
    [
     "répondu",
     "demandé. « J’ai eu une étoile aujourd’hui », a-t-il répondu. Il a levé son cahier.",
     287,
     296,
-    4.62,
-    35
+    5.01,
+    44
    ],
    [
-    "regardé",
-    "et je me souviens avoir regardé son visage en pleurant. Samuel se tenait à côté de moi. Lui",
-    165,
-    174,
-    4.48,
+    "peut",
+    "Peut-être qu’une partie de moi croit encore que, si j’attends assez longtemps, Lionel franchira la",
+    93,
+    101,
+    5.5,
+    34
+   ],
+   [
+    "parlé",
+    "de vous. » Personne n’a parlé. Je voulais me lever. Je voulais le prendre dans mes bras,",
+    1240,
+    1249,
+    5.52,
+    26
+   ],
+   [
+    "souviendra",
+    "Votre enfant ne se souviendra peut-être pas de tous les cadeaux que vous lui avez",
+    2533,
+    2539,
+    4.69,
     22
    ],
    [
@@ -7836,11 +8088,19 @@
     17
    ],
    [
-    "savais",
-    "C’étaient les jours où je savais tout de mon fils. Je connaissais son plat préféré. Je",
-    322,
-    331,
-    4.66,
+    "yeux",
+    "attendu. Dix minutes sont passées, puis vingt, puis trente. Quand j’ai enfin levé les yeux,",
+    447,
+    457,
+    4.65,
+    13
+   ],
+   [
+    "aimait",
+    "connaissais son dessin animé préféré. Je savais quelle enseignante il aimait. Je savais ce qui",
+    330,
+    339,
+    4.65,
     10
    ],
    [
@@ -7860,109 +8120,149 @@
     8
    ],
    [
-    "répondait",
-    "souvent fermée. Il portait des écouteurs. Il répondait aux questions en un seul mot.",
-    835,
-    843,
-    3.6,
+    "silencieux",
+    "à terminer. » Il est resté silencieux. Puis il a dit : « D’accord. » Il a quitté la chambre.",
+    563,
+    573,
+    3.93,
+    7
+   ],
+   [
+    "cessé",
+    "Ses yeux se sont remplis de larmes. « J’aurais dû remarquer que tu avais cessé de parler », ai-je",
+    1943,
+    1950,
+    4.14,
     6
    ],
    [
-    "occupés",
-    "devenus trop occupés pour lui montrer cet amour. Un soir, quand Lionel avait neuf ans,",
-    426,
-    435,
-    3.96,
-    5
-   ],
-   [
-    "regardée",
-    "m’en souviens. » « Vous allez venir, n’est-ce pas ? » a-t-il demandé. Samuel m’a regardée. Je",
-    538,
-    547,
-    3.43,
-    10
-   ],
-   [
-    "souri",
-    "aussi pleurait. « Nous allons tout lui donner », a dit Samuel. J’ai souri. « Tout », ai-je murmuré.",
-    173,
-    184,
-    3.34,
-    8
-   ],
-   [
-    "souviendra",
-    "Votre enfant ne se souviendra peut-être pas de tous les cadeaux que vous lui avez",
-    2533,
-    2539,
-    3.34,
-    8
-   ],
-   [
-    "voulions",
-    "Nous étions de jeunes parents, mais nous avions de grands rêves. Nous voulions que",
-    184,
-    190,
-    3.56,
+    "larmes",
+    "douce. « Mais vous ne me connaissez pas. » J’ai senti les larmes me monter aux yeux. « Lionel,",
+    1196,
+    1207,
+    3.58,
     4
+   ],
+   [
+    "secoué",
+    "mal. « Qu’est-ce que ça veut dire ? » Il a secoué la tête. « Rien. »",
+    1025,
+    1034,
+    3.55,
+    3
+   ],
+   [
+    "rangé",
+    "j’ai pris mon téléphone. Je l’ai éteint. Puis je l’ai rangé dans un",
+    2323,
+    2329,
+    3.55,
+    2
+   ],
+   [
+    "téléphones",
+    "La vie resterait difficile. Le travail serait toujours stressant. Les téléphones sonneraient",
+    2071,
+    2079,
+    3.44,
+    2
+   ],
+   [
+    "hoché",
+    "Il a hoché la tête. « D’accord. » Je pensais que cela suffisait. Je ne comprenais pas que les",
+    487,
+    497,
+    2.35,
+    6
    ],
    [
     "murmuré",
     "aussi pleurait. « Nous allons tout lui donner », a dit Samuel. J’ai souri. « Tout », ai-je murmuré.",
     173,
     184,
-    2.68,
+    2.86,
     4
    ],
    [
-    "souvenue",
-    "voulait partir ? » Je me suis souvenue de notre conversation quelques mois plus tôt.",
-    1443,
-    1452,
-    2.54,
-    3
-   ],
-   [
-    "disions",
-    "Je lui ai répondu que oui. Au début, nous nous disions que cette vie bien remplie ne durerait",
-    373,
-    381,
-    2.77,
-    2
-   ],
-   [
-    "préparais",
-    "Un jour, il est entré en courant dans la cuisine alors que je préparais le",
-    274,
-    280,
-    2.71,
+    "écouteurs",
+    "souvent fermée. Il portait des écouteurs. Il répondait aux questions en un seul mot.",
+    835,
+    843,
+    2.78,
     2
    ]
   ],
   "kx": [
+   [
+    "savais",
+    "C’étaient les jours où je savais tout de mon fils. Je connaissais son plat préféré. Je",
+    322,
+    331,
+    5.51,
+    26
+   ],
+   [
+    "demandé",
+    "demandé. « J’ai eu une étoile aujourd’hui », a-t-il répondu. Il a levé son cahier.",
+    287,
+    296,
+    5.14,
+    26
+   ],
+   [
+    "voulais",
+    "suis tournée vers lui. « Qu’est-ce que tu voulais me montrer ? » Mais il était déjà",
+    762,
+    769,
+    4.88,
+    26
+   ],
    [
     "chose",
     "Quelque chose n’allait pas, mais je me suis dit qu’il grandissait.",
     625,
     630,
     5.7,
-    17
+    23
    ],
    [
-    "quelque",
-    "Quelque chose n’allait pas, mais je me suis dit qu’il grandissait.",
-    625,
-    630,
-    5.54,
-    17
+    "puis",
+    "attendu. Dix minutes sont passées, puis vingt, puis trente. Quand j’ai enfin levé les yeux,",
+    447,
+    457,
+    5.67,
+    23
    ],
    [
-    "pensais",
-    "l’autre, un « plus tard » après l’autre. Quand Lionel est né, je pensais savoir ce",
-    145,
-    154,
-    4.64,
+    "téléphone",
+    "Mon téléphone sonnait sans arrêt. Les e-mails arrivaient tôt le matin.",
+    391,
+    399,
+    5.0,
+    20
+   ],
+   [
+    "dîner",
+    "porte d’entrée, jettera son sac à dos par terre et dira : « Maman, qu’est-ce qu’il y a pour dîner ? »",
+    100,
+    110,
+    4.29,
+    10
+   ],
+   [
+    "sentie",
+    "Lionel m’a regardée. Je me suis sentie très mal. « J’ai aussi quelques choses",
+    556,
+    564,
+    4.68,
+    9
+   ],
+   [
+    "souri",
+    "aussi pleurait. « Nous allons tout lui donner », a dit Samuel. J’ai souri. « Tout », ai-je murmuré.",
+    173,
+    184,
+    4.68,
     9
    ],
    [
@@ -7974,43 +8274,115 @@
     8
    ],
    [
-    "restée",
-    "Peut-être que je l’ai perdu un dîner manqué après l’autre, une question restée sans réponse après",
-    139,
-    146,
-    4.16,
+    "assis",
+    "et une pour notre fils, Lionel. Mais Lionel ne s’est pas assis sur cette chaise depuis",
+    78,
+    86,
+    4.38,
+    8
+   ],
+   [
+    "écouté",
+    "Il nous a parlé de toutes les choses qu’il voulait nous dire depuis des années. Nous l’avons écouté.",
+    2193,
+    2200,
+    4.71,
+    7
+   ],
+   [
+    "sonné",
+    "Samuel a sonné. Il a répondu. J’ai regardé mon ordinateur portable et Lionel a continué à manger.",
+    933,
+    944,
+    3.77,
+    6
+   ],
+   [
+    "asseyons",
+    "Parfois, nous sortons quelque part, parfois nous restons à la maison, et parfois nous nous asseyons",
+    2253,
+    2263,
+    4.09,
     4
    ],
    [
-    "continué",
-    "L’appel téléphonique a continué et je suis restée là où j’étais. C’est à ce moment-là que j’aurais",
-    776,
-    784,
-    4.1,
+    "vêtements",
+    "de beaux vêtements, une bonne école et suffisamment d’argent.",
+    196,
+    202,
+    3.98,
     4
    ],
    [
-    "sentie",
-    "Lionel m’a regardée. Je me suis sentie très mal. « J’ai aussi quelques choses",
-    556,
-    564,
-    3.52,
+    "baissé",
+    "sûr. » Il s’est placé à côté de moi. J’ai baissé les yeux vers mon téléphone. Il",
+    734,
+    742,
+    3.87,
     4
    ],
    [
-    "secoué",
-    "mal. « Qu’est-ce que ça veut dire ? » Il a secoué la tête. « Rien. »",
-    1025,
-    1034,
-    3.4,
-    3
+    "coûteuses",
+    "à Lionel : un nouveau vélo, un nouveau téléphone, des chaussures coûteuses,",
+    646,
+    655,
+    3.8,
+    4
    ],
    [
-    "connaissions",
-    "J’ai baissé les yeux. « Notre fils a dit que nous ne le connaissions",
-    1430,
-    1436,
-    2.94,
+    "signifiait",
+    "que signifiait l’amour. Je me souviens de la première fois où je l’ai pris dans mes bras.",
+    153,
+    161,
+    3.75,
+    4
+   ],
+   [
+    "rentrait",
+    "À cette époque, la vie était simple. Nous dînions ensemble tous les soirs. Samuel rentrait tôt du",
+    210,
+    219,
+    3.42,
+    2
+   ],
+   [
+    "séjourne",
+    "« Où est-il ? » « Il séjourne chez quelqu’un qu’il connaît », a-t-il",
+    1825,
+    1832,
+    3.24,
+    2
+   ],
+   [
+    "sente",
+    "Nous voulions qu’il se sente en sécurité. Mais surtout, nous voulions qu’il soit heureux.",
+    201,
+    211,
+    3.59,
+    1
+   ],
+   [
+    "émouvante",
+    "l’histoire est émouvante, bouleversante et pleine de regrets familiaux, de solitude,",
+    6,
+    13,
+    3.56,
+    1
+   ],
+   [
+    "maigri",
+    "Lorsque nous sommes arrivés, Lionel était assis dehors sur un banc en bois. Il avait maigri.",
+    1873,
+    1881,
+    3.49,
+    1
+   ],
+   [
+    "cheveux",
+    "Ses cheveux étaient plus longs, mais c’était toujours mon fils. J’ai ouvert la portière.",
+    1880,
+    1888,
+    3.48,
     1
    ],
    [
@@ -8020,13 +8392,39 @@
     1230,
     2.93,
     1
+   ],
+   [
+    "dorée",
+    "Il y avait une petite étoile dorée sur la page. J’ai souri. « C’est merveilleux ! » « Regarde,",
+    296,
+    307,
+    2.82,
+    1
+   ],
+   [
+    "secondes",
+    "Il est resté là quelques secondes. Puis il a baissé la main. « Laisse tomber. » Je me",
+    754,
+    763,
+    2.82,
+    1
+   ],
+   [
+    "soupiré",
+    "a-t-il répondu. « Quels amis ? » ai-je demandé. Il a soupiré.",
+    1006,
+    1012,
+    2.6,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.12441170452220177,
+  "vocv": 2,
   "tx": "Bonjour et bienvenue sur Apprends le français. Aujourd’hui, l’histoire est émouvante, bouleversante et pleine de regrets familiaux, de solitude, et d’une leçon puissante sur l’amour et le temps. Elle vous aidera également à améliorer votre compréhension orale et votre vocabulaire en français grâce à des conversations simples et à des émotions de la vie réelle. En écoutant, essayez d’imaginer chaque scène, chaque expression et chaque émotion. C’est l’histoire d’une mère qui a failli perdre son fils parce qu’elle lui donnait tout, sauf son temps et son attention. Je m’appelle Adèle Chevalier. … à la maison avec une nouvelle histoire. Un jour, il est entré en courant dans la cuisine alors que je préparais le dîner. « Maman ! » Je me suis retournée. « Qu’est-ce qui s’est passé ? » ai-je demandé. « J’ai eu une étoile aujourd’hui », a-t-il répondu. Il a levé son cahier. Il y avait une petite étoile dorée sur la page. J’ai souri. « C’est merveilleux ! » « Regarde, la maîtresse a dit que j’avais bien travaillé », a-t-il dit. Je l’ai pris dans mes bras. « Je suis fière de toi. » Il a souri si joyeusement que je me souviens encore de son visage. C’étaient les jours où je savais tout de mon … « J’ai du travail », a dit Samuel. Lionel m’a regardée. Je me suis sentie très mal. « J’ai aussi quelques choses à terminer. » Il est resté silencieux. Puis il a dit : « D’accord. » Il a quitté la chambre. Samuel m’a regardée. « On ira la semaine prochaine. » J’ai hoché la tête. Mais je savais que nous faisions encore la même erreur. Cet après-midi-là, Lionel a joué son match sans nous. Il a marqué un but. Nous ne l’avons pas vu. Plus tard, il est rentré à la maison. « Comment s’est passé le match ? » lui ai-je demandé. « Bien », a-t-il répondu. « Vous avez gagné ? » ai-je demandé. « Oui … écouteurs. Il répondait aux questions en un seul mot. « Comment s’est passée l’école ? » « Bien », répondait-il. « Tu as faim ? » lui demandais-je. « Non. » « Tu as besoin de quelque chose ? » demandais-je. « Non », répondait-il. Parfois, je frappais à sa porte. « Descends. Le dîner est prêt. » « Je n’ai pas faim », répondait-il. « Tu devrais manger », disais-je. « Ça va », répondait-il. Alors, je repartais. Je voulais lui parler, mais je ne savais jamais comment commencer. Samuel n’était pas beaucoup mieux. Il était souvent fatigué. Parfois, ils étaient assis dans la même pièce sans se … préférée ? » a-t-il demandé. Je me suis figée. « Quoi ? » « Quelle est ma chanson préférée ? » a-t-il demandé encore une fois. J’ai regardé Samuel. Samuel avait l’air confus. Lionel a hoché la tête. « C’est bien ce que je pensais. » « Ce n’est pas juste », ai-je dit. Il s’est levé. « Qu’est-ce que vous savez de moi ? » « Tout », ai-je répondu. « Non, vous ne savez rien », a-t-il répondu. Sa voix tremblait maintenant. « Vous connaissez mes notes. Vous savez ce dont j’ai besoin pour l’école. Vous savez quels vêtements il me faut. » Vous savez quand j’ai besoin d’argent. Il a montré du … de quoi ? » a-t-il demandé. J’ai baissé les yeux. « Notre fils a dit que nous ne le connaissions pas. » Le policier est resté silencieux. Puis il a demandé : « A-t-il dit qu’il voulait partir ? » Je me suis souvenue de notre conversation quelques mois plus tôt. Je me suis souvenue qu’il avait dit qu’il voulait parfois aller quelque part où personne ne le connaissait. J’avais oublié. Ou peut-être avais-je choisi de ne pas m’en souvenir. « Oui », ai-je murmuré. Samuel m’a regardée. « Quoi ? » Je me suis tournée vers lui. « Il me l’avait dit auparavant. » « Quand ? » a-t-il demandé. « Il y … Gentille ? » « Oui. Il disait que vous travailliez dur parce que vous l’aimiez », a-t-elle dit. Les larmes me sont montées aux yeux. « Alors pourquoi est-il parti ? » Elle est restée silencieuse. « Peut-être parce que l’amour ne suffit pas toujours si on ne le ressent pas. » Ses paroles sont restées dans mon esprit. Ce soir-là, Samuel et moi étions assis à la table du dîner. Pour la première fois depuis des années, aucun de nous n’avait de téléphone entre les mains. Nous regardions la chaise vide. Samuel a murmuré : « Il me manque. » « Moi aussi », ai-je répondu. « Je pensais que je faisais … », ai-je dit. « Je sais », a-t-il répondu. « Mais nous avons oublié que tu avais besoin que nous te le montrions », ai-je dit. Il a hoché la tête. Samuel est venu s’asseoir à côté de nous. Pendant quelques instants, aucun de nous n’a parlé. Puis Samuel a pris la parole. « J’avais tort, moi aussi. » Lionel l’a regardé. « Je pensais qu’être un bon père, c’était travailler dur et tout payer. » Il a repris son souffle. « Mais maintenant, je comprends que tu avais besoin que je sois ton père, pas seulement celui qui subvenait à tes besoins. » Lionel a essuyé ses larmes. « Je voulais juste que … de parler. Et c’est très bien aussi. J’ai appris qu’être présent ne signifie pas forcer quelqu’un à parler. Cela signifie être là lorsqu’il est prêt. La semaine dernière, il s’est passé quelque chose de tout simple. Je travaillais à la table de la cuisine. Mon téléphone était posé à côté de moi. Lionel est entré dans la pièce. « Maman… » J’ai immédiatement levé les yeux. « Oui ? » « Est-ce que je peux te montrer quelque chose ? » a-t-il demandé. Pendant une seconde, je me suis souvenue de ce matin, des années auparavant. L’appel téléphonique, son petit visage, ses paroles : « Laisse tomber. … Il ne se souviendra peut-être pas de combien vous avez payé ses chaussures. Il ne se souviendra peut-être pas du cadeau d’anniversaire coûteux que vous lui avez offert, mais il se souviendra peut-être que vous vous êtes assis à côté de lui. Il se souviendra peut-être que vous l’avez écouté. Il se souviendra peut-être que vous êtes venu à son match. Il se souviendra peut-être que vous avez rangé votre téléphone. Il se souviendra peut-être d’un dîner tout simple où tout le monde est resté à table pour parler. Ces petits moments pourraient devenir les souvenirs qu’il gardera toute sa vie.",
   "gist": "s",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.1310483870967742
+  "src": "cc"
  },
  "aEpsjw0nwiI": {
   "channel": "Le Monde",
@@ -70981,7 +71379,7 @@
  "aADdGa75fbw": {
   "channel": "Easy French",
   "lang": "fr",
-  "checked": "2026-11-24T05:01:28+00:00",
+  "checked": "2026-11-29T22:37:18+00:00",
   "title": "Paris by The Locals : What To See in The 11th Arrondissement?",
   "duration": 768,
   "published": "20260815",
@@ -71024,7 +71422,7 @@
     7,
     12,
     4.93,
-    18
+    19
    ],
    [
     "euh",
@@ -71040,15 +71438,7 @@
     4,
     10,
     4.42,
-    13
-   ],
-   [
-    "plaît",
-    "ici et leur demander ce qui leur plaît",
-    13,
-    22,
-    4.58,
-    9
+    14
    ],
    [
     "café",
@@ -71056,29 +71446,175 @@
     179,
     186,
     4.76,
+    12
+   ],
+   [
+    "aime",
+    "3 ans et que j'aime beaucoup. Alors, je",
+    9,
+    14,
+    4.65,
+    11
+   ],
+   [
+    "plaît",
+    "ici et leur demander ce qui leur plaît",
+    13,
+    22,
+    4.15,
+    9
+   ],
+   [
+    "habitez",
+    "Est-ce que vous habitez dans le 11e",
+    25,
+    29,
+    3.9,
+    9
+   ],
+   [
+    "adore",
+    "J'adore. J'adore. Ouais. Ouais, j'ai deux appartements ici et j'ai deux fois",
+    109,
+    115,
+    3.67,
     7
+   ],
+   [
+    "paris",
+    "pour tout le reste de Paris quoi. Si je",
+    141,
+    146,
+    4.12,
+    6
+   ],
+   [
+    "11e",
+    "je suis dans le 11e arrondissement.",
+    4,
+    10,
+    3.27,
+    12
+   ],
+   [
+    "vietnamienne",
+    "restaurant tenu par une vietnamienne. Assez routes, pas beaucoup de table. Euh",
+    696,
+    706,
+    3.27,
+    2
+   ],
+   [
+    "coffee",
+    "de café terrain enfin de coffee house.",
+    179,
+    186,
+    3.24,
+    2
+   ]
+  ],
+  "kx": [
+   [
+    "petit",
+    "Ouais c'est au petit. Ouais moi j'aime",
+    148,
+    151,
+    5.67,
+    15
+   ],
+   [
+    "ici",
+    "ici et leur demander ce qui leur plaît",
+    13,
+    22,
+    5.71,
+    11
+   ],
+   [
+    "trouve",
+    "Euh je trouve que c'est très vivant. Il y a plein de petits",
+    118,
+    128,
+    5.43,
+    10
+   ],
+   [
+    "gens",
+    "simple. Les gens, ils sont simples. Euh",
+    81,
+    87,
+    5.8,
+    9
    ],
    [
     "commerces",
     "Il y a voilà des commerces un peu plus",
     182,
     188,
-    4.12,
-    6
+    4.93,
+    9
    ],
    [
-    "cafés",
-    "beaucoup de cafés. Donc c'est un le 11e",
-    209,
-    216,
-    3.8,
-    5
+    "oui",
+    "Oui. Et donc vous passez beaucoup de temps",
+    65,
+    69,
+    5.8,
+    8
    ],
    [
     "sympas",
     "Les commerces sont sont très sympas. Je",
     490,
     495,
+    4.72,
+    5
+   ],
+   [
+    "restaurant",
+    "restaurant. D'accord.",
+    64,
+    67,
+    4.61,
+    5
+   ],
+   [
+    "agréable",
+    "agréable parce que il y a beaucoup de il",
+    206,
+    210,
+    4.51,
+    4
+   ],
+   [
+    "appelle",
+    "qui s'appelle Code Café qui fait un café",
+    570,
+    574,
+    4.75,
+    3
+   ],
+   [
+    "vivant",
+    "très vivant. Il y a plein de petits",
+    121,
+    128,
+    4.7,
+    3
+   ],
+   [
+    "faut",
+    "il faut que ça reste comme ça. H",
+    95,
+    99,
+    4.43,
+    3
+   ],
+   [
+    "commerçants",
+    "les commerçants et le les les voisins.",
+    90,
+    96,
     3.73,
     5
    ],
@@ -71091,69 +71627,11 @@
     4
    ],
    [
-    "11e",
-    "je suis dans le 11e arrondissement.",
-    4,
-    10,
-    3.27,
-    12
-   ],
-   [
-    "habitez",
-    "Est-ce que vous habitez dans le 11e",
-    25,
-    29,
-    3.33,
-    5
-   ],
-   [
-    "coffee",
-    "de café terrain enfin de coffee house.",
-    179,
-    186,
-    3.24,
-    2
-   ],
-   [
-    "commerçante",
-    "euh c'était une rue commerçante, vraiment commerçante. C'est devenu bah",
-    48,
-    54,
-    3.12,
-    2
-   ]
-  ],
-  "kx": [
-   [
-    "ici",
-    "ici et leur demander ce qui leur plaît",
-    13,
-    22,
-    5.71,
-    11
-   ],
-   [
-    "gens",
-    "simple. Les gens, ils sont simples. Euh",
-    81,
-    87,
-    5.8,
-    9
-   ],
-   [
-    "restaurant",
-    "restaurant. D'accord.",
-    64,
-    67,
-    4.61,
-    4
-   ],
-   [
-    "agréable",
-    "agréable parce que il y a beaucoup de il",
-    206,
-    210,
-    4.51,
+    "coiffeur",
+    "mon coiffeur où je vais là",
+    614,
+    618,
+    3.69,
     4
    ],
    [
@@ -71165,43 +71643,59 @@
     4
    ],
    [
-    "commerçants",
-    "les commerçants et le les les voisins.",
-    90,
-    96,
-    4.05,
+    "déménageais",
+    "ensuite je déménageais mais toujours je",
+    60,
+    65,
+    3.89,
     3
    ],
    [
-    "vietnamienne",
-    "restaurant tenu par une vietnamienne. Assez routes, pas beaucoup de table. Euh",
-    696,
-    706,
-    3.09,
+    "affichent",
+    "sous-titres qui affichent le français et",
+    318,
+    323,
+    4.15,
     2
    ],
    [
-    "essayent",
-    "ils essayent de de pas bouger de",
-    663,
-    669,
-    3.59,
+    "pâtisserie",
+    "c'est une pâtisserie un peu. C'est un",
+    597,
+    601,
+    3.58,
     1
    ],
    [
-    "boulangeries",
-    "boulangeries ? Ouais, les il y a pas mal d'endroits de",
-    526,
-    533,
-    2.97,
+    "culinaire",
+    "culinaire. C'est même si ça s'est gentrifié, il y a",
+    277,
+    284,
+    3.56,
     1
    ],
    [
-    "floraux",
-    "floraux, des trucs comme ça. Voilà,",
-    197,
-    201,
-    2.93,
+    "résidentiel",
+    "découverte des quartiers résidentiel de Paris, à la rencontre des locaux, vous",
+    303,
+    313,
+    3.56,
+    1
+   ],
+   [
+    "ludique",
+    "c'est son aspect ludique. On suit les",
+    391,
+    397,
+    3.52,
+    1
+   ],
+   [
+    "abonnez",
+    "épisode. Mettez un like et abonnez-vous",
+    748,
+    754,
+    3.48,
     1
    ],
    [
@@ -71209,7 +71703,23 @@
     "assez vigilante sur le fait que aussi",
     500,
     503,
-    2.93,
+    3.45,
+    1
+   ],
+   [
+    "chaussons",
+    "meilleures chaussons de pommes de la",
+    604,
+    610,
+    2.95,
+    1
+   ],
+   [
+    "grammaticales",
+    "grammaticales. Vous avez l'impression de simplement regarder une série mais en",
+    404,
+    415,
+    2.9,
     1
    ],
    [
@@ -71221,27 +71731,37 @@
     1
    ],
    [
-    "grammaticales",
-    "grammaticales. Vous avez l'impression de simplement regarder une série mais en",
-    404,
-    415,
-    2.83,
+    "oua",
+    "Ouais. Oua ouais. Donc je suppose que ça vous plaît ?",
+    106,
+    113,
+    2.74,
     1
    ],
    [
-    "retournons",
-    "retournons rencontrer les habitants du 11e arrondissement. Qu'est-ce qui vous",
-    435,
-    442,
-    2.83,
+    "fuire",
+    "bien si ça fait fuire de des habitants",
+    477,
+    481,
+    2.41,
+    1
+   ],
+   [
+    "coffe",
+    "vous voyez là des des coffe des des",
+    51,
+    55,
+    2.27,
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.06002554278416347,
+  "vocv": 2,
   "tx": "Bonjour les amis, bienvenue dans un nouvel épisode d'Iy French. Aujourd'hui, je suis dans le 11e arrondissement. C'est un quartier où j'ai habité pendant 3 ans et que j'aime beaucoup. Alors, je vais aller à la rencontre des passants ici et leur demander ce qui leur plaît dans cet arrondissement. C'est parti. Est-ce que vous habitez dans le 11e arrondissement ? J'habite en 11e depuis 30 ans. Voilà. Et est-ce que ça a beaucoup changé en 30 ans ? Pas mal quand même. Ça s'est gentrifié. Ça c'est de ça est devenu un peu plus c'est le cliché mais c'est un peu bobo. Mais bon, j'en fais certainement … ? Euh, en fait, c'est simple, c'est simple. Les gens, ils sont simples. Euh euh on rentre facilement en conversation, on sède entre nous ici euh les commerçants et le les les voisins. Franchement, c'est très très simple et il faut que ça reste comme ça. H Est-ce que vous habitez dans le 11e arrondissement ? Oui, chemin vert. Ouais. OK. Vous habitez ici depuis combien de temps ? Euh, ça fera Ça fait 5 ans là. Ouais. Ouais. Oua ouais. Donc je suppose que ça vous plaît ? J'adore. J'adore. Ouais. Ouais, j'ai deux appartements ici et j'ai deux fois je déménagé dans le dans le quartier quoi. … ? Un peu. Ça s'est gentrifié comme on dit. C'est c'est passé d'un quartier qui était mi populaire mi bourgeois à un quartier qui devient un peu plus bobo en fait, on va dire. Voilà. Et ça se voit à quoi ? Ça se voit au prix déjà c'est tout a augmenté de manière assez surprenante. Ça se voit au type de magasin. Hm hm. Il y avait plus des magasins un peu plus de proximité, un peu plus classique. Là, il y a beaucoup beaucoup de café terrain enfin de coffee house. Il y a voilà des commerces un peu plus de niche, on va dire quoi. Puis les commerces de base sont un petit peu plus comment dire sont … le plus peuplés de Paris. Ouais. Et puis il y a énormément de il y a énormément d'activités de de cafés, de commerce, de restaurants. Donc c'est un arrondissement qui est vivant. Ah c'est cosmopolite, c'est un peu alors dis pas trop le mot mais un peu bobo, un peu c'est tranquille, ça peut être calme comme ça peut être pas calme à partir de certaines heures en fait. Le quartier il est différent suivant les heures. Le matin c'est très différent, tout est calme, il y a des commerçants qui et puis le soir ça devient ça s'anime beaucoup beaucoup. Mais après d'y travailler toute la journée, … qui affichent le français et l'anglais en même temps pour ne jamais perdre le fil, mais aussi pour repérer les nouveaux mots. Quand un mot inconnu apparaît, il ne suffit pas de le lire une fois pour l'apprendre. Il est important de pouvoir y revenir plus tard. C'est pour cela que nous adorons la plateforme Lingo Pai. Elle propose comme nous des vidéos en français authentique avec des doubles sous-titres. Mais ce qui est vraiment génial, c'est que sur Lingo Pie, au moindre mot inconnu, un clic suffit pour afficher la traduction de ce mot et l'enregistrer dans des flash cards pour le … de simplement regarder une série mais en fait vous apprenez vraiment le français et en ce moment vous pouvez profiter d'une réduction exceptionnelle de 73 % sur l'abonnement annuel avec toujours 7 jours d'essai gratuit. Si vous regardez cette vidéo sur votre télé ou votre ordinateur, vous pouvez scanner ce QR code. Sinon, le lien est dans la description de la vidéo. Et maintenant, retournons rencontrer les habitants du 11e arrondissement. Qu'est-ce qui vous plaît dans ce quartier ? Euh bah, c'est c'est un quartier qui est où on trouve beaucoup de choses assez différentes. C'est … vivre dans ce quartier là. C'est toujours pareil. Après voilà, c'est c'est bien aussi qu'il y a des nouvelles choses qui qui s'ouvrent, que ce soit un quartier vivant, ça c'est ça c'est super agréable. Les commerces sont sont très sympas. Je voilà, moi aussi je j'aime bien acheter des petites choses sympas dans le quartier, mais voilà, je je je reste assez vigilante sur le fait que aussi ben c'est un revers de la médaille, c'est que il y a des gens effectivement qui sont exclus de ce quartier là aussi quoi. Quels sont les endroits que vous fréquentez dans le 11e ? Sort les commerces déjà, … infidélités parce que j'aime beaucoup Dopio qui est un coffee que j'aime beaucoup. Il y en a une autre qui est dans un petit recoin juste dans la la rue de la Varia là à côté du de l'indien qui fait l'angle. Un petit café qui s'appelle Code Café qui fait un café de très très bonne qualité. Et en général avec mademoiselle ici présente, je m'installe sur un banc et je prends un laté et et c'est pas mal. Voilà. Alors, j'adore chez chouette. C'est c'est là-bas derrière. C'est une petite brasserie comme ça. Les propriotes sont hyper sympas. C'est pas trop cher. Euh, tout est fait maison. C'est … suis resté avec. Mais j'ai vu il y a pas mal de bonnes adresses aussi. Ouais. Ouais. J'adore la place d'ire. OK. Oui. Les cafés qu'il y a autour. Euh oui oui. Les cafés autour euh des petits commerces. Après euh voilà en fait tout est tout est beau. Oui. On a marché ici. Magnifique aussi. Je connais tous les commerçants. Ils sont tous sympas. Voilà. Tout est j'adore j'adore cette quartier et c'est de plus en plus recherché parce que je connais des gens de l'agence euh c'est plus en plus recherché à acheter ici. Voilà les gens ils essayent de de pas bouger de d'acheter ici pour parce qu'il … donc au début de la rue de Frac au bon cru. Voilà, on va dire ça c'est les premières adresses qui me viennent à l'esprit mais parce qu'elles sont très proches de chez moi. Voilà. et assez authentique la le vietnamienne. Oui, très authentique. Le routier a bah c'est il y a une tendance bistronomique. Donc voilà, c'est est-ce que c'est authentique ? J'en sais rien. En tout cas, c'est bon. Merci les amis d'avoir regardé cet épisode. Mettez un like et abonnez-vous à notre chaîne. En commentaire, dites-nous quel est le prochain arrondissement que vous aimeriez voir sur notre chaîne. À bientôt.",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.06031468531468531
+  "src": "auto"
  },
  "L3--gio1Ayk": {
   "channel": "Français Authentique",
@@ -190773,7 +191293,7 @@
  "mdqysUwbmlI": {
   "channel": "French Breakdown",
   "lang": "fr",
-  "checked": "2026-11-25T21:20:20+00:00",
+  "checked": "2026-11-29T22:29:03+00:00",
   "title": "J'ai passé le B1 en français | French Listening Practice (B1)",
   "duration": 4769,
   "published": "20260602",
@@ -190792,15 +191312,15 @@
     19,
     30,
     5.78,
-    71
+    76
    ],
    [
-    "vraiment",
+    "peut",
     "C'est une histoire longue, mais je pense qu'elle peut t'aider, surtout si tu veux passer cet examen toi aussi, ou si tu apprends le français",
     37,
     50,
-    5.8,
-    50
+    5.5,
+    76
    ],
    [
     "chose",
@@ -190808,15 +191328,15 @@
     96,
     107,
     5.7,
-    50
+    70
    ],
    [
-    "avais",
-    "J'avais les mains qui tremblaient. Je regardais la feuille devant moi et je ne comprenais pas toutes les questions.",
-    0,
-    10,
-    5.53,
-    48
+    "apprendre",
+    "Ce n'était pas ma langue, et au début, je ne pensais pas du tout que je pourrais l'apprendre vraiment bien.",
+    116,
+    124,
+    4.94,
+    57
    ],
    [
     "examen",
@@ -190824,7 +191344,23 @@
     9,
     16,
     4.69,
-    59
+    61
+   ],
+   [
+    "faut",
+    "Je posais ces questions à ma professeure et elle riait un peu et elle disait : \"C'est comme ça en français, il faut accepter et mémoriser.\"",
+    341,
+    352,
+    4.43,
+    20
+   ],
+   [
+    "accent",
+    "Un mot avec un accent peut avoir un sens différent d'un mot sans accent.",
+    886,
+    893,
+    4.36,
+    17
    ],
    [
     "apprentissage",
@@ -190835,28 +191371,12 @@
     16
    ],
    [
-    "erreurs",
-    "Grâce à ces corrections, j'ai appris mes erreurs les plus fréquentes.",
-    871,
-    878,
-    4.59,
-    14
-   ],
-   [
-    "moments",
-    "les bons moments, les mauvais moments, les moments où j'avais envie d'abandonner et les moments où j'étais fière de moi.",
-    29,
-    38,
-    4.65,
-    13
-   ],
-   [
     "orale",
     "Il y a une partie compréhension orale, une partie compréhension écrite, une partie production écrite, et une partie production orale.",
     648,
     660,
-    3.74,
-    15
+    3.92,
+    23
    ],
    [
     "grammaire",
@@ -190867,11 +191387,189 @@
     13
    ],
    [
+    "ressources",
+    "Mon ami, je veux te parler aussi de quelque chose d'important : les ressources que j'utilisais.",
+    569,
+    578,
+    3.97,
+    11
+   ],
+   [
     "audio",
     "J'ai commencé à écouter des émissions audio en français.",
     480,
     486,
     4.07,
+    9
+   ],
+   [
+    "consolide",
+    "Des périodes où on a l'impression de ne pas progresser, mais en réalité, le cerveau consolide ce qu'il a appris.",
+    2675,
+    2685,
+    3.58,
+    3
+   ],
+   [
+    "planifier",
+    "J'ai pris quelques minutes pour planifier mon texte avant de commencer à écrire.",
+    1749,
+    1756,
+    3.53,
+    3
+   ],
+   [
+    "persévérance",
+    "La confiance en soi, la gestion de la pression, la persévérance.",
+    2425,
+    2433,
+    3.5,
+    3
+   ],
+   [
+    "paniquer",
+    "La stratégie que j'ai apprise, c'est qu'il ne faut pas paniquer quand on voit un mot qu'on ne connaît pas.",
+    789,
+    797,
+    3.37,
+    3
+   ],
+   [
+    "examinateur",
+    "Pas parce que c'était la plus difficile techniquement, mais parce que c'est en face d'un examinateur.",
+    959,
+    967,
+    2.92,
+    15
+   ],
+   [
+    "apprenants",
+    "Des vidéos explicatives, des émissions audio, des forums où des locuteurs natifs aident les apprenants, des plateformes d'échange linguistiq",
+    2788,
+    2801,
+    2.83,
+    6
+   ],
+   [
+    "secondes",
+    "En écoutant mes enregistrements, j'ai réalisé que j'avais une habitude que je ne connaissais pas : je disais \"euh\" toutes les cinq secondes.",
+    1069,
+    1080,
+    2.82,
+    3
+   ],
+   [
+    "décourageant",
+    "C'était difficile, parfois décourageant, mais avec le temps, ça s'est amélioré.",
+    745,
+    754,
+    2.75,
+    3
+   ]
+  ],
+  "kx": [
+   [
+    "langue",
+    "Je suis née là-bas, j'ai grandi là-bas, et ma langue maternelle, c'est l'anglais.",
+    89,
+    97,
+    5.12,
+    51
+   ],
+   [
+    "vraiment",
+    "C'est une histoire longue, mais je pense qu'elle peut t'aider, surtout si tu veux passer cet examen toi aussi, ou si tu apprends le français",
+    37,
+    50,
+    5.8,
+    50
+   ],
+   [
+    "parler",
+    "Elle disait toujours que parler plusieurs langues, c'est une chance dans la vie, que ça ouvre des portes, que ça donne plus d'opportunités.",
+    142,
+    153,
+    5.52,
+    50
+   ],
+   [
+    "mots",
+    "Si quelqu'un parlait trop vite, ou utilisait des mots que je ne connaissais pas, je perdais le fil complètement.",
+    383,
+    392,
+    5.22,
+    47
+   ],
+   [
+    "veux",
+    "C'est une histoire longue, mais je pense qu'elle peut t'aider, surtout si tu veux passer cet examen toi aussi, ou si tu apprends le français",
+    37,
+    50,
+    4.88,
+    45
+   ],
+   [
+    "quelque",
+    "Chez moi, on parle aussi une autre langue locale, mais le français, ce n'était pas du tout quelque chose que j'entendais dans ma vie quotidi",
+    96,
+    107,
+    5.54,
+    42
+   ],
+   [
+    "conversation",
+    "Je ne pouvais pas avoir une vraie conversation.",
+    379,
+    384,
+    4.56,
+    13
+   ],
+   [
+    "différent",
+    "Un mot avec un accent peut avoir un sens différent d'un mot sans accent.",
+    886,
+    893,
+    4.67,
+    12
+   ],
+   [
+    "enregistrements",
+    "À l'examen, tu écoutes des enregistrements audio et tu dois répondre à des questions.",
+    687,
+    695,
+    4.38,
+    12
+   ],
+   [
+    "écouter",
+    "J'ai commencé à écouter des émissions audio en français.",
+    480,
+    486,
+    4.71,
+    11
+   ],
+   [
+    "préparer",
+    "Alors j'ai commencé à me préparer sérieusement pour le niveau B1.",
+    451,
+    457,
+    4.69,
+    10
+   ],
+   [
+    "préparation",
+    "Et tu peux parler sans préparation d'une expérience ou d'un événement.",
+    425,
+    431,
+    4.57,
+    10
+   ],
+   [
+    "semblaient",
+    "Des visages tendus, des personnes qui relisaient leurs notes de dernière minute, d'autres qui semblaient déjà calmes.",
+    1492,
+    1501,
+    3.74,
     9
    ],
    [
@@ -190883,134 +191581,84 @@
     8
    ],
    [
-    "professeure",
-    "Et notre professeure était une femme très patiente, très douce, qui expliquait tout très clairement.",
-    205,
-    214,
-    3.5,
-    12
+    "relire",
+    "J'avais environ 45 minutes pour cette partie, et j'ai utilisé peut-être 5 minutes pour planifier et les 40 autres pour écrire et relire.",
+    1763,
+    1775,
+    3.79,
+    7
    ],
    [
-    "comprenais",
-    "Je regardais la feuille devant moi et je ne comprenais pas toutes les questions.",
-    3,
-    10,
-    3.52,
-    5
-   ],
-   [
-    "essayais",
-    "La première écoute, j'essayais de comprendre les grandes idées.",
-    730,
-    736,
-    3.43,
-    5
-   ],
-   [
-    "nerveuse",
-    "La première fois que je suis entrée dans cette salle de classe, je me souviens que j'étais un peu nerveuse.",
-    190,
-    198,
-    3.59,
-    4
-   ],
-   [
-    "examinateur",
-    "Pas parce que c'était la plus difficile techniquement, mais parce que c'est en face d'un examinateur.",
-    959,
-    967,
-    2.92,
-    13
-   ],
-   [
-    "apprenants",
+    "natifs",
     "Des vidéos explicatives, des émissions audio, des forums où des locuteurs natifs aident les apprenants, des plateformes d'échange linguistiq",
     2788,
     2801,
-    2.83,
-    6
+    3.73,
+    7
    ],
    [
-    "consolide",
-    "Des périodes où on a l'impression de ne pas progresser, mais en réalité, le cerveau consolide ce qu'il a appris.",
-    2675,
-    2685,
-    2.9,
+    "pratiquer",
+    "Des personnes qui apprenaient l'anglais et qui voulaient pratiquer avec quelqu'un de natif.",
+    1116,
+    1124,
+    4.15,
+    5
+   ],
+   [
+    "vaut",
+    "Mieux vaut arriver tôt, s'installer calmement, observer les autres candidats.",
+    1471,
+    1479,
+    4.14,
+    5
+   ],
+   [
+    "poliment",
+    "Et quand il m'a proposé quelque chose qui ne correspondait pas à ce que je cherchais, j'ai exprimé mon désaccord poliment.",
+    2029,
+    2038,
+    3.27,
     3
    ],
    [
-    "répondaient",
-    "Quelqu'un d'autre avait une question sur une règle de grammaire et d'autres répondaient.",
-    3465,
-    3473,
-    2.99,
-    2
-   ]
-  ],
-  "kx": [
-   [
-    "langue",
-    "Je suis née là-bas, j'ai grandi là-bas, et ma langue maternelle, c'est l'anglais.",
-    89,
-    97,
-    5.12,
-    47
-   ],
-   [
-    "quelque",
-    "Chez moi, on parle aussi une autre langue locale, mais le français, ce n'était pas du tout quelque chose que j'entendais dans ma vie quotidi",
-    96,
-    107,
-    5.54,
-    42
-   ],
-   [
-    "pouvais",
-    "C'est-à-dire que je pouvais comprendre des phrases simples, je pouvais parler un peu de moi-même, de ma famille, de mes habitudes.",
-    365,
-    376,
-    4.49,
-    13
-   ],
-   [
-    "textes",
-    "Des livres avec des exercices, des exemples de textes, des conseils.",
-    630,
-    638,
-    4.71,
-    12
-   ],
-   [
-    "oral",
-    "J'ai aussi pratiqué l'oral avec d'autres personnes.",
-    1106,
-    1112,
-    3.92,
-    8
-   ],
-   [
-    "enregistrements",
-    "À l'examen, tu écoutes des enregistrements audio et tu dois répondre à des questions.",
-    687,
-    695,
-    3.83,
-    8
-   ],
-   [
-    "verbes",
+    "irréguliers",
     "Les verbes irréguliers. Oh là là, les verbes irréguliers.",
     262,
     271,
-    3.57,
-    4
+    3.26,
+    3
    ],
    [
-    "aidée",
-    "Ces livres m'ont beaucoup aidée à comprendre ce qu'on attendait de moi dans l'examen.",
-    637,
-    644,
-    3.51,
-    4
+    "locuteurs",
+    "Des vidéos explicatives, des émissions audio, des forums où des locuteurs natifs aident les apprenants, des plateformes d'échange linguistiq",
+    2788,
+    2801,
+    3.24,
+    3
+   ],
+   [
+    "mémoriser",
+    "Aller, venir, faire, être, avoir, prendre, pouvoir, vouloir... chaque verbe avait ses propres formes, et il fallait les mémoriser.",
+    281,
+    295,
+    3.04,
+    3
+   ],
+   [
+    "formels",
+    "Combiner les cours formels, les applications, les émissions audio, les films, les conversations réelles.",
+    2347,
+    2357,
+    3.56,
+    2
+   ],
+   [
+    "conjugaisons",
+    "Je passais des heures à écrire les conjugaisons dans mon cahier.",
+    294,
+    300,
+    3.42,
+    2
    ],
    [
     "mémorisation",
@@ -191021,19 +191669,53 @@
     2
    ],
    [
-    "apprenais",
-    "Pas en anglais, parce que si j'avais les sous-titres en anglais, je lisais juste l'anglais et je n'apprenais rien.",
-    526,
-    535,
-    2.77,
+    "réécoutais",
+    "Les gens parlaient si vite, et même quand je réécoutais plusieurs fois, certains mots restaient mystérieux.",
+    490,
+    499,
+    2.86,
     2
+   ],
+   [
+    "espacée",
+    "Une autre technique, c'est la révision espacée.",
+    4052,
+    4058,
+    2.22,
+    2
+   ],
+   [
+    "explicatives",
+    "Des vidéos explicatives, des émissions audio, des forums où des locuteurs natifs aident les apprenants, des plateformes d'échange linguistiq",
+    2788,
+    2801,
+    2.99,
+    1
+   ],
+   [
+    "fastidieux",
+    "Et apprendre du vocabulaire peut sembler fastidieux.",
+    4018,
+    4024,
+    2.97,
+    1
+   ],
+   [
+    "intonations",
+    "Et dans chaque endroit, le français a sa propre couleur, ses propres mots, ses propres intonations.",
+    2600,
+    2609,
+    2.97,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.06398080575827252,
+  "vocv": 2,
   "tx": "J'avais les mains qui tremblaient. Je regardais la feuille devant moi et je ne comprenais pas toutes les questions. Et là, j'ai pensé : pourquoi est-ce que j'ai décidé de passer cet examen ? Bonjour mon ami, et bienvenue. Aujourd'hui, je vais te raconter toute mon expérience avec l'examen du niveau B1 en français, depuis le début jusqu'à la fin : les bons moments, les mauvais moments, les moments où j'avais envie d'abandonner et les moments où j'étais fière de moi. C'est une histoire longue, mais je pense qu'elle peut t'aider, surtout si tu veux passer cet examen toi aussi, ou si tu apprends … rien. Avec les sous-titres en français, je pouvais lire et écouter en même temps, et ça m'aidait vraiment à connecter les mots écrits avec les mots prononcés. Parce que la prononciation française est vraiment quelque chose de particulier. Un mot peut s'écrire d'une façon et se prononcer d'une façon complètement différente. \"Beaucoup\" ne se dit pas \"beau-coup\" comme ça semble évident. Non, en réalité, ça sonne d'une certaine manière, et il faut s'y habituer. Mon ami, je veux te parler aussi de quelque chose d'important : les ressources que j'utilisais. Parce que je pense que les ressources, … une habitude que je ne connaissais pas : je disais \"euh\" toutes les cinq secondes. Je disais par exemple : \"euh, je pense que... euh, c'est important parce que... euh\", et c'était vraiment beaucoup. Et en situation d'examen, ça donne l'impression qu'on ne sait pas ce qu'on veut dire. Alors j'ai travaillé pour réduire ces \"euh\". J'ai appris à faire des pauses silencieuses plutôt que de remplir le silence avec des sons. J'ai aussi pratiqué l'oral avec d'autres personnes. J'ai trouvé des partenaires de pratique linguistique sur internet. Des personnes qui apprenaient l'anglais et qui … en soi. Il y avait encore d'autres enregistrements. Une annonce de radio, je crois. Des gens qui discutaient d'un projet. Chaque fois, je prenais mes notes, je répondais aux questions du mieux possible. Quand la partie compréhension orale était terminée, j'ai soufflé. C'était la partie que j'avais le plus redoutée, et je l'avais traversée. La compréhension écrite, c'était ensuite. On nous a donné plusieurs textes à lire et des questions pour chaque texte. Le premier texte parlait d'un phénomène social, quelque chose lié aux habitudes des gens dans les grandes villes. Le deuxième texte … de ne pas trop y penser. C'était vraiment difficile. Mon esprit repassait certains moments de l'examen. Cette réponse que j'avais donnée à une question de compréhension orale, était-elle correcte ? Ce texte que j'avais écrit, était-il suffisamment long et bien construit ? Cette phrase que j'avais dite à l'oral, était-elle grammaticalement correcte ? Je continuais à utiliser le français pendant cette période d'attente. Pas de façon intensive comme avant l'examen, mais je maintenais le contact avec la langue. Regarder des films, écouter de la musique, lire des articles. Parce que même si … ce qu'il a appris. Ces plateaux sont normaux, ils font partie du processus. Et après un plateau, souvent, il y a une belle période de progrès rapides. Elle avait raison. Environ trois semaines après cette conversation, j'ai soudainement senti que quelque chose avait changé. Je comprenais mieux. Je parlais plus naturellement. Les mots venaient plus facilement. Le plateau était terminé. Cette expérience m'a appris quelque chose d'important sur l'apprentissage en général : il faut continuer même quand on ne voit pas les résultats immédiatement. Les résultats viennent, mais pas toujours quand … Des endroits culturels, intellectuels, humains. Et la destination vaut vraiment la peine de faire le voyage. Si tu as des questions sur ma préparation, sur l'examen B1, sur les ressources que j'ai utilisées, pose-les dans les commentaires. Je lis tout et j'essaie de répondre à tout le monde quand je peux. Et si tu as toi aussi passé cet examen, ou si tu es en train de te préparer, partage ton expérience. Ces échanges sont précieux. On apprend aussi des autres, pas seulement de ses propres expériences. Et n'oublie pas de me dire dans les commentaires depuis quel pays tu regardes … la trace de ton histoire dans ta façon de parler. Beaucoup de personnes dans le monde entier parlent le français avec un accent et communiquent parfaitement. Ce qui compte, c'est d'être compréhensible, d'être clair. L'accent ne t'empêche pas d'être compris si tu articules bien et si tu parles à une vitesse raisonnable. À l'examen B1, les examinateurs évaluent la communication, pas l'accent. Ils veulent savoir si tu peux t'exprimer clairement, si tu utilises un vocabulaire approprié, si ta grammaire est suffisamment correcte pour être compris. Ils ne te pénalisent pas parce que tu ne sonnes … travailler toutes les compétences de façon équilibrée. Je veux aussi te partager quelque chose d'amusant que j'ai remarqué pendant mon apprentissage : les emprunts entre le français et l'anglais. Parce qu'en Afrique du Sud, ma langue principale est l'anglais, et j'ai été étonnée de voir à quel point les deux langues ont des mots en commun ou des mots très similaires. Il y a beaucoup de mots en français et en anglais qui viennent du latin et qui se ressemblent beaucoup. \"Important\" se dit pareil en français et en anglais, tout comme \"possible\", \"information\", \"communication\", \"situation\", … si je fais encore des erreurs, même si je ne comprends pas toujours tout, je n'ai plus peur. J'ai la preuve que je peux apprendre. Et cette preuve, c'est l'examen B1 que j'ai réussi. Si je pouvais résumer toute cette expérience en quelques mots, je dirais ceci : le chemin est long, mais chaque pas compte. Les difficultés font partie du voyage. Et la destination vaut vraiment la peine d'y aller. Merci, mon ami, d'avoir été avec moi jusqu'à la fin de cette histoire. Je t'embrasse fort, depuis l'Afrique du Sud, où que tu sois dans ce grand monde. Et bonne chance dans tout ce que tu entreprends.",
   "gist": "s",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.05363984674329502
+  "src": "cc"
  },
  "Ouf6U23xs2E": {
   "channel": "Apprends le français",
