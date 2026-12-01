@@ -38562,7 +38562,7 @@
  "OesbYFOx1XY": {
   "channel": "Learn Norwegian Now! (Lær Norsk Nå)",
   "lang": "no",
-  "checked": "2026-11-25T04:14:16+00:00",
+  "checked": "2026-12-01T21:56:26+00:00",
   "title": "Hiking in the mountains | Easy Norwegian",
   "duration": 355,
   "published": "20241108",
@@ -38576,6 +38576,14 @@
   "tokens": 651,
   "kw": [
    [
+    "toppen",
+    "Så nå skal jeg også på toppen av et fjell som er 1400 meter høyt.",
+    58,
+    68,
+    4.82,
+    9
+   ],
+   [
     "oppe",
     "Det blåser veldig mye her oppe fordi nå er jeg ganske høyt oppe.",
     11,
@@ -38584,36 +38592,28 @@
     7
    ],
    [
-    "toppen",
-    "Så nå skal jeg også på toppen av et fjell som er 1400 meter høyt.",
-    58,
-    68,
-    4.87,
-    7
+    "vise",
+    "Og så kan jeg vise dere utsikten på toppen av fjellet.",
+    184,
+    190,
+    5.35,
+    6
    ],
    [
-    "faktisk",
-    "Og faktisk i natt ... det regna utrolig mye. Mye regn.",
-    114,
-    121,
-    5.64,
-    5
-   ],
-   [
-    "langt",
+    "komme",
     "og her er altså utsikten. Hvis dere ser langt,langt der borte, så ser dere faktisk at det er begynt å komme snø på toppene.",
     236,
     249,
-    5.56,
-    4
+    5.74,
+    5
    ],
    [
     "fjellet",
     "Hei alle sammen! Nå er jeg på fjellet.",
     0,
     6,
-    4.6,
-    5
+    4.62,
+    6
    ],
    [
     "snø",
@@ -38624,6 +38624,14 @@
     5
    ],
    [
+    "helt",
+    "Fint med masse sol og veldig fint turvær. Helt perfekt.",
+    100,
+    108,
+    4.78,
+    4
+   ],
+   [
     "vind",
     "Og som dere kanskje hører, så er det veldig mye vind.",
     5,
@@ -38632,19 +38640,11 @@
     4
    ],
    [
-    "havet",
-    "Jeg tror jeg cirka kanskje 800 m, 900 m over havet. Så her er det...",
-    17,
-    28,
-    4.76,
-    2
-   ],
-   [
-    "utsikten",
-    "Og så kan jeg vise dere utsikten på toppen av fjellet.",
-    184,
-    190,
-    4.11,
+    "heter",
+    "Det er et sted som heter Nord-Torpa. Nord-Torpa heter stedet.",
+    73,
+    78,
+    4.02,
     3
    ],
    [
@@ -38656,19 +38656,19 @@
     2
    ],
    [
+    "blåser",
+    "Det blåser veldig mye her oppe fordi nå er jeg ganske høyt oppe.",
+    11,
+    18,
+    4.08,
+    2
+   ],
+   [
     "lita",
     "Det er ei bitte, bitte lita bygd.",
     77,
     82,
-    3.7,
-    2
-   ],
-   [
-    "toppene",
-    "og her er altså utsikten. Hvis dere ser langt,langt der borte, så ser dere faktisk at det er begynt å komme snø på toppene.",
-    236,
-    249,
-    3.65,
+    3.71,
     2
    ],
    [
@@ -38686,9 +38686,25 @@
     35,
     3.37,
     3
+   ],
+   [
+    "skiva",
+    "Så vi kan se utover her, så viser det navnet på denne her runde kula her. Skiva*",
+    225,
+    235,
+    3.38,
+    2
    ]
   ],
   "kx": [
+   [
+    "faktisk",
+    "Og faktisk i natt ... det regna utrolig mye. Mye regn.",
+    114,
+    121,
+    5.64,
+    5
+   ],
    [
     "liten",
     "Jeg må balansere litt over en liten bekk.",
@@ -38706,12 +38722,44 @@
     4
    ],
    [
-    "kaldt",
-    "Nå her oppe er det ganske kaldt. Det blåser mye, så derfor har jeg på ei lue.",
+    "bak",
+    "Som dere kan se bak der. Der.",
+    34,
     40,
-    50,
-    4.56,
-    2
+    5.46,
+    4
+   ],
+   [
+    "langt",
+    "og her er altså utsikten. Hvis dere ser langt,langt der borte, så ser dere faktisk at det er begynt å komme snø på toppene.",
+    236,
+    249,
+    5.39,
+    4
+   ],
+   [
+    "begynner",
+    "Nå går jeg i slutten av oktober, så det begynner å bli ganske kaldt.",
+    81,
+    90,
+    5.2,
+    4
+   ],
+   [
+    "utsikten",
+    "Og så kan jeg vise dere utsikten på toppen av fjellet.",
+    184,
+    190,
+    4.34,
+    4
+   ],
+   [
+    "kald",
+    "Slik at jeg ikke blir kald på ørene. Også har jeg på meg hansker også, sånn at jeg ikke blir kald på hendene.",
+    49,
+    59,
+    4.23,
+    4
    ],
    [
     "nedover",
@@ -38722,43 +38770,91 @@
     2
    ],
    [
+    "sol",
+    "Her oppe er det vel kanskje 2-3 grader, men veldig mye sol.",
+    89,
+    96,
+    4.49,
+    2
+   ],
+   [
+    "havet",
+    "Jeg tror jeg cirka kanskje 800 m, 900 m over havet. Så her er det...",
+    17,
+    28,
+    4.33,
+    2
+   ],
+   [
+    "himmel",
+    "Helt blå himmel, ikke en eneste sky på himmelen.",
+    107,
+    115,
+    4.22,
+    2
+   ],
+   [
+    "innsjøene",
+    "Faktisk på noen av innsjøene her så begynner det allerede å komme litt is.",
+    280,
+    287,
+    3.65,
+    2
+   ],
+   [
+    "runde",
+    "Så vi kan se utover her, så viser det navnet på denne her runde kula her. Skiva*",
+    225,
+    235,
+    3.94,
+    1
+   ],
+   [
+    "elv",
+    "Dette er ikke elv, det er en liten bekk. Bare bitte litt vann som renner.",
+    170,
+    178,
+    3.86,
+    1
+   ],
+   [
+    "tåke",
+    "Det var veldig bløtt. Det var veldig mye skodde og tåke.",
+    120,
+    126,
+    3.83,
+    1
+   ],
+   [
+    "unnskyld",
+    "Nå er det masse vind her, unnskyld, men det er snø på toppene her.",
+    248,
+    254,
+    3.83,
+    1
+   ],
+   [
+    "rukket",
+    "Hvis det går nedover her, så vil vi se at det faktisk allerede har rukket å komme litt snø også her.",
+    295,
+    309,
+    3.67,
+    1
+   ],
+   [
     "renner",
     "Dette er ikke elv, det er en liten bekk. Bare bitte litt vann som renner.",
     170,
     178,
-    4.18,
+    3.49,
     1
    ],
    [
-    "kameraet",
-    "Og hvis dere kan se, skal vi se om jeg kan snu kameraet.",
-    143,
-    148,
-    4.14,
-    1
-   ],
-   [
-    "hansker",
-    "Slik at jeg ikke blir kald på ørene. Også har jeg på meg hansker også, sånn at jeg ikke blir kald på hendene.",
-    49,
-    59,
-    3.56,
-    1
-   ],
-   [
-    "kula",
-    "Så vi kan se utover her, så viser det navnet på denne her runde kula her. Skiva*",
-    225,
-    235,
-    3.54,
-    1
-   ],
-   [
-    "innsjøer",
-    "Vi kan se innsjøer. Faktisk på noen av innsjøene her så begynner det allerede å komme litt is.",
-    277,
-    287,
-    3.46,
+    "sola",
+    "Skal vi se. Sola er vel bak her.",
+    95,
+    101,
+    3.49,
     1
    ],
    [
@@ -38770,11 +38866,27 @@
     1
    ],
    [
-    "innsjøene",
-    "Faktisk på noen av innsjøene her så begynner det allerede å komme litt is.",
-    280,
-    287,
-    2.93,
+    "bløtt",
+    "Det var veldig bløtt. Det var veldig mye skodde og tåke.",
+    120,
+    126,
+    3.33,
+    1
+   ],
+   [
+    "horisonten",
+    "Langt borte i horisonten der. Og her ser dere altså utsikten på toppen. Nå er vi 1400 meter over havet.",
+    253,
+    270,
+    3.33,
+    1
+   ],
+   [
+    "hansker",
+    "Slik at jeg ikke blir kald på ørene. Også har jeg på meg hansker også, sånn at jeg ikke blir kald på hendene.",
+    49,
+    59,
+    3.04,
     1
    ],
    [
@@ -38782,31 +38894,7 @@
     "som viser forskjellige fjelltopper. Så vi kan se utover her, så viser det navnet på denne her runde kula her. Skiva*",
     221,
     235,
-    2.92,
-    1
-   ],
-   [
-    "bløtt",
-    "Det var veldig bløtt. Det var veldig mye skodde og tåke.",
-    120,
-    126,
-    2.89,
-    1
-   ],
-   [
-    "skiva",
-    "Så vi kan se utover her, så viser det navnet på denne her runde kula her. Skiva*",
-    225,
-    235,
-    2.88,
-    1
-   ],
-   [
-    "skodde",
-    "Det var veldig bløtt. Det var veldig mye skodde og tåke.",
-    120,
-    126,
-    2.41,
+    2.86,
     1
    ],
    [
@@ -38814,15 +38902,17 @@
     "Altså, det var ikke så god sikt, man så ikke så veldig mye. Men nå så har det klarnet opp.",
     126,
     132,
-    2.37,
+    2.23,
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.05745341614906832,
+  "vocv": 2,
   "tx": "Hei alle sammen! Nå er jeg på fjellet. Og som dere kanskje hører, så er det veldig mye vind. Det blåser veldig mye her oppe fordi nå er jeg ganske høyt oppe. Jeg tror jeg cirka kanskje 800 m, 900 m over havet. Så her er det... skal vi se... Jeg må balansere litt over en liten bekk. Som dere kan se bak der. Der. Nå her oppe er det ganske kaldt. Det blåser mye, så derfor har jeg på ei lue. Slik at jeg ikke blir kald på ørene. Også har jeg på meg hansker også, sånn at jeg ikke blir kald på hendene. Så nå skal jeg også på toppen av et fjell som er 1400 meter høyt. Det er det høyeste fjellet i denne kommunen som ligger i Innlandet. Det er et sted som heter Nord-Torpa. Nord-Torpa heter stedet. Det er ei bitte, bitte lita bygd. Nå går jeg i slutten av oktober, så det begynner å bli ganske kaldt. Her oppe er det vel kanskje 2-3 grader, men veldig mye sol. Skal vi se. Sola er vel bak her. Fint med masse sol og veldig fint turvær. Helt perfekt. Helt blå himmel, ikke en eneste sky på himmelen. Og faktisk i natt ... det regna utrolig mye. Mye regn. Det var veldig bløtt. Det var veldig mye skodde og tåke. Altså, det var ikke så god sikt, man så ikke så veldig mye. Men nå så har det klarnet opp. Det har blitt helt fantastisk turvær. Så det er derfor jeg er ute på fjellet nå. For å gå en tur. Og hvis dere kan se, skal vi se om jeg kan snu kameraet. Så ser dere at det begynner å bli ganske fin utsikt her oppe. Skal vi se, nå må jeg krysse igjen. Så nå skal jeg opp, opp, opp, opp, og nå må jeg krysse enda en liten bekk. Dette er ikke elv, det er en liten bekk. Bare bitte litt vann som renner. Så nå tenke jeg at jeg kunne vente til toppen. Og så kan jeg vise dere utsikten på toppen av fjellet. Vi snakkes der. Wow, så vakkert! Da er jeg på toppen av fjellet. 1400 meter. Nå skal jeg vise dere litt her bak. Så ser dere en mast. Også er det et lite bygg her bak. Nå skal jeg vise dere hvordan det ser ut oppe her. Her har vi ei lita skive som viser forskjellige fjelltopper. Så vi kan se utover her, så viser det navnet på denne her runde kula her. Skiva* og her er altså utsikten. Hvis dere ser langt,langt der borte, så ser dere faktisk at det er begynt å komme snø på toppene. Nå er det masse vind her, unnskyld, men det er snø på toppene her. Langt borte i horisonten der. Og her ser dere altså utsikten på toppen. Nå er vi 1400 meter over havet. Det heter Spåtinden på toppen her. Her utover så kan vi se veldig langt. Vi kan se innsjøer. Faktisk på noen av innsjøene her så begynner det allerede å komme litt is. Og vi kan også gå litt nedover her. Det var veien jeg kom fra. Hvis det går nedover her, så vil vi se at det faktisk allerede har rukket å komme litt snø også her. Så jeg skal vise dere at ... ikke så veldig mye ennå. Men det er ikke lenge til hele dette vil være veldig, veldig hvitt. Og det er faktisk kjempekaldt oppe her. Det er veldig mye vind. Her ser dere at det er en liten snøflekk. Bitte, bitte litt snø. Og der lenger borte også, bitte, bitte, bitte litt. Så ikke så veldig mye snø ennå, men det kommer. Det var alt fra toppen. Nå må jeg finne meg et sted der det ikke er så mye vind. Og så skal jeg drikke litt varm sjokolade. Det var alt for denne videoen. Ha det bra.",
   "gist": "w",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.05745341614906832
+  "src": "cc"
  },
  "65kQ8AWlspE": {
   "channel": "Norsklærer Karense",
@@ -40828,7 +40918,7 @@
  "BFanXcveH14": {
   "channel": "Norsklærer Karense",
   "lang": "no",
-  "checked": "2026-11-25T17:58:10+00:00",
+  "checked": "2026-12-01T22:00:54+00:00",
   "title": "Video 1204 Jeg er nominert til Årets kvinne! Vil du stemme på meg?",
   "duration": 151,
   "published": "20250226",
@@ -40847,6 +40937,22 @@
     103,
     109,
     4.98,
+    5
+   ],
+   [
+    "kvinne",
+    "heter årets kvinne Dette er villoid",
+    19,
+    27,
+    5.2,
+    4
+   ],
+   [
+    "pris",
+    "finalist i en kåring for en pris som",
+    15,
+    24,
+    5.18,
     4
    ],
    [
@@ -40858,27 +40964,19 @@
     3
    ],
    [
-    "kvinne",
-    "heter årets kvinne Dette er villoid",
-    19,
-    27,
-    5.2,
-    3
-   ],
-   [
-    "årets",
-    "heter årets kvinne Dette er villoid",
-    19,
-    27,
-    5.05,
-    3
-   ],
-   [
     "business",
     "business Så nå er jeg veldig stolt og",
     37,
     44,
     4.25,
+    6
+   ],
+   [
+    "kategorien",
+    "ligger inne i kategorien business Så nå er jeg veldig stolt og",
+    34,
+    44,
+    4.2,
     6
    ],
    [
@@ -40890,35 +40988,19 @@
     5
    ],
    [
-    "kategorien",
-    "ligger inne i kategorien business Så nå er jeg veldig stolt og",
-    34,
-    44,
-    4.3,
-    3
-   ],
-   [
     "linken",
     "Vote to vote så Eh Jeg legger linken til",
     114,
     124,
-    4.26,
+    4.44,
     2
    ],
    [
-    "kategorier",
-    "tre forskjellige kategorier Og jeg ligger inne i kategorien",
-    31,
-    40,
-    3.9,
-    2
-   ],
-   [
-    "ehm",
-    "kvinner som har gjort noe bra ehm de har",
-    26,
-    35,
-    2.95,
+    "kommentarfeltet",
+    "denne prisen under i kommentarfeltet og",
+    120,
+    127,
+    3.81,
     2
    ],
    [
@@ -40927,6 +41009,14 @@
     15,
     24,
     2.77,
+    4
+   ],
+   [
+    "ehm",
+    "kvinner som har gjort noe bra ehm de har",
+    26,
+    35,
+    2.95,
     2
    ],
    [
@@ -40940,11 +41030,11 @@
   ],
   "kx": [
    [
-    "ligger",
-    "ligger inne i kategorien business Så nå er jeg veldig stolt og",
-    34,
-    44,
-    5.56,
+    "komme",
+    "og komme seg videre få seg jobb og ha",
+    93,
+    101,
+    5.74,
     2
    ],
    [
@@ -40952,15 +41042,39 @@
     "til tusenvis av personer hvert år og vi",
     85,
     94,
-    5.49,
+    5.73,
     2
    ],
    [
-    "kommentarfeltet",
-    "denne prisen under i kommentarfeltet og",
-    120,
-    127,
-    4.25,
+    "hjelpe",
+    "opptatt av å hjelpe folk Eh Jeg har en",
+    78,
+    86,
+    5.41,
+    2
+   ],
+   [
+    "innenfor",
+    "Eh en som blir årets kvinne innenfor en",
+    60,
+    69,
+    5.17,
+    2
+   ],
+   [
+    "vinne",
+    "vinne eh Men uansett så er alle",
+    129,
+    136,
+    4.95,
+    2
+   ],
+   [
+    "driver",
+    "firma jeg driver business men jeg driver",
+    71,
+    79,
+    4.86,
     2
    ],
    [
@@ -40968,7 +41082,71 @@
     "business med hjertet Eh jeg er veldig",
     74,
     83,
-    4.77,
+    4.74,
+    1
+   ],
+   [
+    "lurte",
+    "lurte på om dere ville gi meg eh deres",
+    100,
+    107,
+    4.69,
+    1
+   ],
+   [
+    "forskjellige",
+    "tre forskjellige kategorier Og jeg ligger inne i kategorien",
+    31,
+    40,
+    4.68,
+    1
+   ],
+   [
+    "håper",
+    "så får vi se Eh Jeg håper at den beste",
+    146,
+    153,
+    4.68,
+    1
+   ],
+   [
+    "tusenvis",
+    "til tusenvis av personer hvert år og vi",
+    85,
+    94,
+    4.49,
+    1
+   ],
+   [
+    "etablere",
+    "hjelper mange å etablere et liv i Norge",
+    88,
+    98,
+    4.39,
+    1
+   ],
+   [
+    "heter",
+    "heter årets kvinne Dette er villoid",
+    19,
+    27,
+    4.02,
+    1
+   ],
+   [
+    "halsen",
+    "halsen men å stemme på engelsk sier vi",
+    111,
+    121,
+    3.87,
+    1
+   ],
+   [
+    "videre",
+    "og komme seg videre få seg jobb og ha",
+    93,
+    101,
+    3.81,
     1
    ],
    [
@@ -40988,27 +41166,11 @@
     1
    ],
    [
-    "finalistene",
-    "finalistene nå veldig flotte damer som",
-    131,
-    138,
-    3.31,
-    1
-   ],
-   [
     "nominasjoner",
     "ikke sant eh og av 6000 nominasjoner så",
     46,
     56,
-    3.02,
-    1
-   ],
-   [
-    "finalister",
-    "finalister igjen eh Og så skal det Kåres",
-    55,
-    61,
-    2.86,
+    2.94,
     1
    ],
    [
@@ -41020,11 +41182,13 @@
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.041916167664670656,
+  "vocv": 2,
   "tx": "Hei dere nå er jeg veldig stolt og det er lov å være Det er lov å si at man er stolt Jeg er stolt av meg selv eh fordi jeg nå har kommet eh opp som finalist i en kåring for en pris som heter årets kvinne Dette er villoid prisen Det er en pris som deles ut til kvinner som har gjort noe bra ehm de har tre forskjellige kategorier Og jeg ligger inne i kategorien business Så nå er jeg veldig stolt og det tenker jeg er fint å si ehm Det er lov å være stolt av ting man får til ikke sant eh og av 6000 nominasjoner så er jeg nå blant Topp 30 så det er 30 finalister igjen eh Og så skal det Kåres da Eh en som blir årets kvinne innenfor en av tre kategorier og jeg er i kategorien business og det er nok fordi jeg har et firma jeg driver business men jeg driver business med hjertet Eh jeg er veldig opptatt av å hjelpe folk Eh Jeg har en nettskole og der gir vi norskopplæring til tusenvis av personer hvert år og vi hjelper mange å etablere et liv i Norge og komme seg videre få seg jobb og ha det bra i Norge rett og slett så jeg lurte på om dere ville gi meg eh deres stemmer om dere har lyst til å stemme på meg Det er et verb som vi bruker å stemme så ikke en stemme som man har i halsen men å stemme på engelsk sier vi Vote to vote så Eh Jeg legger linken til denne prisen under i kommentarfeltet og jeg er altså finalist i kategorien business så det hadde vært veldig gøy å vinne eh Men uansett så er alle finalistene nå veldig flotte damer som har fått det mye Så vi får se hvordan det går men i hvert fall så ligger linken under i kommentarfeltet her eh innenfor kategori business årets kvinne så får vi se Eh Jeg håper at den beste vinner",
   "gist": "w",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.041916167664670656
+  "src": "auto"
  },
  "z_yi-U5Uh-E": {
   "channel": "Ett Lite Bildeglimt",
@@ -43084,7 +43248,7 @@
  "Tyf0iopeCHQ": {
   "channel": "Ett Lite Bildeglimt",
   "lang": "no",
-  "checked": "2026-11-25T04:22:29+00:00",
+  "checked": "2026-12-01T22:02:21+00:00",
   "title": "#2: Dra dit pepper'n gror (Norwegian Idioms)",
   "duration": 219,
   "published": "20230513",
@@ -43114,20 +43278,28 @@
     9
    ],
    [
-    "langt",
-    "Og det er langt unna Norge, så man skulle",
-    19,
-    23,
-    5.56,
+    "høre",
+    "Ja, ja, og det er en litt dekkende og kjekk ting å høre.",
+    4,
+    10,
+    5.42,
+    5
+   ],
+   [
+    "sted",
+    "tro at det er et kjempeflott sted å stikke på ferie.",
+    22,
+    28,
+    5.48,
     3
    ],
    [
-    "hjemme",
-    "Dra langt unna der heksene holder til, der du holder hjemme, der du hører hjemme.",
-    173,
-    181,
-    5.36,
-    3
+    "uttrykket",
+    "Har du hørt uttrykket dra dit pepperen gror?",
+    0,
+    5,
+    4.77,
+    4
    ],
    [
     "dit",
@@ -43138,69 +43310,11 @@
     3
    ],
    [
-    "uttrykket",
-    "Har du hørt uttrykket dra dit pepperen gror?",
-    0,
-    5,
-    4.39,
-    3
-   ],
-   [
-    "personen",
-    "synes at den personen hører hjemme på Bloksberg?",
-    187,
-    192,
-    4.77,
-    2
-   ],
-   [
     "ferie",
     "tro at det er et kjempeflott sted å stikke på ferie.",
     22,
     28,
     4.69,
-    2
-   ],
-   [
-    "gror",
-    "dra dit pepperen gror? Ja, ja, og det er en litt dekkende og kjekk ting å høre.",
-    2,
-    10,
-    3.68,
-    4
-   ],
-   [
-    "kjempeflott",
-    "tro at det er et kjempeflott sted å stikke på ferie.",
-    22,
-    28,
-    3.05,
-    2
-   ],
-   [
-    "heksene",
-    "Bloksberg som stedet der heksene samler seg.",
-    158,
-    162,
-    2.89,
-    2
-   ]
-  ],
-  "kx": [
-   [
-    "egentlig",
-    "Ja, men det er egentlig uttrykket som vi",
-    191,
-    195,
-    5.62,
-    2
-   ],
-   [
-    "liten",
-    "Ja, ja, kanskje ja, så det kan hektar en liten en liten smak av det at kanskje du",
-    181,
-    188,
-    5.54,
     2
    ],
    [
@@ -43212,19 +43326,141 @@
     2
    ],
    [
+    "pepperen",
+    "dra dit pepperen gror? Ja, ja, og det er en litt dekkende og kjekk ting å høre.",
+    2,
+    10,
+    3.97,
+    5
+   ],
+   [
+    "gror",
+    "dra dit pepperen gror? Ja, ja, og det er en litt dekkende og kjekk ting å høre.",
+    2,
+    10,
+    3.68,
+    4
+   ],
+   [
+    "heksene",
+    "Bloksberg som stedet der heksene samler seg.",
+    158,
+    162,
+    3.79,
+    2
+   ],
+   [
+    "kjempeflott",
+    "tro at det er et kjempeflott sted å stikke på ferie.",
+    22,
+    28,
+    3.05,
+    2
+   ]
+  ],
+  "kx": [
+   [
+    "langt",
+    "Og det er langt unna Norge, så man skulle",
+    19,
+    23,
+    5.39,
+    3
+   ],
+   [
+    "hjemme",
+    "Dra langt unna der heksene holder til, der du holder hjemme, der du hører hjemme.",
+    173,
+    181,
+    5.36,
+    3
+   ],
+   [
+    "personen",
+    "synes at den personen hører hjemme på Bloksberg?",
+    187,
+    192,
+    5.3,
+    3
+   ],
+   [
+    "kommer",
+    "Ja, det var så Dette uttrykket kommer fra",
+    45,
+    48,
+    5.74,
+    2
+   ],
+   [
+    "egentlig",
+    "Ja, men det er egentlig uttrykket som vi",
+    191,
+    195,
+    5.62,
+    2
+   ],
+   [
+    "holder",
+    "Dra langt unna der heksene holder til, der du holder hjemme, der du hører hjemme.",
+    173,
+    181,
+    5.56,
+    2
+   ],
+   [
+    "penere",
+    "Ja, men det er mye penere sagt enn alternativet som er å dra til helvete.",
+    60,
+    69,
+    4.59,
+    2
+   ],
+   [
     "varmt",
     "kulturer, og det må jo være eksotisk og varmt.",
     16,
     20,
-    4.57,
+    4.54,
     2
+   ],
+   [
+    "himmel",
+    "I Norge så snakker man om himmel og helvete.",
+    82,
+    86,
+    4.22,
+    2
+   ],
+   [
+    "hele",
+    "Ja, det var før sosiale medier og ja, hele den biten sant?",
+    39,
+    46,
+    4.78,
+    1
    ],
    [
     "alternativet",
     "Ja, men det er mye penere sagt enn alternativet som er å dra til helvete.",
     60,
     69,
-    4.18,
+    4.76,
+    1
+   ],
+   [
+    "sosiale",
+    "Ja, det var før sosiale medier og ja, hele den biten sant?",
+    39,
+    46,
+    4.74,
+    1
+   ],
+   [
+    "havner",
+    "du dør så havner du etter kristen tro i helvete med djevelen som er der.",
+    92,
+    99,
+    4.17,
     1
    ],
    [
@@ -43244,6 +43480,14 @@
     1
    ],
    [
+    "medier",
+    "Ja, det var før sosiale medier og ja, hele den biten sant?",
+    39,
+    46,
+    3.92,
+    1
+   ],
+   [
     "krydder",
     "en tid hvor det ikke var lett å dra på ferie til steder hvor de har mye krydder.",
     47,
@@ -43252,11 +43496,11 @@
     1
    ],
    [
-    "djevelen",
-    "du dør så havner du etter kristen tro i helvete med djevelen som er der.",
-    92,
-    99,
-    3.79,
+    "slem",
+    "Helvete er der du kommer nå hvis du har vært en slem person, så når",
+    85,
+    93,
+    3.67,
     1
    ],
    [
@@ -43276,14 +43520,6 @@
     1
    ],
    [
-    "ritualer",
-    "Ja, det var det har sine ritualer, så hvis man ønsker at noen skal dra til Bloksberg,",
-    161,
-    169,
-    3.53,
-    1
-   ],
-   [
     "dekkende",
     "Ja, ja, og det er en litt dekkende og kjekk ting å høre.",
     4,
@@ -43298,13 +43534,31 @@
     188,
     3.18,
     1
+   ],
+   [
+    "ritualer",
+    "Ja, det var det har sine ritualer, så hvis man ønsker at noen skal dra til Bloksberg,",
+    161,
+    169,
+    2.89,
+    1
+   ],
+   [
+    "djevelen",
+    "du dør så havner du etter kristen tro i helvete med djevelen som er der.",
+    92,
+    99,
+    2.84,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.04259259259259259,
+  "vocv": 2,
   "tx": "Har du hørt uttrykket dra dit pepperen gror? Ja, ja, og det er en litt dekkende og kjekk ting å høre. Nei, det er litt rart fordi pepperen hvor er det pepperen gror? Det er jo veldig spennende land og flotte kulturer, og det må jo være eksotisk og varmt. Og det er langt unna Norge, så man skulle tro at det er et kjempeflott sted å stikke på ferie. Ja, men dette, det er visst noen sier det til deg, da er de kjempesint på deg. Ja, dra så langt vekk at jeg aldri høre fra deg igjen at jeg aldri ser deg igjen. Ja, det var før sosiale medier og ja, hele den biten sant? Ja, det var så Dette uttrykket kommer fra en tid hvor det ikke var lett å dra på ferie til steder hvor de har mye krydder. Ja, ja, så det Det å at folk har lyst at du skal forsvinne fra livet deres. Ja, men det er mye penere sagt enn alternativet som er å dra til helvete. Eller Bloksberg. Ja, den liker jeg litt da, men ikke at jeg vil ikke at noen skal si det til meg, men jeg synes den er litt artig. Ja, så å dra til helvete. Helvete er jo det motsatte av himmelen, og dette er i Bibelen. Vanligvis da. I Norge så snakker man om himmel og helvete. Helvete er der du kommer nå hvis du har vært en slem person, så når du dør så havner du etter kristen tro i helvete med djevelen som er der. Og ja, og der er det. Var det varmt og brenner og ubehagelig, ja så og dra til helvete det. Det å ønske at noen skal dra til helvete, det er ikke pent å si, men Bloksberg da. Ja. Det er det. Ronja Røverdatter. Nei, nei, det er ikke det. Så Ronja Røverdatter er en historie som er skrevet av Astrid Lindgren, og det er en kjempeflott historie, og dere burde absolutt lese den. Men dette har ingenting med Blokksberg å gjøre. Men men, hva har de da? Ja, blått, nei, det var og det husker jeg ikke. Nei, nei, men det gjør det liksom. Høres ut som det. Men Blokksberg er ikke dette da? Så Blokksberg er et fjell i Tyskland? Nei, jeg visste ikke om Bloksberg er et fjell i Tyskland, men det som det det er kjent for da, eller hvertfall i Norge så tenker man på Bloksberg som stedet der heksene samler seg. Ja, det var det har sine ritualer, så hvis man ønsker at noen skal dra til Bloksberg, ja så er det litt i samme retning som å dra dit pepperen gror. Dra langt unna der heksene holder til, der du holder hjemme, der du hører hjemme. Ja, ja, kanskje ja, så det kan hektar en liten en liten smak av det at kanskje du synes at den personen hører hjemme på Bloksberg? Ja, men det er egentlig uttrykket som vi altså alle disse tre er egentlig uttrykk da? Ja, men du, hvis noen sier dem til deg, eller du forhåpentligvis trenger aldri å si det til noen. Men hvis hvis det blir sagt, så er den personen veldig sint og har ikke lyst å si det ja, så det er å dra dit pepperen gror, eller dra til helvete eller dra til Bloksberg.",
   "gist": "w",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.04259259259259259
+  "src": "cc"
  },
  "QWSdS4w_TvE": {
   "channel": "Dr Wasim Zahid",
@@ -86184,7 +86438,7 @@
  "bruFAekGO8Y": {
   "channel": "Norsk Tolk | NTN Skole",
   "lang": "no",
-  "checked": "2026-11-25T01:16:38+00:00",
+  "checked": "2026-12-01T22:12:21+00:00",
   "title": "Lær norsk gjennom historie | nivå 2🔥|  Learn Norwegian",
   "duration": 1226,
   "published": "20241022",
@@ -86198,20 +86452,20 @@
   "tokens": 2455,
   "kw": [
    [
-    "lære",
-    "Du kan lese historien min og lære Norsk med meg.",
+    "læreren",
+    "Jeg vil også fortelle deg om den fantastiske læreren min.",
+    13,
     18,
-    22,
-    5.28,
-    20
+    5.06,
+    37
    ],
    [
-    "vår",
-    "mye Norsk i hverdagen vår. Metoden, vår lærer brukte var",
-    162,
-    169,
-    5.75,
-    18
+    "snakker",
+    "Kvinnene snakker Norsk. Jeg forstår ikke så mye.",
+    35,
+    41,
+    5.46,
+    25
    ],
    [
     "ord",
@@ -86219,31 +86473,15 @@
     45,
     49,
     5.39,
-    17
-   ],
-   [
-    "snakker",
-    "Kvinnene snakker Norsk. Jeg forstår ikke så mye.",
-    35,
-    41,
-    5.48,
-    13
-   ],
-   [
-    "læreren",
-    "Jeg vil også fortelle deg om den fantastiske læreren min.",
-    13,
-    18,
-    4.38,
     25
    ],
    [
-    "spurte",
-    "Læreren spurte oss et spørsmål. Hun ville vite hvor mye vi kunne om norsk.",
-    139,
-    146,
-    4.72,
-    10
+    "lære",
+    "Du kan lese historien min og lære Norsk med meg.",
+    18,
+    22,
+    5.28,
+    22
    ],
    [
     "uttale",
@@ -86251,14 +86489,30 @@
     572,
     577,
     4.32,
-    9
+    17
    ],
    [
-    "språket",
-    "metoden å bruke språket til å uttrykke",
-    200,
-    204,
-    4.58,
+    "studenter",
+    "Jeg møtte læreren min og andre studenter i klassen.",
+    123,
+    128,
+    4.6,
+    13
+   ],
+   [
+    "enkle",
+    "Jeg sa noen enkle ord på norsk.",
+    51,
+    55,
+    4.71,
+    10
+   ],
+   [
+    "effektiv",
+    "veldig effektiv for meg. Jeg likte ikke å studere fra lærebøker",
+    168,
+    175,
+    4.52,
     8
    ],
    [
@@ -86266,24 +86520,8 @@
     "Teknikken er veldig enkel. Når du gjør skygge teknikken",
     681,
     687,
-    3.79,
-    20
-   ],
-   [
-    "skygge",
-    "Når du gjør skygge teknikken kopierer du bare lydene du hører.",
-    684,
-    690,
-    3.9,
-    7
-   ],
-   [
-    "forklarte",
-    "Jeg forklarte at jeg ikke hadde erfaring",
-    515,
-    518,
-    4.08,
-    5
+    4.19,
+    25
    ],
    [
     "italiensk",
@@ -86294,20 +86532,20 @@
     4
    ],
    [
-    "uttalen",
-    "Han visste at uttalen hans ikke var så god,",
-    577,
-    581,
-    3.17,
-    8
+    "lesing",
+    "måten å lære nye ord på som er lesing.",
+    313,
+    318,
+    4.06,
+    4
    ],
    [
-    "norsken",
-    "Etter dette møtet jobbet jeg med norsken min",
-    91,
-    94,
-    3.32,
-    6
+    "morsmål",
+    "språket som morsmål. Dette skjer med mange studenter.",
+    652,
+    658,
+    3.68,
+    4
    ],
    [
     "servitør",
@@ -86324,48 +86562,136 @@
     46,
     3.2,
     3
+   ],
+   [
+    "lærebøker",
+    "lese lærebøker, men vi måtte bruke",
+    159,
+    163,
+    3.52,
+    2
+   ],
+   [
+    "musklene",
+    "bruker du noen ganger musklene på samme",
+    641,
+    645,
+    3.31,
+    2
+   ],
+   [
+    "resepsjonen",
+    "resepsjonen på skolen og spurte damen",
+    778,
+    782,
+    2.48,
+    2
    ]
   ],
   "kx": [
    [
-    "lærer",
-    "Jeg lærer norsk, men jeg er nybegynner.",
-    41,
-    46,
-    5.06,
-    12
+    "vår",
+    "mye Norsk i hverdagen vår. Metoden, vår lærer brukte var",
+    162,
+    169,
+    5.75,
+    21
    ],
    [
-    "snakke",
-    "Jeg begynte å snakke med kvinnene.",
-    48,
-    52,
-    5.46,
-    11
+    "bruke",
+    "lese lærebøker, men vi måtte bruke",
+    159,
+    163,
+    5.68,
+    20
+   ],
+   [
+    "tenke",
+    "Jeg prøver å tenke mer på Norsk enn på italiensk.",
+    917,
+    921,
+    5.41,
+    15
+   ],
+   [
+    "språket",
+    "metoden å bruke språket til å uttrykke",
+    200,
+    204,
+    5.0,
+    14
+   ],
+   [
+    "nye",
+    "Mange studenter prøver å huske nye ord.",
+    216,
+    220,
+    5.69,
+    13
    ],
    [
     "fortalte",
     "Kvinnene fortalte meg at de er fra Norge.",
     63,
     67,
-    4.65,
+    5.03,
+    11
+   ],
+   [
+    "trenger",
+    "Vi trenger språk for å kommunisere.",
+    188,
+    192,
+    4.39,
+    7
+   ],
+   [
+    "studere",
+    "Jeg ville studere norsk i Oslo.",
+    111,
+    115,
+    4.55,
     6
    ],
    [
-    "effektiv",
-    "veldig effektiv for meg. Jeg likte ikke å studere fra lærebøker",
-    168,
-    175,
-    4.52,
-    6
+    "minutter",
+    "Vis snakker sammen i 10 minutter.",
+    71,
+    74,
+    4.58,
+    5
    ],
    [
-    "teknikk",
-    "er en god teknikk som kan hjelpe",
-    675,
-    678,
-    4.19,
-    3
+    "metoden",
+    "denne metoden var veldig enkel. Vi måtte ikke studere så mye eller",
+    153,
+    160,
+    4.43,
+    5
+   ],
+   [
+    "øve",
+    "Du må øve på den hver dag.",
+    242,
+    246,
+    4.26,
+    5
+   ],
+   [
+    "kjenner",
+    "Når du ikke kjenner mange ord,",
+    364,
+    367,
+    4.76,
+    4
+   ],
+   [
+    "fotballaget",
+    "Fotballaget har trening i dag klokka 17.00.",
+    797,
+    801,
+    3.63,
+    4
    ],
    [
     "uttrykke",
@@ -86376,20 +86702,84 @@
     3
    ],
    [
-    "fotballaget",
-    "Fotballaget har trening i dag klokka 17.00.",
-    797,
-    801,
-    3.11,
+    "kopierer",
+    "kopierer du bare lydene du hører.",
+    686,
+    690,
+    3.84,
     3
    ],
    [
-    "resepsjonen",
-    "resepsjonen på skolen og spurte damen",
-    778,
-    782,
-    3.46,
+    "filmer",
+    "Jeg oversatte tekster og så på filmer på norsk.",
+    95,
+    100,
+    4.16,
     2
+   ],
+   [
+    "kommunisere",
+    "Vi trenger språk for å kommunisere.",
+    188,
+    192,
+    4.08,
+    2
+   ],
+   [
+    "heter",
+    "Jeg heter Alex. Jeg er student i norsk.",
+    0,
+    6,
+    4.02,
+    2
+   ],
+   [
+    "kafe",
+    "servitør på en kafe. Jeg sendte inn en søknad, og dagen",
+    500,
+    507,
+    3.12,
+    2
+   ],
+   [
+    "sommerferien",
+    "varte i 2 uker i sommerferien.",
+    877,
+    880,
+    3.54,
+    1
+   ],
+   [
+    "skoledagen",
+    "Da skoledagen var over, gikk jeg inn på finn for å se etter jobber.",
+    482,
+    489,
+    3.5,
+    1
+   ],
+   [
+    "fiksjon",
+    "eller den kan være fiksjon eller",
+    353,
+    356,
+    3.47,
+    1
+   ],
+   [
+    "deltidsjobber",
+    "deltidsjobber for studenter. En av jobbene som dukket opp var",
+    494,
+    501,
+    3.41,
+    1
+   ],
+   [
+    "abonnere",
+    "Ikke glem å abonnere på kanalen.",
+    1223,
+    1226,
+    3.36,
+    1
    ],
    [
     "sommerdag",
@@ -86400,19 +86790,11 @@
     1
    ],
    [
-    "tenkningen",
-    "Tenkningen min på italiensk var lang",
-    1106,
-    1110,
-    2.79,
-    1
-   ],
-   [
-    "lesingen",
-    "for å få mest mulig ut av lesingen.",
-    336,
-    339,
-    2.67,
+    "komplisert",
+    "og komplisert, og jeg kunne ikke si på",
+    1109,
+    1113,
+    2.6,
     1
    ],
    [
@@ -86424,27 +86806,21 @@
     1
    ],
    [
-    "stillere",
-    "Det var en student i klassen som var stillere enn de andre.",
-    556,
-    561,
-    2.49,
-    1
-   ],
-   [
-    "dott",
-    "dott no eller nav. Det finnes mange ledige stillinger der",
-    468,
-    474,
+    "lytt",
+    "les, lytt, tenk og snakk. Gjør hver aktivitet i 40 minutter hver dag.",
+    1205,
+    1213,
     2.45,
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.05163155720776538,
+  "vocv": 2,
   "tx": "Jeg heter Alex. Jeg er student i norsk. Dette er min historie. Jeg vil fortelle deg om livet mitt i Oslo. Jeg vil også fortelle deg om den fantastiske læreren min. Du kan lese historien min og lære Norsk med meg. Det er en fin sommerdag. Jeg reiser med tog. kvinner sitter på toget med meg. De sitter rett overfor meg. Kvinnene snakker Norsk. Jeg forstår ikke så mye. Jeg lærer norsk, men jeg er nybegynner. Jeg kan ikke så mange ord. Jeg begynte å snakke med kvinnene. Jeg sa noen enkle ord på norsk. Kvinnene forsto hva jeg ville si, gog det jorde meg glad. Jeg sa at jeg vil lære norsk. Kvinnene … om norsk. Læreren fortalte oss at hun hadde en veldig god metode for å lære Norsk. denne metoden var veldig enkel. Vi måtte ikke studere så mye eller lese lærebøker, men vi måtte bruke mye Norsk i hverdagen vår. Metoden, vår lærer brukte var veldig effektiv for meg. Jeg likte ikke å studere fra lærebøker fordi de forvirret meg. Så snakker vi om hva som er viktig når vi lærer et nytt språk. Læreren vår fortalte oss at språk er et verktøy for kommunikasjon. Vi trenger språk for å kommunisere. Språk hjelper oss med å uttrykke tanker og følelser. Når du lærer et nytt språk, er den beste … på var veldig bra og effektiv for meg. Kapittel 2. Hvordan jeg lærte mange ord. Jeg dro tilbake til skolen på tirsdag. En av studentene spurte et spørsmål som var interessant for meg. Hun spurte, hva er den beste måten å lære nye ord på? Læreren vår fortalte oss at det er mange ting du kan gjøre for å lære nye ord. Hun sa at hun ville fortelle oss hva som statistisk sett er den mest effektive måten å lære nye ord på som er lesing. Når folk leser lærer de nye ord i språket sitt. De lærer dobbelt så raskt som folk som ikke leser. Det er bra å lese minst 30 minutter hver dag. Læreren sa at … vil alltid huske betydningen når du ser ordet igjen. Hver gang du ser et nytt ord, kan du gjøre det samme. Lesing har også en annen stor fordel. Når du leser lærer du nye ord, og du lærer også hvordan hvert ord er koblet til andre ord i setningen. Du ser hvordan du kan sette sammen ordene riktig. Denne måten å lære nye ord på er veldig effektiv. Prøv det, så vil du se hvor raskt du kan lære nye ord. Så fortsatte vi med timen. Vi snakker om situasjonen i Norge og de beste jobbene for studenter. Dette var bra for meg, fordi jeg ville finne en jobb å gjøre noe på fritiden etter skolen. Jeg … var vanskelig. Hun sa at jeg ville få flere sjanser til å snakke Norsk som servitør enn i andre jobber. Hun sa at jeg kunne begynne allerede på torsdag. Alt dette var bra for meg, og jeg var glad for å ha en jobb hvor jeg kunne øve på norsk. Neste dag, onsdag gikk jeg på skolen igjen. Det var en student i klassen som var stillere enn de andre. Han var fra Sør-Korea. Da læreren vår spurte om vi hadde noen spørsmål til henne så denne studenten at han hadde et spørsmål. Han forklarte at han hadde et stort problem med uttale. Han visste at uttalen hans ikke var så god, men han visste ikke … har språket som morsmål. Dette skjer med mange studenter. Nesten alle har hun litt annen uttale enn de burde ha. Men det er ikke et stort problem, fordi folk vanligvis forstår hva du vil si selv om uttalen ikke er perfekt. Hvis du vil jobbe med uttalen din er en god teknikk som kan hjelpe kaldt \"skyggeteknikken\". Teknikken er veldig enkel. Når du gjør skygge teknikken kopierer du bare lydene du hører. Når barn lærer sitt første språk, lærer de ved å kopiere. De gjentar hva foreldrene sier igjen og igjen, og til slutt blir uttalen perfekt. Du kan lære Norsk uttale på samme måte. Du kan bruke … på skolen og spurte damen om det var noen sportsaktiviteter på skolen. Jeg ønsket å drive med sport mens jeg var i Norge. Damen i resepsjonen så: ja, vi har et bordtennisteam og et fotballag. Fotballaget har trening i dag klokka 17.00. Jeg ble veldig glad fordi sport er veldig viktig i livet mitt. Jeg dro på trening med fotballaget. Jeg møtte mange spillere fra forskjellige land, inkludert Brasil, Japan, Russland, Spania, Argentina og Italia. Jeg likte treningen, og jeg var veldig glad for at tiden min i Norge startet så bra. Jeg hadde en flott lærer, og jeg fikk også noen nye … Jeg leser mye, bruker skygge teknikken og tenker høyt. Jeg prøver å tenke mer på Norsk enn på italiensk. Slik jobber jeg med norsken min. De 2 ukene jeg var i klassen din i fjor sommer hjalp meg mye. Du viste meg veien, og nå vet jeg hvordan jeg skal jobbe med norsken min hver dag. Dette er grunnen til at jeg ville være med i klassen din igjen, fordi for ett år siden var jeg nybegynner, og nå kan jeg snakke norsk. Jeg vil lære mer fra deg igjen. Læreren vår ble veldig glad da hun hørte dette, og hun satte pris på elisabets harde arbeid. Det var veldig interessant for meg. Jeg kjente … er det så effektivt? Læreren vår svarte kanskje du kan spørre Elisabeth? Hun bruker denne teknikken og kan fortelle deg mer om sin erfaring. Læreren vår spurte Elisabeth om hun var komfortabel med å dele erfaringen sin med å tenke høyt. Elisabeth så: ja, og hun fortalte. Når jeg startet med denne teknikken, var det ikke lett. Jeg begynte med veldig enkle setninger. For eksempel. Jeg kan snakke norsk. Det er bra at jeg kan norsk. Jeg vil bli bedre. Jeg må øve hver dag. Jeg kjenner ikke mange ord, men jeg kan bruke disse ordene. Jeg kan si ideene mine med disse ordene. Jeg kan gjøre dette. … oftere. denne teknikken hjalp meg mye med å snakke, og jeg bruker den fortsatt hver dag. Det er virkelig en veldig effektiv teknikk. Læreren var takket Elisabeth for at hun delte sin erfaring med å tenke høyt. Jeg bestemte meg for at jeg ville bruke denne teknikken fordi jeg også ville forbedre måten jeg snakker på. Når du vil snakke flytende norsk, tenk høyt. Læreren vår ga oss ekstra råd når du vil lære norsk les, lytt, tenk og snakk. Gjør hver aktivitet i 40 minutter hver dag. Du kan lese, lytte og bruke skygge teknikken med våre enkle norske historier. Ikke glem å abonnere på kanalen.",
   "gist": "s",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.04204753199268738
+  "src": "cc"
  },
  "vCNExVg4U40": {
   "channel": "Norsk Tolk | NTN Skole",
@@ -87401,7 +87777,7 @@
  "ZQY8dL1iPAw": {
   "channel": "Erlend - Way 2 Norway",
   "lang": "no",
-  "checked": "2026-11-25T03:01:32+00:00",
+  "checked": "2026-12-01T22:14:54+00:00",
   "title": "Learn Norwegian - Beginner Story A0 Part 8",
   "duration": 159,
   "published": "20250603",
@@ -87415,6 +87791,14 @@
   "tokens": 207,
   "kw": [
    [
+    "klær",
+    "støv fra hyllene. Hun vasker klær i",
+    41,
+    51,
+    4.96,
+    6
+   ],
+   [
     "hjemme",
     "hjemme. Hun støvsuger gulvet. Hun vasker badet. Hun tørker",
     34,
@@ -87427,15 +87811,7 @@
     "stolene. Nå er huset rent og",
     58,
     68,
-    5.02,
-    4
-   ],
-   [
-    "klær",
-    "støv fra hyllene. Hun vasker klær i",
-    41,
-    51,
-    4.96,
+    5.09,
     4
    ],
    [
@@ -87443,56 +87819,64 @@
     "fint. Del 2. Historie i fortid. Emma vasket hjemme. Hun",
     62,
     73,
-    5.5,
+    5.21,
     3
-   ],
-   [
-    "rent",
-    "stolene. Nå er huset rent og",
-    58,
-    68,
-    4.73,
-    3
-   ],
-   [
-    "gulvet",
-    "gulvet. Hun vasker badet. Hun tørker",
-    37,
-    47,
-    4.35,
-    3
-   ],
-   [
-    "bordet",
-    "søppla. Hun vasker bordet og stolene. Nå er huset rent og",
-    54,
-    68,
-    4.59,
-    2
-   ],
-   [
-    "kjøkkenet",
-    "tørk. Hun rydder kjøkkenet. Hun tømmer",
-    50,
-    59,
-    4.52,
-    2
    ],
    [
     "vasket",
     "fortid. Emma vasket hjemme. Hun støvsugde",
     67,
     77,
-    3.95,
-    8
+    4.38,
+    12
    ],
    [
-    "vasker",
-    "presens. Emma vasker hjemme. Hun støvsuger",
-    31,
-    42,
-    4.0,
+    "henger",
+    "vaskemaskinen. Hun henger klærne til tørk. Hun rydder kjøkkenet. Hun tømmer",
+    46,
+    59,
+    4.64,
+    2
+   ],
+   [
+    "bordet",
+    "søppla. Hun vasker bordet og stolene. Nå er huset rent og",
+    54,
+    68,
+    4.63,
+    2
+   ],
+   [
+    "rydder",
+    "tørk. Hun rydder kjøkkenet. Hun tømmer",
+    50,
+    59,
+    4.43,
+    2
+   ],
+   [
+    "tømte",
+    "kjøkkenet. Hun tømte søppla. Hun vasket",
+    89,
+    96,
+    3.86,
     4
+   ],
+   [
+    "gulvet",
+    "gulvet. Hun vasker badet. Hun tørker",
+    37,
+    47,
+    3.63,
+    3
+   ],
+   [
+    "stolene",
+    "stolene. Nå er huset rent og",
+    58,
+    68,
+    4.18,
+    2
    ],
    [
     "fortid",
@@ -87503,43 +87887,11 @@
     2
    ],
    [
-    "setninger",
-    "setninger. Jobb aktivt, lytt, snakk høyt",
-    14,
-    22,
-    4.02,
-    2
-   ],
-   [
-    "tømte",
-    "kjøkkenet. Hun tømte søppla. Hun vasket",
-    89,
-    96,
-    3.15,
-    3
-   ],
-   [
-    "hyllene",
-    "støv fra hyllene. Hun vasker klær i",
-    41,
-    51,
-    3.55,
-    2
-   ],
-   [
-    "stolene",
-    "stolene. Nå er huset rent og",
-    58,
-    68,
-    3.24,
-    2
-   ],
-   [
     "vaskemaskinen",
     "vaskemaskinen. Hun henger klærne til tørk. Hun rydder kjøkkenet. Hun tømmer",
     46,
     59,
-    2.95,
+    3.15,
     3
    ],
    [
@@ -87547,8 +87899,8 @@
     "støvsugde gulvet. Hun vasket badet.",
     71,
     80,
-    2.05,
-    3
+    2.95,
+    4
    ],
    [
     "presens",
@@ -87569,6 +87921,22 @@
     3
    ],
    [
+    "rent",
+    "stolene. Nå er huset rent og",
+    58,
+    68,
+    4.83,
+    3
+   ],
+   [
+    "vanlige",
+    "verb og vanlige setninger. Jobb aktivt, lytt, snakk høyt",
+    11,
+    22,
+    5.35,
+    2
+   ],
+   [
     "lære",
     "lære raskere. Del 1. Historie i",
     25,
@@ -87577,11 +87945,83 @@
     2
    ],
    [
-    "klærne",
-    "vaskemaskinen. Hun henger klærne til tørk. Hun rydder kjøkkenet. Hun tømmer",
-    46,
+    "lærer",
+    "historie på norsk. Du lærer nye ord,",
+    7,
+    15,
+    5.06,
+    2
+   ],
+   [
+    "nye",
+    "historie på norsk. Du lærer nye ord,",
+    7,
+    15,
+    5.69,
+    1
+   ],
+   [
+    "setninger",
+    "setninger. Jobb aktivt, lytt, snakk høyt",
+    14,
+    22,
+    4.24,
+    2
+   ],
+   [
+    "hånda",
+    "hånda? Nei, hun vasket klær i",
+    119,
+    127,
+    4.79,
+    1
+   ],
+   [
+    "aktivt",
+    "setninger. Jobb aktivt, lytt, snakk høyt",
+    14,
+    22,
+    4.77,
+    1
+   ],
+   [
+    "enkel",
+    "Norway. I dag skal vi lese en enkel",
+    4,
+    12,
+    4.71,
+    1
+   ],
+   [
+    "trent",
+    "jobbet. Du har trent på presens fortid",
+    141,
+    147,
+    4.68,
+    1
+   ],
+   [
+    "raskere",
+    "lære raskere. Del 1. Historie i",
+    25,
+    35,
+    4.62,
+    1
+   ],
+   [
+    "tørker",
+    "gulvet. Hun vasker badet. Hun tørker",
+    37,
+    47,
+    4.13,
+    2
+   ],
+   [
+    "kjøkkenet",
+    "tørk. Hun rydder kjøkkenet. Hun tømmer",
+    50,
     59,
-    4.37,
+    4.11,
     2
    ],
    [
@@ -87589,7 +88029,7 @@
     "gulvet. Hun vasker badet. Hun tørker",
     37,
     47,
-    4.32,
+    3.96,
     2
    ],
    [
@@ -87598,6 +88038,14 @@
     41,
     51,
     3.96,
+    2
+   ],
+   [
+    "hyllene",
+    "støv fra hyllene. Hun vasker klær i",
+    41,
+    51,
+    3.85,
     2
    ],
    [
@@ -87617,32 +88065,26 @@
     1
    ],
    [
-    "støvsuger",
-    "hjemme. Hun støvsuger gulvet. Hun vasker badet. Hun tørker",
-    34,
-    47,
-    3.24,
-    1
-   ],
-   [
-    "hengte",
-    "vaskemaskinen. Hun hengte klærne til tørk. Hun ryddet",
-    83,
-    95,
-    3.19,
+    "lytt",
+    "setninger. Jobb aktivt, lytt, snakk høyt",
+    14,
+    22,
+    2.45,
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.2131979695431472,
+  "vocv": 2,
   "tx": "Hei, jeg heter en. Velkommen til Way to Norway. I dag skal vi lese en enkel historie på norsk. Du lærer nye ord, verb og vanlige setninger. Jobb aktivt, lytt, snakk høyt og skriv ned det du lærer. Gjenta videoen flere ganger for å lære raskere. Del 1. Historie i presens. Emma vasker hjemme. Hun støvsuger gulvet. Hun vasker badet. Hun tørker støv fra hyllene. Hun vasker klær i vaskemaskinen. Hun henger klærne til tørk. Hun rydder kjøkkenet. Hun tømmer søppla. Hun vasker bordet og stolene. Nå er huset rent og fint. Del 2. Historie i fortid. Emma vasket hjemme. Hun støvsugde gulvet. Hun vasket badet. Hun tørket støv fra hyllene. Hun vasket klær i vaskemaskinen. Hun hengte klærne til tørk. Hun ryddet kjøkkenet. Hun tømte søppla. Hun vasket bordet og stolene. Nå var huset rent og fint. Kontrollspørsmål. Vasket Emma hjemme? Ja. Emma vasket hjemme. Støvsugde hun sofaen? Nei, hun støvsugde gulvet. Vasket hun klær i hånda? Nei, hun vasket klær i vaskemaskinen. Tømte hun søppla? Ja, hun tømte søppla. Var huset rotet til slutt? Nei, huset var rent og fint. Veldig bra jobbet. Du har trent på presens fortid og vanlige setninger. Vil du lære mer, gå til Way to Norway på Patreon. Linken er i bio.",
   "gist": "w",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.2131979695431472
+  "src": "auto"
  },
  "IsvRoy0Obd8": {
   "channel": "Erlend - Way 2 Norway",
   "lang": "no",
-  "checked": "2026-11-25T04:34:35+00:00",
+  "checked": "2026-12-01T22:15:01+00:00",
   "title": "Learn Norwegian - Beginner Story A0 Part 6",
   "duration": 156,
   "published": "20250602",
@@ -87656,12 +88098,28 @@
   "tokens": 214,
   "kw": [
    [
-    "butikken",
-    "butikken. Hun har en handleliste. Hun vil kjøpe melk og",
-    32,
+    "fant",
+    "handlevogn. Hun fant melken i kjøleskapet.",
+    82,
+    90,
+    5.74,
+    4
+   ],
+   [
+    "kjøpe",
+    "handleliste. Hun vil kjøpe melk og",
+    36,
     44,
-    4.85,
-    7
+    5.56,
+    4
+   ],
+   [
+    "betalte",
+    "hylla. Hun betalte med kort. Hun pakket",
+    89,
+    98,
+    5.15,
+    4
    ],
    [
     "hjem",
@@ -87672,20 +88130,20 @@
     3
    ],
    [
-    "kort",
-    "hylla. Hun betaler med kort. Hun pakker varene i en",
-    53,
-    64,
-    5.35,
-    3
+    "butikken",
+    "butikken. Hun har en handleliste. Hun vil kjøpe melk og",
+    32,
+    44,
+    4.72,
+    7
    ],
    [
-    "finner",
-    "handlevogn. Hun finner melken i kjøleskapet. Hun finner brødet på",
-    46,
-    58,
-    5.58,
-    2
+    "brød",
+    "brød. Hun går inn i butikken. Hun tar en",
+    40,
+    51,
+    4.67,
+    3
    ],
    [
     "melk",
@@ -87696,35 +88154,11 @@
     3
    ],
    [
-    "betalte",
-    "hylla. Hun betalte med kort. Hun pakket",
-    89,
-    98,
-    4.43,
-    3
-   ],
-   [
-    "brød",
-    "brød. Hun går inn i butikken. Hun tar en",
-    40,
-    51,
-    4.34,
-    3
-   ],
-   [
-    "varene",
-    "Hun pakker varene i en pose. Hun går hjem",
-    57,
-    67,
-    4.26,
-    2
-   ],
-   [
-    "kjøleskapet",
+    "brødet",
     "kjøleskapet. Hun finner brødet på hylla. Hun betaler med kort.",
     50,
     61,
-    4.18,
+    4.34,
     2
    ],
    [
@@ -87736,19 +88170,19 @@
     2
    ],
    [
-    "setninger",
-    "setninger. Jobb aktivt. Lytt, snakk høyt",
-    14,
-    22,
-    4.02,
+    "hylla",
+    "hylla. Hun betaler med kort. Hun pakker varene i en",
+    53,
+    64,
+    3.85,
     2
    ],
    [
-    "brødet",
+    "kjøleskapet",
     "kjøleskapet. Hun finner brødet på hylla. Hun betaler med kort.",
     50,
     61,
-    3.67,
+    3.83,
     2
    ],
    [
@@ -87756,7 +88190,7 @@
     "handlevogn. Hun finner melken i kjøleskapet. Hun finner brødet på",
     46,
     58,
-    3.49,
+    3.17,
     2
    ],
    [
@@ -87778,20 +88212,68 @@
   ],
   "kx": [
    [
-    "kjøpe",
-    "handleliste. Hun vil kjøpe melk og",
-    36,
-    44,
-    5.56,
+    "kort",
+    "hylla. Hun betaler med kort. Hun pakker varene i en",
+    53,
+    64,
+    5.35,
+    3
+   ],
+   [
+    "vanlige",
+    "verb og vanlige setninger. Jobb aktivt. Lytt, snakk høyt",
+    12,
+    22,
+    5.35,
     2
    ],
    [
-    "fant",
-    "handlevogn. Hun fant melken i kjøleskapet.",
-    82,
-    90,
-    5.32,
+    "lære",
+    "lære raskere. Del",
+    25,
+    33,
+    5.28,
     2
+   ],
+   [
+    "lærer",
+    "historie på norsk. Du lærer nye ord,",
+    8,
+    15,
+    5.06,
+    2
+   ],
+   [
+    "varene",
+    "Hun pakker varene i en pose. Hun går hjem",
+    57,
+    67,
+    4.97,
+    2
+   ],
+   [
+    "nye",
+    "historie på norsk. Du lærer nye ord,",
+    8,
+    15,
+    5.69,
+    1
+   ],
+   [
+    "setninger",
+    "setninger. Jobb aktivt. Lytt, snakk høyt",
+    14,
+    22,
+    4.24,
+    2
+   ],
+   [
+    "aktivt",
+    "setninger. Jobb aktivt. Lytt, snakk høyt",
+    14,
+    22,
+    4.77,
+    1
    ],
    [
     "enkel",
@@ -87802,27 +88284,51 @@
     1
    ],
    [
+    "trent",
+    "igjen. Bra jobbet. Du har trent på",
+    137,
+    145,
+    4.68,
+    1
+   ],
+   [
     "raskere",
     "lære raskere. Del",
     25,
     33,
-    4.65,
+    4.62,
     1
-   ],
-   [
-    "hylla",
-    "hylla. Hun betaler med kort. Hun pakker varene i en",
-    53,
-    64,
-    3.62,
-    2
    ],
    [
     "pakket",
     "hylla. Hun betalte med kort. Hun pakket",
     89,
     98,
-    4.17,
+    4.59,
+    1
+   ],
+   [
+    "fortid",
+    "presens fortid og vanlige setninger. Vil du lære mer, gå til Way",
+    141,
+    155,
+    4.13,
+    1
+   ],
+   [
+    "heter",
+    "Hei, jeg heter en. Velkommen til Way to",
+    1,
+    9,
+    4.02,
+    1
+   ],
+   [
+    "verb",
+    "verb og vanlige setninger. Jobb aktivt. Lytt, snakk høyt",
+    12,
+    22,
+    3.7,
     1
    ],
    [
@@ -87834,24 +88340,42 @@
     1
    ],
    [
+    "kontanter",
+    "kontanter? Nei, hun betalte med kort. Gikk hun hjem etter",
+    126,
+    138,
+    3.54,
+    1
+   ],
+   [
     "presens",
     "presens fortid og vanlige setninger. Vil du lære mer, gå til Way",
     141,
     155,
     2.83,
     1
+   ],
+   [
+    "lytt",
+    "setninger. Jobb aktivt. Lytt, snakk høyt",
+    14,
+    22,
+    2.45,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.08823529411764706,
+  "vocv": 2,
   "tx": "Hei, jeg heter en. Velkommen til Way to Norway. I dag skal vi lese en enkel historie på norsk. Du lærer nye ord, verb og vanlige setninger. Jobb aktivt. Lytt, snakk høyt og skriv ned det du lærer. Gjenta videoen flere ganger for å lære raskere. Del 1. Maria går til butikken. Hun har en handleliste. Hun vil kjøpe melk og brød. Hun går inn i butikken. Hun tar en handlevogn. Hun finner melken i kjøleskapet. Hun finner brødet på hylla. Hun betaler med kort. Hun pakker varene i en pose. Hun går hjem igjen. Del to. Maria gikk til butikken. Hun hadde en handleliste. Hun ville kjøpe melk og brød. Hun gikk inn i butikken. Hun tok en handlevogn. Hun fant melken i kjøleskapet. Hun fant brødet på hylla. Hun betalte med kort. Hun pakket varene i en pose. Kontrollspørsmål: Gikk Maria til butikken? Ja, Maria gikk til butikken. Hadde hun en handleliste? Ja, hun hadde en handleliste. Kjøpte hun ost og ju? Nei, hun kjøpte melk og brød. Betalte hun med kontanter? Nei, hun betalte med kort. Gikk hun hjem etter butikken? Ja, hun gikk hjem igjen. Bra jobbet. Du har trent på presens fortid og vanlige setninger. Vil du lære mer, gå til Way to Norway på Patreon. Linken er i bio.",
   "gist": "w",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.08823529411764706
+  "src": "auto"
  },
  "xo1-SrXp9SM": {
   "channel": "Erlend - Way 2 Norway",
   "lang": "no",
-  "checked": "2026-11-25T04:34:38+00:00",
+  "checked": "2026-12-01T22:15:05+00:00",
   "title": "Learn Norwegian - Beginner Story A0 Part 5",
   "duration": 397,
   "published": "20250429",
@@ -87877,7 +88401,7 @@
     "og sier hei. Barna løper mot henne. She",
     110,
     117,
-    5.19,
+    5.74,
     12
    ],
    [
@@ -87905,28 +88429,28 @@
     5
    ],
    [
-    "slutter",
-    "regularly. Sofie slutter på jobb klok",
-    67,
-    77,
-    4.79,
-    4
-   ],
-   [
-    "klærne",
-    "De tar på seg klærne. De sier ha det til",
-    132,
-    141,
-    4.37,
-    4
-   ],
-   [
     "hånda",
     "hånda. De går ut sammen. She gives them a hug. They put",
     140,
     150,
-    4.26,
+    4.79,
     4
+   ],
+   [
+    "barnehagen",
+    "barnehagen. Det tar 10 minutter med bil.",
+    102,
+    111,
+    4.49,
+    4
+   ],
+   [
+    "løper",
+    "og sier hei. Barna løper mot henne. She",
+    110,
+    117,
+    4.71,
+    3
    ],
    [
     "they",
@@ -87935,14 +88459,6 @@
     150,
     3.91,
     6
-   ],
-   [
-    "barnehagen",
-    "barnehagen. Det tar 10 minutter med bil.",
-    102,
-    111,
-    4.07,
-    4
    ],
    [
     "klok",
@@ -87959,6 +88475,14 @@
     154,
     3.86,
     4
+   ],
+   [
+    "fortid",
+    "together. Del 2. Historien i fortid.",
+    156,
+    165,
+    4.13,
+    3
    ],
    [
     "she",
@@ -88027,11 +88551,43 @@
   ],
   "kx": [
    [
+    "finner",
+    "på seg jakken sin. Hun finner bilnøklene",
+    76,
+    83,
+    5.74,
+    5
+   ],
+   [
+    "holder",
+    "de andre barna. Sofie holder dem i",
+    136,
+    143,
+    5.56,
+    5
+   ],
+   [
     "jobb",
     "Jobb aktivt, lytt, snakk høyt og skriv",
     26,
     35,
     5.56,
+    5
+   ],
+   [
+    "bil",
+    "barnehagen. Det tar 10 minutter med bil.",
+    102,
+    111,
+    5.26,
+    5
+   ],
+   [
+    "slutter",
+    "regularly. Sofie slutter på jobb klok",
+    67,
+    77,
+    5.04,
     5
    ],
    [
@@ -88043,14 +88599,6 @@
     5
    ],
    [
-    "løper",
-    "og sier hei. Barna løper mot henne. She",
-    110,
-    117,
-    4.71,
-    3
-   ],
-   [
     "part",
     "nåtid. Part 1, present tense. Now.",
     51,
@@ -88059,12 +88607,44 @@
     3
    ],
    [
-    "fortid",
-    "together. Del 2. Historien i fortid.",
-    156,
-    165,
-    4.13,
+    "setninger",
+    "setninger. You will learn new words,",
+    21,
+    27,
+    4.24,
     3
+   ],
+   [
+    "gate",
+    "car. She parks outside the gate. She",
+    120,
+    128,
+    4.77,
+    2
+   ],
+   [
+    "gave",
+    "sammen. She gave them a hug. They put on",
+    244,
+    251,
+    4.63,
+    2
+   ],
+   [
+    "minutter",
+    "barnehagen. Det tar 10 minutter med bil.",
+    102,
+    111,
+    4.58,
+    2
+   ],
+   [
+    "kontoret",
+    "hal:30. Hun går ut av kontoret. Hun tar",
+    72,
+    81,
+    4.47,
+    2
    ],
    [
     "down",
@@ -88073,6 +88653,46 @@
     42,
     4.0,
     3
+   ],
+   [
+    "work",
+    "ned det du lærer. Work actively, listen,",
+    30,
+    38,
+    3.97,
+    3
+   ],
+   [
+    "klem",
+    "run toward her. Hun gir dem klem.",
+    127,
+    137,
+    3.71,
+    3
+   ],
+   [
+    "now",
+    "nåtid. Part 1, present tense. Now.",
+    51,
+    60,
+    4.05,
+    2
+   ],
+   [
+    "office",
+    "3:30. She walks out of the office. She",
+    87,
+    96,
+    4.0,
+    2
+   ],
+   [
+    "nøkler",
+    "Finner hun nøkler eller telefon? Hun finner",
+    293,
+    302,
+    3.96,
+    2
    ],
    [
     "learn",
@@ -88091,6 +88711,38 @@
     3
    ],
    [
+    "put",
+    "sammen. She gives them a hug. They put",
+    142,
+    150,
+    3.05,
+    3
+   ],
+   [
+    "bio",
+    "i bio. Go to Way to Norway on Patreon.",
+    386,
+    394,
+    3.58,
+    2
+   ],
+   [
+    "hello",
+    "goes in and says, \"Hello.\" The children",
+    124,
+    133,
+    3.58,
+    2
+   ],
+   [
+    "bye",
+    "on their clothes. They say bye to the",
+    146,
+    154,
+    3.56,
+    2
+   ],
+   [
     "hear",
     "spørsmål og et svar. You hear a",
     267,
@@ -88105,18 +88757,52 @@
     277,
     2.76,
     2
+   ],
+   [
+    "hug",
+    "sammen. She gives them a hug. They put",
+    142,
+    150,
+    2.4,
+    2
+   ],
+   [
+    "clothes",
+    "on their clothes. They say bye to the",
+    146,
+    154,
+    2.37,
+    2
+   ],
+   [
+    "toward",
+    "run toward her. Hun gir dem klem.",
+    127,
+    137,
+    2.07,
+    2
+   ],
+   [
+    "sentences",
+    "verbs, and common sentences. Jobb aktivt, lytt, snakk høyt og skriv",
+    23,
+    35,
+    2.02,
+    2
    ]
   ],
+  "kxv": 2,
+  "voc": 0.23511450381679388,
+  "vocv": 2,
   "tx": "Hei, jeg heter Elen. Velkommen til Way to Norway. Hi, my name is Allen. Welcome to Way to Norway. I dag skal vi lese en enkel historie på norsk. Today, we will read a simple story in Norwegian. Du lærer nye ord, verb og vanlige setninger. You will learn new words, verbs, and common sentences. Jobb aktivt, lytt, snakk høyt og skriv ned det du lærer. Work actively, listen, speak out loud and write down what you learn. Gjenta videoen flere ganger for å lære raskere. Repeat the video several times to learn faster. Del 1, historien i presens nåtid. Part 1, present tense. Now. Presens bruker vi for noe som skjer nå eller ofte. We use present tense for things happening now or regularly. Sofie slutter på jobb klok hal:30. Hun går ut av kontoret. Hun tar på seg jakken sin. Hun finner bilnøklene i veska. Hun setter seg i bilen. Sofie finishes work at 3:30. She walks out of the office. She puts on her jacket. She finds her car keys in her bag. She sits down in the car. Hun kjører til barnehagen. Det tar 10 minutter med bil. Hun parkerer utenfor porten. Hun går inn og sier hei. Barna løper mot henne. She drives to the kindergarten. It takes 10 minutes by car. She parks outside the gate. She goes in and says, \"Hello.\" The children run toward her. Hun gir dem klem. De tar på seg klærne. De sier ha det til de andre barna. Sofie holder dem i hånda. De går ut sammen. She gives them a hug. They put on their clothes. They say bye to the other children. Sofia holds their hands. They walk out together. Del 2. Historien i fortid. Part two, the story in past tense. Fortid bruker vi for å fortelle om noe som har skjedd. We use past tense to happened. Sofie sluttet på jobb klok hal:30. Hun gikk ut av kontoret. Hun tok på seg jakken sin. Hun fant bilnøklene i væska. Hun satte seg i bilen. Sofie finished work at 3:30. She walked out of the office. She put on her jacket. She found her car keys in her bag. She sat down in the car. Hun kjørte til barnehagen. Det tok 10 minutter med bil. Hun parkerte utenfor porten. Hun gikk inn og sa hei. Barna løp mot henne. She drove to the kindergarden. It took 10 minutes by car. She parked outside the gate. She went in and said hello. The children ran toward her. Hun ga dem en krem. De tok på seg klærne. De sa ha det til de andre barna. Sofie holdt dem i hodna. De gikk ut sammen. She gave them a hug. They put on their clothes. They said bye to the other children. Sofie held their hands. They walked out together. Del 3, spørsmål og svar. Part three, questions and answers. Du hører en setning, et spørsmål og et svar. You hear a sentence, a question, and an answer. Prøv å svare før du hører mitt svar. Try to answer before you hear mine. Sofie slutter på jobb klok hal:30. Når slutter Sofie på jobb? Hun slutter klok hal:30. Hun finner bilnøklene i veska. Finner hun nøkler eller telefon? Hun finner nøkler. Hun kjører til barnehagen. Hvordan kommer Sofie seg til barnehagen? Hun kjører bil. Hun går inn og sier hei. Sier Sofie hei eller ha det? Hun sier hei. Barna løper mot henne. Hva gjør barna når de ser Sofie? De løper mot henne. Hun gir dem en klem. Gir hun barna en gave? Nei, hun gir dem en klem. De tar på seg klærne. Hva gjør barna før de går ut? De tar på seg klærne. De sier ha det til de andre barna. Sier barna hei eller ha det? De sier ha det. Sofie holder dem i hånda. Holder Sofie barna i hånda? Ja, hun holder dem i hånda. De går ut sammen. Går Sofie og Barna ut alene? Nei, de går ut sammen. Bra jobbet. Good job. Du har trent på presens fortid og vanlige setninger. You have practiced present, past and common sentences. Vil du lære mer, want to learn more? Gå til Way to Norway på Patreon. Linken er i bio. Go to Way to Norway on Patreon. Link is in the bio. Vi sees i neste video.",
   "gist": "w",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.23511450381679388
+  "src": "auto"
  },
  "prDu7-tKpXk": {
   "channel": "Erlend - Way 2 Norway",
   "lang": "no",
-  "checked": "2026-11-25T04:34:50+00:00",
+  "checked": "2026-12-01T22:15:16+00:00",
   "title": "Learn Norwegian - Beginner Story A0 Part 3",
   "duration": 479,
   "published": "20250428",
@@ -88154,12 +88840,12 @@
     17
    ],
    [
-    "finner",
-    "hungry. Hun finner et bord. She finds a",
-    102,
-    112,
-    5.58,
-    4
+    "kommer",
+    "table. En servitør kommer. A waiter",
+    106,
+    117,
+    5.74,
+    7
    ],
    [
     "with",
@@ -88186,11 +88872,11 @@
     4
    ],
    [
-    "sulten",
-    "Hun er litt sulten. She is a little",
-    98,
-    107,
-    4.4,
+    "bestiller",
+    "wants water. Hun bestiller mat og",
+    130,
+    140,
+    4.44,
     4
    ],
    [
@@ -88199,6 +88885,14 @@
     60,
     67,
     4.05,
+    7
+   ],
+   [
+    "suppen",
+    "comes with the food. Nora spiser suppen.",
+    147,
+    157,
+    3.91,
     7
    ],
    [
@@ -88218,14 +88912,6 @@
     6
    ],
    [
-    "story",
-    "read a simple story in Norwegian. Du",
-    14,
-    21,
-    3.92,
-    6
-   ],
-   [
     "she",
     "Hun er litt sulten. She is a little",
     98,
@@ -88242,19 +88928,19 @@
     9
    ],
    [
-    "cafe",
-    "Nora går på kafe. Nora goes to a cafe.",
-    93,
-    103,
-    3.33,
-    4
-   ],
-   [
     "servitør",
     "table. En servitør kommer. A waiter",
     106,
     117,
     3.28,
+    8
+   ],
+   [
+    "cafe",
+    "Nora går på kafe. Nora goes to a cafe.",
+    93,
+    103,
+    3.33,
     4
    ],
    [
@@ -88264,14 +88950,6 @@
     136,
     2.41,
     7
-   ],
-   [
-    "servitøren",
-    "comes. Servitøren smiler. The waiter smiles. Nora ser på menyen. Nora looks",
-    111,
-    123,
-    2.93,
-    4
    ],
    [
     "presens",
@@ -88288,6 +88966,14 @@
     70,
     2.78,
     4
+   ],
+   [
+    "hungry",
+    "hungry. Hun finner et bord. She finds a",
+    102,
+    112,
+    2.42,
+    4
    ]
   ],
   "kx": [
@@ -88296,22 +88982,54 @@
     "Vi bruker historien til å trene",
     26,
     31,
-    5.03,
+    5.14,
+    7
+   ],
+   [
+    "mat",
+    "wants water. Hun bestiller mat og",
+    130,
+    140,
+    5.4,
+    6
+   ],
+   [
+    "finner",
+    "hungry. Hun finner et bord. She finds a",
+    102,
+    112,
+    5.74,
+    5
+   ],
+   [
+    "drikke",
+    "drikke. She orders food and drink.",
+    135,
+    145,
+    5.04,
+    5
+   ],
+   [
+    "video",
+    "lærer. Work actively with the video.",
+    40,
+    47,
+    4.87,
+    5
+   ],
+   [
+    "svar",
+    "svar. Now we're going to work with",
+    284,
+    291,
+    5.23,
     4
    ],
    [
-    "takk",
-    "She drinks the water. Hun sier takk og",
-    156,
-    165,
-    5.71,
-    3
-   ],
-   [
-    "maten",
-    "Servitøren kommer med maten. The waiter",
-    144,
-    153,
+    "trene",
+    "Vi bruker historien til å trene",
+    26,
+    31,
     4.68,
     3
    ],
@@ -88324,12 +89042,60 @@
     3
    ],
    [
+    "setninger",
+    "setninger. You will learn new words,",
+    20,
+    27,
+    4.24,
+    3
+   ],
+   [
+    "link",
+    "Patreon. The link is in the bio. Vi sees",
+    470,
+    479,
+    4.44,
+    2
+   ],
+   [
+    "more",
+    "flere ganger. You learn more when you",
+    51,
+    57,
+    4.41,
+    2
+   ],
+   [
+    "pizza",
+    "hun ha pizza? Does she want pizza? Nei,",
+    369,
+    380,
+    4.38,
+    2
+   ],
+   [
+    "story",
+    "read a simple story in Norwegian. Du",
+    14,
+    21,
+    3.92,
+    6
+   ],
+   [
     "food",
     "drikke. She orders food and drink.",
     135,
     145,
     3.8,
     6
+   ],
+   [
+    "sulten",
+    "Hun er litt sulten. She is a little",
+    98,
+    107,
+    3.94,
+    4
    ],
    [
     "read",
@@ -88340,6 +89106,22 @@
     4
    ],
    [
+    "water",
+    "wants water. Hun bestiller mat og",
+    130,
+    140,
+    3.64,
+    4
+   ],
+   [
+    "fortid",
+    "historien i fortid. Ok. Now we will read",
+    168,
+    176,
+    4.13,
+    3
+   ],
+   [
     "table",
     "table. En servitør kommer. A waiter",
     106,
@@ -88348,20 +89130,44 @@
     4
    ],
    [
-    "suppen",
-    "comes with the food. Nora spiser suppen.",
-    147,
-    157,
-    3.1,
+    "learn",
+    "setninger. You will learn new words,",
+    20,
+    27,
+    3.01,
     4
    ],
    [
-    "hungry",
-    "hungry. Hun finner et bord. She finds a",
-    102,
-    112,
-    2.42,
-    4
+    "going",
+    "historie på norsk. Today, we're going to",
+    11,
+    18,
+    3.4,
+    3
+   ],
+   [
+    "thank",
+    "går. She says thank you and",
+    160,
+    169,
+    3.21,
+    3
+   ],
+   [
+    "past",
+    "the same story in the past",
+    172,
+    179,
+    3.08,
+    3
+   ],
+   [
+    "we're",
+    "historie på norsk. Today, we're going to",
+    11,
+    18,
+    3.05,
+    3
    ],
    [
     "comes",
@@ -88370,18 +89176,60 @@
     123,
     2.94,
     3
+   ],
+   [
+    "hear",
+    "you will hear many of the same words,",
+    191,
+    196,
+    2.81,
+    3
+   ],
+   [
+    "answer",
+    "question, and then an answer. Prøv å",
+    295,
+    303,
+    2.76,
+    3
+   ],
+   [
+    "wants",
+    "menu. Hun vil ha en suppe. She wants a",
+    122,
+    131,
+    2.75,
+    3
+   ],
+   [
+    "menu",
+    "menu. Hun vil ha en suppe. She wants a",
+    122,
+    131,
+    2.29,
+    3
+   ],
+   [
+    "came",
+    "En servitør kom. A waiter came.",
+    224,
+    233,
+    2.93,
+    2
    ]
   ],
+  "kxv": 2,
+  "voc": 0.2839657282741738,
+  "vocv": 2,
   "tx": "Hei, jeg heter og velkommen til Way to Norway. Hi, my name is and welcome to Way Norway. I dag skal vi lese en enkel historie på norsk. Today, we're going to read a simple story in Norwegian. Du lærer nye ord, verb og vanlige setninger. You will learn new words, verbs, and common sentences. Vi bruker historien til å trene grammatikk og forståelse. We will use the story to practice grammar and comprehension. Jobb aktivt med videoen. Lytt, snakk høyt og skriv ned det du lærer. Work actively with the video. Listen, speak out loud and write down what you learn. Du lærer mer når du jobber med stoffet flere ganger. You learn more when you work with the material several times. Nå begynner vi med første del, historien i presens. Now we begin with the first part, the story in the present tense. Nå skal vi lese historien i presens, altså nåtid. Now we're going to read the story in the present happening now. Presens bruker vi når noe skjer nå eller ofte. We use the present tense when something happens now or regularly. Det er lørdag. It is Saturday. Nora går på kafe. Nora goes to a cafe. Hun er litt sulten. She is a little hungry. Hun finner et bord. She finds a table. En servitør kommer. A waiter comes. Servitøren smiler. The waiter smiles. Nora ser på menyen. Nora looks at the menu. Hun vil ha en suppe. She wants a soup. Hun vil også ha vann. She also wants water. Hun bestiller mat og drikke. She orders food and drink. Nora venter litt. Nora waits a little. Servitøren kommer med maten. The waiter comes with the food. Nora spiser suppen. Nora eats the soup. Hun drikker vannet. She drinks the water. Hun sier takk og går. She says thank you and leaves. Ok. Nå skal vi lese den samme historien i fortid. Ok. Now we will read the same story in the past tense. Fortid bruker vi når vi forteller om noe som har skjedd. We use the past tense when we talk about something that has happened. Du vil høre mange av de samme ordene, men i en ny form. You will you will hear many of the same words, but in a new form. Det hjelper deg å kjenne igjen verb og forstå tidsformer. It helps you recognize verbs and understand verb tension. Det var lørdag. It was Saturday. Nora gikk på kafe. Nora went to a cafe. Hun var litt sulten. She was a little hungry. Hun fant et bord. She found a table. En servitør kom. A waiter came. Servitøren smilte. The waiter smiled. Nora så på menyen. Nora looked at the menu. Hun ville ha en suppe. She wanted a soup. Hun ville også ha vann. She also wanted water. Hun bestilte mat og drikke. She ordered food and drinked. Nora ventet litt. Nora waited a little. Servitøren kom med maten. The waiter came with the food. Nora spiste suppen. Nora ate the soup. Hun drakk vannet. She drank the water. Hun sa takk og gikk. She said thank you and left. Nå skal vi jobbe med spørsmål og svar. Now we're going to work with questions and answers. Du hører en setning, så et spørsmål og så et svar. You will hear a sentence, then a question, and then an answer. Prøv å svare selv før du hører svaret mitt. Try to answer yourself before you hear my answer. Dette trener lytteforståelse og hjelper deg å tenke på norsk. This trains your listening skills and helps you think in Norwegian. Går Nora på kino? Does Nora go to the cinema? Nei, hun går på cafe. No, she goes to a cafe. Er Nora sulten? Is Nora hungry? Ja, hun er litt sulten. Yes, she is a little hungry. Finner hun et bord? Does she find a table? Ja, hun finner et bord. Yes, she finds a table. Kommer en servitør? Does a waiter come? Ja, en servitør kommer. Yes, a waiter comes. Ser Nora på TV? Does Nora watch TV? Nei, hun ser på menyen. No, she looks at the menu. Vil hun ha pizza? Does she want pizza? Nei, hun vil ha suppe. No, she wants soup. Bestiller hun mat og drikke? Does she order food and drink? Ja, hun bestiller begge deler. Yes, she orders both. Kommer maten med en gang? Does the food come right away? Nei, hun venter litt. No, she waits a little. Spiser Nora suppen? Does Nora eat the soup? Ja, hun spiser suppen. Yes, she eats the soup. Går hun etterpå? Does she leave afterwards? Ja, hun sier takk og går. Yes, she says thank you and leaves. Bra jobbet. Nå har du lært mye nytt. Great job. Now you have learned a lot. Du har lest en historie i presens og fortid. You have read a story in the present and past tense. Du har trent på spørsmål og svar med vanlige setninger. You have practiced questions and answers with common phrases. Gjenta videoen flere ganger for å lære bedre. Repeat the video several times to learn better. Hvis du vil ha flere historier, oppgaver og forklaringer, if you want more stories, exercise and explanations, gå til Way to Norway på Patreon. Linken finner du i bio. Go to Way to Norway on Patreon. The link is in the bio. Vi sees i neste video.",
   "gist": "w",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.2839657282741738
+  "src": "auto"
  },
  "WMoU3cV8Yss": {
   "channel": "Ola Norwegian",
   "lang": "no",
-  "checked": "2026-11-25T04:36:28+00:00",
+  "checked": "2026-12-01T22:16:12+00:00",
   "title": "My weird health routines | Slow Norwegian | B1 | Comprehensible Input",
   "duration": 683,
   "published": "20240703",
@@ -88395,36 +89243,36 @@
   "tokens": 1383,
   "kw": [
    [
-    "betyr",
-    "Så vunnet har vunnet Hva betyr for",
-    518,
-    524,
-    5.54,
-    7
-   ],
-   [
-    "mitt",
-    "100% mitt eget ansvar og derfor gjør jeg",
-    23,
-    32,
-    5.68,
-    5
-   ],
-   [
-    "støtte",
-    "her på YouTube og har lyst til å støtte",
-    434,
-    440,
-    5.32,
-    5
+    "prøve",
+    "prøve å gå 10000 skritt hver dag men",
+    277,
+    286,
+    5.42,
+    9
    ],
    [
     "måten",
     "igjen så på den måten Får jeg en",
     340,
     348,
-    5.13,
-    5
+    5.48,
+    7
+   ],
+   [
+    "videoen",
+    "kommentarfeltet under videoen og fortell og fortell meg også om du likte formatet",
+    408,
+    418,
+    4.87,
+    7
+   ],
+   [
+    "ord",
+    "markere ord eller fraser du ikke forstår",
+    514,
+    521,
+    5.39,
+    6
    ],
    [
     "kaffe",
@@ -88432,23 +89280,15 @@
     164,
     172,
     4.74,
-    7
+    8
    ],
    [
-    "vunnet",
+    "betyr",
     "Så vunnet har vunnet Hva betyr for",
     518,
     524,
-    4.57,
-    6
-   ],
-   [
-    "videoen",
-    "kommentarfeltet under videoen og fortell og fortell meg også om du likte formatet",
-    408,
-    418,
-    4.57,
-    5
+    4.54,
+    7
    ],
    [
     "hotell",
@@ -88459,11 +89299,19 @@
     4
    ],
    [
-    "nesa",
-    "jeg bare gjennom nesa Det er ikke bra å",
-    130,
-    139,
-    4.16,
+    "minutter",
+    "minutter så går jeg inn og lager kaffe",
+    164,
+    172,
+    4.58,
+    3
+   ],
+   [
+    "kroner",
+    "4500 kroner så får du her",
+    639,
+    650,
+    4.17,
     3
    ],
    [
@@ -88483,12 +89331,12 @@
     3
    ],
    [
-    "puste",
-    "puste med munnen Det er mye bedre å",
-    135,
-    143,
-    4.16,
-    2
+    "munnen",
+    "munnen når jeg taper igjen munnen puster",
+    126,
+    136,
+    4.0,
+    3
    ],
    [
     "ehm",
@@ -88507,15 +89355,55 @@
     2
    ],
    [
-    "spurter",
-    "spurter opp så fort som overhodet mulig",
-    308,
-    317,
-    2.56,
+    "privatlærer",
+    "privatlærer så kan du finne veldig mange",
+    460,
+    467,
+    2.49,
     2
    ]
   ],
   "kx": [
+   [
+    "spiser",
+    "hvordan jeg spiser og hvordan Jeg bygger",
+    12,
+    19,
+    5.2,
+    6
+   ],
+   [
+    "vunnet",
+    "Så vunnet har vunnet Hva betyr for",
+    518,
+    524,
+    4.95,
+    6
+   ],
+   [
+    "støtte",
+    "her på YouTube og har lyst til å støtte",
+    434,
+    440,
+    5.32,
+    5
+   ],
+   [
+    "tidlig",
+    "tidlig Jeg sover mye bedre hvis jeg",
+    57,
+    65,
+    5.32,
+    5
+   ],
+   [
+    "liker",
+    "noe jeg liker så godt at jeg nesten",
+    184,
+    193,
+    5.77,
+    4
+   ],
    [
     "mulig",
     "mulig men det er en ting jeg ikke er",
@@ -88525,43 +89413,99 @@
     4
    ],
    [
-    "synes",
-    "noe som mange vil synes er rart jeg",
-    119,
-    127,
-    5.54,
-    4
-   ],
-   [
-    "faste",
-    "faste med 16 timer uten kalorier bare",
-    217,
-    227,
-    4.42,
-    4
-   ],
-   [
-    "uka",
-    "gang i uka og en gang i uka løper jeg",
-    300,
-    309,
-    4.71,
-    3
-   ],
-   [
     "bestiller",
     "verdi av 100 kroner hvis du bestiller",
     651,
     657,
-    4.04,
+    4.44,
+    3
+   ],
+   [
+    "trenger",
+    "så jeg trenger nesten 5 minutter på å",
+    331,
+    341,
+    4.39,
+    3
+   ],
+   [
+    "ekstremt",
+    "CO2 toleranse og jeg blir ekstremt",
+    325,
+    332,
+    4.22,
+    3
+   ],
+   [
+    "flink",
+    "veldig flink til og det er å legge meg",
+    52,
+    61,
+    4.78,
     2
    ],
    [
-    "plattformen",
-    "tar på den plattformen den tredje måten",
-    480,
-    486,
-    3.89,
+    "hele",
+    "spiste jeg ikke frokost i det hele tatt",
+    203,
+    210,
+    4.78,
+    2
+   ],
+   [
+    "kjenner",
+    "videoene mine med folk du kjenner eh i",
+    447,
+    453,
+    4.76,
+    2
+   ],
+   [
+    "klokken",
+    "lenge jeg drikker kaffen før klokken 12",
+    192,
+    199,
+    3.97,
+    3
+   ],
+   [
+    "nesa",
+    "jeg bare gjennom nesa Det er ikke bra å",
+    130,
+    139,
+    3.86,
+    3
+   ],
+   [
+    "lenke",
+    "Hvis du klikker på min lenke under",
+    466,
+    475,
+    4.19,
+    2
+   ],
+   [
+    "puste",
+    "puste med munnen Det er mye bedre å",
+    135,
+    143,
+    4.16,
+    2
+   ],
+   [
+    "puster",
+    "munnen når jeg taper igjen munnen puster",
+    126,
+    136,
+    3.85,
+    2
+   ],
+   [
+    "svømme",
+    "spesielt flink til å svømme Kanskje jeg",
+    362,
+    368,
+    3.84,
     2
    ],
    [
@@ -88573,11 +89517,19 @@
     1
    ],
    [
-    "eksponert",
-    "bli eksponert mot blått lys lys om",
-    87,
-    95,
-    3.55,
+    "fikse",
+    "noen ting man må fikse selv eh og så",
+    558,
+    565,
+    3.57,
+    1
+   ],
+   [
+    "formen",
+    "da integreres automatisk i pl formen eh",
+    506,
+    515,
+    3.54,
     1
    ],
    [
@@ -88589,14 +89541,6 @@
     1
    ],
    [
-    "genererer",
-    "genererer den da Flash cards for deg",
-    562,
-    567,
-    3.51,
-    1
-   ],
-   [
     "høl",
     "ikke snakke høl i hodet på deg så hva",
     389,
@@ -88605,11 +89549,27 @@
     1
    ],
    [
-    "videoene",
-    "videoene mine med folk du kjenner eh i",
-    447,
-    453,
-    3.51,
+    "dagslys",
+    "å få så mye dagslys som mulig",
+    146,
+    156,
+    3.5,
+    1
+   ],
+   [
+    "eksponert",
+    "bli eksponert mot blått lys lys om",
+    87,
+    95,
+    2.99,
+    1
+   ],
+   [
+    "booker",
+    "ehm og du booker et hotell for",
+    635,
+    645,
+    2.98,
     1
    ],
    [
@@ -88629,24 +89589,34 @@
     1
    ],
    [
-    "filtrerer",
-    "filtrerer ut det blå lyset fra skjermer",
-    94,
-    100,
-    2.86,
+    "fraser",
+    "markere ord eller fraser du ikke forstår",
+    514,
+    521,
+    2.84,
+    1
+   ],
+   [
+    "briller",
+    "kvelden Og jeg bruker røde briller som",
+    90,
+    99,
+    2.72,
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.06593406593406594,
+  "vocv": 2,
   "tx": "Jeg er ganske opptatt av helse spesielt under Corona og etter korona har jeg blitt mye mer opptatt av hvordan jeg spiser og hvordan Jeg bygger et sterkere immunforsvar Jeg ser på Min helse som 100% mitt eget ansvar og derfor gjør jeg mye for å holde meg frisk å være en ressurs og ikke en byrde for de rundt meg et av de viktigste områdene innenfor helse er søvn Jeg prøver å gjøre alt jeg kan for å sove så godt som overhodet mulig men det er en ting jeg ikke er veldig flink til og det er å legge meg tidlig Jeg sover mye bedre hvis jeg legger meg tidlig men samtidig føler jeg alltid at jeg har … det nærmere midnatt uansett sørger jeg for å ikke bli eksponert mot blått lys lys om kvelden Og jeg bruker røde briller som filtrerer ut det blå lyset fra skjermer og lyspærer i tillegg tar jeg magnesiumglycinat før jeg legger meg og jeg har også prøvd kirsebær juice men jeg vet ikke om jeg kjente noen effekt av det ellers prøver jeg å ha rommet mitt så mørkt som mulig Og i tillegg gjør jeg noe som mange vil synes er rart jeg teiper igjen munnen når jeg taper igjen munnen puster jeg bare gjennom nesa Det er ikke bra å puste med munnen Det er mye bedre å puste gjennom nesa noe annet som er … Jeg går ikke veldig langt men jeg er kanskje ute i 10 15 minutter så går jeg inn og lager kaffe kaffe er noe jeg har prøvd å kyte ut i 30 dager og det gikk faktisk helt fint Men å slutte permanent var ikke verdt det en kopp nytraktet kaffe svart kaffe er noe jeg liker så godt at jeg nesten gleder meg til det kvelden før Og så lenge jeg drikker kaffen før klokken 12 på dagen føler jeg Kaffe er en netto positiv ting for Mitt liv i et par år spiste jeg ikke frokost i det hele tatt Jeg drakk bare kaffe og jeg hadde ikke mitt første måltid før rundt klokken 1 Jeg prøvde å gjøre … å få nok protein tidlig på dagen Vi spiser mye brød i Norge jeg spiste også mye brød før men nå spiser jeg nesten bare pålegg generelt prøver jeg å holde meg unna ultraprosessert mat og det Jeg spiser mest av alt er egg og kjøtt dei helst fra gressforet dyr og det kommer fra en som tidligere var vegetarianer i 5 år trening er også viktig Og jeg mener det er viktig å være i aktivitet jeg vet at jeg kanskje bør prøve å gå 10000 skritt hver dag men siden jeg jobber hjemmefra er det ofte veldig ofte at jeg ikke klarer det dessuten er jeg også for lat til å jogge Jeg synes jogging er kjedelig … bor jeg spurter opp så fort som overhodet mulig tar heisen ned igjen og spurter opp en gang til den første gangen puster jeg bare med nesa for å bygge opp kroppens CO2 toleranse og jeg blir ekstremt anpusten så jeg trenger nesten 5 minutter på å hente meg inn før jeg Sprinter opp igjen så på den måten Får jeg en ekstremt intens og effektiv treningsøkt som tar meg under 10 minutter ellers liker jeg også å trene styrke en til to ganger i uka og av og til drar jeg og svømmer men jeg er ikke spesielt flink til å svømme Kanskje jeg trenger en instruktør som kan hjelpe meg med svømmeteknikker min … med et bad i veldig kaldt vann hvis jeg har mulighet til det det stopper ikke der men jeg vil ikke snakke høl i hodet på deg så hva synes du om mine rutiner Synes du jeg er veldig sær og ekstrem Hva gjør du for å ta vare på din egen helse Skriv i kommentarfeltet under videoen og fortell og fortell meg også om du likte formatet på denne videoen og hvis du ønsker flere videoer i denne bilen Hva slags tema vil du at jeg skal ta opp Skriv også under videoen her i kommentarfeltet Jeg leser alle kommentarene hvis du liker det jeg gjør her på YouTube og har lyst til å støtte meg på noen måte så … kommentere og dele videoene mine med folk du kjenner eh i tillegg til å melde deg på mitt nyhetsbrev og hvis du gjør det så setter jeg veldig stor pris på det den andre måten du kan støtte meg Det er hvis du har lyst til å ta norsk teamer med en privatlærer så kan du finne veldig mange dyktige privatlærere her på preply.com Hvis du klikker på min lenke under videoen så får du 30% rabatt på din første norsktime og jeg får 20% av prisen du betaler for hver norsktime du tar på den plattformen den tredje måten du kan støtte meg er ved å registrere deg på link.com eller link.com link er en … klikk eh importere nyhetsartikler bøker lydfiler eller Netflix episoder hvis du vil og de vil da integreres automatisk i pl formen eh så kan du for eksempel fra en artikkel markere ord eller fraser du ikke forstår Så vunnet har vunnet Hva betyr for eksempel har vunnet Kan du markere har vunnet her og du kan da prøve på dette og så vil plattformen generere flashcards for deg så Her kan vi markere noen ord vi ikke forstår først Hva betyr først velge betydning hvor godt kan du dette ordet jeg kan har hørt det for familiar eh væ å bli disket ehm kan sjekke det så kan du da øve Ja det er ikke was … for deg Skal vi prøve her hører jeg et ord og det ordet jeg hørte var vunnet og så får jeg sånne flashcards hører ord for eksempel meg Hva betyr det Ja Det betyr meg eh Det betyr me eh først Det betyr first og så videre har vunnet klarte jeg det Nei jeg klarte ikke det da Er det denne da vil den registrere at du ikke klarte det og den vil da gi deg flashcards i faste eller med faste videoen og så går 20% til meg hvis du vil oppgradere til den betalte versjonen av appen den fjerde måten du kan støtte meg er å registrere deg på setback comom en Plattform som jeg faktisk har vært litt involvert … nettbutikker Så la oss si du skal bestille hotell på Expedia for eksempel ehm og du booker et hotell for 4500 kroner så får du her 4,5% cashback eh i form av Bitcoin og det betyr da at du mottar Bitcoin til en verdi av 100 kroner hvis du bestiller hotell til 4500 kroner her ganske kult system og hvis du bruker lenken min nedenfor så får jeg også bytte litt Bitcoin når du bestiller hotell Så det er vin vin den femte og siste måten å støtte meg Det er her på YouTube hvor du kan trykke på den super thanks knappen Hvis du har lyst til å gi meg tips det vil jeg også sette veldig stor pris på",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.06395851339671564
+  "src": "auto"
  },
  "3-QbLyLcHhc": {
   "channel": "Ola Norwegian",
   "lang": "no",
-  "checked": "2026-11-25T04:36:31+00:00",
+  "checked": "2026-12-01T22:16:15+00:00",
   "title": "Hvordan snakke om LIKHET",
   "duration": 872,
   "published": "20240628",
@@ -88664,8 +89634,8 @@
     "blomstene er like De ligner på hverandre",
     75,
     81,
-    5.77,
-    59
+    4.97,
+    75
    ],
    [
     "eksempel",
@@ -88676,36 +89646,44 @@
     24
    ],
    [
+    "sånn",
+    "korrekt sånn offisielt kanskje uten som",
+    140,
+    147,
+    5.6,
+    13
+   ],
+   [
+    "likt",
+    "Vi har også frasen likt eller lik som",
+    122,
+    128,
+    5.77,
+    12
+   ],
+   [
     "betyr",
     "viktig verb det betyr å være lik noe så",
     28,
     34,
-    5.54,
+    4.54,
     18
    ],
    [
-    "lik",
-    "viktig verb det betyr å være lik noe så",
-    28,
-    34,
-    4.97,
-    16
+    "helt",
+    "eksempel sier Sykkelen din er helt lik",
+    127,
+    132,
+    4.78,
+    9
    ],
    [
-    "ligner",
-    "man kan si ligner Mary Kate og Ashley",
-    31,
+    "sant",
+    "alene også eh De ligner veldig ikke sant",
     38,
-    4.53,
-    12
-   ],
-   [
-    "vunnet",
-    "ikke forstår Så vunnet har vunnet Hva",
-    706,
-    712,
-    4.57,
-    6
+    47,
+    4.27,
+    8
    ],
    [
     "likhet",
@@ -88716,12 +89694,12 @@
     5
    ],
    [
-    "hotell",
-    "du skal bestille hotell på Expedia for",
-    816,
-    823,
-    4.61,
-    4
+    "ligner",
+    "man kan si ligner Mary Kate og Ashley",
+    31,
+    38,
+    3.71,
+    17
    ],
    [
     "was",
@@ -88732,27 +89710,19 @@
     5
    ],
    [
-    "ligne",
-    "se på er å ligne å ligne et veldig",
-    26,
-    32,
-    3.71,
-    5
-   ],
-   [
-    "markere",
-    "artikkel markere ord eller fraser du",
-    703,
-    710,
-    4.14,
-    3
-   ],
-   [
     "plattformen",
     "tar på den plattformen den tredje måten",
     670,
     676,
-    3.89,
+    4.05,
+    4
+   ],
+   [
+    "kroner",
+    "4500 kroner så får du her",
+    829,
+    839,
+    4.17,
     3
    ],
    [
@@ -88761,31 +89731,39 @@
     71,
     76,
     3.09,
-    4
+    6
    ],
    [
-    "piken",
-    "toppen av gal piken Så det er fun fact",
-    244,
-    250,
-    3.51,
+    "væremåte",
+    "karakteristisk væremåte eller snakke på en måte eh som man ikke forandrer jeg",
+    327,
+    336,
+    3.25,
+    3
+   ],
+   [
+    "tvillingene",
+    "kameratene er like eller tvillingene er",
+    80,
+    87,
+    3.13,
+    3
+   ],
+   [
+    "referere",
+    "veldig sånn sleng måte å referere til",
+    464,
+    469,
+    3.57,
     2
    ],
    [
-    "videoene",
-    "andre videoene mine og at jeg nå får",
-    598,
-    605,
-    3.51,
-    2
-   ],
-   [
-    "fraser",
-    "deg litt flere fraser og sånn nå den",
-    311,
-    319,
-    3.43,
-    2
+    "frase",
+    "sånn en annen frase vi ofte bruker om",
+    405,
+    413,
+    2.84,
+    8
    ],
    [
     "adverb",
@@ -88804,14 +89782,6 @@
     2
    ],
    [
-    "frase",
-    "sånn en annen frase vi ofte bruker om",
-    405,
-    413,
-    2.84,
-    2
-   ],
-   [
     "cashback",
     "coin som cashback når du kjøper ting på",
     809,
@@ -88822,20 +89792,68 @@
   ],
   "kx": [
    [
-    "sånn",
-    "korrekt sånn offisielt kanskje uten som",
-    140,
-    147,
-    5.6,
+    "måte",
+    "adverb eh Da sier vi på en lik måte",
+    164,
+    170,
+    5.48,
     12
    ],
    [
-    "likt",
-    "Vi har også frasen likt eller lik som",
-    122,
-    128,
-    4.8,
-    9
+    "andre",
+    "størrels eller andre parametre men de",
+    101,
+    107,
+    5.6,
+    11
+   ],
+   [
+    "ord",
+    "likhet så vi skal gå gjennom noen ord og",
+    20,
+    27,
+    5.39,
+    10
+   ],
+   [
+    "høye",
+    "like høye Vi er like høye Det betyr at",
+    205,
+    213,
+    5.37,
+    10
+   ],
+   [
+    "skrive",
+    "der ute i kommentarfeltet som kan skrive",
+    150,
+    155,
+    5.25,
+    8
+   ],
+   [
+    "vanlig",
+    "Bergen OK dette er veldig veldig vanlig",
+    62,
+    68,
+    5.35,
+    6
+   ],
+   [
+    "forskjellig",
+    "like i fargen Kanskje de har forskjellig",
+    99,
+    105,
+    4.68,
+    4
+   ],
+   [
+    "hotell",
+    "du skal bestille hotell på Expedia for",
+    816,
+    823,
+    4.61,
+    4
    ],
    [
     "gal",
@@ -88854,11 +89872,43 @@
     4
    ],
    [
-    "fargen",
-    "like i fargen Kanskje de har forskjellig",
-    99,
-    105,
-    4.16,
+    "kommentar",
+    "og så kan du skrive dem i kommentar",
+    570,
+    577,
+    4.68,
+    3
+   ],
+   [
+    "snø",
+    "fordi det er snø hele års snø på toppen",
+    238,
+    245,
+    4.58,
+    3
+   ],
+   [
+    "markere",
+    "artikkel markere ord eller fraser du",
+    703,
+    710,
+    4.14,
+    3
+   ],
+   [
+    "kommentarfeltet",
+    "der ute i kommentarfeltet som kan skrive",
+    150,
+    155,
+    3.81,
+    3
+   ],
+   [
+    "lenke",
+    "Hvis du klikker på min lenke under",
+    656,
+    664,
+    4.19,
     2
    ],
    [
@@ -88870,48 +89920,130 @@
     2
    ],
    [
-    "tvillingene",
-    "kameratene er like eller tvillingene er",
-    80,
-    87,
-    3.39,
+    "skarpe",
+    "kanter ofte veldig sånn skarpe kanter",
+    271,
+    277,
+    4.05,
     2
    ],
    [
-    "kameratene",
-    "kameratene er like eller tvillingene er",
-    80,
-    87,
-    3.33,
+    "klokken",
+    "at Monika Kom klokken 3 og jeg kom ett",
+    532,
+    540,
+    3.97,
     2
    ],
    [
-    "adjektivet",
-    "adjektivet da kan vi for eksempel si",
-    73,
-    79,
-    2.25,
+    "piggen",
+    "eksempel Gall piggen og Glitter in",
+    222,
+    227,
+    3.29,
     2
    ],
    [
-    "frasene",
-    "problemer med disse frasene som handler",
-    16,
-    21,
-    2.21,
+    "karakteristisk",
+    "karakteristisk væremåte eller snakke på en måte eh som man ikke forandrer jeg",
+    327,
+    336,
+    3.21,
     2
+   ],
+   [
+    "sleng",
+    "veldig sånn sleng måte å referere til",
+    464,
+    469,
+    3.59,
+    1
+   ],
+   [
+    "fikse",
+    "noen ting man må fikse selv eh og så",
+    747,
+    754,
+    3.57,
+    1
+   ],
+   [
+    "innebygde",
+    "innebygde leksjoner så kan du på Link",
+    684,
+    691,
+    3.38,
+    1
+   ],
+   [
+    "spesifiserer",
+    "I hvis vi spesifiserer hva slags likhet",
+    93,
+    100,
+    3.26,
+    1
+   ],
+   [
+    "privatlærer",
+    "privatlærer så kan du finne veldig mange",
+    650,
+    657,
+    2.49,
+    2
+   ],
+   [
+    "preposisjonen",
+    "eh ofte setter vi også preposisjonen på",
+    42,
+    50,
+    2.24,
+    2
+   ],
+   [
+    "coin",
+    "coin som cashback når du kjøper ting på",
+    809,
+    815,
+    2.99,
+    1
+   ],
+   [
+    "booker",
+    "ehm og du booker et hotell for",
+    825,
+    835,
+    2.98,
+    1
+   ],
+   [
+    "guitar",
+    "guitar som Eric kapon Vi har også like som et adjektiv",
+    177,
+    190,
+    2.98,
+    1
+   ],
+   [
+    "views",
+    "like mange likes og views og kommentarer",
+    601,
+    606,
+    2.98,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.06215213358070501,
+  "vocv": 2,
   "tx": "Nei jeg skal ikke snakke om sosial likhet eller ulikhet i denne videoen men om likhet fra et mer lingvistisk perspektiv fordi mange av mine studenter spesielt på A2 B1 nivå har ofte litt problemer med disse frasene som handler om likhet så vi skal gå gjennom noen ord og uttrykk her nå det første ordet vi skal se på er å ligne å ligne et veldig viktig verb det betyr å være lik noe så man kan si ligner Mary Kate og Ashley Olsen ligner du kan si ligner alene vi skal se på hva mer du kan sette etter alene også eh De ligner veldig ikke sant eh ofte setter vi også preposisjonen på etter verbet å … Vi kan også si like I hvis vi spesifiserer hva slags likhet Vi tenker på for eksempel blomstene er like i fargen Kanskje de har forskjellig størrels eller andre parametre men de kan være like i fargen for eksempel eller kameratene er like i høyde Det betyr at begge er for eksempel 181 tvillingene er like i utseende for eksempel Kan de være forskjellig ulike i personlighet men like I utseende Vi har også frasen likt eller lik som det er ganske vanlig også når vi for eksempel sier Sykkelen din er helt lik den jeg har hjemme den er helt lik den jeg har hjemme eh Da er det også vanlig å si … du og jeg eller du spiller helt likt som Eric kapton du spiller helt likt på guitar som Eric kapon Vi har også like som et adjektiv Unnskyld adverb som kan stå foran andre adjektiver og da betyr det at adjektivet er eller to subjekter er like i adjektiv Det er en litt komplisert forklaring la meg bare si at det betyr det samme som equally på engelsk broren min og jeg er like høye Vi er like høye Det betyr at vi har samme det så du kan si like høy like lav like stor like fin like stygg like fantastisk like hvilket som helst adjektiv som man kan gradere eh for eksempel Gall piggen og Glitter … som Ferrari altså De ligner ikke så veldig fordi Lamborghini har jo rette kanter ofte veldig sånn skarpe kanter mens skarpe vinkler mens Ferrari har mye mer avrundede avrundet design så man ser tydelig forskjell så De ligner ikke så veldig Det er sportsbiler men de ligner ikke så mye altså de er ikke så like Eller de ser ikke ut som hverandre kan man også si Hvem ser du ut som har du noen i din familie for eksempel som du ser ut som Skriv i kommentarene under Hvis du har noen Du ser ut som eller kanskje en kjendis som du får høre at du ser ut som Skriv eh under Hvem synes du jeg ser ut som … og så flyttet han da vi gikk i fjerde eller femte klasse og så møtte jeg han igjen sånn tre f år etterpå og da husker jeg at det virket som at ikke noe tid hadde gått Gått forbi eh ingen tid hadde gått fordi han var liksom akkurat den samme og han hadde akkurat den samme væremåten som han hadde noen år før så da kunne jeg si at Ja han var seg selv lik Jeg husker vi snakket om det at han var han si men han er seg selv lik han er seg selv lik videre har vi også frasene slik som sånn som eller akkurat sånn hvis det er identisk Eh det er sånn just like for eksempel i Bergen koster det mye … vi refererer til hva noen har sagt så sier vi ofte da har vi konstruksjonen be like and I was like Hvordan sier vi det på norsk han bare eller jeg bare for eksempel og jeg bare hva gjør du her Og han bare Eh Jeg vil bare komme og si hei ikke sant Og så var det da kan være og jeg bare ok hei og han bare hei sant veldig sånn sleng måte å referere til hva noen har sagt jeg bare Men vi kan ikke si eh Jeg liker det er feil en annen frase Du må kunne er det samme det samme for eksempel ligne på er det samme som å være lik så en vanlig Fe her er at studenter kanskje på A1 eller A2 nivå sier det … Monika Det betyr at Monika Kom klokken 3 og jeg kom ett minutt over klokken 3 1 over tre like etter eller Monika kom like før meg for eksempel like før like etter eller Det ligger en kafe rett ved Unnskyld like ved der jeg bor så like ved betyr det samme som rett ved Ok like ved rett ved Det er det samme OK så det var det eh hvis du har spørsmål til det jeg har snakket om Så er det bare å skrive i kommentarfeltet og hvis du vil prøve å gjøre en oppgave så kan du prøve å oversette de setningene her eh som du finner i beskrivelsen under under kommentarfeltet og så kan du skrive dem i … variere eh alle mine videoer er jo ikke helt like så det er jo sånn det er men Jeg aksepterer det Men uansett min outro den er lik som før hvis du liker det jeg gjør her på YouTube og har lyst til å støtte meg på noen måte så blir jeg veldig tak takknemlig eh Nå skal jeg vise deg fem måter du kan gjøre det nummer en Det er egentlig bare å like kommentere og dele videoene mine med folk du kjenner eh i tillegg til å melde deg på mitt nyhetsbrev og hvis du gjør det så setter jeg veldig stor pris på det den andre måten du kan støtte meg Det er hvis du har lyst til å ta norsk teamer med en … du vil og de vil da integreres automatisk i plattformen eh så kan du for eksempel fra en artikkel markere ord eller fraser du ikke forstår Så vunnet har vunnet Hva betyr for eksempel har vunnet Kan du markere har vunnet her og du kan da prøve på dette og så vil plattformen generere flashcards for deg så Her kan vi markere noen ord vi ikke forstår først Hva betyr først velge betydning hvor godt kan du dette ordet jeg kan har hørt det for familiar eh væ å bli disket ehm kan sjekke det så kan du da øve Ja det er ikke was disqualified endre det da DIS Qualified Så det er noen ting man må fikse … nettbutikker Så la oss si du skal bestille hotell på Expedia for eksempel ehm og du booker et hotell for 4500 kroner så får du her 4,5% cashback eh i form av Bitcoin og det betyr da at du mottar Bitcoin til en verdi av 100 kroner hvis du bestiller hotell til 4500 kroner her ganske kult system og hvis du bruker lenken min nedenfor så får jeg også bytte litt Bitcoin når du bestiller hotell Så det er vin vin den femte og siste måten å støtte meg Det er her på YouTube hvor du kan trykke på den super thanks knappen Hvis du har lyst til å gi meg tips det vil jeg også sette veldig stor pris på van",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.06339814032121724
+  "src": "auto"
  },
  "pGIq80NZxrY": {
   "channel": "Ola Norwegian",
   "lang": "no",
-  "checked": "2026-11-25T04:36:43+00:00",
+  "checked": "2026-12-01T22:16:27+00:00",
   "title": "5 ting man IKKE kan si på engelsk!",
   "duration": 956,
   "published": "20240515",
@@ -88930,14 +90062,22 @@
     132,
     139,
     5.46,
-    19
+    22
    ],
    [
-    "betyr",
-    "eh på norsk så betyr å satse på noe og",
-    103,
-    111,
-    5.54,
+    "ord",
+    "fraser og ord som man kanskje ikke sier",
+    9,
+    15,
+    5.39,
+    18
+   ],
+   [
+    "bruke",
+    "naturlig å bruke takk for sist Så det er",
+    83,
+    90,
+    5.68,
     16
    ],
    [
@@ -88946,15 +90086,7 @@
     72,
     78,
     5.6,
-    11
-   ],
-   [
-    "engelsk",
-    "oversette til engelsk og sikkert også",
-    3,
-    10,
-    5.07,
-    11
+    13
    ],
    [
     "frisk",
@@ -88962,7 +90094,15 @@
     157,
     163,
     4.68,
-    21
+    23
+   ],
+   [
+    "betyr",
+    "eh på norsk så betyr å satse på noe og",
+    103,
+    111,
+    4.54,
+    17
    ],
    [
     "koselig",
@@ -88970,7 +90110,7 @@
     532,
     538,
     4.49,
-    16
+    17
    ],
    [
     "satse",
@@ -88978,15 +90118,15 @@
     89,
     99,
     4.48,
-    7
+    10
    ],
    [
-    "vunnet",
-    "du ikke forstår Så vunnet har vunnet Hva",
-    790,
-    796,
-    4.57,
-    6
+    "gidder",
+    "Maraton eller Jeg gidder ikke å vaske",
+    345,
+    352,
+    3.66,
+    9
    ],
    [
     "oversette",
@@ -88994,6 +90134,14 @@
     3,
     10,
     3.83,
+    5
+   ],
+   [
+    "plattformen",
+    "du tar på den plattformen den tredje",
+    754,
+    760,
+    4.05,
     4
    ],
    [
@@ -89003,22 +90151,6 @@
     676,
     3.68,
     4
-   ],
-   [
-    "markere",
-    "fra en artikkel markere ord eller fraser",
-    786,
-    794,
-    4.14,
-    3
-   ],
-   [
-    "plattformen",
-    "du tar på den plattformen den tredje",
-    754,
-    760,
-    3.89,
-    3
    ],
    [
     "fresh",
@@ -89041,16 +90173,16 @@
     "typisk sånn fyr i peisen fyr i peisen er",
     578,
     583,
-    3.36,
-    3
+    3.12,
+    4
    ],
    [
-    "words",
-    "eh South words Nei det blir jo sørover",
-    504,
-    511,
-    3.28,
-    3
+    "orke",
+    "engelsk Det er orke eller gidde Vi har",
+    316,
+    322,
+    3.07,
+    4
    ],
    [
     "ehm",
@@ -89069,11 +90201,11 @@
     4
    ],
    [
-    "kontekster",
-    "mange kontekster eh på norsk så betyr å satse på noe og",
-    102,
-    111,
-    2.88,
+    "fraser",
+    "fraser og ord som man kanskje ikke sier",
+    9,
+    15,
+    2.84,
     3
    ],
    [
@@ -89087,28 +90219,92 @@
   ],
   "kx": [
    [
-    "ord",
-    "fraser og ord som man kanskje ikke sier",
-    9,
-    15,
-    5.39,
-    10
-   ],
-   [
     "måte",
     "det er en måte å vise at liksom OK jeg",
     54,
     60,
     5.48,
+    13
+   ],
+   [
+    "andre",
+    "til andre språk og av og til har vi",
+    6,
+    13,
+    5.6,
+    12
+   ],
+   [
+    "engelsk",
+    "oversette til engelsk og sikkert også",
+    3,
+    10,
+    5.07,
+    11
+   ],
+   [
+    "person",
+    "person kanskje for to år siden eh for",
+    69,
+    75,
+    5.3,
     8
    ],
    [
-    "gidder",
-    "Maraton eller Jeg gidder ikke å vaske",
-    345,
-    352,
-    4.72,
-    5
+    "komme",
+    "over jeg må komme meg hjemover Hvorfor sier vi ikke bare jeg",
+    449,
+    457,
+    5.74,
+    7
+   ],
+   [
+    "ofte",
+    "noe Det sier vi veldig ofte den neste",
+    169,
+    176,
+    5.61,
+    7
+   ],
+   [
+    "helt",
+    "møttes så det Det må være liksom helt",
+    74,
+    80,
+    4.78,
+    8
+   ],
+   [
+    "sant",
+    "bli frisk ikke sant det er å satse på",
+    166,
+    172,
+    4.27,
+    8
+   ],
+   [
+    "situasjon",
+    "situasjon du tenker på når du sier takk",
+    79,
+    84,
+    4.77,
+    4
+   ],
+   [
+    "møtes",
+    "man møtes igjen etter å har hatt det",
+    29,
+    36,
+    4.75,
+    4
+   ],
+   [
+    "håpe",
+    "håpe eller å gå ut ifra noe Eller du kan",
+    107,
+    114,
+    4.68,
+    4
    ],
    [
     "hotell",
@@ -89119,36 +90315,100 @@
     4
    ],
    [
-    "gidde",
-    "engelsk Det er orke eller gidde Vi har",
-    316,
-    322,
-    3.66,
-    3
-   ],
-   [
-    "registrere",
-    "registrere deg på link.com eller link.com link er en fantastisk Plattform",
-    759,
-    769,
-    4.08,
-    2
-   ],
-   [
-    "orke",
-    "engelsk Det er orke eller gidde Vi har",
-    316,
-    322,
-    3.07,
-    3
-   ],
-   [
     "ferskt",
     "adjektivet ferskt altså fersk eller ferskt brød eh og hvis du for eksempel",
     282,
     292,
-    3.59,
+    4.19,
+    3
+   ],
+   [
+    "markere",
+    "fra en artikkel markere ord eller fraser",
+    786,
+    794,
+    4.14,
+    3
+   ],
+   [
+    "kontekster",
+    "mange kontekster eh på norsk så betyr å satse på noe og",
+    102,
+    111,
+    3.87,
+    3
+   ],
+   [
+    "lenke",
+    "lenke under videoen så får du 30% rabatt",
+    742,
+    752,
+    4.19,
     2
+   ],
+   [
+    "tilbringer",
+    "tilbringer tid med en liten gruppe",
+    561,
+    566,
+    4.19,
+    2
+   ],
+   [
+    "kroner",
+    "4500 kroner så får du her",
+    913,
+    923,
+    4.17,
+    2
+   ],
+   [
+    "words",
+    "eh South words Nei det blir jo sørover",
+    504,
+    511,
+    3.28,
+    3
+   ],
+   [
+    "hygge",
+    "eller svensk Mys eller på dansk hygge Vi",
+    548,
+    555,
+    3.54,
+    2
+   ],
+   [
+    "kurven",
+    "kurven ballen Skal vi først opp og så i",
+    437,
+    443,
+    3.26,
+    2
+   ],
+   [
+    "rødvin",
+    "kombinasjon med god mat ofte rødvin Det",
+    572,
+    579,
+    3.58,
+    1
+   ],
+   [
+    "fikse",
+    "fikse selv eh og så genererer den da",
+    832,
+    841,
+    3.57,
+    1
+   ],
+   [
+    "bader",
+    "på engelsk eh Så hvis du bader i 12",
+    244,
+    250,
+    3.51,
+    1
    ],
    [
     "adverb",
@@ -89159,24 +90419,58 @@
     2
    ],
    [
+    "privatlærer",
+    "teamer med en privatlærer så kan du",
+    733,
+    739,
+    2.49,
+    2
+   ],
+   [
+    "booker",
+    "ehm og du booker et hotell for",
+    909,
+    919,
+    2.98,
+    1
+   ],
+   [
     "kal",
     "bruke det som kal eller som refreshing",
     241,
     248,
     2.87,
     1
+   ],
+   [
+    "cashback",
+    "4,5% cashback eh i form av Bitcoin og",
+    918,
+    925,
+    2.81,
+    1
+   ],
+   [
+    "snart",
+    "snart ikke sant Så det er frisk frisk",
+    232,
+    239,
+    2.72,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.0580539656582175,
+  "vocv": 2,
   "tx": "noen ting på norsk er litt vanskelige å oversette til engelsk og sikkert også til andre språk og av og til har vi fraser og ord som man kanskje ikke sier i det hele tatt på andre språk vi har noen sånne på norsk og her kommer det altså fem ting vi sier på norsk men som man ikke kan si på engelsk Den Første frasen Det er takk for sist Når bruker vi takk for sist jo det bruker vi når man møtes igjen etter å har hatt det hyggelig sammen forrige gang man møttes Så hvis du har vært på fest eh sammen med Martin en kveld en lørdag og så møtes dere igjen Det er kanskje uka etterpå og så når du sier … en måte to bet on men i mange i veldig mange kontekster eh på norsk så betyr å satse på noe og håpe eller å gå ut ifra noe Eller du kan si også at det betyr på en måte det samme som å planlegge ut fra et håp eller det er litt vanskelig å forklare men noen eksempler vi får satse på bedre vær i morgen Det er litt det samme som vi får håpe på bedre vær i morgen eh og så kan en respons være Ja vi får satse på det eh Det betyr kanskje at du planlegger for eksempel en fest ute en grillfest du planlegger og så tenker du OK vi håper det blir sol og Vi planlegger ut fra den tanken om at det blir sol … er litt rart fordi healthy er en en permanent ting frisk Det er en mer dynamisk ting på norsk Vi kan bruke det generelt Også hvis du er en eh frisk person du kan bruke det generelt men når du ikke er frisk altså eh eller sagt på en bedre måte hvis En syk eh Hvis en sunn person er syk så er denne personen ikke frisk eh så jeg kan være sunn og ikke frisk samtidig sant så jeg er sunn men jeg er ikke frisk i dag Ok eh Da kan du for eksempel skrive e-post til sjefen din hvis du er syk en dag jeg er ikke helt frisk i dag og så kan sjefen svare Jeg håper du blir frisk snart ikke sant Så det er … eller ferskt brød eh og hvis du for eksempel sier I feel so fresh etter en dusj for eksempel da har vi faktisk ordet Fresh på norsk Jeg tror det er litt sånn Slang men det er veldig vanlig å si Å jeg føler meg så Fresh i dag nye klær nettopp dusjet fått en barbert meg fikset håret Jeg føler meg så Fresh Det kan vi også si på norsk med veldig lang e Fresh den neste tingen vi ikke sier på engelsk Det er orke eller gidde Vi har kanskje noen varianter av orke og gidde som to bother men det er ikke alltid at det passer på samme måte fordi vi bruker disse verbene veldig ofte på norsk det … på norsk Vi har veldig mange av dem og noen eksempler på det er for eksempel innom oppi hjemover eh Så for eksempel innom Hva betyr det for eksempel hvis du sier jeg må innom butikken før jeg drar hjem Når vi bruker ordet innom eller andre adverb kombinert med om da betyr det kort kontakt Vi har en kort Stopp så på engelsk sier vi Stop by I'll Stop by the store men på norsk sier jeg sier vi Jeg skal innom butikken før jeg drar hjem Det betyr at jeg skal kanskje være der i 5 minutter Det er et kort en kort tur for å kjøpe melk og egg og brød liksom sant hva med en annen h her … ofte om at det er en eller annen bevegelse eller vi snakker om om Eller vi har på en måte ekstra fokus på at det er en skal vi si i terrenget for eksempel oppover eller nedover Vi har ekstra fokus på at liksom Det er en retning på det ikke sant Eh det er litt vanskelig å forklare men du har sikkert sett nedover hjemover Dette er et type ord som vi kanskje kan oversette til for eksempel eh South words Nei det blir jo sørover da eh Men home words kan vi si det Nei kan ikke si det men vi har noen ord som slutter med words som da har ekstra fokus på at vi har en retning i det ordet vi sier så … godt eller en bok Du liker godt eller en film kanskje da i kombinasjon med god mat ofte rødvin Det kan være sjokolade for eksempel og typisk sånn fyr i peisen fyr i peisen er utrolig koselig da hører du at det liksom knitrer fraa Bålet i peisen og det gir en veldig koselig følelse så det lyden fra peis er ekstremt koselig koselig brukes da om å beskrive denne situasjonen som Da er en situasjon med kos Så det er koselig eh for eksempel Det var kjempekoselig på filmkvelden hjemme hos Cecilie Eller vi kan si det om steder altså Kragerø er en veldig koselig by Det er sånn små gater og det er … seks ting da eh som ikke kan oversettes direkte til engelsk ehm Men hva med ditt morsmål eh hvis du har et annet morsmål enn engelsk kanskje man kan si noen av disse tingene fra videoen min Eh på ditt morsmål kanskje eh så skriv i kommentarfeltet under Hvilke av disse uttrykkene man kan og ikke kan oversette til ditt morsmål eh og du kan også Gi eksempler Det hadde vært morsomt å lese uansett veldig koselig at du gadd å se videoen min helt til slutten og så kanskje ses vi igjen i en annen video Sats på det Hvis du liker det jeg gjør her på YouTube og har lyst til å støtte meg på noen … på link.com eller link.com link er en fantastisk Plattform for å jobbe med vokabular så i tillegg til massevis av innebygde leksjoner så kan du på Link med ett klikk eh importere nyhetsartikler bøker lydfiler eh eller Netflix episoder hvis du vil og de vil da integreres automatisk i plattformen eh så kan du for eksempel fra en artikkel markere ord eller fraser du ikke forstår Så vunnet har vunnet Hva betyr for eksempel har vunnet Kan du markere har vunnet her og du kan da prøve på dette og så vil plattformen generere flashcards for deg så Her kan vi markere noen ord ikke forstår først Hva … nettbutikker Så la oss si du skal bestille hotell på Expedia for eksempel ehm og du booker et hotell for 4500 kroner så får du her 4,5% cashback eh i form av Bitcoin og det betyr da at du mottar Bitcoin til en verdi av 100 kroner hvis du bestiller hotell til 4500 kr her ganske kult system og hvis du bruker lenken min nedenfor så får jeg også bytte litt Bitcoin når du bestiller hotell Så det er vin vin den femte og siste måten å støtte meg Det er her på YouTube hvor du kan trykke på den super thanks knappen Hvis du har lyst til å gi meg tips det vil jeg også sette veldig stor pris på",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.057692307692307696
+  "src": "auto"
  },
  "vBpf91tGJxY": {
   "channel": "Norwegian Connect",
   "lang": "no",
-  "checked": "2026-11-25T02:54:38+00:00",
+  "checked": "2026-12-01T22:08:19+00:00",
   "title": "Lær norsk med korte historier | Maria, Ola, Emma, Per & Lise",
   "duration": 342,
   "published": "20250831",
@@ -89190,11 +90484,19 @@
   "tokens": 469,
   "kw": [
    [
+    "kommer",
+    "Ola kommer hjem fra jobb. Han er sulten.",
+    136,
+    143,
+    5.74,
+    6
+   ],
+   [
     "lager",
     "Ola lager middag. Ola kommer hjem fra jobb.",
     132,
     140,
-    5.07,
+    5.39,
     6
    ],
    [
@@ -89202,7 +90504,7 @@
     "Hun tar på jakken, finner vesken sin, og går til butikken.",
     39,
     46,
-    5.58,
+    5.74,
     4
    ],
    [
@@ -89214,19 +90516,11 @@
     4
    ],
    [
-    "nesten",
-    "Hun ser i kjøleskapet, men det er nesten tomt.",
-    27,
-    34,
-    5.58,
-    3
-   ],
-   [
-    "svarer",
-    "Ola svarer: “Jeg lager middag. Vil du komme og spise?”",
-    173,
-    182,
-    4.77,
+    "butikken",
+    "Hun tar på jakken, finner vesken sin, og går til butikken.",
+    39,
+    46,
+    4.72,
     3
    ],
    [
@@ -89238,6 +90532,14 @@
     3
    ],
    [
+    "våkner",
+    "Maria våkner tidlig en lørdag morgen.",
+    23,
+    28,
+    4.46,
+    3
+   ],
+   [
     "ost",
     "Så går hun til meieriprodukter og legger melk, ost og yoghurt i vognen.",
     63,
@@ -89246,19 +90548,11 @@
     3
    ],
    [
-    "våkner",
-    "Maria våkner tidlig en lørdag morgen.",
-    23,
-    28,
-    4.24,
-    3
-   ],
-   [
     "smiler",
     "Kassadamen smiler: “Det går bra, du kan komme tilbake senere og betale.”",
     106,
     115,
-    4.14,
+    4.0,
     3
    ],
    [
@@ -89274,15 +90568,15 @@
     "Maria ler: “Ja, jeg har nesten ingenting hjemme!” Ved kassen oppdager hun at hun har glemt lommeboken.",
     84,
     97,
-    3.63,
+    3.69,
     3
    ],
    [
-    "søsteren",
-    "Det er søsteren hans. Hun spør: “Hva gjør du?”",
-    165,
-    174,
-    4.06,
+    "klokka",
+    "Lise våkner klokka sju en mandag morgen.",
+    288,
+    294,
+    3.97,
     2
    ],
    [
@@ -89290,11 +90584,35 @@
     "Hun tar på jakken, finner vesken sin, og går til butikken.",
     39,
     46,
-    3.26,
+    3.44,
     3
+   ],
+   [
+    "tomater",
+    "Han ser i skapet og finner pasta, tomater og ost.",
+    143,
+    150,
+    3.48,
+    2
    ]
   ],
   "kx": [
+   [
+    "spise",
+    "Vil du komme og spise?” Søsteren kommer, og de spiser sammen.",
+    178,
+    187,
+    5.2,
+    4
+   ],
+   [
+    "nesten",
+    "Hun ser i kjøleskapet, men det er nesten tomt.",
+    27,
+    34,
+    5.58,
+    3
+   ],
    [
     "hjem",
     "Maria løper hjem, finner lommeboken på bordet, og går tilbake til butikken.",
@@ -89304,19 +90622,51 @@
     3
    ],
    [
-    "butikken",
-    "Hun tar på jakken, finner vesken sin, og går til butikken.",
-    39,
-    46,
-    4.85,
+    "bøker",
+    "Emma liker å lese bøker. En ettermiddag går hun til biblioteket i byen.",
+    196,
+    206,
+    4.99,
     3
+   ],
+   [
+    "svarer",
+    "Ola svarer: “Jeg lager middag. Vil du komme og spise?”",
+    173,
+    182,
+    4.91,
+    3
+   ],
+   [
+    "tilbake",
+    "Kassadamen smiler: “Det går bra, du kan komme tilbake senere og betale.”",
+    106,
+    115,
+    5.78,
+    2
+   ],
+   [
+    "handle",
+    "Hun sier: “Oj, jeg må handle i dag.”",
+    33,
+    39,
+    4.76,
+    2
+   ],
+   [
+    "middag",
+    "Ola lager middag. Ola kommer hjem fra jobb.",
+    132,
+    140,
+    4.73,
+    2
    ],
    [
     "glemt",
     "Maria ler: “Ja, jeg har nesten ingenting hjemme!” Ved kassen oppdager hun at hun har glemt lommeboken.",
     84,
     97,
-    4.79,
+    4.68,
     2
    ],
    [
@@ -89324,7 +90674,15 @@
     "Per trener i parken. Per våkner tidlig søndag morgen.",
     240,
     249,
-    4.78,
+    4.68,
+    2
+   ],
+   [
+    "bordet",
+    "Maria løper hjem, finner lommeboken på bordet, og går tilbake til butikken.",
+    114,
+    123,
+    4.63,
     2
    ],
    [
@@ -89332,7 +90690,7 @@
     "Når hun endelig betaler, puster hun lettet ut og sier til seg selv:",
     122,
     128,
-    3.93,
+    4.53,
     2
    ],
    [
@@ -89344,11 +90702,43 @@
     2
    ],
    [
-    "druer",
-    "Hun kjøper bananer, epler og druer.",
-    58,
-    64,
-    3.58,
+    "ups",
+    "push-ups, sit-ups og stretching. En venn ser ham og sier:",
+    264,
+    272,
+    3.79,
+    2
+   ],
+   [
+    "kutter",
+    "Han kutter tomater, koker pasta og blander alt sammen.",
+    154,
+    161,
+    4.19,
+    1
+   ],
+   [
+    "lise",
+    "Lise våkner klokka sju en mandag morgen.",
+    288,
+    294,
+    4.18,
+    1
+   ],
+   [
+    "stol",
+    "Hun setter seg i en stol og begynner å lese.",
+    212,
+    218,
+    4.18,
+    1
+   ],
+   [
+    "skapet",
+    "Han ser i skapet og finner pasta, tomater og ost.",
+    143,
+    150,
+    4.17,
     1
    ],
    [
@@ -89360,11 +90750,19 @@
     1
    ],
    [
-    "vognen",
-    "Så går hun til meieriprodukter og legger melk, ost og yoghurt i vognen.",
-    63,
-    72,
-    3.51,
+    "bibliotekaren",
+    "Bibliotekaren kommer bort og sier: “Hei, husk å låne bøkene før du går.”",
+    217,
+    226,
+    3.52,
+    1
+   ],
+   [
+    "skinner",
+    "Solen skinner, og været er fint.",
+    248,
+    253,
+    3.43,
     1
    ],
    [
@@ -89372,23 +90770,23 @@
     "Hun går på badet og pusser tennene.",
     297,
     302,
-    3.47,
+    3.38,
     1
    ],
    [
-    "jakken",
-    "Hun tar på jakken, finner vesken sin, og går til butikken.",
-    39,
-    46,
-    3.46,
+    "push",
+    "push-ups, sit-ups og stretching. En venn ser ham og sier:",
+    264,
+    272,
+    3.28,
     1
    ],
    [
-    "meieriprodukter",
-    "Så går hun til meieriprodukter og legger melk, ost og yoghurt i vognen.",
-    63,
-    72,
-    2.94,
+    "joggesko",
+    "Han tar på joggesko og går til parken.",
+    252,
+    258,
+    3.16,
     1
    ],
    [
@@ -89408,11 +90806,27 @@
     1
    ],
    [
-    "bibliotekaren",
-    "Bibliotekaren kommer bort og sier: “Hei, husk å låne bøkene før du går.”",
-    217,
+    "bøkene",
+    "“Hei, husk å låne bøkene før du går.”",
+    219,
     226,
+    2.8,
+    1
+   ],
+   [
+    "rødmer",
+    "Hun rødmer og sier stille til kassadamen:",
+    96,
+    100,
     2.7,
+    1
+   ],
+   [
+    "druer",
+    "Hun kjøper bananer, epler og druer.",
+    58,
+    64,
+    2.65,
     1
    ],
    [
@@ -89420,28 +90834,22 @@
     "Hun tar vesken sin, tar på skoene og løper til bussholdeplassen.",
     326,
     334,
-    2.6,
-    1
-   ],
-   [
-    "handlevogn",
-    "I butikken tar hun en handlevogn.",
-    49,
-    54,
-    2.28,
+    2.49,
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.10609480812641084,
+  "vocv": 2,
   "tx": "Maria våkner tidlig en lørdag morgen. Hun ser i kjøleskapet, men det er nesten tomt. Hun sier: “Oj, jeg må handle i dag.” Hun tar på jakken, finner vesken sin, og går til butikken. Utenfor er det kaldt og litt vind. I butikken tar hun en handlevogn. Først går hun til fruktavdelingen. Hun kjøper bananer, epler og druer. Så går hun til meieriprodukter og legger melk, ost og yoghurt i vognen. Plutselig møter hun naboen, Per. Per sier: “Hei Maria! Handler du mye i dag?” Maria ler: “Ja, jeg har nesten ingenting hjemme!” Ved kassen oppdager hun at hun har glemt lommeboken. Hun rødmer og sier stille til kassadamen: “Unnskyld… jeg har glemt lommeboken hjemme.” Kassadamen smiler: “Det går bra, du kan komme tilbake senere og betale.” Maria løper hjem, finner lommeboken på bordet, og går tilbake til butikken. Når hun endelig betaler, puster hun lettet ut og sier til seg selv: “Neste gang skal jeg sjekke vesken min før jeg drar. Ola lager middag. Ola kommer hjem fra jobb. Han er sulten. Han ser i skapet og finner pasta, tomater og ost. Ola lager pasta med tomatsaus. Han kutter tomater, koker pasta og blander alt sammen. Mens han lager mat, ringer telefonen. Det er søsteren hans. Hun spør: “Hva gjør du?” Ola svarer: “Jeg lager middag. Vil du komme og spise?” Søsteren kommer, og de spiser sammen. Ola smiler og sier: “Det er hyggelig å spise sammen med familie.” Emma på biblioteket. Emma liker å lese bøker. En ettermiddag går hun til biblioteket i byen. Hun finner en krimbok, en kokebok og en bok om Norge. Hun setter seg i en stol og begynner å lese. Bibliotekaren kommer bort og sier: “Hei, husk å låne bøkene før du går.” Emma svarer: “Ja, selvfølgelig!” Hun låner tre bøker og går hjem. Om kvelden lager hun te og leser i sofaen. Per trener i parken. Per våkner tidlig søndag morgen. Solen skinner, og været er fint. Han tar på joggesko og går til parken. Der løper han en runde rundt innsjøen. Etterpå gjør han noen øvelser: push-ups, sit-ups og stretching. En venn ser ham og sier: “Hei Per! Trener du ofte her?” Per smiler og svarer: “Ja, nesten hver helg.” Lises morgen. Lise våkner klokka sju en mandag morgen. Hun er trøtt, men hun må på jobb. Hun går på badet og pusser tennene. Så tar hun en dusj og kler på seg. På kjøkkenet lager hun kaffe og en brødskive med ost. Hun sitter ved bordet og spiser frokost mens hun hører på radio. Plutselig ser hun på klokka og roper: “Oi! Jeg må skynde meg!” Hun tar vesken sin, tar på skoene og løper til bussholdeplassen. Når hun kommer på bussen, puster hun lettet ut og sier til seg selv: “Jeg rakk det i dag også.”",
   "gist": "w",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.10609480812641084
+  "src": "cc"
  },
  "ODVY-65WTNs": {
   "channel": "Norwegian Connect",
   "lang": "no",
-  "checked": "2026-11-25T02:54:49+00:00",
+  "checked": "2026-12-01T22:08:29+00:00",
   "title": "Oppgave- Beskriv bildet 16 | Norwegian connect",
   "duration": 123,
   "published": "20250805",
@@ -89460,7 +90868,7 @@
     30,
     36,
     5.74,
-    2
+    3
    ],
    [
     "ute",
@@ -89483,7 +90891,7 @@
     "Mange personer er ute i regnet.",
     15,
     20,
-    5.44,
+    5.3,
     2
    ],
    [
@@ -89492,6 +90900,22 @@
     56,
     62,
     4.71,
+    2
+   ],
+   [
+    "grønn",
+    "Til venstre kjører en grønn bil gjennom en stor vanndam.",
+    40,
+    47,
+    4.61,
+    2
+   ],
+   [
+    "regner",
+    "På bildet regner det mye. Det er en grå og vindfull dag.",
+    7,
+    16,
+    4.52,
     2
    ],
    [
@@ -89507,7 +90931,7 @@
     "Barnet smiler og holder seg fast.",
     35,
     41,
-    4.14,
+    4.0,
     2
    ],
    [
@@ -89529,6 +90953,22 @@
   ],
   "kx": [
    [
+    "bilde",
+    "Beskriv bilde. På bildet regner det mye.",
+    4,
+    11,
+    5.21,
+    2
+   ],
+   [
+    "hus",
+    "En jente med blå paraply står ved et hus.",
+    71,
+    77,
+    5.09,
+    2
+   ],
+   [
     "gjennom",
     "Til venstre kjører en grønn bil gjennom en stor vanndam.",
     40,
@@ -89545,11 +90985,19 @@
     1
    ],
    [
-    "regner",
-    "På bildet regner det mye. Det er en grå og vindfull dag.",
-    7,
-    16,
-    4.76,
+    "holder",
+    "Barnet smiler og holder seg fast.",
+    35,
+    41,
+    5.56,
+    1
+   ],
+   [
+    "bak",
+    "En dame med paraply går bak ham.",
+    66,
+    72,
+    5.46,
     1
    ],
    [
@@ -89561,14 +91009,6 @@
     1
    ],
    [
-    "overrasket",
-    "De blir våte og ser overrasket ut.",
-    51,
-    57,
-    4.72,
-    1
-   ],
-   [
     "hund",
     "En liten hund løper ved siden av dem.",
     56,
@@ -89577,11 +91017,51 @@
     1
    ],
    [
-    "blader",
+    "rød",
+    "Hun har rød regnjakke med hvite prikker.",
+    76,
+    82,
+    4.69,
+    1
+   ],
+   [
+    "treffer",
+    "Vannet spruter opp og treffer to eldre personer.",
+    46,
+    52,
+    4.6,
+    1
+   ],
+   [
+    "luften",
     "Det blåser og blader flyr i luften.",
     90,
     96,
-    3.94,
+    4.56,
+    1
+   ],
+   [
+    "grå",
+    "Det er en grå og vindfull dag.",
+    10,
+    16,
+    4.42,
+    1
+   ],
+   [
+    "vinduet",
+    "Et barn ser ut av vinduet i huset.",
+    81,
+    86,
+    4.13,
+    1
+   ],
+   [
+    "blåser",
+    "Det blåser og blader flyr i luften.",
+    90,
+    96,
+    4.08,
     1
    ],
    [
@@ -89589,7 +91069,15 @@
     "De blir våte og ser overrasket ut.",
     51,
     57,
-    3.87,
+    4.0,
+    1
+   ],
+   [
+    "overrasket",
+    "De blir våte og ser overrasket ut.",
+    51,
+    57,
+    3.94,
     1
    ],
    [
@@ -89597,31 +91085,7 @@
     "En liten gutt i gul regnjakke løper på fortauet.",
     61,
     67,
-    3.65,
-    1
-   ],
-   [
-    "støvler",
-    "Hun har på seg gul regnjakke og grønne støvler.",
-    24,
-    31,
-    3.53,
-    1
-   ],
-   [
-    "prikker",
-    "Hun har rød regnjakke med hvite prikker.",
-    76,
-    82,
-    3.46,
-    1
-   ],
-   [
-    "spruter",
-    "Vannet spruter opp og treffer to eldre personer.",
-    46,
-    52,
-    3.45,
+    3.61,
     1
    ],
    [
@@ -89630,6 +91094,38 @@
     30,
     36,
     3.33,
+    1
+   ],
+   [
+    "vannet",
+    "Vannet spruter opp og treffer to eldre personer.",
+    46,
+    52,
+    3.21,
+    1
+   ],
+   [
+    "spruter",
+    "Vannet spruter opp og treffer to eldre personer.",
+    46,
+    52,
+    3.09,
+    1
+   ],
+   [
+    "prikker",
+    "Hun har rød regnjakke med hvite prikker.",
+    76,
+    82,
+    2.74,
+    1
+   ],
+   [
+    "støvler",
+    "Hun har på seg gul regnjakke og grønne støvler.",
+    24,
+    31,
+    2.72,
     1
    ],
    [
@@ -89649,16 +91145,18 @@
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.12837837837837837,
+  "vocv": 2,
   "tx": "Beskriv bilde. På bildet regner det mye. Det er en grå og vindfull dag. Mange personer er ute i regnet. Foran ser vi en kvinne som sykler. Hun har på seg gul regnjakke og grønne støvler. Bakpå sikken sitter et barn i rosa regnjakke. Barnet smiler og holder seg fast. Til venstre kjører en grønn bil gjennom en stor vanndam. Vannet spruter opp og treffer to eldre personer. De blir våte og ser overrasket ut. En liten hund løper ved siden av dem. En liten gutt i gul regnjakke løper på fortauet. En dame med paraply går bak ham. En jente med blå paraply står ved et hus. Hun har rød regnjakke med hvite prikker. Et barn ser ut av vinduet i huset. Han smiler og ser på alt som skjer ute. Det blåser og blader flyr i luften. Alle har regnklær eller paraply. Det er en typisk regnværsdag.",
   "gist": "w",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.12837837837837837
+  "src": "cc"
  },
  "WRmbYJwQ9WU": {
   "channel": "Norwegian Connect",
   "lang": "no",
-  "checked": "2026-11-25T02:54:52+00:00",
+  "checked": "2026-12-01T22:08:33+00:00",
   "title": "Formålet med menneskelivet | Motivation | Norwegian Connect",
   "duration": 530,
   "published": "20250523",
@@ -89677,15 +91175,7 @@
     66,
     75,
     5.41,
-    22
-   ],
-   [
-    "livet",
-    "Hva er meningen med livet? Kanskje har du, som mange andre, spurt deg selv: Hva er egentlig meningen med livet?",
-    8,
-    20,
-    5.6,
-    18
+    25
    ],
    [
     "mening",
@@ -89693,7 +91183,15 @@
     34,
     40,
     4.95,
-    13
+    21
+   ],
+   [
+    "livet",
+    "Hva er meningen med livet? Kanskje har du, som mange andre, spurt deg selv: Hva er egentlig meningen med livet?",
+    8,
+    20,
+    5.48,
+    19
    ],
    [
     "retning",
@@ -89704,12 +91202,12 @@
     10
    ],
    [
-    "meningen",
-    "Hva er meningen med livet? Kanskje har du, som mange andre, spurt deg selv: Hva er egentlig meningen med livet?",
-    8,
-    20,
-    4.43,
-    8
+    "gave",
+    "Dette minner oss på at det vi er gode på – vår «gave» – får størst betydning når den deles med andre.",
+    396,
+    405,
+    4.63,
+    4
    ],
    [
     "konkret",
@@ -89717,31 +91215,31 @@
     126,
     133,
     4.41,
+    4
+   ],
+   [
+    "handler",
+    "Filosofer, forfattere og tenkere har gitt ulike svar – noen mener det handler om å søke lykke eller kjærlighet,",
+    27,
+    35,
+    4.76,
     3
    ],
    [
-    "bestemmer",
-    "Tenk deg at du bestemmer deg for å kunne snakke og forstå norsk flytende.",
-    210,
-    217,
-    4.74,
-    2
+    "fyller",
+    "De fyller dagene våre med retning og mening.",
+    121,
+    127,
+    4.59,
+    3
    ],
    [
-    "bygger",
-    "Vi unngår å kaste bort tid på ting som ikke bygger oss opp.",
-    132,
-    138,
-    4.73,
-    2
-   ],
-   [
-    "innsatsen",
-    "Fokus: Med et konkret mål vet vi hva vi skal rette innsatsen mot.",
-    126,
-    133,
-    4.18,
-    2
+    "fremgang",
+    "Fremgang: Når vi når delmål underveis, får vi mestringsfølelse.",
+    137,
+    144,
+    3.97,
+    3
    ],
    [
     "selvtillit",
@@ -89752,35 +91250,19 @@
     2
    ],
    [
-    "fremgang",
-    "Fremgang: Når vi når delmål underveis, får vi mestringsfølelse.",
-    137,
-    144,
-    3.97,
-    2
-   ],
-   [
     "påpekte",
     "Selv det mest motiverende motiv mangler effekt uten en klar retning – som John F. Kennedy påpekte:",
     96,
     103,
-    3.8,
+    4.11,
     2
    ],
    [
-    "mestrer",
-    "Hver gang du mestrer en setning eller forstår en samtale, opplever du mestring.",
-    242,
-    250,
-    3.54,
-    2
-   ],
-   [
-    "filosofer",
-    "Filosofer, forfattere og tenkere har gitt ulike svar – noen mener det handler om å søke lykke eller kjærlighet,",
-    27,
-    35,
-    3.3,
+    "steg",
+    "I stedet for å lete etter én universell mening, kan vi skape mening ved å sette oss klare mål og ta steg mot dem.",
+    66,
+    75,
+    4.08,
     2
    ],
    [
@@ -89792,22 +91274,46 @@
     2
    ],
    [
+    "ferdighet",
+    "Du vil begynne å merke at hjernen aktiveres på nye måter – du løser språkpuslespill, forbedrer hukommelsen og utvikler selvtillit for hver n",
+    262,
+    275,
+    3.14,
+    2
+   ],
+   [
     "delmål",
     "Fremgang: Når vi når delmål underveis, får vi mestringsfølelse.",
     137,
     144,
     2.09,
     4
+   ],
+   [
+    "mestringsfølelse",
+    "Fremgang: Når vi når delmål underveis, får vi mestringsfølelse.",
+    137,
+    144,
+    2.58,
+    2
+   ],
+   [
+    "filosofer",
+    "Filosofer, forfattere og tenkere har gitt ulike svar – noen mener det handler om å søke lykke eller kjærlighet,",
+    27,
+    35,
+    2.11,
+    2
    ]
   ],
   "kx": [
    [
-    "gir",
-    "Han viste at det er meningen med livet som gir oss krefter til å holde ut selv i svært tøffe situasjoner.",
-    53,
-    62,
-    5.8,
-    9
+    "større",
+    "Vedvarende driv: Å arbeide mot noe større enn oss selv gir en dyp tilfredsstillelse.",
+    149,
+    157,
+    5.76,
+    8
    ],
    [
     "hver",
@@ -89815,54 +91321,134 @@
     224,
     232,
     5.73,
+    8
+   ],
+   [
+    "skaper",
+    "mens andre vil at vi selv skaper mening gjennom våre handlinger.",
+    34,
+    40,
+    5.03,
     7
    ],
    [
-    "dagene",
-    "De fyller dagene våre med retning og mening.",
-    121,
-    127,
-    4.68,
+    "andre",
+    "Kanskje har du, som mange andre, spurt deg selv: Hva er egentlig meningen med livet?",
+    11,
+    20,
+    5.6,
+    5
+   ],
+   [
+    "eksempel",
+    "Læring av norsk: Et eksempel på meningsfulle mål.",
+    197,
+    203,
+    5.46,
+    5
+   ],
+   [
+    "både",
+    "Dette kan være en stor utfordring som krever både tid og innsats, men la oss se på hva prosessen kan gi deg:",
+    216,
+    225,
+    5.76,
+    4
+   ],
+   [
+    "kraft",
+    "Mål setter en kurs for livet, gir oss kraft til å takle motgang og fyller dagene med mening.",
+    378,
+    386,
+    4.78,
     2
    ],
    [
-    "gave",
-    "Dette minner oss på at det vi er gode på – vår «gave» – får størst betydning når den deles med andre.",
-    396,
-    405,
-    4.63,
+    "bestemmer",
+    "Tenk deg at du bestemmer deg for å kunne snakke og forstå norsk flytende.",
+    210,
+    217,
+    4.64,
     2
    ],
    [
-    "tydelige",
-    "Nøkkelidéer å ta med seg Sett deg tydelige mål – både kortsiktige og langsiktige – for å gi livet retning.",
-    429,
-    438,
-    4.18,
-    1
+    "formål",
+    "Mange filosofer har pekt på at ekte lykke kommer av å vie seg til et verdig formål.",
+    156,
+    164,
+    4.61,
+    2
    ],
    [
-    "ferdigheter",
-    "innsatsen din omdannes til ferdigheter og kunnskap.",
-    347,
-    353,
+    "krever",
+    "Dette kan være en stor utfordring som krever både tid og innsats, men la oss se på hva prosessen kan gi deg:",
+    216,
+    225,
+    4.6,
+    2
+   ],
+   [
+    "oppleve",
+    "Når du tar ansvar for egne mål og jobber målrettet mot dem, vil du oppleve at livet fylles av retning, glød og mening.",
+    482,
+    493,
+    4.57,
+    2
+   ],
+   [
+    "betyr",
+    "I praksis betyr dette at et mål fungerer som en ledestjerne i livet.",
+    163,
+    170,
+    4.54,
+    2
+   ],
+   [
+    "oppsummering",
+    "Oppsummering og avsluttende budskap. Vi har sett at spørsmålet om meningen med livet ofte leder oss til viktigheten av mål og retning.",
+    366,
+    379,
     4.15,
     1
    ],
    [
-    "driv",
-    "Vedvarende driv: Å arbeide mot noe større enn oss selv gir en dyp tilfredsstillelse.",
-    149,
-    157,
-    3.56,
+    "fellesskap",
+    "bygge fellesskap eller skape noe vakkert.",
+    417,
+    422,
+    4.1,
     1
    ],
    [
-    "hukommelsen",
-    "Du vil begynne å merke at hjernen aktiveres på nye måter – du løser språkpuslespill, forbedrer hukommelsen og utvikler selvtillit for hver n",
-    262,
-    275,
-    3.52,
+    "drømme",
+    "Ha modet til å drømme stort, men sett delmål som gjør drømmen håndgripelig.",
+    476,
+    483,
+    4.09,
+    1
+   ],
+   [
+    "strekke",
+    "**Du skaper selv meningen med ditt liv ved å ha mål å strekke deg etter!**",
+    494,
+    501,
+    4.09,
+    1
+   ],
+   [
+    "motiv",
+    "Selv det mest motiverende motiv mangler effekt uten en klar retning – som John F. Kennedy påpekte:",
+    96,
+    103,
+    4.08,
+    1
+   ],
+   [
+    "stolthet",
+    "Når du først begynner å forstå en norsk setning eller nikke med i en samtale, kjenner du et lite glimt av glede og stolthet.",
+    284,
+    294,
+    4.08,
     1
    ],
    [
@@ -89874,11 +91460,43 @@
     1
    ],
    [
-    "streber",
-    "Det betyr at mens du streber mot dine egne mål, kan du samtidig bidra til noe større enn deg selv.",
-    404,
-    412,
-    2.97,
+    "universell",
+    "I stedet for å lete etter én universell mening, kan vi skape mening ved å sette oss klare mål og ta steg mot dem.",
+    66,
+    75,
+    3.5,
+    1
+   ],
+   [
+    "mestring",
+    "Hver gang du mestrer en setning eller forstår en samtale, opplever du mestring.",
+    242,
+    250,
+    3.48,
+    1
+   ],
+   [
+    "motiverende",
+    "Selv det mest motiverende motiv mangler effekt uten en klar retning – som John F. Kennedy påpekte:",
+    96,
+    103,
+    3.47,
+    1
+   ],
+   [
+    "skriving",
+    "- Variasjon: Bruk både lytting, lesing, skriving og tale.",
+    316,
+    324,
+    3.46,
+    1
+   ],
+   [
+    "svært",
+    "Han viste at det er meningen med livet som gir oss krefter til å holde ut selv i svært tøffe situasjoner.",
+    53,
+    62,
+    3.43,
     1
    ],
    [
@@ -89890,6 +91508,30 @@
     1
    ],
    [
+    "vedvarende",
+    "Vedvarende driv: Å arbeide mot noe større enn oss selv gir en dyp tilfredsstillelse.",
+    149,
+    157,
+    2.91,
+    1
+   ],
+   [
+    "eksistensielle",
+    "Dette er ett av de store, eksistensielle spørsmålene vi mennesker har grublet over i alle tider.",
+    19,
+    28,
+    2.9,
+    1
+   ],
+   [
+    "streber",
+    "Det betyr at mens du streber mot dine egne mål, kan du samtidig bidra til noe større enn deg selv.",
+    404,
+    412,
+    2.86,
+    1
+   ],
+   [
     "nikke",
     "Når du først begynner å forstå en norsk setning eller nikke med i en samtale, kjenner du et lite glimt av glede og stolthet.",
     284,
@@ -89898,32 +91540,26 @@
     1
    ],
    [
-    "omdannes",
-    "innsatsen din omdannes til ferdigheter og kunnskap.",
-    347,
-    353,
-    2.85,
-    1
-   ],
-   [
-    "oppsummerte",
-    "Viktor Frankl, psykiateren som overlevde Holocaust, oppsummerte det slik:",
-    39,
-    46,
-    2.84,
+    "ingensteds",
+    "å være overalt er å være ingensteds.",
+    179,
+    184,
+    2.81,
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.07424812030075188,
+  "vocv": 2,
   "tx": "Formålet med menneskelivet. Hva er meningen med livet? Kanskje har du, som mange andre, spurt deg selv: Hva er egentlig meningen med livet? Dette er ett av de store, eksistensielle spørsmålene vi mennesker har grublet over i alle tider. Filosofer, forfattere og tenkere har gitt ulike svar – noen mener det handler om å søke lykke eller kjærlighet, mens andre vil at vi selv skaper mening gjennom våre handlinger. Viktor Frankl, psykiateren som overlevde Holocaust, oppsummerte det slik: «Livet blir aldri uutholdelig av omstendigheter, men bare av mangel på mening og hensikt.» Han viste at det er meningen med livet som gir oss krefter til å holde ut selv i svært tøffe situasjoner. Å finne denne meningen kan virke vanskelig, men her ligger nøkkelen: I stedet for å lete etter én universell mening, kan vi skape mening ved å sette oss klare mål og ta steg mot dem. Betydningen av mål og retning: Et tydelig mål gir livet retning. Som Friedrich Nietzsche en gang sa: Den som har et hvorfor å leve, kan tåle nesten hva som helst. Når vi vet hvorfor vi gjør det vi gjør, styrker det motet og utholdenheten vår. Selv det mest motiverende motiv mangler effekt uten en klar retning – som John F. Kennedy påpekte: «Anstrengelser og mot er ikke nok uten mål og retning.» Hvorfor er da mål så viktig? La oss se på noen sentrale fordeler ved å ha klare mål: Motivasjon: Mål gir oss en grunn til å stå opp om morgenen. De fyller dagene våre med retning og mening. Fokus: Med et konkret mål vet vi hva vi skal rette innsatsen mot. Vi unngår å kaste bort tid på ting som ikke bygger oss opp. Fremgang: Når vi når delmål underveis, får vi mestringsfølelse. Dette bekrefter at vi er på rett vei og gir energi til å fortsette. Vedvarende driv: Å arbeide mot noe større enn oss selv gir en dyp tilfredsstillelse. Mange filosofer har pekt på at ekte lykke kommer av å vie seg til et verdig formål. I praksis betyr dette at et mål fungerer som en ledestjerne i livet. Uten mål kan vi fort føle oss fortapt, som Michel de Montaigne advarte: «Den sjel som ikke har noe fast mål i livet, er fortapt; å være overalt er å være ingensteds. Med andre ord: Har du ingenting konkret å styre mot, kan hverdagens krav virke meningsløse. Derfor er det å finne sin retning – sitt «hvorfor» – så utrolig viktig. Læring av norsk: Et eksempel på meningsfulle mål. La oss ta et helt konkret eksempel på hvordan et mål kan gi mening til livet: Å lære seg norsk. Tenk deg at du bestemmer deg for å kunne snakke og forstå norsk flytende. Dette kan være en stor utfordring som krever både tid og innsats, men la oss se på hva prosessen kan gi deg: Du setter deg delmål, for eksempel å lære 5-10 nye ord hver dag. Du bruker tid på å lese en enkel artikkel eller se en kort video på norsk. Du øver deg på å snakke med en venn, en lærer eller til og med deg selv. Hver gang du mestrer en setning eller forstår en samtale, opplever du mestring. Disse små stegene hver dag bygger opp under et større mål. Det å følge en slik plan skaper motivasjon: Du får en klar retning for læringen din. Du vil begynne å merke at hjernen aktiveres på nye måter – du løser språkpuslespill, forbedrer hukommelsen og utvikler selvtillit for hver nye ferdighet. La oss trekke pusten: Læringsreisen kan sammenlignes med livet for øvrig – begge krever tålmodighet og konsekvent innsats. Når du først begynner å forstå en norsk setning eller nikke med i en samtale, kjenner du et lite glimt av glede og stolthet. Denne mestringsfølelsen blir en følelse av mening. Hvert skritt fremover, om det er stort eller lite, gjør at livet føles mer oppfylt. Eksempel på tiltak når du lærer norsk: - Daglig praksis: Lær noen nye ord, les en kort tekst eller hør på norsk radio i 15 minutter. - Variasjon: Bruk både lytting, lesing, skriving og tale. Utfordre deg selv med noe spennende hver uke. - Feiring: Gi deg selv en liten belønning når du når et delmål. Kanskje en god kopp kaffe eller en pause til en norsk sang. Gjennom denne prosessen ser du tydelig fremgang. Dette gir en praktisk mening til målet ditt. innsatsen din omdannes til ferdigheter og kunnskap. Å lære norsk handler ikke bare om språk i seg selv– det handler om å bevise at du kan nå det du bestemmer deg for. Det er en påminnelse om at du har kontroll over livet ditt når du gir det et fokus. Oppsummering og avsluttende budskap. Vi har sett at spørsmålet om meningen med livet ofte leder oss til viktigheten av mål og retning. Mål setter en kurs for livet, gir oss kraft til å takle motgang og fyller dagene med mening. Som Pablo Picasso påpekte: «Meningen med livet er å finne gaven din. Hensikten med livet er å gi den bort.» Dette minner oss på at det vi er gode på – vår «gave» – får størst betydning når den deles med andre. Det betyr at mens du streber mot dine egne mål, kan du samtidig bidra til noe større enn deg selv. Kanskje finner du en måte å bruke det du lærer (for eksempel norsk) til å hjelpe andre, bygge fellesskap eller skape noe vakkert. På denne måten skaper du en positiv sirkel av mening: Dine mål blir til gavene du gir tilbake til verden. Nøkkelidéer å ta med seg Sett deg tydelige mål – både kortsiktige og langsiktige – for å gi livet retning. Del opp målene i konkrete steg og merk fremgangen underveis. Hver lærdom er et bevis på at du beveger deg fremover. Se på utfordringer som muligheter til å vokse. Når du mestrer noe du trodde var vanskelig, vokser både selvtillit og mening. Husk at ekte tilfredshet ofte kommer når du bruker dine evner til noe du tror på. La din «gave» blomstre gjennom målene du setter. Til slutt: Gi mening til hver dag. Ha modet til å drømme stort, men sett delmål som gjør drømmen håndgripelig. Når du tar ansvar for egne mål og jobber målrettet mot dem, vil du oppleve at livet fylles av retning, glød og mening. Lykke til på veien videre – og husk: **Du skaper selv meningen med ditt liv ved å ha mål å strekke deg etter!** Takk for at du fulgte med. Lykke til med dine mål og meningen du vil skape i livet ditt!",
   "gist": "w",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.07424812030075188
+  "src": "cc"
  },
  "IQsn36Qjr78": {
   "channel": "Norwegian Connect",
   "lang": "no",
-  "checked": "2026-11-25T02:54:59+00:00",
+  "checked": "2026-12-01T22:08:41+00:00",
   "title": "Legenden Om De Syv Søstre | Norwegian Connect",
   "duration": 273,
   "published": "20250310",
@@ -89945,28 +91581,36 @@
     2
    ],
    [
-    "sitt",
-    "Hestmannen, sønnen til Vågakallen, hadde forlatt hjemmet sitt på jakt etter eventyr.",
-    122,
-    133,
-    5.74,
-    2
-   ],
-   [
-    "står",
-    "ble også forvandlet og står nå som en rytter som ser sørover mot søstrene.",
-    201,
-    210,
-    5.71,
-    2
-   ],
-   [
     "lenge",
     "lenge før menneskene bosatte seg der.",
     30,
     36,
     5.69,
     2
+   ],
+   [
+    "fortsatt",
+    "Hestmannen, som fortsatt jaget dem, ble også forvandlet og står nå som en rytter som ser sørover mot søstrene.",
+    197,
+    210,
+    5.65,
+    2
+   ],
+   [
+    "hatten",
+    "Den magiske hatten, som falt til bakken med pilen sittende fast i den,",
+    218,
+    226,
+    5.6,
+    2
+   ],
+   [
+    "søstrene",
+    "mistet de syv søstrene tidsbegrepet og befant seg langt hjemmefra.",
+    103,
+    111,
+    4.53,
+    8
    ],
    [
     "syv",
@@ -89985,20 +91629,20 @@
     2
    ],
    [
-    "kysten",
-    "men sammen utgjorde de et slående syn der de vandret langs kysten.",
-    64,
-    72,
-    4.37,
+    "fjell",
+    "et berømt fjell med et karakteristisk hull tvers gjennom,",
+    233,
+    239,
+    4.62,
     2
    ],
    [
-    "søstrene",
-    "mistet de syv søstrene tidsbegrepet og befant seg langt hjemmefra.",
-    103,
-    111,
-    3.89,
-    6
+    "pilen",
+    "Trollkongen av Sømna grep inn og kastet sin magiske hatt for å blokkere pilen.",
+    165,
+    174,
+    3.71,
+    4
    ],
    [
     "skjønnhet",
@@ -90009,19 +91653,19 @@
     2
    ],
    [
-    "magiske",
-    "Trollkongen av Sømna grep inn og kastet sin magiske hatt for å blokkere pilen.",
-    165,
-    174,
+    "troll",
+    "Selv om de var troll, var de ulik alle andre.",
+    51,
+    58,
     4.09,
     2
    ],
    [
-    "hatten",
-    "Den magiske hatten, som falt til bakken med pilen sittende fast i den,",
-    218,
-    226,
-    4.06,
+    "bad",
+    "Måneskinnet glitret på vannet, og de kunne ikke motstå fristelsen til å ta et bad.",
+    110,
+    120,
+    3.96,
     2
    ],
    [
@@ -90029,15 +91673,7 @@
     "På et øyeblikk ble de forvandlet til stein,",
     188,
     193,
-    3.59,
-    3
-   ],
-   [
-    "pilen",
-    "Trollkongen av Sømna grep inn og kastet sin magiske hatt for å blokkere pilen.",
-    165,
-    174,
-    3.16,
+    3.31,
     3
    ],
    [
@@ -90045,19 +91681,11 @@
     "Måneskinnet glitret på vannet, og de kunne ikke motstå fristelsen til å ta et bad.",
     110,
     120,
-    2.02,
+    2.84,
     2
    ]
   ],
   "kx": [
-   [
-    "fortsatt",
-    "Hestmannen, som fortsatt jaget dem, ble også forvandlet og står nå som en rytter som ser sørover mot søstrene.",
-    197,
-    210,
-    5.65,
-    2
-   ],
    [
     "kjent",
     "som var kjent for sin visdom og skjønnhet,",
@@ -90067,27 +91695,91 @@
     2
    ],
    [
-    "sendte",
-    "Han sendte dem til jomfruen av Leka, Lekamøya,",
-    79,
-    86,
-    4.79,
-    1
+    "lang",
+    "En kveld, etter en lang dag med utforskning av kystklippene sammen med Lekamøya,",
+    95,
+    104,
+    5.39,
+    2
    ],
    [
-    "kastet",
+    "står",
+    "ble også forvandlet og står nå som en rytter som ser sørover mot søstrene.",
+    201,
+    210,
+    5.3,
+    2
+   ],
+   [
+    "sittende",
+    "Den magiske hatten, som falt til bakken med pilen sittende fast i den,",
+    218,
+    226,
+    5.09,
+    2
+   ],
+   [
+    "unge",
+    "men begge slet med å holde styr på sine unge.",
+    41,
+    47,
+    4.88,
+    2
+   ],
+   [
+    "langs",
+    "men sammen utgjorde de et slående syn der de vandret langs kysten.",
+    64,
+    72,
+    4.86,
+    2
+   ],
+   [
+    "fange",
+    "satte han av gårde for å fange henne.",
+    151,
+    156,
+    4.54,
+    2
+   ],
+   [
+    "rike",
+    "Ifølge den lokale turistforeningen i Helgeland var fjellene og dalene i Norge en gang trollenes rike,",
+    21,
+    31,
+    4.52,
+    2
+   ],
+   [
+    "magiske",
     "Trollkongen av Sømna grep inn og kastet sin magiske hatt for å blokkere pilen.",
     165,
     174,
+    4.23,
+    2
+   ],
+   [
+    "helt",
+    "Lekamøya kom seg helt til fylkesgrensen og står nå på en øy i Trøndelag.",
+    209,
+    219,
     4.78,
     1
    ],
    [
-    "natten",
-    "Den natten vandret han langs kysten og fikk øye på henne og søstrene mens de badet i måneskinnet.",
-    139,
-    149,
-    4.78,
+    "beskyttet",
+    "Dette beskyttet i første omgang Lekamøya og søstrene,",
+    173,
+    180,
+    4.75,
+    1
+   ],
+   [
+    "ansvarlige",
+    "slik at hun kunne oppdra dem til å bli ansvarlige unge kvinner.",
+    88,
+    96,
+    4.73,
     1
    ],
    [
@@ -90099,11 +91791,43 @@
     2
    ],
    [
-    "mektige",
-    "Blant de mektige trollkongene var Suliskongen og Vågakallen,",
-    35,
-    42,
+    "kysten",
+    "men sammen utgjorde de et slående syn der de vandret langs kysten.",
+    64,
+    72,
+    3.63,
+    2
+   ],
+   [
+    "styr",
+    "men begge slet med å holde styr på sine unge.",
+    41,
+    47,
     4.18,
+    1
+   ],
+   [
+    "stanse",
+    "Søstrene flyktet, men Hestmannen var raskt etter dem og gjorde seg klar til å skyte en pil for å stanse Lekamøya.",
+    155,
+    166,
+    4.17,
+    1
+   ],
+   [
+    "personlighet",
+    "Hver søster hadde en unik skjønnhet og en særegen personlighet,",
+    57,
+    65,
+    4.15,
+    1
+   ],
+   [
+    "slet",
+    "men begge slet med å holde styr på sine unge.",
+    41,
+    47,
+    4.13,
     1
    ],
    [
@@ -90123,27 +91847,35 @@
     1
    ],
    [
+    "nordlige",
+    "urørlig, og skuer ut over sitt nordlige rike.",
+    250,
+    256,
+    3.43,
+    1
+   ],
+   [
+    "svært",
+    "Faren deres var svært beskyttende og forbød dem å være ute etter mørkets frembrudd.",
+    71,
+    80,
+    3.43,
+    1
+   ],
+   [
+    "befant",
+    "mistet de syv søstrene tidsbegrepet og befant seg langt hjemmefra.",
+    103,
+    111,
+    3.42,
+    1
+   ],
+   [
     "særegen",
     "Hver søster hadde en unik skjønnhet og en særegen personlighet,",
     57,
     65,
     3.42,
-    1
-   ],
-   [
-    "fristelsen",
-    "Måneskinnet glitret på vannet, og de kunne ikke motstå fristelsen til å ta et bad.",
-    110,
-    120,
-    3.39,
-    1
-   ],
-   [
-    "dalene",
-    "Ifølge den lokale turistforeningen i Helgeland var fjellene og dalene i Norge en gang trollenes rike,",
-    21,
-    31,
-    2.83,
     1
    ],
    [
@@ -90155,35 +91887,53 @@
     1
    ],
    [
-    "skuer",
-    "urørlig, og skuer ut over sitt nordlige rike.",
-    250,
-    256,
-    2.77,
+    "fristelsen",
+    "Måneskinnet glitret på vannet, og de kunne ikke motstå fristelsen til å ta et bad.",
+    110,
+    120,
+    2.8,
     1
    ],
    [
-    "nattehimmelen",
-    "en påminnelse om pilen som en gang fløy gjennom nattehimmelen.",
-    238,
-    246,
-    2.74,
+    "glitret",
+    "Måneskinnet glitret på vannet, og de kunne ikke motstå fristelsen til å ta et bad.",
+    110,
+    120,
+    2.62,
     1
    ],
    [
-    "soloppgangen",
-    "men soloppgangen skulle få det siste ordet.",
-    179,
-    185,
-    2.72,
+    "morgengryet",
+    "Idet morgengryet nærmet seg, satte han av gårde for å fange henne.",
+    148,
+    156,
+    2.59,
+    1
+   ],
+   [
+    "fjellkjede",
+    "{fjellkjede - Sandnessjøen} Det finnes forskjellige varianter av myten som har utviklet seg over tid.",
+    4,
+    22,
+    2.48,
+    1
+   ],
+   [
+    "iakttatt",
+    "Men de ble iakttatt. Hestmannen, sønnen til Vågakallen, hadde forlatt hjemmet sitt på jakt etter eventyr.",
+    119,
+    133,
+    2.42,
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.16621983914209115,
+  "vocv": 2,
   "tx": "Legenden om De Syv Søstre. {fjellkjede - Sandnessjøen} Det finnes forskjellige varianter av myten som har utviklet seg over tid. Ifølge den lokale turistforeningen i Helgeland var fjellene og dalene i Norge en gang trollenes rike, lenge før menneskene bosatte seg der. Blant de mektige trollkongene var Suliskongen og Vågakallen, men begge slet med å holde styr på sine unge. Suliskongen hadde syv vakre døtre. Selv om de var troll, var de ulik alle andre. Hver søster hadde en unik skjønnhet og en særegen personlighet, men sammen utgjorde de et slående syn der de vandret langs kysten. Faren deres var svært beskyttende og forbød dem å være ute etter mørkets frembrudd. Han sendte dem til jomfruen av Leka, Lekamøya, som var kjent for sin visdom og skjønnhet, slik at hun kunne oppdra dem til å bli ansvarlige unge kvinner. En kveld, etter en lang dag med utforskning av kystklippene sammen med Lekamøya, mistet de syv søstrene tidsbegrepet og befant seg langt hjemmefra. Måneskinnet glitret på vannet, og de kunne ikke motstå fristelsen til å ta et bad. Men de ble iakttatt. Hestmannen, sønnen til Vågakallen, hadde forlatt hjemmet sitt på jakt etter eventyr. Han hadde lenge næret et hemmelig ønske om å vinne Lekamøya. Den natten vandret han langs kysten og fikk øye på henne og søstrene mens de badet i måneskinnet. Idet morgengryet nærmet seg, satte han av gårde for å fange henne. Søstrene flyktet, men Hestmannen var raskt etter dem og gjorde seg klar til å skyte en pil for å stanse Lekamøya. Trollkongen av Sømna grep inn og kastet sin magiske hatt for å blokkere pilen. Dette beskyttet i første omgang Lekamøya og søstrene, men soloppgangen skulle få det siste ordet. De syv søstrene ble fanget av lyset. På et øyeblikk ble de forvandlet til stein, frosset for alltid i sin flukt. Hestmannen, som fortsatt jaget dem, ble også forvandlet og står nå som en rytter som ser sørover mot søstrene. Lekamøya kom seg helt til fylkesgrensen og står nå på en øy i Trøndelag. Den magiske hatten, som falt til bakken med pilen sittende fast i den, ble også forvandlet til stein. I dag er denne hatten kjent som Torghatten, et berømt fjell med et karakteristisk hull tvers gjennom, en påminnelse om pilen som en gang fløy gjennom nattehimmelen. Vågakallen sitter fortsatt høyt oppe i Lofoten, urørlig, og skuer ut over sitt nordlige rike.",
   "gist": "w",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.16621983914209115
+  "src": "cc"
  },
  "vB9YtC2alw0": {
   "channel": "Norwegian Connect",
@@ -90453,7 +92203,7 @@
  "iMJsjxSefv8": {
   "channel": "Erlend - Way 2 Norway",
   "lang": "no",
-  "checked": "2026-11-25T04:34:57+00:00",
+  "checked": "2026-12-01T22:15:23+00:00",
   "title": "Learn Norwegian - Beginner Story A0 Part 2",
   "duration": 448,
   "published": "20250425",
@@ -90483,27 +92233,27 @@
     19
    ],
    [
+    "jobber",
+    "music. Hun jobber på et kontor i byen.",
+    126,
+    136,
+    5.29,
+    7
+   ],
+   [
     "jobb",
     "stop. Hun tar bussen til jobb. She takes",
     112,
     119,
     5.56,
-    4
-   ],
-   [
-    "tur",
-    "Etter lunsj går hun en liten tur. After",
-    152,
-    160,
-    5.24,
-    4
+    6
    ],
    [
     "bussen",
     "stop. Hun tar bussen til jobb. She takes",
     112,
     119,
-    4.64,
+    4.59,
     6
    ],
    [
@@ -90515,19 +92265,19 @@
     5
    ],
    [
+    "kontor",
+    "music. Hun jobber på et kontor i byen.",
+    126,
+    136,
+    4.47,
+    5
+   ],
+   [
     "that",
     "sammen. And here is the story two that",
     14,
     22,
     4.51,
-    4
-   ],
-   [
-    "poster",
-    "kontoret skriver hun e-poster og snakker",
-    135,
-    141,
-    4.21,
     4
    ],
    [
@@ -90579,20 +92329,28 @@
     10
    ],
    [
-    "bus",
-    "bus stop. Hun tar bussen til jobb. She takes",
-    110,
-    119,
-    3.41,
-    9
-   ],
-   [
     "lunch",
     "12 spiser hun lunch. At 12 o she eats",
     146,
     153,
     3.56,
     7
+   ],
+   [
+    "goes",
+    "gets up and goes to the bathroom. Hun",
+    75,
+    84,
+    3.13,
+    6
+   ],
+   [
+    "bus",
+    "bus stop. Hun tar bussen til jobb. She takes",
+    110,
+    119,
+    2.11,
+    9
    ],
    [
     "went",
@@ -90603,11 +92361,213 @@
     4
    ],
    [
+    "bed",
+    "to bed at 1000. Ok. Det var historien om Anna. Nå",
+    178,
+    189,
+    2.13,
+    4
+   ],
+   [
     "questions",
     "and then there will be questions after",
     55,
     63,
     2.79,
+    3
+   ]
+  ],
+  "kx": [
+   [
+    "spiser",
+    "Hun spiser brød med ost og drikker",
+    94,
+    102,
+    5.2,
+    6
+   ],
+   [
+    "historien",
+    "jeg skal lese historien norsk og engelsk",
+    35,
+    44,
+    5.14,
+    6
+   ],
+   [
+    "spørsmål",
+    "fortid og så kommer det noen spørsmål.",
+    43,
+    51,
+    5.43,
+    4
+   ],
+   [
+    "hører",
+    "work. På bussen hører hun på musikk.",
+    118,
+    127,
+    5.42,
+    4
+   ],
+   [
+    "lagde",
+    "face. Etterpå lagde hun frokost. After",
+    214,
+    223,
+    5.39,
+    4
+   ],
+   [
+    "skriver",
+    "kontoret skriver hun e-poster og snakker",
+    135,
+    141,
+    5.25,
+    4
+   ],
+   [
+    "våkner",
+    "let's go. Anna våkner klokken 7. Anna",
+    62,
+    71,
+    4.46,
+    4
+   ],
+   [
+    "brød",
+    "Hun spiser brød med ost og drikker",
+    94,
+    102,
+    4.67,
+    3
+   ],
+   [
+    "lunsj",
+    "Etter lunsj går hun en liten tur. After",
+    152,
+    160,
+    4.53,
+    3
+   ],
+   [
+    "frokost",
+    "frokost. After that, she makes breakfast.",
+    89,
+    99,
+    4.4,
+    3
+   ],
+   [
+    "ost",
+    "Hun spiser brød med ost og drikker",
+    94,
+    102,
+    4.31,
+    3
+   ],
+   [
+    "kaffe",
+    "kaffe. She eats bread with cheese and",
+    98,
+    108,
+    4.74,
+    2
+   ],
+   [
+    "home",
+    "After work, she goes home again. Hjemme lager hun middag og ser på",
+    163,
+    175,
+    4.1,
+    4
+   ],
+   [
+    "klokken",
+    "let's go. Anna våkner klokken 7. Anna",
+    62,
+    71,
+    3.97,
+    4
+   ],
+   [
+    "klok",
+    "dinner and watched TV. Hun la seg klok",
+    287,
+    295,
+    3.95,
+    4
+   ],
+   [
+    "story",
+    "sammen. And here is the story two that",
+    14,
+    22,
+    3.92,
+    4
+   ],
+   [
+    "way",
+    "Way to Norway. Hello and welcome back",
+    3,
+    10,
+    3.87,
+    4
+   ],
+   [
+    "two",
+    "sammen. And here is the story two that",
+    14,
+    22,
+    3.81,
+    4
+   ],
+   [
+    "through",
+    "we're going to work through. Husk å les",
+    17,
+    27,
+    3.48,
+    4
+   ],
+   [
+    "going",
+    "we're going to work through. Husk å les",
+    17,
+    27,
+    3.4,
+    3
+   ],
+   [
+    "cheese",
+    "kaffe. She eats bread with cheese and",
+    98,
+    108,
+    3.2,
+    3
+   ],
+   [
+    "breakfast",
+    "breakfast. Hun spiser brød med ost og drikker",
+    92,
+    102,
+    3.08,
+    3
+   ],
+   [
+    "stories",
+    "we have read the two short stories. Ok,",
+    58,
+    69,
+    3.08,
+    3
+   ],
+   [
+    "we're",
+    "we're going to work through. Husk å les",
+    17,
+    27,
+    3.05,
     3
    ],
    [
@@ -90625,72 +92585,6 @@
     108,
     2.65,
     3
-   ]
-  ],
-  "kx": [
-   [
-    "spiser",
-    "Hun spiser brød med ost og drikker",
-    94,
-    102,
-    4.97,
-    4
-   ],
-   [
-    "klokken",
-    "let's go. Anna våkner klokken 7. Anna",
-    62,
-    71,
-    4.84,
-    4
-   ],
-   [
-    "lunsj",
-    "Etter lunsj går hun en liten tur. After",
-    152,
-    160,
-    4.53,
-    3
-   ],
-   [
-    "kontor",
-    "music. Hun jobber på et kontor i byen.",
-    126,
-    136,
-    4.47,
-    3
-   ],
-   [
-    "home",
-    "After work, she goes home again. Hjemme lager hun middag og ser på",
-    163,
-    175,
-    4.1,
-    4
-   ],
-   [
-    "klok",
-    "dinner and watched TV. Hun la seg klok",
-    287,
-    295,
-    3.95,
-    4
-   ],
-   [
-    "goes",
-    "gets up and goes to the bathroom. Hun",
-    75,
-    84,
-    3.13,
-    6
-   ],
-   [
-    "bed",
-    "to bed at 1000. Ok. Det var historien om Anna. Nå",
-    178,
-    189,
-    3.55,
-    4
    ],
    [
     "teeth",
@@ -90707,13 +92601,31 @@
     108,
     2.07,
     3
+   ],
+   [
+    "dinner",
+    "TV. At home she makes dinner and watches",
+    170,
+    179,
+    2.78,
+    2
+   ],
+   [
+    "ate",
+    "brød med ost og drakk kaffe. She ate",
+    222,
+    229,
+    2.19,
+    2
    ]
   ],
+  "kxv": 2,
+  "voc": 0.30445544554455445,
+  "vocv": 2,
   "tx": "Hei og velkommen igjen. Det er en fra Way to Norway. Hello and welcome back again. It's en from Way to Norway. Og her er historie 2 som vi skal jobbe med sammen. And here is the story two that we're going to work through. Husk å les og lytt mange ganger for å lære best. Remember to listen and read many times to learn in the best possible way. So jeg skal lese historien norsk og engelsk sammen. Så skal vi lese samme historie i fortid og så kommer det noen spørsmål. I will read the story first in the present tense, then in the past tense, and then there will be questions after we have read the two short stories. Ok, let's go. Anna våkner klokken 7. Anna wakes up at 7:00. Hun står opp og går på badet. She gets up and goes to the bathroom. Hun pser tennene og vasker ansiktet. She brushes her teeth and washes her face. Etterpå lager hun frokost. After that, she makes breakfast. Hun spiser brød med ost og drikker kaffe. She eats bread with cheese and drinks coffee. Klokken 8 går hun til bussholdplassen. At 8:00 she goes to the bus stop. Hun tar bussen til jobb. She takes the bus to work. På bussen hører hun på musikk. On the bus, she listens to music. Hun jobber på et kontor i byen. She works at an office in the city. På kontoret skriver hun e-poster og snakker med kollegaer. At the office, she writes emails and talks with colleagues. Kloken 12 spiser hun lunch. At 12 o she eats lunch. Etter lunsj går hun en liten tur. After lunch, she takes a small walk. Etter jobben drar hun hjem igjen. After work, she goes home again. Hjemme lager hun middag og ser på TV. At home she makes dinner and watches TV. Hun legger seg kloken 10. She goes to bed at 1000. Ok. Det var historien om Anna. Nå skal vi høre den samme historien i kort tid. That was the story of Anna. And now we're going to read through the same story but in the past tense. Anna våknet klokken 7. Anna woke up at 7 o Hun sto opp og gikk på badet. She got up and went to the bathroom. Hun pusset tennene og vasket ansiktet. She brushed her teeth and washed her face. Etterpå lagde hun frokost. After that, she made breakfast. Hun spiste brød med ost og drakk kaffe. She ate bread with cheese and drank coffee. Klokken gikk hun til bussholderplassen. At 8:00 she walked to the bus stop. Hun tok bussen til jobb. She took the bus to work. På bussen hørte hun på musikk. On the bus, she listened to music. Hun jobbet på et kontor i byen. She worked at an office in the city. På kontoret skrev hun e-poster og snakket med kollegaer. At the office she wrote emails and talked with colleagues. Kloken 12 spiste hun lunch. At 1200 she ate lunch. Etter lunsj gikk hun en liten tur. After lunch, she went for a short walk. Etter jobben dro hjem igjen. After work, she went home again. Hjemme lagde hun middag og så på TV. At home she made dinner and watched TV. Hun la seg klok 10. She went to bed at 1000. Ok, veldig bra jobbet. Vi har lest to historier og nå skal vi se på spørsmålene. Ok, well done. We read two stories. Now we're going to have a look and go through the questions. Så spørsmål og svar, questions and answers. Spørsmål 1. Våkner Anna klok 7? Question one, does Anna wake up at 7? Ja, hun våkner klok 7. Yes, she wakes up at 7. Pusser hun håret? Does she brush her hair? Nei, hun pusser tennene. No, she brushes her teeth. Hva spiser hun til frokost? What does she eat for breakfast? Hun spiser brød med ost. She eats bread with cheese. Tar hun taxi til jobb? Does she take a taxi to work? Nei, hun går til bussholdeplassen. No, she walks to the bus stop. Hvordan drar hun til jobb? How does she go to work? Hun tar bussen. She takes the bus. Hva gjør hun på bussen? What does she do on the bus? Hun hører på musikk. Jobber hun på et sykehus? Does she work at a hospital? Nei, hun jobber på et kontor. No, she works at an office. Skriver hun e-poster eller brev? Does she write emails or letters? Hun skriver e-poster. She writes emails. Går hun en tur etter lunsj? Does she go for a walk after lunch? Ja, hun går en liten tur. Yes, she goes for a small walk. Når legger hun seg? When does she go to bed? Hun legger seg klok 10. She goes to bed at 10. Ok, det var dagens episode. Veldig bra jobbet og vi ses i neste. Hvis dere vil ha mer læringsmateriale så er alt på Patreon Way to Norway. Very well done. We read through two short stories. Repeat them a lot to learn Norwegian fast. And if you need more material to study and repeat, go to the Patreon at to Norway link in bio.",
   "gist": "w",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.30445544554455445
+  "src": "auto"
  },
  "Uhi-iei_EDM": {
   "channel": "Ola Norwegian",

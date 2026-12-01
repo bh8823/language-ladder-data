@@ -31766,7 +31766,7 @@
  "9EYoBtsQceg": {
   "channel": "Learn Norwegian Now! (Lær Norsk Nå)",
   "lang": "no",
-  "checked": "2026-11-25T04:14:20+00:00",
+  "checked": "2026-12-01T21:56:30+00:00",
   "title": "Speed Limit on Small Road | Easy Norwegian",
   "duration": 174,
   "published": "20241106",
@@ -31785,7 +31785,15 @@
     30,
     38,
     5.23,
-    9
+    11
+   ],
+   [
+    "biler",
+    "Det er ganske smalt. Så hvis ... to biler kan ikke kjøre her, det er bare plass til én bil som kan kjøre framover her sånn.",
+    66,
+    75,
+    5.26,
+    5
    ],
    [
     "vei",
@@ -31804,14 +31812,6 @@
     4
    ],
    [
-    "altså",
-    "Det vi ser der er et fartsgrenseskilt. Altså fartsgrensa.",
-    24,
-    31,
-    5.52,
-    3
-   ],
-   [
     "møtes",
     "De må finne et sted hvor de kan møtes.",
     82,
@@ -31828,69 +31828,11 @@
     2
    ],
    [
-    "videoen",
-    "Hei alle sammen! I denne videoen tenkte jeg at vi kunne snakke kjapt om skilt.",
-    0,
-    8,
-    4.57,
-    2
-   ],
-   [
     "hvitt",
     "man kjører slik kjøreforholdene tillater. Så for eksempel i dag kan dere se at det er litt skodde, det er litt tåke, det er hvitt.",
     111,
     123,
     4.53,
-    2
-   ],
-   [
-    "grus",
-    "Altså, hvis vi ser her nede, så er det grus.",
-    49,
-    55,
-    3.86,
-    3
-   ],
-   [
-    "maksimalt",
-    "Det viser fartsgrensa, altså hvor kjapt det maksimalt er lov å kjøre.",
-    30,
-    38,
-    3.83,
-    3
-   ],
-   [
-    "skiltet",
-    "At vi kan snakke litt om skilt, og da tenkte jeg dette her skiltet her.",
-    7,
-    13,
-    3.97,
-    2
-   ],
-   [
-    "fartsgrensa",
-    "Det vi ser der er et fartsgrenseskilt. Altså fartsgrensa.",
-    24,
-    31,
-    2.38,
-    3
-   ]
-  ],
-  "kx": [
-   [
-    "biler",
-    "Det er ganske smalt. Så hvis ... to biler kan ikke kjøre her, det er bare plass til én bil som kan kjøre framover her sånn.",
-    66,
-    75,
-    4.94,
-    3
-   ],
-   [
-    "står",
-    "Her ser vi at det står 20. Det står 20 på skiltet.",
-    12,
-    20,
-    5.71,
     2
    ],
    [
@@ -31902,11 +31844,157 @@
     2
    ],
    [
+    "grus",
+    "Altså, hvis vi ser her nede, så er det grus.",
+    49,
+    55,
+    3.86,
+    4
+   ],
+   [
+    "maksimalt",
+    "Det viser fartsgrensa, altså hvor kjapt det maksimalt er lov å kjøre.",
+    30,
+    38,
+    3.83,
+    3
+   ],
+   [
     "kjapt",
     "Hei alle sammen! I denne videoen tenkte jeg at vi kunne snakke kjapt om skilt.",
     0,
     8,
-    4.29,
+    4.05,
+    2
+   ],
+   [
+    "skiltet",
+    "At vi kan snakke litt om skilt, og da tenkte jeg dette her skiltet her.",
+    7,
+    13,
+    3.99,
+    2
+   ],
+   [
+    "fartsgrensa",
+    "Det vi ser der er et fartsgrenseskilt. Altså fartsgrensa.",
+    24,
+    31,
+    3.07,
+    4
+   ],
+   [
+    "kjøreforholdene",
+    "Det går an på kjøreforholdene. Man må passe på at",
+    106,
+    112,
+    2.2,
+    2
+   ]
+  ],
+  "kx": [
+   [
+    "sånn",
+    "Det er ganske smalt. Så hvis ... to biler kan ikke kjøre her, det er bare plass til én bil som kan kjøre framover her sånn.",
+    66,
+    75,
+    5.6,
+    3
+   ],
+   [
+    "altså",
+    "Det vi ser der er et fartsgrenseskilt. Altså fartsgrensa.",
+    24,
+    31,
+    5.52,
+    3
+   ],
+   [
+    "mindre",
+    "Så, det gjør at man må være mer forsiktig, og kanskje til og med kjøre mindre enn 20 km/t.",
+    133,
+    142,
+    5.54,
+    2
+   ],
+   [
+    "ganske",
+    "Det er ganske smalt. Så hvis ... to biler kan ikke kjøre her, det er bare plass til én bil som kan kjøre framover her sånn.",
+    66,
+    75,
+    5.52,
+    2
+   ],
+   [
+    "snakke",
+    "Hei alle sammen! I denne videoen tenkte jeg at vi kunne snakke kjapt om skilt.",
+    0,
+    8,
+    5.46,
+    2
+   ],
+   [
+    "tenkte",
+    "Hei alle sammen! I denne videoen tenkte jeg at vi kunne snakke kjapt om skilt.",
+    0,
+    8,
+    5.41,
+    2
+   ],
+   [
+    "skodde",
+    "man kjører slik kjøreforholdene tillater. Så for eksempel i dag kan dere se at det er litt skodde, det er litt tåke, det er hvitt.",
+    111,
+    123,
+    4.63,
+    1
+   ],
+   [
+    "betyr",
+    "Det betyr ikke at man må kjøre 20 km/t. Man kan også kjøre seinere.",
+    98,
+    106,
+    4.54,
+    1
+   ],
+   [
+    "skifter",
+    "Det er ikke så god sikt. Så hvis jeg skifter kamera her så ser dere at det er ganske hvitt framfor her.",
+    122,
+    129,
+    4.53,
+    1
+   ],
+   [
+    "sikt",
+    "Det er ikke så god sikt. Så hvis jeg skifter kamera her så ser dere at det er ganske hvitt framfor her.",
+    122,
+    129,
+    4.51,
+    1
+   ],
+   [
+    "bred",
+    "Men hvis det er en veldig god vei, hvis det er en god og bred vei, det er plasser to biler,",
+    141,
+    148,
+    4.42,
+    1
+   ],
+   [
+    "framover",
+    "Det er ganske smalt. Så hvis ... to biler kan ikke kjøre her, det er bare plass til én bil som kan kjøre framover her sånn.",
+    66,
+    75,
+    4.37,
+    1
+   ],
+   [
+    "smale",
+    "Så 20 km/t er bare på sånne veldig smale, veldig små veier, som dere ser bak meg her.",
+    153,
+    163,
+    3.75,
     2
    ],
    [
@@ -31926,19 +32014,35 @@
     1
    ],
    [
+    "plasser",
+    "Men hvis det er en veldig god vei, hvis det er en god og bred vei, det er plasser to biler,",
+    141,
+    148,
+    4.1,
+    1
+   ],
+   [
+    "veier",
+    "Så 20 km/t er bare på sånne veldig smale, veldig små veier, som dere ser bak meg her.",
+    153,
+    163,
+    3.95,
+    1
+   ],
+   [
+    "asfalt",
+    "Balto ser også på grusen. Det er grus. Det er ikke asfalt. Det er grus.",
+    55,
+    61,
+    3.89,
+    1
+   ],
+   [
     "seinere",
     "Det betyr ikke at man må kjøre 20 km/t. Man kan også kjøre seinere.",
     98,
     106,
-    4.17,
-    1
-   ],
-   [
-    "fartsgrense",
-    "Da må man selvfølgelig være mer forsiktig. Og da er det også lavere fartsgrense.",
-    165,
-    172,
-    3.07,
+    3.43,
     1
    ],
    [
@@ -31950,30 +32054,6 @@
     1
    ],
    [
-    "asfaltert",
-    "det er asfaltert, det er en motorvei, så er det selvfølgelig ikke 20 km/t.",
-    147,
-    153,
-    2.78,
-    1
-   ],
-   [
-    "grusen",
-    "Balto ser også på grusen. Det er grus. Det er ikke asfalt. Det er grus.",
-    55,
-    61,
-    2.69,
-    1
-   ],
-   [
-    "skodde",
-    "man kjører slik kjøreforholdene tillater. Så for eksempel i dag kan dere se at det er litt skodde, det er litt tåke, det er hvitt.",
-    111,
-    123,
-    2.41,
-    1
-   ],
-   [
     "balto",
     "Balto ser også på grusen. Det er grus. Det er ikke asfalt. Det er grus.",
     55,
@@ -31982,11 +32062,13 @@
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.060240963855421686,
+  "vocv": 2,
   "tx": "Hei alle sammen! I denne videoen tenkte jeg at vi kunne snakke kjapt om skilt. At vi kan snakke litt om skilt, og da tenkte jeg dette her skiltet her. Her ser vi at det står 20. Det står 20 på skiltet. Skal vi se. Oppe der. Nå ser vi (jeg) det feil vei. Det vi ser der er et fartsgrenseskilt. Altså fartsgrensa. Det viser fartsgrensa, altså hvor kjapt det maksimalt er lov å kjøre. Så hvis vi går tilbake her så ser vi at det er maksimalt lov å kjøre 20 km/t. Og det er siden det er en grusvei. Altså, hvis vi ser her nede, så er det grus. Balto ser også på grusen. Det er grus. Det er ikke asfalt. Det er grus. Så det vil si at det er en litt dårligere vei. Vi kan se at her i midten så er det masse gress. Det er ganske smalt. Så hvis ... to biler kan ikke kjøre her, det er bare plass til én bil som kan kjøre framover her sånn. Så hvis en bil kommer her og den andre kjører sånn, så må en av dem bakke. En av dem må gå bakover. De må finne et sted hvor de kan møtes. Det er nok grunnen til at det er maksimalt lov å kjøre 20 km/t. Det er fartsgrensa. Grensa for hvor fort det er lov å kjøre. Det betyr ikke at man må kjøre 20 km/t. Man kan også kjøre seinere. Det går an på kjøreforholdene. Man må passe på at man kjører slik kjøreforholdene tillater. Så for eksempel i dag kan dere se at det er litt skodde, det er litt tåke, det er hvitt. Det er ikke så god sikt. Så hvis jeg skifter kamera her så ser dere at det er ganske hvitt framfor her. Man ser ikke så veldig langt. Man ser bare det som er nærme. Så, det gjør at man må være mer forsiktig, og kanskje til og med kjøre mindre enn 20 km/t. Men hvis det er en veldig god vei, hvis det er en god og bred vei, det er plasser to biler, det er asfaltert, det er en motorvei, så er det selvfølgelig ikke 20 km/t. Så 20 km/t er bare på sånne veldig smale, veldig små veier, som dere ser bak meg her. Som man ikke kan møtes to biler. Da må man selvfølgelig være mer forsiktig. Og da er det også lavere fartsgrense. Det var alt for denne videoen. Ha det bra.",
   "gist": "w",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.060240963855421686
+  "src": "cc"
  },
  "Mwo1ZJ2cUic": {
   "channel": "Simple Norwegian",
@@ -32972,7 +33054,7 @@
  "Ij8xDUa8KCc": {
   "channel": "Norsk med Aria",
   "lang": "no",
-  "checked": "2026-11-25T17:06:52+00:00",
+  "checked": "2026-12-01T21:59:49+00:00",
   "title": "5 rare ting vi sier på norsk",
   "duration": 287,
   "published": "20240717",
@@ -32986,11 +33068,11 @@
   "tokens": 697,
   "kw": [
    [
-    "betyr",
-    "Det betyr. Jeg legger merke til at.",
-    22,
-    27,
-    5.54,
+    "kom",
+    "For eksempel: Plutselig kom hun på at hun hadde glemt å låse døra.",
+    201,
+    206,
+    5.74,
     8
    ],
    [
@@ -33006,7 +33088,7 @@
     "Den første tingen vi skal se på, er frasen “det slår meg”.",
     16,
     21,
-    4.97,
+    5.11,
     6
    ],
    [
@@ -33018,11 +33100,19 @@
     5
    ],
    [
+    "betyr",
+    "Det betyr. Jeg legger merke til at.",
+    22,
+    27,
+    4.54,
+    9
+   ],
+   [
     "glemt",
     "-Du...har du glemt å pakke fyrstikker?",
     49,
     53,
-    4.79,
+    4.68,
     4
    ],
    [
@@ -33034,19 +33124,11 @@
     4
    ],
    [
-    "døra",
-    "For eksempel: Plutselig kom hun på at hun hadde glemt å låse døra.",
-    201,
-    206,
-    4.6,
-    3
-   ],
-   [
-    "harde",
-    "Og så har vi “for harde livet”.",
-    247,
-    251,
-    4.42,
+    "baren",
+    "du kan gjøre opp i baren eller /ba’arn/.",
+    73,
+    78,
+    4.65,
     3
    ],
    [
@@ -33058,31 +33140,47 @@
     3
    ],
    [
-    "baren",
-    "du kan gjøre opp i baren eller /ba’arn/.",
-    73,
-    78,
-    3.99,
+    "sløst",
+    "for eksempel: Det slår meg at vi har sløst mye tid.",
+    29,
+    34,
+    3.59,
     3
+   ],
+   [
+    "interessert",
+    "Det er at man er spent på noe man er veldig interessert i,",
+    223,
+    227,
+    3.49,
+    2
    ],
    [
     "frasen",
     "Den første tingen vi skal se på, er frasen “det slår meg”.",
     16,
     21,
-    3.0,
-    5
-   ],
-   [
-    "sløst",
-    "for eksempel: Det slår meg at vi har sløst mye tid.",
-    29,
-    34,
-    2.88,
-    3
+    2.84,
+    8
    ]
   ],
   "kx": [
+   [
+    "venter",
+    "Vi venter i spenning på resultatene av eksamen.",
+    230,
+    234,
+    5.04,
+    5
+   ],
+   [
+    "bruke",
+    "og den måten å bruke “å gjøre opp for seg” eller “å gjøre opp” er enda vanligere.",
+    152,
+    158,
+    5.68,
+    4
+   ],
    [
     "egentlig",
     "Det betyr egentlig bare å betale.",
@@ -33100,27 +33198,75 @@
     4
    ],
    [
+    "vanlige",
+    "veldig vanlige norske uttrykk eller idiomer.",
+    163,
+    167,
+    5.35,
+    4
+   ],
+   [
+    "betale",
+    "Det betyr egentlig bare å betale.",
+    66,
+    70,
+    5.15,
+    4
+   ],
+   [
+    "harde",
+    "Og så har vi “for harde livet”.",
+    247,
+    251,
+    4.61,
+    3
+   ],
+   [
+    "uttrykk",
+    "veldig vanlige norske uttrykk eller idiomer.",
+    163,
+    167,
+    4.77,
+    2
+   ],
+   [
     "bussen",
     "For eksempel: Hun løp for harde livet for å rekke bussen.",
     259,
     264,
-    4.64,
+    4.59,
     2
    ],
    [
-    "resultatene",
-    "Vi venter i spenning på resultatene av eksamen.",
-    230,
-    234,
-    4.42,
+    "galt",
+    "Så, å betale for noe man kanskje har gjort galt.",
+    94,
+    98,
+    4.41,
     2
    ],
    [
-    "lagd",
-    "Jeg har lagd en PDF, og den kan du få helt gratis hvis du klikker på lenken under denne videoen.",
-    167,
+    "spent",
+    "Det er at man er spent på noe man er veldig interessert i,",
+    223,
+    227,
+    4.34,
+    2
+   ],
+   [
+    "forresten",
+    "Forresten: Denne filmen har undertekster på både norsk og engelsk.",
+    10,
+    16,
+    4.78,
+    1
+   ],
+   [
+    "lenken",
+    "og den kan du få helt gratis hvis du klikker på lenken under denne videoen.",
+    168,
     173,
-    4.15,
+    4.19,
     1
    ],
    [
@@ -33148,27 +33294,35 @@
     1
    ],
    [
-    "hatefulle",
+    "tiltalt",
     "tiltalt for hatefulle ytringer. Det vil si at han er “charged” for å si ting som er ulovlig.",
     127,
     135,
-    3.45,
+    4.06,
     1
    ],
    [
-    "fraser",
-    "Det er faktisk én av fem fraser som jeg dekker i denne filmen.",
-    272,
-    278,
-    3.43,
+    "såra",
+    "opp for seg etter å ha såra veldig mange.",
+    106,
+    110,
+    3.94,
     1
    ],
    [
-    "uttrykkene",
-    "Så hvis du synes det er nyttig å lære disse vanlige norske uttrykkene og frasene,",
-    277,
-    283,
-    3.25,
+    "ytringer",
+    "tiltalt for hatefulle ytringer. Det vil si at han er “charged” for å si ting som er ulovlig.",
+    127,
+    135,
+    3.56,
+    1
+   ],
+   [
+    "jobbintervjuet",
+    "- Du! Har du hørt noe fra det jobbintervjuet?",
+    241,
+    245,
+    3.35,
     1
    ],
    [
@@ -33196,11 +33350,27 @@
     1
    ],
    [
-    "frase",
-    "Neste frase er “å se an noe”.",
-    268,
-    273,
-    2.84,
+    "metaforisk",
+    "i litt sånn billedlig betydning, altså metaforisk betydning.",
+    90,
+    94,
+    2.81,
+    1
+   ],
+   [
+    "samfunnsstraff",
+    "Det vil si at han kanskje aksepterer å ta samfunnsstraff eller å gå i fengsel",
+    146,
+    152,
+    2.78,
+    1
+   ],
+   [
+    "billedlig",
+    "i litt sånn billedlig betydning, altså metaforisk betydning.",
+    90,
+    94,
+    2.73,
     1
    ],
    [
@@ -33208,23 +33378,17 @@
     "Forresten: Denne filmen har undertekster på både norsk og engelsk.",
     10,
     16,
-    2.82,
-    1
-   ],
-   [
-    "metaforisk",
-    "i litt sånn billedlig betydning, altså metaforisk betydning.",
-    90,
-    94,
-    2.81,
+    2.66,
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.049062049062049064,
+  "vocv": 2,
   "tx": "I dag skal vi se på fem litt rare ting som vi sier på norsk. Forresten: Denne filmen har undertekster på både norsk og engelsk. Den første tingen vi skal se på, er frasen “det slår meg”. “Det slår meg”. Det betyr. Jeg legger merke til at. Jeg merker noe, for eksempel: Det slår meg at vi har sløst mye tid. Det slår meg at vi har sløst mye tid. Det betyr at man plutselig ser at man har sløst mye tid. Man har brukt litt for mye tid. Så i steden for: “Jeg legger merke til at”, så kan vi si “det slår meg at”. -Du...har du glemt å pakke fyrstikker? - Ahh. Vet du hva? Det som slår meg, er at vi burde har planlagt mye bedre! Det neste frasen er “å gjøre opp”. “Å gjøre opp”. Det betyr egentlig bare å betale. Det er ganske vanlig. For eksempel så kan jeg si du kan gjøre opp i baren eller /ba’arn/. Du kan gjøre opp i baren. Det betyr at du kan gå bort til baren og betale der. Men: Frasen “å gjøre opp” brukes kanskje enda oftere i litt sånn billedlig betydning, altså metaforisk betydning. Så, å betale for noe man kanskje har gjort galt. På engelsk sier vi ofte “make it up”. Så for eksempel så kan man si at den personen må gjøre opp for seg etter å ha såra veldig mange. Det er kanskje en person som har gjort mye galt mot andre mennesker, og så må han gjøre opp for seg. Han må da kanskje si unnskyld. Han må reparere forholdene sine på den måten. Her har vi en nyhetssak fra nrk.no, der vi kan lese om en mann som er tiltalt for hatefulle ytringer. Det vil si at han er “charged” for å si ting som er ulovlig. Og så kan vi lese lengre ned at han erkjenner straffskyld. Det betyr at han innrømmer at han er skyldig, og nå ønsker han å gjøre opp for seg. Det vil si at han kanskje aksepterer å ta samfunnsstraff eller å gå i fengsel og den måten å bruke “å gjøre opp for seg” eller “å gjøre opp” er enda vanligere. Men det kommer da egentlig fra å betale. Og dere? Jeg har laget en oversikt over 30 veldig vanlige norske uttrykk eller idiomer. Jeg har lagd en PDF, og den kan du få helt gratis hvis du klikker på lenken under denne videoen. Det neste frasen er “å komme på noe”. “Å komme på noe”. Det betyr å finne på noe å si eller svare. - Du? Hva skal du egentlig gi i gave til Erik? - Øøø, nei, jeg kommer egentlig ikke på noe, jeg. “Jeg klarer ikke å komme på noe” betyr altså at man ikke klarer å svare der og da. Eller så kan det faktisk også bety at man plutselig husker på en ting. For eksempel: Plutselig kom hun på at hun hadde glemt å låse døra. Plutselig kom hun på at hun hadde glemt å låse døra. Så hun hadde kanskje dratt hjemmefra. Og så kom hun på, altså, hun husket plutselig at hun hadde glemt å låse døra. Den neste frasen er “å vente i spenning”. “Å vente i spenning”. Det er at man er spent på noe man er veldig interessert i, noe som skal skje for eksempel. Vi venter i spenning på resultatene av eksamen. Det betyr at man venter og at man er spent. Man er veldig nysgjerrig og interessert i de resultatene. - Du! Har du hørt noe fra det jobbintervjuet? - Nei, ah, jeg venter i spenning! Og så har vi “for harde livet”. Den er veldig viktig. Den bruker vi hvis vi sier at noen gjør noe med veldig mye innsats, at man legger veldig mye i en ting. For eksempel: Hun løp for harde livet for å rekke bussen. Hun løp for harde livet for å rekke bussen. Neste frase er “å se an noe”. Det er faktisk én av fem fraser som jeg dekker i denne filmen. Så hvis du synes det er nyttig å lære disse vanlige norske uttrykkene og frasene, så anbefaler jeg deg å se denne filmen også.",
   "gist": "w",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.049062049062049064
+  "src": "cc"
  },
  "GOtjCOShwFE": {
   "channel": "Norsklærer Karense",
@@ -35044,7 +35208,7 @@
  "_AMQiHsxIn4": {
   "channel": "Norsk med Aria",
   "lang": "no",
-  "checked": "2026-11-25T17:57:11+00:00",
+  "checked": "2026-12-01T21:59:52+00:00",
   "title": "Norske vokaler mange sier feil (A1-B2)",
   "duration": 330,
   "published": "20240710",
@@ -35058,11 +35222,19 @@
   "tokens": 536,
   "kw": [
    [
+    "kommer",
+    "Neste setning er: Han kommer på onsdag.",
+    212,
+    218,
+    5.74,
+    6
+   ],
+   [
     "ordet",
     "mange uttaler dette ordet feil? For én ting jeg ser hos mine egne elever,",
     3,
     10,
-    5.01,
+    5.39,
     6
    ],
    [
@@ -35070,24 +35242,24 @@
     "Så i resten av denne filmen så skal vi se på noen setninger sammen.",
     107,
     111,
-    4.96,
+    5.13,
     6
    ],
    [
-    "faktisk",
-    "Men i dette tilfellet så skal vi faktisk si /ær/.",
-    47,
-    52,
-    5.64,
-    3
+    "hører",
+    "Jeg hører at mange sier /vårr/.",
+    146,
+    150,
+    5.42,
+    4
    ],
    [
-    "tydelig",
-    "Det er en veldig tydelig Æ.",
-    73,
-    76,
-    4.83,
-    3
+    "uttaler",
+    "mange uttaler dette ordet feil? For én ting jeg ser hos mine egne elever,",
+    3,
+    10,
+    4.32,
+    7
    ],
    [
     "onsdag",
@@ -35106,27 +35278,11 @@
     3
    ],
    [
-    "gjenta",
-    "Jeg skal uttale dem sakte, og så vil jeg at du skal gjenta etter meg.",
-    110,
-    116,
-    4.36,
-    2
-   ],
-   [
-    "uttale",
-    "Jeg skal uttale dem sakte, og så vil jeg at du skal gjenta etter meg.",
-    110,
-    116,
-    4.32,
-    2
-   ],
-   [
-    "uttaler",
-    "mange uttaler dette ordet feil? For én ting jeg ser hos mine egne elever,",
-    3,
-    10,
-    3.99,
+    "setning",
+    "Vi går videre til neste setning,",
+    168,
+    171,
+    4.24,
     3
    ],
    [
@@ -35138,12 +35294,12 @@
     2
    ],
    [
-    "lytt",
-    "Se gjerne denne filmen mange ganger og lytt",
-    291,
-    295,
-    3.69,
-    2
+    "vokalene",
+    "Men så glemmer de at de “vanlige” vokalene også trenger litt...",
+    16,
+    22,
+    3.47,
+    6
    ],
    [
     "mellomting",
@@ -35154,31 +35310,47 @@
     4
    ],
    [
-    "uttales",
-    "E-en i ordet “jeg” skal uttales som en æ.",
-    193,
-    198,
-    3.57,
+    "herm",
+    "Herm etter meg. Hvor er Anne?",
+    124,
+    131,
+    2.57,
     2
    ],
    [
-    "vokaler",
-    "er at mange bruker tid på å øve på vokaler som ø, u og y.",
-    9,
-    16,
-    2.99,
-    3
-   ],
-   [
-    "vokalene",
-    "Men så glemmer de at de “vanlige” vokalene også trenger litt...",
-    16,
-    22,
-    2.28,
-    3
+    "lytt",
+    "Se gjerne denne filmen mange ganger og lytt",
+    291,
+    295,
+    2.45,
+    2
    ]
   ],
   "kx": [
+   [
+    "faktisk",
+    "Men i dette tilfellet så skal vi faktisk si /ær/.",
+    47,
+    52,
+    5.64,
+    3
+   ],
+   [
+    "tydelig",
+    "Det er en veldig tydelig Æ.",
+    73,
+    76,
+    4.83,
+    3
+   ],
+   [
+    "bruke",
+    "Men i dette ordet skal vi faktisk bruke en ren o.",
+    155,
+    160,
+    5.68,
+    2
+   ],
    [
     "egentlig",
     "For veldig mange vil egentlig ikke klare å høre forskjellen",
@@ -35196,19 +35368,59 @@
     2
    ],
    [
-    "setning",
+    "neste",
     "Vi går videre til neste setning,",
     168,
     171,
-    4.24,
+    5.58,
     2
    ],
    [
-    "elever",
-    "For én ting jeg ser hos mine egne elever,",
-    6,
-    10,
+    "lyden",
+    "Så lyden er en Æ og da skal det være Æ hundre prosent.",
+    53,
+    59,
+    4.61,
+    2
+   ],
+   [
+    "gjenta",
+    "Jeg skal uttale dem sakte, og så vil jeg at du skal gjenta etter meg.",
+    110,
+    116,
+    4.36,
+    2
+   ],
+   [
+    "forresten",
+    "Forresten, denne videoen har undertekster på både engelsk og norsk",
+    22,
+    28,
     4.78,
+    1
+   ],
+   [
+    "tilfellet",
+    "Men i dette tilfellet så skal vi faktisk si /ær/.",
+    47,
+    52,
+    4.73,
+    1
+   ],
+   [
+    "forskjellige",
+    "Målet vårt er å få vokalene til å høres forskjellige ut.",
+    75,
+    80,
+    4.68,
+    1
+   ],
+   [
+    "glemmer",
+    "Men så glemmer de at de “vanlige” vokalene også trenger litt...",
+    16,
+    22,
+    4.68,
     1
    ],
    [
@@ -35220,19 +35432,11 @@
     1
    ],
    [
-    "setninger",
-    "Så i resten av denne filmen så skal vi se på noen setninger sammen.",
-    107,
-    111,
-    4.02,
-    1
-   ],
-   [
-    "forskjellene",
-    "etter hva forskjellene faktisk er. For veldig mange vil egentlig ikke klare å høre forskjellen",
-    294,
-    301,
-    4.01,
+    "munnen",
+    "Åpne munnen og si /hAn/. Han kommer på onsdag.",
+    252,
+    261,
+    4.0,
     1
    ],
    [
@@ -35240,15 +35444,23 @@
     "kan være litt forvirrende med vokaler på norsk, for bokstaven er jo E.",
     43,
     48,
-    3.41,
+    3.91,
     1
    ],
    [
-    "lydene",
-    "på disse lydene, så se filmen mange ganger og lytt.",
-    300,
-    305,
-    3.36,
+    "videre",
+    "Vi går videre til neste setning,",
+    168,
+    171,
+    3.81,
+    1
+   ],
+   [
+    "resten",
+    "Så i resten av denne filmen så skal vi se på noen setninger sammen.",
+    107,
+    111,
+    3.71,
     1
    ],
    [
@@ -35256,7 +35468,7 @@
     "Vokaler på norsk er ofte litt overdrevne, så",
     65,
     70,
-    3.18,
+    3.69,
     1
    ],
    [
@@ -35268,11 +35480,19 @@
     1
    ],
    [
+    "forvirrende",
+    "kan være litt forvirrende med vokaler på norsk, for bokstaven er jo E.",
+    43,
+    48,
+    3.03,
+    1
+   ],
+   [
     "distinkte",
     "De skal være så distinkte som mulig.",
     79,
     84,
-    2.83,
+    2.67,
     1
    ],
    [
@@ -35280,31 +35500,17 @@
     "Forresten, denne videoen har undertekster på både engelsk og norsk",
     22,
     28,
-    2.82,
-    1
-   ],
-   [
-    "herme",
-    "og prøve å herme etter den måten som jeg uttaler dem på.",
-    118,
-    123,
-    2.57,
-    1
-   ],
-   [
-    "herm",
-    "Herm etter meg. Hvor er Anne?",
-    124,
-    131,
-    2.15,
+    2.66,
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.07330827067669173,
+  "vocv": 2,
   "tx": "Tror du på meg hvis jeg sier at mange uttaler dette ordet feil? For én ting jeg ser hos mine egne elever, er at mange bruker tid på å øve på vokaler som ø, u og y. Men så glemmer de at de “vanlige” vokalene også trenger litt... ...kjærlighet. Forresten, denne videoen har undertekster på både engelsk og norsk Én ting jeg ser, er at mange uttaler dette ordet som /ar/ /ar/. Og jeg har også hørt at noen sier /er/. Og jeg skjønner generelt at det kan være litt forvirrende med vokaler på norsk, for bokstaven er jo E. Men i dette tilfellet så skal vi faktisk si /ær/. /ær/. Så lyden er en Æ og da skal det være Æ hundre prosent. Det er ikke en mellomting mellom E og Æ. Det er /ær/. /ær/. Vokaler på norsk er ofte litt overdrevne, så når vi sier æ så er det /æææ/. Det er en veldig tydelig Æ. Målet vårt er å få vokalene til å høres forskjellige ut. De skal være så distinkte som mulig. Æ. A. E. O. Å. Så altså, vi sier /e/. Det er en veldig tydelig E. Og /a/ a-en er /aaa/. /O/. /Æ/. /Å/. Så i resten av denne filmen så skal vi se på noen setninger sammen. Jeg skal uttale dem sakte, og så vil jeg at du skal gjenta etter meg. Og husk at du må lytte etter vokalene og prøve å herme etter den måten som jeg uttaler dem på. Gjenta etter meg. Herm etter meg. Hvor er Anne? Så legg merke til at jeg sier /vorr/. Jeg hører at mange sier /vårr/. En slags sånn mellomting mellom O og Å, altså /vårr/. Men i dette ordet skal vi faktisk bruke en ren o. /Vorr/. Hvor er Anne? Vi går videre til neste setning, som er: Jeg elsker mat. E-en i ordet “jeg” skal uttales som en æ. En fullstendig Æ. Ikke en mellomting mellom e og æ, men /æ/, som /jæi/. Jeg elsker mat. Neste setning er: Han kommer på onsdag. Han kommer på onsdag. I ordet “han” så er det en tydelig /hAn/. En /a/. Jeg hører at veldig mange sier /hæn/. En mellomting mellom A og Æ, for de er vant til å uttale A som /Æ/. Men på norsk, eller hvertfall i min dialekt, så sier vi /hAn/. Åpne munnen og si /hAn/. Han kommer på onsdag. I ordet “kommer” så skal o-en uttales som en /å/. Og det er da en ren Å. /Kåmmer/. Kommer. Han kommer på onsdag. Husk at det jeg har sagt i denne filmen, er ting som du må øve på. Se gjerne denne filmen mange ganger og lytt etter hva forskjellene faktisk er. For veldig mange vil egentlig ikke klare å høre forskjellen på disse lydene, så se filmen mange ganger og lytt. Og så: Etter hvert som du blir bedre på det, så må du begynne å øve på flyt, og det kan du gjøre ved å se denne filmen. For nordmenn, de snakker jo egentlig ganske fort, veldig ofte. Og i denne filmen gir jeg deg noen verktøy, som gjør at du også kan begynne å snakke med litt mer flyt.",
   "gist": "w",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.07330827067669173
+  "src": "cc"
  },
  "7KEi5aqKATA": {
   "channel": "Norsk med Aria",
@@ -35550,7 +35756,7 @@
  "RSQSIyzYFCw": {
   "channel": "Norsklærer Karense",
   "lang": "no",
-  "checked": "2026-11-25T17:58:13+00:00",
+  "checked": "2026-12-01T22:00:57+00:00",
   "title": "Video 1203 Mammadalt og pappadalt",
   "duration": 124,
   "published": "20250226",
@@ -35588,32 +35794,6 @@
     6
    ],
    [
-    "tiden",
-    "tiden og så er det noen barn som bare",
-    48,
-    56,
-    5.6,
-    4
-   ],
-   [
-    "morsomme",
-    "på norsk så har vi mange morsomme ord eh",
-    0,
-    9,
-    4.39,
-    2
-   ],
-   [
-    "dalt",
-    "er mamma dalt og pappa dalt en mamma",
-    8,
-    16,
-    2.32,
-    10
-   ]
-  ],
-  "kx": [
-   [
     "ord",
     "på norsk så har vi mange morsomme ord eh",
     0,
@@ -35622,27 +35802,77 @@
     4
    ],
    [
+    "hele",
+    "dalt Det var mamma mamma mamma hele",
+    46,
+    52,
+    4.78,
+    4
+   ],
+   [
+    "morsomme",
+    "på norsk så har vi mange morsomme ord eh",
+    0,
+    9,
+    4.63,
+    3
+   ],
+   [
+    "dalt",
+    "er mamma dalt og pappa dalt en mamma",
+    8,
+    16,
+    2.58,
+    10
+   ]
+  ],
+  "kx": [
+   [
     "liker",
     "og to morsomme ord som jeg liker det",
     4,
     13,
-    5.67,
+    5.77,
     3
    ],
    [
-    "sånne",
-    "lærer sånne ord som vi bruker men som",
-    20,
-    28,
-    4.74,
-    1
+    "bruke",
+    "så man kan bruke dette for jenter og",
+    55,
+    61,
+    5.68,
+    3
    ],
    [
-    "boka",
-    "kanskje ikke står i boka Så hva er dette",
-    23,
-    32,
-    4.69,
+    "helst",
+    "sammen med mamma eller helst være sammen",
+    38,
+    43,
+    5.29,
+    3
+   ],
+   [
+    "sånn",
+    "dalt så det er litt sånn koselig ord da",
+    65,
+    71,
+    5.6,
+    2
+   ],
+   [
+    "skikkelig",
+    "si han er en skikkelig pappadalt da vil",
+    70,
+    77,
+    5.14,
+    2
+   ],
+   [
+    "alltid",
+    "alltid handlet om Mamma hvor er mamma",
+    102,
+    109,
+    5.78,
     1
    ],
    [
@@ -35650,15 +35880,7 @@
     "alltid handlet om Mamma hvor er mamma",
     102,
     109,
-    4.6,
-    1
-   ],
-   [
-    "foretrekker",
-    "for barn som foretrekker en forelder som",
-    31,
-    39,
-    4.58,
+    4.76,
     1
    ],
    [
@@ -35667,6 +35889,14 @@
     65,
     71,
     4.49,
+    1
+   ],
+   [
+    "foretrekker",
+    "for barn som foretrekker en forelder som",
+    31,
+    39,
+    3.71,
     1
    ],
    [
@@ -35686,11 +35916,13 @@
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.07166123778501629,
+  "vocv": 2,
   "tx": "på norsk så har vi mange morsomme ord eh og to morsomme ord som jeg liker det er mamma dalt og pappa dalt en mamma dalt eller en pappa dalt eh det Har du kanskje ikke hørt før og jeg tenker at det er litt fint hvis dere lærer sånne ord som vi bruker men som kanskje ikke står i boka Så hva er dette her mamma dalt og pappa adt Det brukes for barn som foretrekker en forelder som er mest glad i mamma eller vil mest være sammen med mamma eller helst være sammen med pappa eh Da jeg var barn så var jeg nok mamma dalt Det var mamma mamma mamma hele tiden og så er det noen barn som bare vil være med pappa pappadalt hele tiden så man kan bruke dette for jenter og gutter Hun er en pappadalt han er en pappadalt eller Hun er en mamma dalt og han er en mamma dalt så det er litt sånn koselig ord da Eh vi kan for eksempel si han er en skikkelig pappadalt da vil han helst være sammen med pappa og elsker å være sammen med pappa hele tiden pappa pappa pappa så ehm spørsmål var du mamma dalt da du var liten eller var du pappadalt Eller var du ingen av del og hvis du har barn Hva er dine barn er de mamma dalt eller pappadalt eller eller ingen av delene jeg var en mammadalt for det var alltid handlet om Mamma hvor er mamma Hva gjør mamma alt med mamma hele tiden så det er litt morsomt så hvis du har noen barn som liker best ikke liker best for det er litt feil å si men vil helst være sammen med mamma eller pappa så kan du si du er en mammadalt eller du er en skikkelig pappadalt",
   "gist": "w",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.07166123778501629
+  "src": "auto"
  },
  "I_oOaLAdnPc": {
   "channel": "Norwegian Teacher - Karin",
@@ -81182,7 +81414,7 @@
  "7ntC4tiNB-c": {
   "channel": "Norwegian Connect",
   "lang": "no",
-  "checked": "2026-11-25T01:13:02+00:00",
+  "checked": "2026-12-01T22:08:15+00:00",
   "title": "4 Real life Norwegian conversations A1-A2 | Norwegian Connect.",
   "duration": 686,
   "published": "20250907",
@@ -81212,19 +81444,19 @@
     8
    ],
    [
-    "senere",
+    "kommer",
     "Da kommer jeg innom senere igjen.",
     138,
     143,
-    5.45,
-    5
+    5.74,
+    6
    ],
    [
-    "kroner",
-    "Fem kroner per dag. Ok. Kan jeg ta en nå?",
-    362,
-    369,
-    5.26,
+    "fint",
+    "Takk, det er veldig fint her.",
+    160,
+    165,
+    5.21,
     5
    ],
    [
@@ -81232,40 +81464,80 @@
     "Skikkelig varmt i dag! Ja, veldig varmt.",
     24,
     32,
-    4.57,
+    4.54,
     6
-   ],
-   [
-    "sola",
-    "Pass på sola, den er sterk.",
-    170,
-    174,
-    4.46,
-    4
-   ],
-   [
-    "ledig",
-    "Hei, unnskyld. Er det ledig her?",
-    195,
-    199,
-    4.27,
-    3
-   ],
-   [
-    "havet",
-    "Liker du havet? Ja, veldig.",
-    227,
-    233,
-    4.76,
-    2
    ],
    [
     "ettermiddagen",
     "Ja, særlig på ettermiddagen. Ikke rart, det er så varmt.",
     122,
     130,
-    4.06,
-    3
+    4.5,
+    5
+   ],
+   [
+    "senere",
+    "Da kommer jeg innom senere igjen.",
+    138,
+    143,
+    4.25,
+    5
+   ],
+   [
+    "sees",
+    "Gjerne. Vi sees. Finne en plass på stranden.",
+    185,
+    196,
+    4.46,
+    4
+   ],
+   [
+    "kroner",
+    "Fem kroner per dag. Ok. Kan jeg ta en nå?",
+    362,
+    369,
+    4.17,
+    5
+   ],
+   [
+    "inkludert",
+    "Er strøm inkludert? Nei, strøm kommer i tillegg.",
+    569,
+    578,
+    4.17,
+    2
+   ],
+   [
+    "heter",
+    "Hei! Jeg heter jakob. Jeg leter etter leilighet.",
+    484,
+    490,
+    4.02,
+    2
+   ],
+   [
+    "bad",
+    "Flislagt bad, dusj, varmekabler, godt med skap.",
+    555,
+    562,
+    3.96,
+    2
+   ],
+   [
+    "sola",
+    "Pass på sola, den er sterk.",
+    170,
+    174,
+    3.49,
+    4
+   ],
+   [
+    "vannet",
+    "Er vannet kaldt? Ja, rett fra kjøleskapet. Halvliter.",
+    49,
+    61,
+    3.21,
+    4
    ],
    [
     "balkong",
@@ -81276,19 +81548,11 @@
     2
    ],
    [
-    "snilt",
-    "Det var snilt, takk. Bare litt i ansiktet.",
-    264,
-    271,
-    3.46,
-    2
-   ],
-   [
-    "solkrem",
-    "Ja, jeg har brukt solkrem. Veldig bra. Kos deg med sola og juicen.",
-    173,
-    182,
-    3.36,
+    "husleie",
+    "Tre måneders husleie på depositumskonto. Finnes bod?",
+    591,
+    598,
+    3.49,
     2
    ],
    [
@@ -81297,7 +81561,15 @@
     41,
     50,
     2.83,
-    3
+    4
+   ],
+   [
+    "parasoll",
+    "Leie en parasoll. Hei, leier dere parasoller?",
+    339,
+    348,
+    2.37,
+    4
    ],
    [
     "bakgård",
@@ -81306,25 +81578,17 @@
     552,
     2.97,
     2
-   ],
-   [
-    "hvitevarer",
-    "Delvis møblert: sofa, bord, stoler. Hvitevarer følger med.",
-    522,
-    532,
-    2.92,
-    2
-   ],
-   [
-    "møblert",
-    "Møblert eller umøblert? Delvis møblert: sofa, bord, stoler. Hvitevarer følger med.",
-    518,
-    532,
-    2.55,
-    2
    ]
   ],
   "kx": [
+   [
+    "hyggelig",
+    "Bare hyggelig. Ha en fin ettermiddag.",
+    327,
+    333,
+    5.1,
+    5
+   ],
    [
     "vann",
     "Hva vil du ha? Vi har vann, appelsinjuice, iste og cola.",
@@ -81334,12 +81598,76 @@
     4
    ],
    [
-    "hyggelig",
-    "Bare hyggelig. Ha en fin ettermiddag.",
-    327,
-    333,
-    5.1,
+    "drikke",
+    "Kjøpe en drikke. Hei! Selger du drikke?",
+    10,
+    20,
+    5.04,
     4
+   ],
+   [
+    "per",
+    "Fem kroner per dag. Ok. Kan jeg ta en nå?",
+    362,
+    369,
+    5.45,
+    3
+   ],
+   [
+    "fem",
+    "Fem kroner per dag. Ok. Kan jeg ta en nå?",
+    362,
+    369,
+    5.41,
+    3
+   ],
+   [
+    "hvilke",
+    "Hvilke smaker liker du? Jordbær og sitron. Og du?",
+    299,
+    309,
+    5.28,
+    3
+   ],
+   [
+    "koster",
+    "Høres bra ut. Hva koster det?",
+    71,
+    77,
+    4.4,
+    3
+   ],
+   [
+    "ledig",
+    "Hei, unnskyld. Er det ledig her?",
+    195,
+    199,
+    4.27,
+    3
+   ],
+   [
+    "kaldt",
+    "Vil du ha noe skikkelig kaldt?",
+    34,
+    39,
+    4.23,
+    3
+   ],
+   [
+    "snilt",
+    "Det var snilt, takk. Bare litt i ansiktet.",
+    264,
+    271,
+    4.79,
+    2
+   ],
+   [
+    "gate",
+    "På Grünerløkka, rolig gate, nær park og butikk.",
+    501,
+    508,
+    4.77,
+    2
    ],
    [
     "strøm",
@@ -81350,11 +81678,27 @@
     2
    ],
    [
-    "ferie",
-    "Jeg er på ferie. Velkommen!",
-    154,
-    161,
-    4.69,
+    "nærheten",
+    "Transport i nærheten? Trikk to minutter unna. Buss og T-bane i nærheten.",
+    630,
+    639,
+    3.88,
+    2
+   ],
+   [
+    "svømme",
+    "Jeg skal svømme etter jeg har drukket.",
+    167,
+    171,
+    3.84,
+    2
+   ],
+   [
+    "kjøleskap",
+    "Kjøleskap, komfyr, oppvaskmaskin, vaskemaskin. Har den balkong?",
+    534,
+    545,
+    3.83,
     2
    ],
    [
@@ -81366,36 +81710,28 @@
     1
    ],
    [
-    "kjøleskapet",
-    "Ja, rett fra kjøleskapet. Halvliter. Og appelsinjuicen, er den fersk?",
-    53,
-    65,
+    "stabilt",
+    "Fiber, raskt og stabilt. Hvor mye i depositum?",
+    585,
+    592,
     4.18,
     1
    ],
    [
-    "skap",
-    "Flislagt bad, dusj, varmekabler, godt med skap.",
-    555,
-    562,
+    "havna",
+    "Jeg også. Etterpå tar jeg en is ved havna.",
+    283,
+    288,
     4.17,
     1
    ],
    [
-    "venninne",
-    "Nei, med en venninne. Skal jeg sette den opp her?",
-    388,
-    396,
-    4.16,
-    1
-   ],
-   [
-    "cola",
-    "Hva vil du ha? Vi har vann, appelsinjuice, iste og cola.",
-    41,
-    50,
-    4.15,
-    1
+    "solkrem",
+    "Ja, jeg har brukt solkrem. Veldig bra. Kos deg med sola og juicen.",
+    173,
+    182,
+    3.36,
+    2
    ],
    [
     "roms",
@@ -81403,14 +81739,6 @@
     511,
     519,
     3.52,
-    1
-   ],
-   [
-    "husleie",
-    "Tre måneders husleie på depositumskonto. Finnes bod?",
-    591,
-    598,
-    3.49,
     1
    ],
    [
@@ -81422,32 +81750,90 @@
     1
    ],
    [
-    "parasoll",
-    "Leie en parasoll. Hei, leier dere parasoller?",
-    339,
-    348,
-    2.37,
-    2
+    "sitron",
+    "Jordbær og sitron. Og du? Sjokolade. Alltid.",
+    303,
+    311,
+    3.39,
+    1
    ],
    [
-    "husleien",
-    "Hva koster husleien? 15 500 kroner i måneden.",
-    561,
-    570,
-    2.95,
+    "kjempefint",
+    "Ja, vannet er kjempefint. Drikker du nok?",
+    455,
+    462,
+    3.38,
+    1
+   ],
+   [
+    "depositum",
+    "Hvor mye i depositum? Tre måneders husleie på depositumskonto.",
+    589,
+    597,
+    3.25,
+    1
+   ],
+   [
+    "halvliter",
+    "Ja, rett fra kjøleskapet. Halvliter. Og appelsinjuicen, er den fersk?",
+    53,
+    65,
+    2.82,
+    1
+   ],
+   [
+    "komfyr",
+    "Kjøleskap, komfyr, oppvaskmaskin, vaskemaskin. Har den balkong?",
+    534,
+    545,
+    2.82,
+    1
+   ],
+   [
+    "varmtvann",
+    "Varmtvann og internett er inkludert. Hvilket internett?",
+    577,
+    586,
+    2.75,
+    1
+   ],
+   [
+    "veksel",
+    "Her. Har du veksel? Ja, vær så god.",
+    424,
+    431,
+    2.74,
+    1
+   ],
+   [
+    "oppvaskmaskin",
+    "Kjøleskap, komfyr, oppvaskmaskin, vaskemaskin. Har den balkong?",
+    534,
+    545,
+    2.68,
+    1
+   ],
+   [
+    "vekslepengene",
+    "God idé. Og her er vekslepengene dine.",
+    142,
+    147,
+    2.63,
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.09440993788819876,
+  "vocv": 2,
   "tx": "Kjøpe en drikke. Hei! Selger du drikke? Hei! Ja, klart det. Skikkelig varmt i dag! Ja, veldig varmt. Jeg er kjempetørst. Vil du ha noe skikkelig kaldt? Ja, gjerne. Hva vil du ha? Vi har vann, appelsinjuice, iste og cola. Er vannet kaldt? Ja, rett fra kjøleskapet. Halvliter. Og appelsinjuicen, er den fersk? Ja, presset i morges. Veldig god! Høres bra ut. Hva koster det? Vann 1 euro. Appelsinjuice 2,50. Da tar jeg en appelsinjuice. Veldig godt valg. Med isbiter? Ja takk, med is. Her, iskald! Takk. Har du også et sugerør? Ja, selvfølgelig. Her, av papir. Supert. Er du her hver dag? Ja, bortsett fra når det regner. Har du mange kunder? Ja, særlig på ettermiddagen. Ikke rart, det er så varmt. Ja, og mange vil ha is også. Selger du også is? Ja, men den blir fort borte. Da kommer jeg innom senere igjen. God idé. Og her er vekslepengene dine. Takk. Kommer du ofte til denne stranden? Nei, dette er første gang. Jeg er på ferie. Velkommen! Takk, det er veldig fint her. Ja, og vannet er klart i dag. Jeg skal svømme etter jeg har drukket. Pass på sola, den er sterk. Ja, jeg har brukt solkrem. Veldig bra. Kos deg med sola og juicen. Takk, kanskje vi ses senere. Gjerne. Vi sees. Finne en plass på stranden. Hei, unnskyld. Er det ledig her? Hei, ja klart det. Sett deg. Takk. Det er mange folk her i dag. Ja, det er søndag og supert vær. Kommer du ofte hit? Ja, nesten hver helg. For meg er det første gang. Er du på ferie? Ja, en uke i Sandnessjøen. Velkommen! Liker du havet? Ja, veldig. Er vannet varmt i dag? Ikke så varmt, men behagelig. Fint. Kanskje jeg svømmer senere. Er du her alene? Ja, vennene mine kommer senere. Har du solkrem? Sola er sterk. Ja, selvfølgelig. Jeg har alltid med. Bra, jeg glemte min i dag. Å nei! Vil du ha litt av min? Det var snilt, takk. Bare litt i ansiktet. Vær så god. Takk. Ingen problem. Blir du lenge her? Bare på ettermiddagen. Og du? Jeg også. Etterpå tar jeg en is ved havna. God idé. Finnes det en god iskiosk der? Ja, rett ved markedet. Kanskje går jeg også. Hvilke smaker liker du? Jordbær og sitron. Og du? Sjokolade. Alltid. Klassisk, men godt. Vil du ha litt vann? Jeg har en kald flaske. Takk, veldig snilt, men jeg har også en. Bra. Takk igjen for plassen. Bare hyggelig. Ha en fin ettermiddag. Takk, i like måte. Leie en parasoll. Hei, leier dere parasoller? Hei! Ja. Vil du ha en? Ja takk. Sola er sterk. Sant. Veldig varmt i dag. Hvor mye koster en parasoll? Fem kroner per dag. Ok. Kan jeg ta en nå? Ja, finn deg en. Er den blå der ledig? Ja, den er ledig. Flott. Er den lett å sette opp? Ja, jeg kan hjelpe. Takk, det er hyggelig. Er du alene her? Nei, med en venninne. Skal jeg sette den opp her? Ja takk, her ved siden av steinen. Bra, der er det også skygge. Fint. Har dere solsenger også? Ja, fem kroner per solseng. Nei takk, bare parasollen. Ok. Betaler du nå? Ja, helst nå. Flott, kroner, takk. Her. Har du veksel? Ja, vær så god. Takk. Og i morgen også? Ikke noe problem. Kom tilbake. Igjen fem kroner? Ja, per dag. Skjønner. Kanskje i morgen. Blir du lenge? Tre dager til. Så bra, havet er nydelig. Ja, vannet er kjempefint. Drikker du nok? Ja, jeg har vann. Veldig bra. Ha en fin ettermiddag. Takk for hjelpen. Bare hyggelig. Vi ses kanskje senere. Ja, vi sees.; Leilighetsvisning i Oslo. Hei! Jeg heter jakob. Jeg leter etter leilighet. Hei, velkommen! Jeg heter Maria. Jeg viser leiligheten i dag. Hvor ligger den? På Grünerløkka, rolig gate, nær park og butikk. Hvor stor er den? 45 kvadratmeter, 2-roms. 3. etasje med heis. Møblert eller umøblert? Delvis møblert: sofa, bord, stoler. Hvitevarer følger med. Hvilke hvitevarer? Kjøleskap, komfyr, oppvaskmaskin, vaskemaskin. Har den balkong? Ja, liten balkong mot bakgård. Sol på ettermiddagen. Hvordan er badet? Flislagt bad, dusj, varmekabler, godt med skap. Hva koster husleien? 15 500 kroner i måneden. Er strøm inkludert? Nei, strøm kommer i tillegg. Varmtvann og internett er inkludert. Hvilket internett? Fiber, raskt og stabilt. Hvor mye i depositum? Tre måneders husleie på depositumskonto. Finnes bod? Ja, kjellerbod. Sykkelparkering i bakgård. Parkering for bil? Beboerparkering i gaten, mot avgift. Hvordan er naboene? Stille og hyggelige. Røykfritt. Ingen fester etter kl. 23. Dyr tillatt? Små dyr etter avtale. Transport i nærheten? Trikk to minutter unna. Buss og T-bane i nærheten. Når er overtakelse? Fra 1. oktober. Leieperiode 12 måneder. Oppsigelsestid tre måneder. Hva trenger dere av papirarbeid? ID, arbeidskontrakt, siste lønnsslipp, og referanser. Kan jeg søke i dag? Ja, fyll ut søknad. Kontrakt signeres digitalt med BankID. Takk for visningen! Bare hyggelig. Si ifra hvis du har flere spørsmål.",
   "gist": "w",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.09440993788819876
+  "src": "cc"
  },
  "_CNinCXMIio": {
   "channel": "Norsk Tolk | NTN Skole",
   "lang": "no",
-  "checked": "2026-11-24T22:52:19+00:00",
+  "checked": "2026-12-01T22:12:18+00:00",
   "title": "Lær Norsk Gjennom Story  | Nivå 1 🔥|  Den magiske kua | Norsk Historie med Undertekster",
   "duration": 862,
   "published": "20241024",
@@ -81465,16 +81851,8 @@
     "Neste dag gikk kvinnen til mannen sin.",
     269,
     273,
-    5.1,
-    16
-   ],
-   [
-    "ham",
-    "Hun likte ham ved første blikk, så ble hun forelsket i ham.",
-    489,
-    495,
-    5.56,
-    12
+    5.62,
+    20
    ],
    [
     "mat",
@@ -81482,47 +81860,55 @@
     39,
     45,
     5.4,
-    12
+    13
    ],
    [
-    "hver",
-    "og hver dag ga hun det mat å spise.",
-    145,
-    149,
-    5.73,
-    7
+    "kom",
+    "til de kom til stedet der kua bodde.",
+    218,
+    222,
+    5.74,
+    11
+   ],
+   [
+    "datteren",
+    "Hun var datteren til høvdingen. Høvdingen er lederen for byen",
+    467,
+    474,
+    4.85,
+    11
    ],
    [
     "skogen",
     "Når dere er nsultne, gå inn i skogen.",
     49,
     54,
-    4.59,
+    4.43,
     15
-   ],
-   [
-    "gifte",
-    "Jeg elsker ham, og jeg vil gifte meg med ham.",
-    604,
-    609,
-    4.49,
-    8
    ],
    [
     "broren",
     "Den yngste broren begynte å gråte.",
     110,
     114,
-    4.38,
-    8
+    4.76,
+    10
    ],
    [
-    "brødrene",
-    "Brødrene og den magiske kua. Det var en gang en mann, og han hadde 2 koner.",
-    0,
-    11,
-    4.43,
-    7
+    "hele",
+    "så vi vandrer bare rundt hele dagen til vi blir trette.",
+    204,
+    210,
+    4.78,
+    6
+   ],
+   [
+    "kone",
+    "En dag ble hans første kone syk.",
+    10,
+    14,
+    4.69,
+    5
    ],
    [
     "kjøttet",
@@ -81538,82 +81924,122 @@
     260,
     269,
     4.17,
-    2
+    3
    ],
    [
-    "yngste",
-    "Den yngste broren begynte å gråte.",
-    110,
+    "ropte",
+    "Så ropte de på kua og hun",
+    247,
+    251,
+    4.11,
+    3
+   ],
+   [
+    "sulten",
+    "Jeg er sulten, sa han til sin eldre bror.",
     114,
-    4.17,
-    2
-   ],
-   [
-    "vakreste",
-    "vakreste av dem alle. Den unge mannen møtte jenta i hemmelighet.",
-    481,
-    489,
-    4.1,
-    2
+    119,
+    3.94,
+    3
    ],
    [
     "høvdingen",
     "Hun var datteren til høvdingen. Høvdingen er lederen for byen",
     467,
     474,
-    3.24,
-    18
+    3.52,
+    21
    ],
    [
-    "kua",
+    "brødrene",
     "Brødrene og den magiske kua. Det var en gang en mann, og han hadde 2 koner.",
     0,
     11,
-    3.49,
-    12
-   ],
-   [
-    "stemoren",
-    "Nei, nei nei sa stemoren deres.",
-    91,
-    96,
-    3.0,
-    4
-   ],
-   [
-    "døtrene",
-    "Spør døtrene dine, sa mennene. De vet hvem som kjemper for deg?",
-    523,
-    531,
-    3.52,
-    3
+    3.36,
+    8
    ],
    [
     "gryten",
     "å rørte i gryten og til slutt",
     377,
     381,
-    2.76,
+    3.24,
+    4
+   ],
+   [
+    "stemoren",
+    "Nei, nei nei sa stemoren deres.",
+    91,
+    96,
+    3.07,
+    4
+   ],
+   [
+    "kua",
+    "Brødrene og den magiske kua. Det var en gang en mann, og han hadde 2 koner.",
+    0,
+    11,
+    2.67,
+    12
+   ],
+   [
+    "snart",
+    "Mine kjære barn. Snart vil jeg dø.",
+    19,
+    24,
+    2.72,
     3
    ],
    [
-    "høvdingens",
-    "elsket høvdingens vakreste datter, hadde kopper og var veldig syk.",
-    557,
-    564,
-    2.21,
-    3
-   ],
-   [
-    "koppene",
-    "frisk fra koppene. Hvis han blir frisk går jeg med på ekteskapet.",
-    712,
-    720,
-    2.65,
+    "stesøsteren",
+    "stesøsteren om kua. Han ønsket å holde det hemmelig.",
+    226,
+    233,
+    2.13,
     2
    ]
   ],
   "kx": [
+   [
+    "spise",
+    "La oss spise med deg så guttene.",
+    87,
+    91,
+    5.2,
+    10
+   ],
+   [
+    "unge",
+    "Den unge mannen møtte jenta i hemmelighet.",
+    484,
+    489,
+    4.88,
+    9
+   ],
+   [
+    "barna",
+    "Barna hennes ble veldig triste. De sa: Mor, vår fars andre kone hater oss.",
+    28,
+    39,
+    5.74,
+    8
+   ],
+   [
+    "gifte",
+    "Jeg elsker ham, og jeg vil gifte meg med ham.",
+    604,
+    609,
+    4.93,
+    8
+   ],
+   [
+    "hver",
+    "og hver dag ga hun det mat å spise.",
+    145,
+    149,
+    5.73,
+    7
+   ],
    [
     "slutt",
     "så til slutt sa de ja.",
@@ -81623,28 +82049,68 @@
     7
    ],
    [
-    "henne",
-    "Stebrødrene prøvde å stoppe henne. Nei, ikke bli med, sa de.",
-    184,
-    193,
-    5.39,
-    7
-   ],
-   [
-    "kvinnen",
-    "Neste dag gikk kvinnen til mannen sin.",
-    269,
-    273,
-    4.71,
+    "hodet",
+    "Folket sa: Hodet ditt herre Se, det vokser. Det blir større og større.",
+    636,
+    648,
+    4.54,
     5
    ],
    [
-    "moren",
-    "Ikke vær bekymret, sa moren. Når dere er nsultne, gå inn i skogen.",
-    44,
-    54,
-    4.65,
-    5
+    "snill",
+    "Vær så snill. Vi er sultne.",
+    83,
+    88,
+    4.79,
+    4
+   ],
+   [
+    "vokste",
+    "Årene gikk og brødrene vokste opp.",
+    442,
+    447,
+    4.47,
+    4
+   ],
+   [
+    "hånden",
+    "Den eldre broren tok hånden hans og sa:",
+    123,
+    127,
+    4.79,
+    3
+   ],
+   [
+    "frisk",
+    "frisk fra koppene. Hvis han blir frisk går jeg med på ekteskapet.",
+    712,
+    720,
+    4.68,
+    3
+   ],
+   [
+    "vakreste",
+    "vakreste av dem alle. Den unge mannen møtte jenta i hemmelighet.",
+    481,
+    489,
+    4.53,
+    3
+   ],
+   [
+    "ektemenn",
+    "Alle døtrene kom med sine ektemenn og kjærester.",
+    548,
+    554,
+    4.12,
+    2
+   ],
+   [
+    "kopper",
+    "hadde kopper og var veldig syk.",
+    560,
+    564,
+    4.04,
+    2
    ],
    [
     "koke",
@@ -81655,20 +82121,28 @@
     2
    ],
    [
-    "babyen",
-    "babyen bli sterk. Bring meg kua fra skogen.",
-    288,
-    294,
-    3.94,
+    "bålet",
+    "å ta gryten av bålet, men den satt",
+    386,
+    389,
+    3.86,
     2
    ],
    [
-    "sultne",
-    "Vær så snill. Vi er sultne.",
-    83,
-    88,
-    3.5,
-    3
+    "koppene",
+    "frisk fra koppene. Hvis han blir frisk går jeg med på ekteskapet.",
+    712,
+    720,
+    3.74,
+    2
+   ],
+   [
+    "rop",
+    "Rop på kua så vi kan spise.",
+    243,
+    247,
+    3.67,
+    2
    ],
    [
     "helbrede",
@@ -81679,19 +82153,51 @@
     2
    ],
    [
-    "krympet",
-    "Hodet til høvdingen krympet tilbake til",
-    817,
-    821,
-    2.99,
+    "kjære",
+    "Mine kjære barn. Snart vil jeg dø.",
+    19,
+    24,
+    3.51,
     1
    ],
    [
-    "trette",
-    "så vi vandrer bare rundt hele dagen til vi blir trette.",
-    204,
-    210,
-    2.99,
+    "kjefte",
+    "Han begynte å kjefte på datteren, men plutselig stoppet han.",
+    618,
+    622,
+    3.48,
+    1
+   ],
+   [
+    "utålmodig",
+    "Kvinnen ble utålmodig, men hun ventet",
+    373,
+    378,
+    3.47,
+    1
+   ],
+   [
+    "flå",
+    "Kvinnen prøvde å flå kua, men huden satt fast som om den ikke ville gi slipp",
+    349,
+    355,
+    3.41,
+    1
+   ],
+   [
+    "snev",
+    "Høvdingen så på ham med et snev av tvil, men lot han prøve?",
+    767,
+    774,
+    3.39,
+    1
+   ],
+   [
+    "strevde",
+    "Hun slet og strevde, men til slutt løsnet huden.",
+    356,
+    362,
+    2.96,
     1
    ],
    [
@@ -81701,18 +82207,52 @@
     337,
     2.95,
     1
+   ],
+   [
+    "urter",
+    "mannen med urter og medisin han",
+    778,
+    782,
+    2.79,
+    1
+   ],
+   [
+    "bryllupsdagen",
+    "På bryllupsdagen skjedde noe magisk. Hodet til høvdingen krympet tilbake til",
+    812,
+    821,
+    2.76,
+    1
+   ],
+   [
+    "strev",
+    "Etter mye strev og kraft klarte",
+    392,
+    396,
+    2.74,
+    1
+   ],
+   [
+    "gjenforent",
+    "og brødrene var endelig gjenforent. Hva synes du om denne historien?",
+    836,
+    845,
+    2.66,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.07303370786516854,
+  "vocv": 2,
   "tx": "Brødrene og den magiske kua. Det var en gang en mann, og han hadde 2 koner. En dag ble hans første kone syk. Hun kalte på sine 2 barn og sa. Mine kjære barn. Snart vil jeg dø. Komme i meg et kyss og si farvel. Barna hennes ble veldig triste. De sa: Mor, vår fars andre kone hater oss. Hvis hun ikke gir oss mat, hva skal vi gjøre da? Ikke vær bekymret, sa moren. Når dere er nsultne, gå inn i skogen. Der vil dere finne noen som vil gi dere mat. Deretter gikk moren bort, og de 2 guttene gråt i mange dager. Guttene følte seg helt alene. Men de husket hva moren hadde sagt? Skogen ble deres eneste … jeg skal gi dere mat? Jeg har ikke nok til mine egne barn. Gå vekk. Jeg har ingenting til dere. Den yngste broren begynte å gråte. Jeg er sulten, sa han til sin eldre bror. Jeg vil ha noe å spise. Den eldre broren tok hånden hans og sa: ikke bekymre deg, husk hva moren var så. Vi går inn i skogen, og vi finner noen som kan gi oss mat. De 2 barna gikk inn i skogen, og der fant de en ku. Kua var veldig snill mot dem, og hver dag ga hun det mat å spise. Barna var glade, de var aldri sultne mer. Men barna til stemoren kunne ikke forstå det. Hvem gir dere mat? Spurte de brødrene. Hvorfor er … deres. Stebrødrene prøvde å stoppe henne. Nei, ikke bli med, sa de. Du blir bare sliten og sulten. Vi gjør ingenting i skogen. Vi har ingen mor som gir oss mat, så vi vandrer bare rundt hele dagen til vi blir trette. Men søsteren spurte igjen og igjen, så til slutt sa de ja. De gikk rundt i skogen hele dagen til de kom til stedet der kua bodde. Den eldste gutten ville ikke fortelle stesøsteren om kua. Han ønsket å holde det hemmelig. Men lillebroren var veldig sulten, og han sa: vær så snill, Jeg kommer til å dø hvis jeg ikke får noe mat. Rop på kua så vi kan spise. Så ropte de på kua og … dag. Neste dag gikk kvinnen til mannen sin. \"Mannen,\" sa hun, \"du vet at jeg er gravid, og snart vil vår nye baby bli født.\" Jeg må spise veldig god mat. For hvis jeg ikke spiser godt, vil ikke babyen bli sterk. Bring meg kua fra skogen. \"Hvilken ku?\", sa mannen hennes. Jeg har ingen ku. Kvinnen ble sint. Jeg kjenner hemmeligheten din, sa hun. Jeg vil ha kua som gir barna dine mat. Så mannen gikk til skogen og hentet kua og ga den til sin kone. \"Slakt den!\" sa hun. Jeg må spise kjøttet for å gjøre babyen min sterk. Mannen prøvde å snakke med henne og få henne til å ombestemme seg, men hun … ikke ville gi slipp Hun slet og strevde, men til slutt løsnet huden. Deretter la hun kjøttet i en stor gryte for å koke det. Timene gikk, men kjøttet ville ikke bli ferdig. Kvinnen ble utålmodig, men hun ventet å rørte i gryten og til slutt begynte kjøttet og koke. Da kjøttet var ferdig, prøvde hun å ta gryten av bålet, men den satt fast som om den var limt i bålet. Etter mye strev og kraft klarte hun til slutt å løfte gryten av. Kvinnen spiste kjøttet, men brødrene var nå redde. De forsto at stemoren deres ikke ville stoppe før hun hadde fått det som hun ville. Stemoren vår har drept og … En bror gikk den ene veien, og den andre gikk en annen vei. Årene gikk og brødrene vokste opp. Den yngste broren reiste langt vekk, mens den eldste broren ble boende nær skogen. En dag da den eldste broren gikk i nærheten av en landsby, så han en jente, og han forelsket seg i henne. Hun var datteren til høvdingen. Høvdingen er lederen for byen og bestemmer over folket som bor der. Høvdingen hadde mange døtre, men denne var den vakreste av dem alle. Den unge mannen møtte jenta i hemmelighet. Hun likte ham ved første blikk, så ble hun forelsket i ham. Det var krig mellom byene. Hver natt … Hvem er den fremmede som kommer hver natt og kjemper ved min side? Jeg vil møte ham. Spør døtrene dine, sa mennene. De vet hvem som kjemper for deg? Høvdingen samlet alle i byen til et stort møte. Han kalte på døtrene sine og så ta med ektemennene og kjærestene deres hit. Jeg vil se hvem de er. Alle døtrene kom med sine ektemenn og kjærester. Men den unge mannen fra skogen som elsket høvdingens vakreste datter, hadde kopper og var veldig syk. Han satt langt unna de andre og så ikke opp. Han ønsket ikke å bli sett. Høvdingens vakre datter sa ham og løp bort. Hun tok hånden hans i sinn? Hva … elsker ham, og jeg vil gifte meg med ham. Høvdingen ble rasende. Du kan ikke gifte deg med ham? Han er syk. Han begynte å kjefte på datteren, men plutselig stoppet han. Folk stirret på ham med store øyne. Hva er det? Spurte høvdingen. Hvorfor skjer dere sånn på meg? Folket sa: Hodet ditt herre Se, det vokser. Det blir større og større. Høvdingen løftet hendene til hodet sitt. Det var sant. Hodet hans vokste, og han kunne ikke stoppe det. Datteren løp frem. Vær så snill far. La meg gifte meg med denne mannen. Hvis du ikke gjør det, vil hodet ditt fortsette å vokse. Hvis du lar oss gifte oss, … høyere til det fylte hele plassen. Høvdingen tenkte lenge. Til slutt sa han, dere kan gifte dere, men bare hvis denne mannen blir frisk fra koppene. Hvis han blir frisk går jeg med på ekteskapet. Alle i byen ble opptatt av å finne en person som kunne helbrede ham. De lette overalt etter en behandler som kunne behandle den unge mannen. Men ingen kunne hjelpe, og høvdingen begynte å miste håpet. En dag mens folk fortsatt lette, dukket det plutselig opp en mann ved byporten. Det var den eldste broren som hadde vært borte lenge. Han hørte om sin brors sykdom og bestemte seg for å hjelpe. Broren … urter og medisin han hadde lært å bruke mens han reiste. Dagene gikk den unge mannen ble bedre. Til slutt var han helt frisk, og koppene var borte. Da høvdingen, så dette holdt han Han sa ja til ekteskapet. Snart giftet den unge mannen seg med høvdingens datter. På bryllupsdagen skjedde noe magisk. Hodet til høvdingen krympet tilbake til normal størrelse akkurat som det hadde vært før. De feiret stort og hele byen var glad. Den unge mannen og høvdingen starter levde lykkelig sammen og brødrene var endelig gjenforent. Hva synes du om denne historien? Legg igjen en kommentar og del dine tanker.",
   "gist": "s",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.07036059806508356
+  "src": "cc"
  },
  "9Jn3dpfsYi4": {
   "channel": "Norsk Tolk | NTN Skole",
   "lang": "no",
-  "checked": "2026-11-25T01:16:45+00:00",
+  "checked": "2026-12-01T22:12:28+00:00",
   "title": "Lær å snakke norsk flytende || Tips for å snakke norsk som en nordmann",
   "duration": 1895,
   "published": "20241016",
@@ -81731,6 +82271,22 @@
     16,
     24,
     5.46,
+    45
+   ],
+   [
+    "læreren",
+    "Neste dag drar jeg på skolen og forteller denne historien til læreren min.",
+    67,
+    74,
+    5.06,
+    39
+   ],
+   [
+    "lære",
+    "\"Det er sant at du kan kommunisere med alle. Selv folk som snakker norsk veldig godt, kan ha en samtale med dem som nettopp har begynt å lær",
+    346,
+    359,
+    5.28,
     27
    ],
    [
@@ -81739,31 +82295,7 @@
     233,
     242,
     5.39,
-    21
-   ],
-   [
-    "lære",
-    "\"Det er sant at du kan kommunisere med alle. Selv folk som snakker norsk veldig godt, kan ha en samtale med dem som nettopp har begynt å lær",
-    346,
-    359,
-    5.28,
-    21
-   ],
-   [
-    "vår",
-    "To kunder kommer inn på kafeen vår.",
-    7,
-    11,
-    5.75,
-    20
-   ],
-   [
-    "læreren",
-    "Neste dag drar jeg på skolen og forteller denne historien til læreren min.",
-    67,
-    74,
-    4.38,
-    29
+    26
    ],
    [
     "talent",
@@ -81774,20 +82306,28 @@
     16
    ],
    [
+    "student",
+    "\"Målet ditt som en student av norsk som ønsker å kunne snakke godt, bør være å lære tretusen ord.\"",
+    463,
+    472,
+    4.6,
+    13
+   ],
+   [
     "sjefen",
     "Derfor roper jeg på sjefen min.",
     30,
     34,
-    4.74,
+    4.78,
     12
    ],
    [
-    "svaret",
-    "\"I slike øyeblikk går jeg til min magiske park, og der får jeg svaret.\"",
-    1365,
-    1371,
-    4.73,
-    8
+    "trenger",
+    "\"Du trenger bare å trene på denne ferdigheten.\"",
+    866,
+    871,
+    4.39,
+    9
    ],
    [
     "dialekt",
@@ -81795,7 +82335,23 @@
     53,
     62,
     4.03,
+    10
+   ],
+   [
+    "morsmålet",
+    "\"Siden du ikke er en innfødt norsk taler, vil du sannsynligvis aldri vite like mange ord som på morsmålet ditt.\"",
+    850,
+    861,
+    3.68,
     7
+   ],
+   [
+    "underviser",
+    "Læreren vår svarer: \"Det er mange måter å skaffe seg kunnskap om hvordan man lærer og underviser språk på.\"",
+    1303,
+    1312,
+    3.95,
+    6
    ],
    [
     "sjenert",
@@ -81806,110 +82362,20 @@
     6
    ],
    [
-    "kommunisere",
-    "\"Det er sant at du kan kommunisere med alle. Selv folk som snakker norsk veldig godt, kan ha en samtale med dem som nettopp har begynt å lær",
-    346,
-    359,
-    4.08,
-    5
-   ],
-   [
-    "magiske",
-    "\"I slike øyeblikk går jeg til min magiske park, og der får jeg svaret.\"",
-    1365,
-    1371,
-    4.09,
-    4
-   ],
-   [
     "kafeen",
     "To kunder kommer inn på kafeen vår.",
     7,
     11,
-    3.37,
+    3.12,
     7
    ],
    [
-    "norsken",
-    "Jeg var usikker på om norsken min var god nok for jobben, og jeg begynte å tvile på meg selv.",
-    81,
-    89,
-    3.32,
-    6
-   ],
-   [
-    "morsmålet",
-    "\"Siden du ikke er en innfødt norsk taler, vil du sannsynligvis aldri vite like mange ord som på morsmålet ditt.\"",
-    850,
-    861,
-    3.05,
+    "talentfull",
+    "Hvem er talentfull? Neste dag er det fredag, og jeg går på skolen igjen.",
+    940,
+    948,
+    3.0,
     5
-   ],
-   [
-    "teknikkene",
-    "\"Med disse teknikkene kan du få mye taletrening hver dag.\"",
-    1698,
-    1704,
-    3.06,
-    4
-   ],
-   [
-    "ferdigheten",
-    "\"Du trenger bare å trene på denne ferdigheten.\"",
-    866,
-    871,
-    2.46,
-    2
-   ]
-  ],
-  "kx": [
-   [
-    "hver",
-    "\"Hvis de ser at de kan snakke norsk her, kan de komme tilbake til kafeen vår hver dag.\"",
-    289,
-    296,
-    5.73,
-    15
-   ],
-   [
-    "snakker",
-    "Mannen begynner å snakke med meg, og jeg vet at han snakker norsk, men jeg forstår ham ikke.",
-    16,
-    24,
-    5.48,
-    14
-   ],
-   [
-    "lytte",
-    "\"Ørene dine er ikke vant til å lytte til den dialekten.\"",
-    115,
-    120,
-    4.39,
-    7
-   ],
-   [
-    "spansk",
-    "\"Du vet at jeg lærer spansk for tiden.\"",
-    632,
-    636,
-    4.38,
-    7
-   ],
-   [
-    "forstod",
-    "Når de går, går jeg bort til sjefen min og sier at jeg er lei meg fordi jeg ikke forstod mannen.",
-    44,
-    53,
-    3.92,
-    4
-   ],
-   [
-    "oppsummering",
-    "\"Kunne du gi oss en oppsummering med regler for hva vi kan gjøre hver dag for å lære norsk godt?\"",
-    1518,
-    1525,
-    4.15,
-    3
    ],
    [
     "smørbrød",
@@ -81920,35 +82386,221 @@
     3
    ],
    [
-    "talentfull",
-    "Hvem er talentfull? Neste dag er det fredag, og jeg går på skolen igjen.",
-    940,
-    948,
-    3.0,
+    "ektepar",
+    "Det er en mann og en kvinne, et ektepar.",
+    11,
+    16,
+    3.53,
+    2
+   ],
+   [
+    "rødmer",
+    "\"Det er sant at jeg noen ganger fortsatt føler meg sjenert når jeg må snakke spansk, og jeg rødmer av og til.\"",
+    644,
+    652,
+    2.7,
+    2
+   ]
+  ],
+  "kx": [
+   [
+    "vår",
+    "To kunder kommer inn på kafeen vår.",
+    7,
+    11,
+    5.75,
+    24
+   ],
+   [
+    "vet",
+    "Mannen begynner å snakke med meg, og jeg vet at han snakker norsk, men jeg forstår ham ikke.",
+    16,
+    24,
+    5.35,
+    24
+   ],
+   [
+    "bruke",
+    "\"Pinlige situasjoner kan fortsatt skje, men de stopper meg ikke fra å bruke spansk.\"",
+    636,
+    644,
+    5.68,
+    22
+   ],
+   [
+    "tror",
+    "Jeg skjønner ikke hva han vil, og jeg tror han spør etter noe vi ikke har.",
+    24,
+    30,
+    5.51,
+    18
+   ],
+   [
+    "hver",
+    "\"Hvis de ser at de kan snakke norsk her, kan de komme tilbake til kafeen vår hver dag.\"",
+    289,
+    296,
+    5.73,
+    17
+   ],
+   [
+    "forstår",
+    "Mannen begynner å snakke med meg, og jeg vet at han snakker norsk, men jeg forstår ham ikke.",
+    16,
+    24,
+    5.18,
+    16
+   ],
+   [
+    "spansk",
+    "\"Du vet at jeg lærer spansk for tiden.\"",
+    632,
+    636,
+    4.38,
+    9
+   ],
+   [
+    "enkel",
+    "\"Hvis den andre personen også snakker i korte setninger, kan du ha en enkel samtale.\"",
+    401,
+    410,
+    4.71,
+    8
+   ],
+   [
+    "situasjoner",
+    "Jeg ville vite hva jeg kunne gjøre i slike situasjoner.",
+    97,
+    102,
+    4.77,
+    7
+   ],
+   [
+    "parken",
+    "\"Hvordan får du svaret i den magiske parken?\"",
+    1374,
+    1377,
+    4.46,
+    7
+   ],
+   [
+    "kunder",
+    "To kunder kommer inn på kafeen vår.",
+    7,
+    11,
+    4.44,
+    7
+   ],
+   [
+    "lytte",
+    "\"Ørene dine er ikke vant til å lytte til den dialekten.\"",
+    115,
+    120,
+    4.39,
+    7
+   ],
+   [
+    "teknikkene",
+    "\"Med disse teknikkene kan du få mye taletrening hver dag.\"",
+    1698,
+    1704,
+    4.19,
+    5
+   ],
+   [
+    "kommunisere",
+    "\"Det er sant at du kan kommunisere med alle. Selv folk som snakker norsk veldig godt, kan ha en samtale med dem som nettopp har begynt å lær",
+    346,
+    359,
+    4.08,
+    5
+   ],
+   [
+    "oppsummering",
+    "\"Kunne du gi oss en oppsummering med regler for hva vi kan gjøre hver dag for å lære norsk godt?\"",
+    1518,
+    1525,
+    4.15,
     3
    ],
    [
-    "utelater",
-    "Hvis du utelater en av dem, vil ikke fremgangen din være så rask som den kunne vært.",
-    1560,
-    1568,
-    2.99,
-    1
+    "overrasket",
+    "Jeg blir overrasket. Når de går, går jeg bort til sjefen min og sier at jeg er lei meg fordi jeg ikke forstod mannen.",
+    41,
+    53,
+    3.94,
+    3
    ],
    [
-    "tilbragt",
-    "\"I løpet av de fire ukene jeg har tilbragt med læreren min, har jeg lært mye.\"",
-    1762,
-    1769,
-    2.98,
-    1
+    "nordnorsk",
+    "\"Du er vant til norsk slik det snakkes i Oslo, men du er ikke vant til nordnorsk dialekt.\"",
+    107,
+    115,
+    3.62,
+    3
    ],
    [
-    "sjenerte",
+    "tennis",
+    "\"Kanskje du er mer talentfull enn andre når du lærer å synge, svømme, spille tennis, regne, male, lage mat eller reparere biler?\"",
+    1194,
+    1207,
+    4.14,
+    2
+   ],
+   [
+    "fremmedspråk",
     "\"Læreren vår svarte: Det er sant at når vi bruker fremmedspråk, er det naturlig at vi føler oss usikre eller sjenerte.\"",
     587,
     597,
-    2.96,
+    3.21,
+    2
+   ],
+   [
+    "nybegynner",
+    "\"En nybegynner kan ikke bli en perfekt taler på en time.\"",
+    686,
+    692,
+    3.2,
+    2
+   ],
+   [
+    "innfødt",
+    "\"Noen studenter har følelsen av at å kunne norsk betyr å snakke som en innfødt, ha perfekt uttale, perfekt grammatikk og snakke uten noen fe",
+    726,
+    738,
+    3.19,
+    2
+   ],
+   [
+    "ferdigheten",
+    "\"Du trenger bare å trene på denne ferdigheten.\"",
+    866,
+    871,
+    3.14,
+    2
+   ],
+   [
+    "utlendinger",
+    "De er utlendinger. De vil kjøpe kaffe.",
+    211,
+    217,
+    3.59,
+    1
+   ],
+   [
+    "interessert",
+    "\"Det bør være noe du er interessert i.\"",
+    1625,
+    1629,
+    3.49,
+    1
+   ],
+   [
+    "postadressen",
+    "Jeg gir alle e-postadressen min og forteller dem at de kan kontakte meg hvis de vil.",
+    1792,
+    1799,
+    2.95,
     1
    ],
    [
@@ -81960,24 +82612,50 @@
     1
    ],
    [
-    "postadressen",
-    "Jeg gir alle e-postadressen min og forteller dem at de kan kontakte meg hvis de vil.",
-    1792,
-    1799,
-    2.64,
+    "benk",
+    "\"Jeg setter meg på en benk, slapper av i kroppen, roer ned pusten og prøver å tømme tankene.\"",
+    1409,
+    1414,
+    2.61,
+    1
+   ],
+   [
+    "klassekamerater",
+    "\"Det kan være læreren din, klassekamerater, kolleger eller venner.\"",
+    1673,
+    1680,
+    2.54,
+    1
+   ],
+   [
+    "lytt",
+    "\"Når du vil lære norsk, les, lytt og snakk.\"",
+    1877,
+    1882,
+    2.45,
+    1
+   ],
+   [
+    "morsmålsbrukere",
+    "\"Jeg har ingen spanske morsmålsbrukere i livet mitt som jeg møter hver dag, så jeg bruker disse to teknikkene for å forbedre spansken min.\"",
+    1710,
+    1721,
+    2.03,
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.035173160173160176,
+  "vocv": 2,
   "tx": "En tirsdag mens jeg er på jobb, skjer det noe interessant. To kunder kommer inn på kafeen vår. Det er en mann og en kvinne, et ektepar. Mannen begynner å snakke med meg, og jeg vet at han snakker norsk, men jeg forstår ham ikke. Jeg skjønner ikke hva han vil, og jeg tror han spør etter noe vi ikke har. Derfor roper jeg på sjefen min. Hun snakker med mannen og selger ham to kaffe og to av våre vanlige smørbrød. Jeg blir overrasket. Når de går, går jeg bort til sjefen min og sier at jeg er lei meg fordi jeg ikke forstod mannen. Hun sier at det går helt fint og at dette kan skje når folk snakker … De er utlendinger. De vil kjøpe kaffe. Det er to damer, og det er tydelig at de kan litt norsk. Sjefen min serverer dem, og når hun hører at de ikke snakker norsk særlig godt, gjør hun noe veldig interessant. Hun endrer norsken sin og bruker veldig enkle setninger med bare tre eller fire ord. Jeg ser at damene forstår henne. De kjøper to kaffe, to smørbrød og to kaker. De er fornøyde, og sjefen min er også fornøyd. Når damene går, sier jeg til sjefen min at det var veldig fint hvordan hun endret norsken sin, slik at de to damene kunne forstå henne. Sjefen min sier at noen ganger … enklere og setningene lengre.\" \"Dette er nivået de fleste av dere i denne klassen befinner dere på akkurat nå.\" \"Dere bør kunne snakke om mange ting fra livene deres.\" \"Dere kan snakke om familien.\" \"Deres hobbyer, jobb og reiser.\" \"Noen ganger kan dere oppleve problemer når dere vil gå dypere inn i bestemte emner.\" \"Men dette nivået er vanligvis tilstrekkelig for daglig bruk av norsk.\" \"For å ha en dypere samtale om mange emner er det godt å kunne rundt 3000 ord.\" \"Målet ditt som en student av norsk som ønsker å kunne snakke godt, bør være å lære tretusen ord.\" \"Selvfølgelig kan du lære … meg dum, og noen ganger rødmet jeg.\" \"Hun fortsatte: Nå er det annerledes.\" \"Jeg bruker språk for kommunikasjon, og jeg bryr meg kun om å kommunisere.\" \"Du vet at jeg lærer spansk for tiden.\" \"Pinlige situasjoner kan fortsatt skje, men de stopper meg ikke fra å bruke spansk.\" \"Det er sant at jeg noen ganger fortsatt føler meg sjenert når jeg må snakke spansk, og jeg rødmer av og til.\" \"Men, jeg bryr meg ikke så mye om det lenger.\" \"Det er en naturlig menneskelig følelse, og det varer aldri evig.\" \"Jeg fortsetter å bruke spansk fordi jeg vet at bare ved å bruke det kan jeg bli bedre.\" \"Jeg … samme dumme situasjonen igjen. Kan du hjelpe meg med dette? Læreren svarer: \"Når du begynner å snakke norsk, må du forberede deg på én ting.\" \"Det vil komme øyeblikk når du ikke vet et ord du vil si.\" \"I en slik situasjon må du lære deg hvordan du kan beskrive ordet.\" \"Denne evnen er veldig viktig når du lærer et nytt språk.\" \"Siden du ikke er en innfødt norsk taler, vil du sannsynligvis aldri vite like mange ord som på morsmålet ditt.\" \"Jeg kan fortelle deg at du kan beskrive nesten hvert eneste ord.\" \"Du trenger bare å trene på denne ferdigheten.\" \"Du må trene på å uttrykke ideer … men for meg er det vanskelig.\" Deretter spør læreren hele klassen. \"Tror dere at dere har talent for å lære språk?\" \"Vær så snill og rekke opp hånden hvis du tror du har talent.\" Jeg ser rundt i klassen, og ingen rekker opp hånden. Læreren smiler og sier: \"Nå vil jeg fortelle dere noe.\" \"Mange mennesker tror at man må ha talent for å virkelig lære et nytt språk.\" \"Jeg er enig i at ja, du trenger talent for å lære et nytt språk.\" \"Men jeg tror også at dere allerede har talent for å lære språk.\" \"Hvorfor har dere talent?\" \"Dere har talent fordi dere allerede har lært et språk som er … \" \"Kanskje ikke supertalentfulle, men talentfulle.\" \"Når du tror at du er talentfull, vil det å lære norsk bli enklere for deg.\" Disse ordene fra læreren vår er veldig nyttige for oss. Jeg vet at jeg har talent for å spille fotball og tennis. Nå vet jeg at jeg også har talent for å lære norsk. Det er fantastisk. Det som også er flott, er at det skal være en skolefest på kvelden. Jeg gleder meg veldig til denne festen. Jeg vet at noen av jentene fra klassen vår skal dit. Jeg håper at vår nye student Sofia også kommer til festen. Jeg har bare kjent Sofia i én dag, men jeg liker henne … \" \"Dette er alt.\" \"Noen ganger kommer svaret som en ny idé i hodet mitt.\" \"Andre ganger forteller noen jeg snakker med senere, noe som hjelper meg å få svaret.\" \"Noen ganger ser jeg en interessant video på nettet og finner svaret der.\" \"Noen ganger kommer svaret morgenen etter når jeg våkner.\" \"Det som er interessant, er at svarene fortsetter å komme.\" \"Jeg er så takknemlig for dem.\" \"Læreren sier: Du trenger ikke å tro på det jeg forteller deg, men dette er hva jeg gjør og hvordan det fungerer for meg.\" \"Parken er ikke langt herfra.\" \"Mange mennesker går dit for å slappe av.\" \"Det … i.\" \"Du bør like å få informasjon.\" \"Du bør begynne med å lytte til enkle videoer eller nyheter.\" \"Etter hvert kan du gå til et høyere og høyere nivå av bøker og nyheter.\" \"Når du kan rundt 2000 ord, bør du begynne å se filmer og videoer på internett.\" Så sier hun, \"Og du bør snakke.\" \"Dere vet allerede hvor viktig det er å snakke når dere lærer norsk.\" \"Igjen, det er viktig å snakke i minst 30 minutter hver dag.\" \"Selvfølgelig er det beste å snakke med ekte mennesker.\" \"Det kan være læreren din, klassekamerater, kolleger eller venner.\" \"Prøv å finne noen som er på ditt nivå i norsk eller … teknikkene fra læreren min. Nå kan jeg 4000 ord på norsk. Det er fantastisk. Jeg har også fått meg en ny jobb. Jeg begynner å undervise i norsk. Jeg underviser nybegynnere. \"Det er bra for meg, fordi jeg vet at jeg trenger mye praksis som lærer før jeg kan undervise på høyere nivåer.\" Jeg har en stor fordel i min nye jobb. \"Jeg hadde en fantastisk lærer i Oslo.\" \"Jeg lærte mye av henne, og nå prøver jeg å gi alt.\" \"Jeg lærte fra henne til mine egne studenter.\" \"Jeg vil at de også skal lykkes.\" \"Når du vil lære norsk, les, lytt og snakk.\" \"Gjør hver aktivitet i minst 30 minutter hver dag.\"",
   "gist": "s",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.02841429880843263
+  "src": "cc"
  },
  "omcudu-lLus": {
   "channel": "Erlend - Way 2 Norway",
   "lang": "no",
-  "checked": "2026-11-25T04:34:46+00:00",
+  "checked": "2026-12-01T22:15:08+00:00",
   "title": "Learn Norwegian - Beginner Story A0 Part 4",
   "duration": 365,
   "published": "20250429",
@@ -82004,7 +82682,7 @@
     83,
     90,
     5.74,
-    5
+    7
    ],
    [
     "glad",
@@ -82015,11 +82693,11 @@
     5
    ],
    [
-    "and",
-    "verbs, and common sentences. Jobb aktivt, lytt, snakk høyt og skriv",
-    21,
-    32,
-    5.18,
+    "spiser",
+    "clothes. Han spiser en liten frokost. He",
+    93,
+    101,
+    5.2,
     5
    ],
    [
@@ -82027,8 +82705,16 @@
     "bussen. He waits for the bus. Bussen",
     114,
     121,
-    4.64,
+    4.59,
     8
+   ],
+   [
+    "ringer",
+    "headache. Han ringer legen. He calls the",
+    78,
+    87,
+    4.65,
+    5
    ],
    [
     "glass",
@@ -82043,15 +82729,7 @@
     "headache. Han ringer legen. He calls the",
     78,
     87,
-    4.64,
-    4
-   ],
-   [
-    "ringer",
-    "headache. Han ringer legen. He calls the",
-    78,
-    87,
-    4.63,
+    4.76,
     4
    ],
    [
@@ -82061,6 +82739,14 @@
     71,
     3.95,
     9
+   ],
+   [
+    "vondt",
+    "Han har vondt i hodet. He has a",
+    75,
+    84,
+    3.72,
+    5
    ],
    [
     "way",
@@ -82079,22 +82765,6 @@
     4
    ],
    [
-    "doctor",
-    "doctor. Leggen sier han kan komme klok",
-    83,
-    90,
-    3.65,
-    4
-   ],
-   [
-    "bus",
-    "bussen. He waits for the bus. Bussen",
-    114,
-    121,
-    3.41,
-    6
-   ],
-   [
     "learn",
     "setninger. You will learn new words,",
     19,
@@ -82103,20 +82773,36 @@
     4
    ],
    [
-    "leggen",
-    "doctor. Leggen sier han kan komme klok",
-    83,
-    90,
-    3.44,
-    3
-   ],
-   [
     "past",
     "two, the story in past tense. Fortid",
     146,
     153,
     3.08,
     3
+   ],
+   [
+    "bio",
+    "Patreon. Linken er i bio. Go to way to",
+    353,
+    359,
+    3.58,
+    2
+   ],
+   [
+    "help",
+    "help. Del 2. Historien i fortid. Part",
+    141,
+    150,
+    3.52,
+    2
+   ],
+   [
+    "bus",
+    "bussen. He waits for the bus. Bussen",
+    114,
+    121,
+    2.11,
+    6
    ],
    [
     "presens",
@@ -82141,23 +82827,23 @@
     251,
     2.76,
     2
-   ],
-   [
-    "sick",
-    "700. Han føler seg syk. He feels sick.",
-    70,
-    79,
-    2.68,
-    2
    ]
   ],
   "kx": [
    [
-    "vondt",
-    "Han har vondt i hodet. He has a",
-    75,
-    84,
-    5.0,
+    "and",
+    "verbs, and common sentences. Jobb aktivt, lytt, snakk høyt og skriv",
+    21,
+    32,
+    5.18,
+    5
+   ],
+   [
+    "drikker",
+    "eats a small breakfast. Han drikker et",
+    97,
+    105,
+    5.04,
     5
    ],
    [
@@ -82169,11 +82855,43 @@
     5
    ],
    [
-    "drikker",
-    "eats a small breakfast. Han drikker et",
-    97,
-    105,
-    4.59,
+    "liten",
+    "clothes. Han spiser en liten frokost. He",
+    93,
+    101,
+    5.54,
+    4
+   ],
+   [
+    "vann",
+    "glass vann. He drinks a glass of water.",
+    100,
+    108,
+    5.22,
+    4
+   ],
+   [
+    "venter",
+    "walks out of the house. Han venter på",
+    111,
+    119,
+    5.04,
+    4
+   ],
+   [
+    "hodet",
+    "Han har vondt i hodet. He has a",
+    75,
+    84,
+    4.54,
+    4
+   ],
+   [
+    "våkner",
+    "regularly. Jakob våkner klok 7. Jakob",
+    64,
+    71,
+    4.46,
     4
    ],
    [
@@ -82182,6 +82900,38 @@
     93,
     101,
     4.4,
+    4
+   ],
+   [
+    "out",
+    "lærer. Work actively. Listen, speak out",
+    31,
+    39,
+    4.36,
+    3
+   ],
+   [
+    "part",
+    "nåtid. Part one, the story in present",
+    50,
+    58,
+    4.31,
+    3
+   ],
+   [
+    "setninger",
+    "setninger. You will learn new words,",
+    19,
+    25,
+    4.24,
+    3
+   ],
+   [
+    "doctor",
+    "doctor. Leggen sier han kan komme klok",
+    83,
+    90,
+    3.65,
     4
    ],
    [
@@ -82201,19 +82951,83 @@
     3
    ],
    [
-    "bio",
-    "Patreon. Linken er i bio. Go to way to",
-    353,
-    359,
-    3.58,
+    "story",
+    "read a simple story in Norwegian. Du",
+    12,
+    20,
+    3.92,
+    3
+   ],
+   [
+    "but",
+    "He is nervous but help. Del 2. Historien i fortid. Part",
+    137,
+    150,
+    4.16,
     2
    ],
    [
-    "help",
-    "help. Del 2. Historien i fortid. Part",
-    141,
-    150,
-    3.52,
+    "now",
+    "tense. Now presens bruker vi for noe som",
+    53,
+    61,
+    4.05,
+    2
+   ],
+   [
+    "minutes",
+    "arrives after 10 minutes. Jakob setter",
+    120,
+    126,
+    3.34,
+    2
+   ],
+   [
+    "card",
+    "his health card. Han går ut av huset. He",
+    107,
+    115,
+    3.33,
+    2
+   ],
+   [
+    "common",
+    "verbs, and common sentences. Jobb aktivt, lytt, snakk høyt og skriv",
+    21,
+    32,
+    3.33,
+    2
+   ],
+   [
+    "small",
+    "eats a small breakfast. Han drikker et",
+    97,
+    105,
+    3.13,
+    2
+   ],
+   [
+    "breakfast",
+    "eats a small breakfast. Han drikker et",
+    97,
+    105,
+    3.08,
+    2
+   ],
+   [
+    "phone",
+    "på telefonen sin. He looks at his phone.",
+    129,
+    138,
+    3.03,
+    2
+   ],
+   [
+    "sick",
+    "700. Han føler seg syk. He feels sick.",
+    70,
+    79,
+    2.68,
     2
    ],
    [
@@ -82231,18 +83045,44 @@
     32,
     2.02,
     2
+   ],
+   [
+    "write",
+    "loud and write down what you learn.",
+    35,
+    42,
+    2.97,
+    1
+   ],
+   [
+    "came",
+    "minutter. The bus came after ten",
+    212,
+    219,
+    2.93,
+    1
+   ],
+   [
+    "faster",
+    "faster. Del 1, historien i presens",
+    46,
+    54,
+    2.87,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.21300813008130082,
+  "vocv": 2,
   "tx": "Hei, jeg heter Elen. Velkommen til Way to Norway. Hi, my name is enen. Welcome to Way to Norway. I dag skal vi lese en enkel historie på norsk. Today we will read a simple story in Norwegian. Du lærer nye ord, verb og vanlige setninger. You will learn new words, verbs, and common sentences. Jobb aktivt, lytt, snakk høyt og skriv ned det du lærer. Work actively. Listen, speak out loud and write down what you learn. Gjenta videoen flere ganger for å lære raskere. Repeat the video several times to learn faster. Del 1, historien i presens nåtid. Part one, the story in present tense. Now presens bruker vi for noe som skjer nå eller ofte. We use present tense for things happening now or regularly. Jakob våkner klok 7. Jakob wakes up 700. Han føler seg syk. He feels sick. Han har vondt i hodet. He has a headache. Han ringer legen. He calls the doctor. Leggen sier han kan komme klok 9. The doctor says he can come at 9:00. Jakob tar på seg klær. Jakob puts on clothes. Han spiser en liten frokost. He eats a small breakfast. Han drikker et glass vann. He drinks a glass of water. Han finner helsekortet sitt. He finds his health card. Han går ut av huset. He walks out of the house. Han venter på bussen. He waits for the bus. Bussen kommer etter 10 minutter. The bus arrives after 10 minutes. Jakob setter seg på bussen. Jacob sits on the bus. Han ser på telefonen sin. He looks at his phone. Han er nervøs, men glad for å få hjelp. He is nervous but help. Del 2. Historien i fortid. Part two, the story in past tense. Fortid bruker vi for å fortelle om noe som har skjedd. We use past tense to talk about something that has happened. Jakob våknet klok 7. Jakob woke up at 700. Han følte seg syk. He felt sick. Han hadde vondt i hodet. He had a herike. Han ringte legen. He called the doctor. Leggen sa han kunne komme klok 9. The doctor said he could come at 9:00. Jakob tok på seg klær. Jakob put on clothes. Han spiste en liten frokost. He ate a small breakfast. Han drakk et glass vann. He drank a glass of water. Han fant helsekortet sitt. He found his health card. Han gikk ut av huset. He went out of the house. Han ventet på bussen. He waited for the bus. Bussen kom etter 10 minutter. The bus came after ten minutes. Jakob satte seg på bussen. Jakob sat on the bus. Han så på telefonen sin. He looked at his phone. Han var nervøs, men glad for å få hjelp. He was nervous but help. Del 3. Spørsmål og svar. Part three questions and answers. Du hører en setning, et spørsmål og et svar. a sentence, a question and an answer. Prøv å svare før du hører mitt svar. Try to answer before you hear mine. Jakob våkner klok 7. Hva gjør Jakob klok 7? Han våkner. Han føler seg syk. Er Jakob frisk? Nei, han er syk. Han har vondt i hodet. Hva har Jakob vondt i? Han har vondt i hodet. Han ringer legen. Hvem ringer Jakob? Han ringer legen. Leggen sier han kan komme klok 9. Kan Jakob komme klok 2? Nei, han kan komme klok. Jakob tar på seg klær. Hva gjør Jakob? etterpå. Han tar på seg klær. Han spiser en liten frokost. Hva spiser Jakob? Han spiser en liten frokost. Han drikker et glass vann. Drikker Jakob melk? Nei, han drikker vann. Han venter på bussen. Hva venter Jakob på? på bussen. Han er nervøs, men glad for å få hjelp. Er Jakob glad? Ja, han er glad. Bra jobbet. Good job. Du har trent på presens, fortid og vanlige setninger. You have practiced present, past and common sentences. Vil du lære mer? Do you want to learn more? Gå til Way to Norway på Patreon. Linken er i bio. Go to way to Norway on Patreon. The link is in the bio. Vi sees i neste video.",
   "gist": "w",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.21300813008130082
+  "src": "auto"
  },
  "vSowRklB0qM": {
   "channel": "Ola Norwegian",
   "lang": "no",
-  "checked": "2026-11-25T04:36:54+00:00",
+  "checked": "2026-12-01T22:16:38+00:00",
   "title": "Faste uttrykk med verbet SLÅ A2/B1",
   "duration": 709,
   "published": "20240501",
@@ -82261,15 +83101,7 @@
     3,
     11,
     5.11,
-    58
-   ],
-   [
-    "betyr",
-    "slå betyr alene hvis det ikke er et",
-    41,
-    47,
-    5.54,
-    15
+    90
    ],
    [
     "eksempel",
@@ -82280,43 +83112,51 @@
     14
    ],
    [
-    "slår",
-    "eh verb formene er da slå slår slo har",
-    60,
-    69,
-    4.97,
-    14
+    "måte",
+    "du slår den opp på en måte slå boka opp",
+    250,
+    256,
+    5.48,
+    10
    ],
    [
-    "vunnet",
-    "ikke forstår Så vunnet har vunnet Hva",
-    543,
-    549,
-    4.57,
+    "ord",
+    "til eh fordi til han det er ofte to ord",
+    208,
+    218,
+    5.39,
+    8
+   ],
+   [
+    "betyr",
+    "slå betyr alene hvis det ikke er et",
+    41,
+    47,
+    4.54,
+    17
+   ],
+   [
+    "sant",
+    "hit eller Beat på engelsk Ikke sant Du",
+    46,
+    55,
+    4.27,
     6
    ],
    [
-    "faste",
+    "uttrykk",
     "faste uttrykk med verbet å slå eller",
     3,
     11,
-    4.42,
-    6
+    4.77,
+    5
    ],
    [
-    "hotell",
-    "bestille hotell på Expedia for eksempel",
-    653,
-    660,
-    4.61,
-    4
-   ],
-   [
-    "videoen",
+    "forskjellige",
     "i denne videoen får du fem forskjellige",
     0,
     8,
-    4.57,
+    4.68,
     4
    ],
    [
@@ -82328,43 +83168,35 @@
     7
    ],
    [
-    "markere",
-    "artikkel markere ord eller fraser du",
-    540,
-    546,
-    4.14,
-    3
-   ],
-   [
-    "registrere",
-    "støtte meg er ved å registrere deg på",
-    510,
-    517,
-    4.08,
-    3
-   ],
-   [
     "plattformen",
     "plattformen den tredje måten du kan",
     508,
     513,
-    3.89,
+    4.05,
+    5
+   ],
+   [
+    "lenken",
+    "lenken under videoen her Og så kommer",
+    30,
+    36,
+    4.19,
     3
    ],
    [
-    "verbet",
-    "faste uttrykk med verbet å slå eller",
-    3,
-    11,
-    3.47,
-    6
+    "kroner",
+    "4500 kroner så får du her",
+    665,
+    676,
+    4.17,
+    3
    ],
    [
-    "betydninger",
-    "forskjellige betydninger så den Første Det er eh i en",
-    237,
-    247,
-    3.25,
+    "synonym",
+    "ofte jeg slo til Vi har også et synonym",
+    217,
+    224,
+    3.32,
     2
    ],
    [
@@ -82384,6 +83216,14 @@
     2
    ],
    [
+    "avansert",
+    "verbet og disse er da på mer avansert",
+    17,
+    25,
+    3.02,
+    2
+   ],
+   [
     "ehm",
     "ehm the one team beat the other team",
     97,
@@ -82400,30 +83240,38 @@
     8
    ],
    [
+    "verbet",
+    "faste uttrykk med verbet å slå eller",
+    3,
+    11,
+    2.26,
+    8
+   ],
+   [
     "cashback",
     "lage Her kan du få Bitcoin som cashback",
     643,
     650,
     2.81,
     2
-   ],
-   [
-    "verbene",
-    "oss ser på partikkel verbene med å slå",
-    119,
-    125,
-    2.48,
-    2
    ]
   ],
   "kx": [
    [
-    "slo",
-    "eh verb formene er da slå slår slo har",
-    60,
-    69,
+    "bok",
+    "bok Så å slå opp i en bok Det betyr",
+    242,
+    251,
     4.99,
-    12
+    7
+   ],
+   [
+    "videoen",
+    "i denne videoen får du fem forskjellige",
+    0,
+    8,
+    4.87,
+    7
    ],
    [
     "ofte",
@@ -82434,6 +83282,38 @@
     6
    ],
    [
+    "sånn",
+    "knyttneve sånn eller med en flat hånd",
+    54,
+    60,
+    5.6,
+    6
+   ],
+   [
+    "sette",
+    "sette seg så å sette seg på en stol for",
+    345,
+    350,
+    5.43,
+    6
+   ],
+   [
+    "faste",
+    "faste uttrykk med verbet å slå eller",
+    3,
+    11,
+    5.23,
+    6
+   ],
+   [
+    "hotell",
+    "bestille hotell på Expedia for eksempel",
+    653,
+    660,
+    4.61,
+    4
+   ],
+   [
     "skru",
     "Vi kan også bruke skru av Skru på men",
     131,
@@ -82442,11 +83322,51 @@
     4
    ],
    [
-    "uttrykk",
-    "faste uttrykk med verbet å slå eller",
-    3,
-    11,
-    4.77,
+    "greit",
+    "ned her jeg hvis det er greit eh Det",
+    376,
+    383,
+    4.7,
+    3
+   ],
+   [
+    "morsomt",
+    "morsomt Eh ja skjønner du hvorfor det er morsomt",
+    428,
+    436,
+    4.63,
+    3
+   ],
+   [
+    "ansiktet",
+    "ansiktet å slå til noen betyr å slå noen",
+    187,
+    193,
+    4.51,
+    3
+   ],
+   [
+    "bestiller",
+    "verdi av 100 kroner hvis du bestiller",
+    677,
+    683,
+    4.44,
+    3
+   ],
+   [
+    "markere",
+    "artikkel markere ord eller fraser du",
+    540,
+    546,
+    4.14,
+    3
+   ],
+   [
+    "registrere",
+    "støtte meg er ved å registrere deg på",
+    510,
+    517,
+    4.08,
     3
    ],
    [
@@ -82458,11 +83378,27 @@
     2
    ],
    [
-    "bestiller",
-    "verdi av 100 kroner hvis du bestiller",
-    677,
-    683,
-    4.04,
+    "utlandet",
+    "eksempel etter noen år i utlandet slo vi",
+    299,
+    305,
+    3.66,
+    2
+   ],
+   [
+    "beat",
+    "hit eller Beat på engelsk Ikke sant Du",
+    46,
+    55,
+    3.65,
+    2
+   ],
+   [
+    "generere",
+    "generere flashcards for deg så Her kan",
+    557,
+    563,
+    3.6,
     2
    ],
    [
@@ -82474,12 +83410,52 @@
     1
    ],
    [
-    "formene",
-    "eh verb formene er da slå slår slo har",
-    60,
-    69,
+    "fikse",
+    "fikse selv eh og så genererer den da",
+    585,
+    593,
+    3.57,
+    1
+   ],
+   [
+    "formen",
+    "opp infinitiv formen i ordboka du kan",
+    255,
+    261,
     3.54,
     1
+   ],
+   [
+    "ranerne",
+    "eller ranerne slo til mot gullsme klok 3",
+    163,
+    171,
+    3.53,
+    1
+   ],
+   [
+    "strike",
+    "slo til det er som strike på engelsk eh",
+    159,
+    168,
+    3.53,
+    1
+   ],
+   [
+    "settinger",
+    "eh ikke i formelle settinger men kanskje",
+    408,
+    415,
+    3.43,
+    1
+   ],
+   [
+    "privatlærer",
+    "teamer med en privatlærer så kan du",
+    486,
+    491,
+    2.49,
+    2
    ],
    [
     "inntreffe",
@@ -82490,24 +83466,50 @@
     1
    ],
    [
-    "ordboka",
-    "opp infinitiv formen i ordboka du kan",
-    255,
-    261,
-    2.92,
+    "booker",
+    "og du booker et hotell for",
+    662,
+    671,
+    2.98,
+    1
+   ],
+   [
+    "fraser",
+    "artikkel markere ord eller fraser du",
+    540,
+    546,
+    2.84,
+    1
+   ],
+   [
+    "presens",
+    "ikke slå opp presens eller du kan ikke",
+    257,
+    265,
+    2.83,
+    1
+   ],
+   [
+    "knyttneve",
+    "knyttneve sånn eller med en flat hånd",
+    54,
+    60,
+    2.68,
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.06198118428334256,
+  "vocv": 2,
   "tx": "i denne videoen får du fem forskjellige faste uttrykk med verbet å slå eller partikkel verb med verbet å slå og disse bør du kunne på B nivå eh og i min neste video får du også enda flere faste uttrykk eller partikkel verb med dette verbet og disse er da på mer avansert nivå så kanskje B2 C1 eh hvis du vil ha min gratis PDF med 100 faste uttrykk eller partikkel verb så kan du trykke på lenken under videoen her Og så kommer den filen til din innboks men i dag skal vi altså snakke om verbet å slå eh og vi kan jo starte med å snakke om hva verbet slå betyr alene hvis det ikke er et partikkel … Jeg slår ikke barna mine ikke sant Det er viktig eh å være fredelig mot barn så ikke slå barn er viktig eh eller mannen ble slått ned utenfor pubben og blir slått ned det er da å bli slått og så faller man på bakken da blir man slått ned Vi kommer tilbake til det senere også Eh vi kan også bruke slå i sport akkurat som på engelsk ehm the one team beat the other team ikke sant Så for eksempel Everton slår sjelden Liverpool Det er synd for meg at Everton slår eh at Everton sjelden slår Liverpool fordi er Everton supporter Ehm så det er litt deprimerende å tenke på fordi det er ofte … på det er turn on og så har vi Eh Jeg sa vi hadde fem partikkel verb og nå skal jeg vise deg slå til det er det neste men eh slå til kan bety to forskjellige ting eh så jeg skal vise deg nå slå til nummer en det er å inntreffe noe som plutselig skjer for eksempel Vi måtte evakuere da orkanen slo til det er som strike på engelsk eh eller ranerne slo til mot gullsme klok 3 Natt til mandag de slo til the Struck ikke sant på engelsk og så har vi slå til nummer to det er å slå til noen så jeg sa vi kan si eh å slå noen jeg slår deg for eksempel eller vi kan si slå til da er det enda mer konkret … det er ofte to ord som blir eh koblet sammen så da blir det ofte jeg slo til Vi har også et synonym her og dra til det Det er det samme så da kan vi også si jeg drar Tin eller jeg dro til i h him er jeg dro til eller Jeg slo til Ok det neste faste uttrykket det er å slå opp og Her har vi også to forskjellige betydninger så den Første Det er eh i en bok Så å slå opp i en bok Det betyr å åpne en bok det er å slå opp en bok eh du slår den opp på en måte slå boka opp ofte sier vi at for eksempel Du må slå opp infinitiv formen i ordboka du kan ikke slå opp presens eller du kan ikke slå opp et … forhold for eksempel Helene slo opp med Martin Vi kan også si at de har slått opp nå det er som breakup på engelsk det neste uttrykket det er å slå seg til det betyr å etablere seg for eksempel etter noen år i utlandet slo vi oss til i Oslo Vi slår oss hvor skal vi slå oss til Skal vi slå oss til her eller Skal vi slå oss til her ehm Det er også veldig vanlig å bruke og så har vi et annet partikkel verb som som også har to betydninger Eh det er å slå seg ned så det betyr også det samme som slå seg til eh Slå seg ned betyr også å etablere seg etter noen år i utlandet slo vi oss ned i Oslo Så … besøk hos noen eh kanskje ikke en fest eller noe sånn men du er på besøk hos noen og så er det Det er ikke så mange stoler ledige kanskje det er en seng kanskje det er på rommet til en person og så er det ingen Stoler du ser hvor du kan sitte og så tenker du H Kanskje jeg skal sitte på den senga og så sier du eh Jeg slår meg ned her jeg hvis det er greit eh Det betyr jeg setter meg ned her jeg og det er en måte å spørre Er det greit at jeg setter meg ned her Jeg slår meg ned her jeg Ehm så det er en måte å spørre da med dobbelt subjekt om det er greit det er da dobbelt subjekt fordi du er … før jeg slår deg ned så hvis du skjønner hvorfor det er morsomt Eh ja skjønner du hvorfor det er morsomt ehm de sier det Av og til så det er å slå seg ned så det var alle partikkel verbene med å slå på B1 nivå som jeg hadde eh neste video er altså enda mer avanserte ut trykk med verbet å slå på B2 C1 nivå Så nå kan du slå av videoen eller så kan du se min outro som kommer nå hvis du liker det jeg gjør her på YouTube og har lyst til å støtte meg på noen måte så blir jeg veldig takknemlig eh Nå skal jeg vise deg fem måter du kan gjøre det nummer en Det er egentlig bare å like kommentere og … her på preply.com Hvis du klikker på min lenke under videoen så får du 30% rabatt på din første norsktime og jeg får 20% av prisen du betaler for hver norsktime du tar på den plattformen den tredje måten du kan støtte meg er ved å registrere deg på link.com eller link.com link er en fantastisk Plattform for å jobbe med vokabular så i tillegg til massevis av innebygde leksjoner så kan du på Link med ett klikk eh importere nyhetsartikler bøker lydfiler eller Netflix episoder hvis du vil og de vil da integreres automatisk i plattformen eh så kan du for eksempel fra en artikkel markere ord … du dette ordet jeg kan har hørt det f familiar eh var å bli disket ehm kan sjekke det så kan du da øve Ja det er ikke disqualified endre det da disqualified så det er noen ting man må fikse selv eh og så genererer den da flashcards for deg Skal vi prøve her hører jeg et ord og det ordet jeg hørte var vunnet og så får jeg sånne flashcards hører ord for eksempel meg Hva betyr det og det betyr meg eh Det betyr mi eh først Det betyr first og så videre har vunnet klarte jeg det Nei jeg klarte ikke det da Er det denne da vil den registrere at du ikke klarte det og den vil da gi deg flashcards i … nettbutikker Så la oss si du skal bestille hotell på Expedia for eksempel eh og du booker et hotell for 4500 kroner så får du her 4,5% cashback eh i form av Bitcoin og det betyr da at du mottar Bitcoin til en verdi av 100 kroner hvis du bestiller hotell til 4500 kroner her ganske kult system og hvis du bruker lenken min nedenfor så får jeg også bytte litt Bitcoin når du bestiller hotell Så det er vin vin den femte og siste måten å støtte meg Det er her på YouTube hvor du kan trykke på den super thanks knappen Hvis du har lyst til å gi meg tips det vil jeg også sette veldig stor pris på",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.06596942880128721
+  "src": "auto"
  },
  "uFeA4bLwvn0": {
   "channel": "Norwegian Connect",
   "lang": "no",
-  "checked": "2026-11-25T02:55:03+00:00",
+  "checked": "2026-12-01T22:08:44+00:00",
   "title": "Ei Jente Fra Verdensrommet | Norwegian Connect | Short Norwegian Stories.",
   "duration": 2752,
   "published": "20241206",
@@ -82521,28 +83523,28 @@
   "tokens": 3592,
   "kw": [
    [
-    "henne",
-    "Han bar henne inn i Kiras hus.",
-    646,
-    651,
-    5.39,
-    27
+    "vet",
+    "‘Hvordan vet du at det er en kalkiansk kapsel?’",
+    364,
+    370,
+    5.35,
+    25
    ],
    [
-    "svarte",
-    "En mann som het Aldin svarte. Han var den statsråden Valior hadde størst tillit til.",
-    211,
-    223,
-    4.98,
-    15
+    "jenten",
+    "‘Jenten er bevisstløs. Kanskje hun trenger behandling.",
+    620,
+    629,
+    5.19,
+    24
    ],
    [
-    "barn",
-    "‘Det er et barn! Et barn!’ ropte han.",
-    589,
-    596,
-    5.74,
-    12
+    "spurte",
+    "‘Hva slags nyheter?’ spurte Keiseren, før han la til, ‘Skynd deg!",
+    334,
+    343,
+    4.93,
+    23
    ],
    [
     "snakke",
@@ -82550,118 +83552,118 @@
     289,
     299,
     5.46,
-    12
-   ],
-   [
-    "spurte",
-    "‘Hva slags nyheter?’ spurte Keiseren, før han la til, ‘Skynd deg!",
-    334,
-    343,
-    4.72,
-    22
-   ],
-   [
-    "hovedstaden",
-    "Angriper de hovedstaden?’ ‘Nei, nei…’ sa kvinnen.",
-    389,
-    400,
-    4.35,
-    7
-   ],
-   [
-    "kvinnen",
-    "‘Unnskyld meg,’ sier vakten. ‘Denne kvinnen vil snakke med deg.",
-    289,
-    299,
-    4.71,
-    6
-   ],
-   [
-    "fortalte",
-    "‘Unnskyld. Jeg fortalte ikke sannheten. Jeg ville ikke si noe. Ikke før noen andre så det.’",
-    553,
-    568,
-    4.65,
-    6
-   ],
-   [
-    "keiseren",
-    "Keiseren til jordboerne var en gammel mann som het Valior.",
-    145,
-    152,
-    3.94,
-    32
-   ],
-   [
-    "keiser",
-    "Keiser Valior kastet et blikk mot døren. ‘Hva skjer?’ skrek han.",
-    276,
-    287,
-    3.8,
-    10
+    19
    ],
    [
     "vaktene",
     "Keiseren kalte på vaktene sine. Han ba dem dra til den gården — raskt!",
     428,
     439,
-    3.71,
+    4.28,
+    12
+   ],
+   [
+    "kjøretøy",
+    "Vaktene og kvinnen gikk om bord i et kjøretøy.",
+    438,
+    444,
+    4.44,
+    9
+   ],
+   [
+    "trenger",
+    "Folket vårt sulter. Byene våre trenger veier.",
+    197,
+    206,
+    4.39,
+    9
+   ],
+   [
+    "statsråd",
+    "Vet du hvem jeg er? Jeg er statsråd!’",
+    1416,
+    1424,
+    4.32,
+    7
+   ],
+   [
+    "keiseren",
+    "Keiseren til jordboerne var en gammel mann som het Valior.",
+    145,
+    152,
+    3.8,
+    49
+   ],
+   [
+    "heter",
+    "‘Hva heter du?’ spurte han. ‘Jeg heter Kira.’ ‘Kira, det er et vakkert navn.",
+    453,
+    466,
+    4.02,
+    9
+   ],
+   [
+    "hovedstaden",
+    "Angriper de hovedstaden?’ ‘Nei, nei…’ sa kvinnen.",
+    389,
+    400,
+    3.91,
     8
    ],
    [
-    "radioen",
-    "Aldin snakket over radioen, ‘Dette er jordboerskipet 12913.",
-    2163,
-    2173,
-    3.9,
-    7
-   ],
-   [
-    "jenten",
-    "‘Jenten er bevisstløs. Kanskje hun trenger behandling.",
-    620,
-    629,
-    3.54,
-    19
-   ],
-   [
-    "keiserens",
-    "Aldin var en av keiserens statsråder.",
-    883,
-    889,
-    3.34,
-    7
-   ],
-   [
-    "forbauset",
-    "‘Javel, da,’ sa en forbauset Aldin.",
-    507,
-    514,
-    3.01,
-    6
-   ],
-   [
-    "vakten",
-    "‘Unnskyld meg,’ sier vakten. ‘Denne kvinnen vil snakke med deg.",
-    289,
-    299,
-    3.13,
-    4
+    "rømt",
+    "Jenten hadde rømt hjemmefra! ‘Et øyeblikk, Maha.",
+    1215,
+    1225,
+    4.13,
+    5
    ],
    [
     "kapselen",
     "Kapselen. Kapittel 1 – Kapselen.",
     3,
     12,
-    2.97,
-    13
+    3.05,
+    17
+   ],
+   [
+    "romskipet",
+    "Kira og Aldin bar Maha til det nærmeste romskipet.",
+    2125,
+    2133,
+    3.22,
+    5
+   ],
+   [
+    "koloni",
+    "De trengte flere forsyninger. Hver koloni ville ha mer for seg selv.",
+    74,
+    84,
+    3.32,
+    3
+   ],
+   [
+    "spionene",
+    "Spionene sier ingenting. Ingen her vet om det… bortsett fra deg.’",
+    1671,
+    1682,
+    3.57,
+    2
    ],
    [
     "sukket",
     "Han så trøtt ut. ‘Aldin, hva er det du vil?’ sukket han.",
     1461,
     1471,
-    2.42,
+    2.5,
+    4
+   ],
+   [
+    "verdensrommet",
+    "‘En hva?’ ‘En kapsel fra verdensrommet.",
+    352,
+    360,
+    2.18,
     4
    ],
    [
@@ -82670,7 +83672,209 @@
     258,
     267,
     2.78,
-    2
+    3
+   ],
+   [
+    "snart",
+    "Snart la Aldin merke til at Kira så på ham.",
+    816,
+    823,
+    2.72,
+    3
+   ]
+  ],
+  "kx": [
+   [
+    "kom",
+    "En sikkerhetsvakt kom inn. Han holdt en kvinne.",
+    258,
+    267,
+    5.74,
+    18
+   ],
+   [
+    "barn",
+    "‘Det er et barn! Et barn!’ ropte han.",
+    589,
+    596,
+    5.74,
+    16
+   ],
+   [
+    "svarte",
+    "En mann som het Aldin svarte. Han var den statsråden Valior hadde størst tillit til.",
+    211,
+    223,
+    4.91,
+    15
+   ],
+   [
+    "dra",
+    "Han ba dem dra til den gården — raskt!",
+    432,
+    439,
+    5.26,
+    14
+   ],
+   [
+    "tenkte",
+    "‘Akkurat!’ tenkte Aldin. ‘Jenten er bevisstløs.",
+    615,
+    625,
+    5.41,
+    12
+   ],
+   [
+    "fortalte",
+    "‘Unnskyld. Jeg fortalte ikke sannheten. Jeg ville ikke si noe. Ikke før noen andre så det.’",
+    553,
+    568,
+    5.03,
+    12
+   ],
+   [
+    "gården",
+    "‘Keiser, det har landet en kapsel på gården min.’",
+    346,
+    353,
+    4.25,
+    7
+   ],
+   [
+    "hele",
+    "Det hele begynte for flere århundrer siden.",
+    11,
+    18,
+    4.78,
+    5
+   ],
+   [
+    "lege",
+    "Jeg ville få tak i en lege, men…’",
+    611,
+    616,
+    4.76,
+    5
+   ],
+   [
+    "inni",
+    "Men det er noe inni den.’",
+    403,
+    408,
+    4.6,
+    5
+   ],
+   [
+    "jorden",
+    "Miljøet på jorden var dårlig. Folk trengte plass. De ville ha frihet.",
+    17,
+    29,
+    4.6,
+    5
+   ],
+   [
+    "sakte",
+    "Hun begynte å snakke sakte. ‘Deres… Deres… Deres Majestet, jeg beklager oppførelsen min.",
+    317,
+    332,
+    4.55,
+    5
+   ],
+   [
+    "skrek",
+    "‘Vi må stoppe kampene,’ skrek han ut. ‘Keiserdømmets økonomi tåler ikke flere kriger.",
+    186,
+    198,
+    3.91,
+    5
+   ],
+   [
+    "senket",
+    "Jenta senket blikket. ‘Ja,’ svarte hun.",
+    1231,
+    1240,
+    4.07,
+    4
+   ],
+   [
+    "ensom",
+    "‘Og du kom hit fordi du følte deg ensom?’ spurte Kira.",
+    1181,
+    1188,
+    4.05,
+    3
+   ],
+   [
+    "nyheter",
+    "Hun slåss og skrek, ‘Slipp meg! Jeg har nyheter til keiseren!",
+    266,
+    275,
+    4.03,
+    3
+   ],
+   [
+    "nervøs",
+    "Kvinnen ble plutselig veldig nervøs. Hun hadde aldri snakket til keiseren før.",
+    307,
+    318,
+    4.02,
+    3
+   ],
+   [
+    "smilte",
+    "‘Det er greit,’ sa hun og smilte sørgmodig.",
+    793,
+    799,
+    4.0,
+    3
+   ],
+   [
+    "antageligvis",
+    "‘Det ser sånn ut. Antageligvis var det et mye større romfartøy.",
+    719,
+    728,
+    3.55,
+    1
+   ],
+   [
+    "avsky",
+    "Nå følte han bare avsky. Valior brukte et barn for å få det som han ville.",
+    1797,
+    1808,
+    3.54,
+    1
+   ],
+   [
+    "bråket",
+    "Det var da bråket begynte. Det brøt ut krig overalt. Politiske synspunkter og avtaler ble endret.",
+    83,
+    98,
+    3.54,
+    1
+   ],
+   [
+    "tålmodig",
+    "Aldin var veldig tålmodig. Som statsråd var han vant til å forhandle med folk.",
+    2559,
+    2570,
+    3.49,
+    1
+   ],
+   [
+    "betingelse",
+    "‘Vi gir deg Maha på en betingelse,’ svarte Aldin.",
+    2271,
+    2278,
+    3.48,
+    1
+   ],
+   [
+    "sulter",
+    "Folket vårt sulter. Byene våre trenger veier.",
+    197,
+    206,
+    3.48,
+    1
    ],
    [
     "romfartøy",
@@ -82679,95 +83883,55 @@
     728,
     2.43,
     2
-   ]
-  ],
-  "kx": [
-   [
-    "dra",
-    "Han ba dem dra til den gården — raskt!",
-    432,
-    439,
-    5.26,
-    10
    ],
    [
-    "stille",
-    "Ministrene og keiseren ble stille. Til slutt svarte Aldin, ‘Enda et angrep?",
-    380,
-    390,
-    5.26,
-    10
-   ],
-   [
-    "kjøretøy",
-    "Vaktene og kvinnen gikk om bord i et kjøretøy.",
-    438,
-    444,
-    4.44,
-    6
-   ],
-   [
-    "datteren",
-    "Aldin kunne ikke tro det. Maha var datteren til den kalkianske keiseren!",
-    1311,
-    1322,
-    4.41,
-    6
-   ],
-   [
-    "skrek",
-    "‘Vi må stoppe kampene,’ skrek han ut. ‘Keiserdømmets økonomi tåler ikke flere kriger.",
-    186,
-    198,
-    3.74,
-    5
-   ],
-   [
-    "blikket",
-    "Jenta senket blikket. ‘Ja,’ svarte hun.",
-    1231,
-    1240,
-    4.13,
-    4
-   ],
-   [
-    "romskipet",
-    "Kira og Aldin bar Maha til det nærmeste romskipet.",
-    2125,
-    2133,
-    3.08,
-    4
-   ],
-   [
-    "kapsel",
-    "‘Keiser, det har landet en kapsel på gården min.’",
-    346,
-    353,
-    3.05,
-    4
-   ],
-   [
-    "spionene",
-    "Spionene sier ingenting. Ingen her vet om det… bortsett fra deg.’",
-    1671,
-    1682,
-    2.3,
+    "keiserdømmene",
+    "Og begge keiserdømmene ville ha alt for seg selv.",
+    113,
+    120,
+    2.07,
     2
    ],
    [
-    "hovedstadens",
-    "Han gikk fort gjennom hovedstadens gater.",
-    1824,
-    1830,
-    2.99,
+    "søvnig",
+    "Jenten så søvnig ut. Til slutt spurte hun sakte, ‘Hvor er jeg?’",
+    903,
+    913,
+    2.71,
+    1
+   ],
+   [
+    "angikk",
+    "Der diskuterte de saker som angikk lov, økonomi, energi og krig.",
+    136,
+    146,
+    2.66,
+    1
+   ],
+   [
+    "bråk",
+    "Plutselig var det mye bråk utenfor. Døren gikk opp.",
+    251,
+    259,
+    2.58,
+    1
+   ],
+   [
+    "fremkomstmiddel",
+    "‘Maha, en kapsel er ikke et enkelt fremkomstmiddel.",
+    2524,
+    2531,
+    2.53,
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.0801549463647199,
+  "vocv": 2,
   "tx": "Kapselen. Kapittel 1 – Kapselen. Det hele begynte for flere århundrer siden. Miljøet på jorden var dårlig. Folk trengte plass. De ville ha frihet. Derfor begynte menneskene å flytte til andre planeter. De startet kolonier på flere verdener, den ene etter den andre. Til å begynne med var det fred og lykke. De forskjellige verdene var ikke adskilt. Det var en gruppe som jobbet sammen. De var avhengige av hverandre. Så forandret ting seg. Befolkningsveksten gikk fort. Hver enkelt planet trengte mer mat. De trengte flere forsyninger. Hver koloni ville ha mer for seg selv. Det var da bråket … et møte!’ ‘Unnskyld meg,’ sier vakten. ‘Denne kvinnen vil snakke med deg. Hun sier det er viktig’ ‘Bra. Kom igjen. Hva er det?’ Kvinnen ble plutselig veldig nervøs. Hun hadde aldri snakket til keiseren før. Hun begynte å snakke sakte. ‘Deres… Deres… Deres Majestet, jeg beklager oppførelsen min. Men jeg har nyheter.’ ‘Hva slags nyheter?’ spurte Keiseren, før han la til, ‘Skynd deg! Dette er et viktig møte!’ ‘Keiser, det har landet en kapsel på gården min.’ ‘En hva?’ ‘En kapsel fra verdensrommet. Jeg tror det er en kalkiansk romkapsel.’ ‘Hvordan vet du at det er en kalkiansk kapsel?’ … så forbauset på Kira. ‘Ja. Det er derfor jeg ikke rørte på noe eller sa noe. Jeg visste ikke hva jeg skulle gjøre. Jeg ville få tak i en lege, men…’ ‘Akkurat!’ tenkte Aldin. ‘Jenten er bevisstløs. Kanskje hun trenger behandling. Vi trenger hjelp!’ Aldin løp bort til kjøretøyet. Han ba vaktene om å få tak i en lege. Så tok han forsiktig opp den lille jenten. Han bar henne inn i Kiras hus. Han la henne på en seng. En halv time senere var jenten fremdeles bevisstløs. Til slutt forlot Aldin rommet. Kira ble med ham. ‘Fortell meg,’ sa Aldin. ‘Vet du noe mer om kapselen?’ ‘Nei… men den er … det. Han gikk inn på soverommet. Kira ble med ham. De satte seg ned. Jenten så søvnig ut. Til slutt spurte hun sakte, ‘Hvor er jeg?’ Kira og Aldin så forbauset på hverandre. Hun snakket norsk! Jenta så seg rundt. Hun fikk øye på vaktene. Plutselig ble hun veldig skremt. Legen ga henne et middel for å roe henne ned. Snart hadde hun sovnet igjen. En time senere åpnet jenten øynene. ‘Hvor er jeg?’ spurte hun. Så så hun på Aldin. ‘Hvem er du?’ spurte hun. Hun snakket ganske godt norsk. ‘Hei,’ sa Aldin. ‘Jeg heter Aldin. Dette er Kira. Vi er jordboere. Ta det med ro, er du snill. ’ Han tok en … min betaler dem for å ta vare på meg. Jeg liker ikke å være sammen med dem.’ Aldin begynte å forstå. Jenten hadde rømt hjemmefra! ‘Et øyeblikk, Maha. Forteller du meg at du har dratt hjemmefra? At du har rømt?’ Jenta senket blikket. ‘Ja,’ svarte hun. Aldin reiste seg. Han så ned på jenten. ‘Unnskyld meg. Jeg må ut en tur.’ Aldin gikk ut av huset. Kira fulgte etter. Han sto og så på Kiras vakre gård. Han tenkte. Det så ut som om han var ille til mote. ‘Hva er det du tenker på?’ spurte Kira. ‘Det er noe som ikke stemmer.’ ‘Hva mener du?’ ‘Jenta har rømt. Men hun kan ikke fly et romfartøy. Hun … er imot vår politikk å bruke barn!’ Valior reiste seg. Så skrek han, ‘Det er imot vår politikk å tape en krig!’ Aldin så på Valior. Så spurte han, ‘Hvorfor fortalte du meg det ikke?’ ‘Det er én enkelt grunn til at jeg ikke fortalte deg det.’ ‘Og det er?’ Keiseren senket blikket. ‘Jeg visste du ikke kom til å godkjenne det,’ svarte han. ‘Jeg ville ikke at du skulle påvirke avgjørelsen min. ’ Valior hadde rett. Selvsagt ville ikke Aldin involvere barn. Det var bare ikke riktig. ‘Hva skal du gjøre med henne?’ spurte Aldin etterpå. ‘Med Maha? Vi skal ta vare på henne! Hun er bare et barn,’ sa … iskaldt. Aldin så på keiseren. Dette var en mann som Aldin alltid hadde hatt tillit til. Mannen hadde vært så viktig for ham. Nå følte han bare avsky. Valior brukte et barn for å få det som han ville. Aldin smilte og sa, ‘Keiser, jeg forstår det veldig godt nå. Det får bli som du vil.’ Aldin snudde seg og forlot keiserens kontor. Han gikk fort gjennom hovedstadens gater. Aldin likte ikke det som skjedde. Men han kunne ikke vise det. Hvis keiseren fikk vite at Aldin sto imot ham, ville han bli drept. Det var bare ett menneske Aldin kunne få hjelp av. Det var et menneske keiseren ikke kunne … og sa, ‘Jeg har vel ingenting å tape.’ Kira fortalte Maha at de skulle til hovedstaden. Alle tre gikk inn i Aldins kjøretøy. Aldin kjørte i timevis. Den nærmeste romstasjonen var langt unna. Maha sov på veien. Da de ankom, fortalte Aldin sikkerhetsvaktene at det dreide seg om en hemmelig regjeringssak. Vaktene sa de ikke kom til å fortelle det til noen. Kira og Aldin bar Maha til det nærmeste romskipet. De forlot stasjonen uten problemer. Maha våknet da romskipet tok av. Hun ble ikke glad. Aldin syntes synd på henne, men han visste de gjorde det eneste riktige. Turen gjennom verdensrommet … igjen, du,’ sa Aldin og smilte til henne. Maha så Aldin rett inn i øynene. ‘Jeg vil ikke dra hjem. Jeg vil bli her,’ sa hun bestemt. ‘Og hvorfor vil du bli her?’ ‘Som jeg sa, så liker jeg ikke dem som tar vare på meg.’ ‘Jeg tror ikke på deg,’ sa Aldin rolig. ‘Det er sant.’ ‘Jo. Men det er mer enn det, er det ikke det?’ Hun sukket. ‘Jo, det er mer.’ ‘Det var det jeg tenkte meg. Fortell.’ ‘Vi er i ferd med å tape krigen. Folk har ikke mat. Det er mange som ikke har noe sted å bo. Vi overlever ikke mye lengre. Jeg er redd.’ Aldin satt seg ned ved siden av Maha. Han så nærmere på henne. ‘Du … Kalkia.’ Aldin holdt seg til hodet. Han gikk rundt i rommet. Keiseren hadde altså hjulpet et barn med å rømme. Han kunne bare ikke forstå hvorfor. ‘Dette er utrolig,’ sukket han til slutt. Etter en kort stund snakket Maha igjen. ‘Vel, det er faktisk mer,’ sa hun stille. Aldin snudde seg og så på Maha. ‘Hva mer kan det være?’ tenkte han. Til slutt spurte han, ‘Og hva er det?’ Maha så ham inn i øynene. ‘Faren min.’ ‘Hva med faren din?’ spurte Aldin stille. ‘Faren min er kalkianernes keiser.’ Takk for at du fulgte med hele veien! Abonner på Norwegian Connect for flere lærerike videoer om norsk.",
   "gist": "s",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.08258706467661692
+  "src": "cc"
  },
  "hBFGvHsoZRU": {
   "channel": "Erlend - Way 2 Norway",
