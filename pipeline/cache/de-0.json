@@ -29723,7 +29723,7 @@
  "nvBx3QgKBKM": {
   "channel": "Miffy - Deutsch",
   "lang": "de",
-  "checked": "2026-11-24T18:27:49+00:00",
+  "checked": "2026-12-01T04:00:19+00:00",
   "title": "Gruntys Grummeltag | Miffy | Ganze Folge",
   "duration": 1081,
   "published": "20260726",
@@ -29737,6 +29737,14 @@
   "tokens": 1933,
   "kw": [
    [
+    "sehen",
+    "viele Tiere sehen werden. Oh, wie schön! Welche denn? Vögel?",
+    370,
+    377,
+    5.69,
+    14
+   ],
+   [
     "hallo",
     "Hallo. Hi!",
     306,
@@ -29745,28 +29753,28 @@
     14
    ],
    [
+    "tut",
+    "Zahn. Mein Zahn tut weh. Dein Zahn tut weh?",
+    135,
+    144,
+    5.58,
+    12
+   ],
+   [
+    "kommt",
+    "unter dein Kissen und dann kommt die",
+    265,
+    270,
+    5.71,
+    11
+   ],
+   [
     "tiere",
     "viele Tiere sehen werden. Oh, wie schön! Welche denn? Vögel?",
     370,
     377,
-    4.85,
+    4.61,
     11
-   ],
-   [
-    "nein",
-    "Nein. Ich habe heute keine Lust darauf.",
-    81,
-    88,
-    5.52,
-    9
-   ],
-   [
-    "weiss",
-    "",
-    0,
-    0,
-    5.75,
-    8
    ],
    [
     "papa",
@@ -29775,6 +29783,14 @@
     747,
     4.46,
     11
+   ],
+   [
+    "karte",
+    "Eine Karte. Schau mal.",
+    729,
+    735,
+    4.74,
+    9
    ],
    [
     "bus",
@@ -29789,24 +29805,16 @@
     "Nein! Löwen und Zebras. Wir fahren zum",
     376,
     384,
-    4.32,
+    3.89,
     9
    ],
    [
-    "wow",
-    "Wow! Wie geht's dir jetzt, Kranti?",
-    244,
-    254,
-    4.71,
-    7
-   ],
-   [
-    "zahn",
-    "Zahn. Mein Zahn tut weh. Dein Zahn tut weh?",
-    135,
-    144,
-    3.98,
-    9
+    "manche",
+    "Manche Tiere, die sind winzig, manche Tiere, die sind riesig,",
+    541,
+    551,
+    4.17,
+    4
    ],
    [
     "ähm",
@@ -29817,20 +29825,12 @@
     4
    ],
    [
-    "haltet",
-    "Haltet durch, Miffy. Ich bin sofort da.",
-    638,
-    646,
-    3.96,
-    3
-   ],
-   [
-    "münze",
-    "Münze. Eine Münze für einen Zahn? Wow!",
-    269,
-    277,
-    3.88,
-    3
+    "ruhe",
+    "in Ruhe, dann lassen sie euch auch in",
+    454,
+    459,
+    3.92,
+    4
    ],
    [
     "vatertag",
@@ -29849,6 +29849,14 @@
     5
    ],
    [
+    "zebras",
+    "Nein! Löwen und Zebras. Wir fahren zum",
+    376,
+    384,
+    3.24,
+    5
+   ],
+   [
     "hehe",
     "Hehe, zu Fuß willst du das bestimmt",
     415,
@@ -29857,12 +29865,12 @@
     3
    ],
    [
-    "mhm",
-    "Mhm, lecker. Mhm.",
-    336,
-    343,
-    3.53,
-    3
+    "zahn",
+    "Zahn. Mein Zahn tut weh. Dein Zahn tut weh?",
+    135,
+    144,
+    2.21,
+    9
    ],
    [
     "äffchen",
@@ -29887,32 +29895,72 @@
     610,
     2.89,
     4
-   ],
-   [
-    "spielhaus",
-    "Spielhaus? Spielhaus!",
-    10,
-    15,
-    2.41,
-    4
    ]
   ],
   "kx": [
+   [
+    "weiss",
+    "",
+    0,
+    0,
+    5.55,
+    9
+   ],
+   [
+    "nein",
+    "Nein. Ich habe heute keine Lust darauf.",
+    81,
+    88,
+    5.52,
+    9
+   ],
+   [
+    "will",
+    "Nicht heute. Ich will gar nichts",
+    97,
+    101,
+    5.71,
+    8
+   ],
+   [
+    "schön",
+    "Das hoffe ich. Es ist nicht schön, wenn",
+    40,
+    46,
+    5.52,
+    7
+   ],
+   [
+    "dein",
+    "Dein Zahn tut weh? Ja, der ist ganz wackelig und der tut",
+    139,
+    147,
+    5.46,
+    6
+   ],
+   [
+    "unsere",
+    "Stimmt ja. Unsere Lehrerin hat uns davon",
+    175,
+    181,
+    5.43,
+    6
+   ],
    [
     "bitte",
     "Drei Karten, bitte. Kinder, kommt zurück!",
     408,
     416,
-    5.7,
-    8
+    4.51,
+    9
    ],
    [
-    "tut",
-    "Zahn. Mein Zahn tut weh. Dein Zahn tut weh?",
-    135,
-    144,
-    5.19,
-    8
+    "wow",
+    "Wow! Wie geht's dir jetzt, Kranti?",
+    244,
+    254,
+    4.71,
+    7
    ],
    [
     "weh",
@@ -29923,12 +29971,52 @@
     5
    ],
    [
+    "danke",
+    "Danke, Mama. Wo ist er denn? Kann ich es",
+    754,
+    759,
+    4.2,
+    5
+   ],
+   [
+    "weisst",
+    "",
+    0,
+    0,
+    4.76,
+    4
+   ],
+   [
     "herum",
     "dreht sich herum, herum, herum und dann",
     222,
     228,
     4.71,
     4
+   ],
+   [
+    "gestrichen",
+    "den Schuppen fertig gestrichen. Bitte sehr, ganz trocken.",
+    1050,
+    1060,
+    4.14,
+    3
+   ],
+   [
+    "münze",
+    "Münze. Eine Münze für einen Zahn? Wow!",
+    269,
+    277,
+    4.07,
+    3
+   ],
+   [
+    "geputzt",
+    "richtig geputzt. Habe ich wohl. Ich putze sie mir zweimal",
+    147,
+    154,
+    3.99,
+    3
    ],
    [
     "melanie",
@@ -29939,12 +30027,28 @@
     3
    ],
    [
-    "kriegst",
-    "Lauf! Du kriegst mich nicht. Kriegst du mich nicht. Aha! Hab dich! Du",
-    62,
-    71,
-    4.12,
+    "riesig",
+    "manche Tiere, die sind riesig, manche Tiere, die sind pfiffig, witzig.",
+    544,
+    555,
+    4.04,
     2
+   ],
+   [
+    "park",
+    "ja, und deshalb besucht ihr den Park in",
+    426,
+    435,
+    3.97,
+    2
+   ],
+   [
+    "mhm",
+    "Mhm, lecker. Mhm.",
+    336,
+    343,
+    3.53,
+    3
    ],
    [
     "matsch",
@@ -29955,19 +30059,67 @@
     3
    ],
    [
-    "zebras",
-    "Nein! Löwen und Zebras. Wir fahren zum",
-    376,
-    384,
-    3.02,
-    3
-   ],
-   [
     "hämmert",
     "Garten und hämmert. Und du weißt ja, wie",
     762,
     767,
-    2.88,
+    3.17,
+    3
+   ],
+   [
+    "brüllen",
+    "Vielleicht brüllen sie zurück, wenn ich",
+    521,
+    525,
+    3.58,
+    2
+   ],
+   [
+    "winzig",
+    "Manche Tiere, die sind winzig, manche Tiere, die sind riesig,",
+    541,
+    551,
+    3.38,
+    2
+   ],
+   [
+    "oje",
+    "Oje, sieht so aus, als wäre Granti ein",
+    31,
+    35,
+    3.31,
+    2
+   ],
+   [
+    "spass",
+    "",
+    0,
+    0,
+    2.84,
+    4
+   ],
+   [
+    "spielhaus",
+    "Spielhaus? Spielhaus!",
+    10,
+    15,
+    2.41,
+    4
+   ],
+   [
+    "glück",
+    "Du hast ein Glück, Kranti. Bis morgen.",
+    291,
+    299,
+    2.11,
+    3
+   ],
+   [
+    "flamingos",
+    "Flamingos. Flamingos können stundenlang auf einem",
+    491,
+    498,
+    2.93,
     2
    ],
    [
@@ -29977,14 +30129,23 @@
     147,
     2.85,
     2
+   ],
+   [
+    "pfiffig",
+    "manche Tiere, die sind pfiffig, witzig.",
+    547,
+    555,
+    2.75,
+    2
    ]
   ],
+  "kxv": 2,
+  "voc": 0.11122607346094154,
+  "vocv": 2,
   "tx": "Juhu! Bis morgen, Kinder. Bis dann. Spielhaus? Spielhaus! Kommst du mit uns mit zum Spielhaus, Granti? Ich denke schon. Okay, dann bis gleich. Oje, sieht so aus, als wäre Granti ein bisschen grummelig. Sie war schon den ganzen Tag sehr still. Vielleicht verbessert das Spielhaus ihre Laune. Das hoffe ich. Es ist nicht schön, wenn Granti grummelig ist. Schnell! Au! Uh! Oh! Hab dich! Du bist Lauf! Du kriegst mich nicht. Kriegst du mich nicht. Aha! Hab dich! Du bist dran, Miffy. Juhu! Du bist Granti. Willst du uns nicht fangen? Nein. Ich habe heute keine Lust darauf. Oh! Okay. Ähm, wir könnten … und der tut weh, wenn ich au! Vielleicht hast du dir die Zähne nicht richtig geputzt. Habe ich wohl. Ich putze sie mir zweimal täglich. Es ist nicht meine Schuld, dass mein Zahn wackelt. Das muss schlimm sein, wenn ein Zahn weh tut. Und es ist schlimm, wenn Kranti so grummelig ist. Hoppi weiß bestimmt, was zu tun ist. Ah! Oh, ja, ich sehe es. Das sieht schmerzhaft aus. Liegt es daran, dass sie nicht richtig die Zähne geputzt hat? Nein, das ist nur einer von Krantis Milchzähnen, der locker geworden ist. Stimmt ja. Unsere Lehrerin hat uns davon erzählt. Unsere Milchzähne fallen raus, um Platz … ist draußen. Cool! Wow! Wie geht's dir jetzt, Kranti? Viel besser. Es tut nicht mehr weh. Das ist toll! Oh, sehr gut, Kranti. Ich habe ja gesagt, dass er von alleine rausfällt. Jetzt kannst du ihn für die Zahnfee aufheben. Zahnfee? Ja, du legst ihn heute Nacht unter dein Kissen und dann kommt die Zahnfee und tauscht ihn gegen eine Münze. Eine Münze für einen Zahn? Wow! Ich glaube, mein Zahn ist auch ein bisschen wackelig. Keine Sorge, Melanie. Bei dir ist es auch bald soweit. Bei euch allen. Kann ich jetzt schon ins Bett gehen, Tante Poppy? Na ja, es wird schon bald dunkel. Ich bringe … so grummelig war. Mhm, lecker. Mhm. Au! Was ist los, Melanie? Mein Zahn ist rausgefallen. Wow! Ich habe doch gesagt, dass er wackelt. Gut, dann kannst du ja morgen Hefeschnecken mitbringen. Granti! Oh! Hm, sieht aus, als würdest du auf etwas warten, Miffy. Poppy und Granti machen mit mir einen Ausflug in die Natur, bei dem wir ganz viele Tiere sehen werden. Oh, wie schön! Welche denn? Vögel? Schmetterlinge? Nein! Löwen und Zebras. Wir fahren zum Safaripark. Guten Morgen, Miffy. Bist du bereit für ein großes Abenteuer? Ja! Und du, Granti? Ich kann es kaum erwarten. Ich will einen … eigentlich ganz einfach. Lasst die Tiere in Ruhe, dann lassen sie euch auch in Ruhe. Merkt ihr euch das? Lasst die Tiere in Ruhe, dann lassen sie euch auch in Ruhe. Sehr gut. Das bedeutet, ihr füttert sie nicht, ihr ruft sie nicht und vor allen Dingen, ihr verlasst den Bus nicht, solange ihr im Park seid. Oh. Und hier ist schon unser Bus. Wow. Hallo Kinder, habt ihr Lust Tiere zu beobachten? unbedingt, bitte. Zuerst sehen wir hier eine Gruppe Flamingos. Flamingos können stundenlang auf einem Bein stehen. Sie können sogar so schlafen. Wow, das könnte ich nicht. Ich würde das auch nicht … Winzig, riesig, pfiffig, spitzig. Alle Tiere hier sind witzig. Sieh mal da. Wow. Warum halten wir an? Tut mir leid, Leute, ein Zebra will über die Straße. Wir sind hier in seinem Zuhause, also müssen wir geduldig warten, bis es weg ist. Witziges Zebra. Was ist los? Warum fahren wir nicht? Oh, tut mir leid. Wir stecken im Matsch fest. Wir stecken fest? Was machen wir denn jetzt? Ich weiß es auch nicht. Hm. Ich hab's. Das Funkgerät. Entschuldigung. Können Sie nicht das Funkgerät benutzen und den Parkaufseher um Hilfe bitten? Das ist eine tolle Idee. Oder wie wäre es, wenn du mit ihm über das … Uh! Haltet euch fest, Kinder. Hey, das klingt fast wie Löwengebrüll. Oh, ja! Hurra! Ich weiß ja nicht, wie ihr das aber ich finde das war sehr viel Natur für einen Tag. Hallo Kinder, hattet ihr Spaß? Was fandet ihr am besten? Dass der Bus nicht mehr aus dem Matsch kam. Er kam nicht mehr aus dem Matsch? Du meine Güte. Ich fand das Brüllen am besten. Oh, von den Löwen. Nein, vom Bus. Ah. Ja. Hallo Miffy, was machst du gerade? Eine Karte. Schau mal. Oh, sehr schön. Feiert jemand Geburtstag? Nein. Jemand feiert Vatertag. Papa. Mhm, so, fertig. Mama, Mama, ich bin fertig. Sehr gut, Miffy. … ist. Oh. Was ist los, Papa? Oh, was ist mit meinem Vater? Ich habe Opa keine Vatertagskarte geschickt. Gar nichts. Es ist Vatertag. Es ist Vatertag. Ich weiß. Ist Miffys Karte nicht schön geworden? Nun ja, natürlich. Aber was ist mit meinem Vater? Ich habe ihm keine Karte geschickt. Ah, er wird denken, ich hätte es vergessen. das hast du ja auch. Ich weiß. Oh, nein. Du könntest so eine Karte machen, wie ich, Papa. Ich helfe dir. Ach, wirklich? Oh, aber es ist zu spät, um sie noch abzuschicken. Na ja, du könntest sie ihm ja selbst bringen. Hm, ja. Oh, das heißt, ich müsste eine Pause vom … normaler Tag. Aber wir sind schon so weit gefahren. Wir sollten Opa wenigstens Hallo sagen. Wirklich? Obwohl ich den Vatertag vergessen habe? Komm schon, Papa. Er wird sich sehr freuen, dich zu sehen. Ganz sicher. Hm. Ähm. Los. Oh. Hallo, mein Sohn. Miffy, dich habe ich ja schon ewig nicht mehr gesehen. Was für eine schöne Überraschung. Alles Gute zum Vatertag. Ähm, es tut mir so leid, dass ich keine Karte geschickt habe. Ist heute Vatertag? Das wusste ich gar nicht. Weißt du, ich habe dir sogar eine Karte gebastelt. Wirklich? Wo ist sie? Sie treibt den Fluss runter. Wie bitte? Ach, vergiss … die Schrift deines Vaters erkannt. Guck mal, Papa. Das ist zwar meine Schrift, aber die Karte ist für Opa. Alles Gute zum Vatertag, Papa. Oh, danke, mein Sohn. Die ist sehr schön und nur ein kleines bisschen nass. Ah, ich glaube, das könnte der beste Vatertag aller Zeiten werden. Das finde ich auch. Und wir haben sogar den Schuppen fertig gestrichen. Bitte sehr, ganz trocken. Oh, danke, Miffy. Puh, bin ich erschöpft. Zum Glück ist nur einmal im Jahr Vatertag. Ja, aber Muttertag kommt auch bald. Oh, pass auf, dass du den nicht verpasst. An dem Tag warten schon viele neue Aufgaben auf dich.",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.10581506196377502,
-  "vocv": 2
+  "src": "auto"
  },
  "BZVRgZ5Dg68": {
   "channel": "MrWissen2go",
@@ -38469,7 +38630,7 @@
  "NThwzmAehm4": {
   "channel": "German Stories for Beginners",
   "lang": "de",
-  "checked": "2026-11-24T18:38:59+00:00",
+  "checked": "2026-12-01T04:07:25+00:00",
   "title": "Learn German Fast: A Quiet Forest Adventure for Beginners",
   "duration": 969,
   "published": "20261011",
@@ -38499,20 +38660,20 @@
     27
    ],
    [
+    "geht",
+    "den Wald. Er geht oft in den Wald.",
+    50,
+    59,
+    5.65,
+    26
+   ],
+   [
     "sieht",
     "sound. Leo hört ein Geräusch. Er sieht",
     115,
     126,
-    5.57,
+    5.69,
     16
-   ],
-   [
-    "buch",
-    "ein Buch. In the box is a book. In der",
-    249,
-    260,
-    5.22,
-    15
    ],
    [
     "leo",
@@ -38521,14 +38682,6 @@
     19,
     4.27,
     55
-   ],
-   [
-    "fuchs",
-    "einen Fuchs. He sees a fox. Er sieht",
-    120,
-    130,
-    4.21,
-    16
    ],
    [
     "dorf",
@@ -38547,12 +38700,36 @@
     8
    ],
    [
+    "fluss",
+    "Fluss. Then he sees a river. Dann sieht",
+    158,
+    169,
+    4.44,
+    8
+   ],
+   [
     "kiste",
     "eine Kiste. In the middle is a box. In",
     224,
     234,
     3.98,
     16
+   ],
+   [
+    "buch",
+    "ein Buch. In the box is a book. In der",
+    249,
+    260,
+    4.07,
+    15
+   ],
+   [
+    "blumen",
+    "Er sieht viele Blumen. He sees many",
+    207,
+    213,
+    3.94,
+    11
    ],
    [
     "mutig",
@@ -38563,20 +38740,12 @@
     8
    ],
    [
-    "book",
-    "ein Buch. In the box is a book. In der",
-    249,
-    260,
-    4.13,
-    5
-   ],
-   [
-    "small",
-    "He lives in a small village. Er lebt in",
-    27,
-    36,
-    3.67,
-    5
+    "haus",
+    "Haus. Das Haus ist klein. Haus. The",
+    631,
+    639,
+    3.56,
+    8
    ],
    [
     "forest",
@@ -38603,12 +38772,12 @@
     4
    ],
    [
-    "then",
-    "los. Then he starts walking. Dann geht",
-    89,
-    99,
-    3.51,
-    3
+    "time",
+    "Today he has time. Heute hat er Zeit. Er",
+    62,
+    73,
+    2.15,
+    4
    ],
    [
     "says",
@@ -38633,17 +38802,25 @@
     144,
     2.99,
     2
-   ],
-   [
-    "flowers",
-    "flowers. Er sieht viele Blumen. Die Blumen sind",
-    211,
-    221,
-    2.98,
-    2
    ]
   ],
   "kx": [
+   [
+    "klein",
+    "einen Fuchs. Der Fuchs ist klein. The",
+    125,
+    135,
+    4.94,
+    14
+   ],
+   [
+    "schön",
+    "schön. The flowers are beautiful. Die Blumen sind schön. In der Mitte ist",
+    216,
+    230,
+    5.52,
+    12
+   ],
    [
     "gross",
     "",
@@ -38657,24 +38834,96 @@
     "sagt, ich gehe in den Wald. He says I go",
     67,
     77,
-    5.59,
+    5.68,
     8
    ],
    [
-    "fluss",
-    "Fluss. Then he sees a river. Dann sieht",
-    158,
-    169,
-    4.44,
+    "hören",
+    "Geschichte. Alle hören zu. Everyone listens.",
+    319,
+    331,
+    5.09,
     8
    ],
    [
-    "blumen",
-    "Er sieht viele Blumen. He sees many",
-    207,
-    213,
-    4.43,
+    "läuft",
+    "Fuchs läuft weg. The Fox runs away.",
+    134,
+    144,
+    5.05,
     8
+   ],
+   [
+    "junge",
+    "Junge. Leo is a boy. Leo ist ein Junge. Er lebt",
+    17,
+    28,
+    4.7,
+    7
+   ],
+   [
+    "brot",
+    "den Wald. Er nimmt Brot und Wasser mit.",
+    76,
+    86,
+    4.5,
+    7
+   ],
+   [
+    "story",
+    "start today's German story. Leo ist ein",
+    12,
+    19,
+    4.52,
+    6
+   ],
+   [
+    "german",
+    "Welcome to German stories for beginners.",
+    0,
+    7,
+    4.49,
+    6
+   ],
+   [
+    "froh",
+    "ist froh. Leo ist happy. Leo ist froh.",
+    201,
+    212,
+    4.79,
+    4
+   ],
+   [
+    "ruhig",
+    "er los. Der Wald ist ruhig. The forest",
+    93,
+    104,
+    4.76,
+    4
+   ],
+   [
+    "book",
+    "ein Buch. In the box is a book. In der",
+    249,
+    260,
+    4.13,
+    5
+   ],
+   [
+    "small",
+    "He lives in a small village. Er lebt in",
+    27,
+    36,
+    3.67,
+    5
+   ],
+   [
+    "bäume",
+    "Die Bäume sind groß. The trees are big.",
+    103,
+    111,
+    4.1,
+    4
    ],
    [
     "fox",
@@ -38693,6 +38942,30 @@
     4
    ],
    [
+    "boy",
+    "Leo is a boy. Leo ist ein Junge. Er lebt",
+    18,
+    28,
+    4.18,
+    3
+   ],
+   [
+    "sonne",
+    "Sonne. Die Sonne ist warm. Sun. The sun",
+    692,
+    702,
+    3.51,
+    3
+   ],
+   [
+    "then",
+    "los. Then he starts walking. Dann geht",
+    89,
+    99,
+    3.51,
+    3
+   ],
+   [
     "goes",
     "He often goes into the forest. Er geht",
     54,
@@ -38709,11 +38982,43 @@
     2
    ],
    [
+    "animal",
+    "Tier. Das Tier ist klein. Animal. The",
+    712,
+    723,
+    3.5,
+    2
+   ],
+   [
+    "friend",
+    "Freund, er ist mein Freund. Friend. He",
+    672,
+    683,
+    3.4,
+    2
+   ],
+   [
+    "flowers",
+    "flowers. Er sieht viele Blumen. Die Blumen sind",
+    211,
+    221,
+    2.98,
+    2
+   ],
+   [
     "narration",
     "stories, slow voice narration, and clear",
     6,
     13,
     2.38,
+    2
+   ],
+   [
+    "game",
+    "Spiel. Das Spiel ist einfach. Game. The",
+    768,
+    779,
+    2.18,
     2
    ],
    [
@@ -38723,14 +39028,31 @@
     19,
     2.06,
     2
+   ],
+   [
+    "missing",
+    "let prti fill in the blanks. the missing",
+    778,
+    786,
+    2.94,
+    1
+   ],
+   [
+    "everyone",
+    "Geschichte. Alle hören zu. Everyone listens.",
+    319,
+    331,
+    2.92,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.12449145646867373,
+  "vocv": 2,
   "tx": "Welcome to German stories for beginners. Here you will learn German with simple stories, slow voice narration, and clear German and English subtitles. Let's start today's German story. Leo ist ein Junge. Leo is a boy. Leo ist ein Junge. Er lebt in einem kleinen Dorf. He lives in a small village. Er lebt in einem kleinen Dorf. Neben dem Dorf ist ein Wald. Next to the village is a forest. Neben dem Dorf ist ein Wald. Leo liebt den Wald. Leo loves the forest. Leo liebt den Wald. Er geht oft in den Wald. He often goes into the forest. Er geht oft in den Wald. Heute hat er Zeit. Today he has time. … He says I go into the forest. Er sagt, ich gehe in den Wald. Er nimmt Brot und Wasser mit. He takes bread and water with him. Er nimmt Brot und Wasser mit. Dann geht er los. Then he starts walking. Dann geht er los. Der Wald ist ruhig. The forest is quiet. Der Wald ist ruhig. Die Bäume sind groß. The trees are big. Die Bäume sind groß. Leo hört ein Geräusch. Leo hears a sound. Leo hört ein Geräusch. Er sieht einen Fuchs. He sees a fox. Er sieht einen Fuchs. Der Fuchs ist klein. The fox is small. Der Fuchs ist klein. Der Fuchs läuft weg. The Fox runs away. Der Fuchs läuft weg. Leo folgt dem … läuft schnell. He fast. Er läuft schnell. Dann sieht er einen Fluss. Then he sees a river. Dann sieht er einen Fluss. Der Fluss ist groß. The river is big. Der Fluss ist groß. Leo sieht eine Brücke. Leo sees a bridge. Leo sieht eine Brücke. Er geht über die Brücke. He walks over the bridge. Er geht über die Brücke. Auf der anderen Seite ist der Wald hell. On the other side, the forest is bright. Auf der anderen Seite ist der Wald hell. Leo ist froh. Leo ist happy. Leo ist froh. Er sieht viele Blumen. He sees many flowers. Er sieht viele Blumen. Die Blumen sind schön. The flowers are … In the middle is a box. In der Mitte ist eine Kiste. Die Kiste ist alt. The box is old. Die Kiste ist alt. Leo öffnet die Kiste. Leo opens the box. Leo öffnet die Kiste. In der Kiste ist ein Buch. In the box is a book. In der Kiste ist ein Buch. Leo liest das Buch. Leo reads the book. Leo liest das Buch. Im Buch steht sei mutig. In the book it says be brave. Im Buch steht sei mutig. Leo lächelt. Leo smiles. Leo lächelt. Er sagt, ich bin mutig. He says I am brave. Er sagt, ich bin mutig. Dann geht er zurück. Then he goes back. Dann geht er zurück. Er geht nach Hause. He goes home. Er … there. Seine Familie ist da. Leo erzählt die Geschichte. Leo tells the story. Leo erzählt die Geschichte. Alle hören zu. Everyone listens. Alle hören zu. Leo ist glücklich. Leo is happy. Leo ist glücklich. Es ist ein schöner Tag. It is a beautiful day. Es ist ein schöner Tag. Geritles Leo ist ein Junge. Er lebt in einem kleinen Dorf. Neben dem Dorf ist ein Wald. Leo liebt den Wald. Er geht oft in den Wald. Heute hat er Zeit. Er sagt, ich gehe in den Wald. Er nimmt Brot und Wasser mit. Dann geht er los. Der Wald ist ruhig, die Bäume sind groß. Leo hört ein Geräusch. Er sieht einen Fuchs. Der … Fuchs. Er läuft schnell. Dann sieht er einen Fluß. Der Fluss ist groß. Leo sieht eine Brücke. Er geht über die Brücke. Auf der anderen Seite ist der Wald hell. Leo ist froh. Er sieht viele Blumen. Die Blumen sind schön. In der Mitte ist eine Kiste. Die Kiste ist alt. Leo öffnet die Kiste. In der Kiste ist ein Buch. Leo liest das Buch. Im Buch steht: \"Sei mutig.\" Leo lächelt. Er sagt: \"Ich bin mutig.\" Dann geht er zurück. Er geht nach Hause. Seine Familie ist da. Leo erzählt die Geschichte. Alle hören zu. Leo ist glücklich. Es ist ein schöner Tag. Will now hear the story only in German. … to help you read along. Leo ist ein Junge. Er lebt in einem kleinen Dorf. Neben dem Dorf ist ein Wald. Leo liebt den Wald. Er geht oft in den Wald. Heute hat er Zeit. Er sagt, ich gehe in den Wald. Er nimmt Brot und Wasser mit. Dann geht er los. Der Wald ist ruhig, die Bäume sind groß. Leo hört ein Geräusch. Er sieht einen Fuchs. Der Fuchs ist klein. Der Fuchs läuft weg. Leo folgt dem Fuchs. Er läuft schnell. Dann sieht er einen Fluss. Der Fluss ist groß. Leo sieht eine Brücke. Er geht über die Brücke. Auf der anderen Seite ist der Wald hell. Leo ist froh. Er sieht viele Blumen. Die … ist alt. Leo öffnet die Kiste. In der Kiste ist ein Buch. Leo liest das Buch. Im Buch steht: \"Sei mutig.\" Leo lächelt. Er sagt: \"Ich bin mutig.\" Dann geht er zurück. Er geht nach Hause. Seine Familie ist da. Leo erzählt die Geschichte. Alle hören zu. Leo ist glücklich. Es ist ein schöner Tag. Let's pick words from the story and build sentences to practice. Dorf. Ich wohne in einem kleinen Dorf. Village. I live in a small village. Ich wohne in einem kleinen Dorf. Wald. Der Wald ist groß. Forest. The forest is big. Der Wald ist groß. Junge, der Junge ist nett. Boy, the boy is nice. Der … water. Ich trinke Wasser. Brot. Ich esse Brot. Bread. I eat bread. Ich esse Brot. Haus. Das Haus ist klein. Haus. The house is small. Das Haus ist klein. Familie, meine Familie ist hier. Family, My family ist hier. Meine Familie ist hier. Tag. Heute ist ein schöner Tag. Day. Today is a beautiful day. Heute ist ein schöner Tag. Buch. Ich lese ein Buch. Book. I read a book. Ich lese ein Buch. Freund, er ist mein Freund. Friend. He is my friend. Er ist mein Freund. Weg. Der Weg ist lang. Way. The path is long. Der Weg ist lang. Sonne. Die Sonne ist warm. Sun. The sun is warm. Die Sonne ist … is beautiful. Die Blume ist schön. Tier. Das Tier ist klein. Animal. The animal is small. Das Tier ist klein. Schule. Ich gehe in die Schule. School. I go to school. Ich gehe in die Schule. Stadt. Die Stadt ist groß. City. The city is big. Die Stadt ist groß. Zeit. Ich habe Zeit. Time. I have time. Ich habe Zeit. Essen. Das ist gut. Food. The food is good. Das Essen ist gut. Tür. Die Tür ist offen. Door, the door is open. Die Tür ist offen. Spiel. Das Spiel ist einfach. Game. The game is easy. Das Spiel ist einfach. Now let prti fill in the blanks. the missing words before the time runs อ",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.12094653812445223,
-  "vocv": 2
+  "src": "auto"
  },
  "uja8KPyXdO8": {
   "channel": "Peppa Pig Deutsch - Offizieller Kanal",
@@ -48681,7 +49003,7 @@
  "zXpHqGsWEP8": {
   "channel": "Learn German by Listening (DldH)",
   "lang": "de",
-  "checked": "2026-11-24T20:40:28+00:00",
+  "checked": "2026-12-01T03:55:10+00:00",
   "title": "Nachrichten für Deutschlernende - Monatsrückblick JANUAR 2026 | Nachrichten in Einfacher Sprache",
   "duration": 4220,
   "published": "20260422",
@@ -48695,12 +49017,28 @@
   "tokens": 6355,
   "kw": [
    [
+    "menschen",
+    "gibt es immer mehr wohnungslose Menschen und immer mehr Menschen verlieren ihre Wohnung.",
+    201,
+    210,
+    5.21,
+    35
+   ],
+   [
     "nachrichten",
     "Guten Tag! Hier sind die Nachrichten für Deutschlernende vom 5. Januar 2026.",
     8,
     18,
-    5.0,
+    4.8,
     34
+   ],
+   [
+    "gibt",
+    "gibt es immer mehr wohnungslose Menschen und immer mehr Menschen verlieren ihre Wohnung.",
+    201,
+    210,
+    5.6,
+    31
    ],
    [
     "usa",
@@ -48709,6 +49047,144 @@
     26,
     5.33,
     27
+   ],
+   [
+    "trump",
+    "Explosionen und Militärflugzeuge zu hören. Kurz zuvor hatte US-Präsident Donald Trump erklärt,",
+    31,
+    41,
+    4.7,
+    18
+   ],
+   [
+    "millionen",
+    "Zwangsräumung und Obdachlosigkeit sind rund 2,3 Millionen Euro zusammengekommen. Insgesamt",
+    183,
+    193,
+    4.43,
+    18
+   ],
+   [
+    "danke",
+    "Das waren die Nachrichten für heute. Danke fürs Zuhören.",
+    354,
+    361,
+    4.2,
+    18
+   ],
+   [
+    "möchte",
+    "Die SPD möchte die Erbschaftssteuer ändern. Der SPD-Politiker Matthias Miersch erklärte,",
+    822,
+    831,
+    4.7,
+    10
+   ],
+   [
+    "zuhören",
+    "Das waren die Nachrichten für heute. Danke fürs Zuhören.",
+    354,
+    361,
+    4.02,
+    17
+   ],
+   [
+    "verbot",
+    "Verbot für Technik aus China In Deutschland und der EU soll es bald strengere Regeln für den Mobilfunk geben. Die Europäische",
+    2792,
+    2804,
+    4.16,
+    11
+   ],
+   [
+    "venezuela",
+    "USA greifen in Venezuela ein – Präsident Maduro festgenommen",
+    17,
+    26,
+    3.8,
+    8
+   ],
+   [
+    "supermarkt",
+    "Schafherde stürmt in Supermarkt In Burgsinn haben rund 50 Schafe einen Supermarkt besucht. Die Tiere sind am",
+    873,
+    883,
+    4.17,
+    7
+   ],
+   [
+    "maduro",
+    "USA greifen in Venezuela ein – Präsident Maduro festgenommen",
+    17,
+    26,
+    3.02,
+    11
+   ],
+   [
+    "elektroautos",
+    "Norwegen setzt fast vollständig auf Elektroautos",
+    313,
+    318,
+    3.48,
+    8
+   ],
+   [
+    "festgenommen",
+    "USA greifen in Venezuela ein – Präsident Maduro festgenommen",
+    17,
+    26,
+    3.42,
+    8
+   ],
+   [
+    "letzten",
+    "reiner Alkohol im Jahr getrunken. In den letzten zehn Jahren ist dieser Wert jedoch gesunken.",
+    549,
+    564,
+    3.58,
+    6
+   ],
+   [
+    "kurdische",
+    "Aleppo übernommen. Kurdische Kämpfer haben ihre letzten Gebiete in der Stadt verlassen. Hunderte",
+    1681,
+    1690,
+    2.98,
+    6
+   ],
+   [
+    "krankschreibung",
+    "Diskussion über die telefonische Krankschreibung In Deutschland wird über eine Änderung bei der Krankschreibung diskutiert.",
+    2596,
+    2607,
+    2.58,
+    4
+   ],
+   [
+    "urlaub",
+    "Wer Urlaub auf Bali machen möchte, muss sich bald auf strengere Kontrollen einstellen.",
+    3766,
+    3774,
+    2.72,
+    3
+   ],
+   [
+    "trade",
+    "Warnung vor Betrug bei Trade Republic",
+    2657,
+    2662,
+    2.7,
+    3
+   ]
+  ],
+  "kx": [
+   [
+    "neue",
+    "Neben dem Festival fördert sie auch neue Skigebiete und große Skihallen.",
+    300,
+    314,
+    5.36,
+    22
    ],
    [
     "januar",
@@ -48727,12 +49203,36 @@
     21
    ],
    [
-    "trump",
-    "Explosionen und Militärflugzeuge zu hören. Kurz zuvor hatte US-Präsident Donald Trump erklärt,",
-    31,
-    41,
-    4.7,
-    18
+    "euro",
+    "Zwangsräumung und Obdachlosigkeit sind rund 2,3 Millionen Euro zusammengekommen. Insgesamt",
+    183,
+    193,
+    5.42,
+    20
+   ],
+   [
+    "tag",
+    "Guten Tag! Hier sind die Nachrichten für Deutschlernende vom 5. Januar 2026.",
+    8,
+    18,
+    5.16,
+    20
+   ],
+   [
+    "dort",
+    "US-Medien berichten, dass Maduro in die USA gebracht wurde und dort in Haft ist.",
+    71,
+    80,
+    5.78,
+    19
+   ],
+   [
+    "teuer",
+    "Sehr teuer ist Alkohol dagegen in Finnland. Dort zahlen die Menschen mehr als doppelt so",
+    526,
+    533,
+    4.57,
+    10
    ],
    [
     "donald",
@@ -48747,56 +49247,96 @@
     "Auch insgesamt wurden weniger Anträge gestellt. Experten nennen mehrere Gründe dafür. Deutschland",
     235,
     244,
-    4.59,
+    4.26,
     9
    ],
    [
-    "preise",
-    "Wichtig ist aus seiner Sicht auch, dass Öl frei gehandelt wird, weil das die Preise senkt.",
-    147,
-    158,
-    4.76,
+    "mark",
+    "Die D-Mark bleibt beliebt Auch 24 Jahre nach dem Euro tauschen viele Menschen in Bayern noch alte D-Mark um.",
+    1579,
+    1591,
+    4.2,
+    9
+   ],
+   [
+    "schnee",
+    "In vielen Teilen Europas hat der Winter begonnen. Schnee und Frost",
+    373,
+    379,
+    4.45,
     8
    ],
    [
-    "zuhören",
-    "Das waren die Nachrichten für heute. Danke fürs Zuhören.",
-    354,
-    361,
-    4.02,
-    17
-   ],
-   [
-    "elektroautos",
-    "Norwegen setzt fast vollständig auf Elektroautos",
-    313,
-    318,
-    3.63,
+    "plant",
+    "SPD plant Reform der Erbschaftssteuer Die SPD möchte die Erbschaftssteuer ändern. Der SPD-Politiker Matthias Miersch erklärte,",
+    817,
+    831,
+    4.35,
     8
    ],
    [
-    "festgenommen",
-    "USA greifen in Venezuela ein – Präsident Maduro festgenommen",
-    17,
-    26,
-    4.19,
-    7
+    "rekord",
+    "Rekord bei Aktienanlagen in Deutschland Immer mehr Menschen in Deutschland haben ihr Geld in Aktien oder ETFs",
+    2005,
+    2016,
+    4.14,
+    6
    ],
    [
-    "venezuela",
-    "USA greifen in Venezuela ein – Präsident Maduro festgenommen",
-    17,
-    26,
-    3.8,
-    7
+    "warnt",
+    "Der Wetterdienst warnt vor starkem Frost, besonders im Süden und Osten.",
+    418,
+    425,
+    4.08,
+    6
    ],
    [
-    "maduro",
-    "USA greifen in Venezuela ein – Präsident Maduro festgenommen",
-    17,
-    26,
-    3.02,
-    11
+    "angriff",
+    "Trump droht Kolumbien nach Angriff auf Venezuela",
+    109,
+    115,
+    3.91,
+    6
+   ],
+   [
+    "angaben",
+    "Kurz darauf hat Trump einen Militäreinsatz der USA bestätigt. Dabei wurden nach seinen Angaben",
+    45,
+    55,
+    4.07,
+    5
+   ],
+   [
+    "eigene",
+    "Eine eigene deutsche Botschaft wird es auf der Insel nicht geben. Die",
+    1047,
+    1053,
+    3.88,
+    5
+   ],
+   [
+    "tesla",
+    "Marktführer ist erneut Tesla mit einem Anteil von 19,1 Prozent geblieben. Auch Volkswagen und",
+    334,
+    344,
+    3.88,
+    5
+   ],
+   [
+    "haus",
+    "Die SPD betont dabei: Es geht nicht um ein normales Haus oder ein kleines",
+    855,
+    861,
+    3.56,
+    5
+   ],
+   [
+    "jugendliche",
+    "Social-Media-Verbot für Jugendliche In Großbritannien wird über ein Social-Media-Verbot für Kinder unter",
+    2983,
+    2993,
+    3.43,
+    5
    ],
    [
     "ingwer",
@@ -48823,20 +49363,12 @@
     4
    ],
    [
-    "krankschreibung",
-    "Diskussion über die telefonische Krankschreibung In Deutschland wird über eine Änderung bei der Krankschreibung diskutiert.",
-    2596,
-    2607,
-    2.58,
+    "europäische",
+    "In Deutschland und der EU soll es bald strengere Regeln für den Mobilfunk geben. Die Europäische",
+    2795,
+    2804,
+    3.38,
     4
-   ],
-   [
-    "erbschaften",
-    "dass sehr große Erbschaften in Zukunft stärker besteuert werden sollen.",
-    830,
-    837,
-    2.72,
-    3
    ],
    [
     "wohnungslose",
@@ -48853,96 +49385,47 @@
     271,
     2.19,
     3
-   ]
-  ],
-  "kx": [
-   [
-    "euro",
-    "Zwangsräumung und Obdachlosigkeit sind rund 2,3 Millionen Euro zusammengekommen. Insgesamt",
-    183,
-    193,
-    5.42,
-    20
    ],
    [
-    "dort",
-    "US-Medien berichten, dass Maduro in die USA gebracht wurde und dort in Haft ist.",
-    71,
-    80,
-    5.78,
-    19
-   ],
-   [
-    "schnee",
-    "In vielen Teilen Europas hat der Winter begonnen. Schnee und Frost",
-    373,
-    379,
-    4.45,
-    8
-   ],
-   [
-    "ausland",
-    "Jahren viel stärker gestiegen als die normale Inflation. Im Ausland ist es zwar oft billiger,",
-    2521,
-    2529,
-    4.74,
-    6
-   ],
-   [
-    "supermarkt",
-    "Schafherde stürmt in Supermarkt In Burgsinn haben rund 50 Schafe einen Supermarkt besucht. Die Tiere sind am",
-    873,
-    883,
-    4.17,
-    6
-   ],
-   [
-    "rekord",
-    "Rekord bei Aktienanlagen in Deutschland Immer mehr Menschen in Deutschland haben ihr Geld in Aktien oder ETFs",
-    2005,
-    2016,
-    4.14,
-    6
-   ],
-   [
-    "strengere",
-    "der Assad-Herrschaft. Auch strengere Regeln in Ländern wie Italien spielen eine Rolle.",
-    250,
-    265,
-    3.32,
-    4
-   ],
-   [
-    "grönland",
-    "Donald Trump hat der EU mit neuen Zöllen gedroht. Der Grund dafür ist Grönland: Mehrere EU-Staaten",
-    2319,
-    2329,
-    3.29,
-    4
-   ],
-   [
-    "kryptowährungen",
-    "Neue Regeln für Kryptowährungen ab 2026",
-    674,
-    681,
+    "schock",
+    "Hilfe konnte sie nicht gerettet werden. Ärzte vermuten einen starken allergischen Schock.",
+    766,
+    775,
     2.91,
     2
    ],
    [
-    "betrügern",
-    "mit den Betrügern telefoniert und dabei mehrere Hunderttausend Euro verloren. Die Firma betont:",
-    2684,
-    2693,
-    2.79,
+    "powerbanks",
+    "Lufthansa verbietet Powerbanks Die Lufthansa-Gruppe hat die Nutzung von Powerbanks an Bord ab sofort verboten.",
+    2235,
+    2246,
+    2.89,
+    2
+   ],
+   [
+    "verdacht",
+    "Stromnetz in Berlin angegriffen – Verdacht auf linksextreme Täter",
+    436,
+    444,
+    2.83,
+    2
+   ],
+   [
+    "schönheits",
+    "Influencerin stirbt nach Schönheits-OP in Moskau",
+    740,
+    746,
+    2.78,
     2
    ]
   ],
+  "kxv": 2,
+  "voc": 0.12462627852084973,
+  "vocv": 2,
   "tx": "Guten Tag! Hier sind die Nachrichten für Deutschlernende vom 5. Januar 2026. USA greifen in Venezuela ein – Präsident Maduro festgenommen In der Nacht zu Samstag waren in der venezolanischen Hauptstadt Caracas Explosionen und Militärflugzeuge zu hören. Kurz zuvor hatte US-Präsident Donald Trump erklärt, dass Angriffe auf Venezuela bevorstehen könnten. Kurz darauf hat Trump einen Militäreinsatz der USA bestätigt. Dabei wurden nach seinen Angaben wichtige Ziele angegriffen. Venezuelas Präsident Nicolás Maduro wurde von US-Spezialeinheiten festgenommen und außer Landes gebracht. Auch seine … zusammenhängen, ist noch unklar. Die Polizei prüft mögliche Verbindungen. Alkohol in Deutschland ist deutlich günstiger als im EU-Durchschnitt Alkoholische Getränke sind in Deutschland sehr günstig. Die Preise für Bier, Wein und Spirituosen liegen etwa 14 Prozent unter dem Durchschnitt der Europäischen Union. Das teilt das Statistische Bundesamt mit. Noch billiger ist Alkohol nur in Italien. Sehr teuer ist Alkohol dagegen in Finnland. Dort zahlen die Menschen mehr als doppelt so viel wie im EU-Durchschnitt. Auch in Dänemark und Belgien sind die Preise deutlich höher. Deutschland gehört beim … US-Militäreinsatz hatte Präsident Donald Trump dem venezolanischen Staatschef offenbar ein Ultimatum gestellt: Maduro sollte freiwillig zurücktreten. Die USA haben ihm ein ‚luxuriöses Exil‘ in der Türkei angeboten. Die Türkei war ein sicherer Ort für ihn, denn Maduro und Präsident Erdoğan sind enge Freunde. Außerdem soll Maduro seit Jahren Gold in die Türkei geschickt haben, um sich finanziell abzusichern. Doch Maduro hat das Angebot Ende Dezember abgelehnt. US-Außenminister Marco Rubio hat dazu gesagt: „Er hatte viele Möglichkeiten, aber er wollte nicht hören.“ Jetzt ist das Angebot für ein … kann man die Funktion aber nur in den USA nutzen. Die Entwickler betonen: Die App soll die Arbeit von echten Ärzten unterstützen, aber nicht ersetzen. USA verlassen 66 internationale Organisationen US-Präsident Donald Trump hat eine wichtige Entscheidung getroffen: Die USA ziehen sich aus 66 internationalen Organisationen zurück. Das hat das Weiße Haus offiziell bestätigt. Dabei geht es vor allem um Organisationen, die sich für die Umwelt, das Klima oder für Bildung und Demokratie einsetzen. Trump erklärt diesen Schritt mit seiner Strategie „America First“. Er kritisiert schon lange, … auf den neunten Platz zurückgefallen. Sogar Ford hat im letzten Jahr mehr Elektroautos verkauft als Tesla. Auch die Konkurrenz aus China hat es bisher nicht geschafft, in Deutschland wirklich erfolgreich zu sein. Die Marke BYD liegt zum Beispiel nur auf Platz 15. Rekordfund im Atlantik: Zehn Tonnen Kokain entdeckt Spanische Spezialeinheiten haben einen historischen Erfolg gegen die Drogenmafia gefeiert. Auf einem Frachtschiff im Atlantik haben sie fast zehn Tonnen Kokain sichergestellt. Laut der Polizei ist das die größte Menge Kokain, die sie jemals auf hoher See gefunden hat. Das … 70 Personen haben Verletzungen erlitten. Die Rettungskräfte mussten viele Passagiere aus den Zügen befreien. Die Ursache für den Unfall war bisher noch unklar. Zoll-Streit zwischen den USA und der EU Donald Trump hat der EU mit neuen Zöllen gedroht. Der Grund dafür ist Grönland: Mehrere EU-Staaten sind gegen Trumps Plan, die Insel zu kaufen. Ursula von der Leyen hat diese Drohungen scharf kritisiert. Sie hat gesagt, dass Zölle die Beziehung zwischen Europa und den USA zerstören. Auch Politiker aus Frankreich und Großbritannien finden die Drohungen aus den USA inakzeptabel. Waffenruhe in … Nudeln In Trier hat ein Bewohner in der Nacht einen großen Schock bekommen. Er hat in seiner Küche einen fremden Mann gefunden. Der Einbrecher hat dort ganz ruhig Nudeln gekocht. Als der Bewohner ihn gesehen hat, ist der Mann sofort geflohen. Die Polizei hat später festgestellt: Die Haustür war kaputt und der Fremde konnte einfach hineingehen. Er hat nichts gestohlen, sondern wollte anscheinend nur etwas essen. Verbot für Technik aus China In Deutschland und der EU soll es bald strengere Regeln für den Mobilfunk geben. Die Europäische Kommission plant ein Gesetz, um Technik von … eigene Ladestation. TikTok in den USA gerettet TikTok darf in den USA online bleiben. Die App wurde in eine neue US-Firma übertragen, an der das chinesische Unternehmen Bytedance nur noch knapp 20 Prozent hält. US-Präsident Donald Trump lobte den Deal und dankte dem chinesischen Staatschef Xi Jinping für die Zusammenarbeit. Kritiker warnen jedoch, dass Trump-Unterstützer wie Oracle-Chef Larry Ellison nun zu viel Einfluss auf die Plattform und die Daten der Nutzer haben könnten. Jugendliche warten länger mit dem ersten Sex Jugendliche in Deutschland haben heute später ihr erstes Mal. Das … Europa bleiben und sicher sind. Viele Menschen haben Wero schon direkt in ihrer Bank-App auf dem Handy. BMW hält am Verbrenner fest Der Autohersteller BMW setzt weiterhin auf große Motoren mit viel Kraft. Obwohl es immer mehr Elektroautos gibt, möchte die Firma ihre starken Benzinmotoren noch lange verkaufen. Vor allem in den USA ist die Nachfrage nach diesen Motoren sehr hoch. Ein Sprecher erklärte, dass diese Technik fest zur Strategie von BMW gehört. Die großen Motoren werden zurzeit in einem Werk in England gebaut. Strengere Regeln für Bali-Urlauber Wer Urlaub auf Bali machen möchte, … Ein Makler aus Hessen muss 3.000 Euro Strafe zahlen, weil er eine Frau wegen ihrer Herkunft abgelehnt hat. Die Frau hatte sich für eine Wohnung beworben, aber keine Antwort bekommen. Als sie sich kurz danach mit deutschen Namen wie Schmidt oder Schneider beworben hat, hat sie sofort Termine für eine Besichtigung bekommen. Der Bundesgerichtshof hat nun entschieden, dass Makler für solche Benachteiligungen haften müssen. Es ist gesetzlich verboten, Menschen wegen ihrer Herkunft bei der Wohnungssuche schlechter zu behandeln. Das waren die Nachrichten für heute. Danke fürs Zuhören.",
   "gist": "s",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.1210762331838565,
-  "vocv": 2
+  "src": "cc"
  },
  "GEIusP4LzRc": {
   "channel": "Caillou Deutsch",
@@ -49528,7 +50011,7 @@
  "93SqIc6FiP4": {
   "channel": "Daily Deutsch",
   "lang": "de",
-  "checked": "2026-11-24T20:50:40+00:00",
+  "checked": "2026-12-01T04:05:21+00:00",
   "title": "German B1 Listening Practice | Ein Samstag mit Mama | Learn German",
   "duration": 692,
   "published": "20260817",
@@ -49554,7 +50037,7 @@
     "„Mama, ich habe Hunger!“, sagt Sofia.",
     77,
     82,
-    5.59,
+    5.68,
     9
    ],
    [
@@ -49566,12 +50049,12 @@
     9
    ],
    [
-    "danach",
-    "Kurz danach kommt Sofia in die Küche.",
-    64,
-    68,
-    5.3,
-    7
+    "geht",
+    "Sie geht in die Küche und macht Frühstück.",
+    54,
+    59,
+    5.65,
+    8
    ],
    [
     "anna",
@@ -49580,6 +50063,14 @@
     43,
     4.65,
     23
+   ],
+   [
+    "markt",
+    "Danach sagt sie: „Sofia, ich muss heute zum Markt.",
+    105,
+    111,
+    4.2,
+    6
    ],
    [
     "mama",
@@ -49598,44 +50089,44 @@
     4
    ],
    [
-    "blumen",
-    "Dort gibt es viele schöne Blumen.",
-    261,
-    265,
-    4.43,
-    3
-   ],
-   [
     "sofia",
     "Ein Samstag mit Sofia und ihrer Mutter.",
     31,
     36,
     3.74,
-    29
+    30
    ],
    [
-    "lächelt",
-    "Anna lächelt und sagt: „Dann komm und iss mit mir.“",
-    81,
-    88,
-    3.72,
+    "blumen",
+    "Dort gibt es viele schöne Blumen.",
+    261,
+    265,
+    3.94,
     3
    ],
    [
-    "verabschiedet",
-    "Sie verabschiedet sich von Sofia und Frau Müller.",
-    220,
-    225,
-    4.11,
+    "äpfel",
+    "Die Äpfel sehen frisch aus, deshalb kauft sie ein paar Äpfel und Bananen.",
+    244,
+    251,
+    4.03,
     2
    ],
    [
-    "herein",
-    "Frau Müller kommt herein und lächelt.",
-    162,
-    166,
-    3.94,
+    "einkauf",
+    "Als Anna mit ihrem Einkauf fertig ist, sieht sie einen kleinen Blumenstand.",
+    254,
+    262,
+    4.0,
     2
+   ],
+   [
+    "hause",
+    "„Heute nicht, Schatz. Du bleibst zu Hause.“",
+    121,
+    127,
+    3.56,
+    4
    ],
    [
     "pfannkuchen",
@@ -49646,11 +50137,19 @@
     3
    ],
    [
-    "blumenstrauss",
-    "",
-    0,
-    0,
-    3.18,
+    "frühstück",
+    "Sie geht in die Küche und macht Frühstück.",
+    54,
+    59,
+    3.57,
+    2
+   ],
+   [
+    "tisch",
+    "Die beiden setzen sich an den Tisch und essen zusammen.",
+    87,
+    92,
+    3.52,
     2
    ],
    [
@@ -49664,11 +50163,19 @@
   ],
   "kx": [
    [
-    "markt",
-    "Danach sagt sie: „Sofia, ich muss heute zum Markt.",
-    105,
-    111,
-    4.99,
+    "danach",
+    "Kurz danach kommt Sofia in die Küche.",
+    64,
+    68,
+    5.3,
+    7
+   ],
+   [
+    "kommt",
+    "Kurz danach kommt Sofia in die Küche.",
+    64,
+    68,
+    5.71,
     6
    ],
    [
@@ -49684,40 +50191,128 @@
     "Die Äpfel sehen frisch aus, deshalb kauft sie ein paar Äpfel und Bananen.",
     244,
     251,
-    4.36,
+    5.14,
+    5
+   ],
+   [
+    "kleinen",
+    "Als Anna mit ihrem Einkauf fertig ist, sieht sie einen kleinen Blumenstand.",
+    254,
+    262,
+    4.94,
+    5
+   ],
+   [
+    "zusammen",
+    "Sie lebt mit ihrer fünfjährigen Tochter Sofia zusammen.",
+    42,
+    48,
+    5.55,
+    4
+   ],
+   [
+    "lächelt",
+    "Anna lächelt und sagt: „Dann komm und iss mit mir.“",
+    81,
+    88,
+    4.48,
     3
    ],
    [
-    "freut",
-    "Als sie die Pfannkuchen sieht, freut sie sich sofort.",
-    72,
-    78,
-    4.75,
+    "trinken",
+    "Später trinken sie zusammen Tee und essen einen kleinen Snack.",
+    326,
+    333,
+    4.76,
     2
-   ],
-   [
-    "äpfel",
-    "Die Äpfel sehen frisch aus, deshalb kauft sie ein paar Äpfel und Bananen.",
-    244,
-    251,
-    3.86,
-    2
-   ],
-   [
-    "normaler",
-    "Für Anna ist es ein ganz normaler Samstag,",
-    332,
-    337,
-    4.13,
-    1
    ],
    [
     "passe",
     "„Guten Morgen, Sofia!“, sagt sie. „Ich passe heute auf dich auf.“",
     165,
     173,
-    3.59,
+    4.64,
+    2
+   ],
+   [
+    "ruft",
+    "„Bis bald, Mama!“, ruft Sofia. Anna geht zum Markt.",
+    227,
+    234,
+    4.52,
+    2
+   ],
+   [
+    "räumen",
+    "Danach räumen Anna und Sofia gemeinsam die Einkäufe in die Küche.",
+    320,
+    327,
+    4.3,
+    2
+   ],
+   [
+    "froh",
+    "Anna ist froh, dass Sofia nicht allein bleiben muss.",
+    176,
+    182,
+    4.79,
     1
+   ],
+   [
+    "verabschiedet",
+    "Sie verabschiedet sich von Sofia und Frau Müller.",
+    220,
+    225,
+    3.98,
+    2
+   ],
+   [
+    "herein",
+    "Frau Müller kommt herein und lächelt.",
+    162,
+    166,
+    3.94,
+    2
+   ],
+   [
+    "malen",
+    "Sie malen zusammen und sprechen über ihren Tag.",
+    286,
+    291,
+    4.11,
+    1
+   ],
+   [
+    "backt",
+    "Sie backt Pfannkuchen, weil Sofia Pfannkuchen sehr gerne mag.",
+    58,
+    65,
+    4.06,
+    1
+   ],
+   [
+    "duscht",
+    "Bevor Anna zum Markt geht, geht sie ins Bad und duscht.",
+    210,
+    216,
+    4.04,
+    1
+   ],
+   [
+    "währenddessen",
+    "Währenddessen sitzt Sofia mit Frau Müller in der Küche.",
+    281,
+    287,
+    3.87,
+    1
+   ],
+   [
+    "blumenstrauss",
+    "",
+    0,
+    0,
+    3.18,
+    2
    ],
    [
     "gurken",
@@ -49728,27 +50323,43 @@
     1
    ],
    [
-    "einkäufe",
-    "Danach räumen Anna und Sofia gemeinsam die Einkäufe in die Küche.",
-    320,
-    327,
-    3.51,
+    "hunger",
+    "„Mama, ich habe Hunger!“, sagt Sofia.",
+    77,
+    82,
+    3.45,
     1
    ],
    [
-    "schüttelt",
-    "Anna schüttelt den Kopf. „Heute nicht, Schatz. Du bleibst zu Hause.“",
-    119,
-    127,
-    3.48,
+    "umarmt",
+    "Sofia umarmt ihre Mutter und sagt:",
+    197,
+    201,
+    3.4,
     1
    ],
    [
-    "duscht",
-    "Bevor Anna zum Markt geht, geht sie ins Bad und duscht.",
-    210,
-    216,
-    2.77,
+    "snack",
+    "Später trinken sie zusammen Tee und essen einen kleinen Snack.",
+    326,
+    333,
+    3.39,
+    1
+   ],
+   [
+    "tomaten",
+    "Danach kauft sie Gurken und Tomaten.",
+    250,
+    255,
+    3.36,
+    1
+   ],
+   [
+    "weile",
+    "Nach einer Weile hört Sofia die Tür.",
+    290,
+    295,
+    2.89,
     1
    ],
    [
@@ -49758,22 +50369,15 @@
     97,
     2.32,
     1
-   ],
-   [
-    "sofias",
-    "Das ist Sofias Mutter. Sie heißt Anna und ist 30 Jahre alt.",
-    35,
-    43,
-    2.15,
-    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.11657559198542805,
+  "vocv": 2,
   "tx": "Ein Samstag mit Sofia und ihrer Mutter. Das ist Sofias Mutter. Sie heißt Anna und ist 30 Jahre alt. Sie lebt mit ihrer fünfjährigen Tochter Sofia zusammen. Heute ist Samstag, und Anna hat frei. Am Morgen steht Anna früh auf. Sie geht in die Küche und macht Frühstück. Sie backt Pfannkuchen, weil Sofia Pfannkuchen sehr gerne mag. Kurz danach kommt Sofia in die Küche. Sie ist fünf Jahre alt und noch ein bisschen müde. Als sie die Pfannkuchen sieht, freut sie sich sofort. „Mama, ich habe Hunger!“, sagt Sofia. Anna lächelt und sagt: „Dann komm und iss mit mir.“ Die beiden setzen sich an den Tisch und essen zusammen. Sofia erzählt ihrer Mutter von ihrem Lieblingsspielzeug. Anna hört ihr zu und trinkt einen Kaffee. Nach dem Frühstück räumt Anna den Tisch auf. Danach sagt sie: „Sofia, ich muss heute zum Markt. Wir haben fast kein Obst und Gemüse mehr.“ Sofia fragt: „Kann ich mitkommen?“ Anna schüttelt den Kopf. „Heute nicht, Schatz. Du bleibst zu Hause.“ Sofia ist ein bisschen traurig. Anna erklärt: „Unsere Nachbarin Frau Müller kommt gleich. Sie ist eine ältere Frau und passt auf dich auf, während ich auf dem Markt bin.“ Sofia kennt Frau Müller gut. Sie wohnt schon seit vielen Jahren neben ihnen und ist sehr nett zu Sofia. Kurz danach klingelt es an der Tür. „Das ist Frau Müller!“, sagt Sofia. Anna öffnet die Tür. Frau Müller kommt herein und lächelt. „Guten Morgen, Sofia!“, sagt sie. „Ich passe heute auf dich auf.“ „Guten Morgen, Frau Müller!“, antwortet Sofia. Anna ist froh, dass Sofia nicht allein bleiben muss. Sie erklärt Frau Müller kurz, was Sofia heute machen kann und wann sie wieder nach Hause kommt. Dann sagt Anna zu Sofia: „Ich gehe jetzt zum Markt. Ich bin bald wieder da.“ Sofia umarmt ihre Mutter und sagt: „Kauf mir etwas, Mama!“ Anna lacht. „Natürlich. Ich bringe dir eine kleine Überraschung mit.“ Bevor Anna zum Markt geht, geht sie ins Bad und duscht. Danach zieht sie sich an und nimmt ihre Einkaufstasche. Sie verabschiedet sich von Sofia und Frau Müller. „Bis bald!“, sagt Anna. „Bis bald, Mama!“, ruft Sofia. Anna geht zum Markt. Auf dem Markt ist es ziemlich voll. Viele Menschen kaufen Lebensmittel für das Wochenende. Anna geht zuerst zum Obststand. Die Äpfel sehen frisch aus, deshalb kauft sie ein paar Äpfel und Bananen. Danach kauft sie Gurken und Tomaten. Als Anna mit ihrem Einkauf fertig ist, sieht sie einen kleinen Blumenstand. Dort gibt es viele schöne Blumen. Sofort denkt Anna an Sofia. Sie weiß, dass ihre Tochter Blumen liebt. Anna kauft einen kleinen Blumenstrauß für Sofia. Danach geht sie mit ihrer Einkaufstasche nach Hause. Währenddessen sitzt Sofia mit Frau Müller in der Küche. Sie malen zusammen und sprechen über ihren Tag. Nach einer Weile hört Sofia die Tür. „Mama!“, ruft sie glücklich. Anna kommt herein und gibt Sofia die Blumen. Sofia nimmt den Blumenstrauß und lächelt. „Die sind wunderschön! Danke, Mama!“, sagt sie. Anna freut sich, dass Sofia so glücklich ist. Frau Müller verabschiedet sich und geht wieder nach Hause. Danach räumen Anna und Sofia gemeinsam die Einkäufe in die Küche. Später trinken sie zusammen Tee und essen einen kleinen Snack. Für Anna ist es ein ganz normaler Samstag, aber für Sofia ist es ein besonderer Tag, weil ihre Mutter ihr eine kleine Freude gemacht hat.",
   "gist": "w",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.11657559198542805,
-  "vocv": 2
+  "src": "cc"
  },
  "eu5Gmjz554U": {
   "channel": "Deutsch für Euch",
@@ -54978,7 +55582,7 @@
  "qXCJ361DByc": {
   "channel": "Natürlich German",
   "lang": "de",
-  "checked": "2026-11-24T22:38:51+00:00",
+  "checked": "2026-12-01T03:47:32+00:00",
   "title": "Famous Movie Quotes but in German // Vroni Guesses Movie Quotes│Intermediate German",
   "duration": 1249,
   "published": "20220129",
@@ -54992,6 +55596,14 @@
   "tokens": 2093,
   "kw": [
    [
+    "sagt",
+    "die Grinsekatze sagt das eben und als",
+    207,
+    215,
+    5.68,
+    20
+   ],
+   [
     "okay",
     "okay also das erste Zitat der der Film",
     43,
@@ -55004,16 +55616,8 @@
     "ja glaube ich habe nur den ersten",
     107,
     111,
-    5.39,
+    5.12,
     16
-   ],
-   [
-    "sagt",
-    "die Grinsekatze sagt das eben und als",
-    207,
-    215,
-    5.59,
-    15
    ],
    [
     "genau",
@@ -55029,7 +55633,15 @@
     43,
     52,
     4.35,
-    24
+    25
+   ],
+   [
+    "film",
+    "okay also das erste Zitat der der Film",
+    43,
+    52,
+    4.37,
+    13
    ],
    [
     "harry",
@@ -55048,12 +55660,12 @@
     6
    ],
    [
-    "szene",
-    "du die Szene das das ist doch diese ganz",
-    391,
-    401,
-    4.76,
-    4
+    "ringe",
+    "Zitat vor also drei Ringe den",
+    1073,
+    1082,
+    4.0,
+    7
    ],
    [
     "ähm",
@@ -55072,20 +55684,20 @@
     6
    ],
    [
-    "ringe",
-    "Zitat vor also drei Ringe den",
-    1073,
-    1082,
-    4.05,
-    6
-   ],
-   [
     "potter",
     "Potter nein das ist ein oga ist es der",
     79,
     86,
     3.84,
     5
+   ],
+   [
+    "letzten",
+    "vor allem diese letzten zwei drei Sätze",
+    526,
+    534,
+    3.58,
+    4
    ],
    [
     "dirty",
@@ -55112,14 +55724,6 @@
     3
    ],
    [
-    "erraten",
-    "jetzt nicht erraten hättest hätte ich",
-    214,
-    220,
-    3.55,
-    2
-   ],
-   [
     "wassermelone",
     "sagt sie so ich habe eine Wassermelone",
     942,
@@ -55136,30 +55740,46 @@
     3
    ],
    [
+    "spass",
+    "",
+    0,
+    0,
+    2.84,
+    3
+   ],
+   [
     "zeichentrickfilm",
     "es ist ein Zeichentrickfilm ah aber kein japanischer also wenn ich",
     180,
     191,
     2.73,
     3
-   ],
-   [
-    "knechten",
-    "einring sie zu knechten sie alle zu",
-    1100,
-    1109,
-    2.97,
-    2
    ]
   ],
   "kx": [
    [
-    "film",
-    "okay also das erste Zitat der der Film",
-    43,
-    52,
-    5.23,
-    11
+    "deutsch",
+    "Frage ist ob ihr die auch auf Deutsch",
+    28,
+    36,
+    5.24,
+    10
+   ],
+   [
+    "englisch",
+    "Filmzitate und ich denke auf Englisch",
+    20,
+    29,
+    4.89,
+    10
+   ],
+   [
+    "weiss",
+    "",
+    0,
+    0,
+    5.55,
+    8
    ],
    [
     "manchmal",
@@ -55170,11 +55790,51 @@
     8
    ],
    [
-    "kennst",
-    "ähm und wenn du es nicht kennst kann ich",
-    136,
-    142,
-    4.45,
+    "trage",
+    "trage wenn ich nur das trage überhaupt gar keinen kein",
+    288,
+    303,
+    5.04,
+    8
+   ],
+   [
+    "teil",
+    "Shrek ja genau aus dem ersten Teil von",
+    88,
+    99,
+    5.59,
+    7
+   ],
+   [
+    "passiert",
+    "tatsächlich wahr das ist so passiert",
+    323,
+    330,
+    4.78,
+    4
+   ],
+   [
+    "szene",
+    "du die Szene das das ist doch diese ganz",
+    391,
+    401,
+    4.76,
+    4
+   ],
+   [
+    "dunklen",
+    "neun einer dem dunklen Herrn auf dem",
+    1090,
+    1098,
+    4.43,
+    4
+   ],
+   [
+    "rose",
+    "dann sagt sie Rose sagt wenn ich nur das",
+    373,
+    384,
+    4.35,
     4
    ],
    [
@@ -55182,7 +55842,23 @@
     "Fähigkeiten Fähigkeiten die ich mir im",
     476,
     485,
-    4.42,
+    4.26,
+    4
+   ],
+   [
+    "möchte",
+    "dieses Zitat sage dann möchte ich so",
+    187,
+    195,
+    4.7,
+    3
+   ],
+   [
+    "berühmte",
+    "berühmte Szene wo Jack Rose malt während",
+    394,
+    404,
+    4.04,
     4
    ],
    [
@@ -55194,12 +55870,44 @@
     4
    ],
    [
+    "haare",
+    "dir vor ich habe lange rote Haare also",
+    339,
+    349,
+    4.1,
+    3
+   ],
+   [
     "dark",
     "kurz gucken tour the dark world also Thor the dark",
     690,
     704,
     4.03,
     3
+   ],
+   [
+    "entführt",
+    "entführt von Leuten die die Mädchen ja verkaufen wollen und die",
+    580,
+    592,
+    3.93,
+    3
+   ],
+   [
+    "thor",
+    "world also Thor the dark world auf Englisch ja auf Deutsch ist es",
+    695,
+    709,
+    3.64,
+    3
+   ],
+   [
+    "erraten",
+    "jetzt nicht erraten hättest hätte ich",
+    214,
+    220,
+    3.55,
+    2
    ],
    [
     "mhm",
@@ -55210,11 +55918,51 @@
     2
    ],
    [
+    "hours",
+    "ich 96 Hours also ich weiß das ist ein",
+    643,
+    651,
+    3.2,
+    2
+   ],
+   [
+    "schauspielern",
+    "nee nein mit echten Schauspielern es ist",
+    304,
+    312,
+    3.59,
+    1
+   ],
+   [
+    "verkürze",
+    "niemals weiß ich nicht okay ich verkürze",
+    868,
+    875,
+    3.53,
+    1
+   ],
+   [
+    "aufwächst",
+    "aufwächst ja aber manchmal sieht es dann",
+    1036,
+    1044,
+    3.5,
+    1
+   ],
+   [
     "synchronisiert",
     "eben wenn das synchronisiert wird mit ja",
     987,
     994,
-    3.32,
+    2.98,
+    2
+   ],
+   [
+    "knechten",
+    "einring sie zu knechten sie alle zu",
+    1100,
+    1109,
+    2.97,
     2
    ],
    [
@@ -55226,20 +55974,37 @@
     2
    ],
    [
-    "zeichnest",
-    "zeichnest wie die Mädchen in Frankreich",
-    282,
-    289,
-    2.58,
+    "urlaub",
+    "m auf Urlaub mit einer Freundin in Europa glaube ich und",
+    567,
+    579,
+    2.72,
     2
+   ],
+   [
+    "auss",
+    "Lösegeld auss sind kann ich Ihnen",
+    465,
+    472,
+    2.95,
+    1
+   ],
+   [
+    "fiktiv",
+    "fiktiv ich soll ich dir das Zitat noch mal",
+    329,
+    337,
+    2.95,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.07648183556405354,
+  "vocv": 2,
   "tx": "hallöchen broni chrü die alles klar wunderbar also frodi und ich spielen heute wieder ich habe mir ein paar Filmzitate herausgesucht sehr sehr bekannte Filmzitate und ich denke auf Englisch würdet ihr die sofort erkennen aber die Frage ist ob ihr die auch auf Deutsch erkennt wir fangen einfach mal an und gucken wie du dich so machst alles klar okay also das erste Zitat der der Film ist schon etwas älter aber dieses Zitat benutze ich heute manchmal noch einfach so ganz willkürlich also das Zitat geht so Zwiebeln haben Schichten oga haben Schichten genau wie Zwiebeln verstehst du wir beide … geben okay bereit ja okay also oh das kannst du wohl kaum verhindern wir sind hier nämlich alle verrückt ich bin verrückt du bist verrückt das erinnert mich jetzt an an dieses Schloss das Laufen kann nee das ist es nicht denkst du gerade an einen animeilm mhm ist kein Anime falsch okay kein zeichentrickf es ist ein Zeichentrickfilm ah aber kein japanischer also wenn ich dieses Zitat sage dann möchte ich so ganz breit grinsen ach ist das alles im Wunderland ja Wunderland alles im Wunderland ja genau die Grinsekatze genau Grinsekatze die Grinsekatze sagt das eben und als Tipp hätte ich dir … ich sehr einfach okay bist du bereit ähm ach so am Anfang ist ein Name also sie sagt ich möchte dass du mich so zeichnest wie die Mädchen in Frankreich wenn ich das trage wenn ich nur das trage überhaupt gar keinen kein die Mädchen in Frankreich ist auch ein Zeichentrickfilm nee nein mit echten Schauspielern es ist ein ein historisches Drama ja es basiert auf einer wahren Geschichte also nicht ganz also teilweise ein Teil von dem Film ist tatsächlich wahr das ist so passiert aber die Liebesgeschichte drumherum ist fiktiv ich soll ich dir das Zitat noch mal sagen aber mit dem Namen vorne dran … nicht erinnern aber an die Namen an die Namen ja Rose Jack Jack ich kann fliegen okay genug davon okay das nächste kann sein dass das ein bisschen schwieriger wird für dich aber ich musste das mit reinnehmen weil das eines der auch epischsten Filmzitate ist finde ich und ich brauche unbedingt mein Handy dafür denn der Mann sagt das während er am Telefon ist so also so es ist ein etwas längeres Zitat also ich muss das jetzt hier Vorlesen viel Spaß ich weiß nicht wer sie sind ich weiß nicht was sie wollen falls Sie auf Lösegeld auss sind kann ich Ihnen versichern ich habe kein Geld … Glück und soll ich dir was verraten Achtung Spoiler der findet den natürlich am Ende und tötet ihn und er bekommt seine Tochter am Ende wieder zurück ich kenne den ich kenne den glaube ich nicht oder mir fällt zumindest nicht ein also seine das ist ein Mann und seine Tochter ist m auf Urlaub mit einer Freundin in Europa glaube ich und während sie in dem Urlaub sind wird die Tochter mit ihrer Freundin entführt von Leuten die die Mädchen ja verkaufen wollen und die Freundin also die die kommen so von Ort zu Ort die werden ständig irgendwo weiter woanders hingebracht und die Freundin von ihr … amerikanischen Film mit einem englischen Titel und dieser Titel ist übrigens take auf Englisch und dann manchmal wenn dann eben der Film ähm in Deutschland gezeigt wird dann verändern die den Titel meistens ins Deutsche aber manchmal ist der Titel tatsächlich Englisch aber anders als der Originaltitel oder das passiert ja manchmal ja ja total ja ich weiß noch irgendwie Tor äh der dritte Teil oder so lass mich mal kurz gucken tour the dark world also Thor the dark world auf Englisch ja auf Deutsch ist es Thor oder Thor the Dark Kingdom das ist do ja also sowas kann öfter mal passieren … ja dieses immer ist ein sehr bekanntes Zitat von Harry Potter auch okay ich weiß gar nicht ob du den nächsten Film sehen hast aber der ist sehr sehr bekannt und sehr berühmt und ich habe das Zitat ein bisschen verlängert aber keine Sorge ich glaube am Ende wirst du hundertprozentig wissen aus welchem Film dieses Zitat ist okay also am Anfang ist wieder ein Name und dann sage ich einfach okay okay also es sind zwei Personen h hat dir nie erzählt was wirklich mit deinem Vater passiert ist er hat mir genug erzählt er hat mir gesagt dass sie ihn umgebracht haben nein ich bin dein Vater nein … immer meine Freundin und ich wir haben immer aus Spaß äh die das also das Mädchen zitiert bevor sie in diese bevor sie da zum Tanzen geht und dann sagt sie so ich habe eine Wassermelone getragen was rede ich denn da man immer immer nur so ich habe eine Wassermelone getragen du und du und deine Freundin ihr sagt das immer so aus Spaß ja so als Insider g ja Wassermelone getragen ich glaube es hat auch zu tun dass man damit zu tun dass manchmal die Nachvertonung so ein bisschen albern aussieht weil sich die Lippen ja im englischen anders bewegen und dann ist da diese deutsche Sound im … ja also diese Szene mit der Wassermelone das sticht raus genau also das keine Ahnung warum wir das als Best als lustigstes empfanden aber ja na ja okay also wir sind schon beim letzten Zitat ich wollte eigentlich nur den letzten Teil von diesem Zitat weil das sehr bekannt ist aber ich lese einfach mal alles vor ich lese das komplette Zitat vor also drei Ringe den elbenkönigen hoch im Licht sieben den zwergenherrschern in ihren Hallen aus Stein den Sterblichen ewig dem Tode verfallen neun einer dem dunklen Herrn auf dem dunklen Thron im Lande Mordor wo die Schatten Drohn einring sie zu … Zitat ist von Gandalf und er sagt du du kannst nicht vorbei kennst du das nee aber ich kann es mir vorstellen war das so ein Schwert oder was das ist sein sein Stab sein der ist ja ein Zauberer ja aber sehr gut gemacht du hast ja doch die meisten erraten können eigentlich also dann habe ich nur eins nicht gewusst ja genau gut also sehr gut gemacht und ich hoffe dass ihr die Zitate auch auf Deutsch erkennen konntet und gut das war's für heute hoffentlich machen wir bald wieder ein Spiel zusammen und denk immer dran Zwiebeln haben Schichten und oga haben Schichten also bis dann tschüss se seبus",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.0765639589169001,
-  "vocv": 2
+  "src": "auto"
  },
  "lyfmFpwgUUI": {
   "channel": "Kathrin Shechtman (Story Listening)",
@@ -78968,7 +79733,7 @@
  "9t1ag9e2gQA": {
   "channel": "Deutsch für Euch",
   "lang": "de",
-  "checked": "2026-11-24T22:29:03+00:00",
+  "checked": "2026-12-01T03:37:16+00:00",
   "title": "'das' oder 'dass'? - Die ewige Frage mit einfacher Antwort || Klugscheißen mit Katja 3",
   "duration": 301,
   "published": "20200208",
@@ -78982,19 +79747,11 @@
   "tokens": 847,
   "kw": [
    [
-    "haus",
-    "pronomen nämlich das haus auf dem hügel",
-    33,
-    39,
-    5.41,
-    17
-   ],
-   [
     "steht",
     "hinter einem komma steht so das blöde",
     47,
     53,
-    5.68,
+    5.5,
     13
    ],
    [
@@ -79002,8 +79759,16 @@
     "ich denke etwas ich sehe etwas etc",
     161,
     167,
-    5.18,
+    5.69,
     12
+   ],
+   [
+    "gibt",
+    "dass mit einem scharfen es das gibt es",
+    21,
+    25,
+    5.6,
+    10
    ],
    [
     "relativ",
@@ -79019,15 +79784,15 @@
     199,
     208,
     4.75,
-    5
+    7
    ],
    [
-    "sage",
-    "ich jetzt sage ich sehe etwas sagte jokl",
-    168,
+    "informationen",
+    "besonders viele informationen also wenn ich jetzt sage ich sehe etwas sagte jokl",
+    166,
     173,
-    4.78,
-    3
+    4.63,
+    5
    ],
    [
     "verbinden",
@@ -79035,14 +79800,14 @@
     118,
     125,
     4.32,
-    3
+    4
    ],
    [
-    "ersetzen",
-    "dass sich mit einem welches ersetzen",
-    80,
-    86,
-    4.37,
+    "blöde",
+    "pronomen und das ist das blöde das mit",
+    40,
+    45,
+    4.46,
     2
    ],
    [
@@ -79054,22 +79819,6 @@
     11
    ],
    [
-    "doppel",
-    "mit doppel es gerne mal nach so sachen",
-    150,
-    156,
-    4.17,
-    4
-   ],
-   [
-    "ass",
-    "dass das mit einem ass und das mit zwei",
-    15,
-    20,
-    4.08,
-    4
-   ],
-   [
     "komma",
     "erst nach einem komma eine sache die wir",
     17,
@@ -79078,12 +79827,12 @@
     3
    ],
    [
-    "pronomen",
+    "haus",
     "pronomen nämlich das haus auf dem hügel",
     33,
     39,
-    3.19,
-    3
+    3.56,
+    17
    ],
    [
     "nebensatz",
@@ -79094,6 +79843,14 @@
     5
    ],
    [
+    "doppel",
+    "mit doppel es gerne mal nach so sachen",
+    150,
+    156,
+    2.32,
+    4
+   ],
+   [
     "konjunktion",
     "konjunktion eine konjunktion ist ein bindeglied zwischen zu setzen also ein",
     109,
@@ -79102,15 +79859,23 @@
     3
    ],
    [
-    "vollwertiger",
-    "nebensatz ein vollwertiger leben satz hat dagegen halt irgendeine neue",
-    143,
-    149,
-    2.57,
+    "hauptsatz",
+    "auf etwas im vorangegangenen hauptsatz meistens ist sein es kann aber auch",
+    63,
+    70,
+    2.78,
     2
    ]
   ],
   "kx": [
+   [
+    "sage",
+    "ich jetzt sage ich sehe etwas sagte jokl",
+    168,
+    173,
+    5.68,
+    7
+   ],
    [
     "satz",
     "satz 1 und dann relativ satz dass es",
@@ -79120,12 +79885,44 @@
     7
    ],
    [
+    "erst",
+    "erst nach einem komma eine sache die wir",
+    17,
+    22,
+    5.76,
+    5
+   ],
+   [
     "welches",
     "steht welches haus welches haus genau",
     72,
     78,
-    5.09,
+    5.03,
     5
+   ],
+   [
+    "muss",
+    "einem es muss man erst mal sagen dass",
+    26,
+    30,
+    5.78,
+    4
+   ],
+   [
+    "ass",
+    "dass das mit einem ass und das mit zwei",
+    15,
+    20,
+    5.33,
+    4
+   ],
+   [
+    "ersetzen",
+    "dass sich mit einem welches ersetzen",
+    80,
+    86,
+    4.37,
+    2
    ],
    [
     "objekt",
@@ -79136,6 +79933,22 @@
     2
    ],
    [
+    "erwähnt",
+    "dass ich schon erwähnt habe ein",
+    140,
+    146,
+    4.21,
+    2
+   ],
+   [
+    "rück",
+    "einen nebensatz der sich rück bezieht",
+    61,
+    66,
+    4.79,
+    1
+   ],
+   [
     "miteinander",
     "miteinander weil es also eine konjunktion ist steht es einem ganzen",
     124,
@@ -79144,19 +79957,59 @@
     1
    ],
    [
-    "blöde",
-    "pronomen und das ist das blöde das mit",
-    40,
-    45,
-    4.09,
-    2
+    "passiert",
+    "passiert wenn man einen relativ satz mit",
+    188,
+    195,
+    4.78,
+    1
    ],
    [
     "irgendeine",
     "hat dagegen halt irgendeine neue information",
     145,
     151,
-    4.18,
+    4.17,
+    1
+   ],
+   [
+    "leitet",
+    "relativ pronomen leitet eine relativ satz 1 und dann relativ satz dass es",
+    58,
+    64,
+    4.17,
+    1
+   ],
+   [
+    "inhaltlich",
+    "sondern einem ganzen inhaltlich andere nehmen",
+    133,
+    139,
+    4.13,
+    1
+   ],
+   [
+    "einfällt",
+    "leuten einfällt wenn es unklug chancen",
+    9,
+    13,
+    4.06,
+    1
+   ],
+   [
+    "ergänzung",
+    "ergänzung die ein relativ satz sondern einem ganzen inhaltlich andere",
+    131,
+    137,
+    4.06,
+    1
+   ],
+   [
+    "grammatik",
+    "über deutsche grammatik und häufige deutschen fehler geht nämlich dass und",
+    11,
+    18,
+    3.99,
     1
    ],
    [
@@ -79168,27 +80021,11 @@
     1
    ],
    [
-    "füge",
-    "ich sehe also einen fakt ich füge einen",
-    219,
-    226,
-    3.39,
-    1
-   ],
-   [
-    "rück",
-    "einen nebensatz der sich rück bezieht",
-    61,
-    66,
-    3.39,
-    1
-   ],
-   [
-    "heutiges",
-    "mit katja unser heutiges thema ist",
-    6,
-    10,
-    3.3,
+    "leuten",
+    "leuten einfällt wenn es unklug chancen",
+    9,
+    13,
+    3.37,
     1
    ],
    [
@@ -79200,12 +80037,36 @@
     1
    ],
    [
-    "hauptsatz",
-    "auf etwas im vorangegangenen hauptsatz meistens ist sein es kann aber auch",
-    63,
-    70,
-    2.78,
+    "kondition",
+    "aber ist auch eine kondition oder ein",
+    114,
+    119,
+    3.23,
     1
+   ],
+   [
+    "demonstrativ",
+    "dementsprechend als demonstrativ pronomen nämlich das haus auf dem hügel",
+    31,
+    39,
+    3.2,
+    1
+   ],
+   [
+    "bindeglied",
+    "bindeglied zwischen zu setzen also ein",
+    112,
+    117,
+    3.19,
+    1
+   ],
+   [
+    "vollwertiger",
+    "nebensatz ein vollwertiger leben satz hat dagegen halt irgendeine neue",
+    143,
+    149,
+    2.41,
+    2
    ],
    [
     "abschminken",
@@ -79216,20 +80077,21 @@
     1
    ],
    [
-    "zusatzinformationen",
-    "zusatzinformationen zu irgendwas anderem dass ich schon erwähnt habe ein",
-    138,
-    146,
-    2.44,
+    "fakt",
+    "ich sehe also einen fakt ich füge einen",
+    219,
+    226,
+    2.53,
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.05667060212514758,
+  "vocv": 2,
   "tx": "hallo leute willkommen zurück scheißen mit katja unser heutiges thema ist wahrscheinlich das erste das den meisten leuten einfällt wenn es unklug chancen über deutsche grammatik und häufige deutschen fehler geht nämlich dass und dass das mit einem ass und das mit zwei erst nach einem komma eine sache die wir gleich am anfang abhaken können ist ein dass mit einem scharfen es das gibt es nicht das gab es mal das gibt es aber nicht mehr das weg jetzt zum das mit einem es muss man erst mal sagen dass das natürlich auch erstmal einfach als artikel gibt das aus oder dementsprechend als demonstrativ pronomen nämlich das haus auf dem hügel also das dach da ist dasselbe wie dieses und dann gibt es das alles relativ pronomen und das ist das blöde das mit einem es so viele dass ist das ist dass das mit dem einen erst das hh immer hinter einem komma steht so das blöde dass das immer hinter dem komma steht das immer gleich beim thema in diesem fall wird mit einem es geschrieben warum weil es ein relativ grünen ist ein relativ pronomen leitet eine relativ satz 1 und dann relativ satz dass es einen nebensatz der sich rück bezieht auf etwas im vorangegangenen hauptsatz meistens ist sein es kann aber auch meine ganze straße sein also zum beispiel das haus das auf dem hügel steht welches haus welches haus genau die regel die er sich auch schon mal alle gehört habt mit dem man sich das recht leicht merken kann ist dass dieses dass sich mit einem welches ersetzen lässt also das haus das auf dem hügel steht das haus welches auf dem hügel steht stattdessen es heißt dieses das kann man auch durch dieses welches oder was ersetzen unser anderes das hat zwei es und was wir uns bei diesem das erst mal abschminken müssen ist dass es irgendetwas damit zu tun hat mit artikeln oder so hat es nämlich nichts das ist einfach unglücklicherweise nur ein wort das halt genauso klingt wie ein anderes dieses das nämlich eine konjunktion eine konjunktion ist ein bindeglied zwischen zu setzen also ein aber ist auch eine kondition oder ein indem müssen kleine wörter die sechs verbinden weisen wenn das ein hauptsender nebensatz aber aber wurde oder verbinden auch hauptsätze miteinander weil es also eine konjunktion ist steht es einem ganzen nebensatz voran und nicht nur eine ergänzung die ein relativ satz sondern einem ganzen inhaltlich andere nehmen ein relativ sachs hat ja immer nur zusatzinformationen zu irgendwas anderem dass ich schon erwähnt habe ein nebensatz ein vollwertiger leben satz hat dagegen halt irgendeine neue information ihr wisst vielleicht selber dass er das mit doppel es gerne mal nach so sachen steht wie ich weiß dass ich denke dass ich will dass in all diesen fällen könnte man auch einfach sagen ich will etwas ich weiß etwas ich denke etwas ich sehe etwas etc das gibt dem zuhörer natürlich nicht besonders viele informationen also wenn ich jetzt sage ich sehe etwas sagte jokl was denn aber immerhin ist das denn ein vollwertiger ersatz und dieses etwas kann ich eben mal setzen durch einen nebensatz zum beispiel ich sehe das ist draußen hell ist oder ich sehe dass das haus auf dem hügel steht jetzt noch mal ganz viel zu verbinden beide was passiert wenn man einen relativ satz mit einem das mit einem ass und ein objekt satz mit einem das mit doppel es verbindet ich sehe dass das haus das auf dem hügel steht grün ist ich sehe das mit doppel es das haus das mit einem ass auf dem hügel steht grün ist wieso kann ich wieder sagen ich sehe etwas gibt nicht viele informationen aber bestimmt so hätten sage ich ich sehe dass das haus grün ist ich sehe also einen fakt ich füge einen neuen nehmen dass ein ich sehe dass das haus grün ist da muss also einen das mit doppel es rein jetzt wegen das zusätzliche informationen dazu geben weil vielleicht gibt es ja ein haus im tal und ein haus auf dem hügel und jetzt möchte ich eben betonen dass es um das auf dem hügel geht das heißt ich sage ich sehe dass das haus komme dass mit einem ass auf dem hügel steht grün ist denn ich gebe neue informationen zu dem haus das ich schon erwähnt habe und deswegen brauche ich einen relativ satz das haus komme das auf dem hügel steht sehe dass das haus das auf die bühne steht grüne so dass jetzt die klärung für leute die wirklich ernsthafte verständnisprobleme damit haben was ein relativ problem ist und was ein objekt das ist und ich hoffe dass ich euch das leben jetzt ein bisschen da gemacht habe wenn ihr nicht zu dieser gruppe gehört dann herzlichen glückwunsch dann braucht diesen fehler ja nicht mehr zu machen und das ist das was wir heute wendet euch das video gefallen habe würde ich mich über einen daumen nach oben und ein abonnement oder sogar eine kleine glocke freuen bis zum nächsten mal",
   "gist": "w",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.05667060212514758,
-  "vocv": 2
+  "src": "auto"
  },
  "IChcogLkMrs": {
   "channel": "Easy German",
@@ -126431,7 +127293,7 @@
  "EK6EZO2WiMo": {
   "channel": "Deutsch Lernen Haus",
   "lang": "de",
-  "checked": "2026-11-24T07:09:41+00:00",
+  "checked": "2026-12-01T04:16:01+00:00",
   "title": "Home-Office oder Büro? – Ein realistischer Business-Deutsch Dialog - Deutsch B2",
   "duration": 2068,
   "published": "20251019",
@@ -126445,6 +127307,22 @@
   "tokens": 4257,
   "kw": [
    [
+    "unsere",
+    "zufälliger. Es zwingt uns, unsere Kommunikation zu präzisieren. Die Frage ist nicht, ob wir den",
+    157,
+    163,
+    5.43,
+    38
+   ],
+   [
+    "muss",
+    "Vertrauen ist die Basis, das ist richtig. Aber Vertrauen muss man sich auch erarbeiten und es",
+    313,
+    321,
+    5.78,
+    30
+   ],
+   [
     "bedeutung",
     "verliert der Faktor der reinen Sichtbarkeit im Büro an Bedeutung.",
     305,
@@ -126453,28 +127331,12 @@
     23
    ],
    [
-    "unsere",
-    "zufälliger. Es zwingt uns, unsere Kommunikation zu präzisieren. Die Frage ist nicht, ob wir den",
-    157,
-    163,
-    5.63,
-    16
-   ],
-   [
-    "team",
-    "Feste Team-Meetings via Videokonferenz, virtuelle Kaffeepausen oder ein regelmäßiger Bürotag für",
-    146,
-    152,
-    5.23,
-    14
-   ],
-   [
-    "könnten",
-    "alle könnten Lösungen sein. Vielleicht ist ein geplanter Austausch sogar effektiver als ein",
-    151,
-    158,
-    5.18,
-    14
+    "problem",
+    "sein. Und genau an diesem Punkt gibt es ein akutes Problem, über das wir sprechen müssen.",
+    340,
+    347,
+    5.37,
+    15
    ],
    [
     "ausdruck",
@@ -126483,6 +127345,14 @@
     426,
     4.53,
     20
+   ],
+   [
+    "kunden",
+    "und Erreichbarkeit für unsere Kunden muss jederzeit zu hundert Prozent gewährleistet",
+    336,
+    341,
+    4.44,
+    15
    ],
    [
     "büro",
@@ -126501,14 +127371,6 @@
     14
    ],
    [
-    "vertrauen",
-    "spielt der Arbeitsort eine untergeordnete Rolle. Das fördert Vertrauen und Eigenverantwortung.",
-    269,
-    276,
-    4.79,
-    13
-   ],
-   [
     "office",
     "Gleichzeitig haben viele von uns die Vorteile des Home-Office erlebt. Die Möglichkeit,",
     39,
@@ -126523,6 +127385,184 @@
     55,
     3.75,
     8
+   ],
+   [
+    "individuelles",
+    "mit diesen Informationen können wir analysieren, ob es sich um ein individuelles Versäumnis oder",
+    715,
+    722,
+    4.05,
+    7
+   ],
+   [
+    "gesamte",
+    "Es gibt nicht nur Anhaltspunkte. Es gibt eine Tatsache, die die gesamte Diskussion verändert.",
+    374,
+    382,
+    3.89,
+    7
+   ],
+   [
+    "arbeit",
+    "üblichen Unterbrechungen im Großraumbüro erledige ich meine Arbeit oft schneller und mit weniger",
+    84,
+    90,
+    3.16,
+    12
+   ],
+   [
+    "hause",
+    "Arbeiten von zu Hause finden. Die letzten Monate waren eine Art Testphase. Ich möchte offen sagen,",
+    10,
+    17,
+    3.56,
+    10
+   ],
+   [
+    "verbindliche",
+    "haben. Wie Sie wissen, müssen wir eine dauerhafte und für alle verbindliche Regelung für das",
+    4,
+    11,
+    3.57,
+    7
+   ],
+   [
+    "ausarbeiten",
+    "gestützt wird. Lassen Sie uns einen konkreten Plan ausarbeiten. Wir könnten ein dreimonatiges",
+    874,
+    881,
+    3.14,
+    7
+   ],
+   [
+    "bereitschaftsdienst",
+    "Bereitschaftsdienst einrichten, sodass immer ein fester Ansprechpartner sofort reagieren kann.",
+    793,
+    800,
+    2.86,
+    6
+   ],
+   [
+    "kennzahlen",
+    "klare Kennzahlen definieren, um den Erfolg zu messen. Dazu gehören die Kundenzufriedenheit,",
+    956,
+    963,
+    2.95,
+    5
+   ],
+   [
+    "gegensteuern",
+    "Wir müssen die Details kennen, um die Ursache zu verstehen und sofort gegensteuern zu können.",
+    678,
+    684,
+    2.84,
+    5
+   ],
+   [
+    "versäumnis",
+    "mit diesen Informationen können wir analysieren, ob es sich um ein individuelles Versäumnis oder",
+    715,
+    722,
+    2.8,
+    5
+   ]
+  ],
+  "kx": [
+   [
+    "team",
+    "Feste Team-Meetings via Videokonferenz, virtuelle Kaffeepausen oder ein regelmäßiger Bürotag für",
+    146,
+    152,
+    5.23,
+    15
+   ],
+   [
+    "klare",
+    "Diese organisatorischen Herausforderungen sind lösbar. Klare Regeln und eine gute",
+    240,
+    246,
+    5.56,
+    14
+   ],
+   [
+    "genau",
+    "Genau, ein Hybridmodell wäre hier der ideale Kompromiss. Wir könnten zum Beispiel zwei",
+    168,
+    175,
+    5.65,
+    13
+   ],
+   [
+    "feste",
+    "Feste Team-Meetings via Videokonferenz, virtuelle Kaffeepausen oder ein regelmäßiger Bürotag für",
+    146,
+    152,
+    5.2,
+    13
+   ],
+   [
+    "regeln",
+    "Diese organisatorischen Herausforderungen sind lösbar. Klare Regeln und eine gute",
+    240,
+    246,
+    4.85,
+    13
+   ],
+   [
+    "wichtigsten",
+    "dass wir gestern eine offizielle, schriftliche Beschwerde von einem unserer absolut wichtigsten",
+    395,
+    400,
+    5.29,
+    12
+   ],
+   [
+    "vertrauen",
+    "spielt der Arbeitsort eine untergeordnete Rolle. Das fördert Vertrauen und Eigenverantwortung.",
+    269,
+    276,
+    4.79,
+    13
+   ],
+   [
+    "konkreten",
+    "Reaktionszeiten und proaktive Kundenkommunikation. Können Sie uns die konkreten Vorwürfe nennen?",
+    699,
+    708,
+    4.27,
+    12
+   ],
+   [
+    "vorteile",
+    "Gleichzeitig haben viele von uns die Vorteile des Home-Office erlebt. Die Möglichkeit,",
+    39,
+    45,
+    4.63,
+    11
+   ],
+   [
+    "austausch",
+    "dass ich die persönliche Zusammenarbeit im Büro bevorzuge. Der direkte Austausch und",
+    16,
+    22,
+    4.3,
+    10
+   ],
+   [
+    "messen",
+    "Führungskultur zu modernisieren. Wir sollten die Leistung nicht an der Anwesenheit messen,",
+    259,
+    265,
+    4.3,
+    10
+   ],
+   [
+    "argumente",
+    "um mir Ihre Argumente anzuhören und eine gemeinsame Lösung zu finden.",
+    26,
+    31,
+    4.25,
+    10
    ],
    [
     "vereinbaren",
@@ -126541,6 +127581,46 @@
     7
    ],
    [
+    "beschwerde",
+    "dass wir gestern eine offizielle, schriftliche Beschwerde von einem unserer absolut wichtigsten",
+    395,
+    400,
+    4.01,
+    6
+   ],
+   [
+    "tool",
+    "die das Erreichbarkeitsproblem lösen könnten. Ein Status-Tool würde die von",
+    845,
+    850,
+    3.81,
+    6
+   ],
+   [
+    "produktivität",
+    "verwendet werden. So kombinieren wir die Vorteile beider Welten: die hohe Produktivität",
+    186,
+    193,
+    3.74,
+    6
+   ],
+   [
+    "nachhaltig",
+    "steigt die Qualität unserer Arbeit nachhaltig. Davon profitieren wir alle,",
+    916,
+    922,
+    4.11,
+    5
+   ],
+   [
+    "letzten",
+    "Arbeiten von zu Hause finden. Die letzten Monate waren eine Art Testphase. Ich möchte offen sagen,",
+    10,
+    17,
+    3.58,
+    6
+   ],
+   [
     "erreichbarkeit",
     "und Erreichbarkeit für unsere Kunden muss jederzeit zu hundert Prozent gewährleistet",
     336,
@@ -126557,11 +127637,11 @@
     6
    ],
    [
-    "flexible",
-    "Das würde auch die Akzeptanz bei den Mitarbeitern erhöhen, die sich eine flexible Lösung wünschen.",
-    199,
-    207,
-    3.53,
+    "dringende",
+    "Der Geschäftsführer hat für morgen früh eine dringende Sitzung anberaumt.",
+    653,
+    661,
+    3.5,
     5
    ],
    [
@@ -126573,28 +127653,28 @@
     5
    ],
    [
-    "bereitschaftsdienst",
-    "Bereitschaftsdienst einrichten, sodass immer ein fester Ansprechpartner sofort reagieren kann.",
-    793,
-    800,
-    2.86,
-    6
-   ],
-   [
-    "gegensteuern",
-    "Wir müssen die Details kennen, um die Ursache zu verstehen und sofort gegensteuern zu können.",
-    678,
-    684,
-    2.84,
+    "nachgelassen",
+    "und die Koordination habe nachgelassen. Ich möchte hier keine Schuldzuweisungen machen,",
+    754,
+    760,
+    3.25,
     5
    ],
    [
-    "versäumnis",
-    "mit diesen Informationen können wir analysieren, ob es sich um ein individuelles Versäumnis oder",
-    715,
-    722,
-    2.8,
-    5
+    "informellen",
+    "Meine Sorge gilt aber dem großen Ganzen. Was ist mit der informellen Kommunikation,",
+    106,
+    112,
+    2.72,
+    4
+   ],
+   [
+    "dreimonatige",
+    "Wir starten zum nächsten Monatsersten das von Ihnen beschriebene dreimonatige Pilotprojekt.",
+    945,
+    952,
+    2.41,
+    4
    ],
    [
     "einzelarbeit",
@@ -126603,72 +127683,14 @@
     187,
     2.12,
     4
-   ]
-  ],
-  "kx": [
-   [
-    "müssen",
-    "haben. Wie Sie wissen, müssen wir eine dauerhafte und für alle verbindliche Regelung für das",
-    4,
-    11,
-    5.78,
-    13
    ],
    [
-    "regeln",
-    "Diese organisatorischen Herausforderungen sind lösbar. Klare Regeln und eine gute",
-    240,
-    246,
-    4.85,
-    13
-   ],
-   [
-    "feste",
-    "Feste Team-Meetings via Videokonferenz, virtuelle Kaffeepausen oder ein regelmäßiger Bürotag für",
-    146,
-    152,
-    4.38,
-    9
-   ],
-   [
-    "klare",
-    "Diese organisatorischen Herausforderungen sind lösbar. Klare Regeln und eine gute",
-    240,
-    246,
-    4.48,
-    8
-   ],
-   [
-    "anfragen",
-    "gesamte Team und auch für die Projektleitung. So können wir sicherstellen, dass dringende Anfragen",
-    817,
-    824,
-    4.11,
-    6
-   ],
-   [
-    "beschwerde",
-    "dass wir gestern eine offizielle, schriftliche Beschwerde von einem unserer absolut wichtigsten",
-    395,
-    400,
-    4.01,
-    6
-   ],
-   [
-    "nährboden",
-    "sind der Nährboden für Innovation und ein starkes Zusammengehörigkeitsgefühl.",
-    124,
-    131,
-    3.2,
-    5
-   ],
-   [
-    "ausarbeiten",
-    "gestützt wird. Lassen Sie uns einen konkreten Plan ausarbeiten. Wir könnten ein dreimonatiges",
-    874,
-    881,
-    3.14,
-    5
+    "kernteam",
+    "Kernteam direkt zu erreichen. Der Kunde hat den Eindruck gewonnen, unser Team sei fragmentiert",
+    748,
+    755,
+    2.09,
+    4
    ],
    [
     "proaktive",
@@ -126679,20 +127701,21 @@
     4
    ],
    [
-    "anberaumt",
-    "nicht nur anberaumt, um über die Zukunft zu philosophieren. Ich muss Ihnen mitteilen,",
-    390,
-    395,
-    2.66,
+    "produktivitätssteigerung",
+    "Diese Produktivitätssteigerung kommt ja letztendlich direkt dem Unternehmen zugute.",
+    96,
+    103,
+    2.35,
     3
    ]
   ],
+  "kxv": 2,
+  "voc": 0.15198496593845431,
+  "vocv": 2,
   "tx": "Guten Morgen zusammen. Vielen Dank, dass Sie sich die Zeit für dieses wichtige Gespräch genommen haben. Wie Sie wissen, müssen wir eine dauerhafte und für alle verbindliche Regelung für das Arbeiten von zu Hause finden. Die letzten Monate waren eine Art Testphase. Ich möchte offen sagen, dass ich die persönliche Zusammenarbeit im Büro bevorzuge. Der direkte Austausch und die Teamdynamik sind meiner Meinung nach schwer zu ersetzen. Aber ich bin hier, um mir Ihre Argumente anzuhören und eine gemeinsame Lösung zu finden. Guten Morgen, Herr Richter. Wir wissen es zu schätzen, dass Sie diese … Es wirft für mich aber sofort Fragen der Fairness und der Organisation auf. Wie stellen wir sicher, dass die Arbeitslast gerecht verteilt ist? Wie können wir gewährleisten, dass an den Bürotagen auch wirklich die richtigen Leute für ein bestimmtes Projekt anwesend sind? Das erfordert einen erheblichen administrativen Aufwand. Zudem besteht die Gefahr, dass eine Zwei-Klassen-Gesellschaft entsteht: die Mitarbeiter, die häufiger im Büro sind und als präsenter wahrgenommen werden, und jene, die überwiegend von zu Hause arbeiten. Diese organisatorischen Herausforderungen sind lösbar. Klare … verbindliche Regelung Bedeutung: Eine feste Vorschrift oder ein Abkommen, an das sich alle Beteiligten halten müssen. Beispielsätze: Wir brauchen eine verbindliche Regelung für die Nutzung der Firmenwagen. Die Unterschrift macht den Vertrag zu einer verbindlichen Regelung für beide Seiten. Ausdruck-2: etwas zu schätzen wissen Bedeutung: Dankbar für etwas sein und den Wert von etwas erkennen und anerkennen. Beispielsätze: Ich weiß es sehr zu schätzen, dass Sie mir bei diesem Projekt helfen. Manchmal lernt man erst später, die Ratschläge seiner Kollegen zu schätzen zu wissen. Ausdruck-3: … sehr überrascht. In meinem Team legen wir größten Wert auf schnelle Reaktionszeiten und proaktive Kundenkommunikation. Können Sie uns die konkreten Vorwürfe nennen? Ging es um verpasste Fristen, um die Qualität der Arbeit oder um die allgemeine Erreichbarkeit? Nur mit diesen Informationen können wir analysieren, ob es sich um ein individuelles Versäumnis oder ein strukturelles Problem handelt, das durch die Home-Office-Situation entstanden ist. Es handelt sich um unseren langjährigen Partner in einem unserer aktuell wichtigsten Projekte. Die Beschwerde listet mehrere Vorfälle aus den … Wenn Wissen nicht mehr nur auf dem kurzen Dienstweg mündlich weitergegeben wird, sondern in unseren Systemen festgehalten werden muss, steigt die Qualität unserer Arbeit nachhaltig. Davon profitieren wir alle, auch lange nachdem das Pilotprojekt beendet ist. Das Wissen bleibt im Unternehmen und ist für alle zugänglich. Das macht uns als Team und als Firma insgesamt stärker und resilienter. Gut. Ihre proaktive Haltung und die konkreten Lösungsvorschläge überzeugen mich. Wir werden es versuchen. Lassen Sie uns die folgenden Schritte vereinbaren: Wir starten zum nächsten … Arbeitsaufkommens bleiben zurzeit viele Anfragen liegen. Es darf nicht passieren, dass wichtige Kundenanfragen tagelang liegen bleiben. Ausdruck-6: die Rahmenbedingungen Bedeutung: Die allgemeinen Regeln, Konditionen oder äußeren Umstände, innerhalb derer etwas stattfindet. Beispielsätze: Wir müssen erst die rechtlichen Rahmenbedingungen für das neue Projekt klären. Die wirtschaftlichen Rahmenbedingungen haben sich für unser Unternehmen verbessert. Ausdruck-7: einen Plan ausarbeiten Bedeutung: Einen Plan detailliert und systematisch entwickeln und aufschreiben. Beispielsätze: Das Team … individuellen Leistung. Meine Sorge gilt aber dem großen Ganzen. Was ist mit der informellen Kommunikation, dem kurzen Zuruf über den Schreibtisch hinweg, der oft Probleme löst, bevor sie groß werden? Oder das gemeinsame Mittagessen, bei dem man auch abteilungsübergreifend ins Gespräch kommt? Diese spontanen Interaktionen sind der Nährboden für Innovation und ein starkes Zusammengehörigkeitsgefühl. Digitale Werkzeuge können das meiner Meinung nach nur bedingt kompensieren. Das ist ein wichtiger Punkt, Herr Richter. Niemand möchte die Vorteile des persönlichen Austauschs vollständig missen. … ist die Basis, das ist richtig. Aber Vertrauen muss man sich auch erarbeiten und es muss sich in der Praxis bewähren. Ihre Argumente für eine moderne, flexible Arbeitswelt sind nachvollziehbar und ich sehe die theoretischen Vorteile. Die praktische Umsetzung in einem laufenden Betrieb mit hohem Kundendruck ist jedoch eine andere Sache. Die Zuverlässigkeit und Erreichbarkeit für unsere Kunden muss jederzeit zu hundert Prozent gewährleistet sein. Und genau an diesem Punkt gibt es ein akutes Problem, über das wir sprechen müssen. Selbstverständlich steht die Kundenzufriedenheit an erster … von 10 bis 16 Uhr. In dieser Zeit muss jeder Mitarbeiter, egal ob zu Hause oder im Büro, online und über die üblichen Kanäle erreichbar sein. Zusätzlich könnten wir für Schlüsselkunden wie diesen einen rotierenden Bereitschaftsdienst einrichten, sodass immer ein fester Ansprechpartner sofort reagieren kann. Das ist ein sehr guter, praktischer Ansatz. Ergänzend dazu schlage ich die Einführung eines transparenten Status-Tools vor. Jeder Mitarbeiter trägt dort sichtbar ein, woran er gerade arbeitet und ob er für Anrufe verfügbar ist. Das schafft Klarheit für das gesamte Team und auch für die … Umsetzung auszuarbeiten und ihn Ihnen vorzulegen. Ja, vielen Dank, Herr Richter. Das ist eine große Chance für uns alle. Wir werden beweisen, dass Flexibilität und höchste Professionalität Hand in Hand gehen können. Ich bin sicher, dass wir nicht nur das Problem mit unserem Kunden lösen, sondern unsere gesamte Arbeitsweise auf ein neues, besseres Niveau heben werden. Sehr gut. Dann erwarte ich Ihren Entwurf für die genauen Regelungen bis Ende dieser Woche. Lassen Sie uns diese Krise als Chance nutzen, um uns zu verbessern. Ich danke Ihnen beiden für dieses sehr offene und produktive Gespräch.",
   "gist": "s",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.1204250295159386,
-  "vocv": 2
+  "src": "cc"
  },
  "SHZpW3qp6PA": {
   "channel": "Easy Breezy German",
@@ -127100,7 +128123,7 @@
  "r7QYrUGMetM": {
   "channel": "Easy Breezy German",
   "lang": "de",
-  "checked": "2026-11-24T17:33:08+00:00",
+  "checked": "2026-12-01T04:17:36+00:00",
   "title": "GERMAN Learning VLOG for Beginners | COMPREHENSIBLE INPUT | Making German SAUSAGE SALAD",
   "duration": 772,
   "published": "20250202",
@@ -127118,40 +128141,48 @@
     "",
     0,
     0,
-    5.48,
+    4.83,
     4
    ],
    [
-    "werde",
-    "Löffeln jetzt werde ich den Wurstsalat",
-    526,
-    538,
-    5.6,
+    "kommt",
+    "geschnitten als nächstes kommt der Käse",
+    171,
+    182,
+    5.71,
     3
    ],
    [
-    "dazu",
+    "seht",
+    "Wurstsalat und hier seht ihr den",
+    677,
+    684,
+    5.69,
+    3
+   ],
+   [
+    "brauche",
+    "Flasche jetzt brauche ich zwei Esslöffel Wasser",
+    411,
+    421,
+    5.16,
+    3
+   ],
+   [
+    "schneide",
     "dazu schneide ich hier oben ein und ziehe die Schale",
     129,
     141,
-    5.71,
-    2
+    4.3,
+    11
    ],
    [
-    "kannst",
-    "du kannst aber auch ein Olivenöl",
-    453,
-    461,
-    5.54,
-    2
-   ],
-   [
-    "käse",
-    "Emmentaler Käse man braucht Gewürzgurken",
-    57,
-    68,
-    4.33,
-    6
+    "benutze",
+    "Pfeffer jetzt benutze ich eine große",
+    107,
+    118,
+    4.67,
+    7
    ],
    [
     "streifen",
@@ -127162,28 +128193,12 @@
     5
    ],
    [
-    "benutzen",
-    "benutzen dann habe ich Emmentaler Käse",
-    53,
-    62,
-    4.67,
-    3
-   ],
-   [
-    "lasse",
-    "ziehen das heißt ich lasse den Salat",
-    574,
-    585,
-    4.58,
+    "fehlt",
+    "noch etwas fehlt oder ob ich noch von",
+    541,
+    553,
+    4.78,
     2
-   ],
-   [
-    "schneide",
-    "dazu schneide ich hier oben ein und ziehe die Schale",
-    129,
-    141,
-    3.63,
-    10
    ],
    [
     "salat",
@@ -127191,6 +128206,14 @@
     243,
     253,
     4.1,
+    7
+   ],
+   [
+    "zwiebel",
+    "scharf eine rote Zwiebel und Salz und",
+    100,
+    112,
+    3.82,
     7
    ],
    [
@@ -127206,16 +128229,8 @@
     "ab ich schneide die Wurst in dünne",
     143,
     156,
-    3.85,
+    4.09,
     6
-   ],
-   [
-    "zwiebel",
-    "scharf eine rote Zwiebel und Salz und",
-    100,
-    112,
-    3.53,
-    7
    ],
    [
     "esslöffel",
@@ -127223,15 +128238,15 @@
     396,
     404,
     3.0,
-    6
+    7
    ],
    [
-    "gurken",
-    "Löcher und jetzt sind die Gurken an der",
-    207,
-    219,
-    3.57,
-    4
+    "zutaten",
+    "Zutaten für den Wurstsalat brauchen",
+    33,
+    41,
+    3.15,
+    5
    ],
    [
     "dressing",
@@ -127239,6 +128254,14 @@
     243,
     253,
     3.01,
+    5
+   ],
+   [
+    "gurken",
+    "Löcher und jetzt sind die Gurken an der",
+    207,
+    219,
+    3.57,
     4
    ],
    [
@@ -127250,11 +128273,19 @@
     13
    ],
    [
+    "pfeffer",
+    "Pfeffer jetzt benutze ich eine große",
+    107,
+    118,
+    2.37,
+    5
+   ],
+   [
     "deftige",
     "deftige Mahlzeit und schmeckt mir sehr",
     21,
     31,
-    2.81,
+    2.79,
     2
    ],
    [
@@ -127264,23 +128295,47 @@
     68,
     2.68,
     2
-   ],
-   [
-    "schäle",
-    "schäle die Wurst",
-    124,
-    134,
-    2.06,
-    2
    ]
   ],
   "kx": [
    [
-    "bisschen",
-    "ist ein bisschen scharf eine rote Zwiebel und Salz und",
-    97,
-    112,
-    5.23,
+    "fertig",
+    "Streifen die Wurst ist jetzt fertig",
+    166,
+    179,
+    5.02,
+    3
+   ],
+   [
+    "muss",
+    "muss sehr lecker dem Salat fehlt nichts",
+    558,
+    571,
+    5.78,
+    2
+   ],
+   [
+    "lasse",
+    "ziehen das heißt ich lasse den Salat",
+    574,
+    585,
+    5.76,
+    2
+   ],
+   [
+    "weissen",
+    "",
+    0,
+    0,
+    5.75,
+    2
+   ],
+   [
+    "dazu",
+    "dazu schneide ich hier oben ein und ziehe die Schale",
+    129,
+    141,
+    5.71,
     2
    ],
    [
@@ -127288,32 +128343,56 @@
     "eine Stunde ziehen das heißt ich lasse den Salat",
     570,
     585,
-    5.08,
+    5.36,
     2
    ],
    [
-    "schmeckt",
-    "Mahlzeit und schmeckt mir sehr gut hier",
-    23,
-    33,
-    4.47,
+    "süssen",
+    "",
+    0,
+    0,
+    4.48,
     2
    ],
    [
-    "salz",
-    "scharf eine rote Zwiebel und Salz und",
-    100,
-    112,
-    4.33,
+    "menge",
+    "Messlöffel hat die Menge eines Esslöffels und der",
+    366,
+    378,
+    4.28,
     2
    ],
    [
-    "pfeffer",
-    "Pfeffer jetzt benutze ich eine große",
-    107,
-    118,
-    3.81,
-    5
+    "hoffentlich",
+    "klick hier für mehr hoffentlich bis ganz",
+    764,
+    774,
+    4.74,
+    1
+   ],
+   [
+    "mag",
+    "Streifen wie du siehst ich mag gerne",
+    230,
+    242,
+    4.7,
+    1
+   ],
+   [
+    "blaue",
+    "kleinere blaue Messlöffel hat die Menge eines",
+    374,
+    389,
+    4.65,
+    1
+   ],
+   [
+    "öffne",
+    "Teelöffels ich öffne den Weißweinessig und",
+    381,
+    397,
+    4.63,
+    1
    ],
    [
     "senf",
@@ -127324,6 +128403,46 @@
     5
    ],
    [
+    "brötchen",
+    "Brötchen hier habe ich verschiedene Brötchen ich habe",
+    700,
+    712,
+    4.01,
+    4
+   ],
+   [
+    "schmeckt",
+    "Mahlzeit und schmeckt mir sehr gut hier",
+    23,
+    33,
+    4.17,
+    3
+   ],
+   [
+    "grob",
+    "pedersilienblätter grob zerkleinern grob ist das Gegenteil von",
+    647,
+    666,
+    4.1,
+    2
+   ],
+   [
+    "verschiedene",
+    "zwei verschiedene Senfsorten das hier ist süßer",
+    78,
+    92,
+    4.03,
+    2
+   ],
+   [
+    "scheiben",
+    "Scheiben und schneide die Scheiben dann",
+    151,
+    161,
+    3.92,
+    2
+   ],
+   [
     "petersilie",
     "Petersilie für die Deko später werde ich etwas",
     609,
@@ -127332,19 +128451,59 @@
     3
    ],
    [
-    "zutat",
-    "geheime Zutat ist ein Esslöffel",
-    426,
-    435,
-    3.15,
+    "streue",
+    "wenig ich streue die Petersilie auf den",
+    670,
+    682,
+    3.39,
     2
    ],
    [
-    "reisse",
-    "",
-    0,
-    0,
-    2.96,
+    "schäle",
+    "schäle die Wurst",
+    124,
+    134,
+    3.23,
+    2
+   ],
+   [
+    "salz",
+    "scharf eine rote Zwiebel und Salz und",
+    100,
+    112,
+    3.16,
+    2
+   ],
+   [
+    "halbiere",
+    "halbiere ich die Zwiebel das heißt ich schneide sie in",
+    283,
+    296,
+    3.13,
+    2
+   ],
+   [
+    "teelöffel",
+    "Teelöffel Salz etwas Pfeffer du kannst weißen",
+    462,
+    477,
+    3.0,
+    2
+   ],
+   [
+    "duftet",
+    "Wurstsalat duftet köstlich wenn dir meine Videos gefallen",
+    757,
+    770,
+    2.9,
+    1
+   ],
+   [
+    "gabel",
+    "Gabel raus die Gurken schneide ich auch in",
+    220,
+    231,
+    2.9,
     1
    ],
    [
@@ -127354,19 +128513,44 @@
     538,
     2.88,
     1
+   ],
+   [
+    "brotzeit",
+    "Brotzeit zum Wurstsalat istst man Brot",
+    692,
+    701,
+    2.84,
+    1
+   ],
+   [
+    "abschmecken",
+    "abschmecken das heißt ich probiere ein",
+    533,
+    542,
+    2.79,
+    1
+   ],
+   [
+    "zerkleinern",
+    "zerkleinern grob ist das Gegenteil von",
+    650,
+    666,
+    2.75,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.22547584187408493,
+  "vocv": 2,
   "tx": "hallo und willkommen zu easy brezy German ich zeige euch heute wie man einen deutschen Wurstsalat macht der Wurstsalat ist eine deftige Mahlzeit und schmeckt mir sehr gut hier sind die Zutaten für den Wurstsalat brauchen wir Wurst ich habe deutsche Bockwurst man kann aber auch Leona oder eine ähnliche Fleischwurst benutzen dann habe ich Emmentaler Käse man braucht Gewürzgurken Essig das ist ein Weißweinessig und Öl dann habe ich zwei verschiedene Senfsorten das hier ist süßer Senf und das hier ist mittelscharfer Senf er ist ein bisschen scharf eine rote Zwiebel und Salz und Pfeffer jetzt benutze ich eine große Schüssel ein Schneidebrett und ein großes Messer ich schäle die Wurst dazu schneide ich hier oben ein und ziehe die Schale ab ich schneide die Wurst in dünne Scheiben und schneide die Scheiben dann in dünne lange Streifen die Wurst ist jetzt fertig geschnitten als nächstes kommt der Käse dran der den Käse schneide ich auch in dünne Streifen dieser Käse heißt Emmentaler er kommt aus der Schweiz ementaler Käse hat Löcher und jetzt sind die Gurken an der Reihe ich nehme die Gurken mit einer Gabel raus die Gurken schneide ich auch in dünne Streifen wie du siehst ich mag gerne dünne Streifen in meinem Wurst Salat jetzt machen wir das Dressing für den Salat Hal Stopp das stimmt nicht ich habe natürlich die Zwiebel vergessen zuerst schneide ich die Enden der Zwiebel ab und schäle sie die Zwiebelschale bringe ich in den Müll jetzt halbiere ich die Zwiebel das heißt ich schneide sie in der Mitte durch jetzt habe ich zwei Hälften ich habe die Zwiebel halbiert jetzt schneide ich die Zwiebel in dünne Streifen die Form der Zwiebelringe ist wie die eines Regenbogens das sind die Hauptzutaten für den Wurstsalat jetzt machen wir das Dressing ich wische kurz die Arbeitsplatte mit einem Lappen ab zum Messen der Zutaten für das Dressing benutze ich meine Messlöffel dieser gelbe Messlöffel hat die Menge eines Esslöffels und der kleinere blaue Messlöffel hat die Menge eines Teelöffels ich öffne den Weißweinessig und Fülle drei Esslöffel Weißweinessig in meinen Salat ich verschließe die Flasche jetzt brauche ich zwei Esslöffel Wasser und die geheime Zutat ist ein Esslöffel Gurkenwasser jetzt kommen vier Esslöffel Öl dran ich benutze ein Rapsöl du kannst aber auch ein Olivenöl benutzen weiter geht's mit einem Teelöffel Salz etwas Pfeffer du kannst weißen Pfeffer oder schwarzen Pfeffer benutzen ich benutze den Pfeffer aus meiner Pfeffermühle jetzt noch einen Esslöffel süßen Senf und einen Esslöffel Schafen oder mittelschafen Senf so sieht der süße Senf aus das Dressing für den Wurstsalat ist fertig jetzt vermische ich alle Zutaten mit zwei großen Löffeln jetzt werde ich den Wurstsalat abschmecken das heißt ich probiere ein kleines bisschen und und entscheide ob noch etwas fehlt oder ob ich noch von einer Zutat etwas mehr hinzufügen muss sehr lecker dem Salat fehlt nichts mehr aber der Salat muss jetzt eine Stunde ziehen das heißt ich lasse den Salat hier eine Stunde lang stehen und die Wurst und der Käse und die Zwiebel und die Gurken saugen die Flüssigkeit des Dressings auf und das führt dazu dass der Salat noch besser schmeckt in der Zwischenzeit wasche und schneide ich etwas Petersilie für die Deko später werde ich etwas Petersilie auf den Wurstsalat streuen denn in Deutschland sagt man das Auge ist mit ich reiße die petersiliienblätter von dem Stiel ab jetzt werde ich die pedersilienblätter grob zerkleinern grob ist das Gegenteil von fein ich schneide die Blätter nur ein wenig ich streue die Petersilie auf den Wurstsalat und hier seht ihr den fertigen Wurstsalat den Wurstsalat ist man in Deutschland häuf als deftige Brotzeit zum Wurstsalat istst man Brot oder Brötchen hier habe ich verschiedene Brötchen ich habe ein Körnerbrötchen ein chabat Brötchen ein weißes Brötchen und ein Laugenbrötchen vom Laugenbrötchen ist allerdings nur noch die Hälfte da ich esse Wurstsalat am liebsten mit Laugenbrötchen jetzt lasse ich es mir erstmal schmecken denn ich habe schon einen riesen Hunger und der Wurstsalat duftet köstlich wenn dir meine Videos gefallen klick hier für mehr hoffentlich bis ganz bald tschüss",
   "gist": "w",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.22547584187408493,
-  "vocv": 2
+  "src": "auto"
  },
  "NdMW88j4uiA": {
   "channel": "Easy Breezy German",
   "lang": "de",
-  "checked": "2026-11-24T17:33:14+00:00",
+  "checked": "2026-12-01T04:17:48+00:00",
   "title": "Daily Morning Routine in Easy German | GERMAN Learning VLOG for Beginners | COMPREHENSIBLE INPUT |",
   "duration": 271,
   "published": "20250119",
@@ -127380,27 +128564,11 @@
   "tokens": 247,
   "kw": [
    [
-    "meinen",
-    "nächstes mache ich meinen Rolladen",
-    46,
-    61,
-    5.52,
-    3
-   ],
-   [
-    "mache",
-    "ist jetzt mache ich das Licht",
-    32,
-    41,
-    4.97,
-    3
-   ],
-   [
     "gehe",
     "als nächstes gehe ich ins Badezimmer das",
     60,
     70,
-    4.95,
+    5.65,
     3
    ],
    [
@@ -127412,19 +128580,51 @@
     2
    ],
    [
+    "trage",
+    "Zahnbürste ich trage etwas Zahncreme auf",
+    110,
+    122,
+    5.04,
+    2
+   ],
+   [
+    "fertig",
+    "machen so fertig ah da fällt mir ein ich habe noch meinen",
+    224,
+    240,
+    5.02,
+    2
+   ],
+   [
     "nächstes",
     "nächstes mache ich meinen Rolladen",
     46,
     61,
-    4.62,
+    4.23,
     5
+   ],
+   [
+    "gewaschen",
+    "gewaschen danach habe ich eine Spülung",
+    140,
+    151,
+    4.2,
+    3
+   ],
+   [
+    "benutze",
+    "benutze eine elektrische",
+    90,
+    103,
+    4.67,
+    2
    ],
    [
     "haare",
     "habe meine Haare mit Shampoo gewaschen danach habe ich eine Spülung",
     136,
     151,
-    4.62,
+    4.1,
     4
    ],
    [
@@ -127432,23 +128632,15 @@
     "Zähne ich benutze eine",
     87,
     97,
-    4.32,
+    3.72,
     3
    ],
    [
-    "trage",
-    "Zahnbürste ich trage etwas Zahncreme auf",
-    110,
-    122,
-    4.23,
-    2
-   ],
-   [
-    "benutze",
-    "benutze eine elektrische",
-    90,
-    103,
-    4.01,
+    "putze",
+    "Zahncreme jetzt putze ich meine Zähne ich",
+    80,
+    95,
+    3.99,
     2
    ],
    [
@@ -127460,14 +128652,6 @@
     2
    ],
    [
-    "gewaschen",
-    "gewaschen danach habe ich eine Spülung",
-    140,
-    151,
-    3.83,
-    2
-   ],
-   [
     "zahnbürste",
     "Zahnbürste und meine Zahncreme jetzt putze ich meine",
     75,
@@ -127476,11 +128660,11 @@
     4
    ],
    [
-    "putze",
-    "Zahncreme jetzt putze ich meine Zähne ich",
-    80,
-    95,
-    3.14,
+    "föhn",
+    "Föhn ich creme mein Gesicht ein und jetzt schminke ich",
+    197,
+    214,
+    2.56,
     2
    ],
    [
@@ -127494,12 +128678,20 @@
   ],
   "kx": [
    [
-    "fertig",
-    "machen so fertig ah da fällt mir ein ich habe noch meinen",
-    224,
-    240,
-    5.02,
+    "geschlafen",
+    "geschlafen manchmal schlafe ich mit einer",
+    20,
+    33,
+    4.82,
     2
+   ],
+   [
+    "muss",
+    "mich so jetzt muss ich nur noch meine",
+    215,
+    223,
+    5.78,
+    1
    ],
    [
     "gerade",
@@ -127510,19 +128702,75 @@
     1
    ],
    [
-    "schwarze",
-    "Langarmshirt und schwarze Jeans jetzt kämme ich meine Haare",
-    168,
-    185,
-    4.73,
+    "sehen",
+    "sehen magst wie ich meine Wäsche wasche",
+    256,
+    265,
+    5.69,
     1
    ],
    [
-    "strecke",
-    "strecke mich als",
+    "ins",
+    "als nächstes gehe ich ins Badezimmer das",
+    60,
+    70,
+    5.68,
+    1
+   ],
+   [
+    "schön",
+    "Schlafbrille damit alles schön dunkel ist jetzt mache ich das Licht",
+    27,
     41,
-    51,
-    4.69,
+    5.52,
+    1
+   ],
+   [
+    "normale",
+    "eine normale Zahnbürste ich trage etwas Zahncreme auf",
+    107,
+    122,
+    4.77,
+    1
+   ],
+   [
+    "magst",
+    "sehen magst wie ich meine Wäsche wasche",
+    256,
+    265,
+    4.7,
+    1
+   ],
+   [
+    "hoffe",
+    "hoffe es hat euch gefallen bis ganz bald",
+    264,
+    272,
+    4.67,
+    1
+   ],
+   [
+    "hänge",
+    "duschen ich hänge mein Handtuch auf ich",
+    130,
+    141,
+    4.6,
+    1
+   ],
+   [
+    "braunes",
+    "braunes Langarmshirt und schwarze",
+    166,
+    181,
+    4.51,
+    1
+   ],
+   [
+    "german",
+    "German ich bin gerade aufgewacht ich ich",
+    9,
+    21,
+    4.49,
     1
    ],
    [
@@ -127534,19 +128782,43 @@
     1
    ],
    [
-    "elektrische",
-    "elektrische Zahnbürste damit meine Zähne ganz sauber",
-    94,
-    108,
-    4.13,
-    1
-   ],
-   [
     "jeans",
     "Jeans jetzt kämme ich meine Haare",
     173,
     185,
     4.1,
+    1
+   ],
+   [
+    "duschen",
+    "duschen ich hänge mein Handtuch auf ich",
+    130,
+    141,
+    4.04,
+    1
+   ],
+   [
+    "wäsche",
+    "sehen magst wie ich meine Wäsche wasche",
+    256,
+    265,
+    4.04,
+    1
+   ],
+   [
+    "bett",
+    "hoch als nächstes mache ich mein Bett",
+    53,
+    66,
+    4.0,
+    1
+   ],
+   [
+    "ringe",
+    "Schmuck vergessen ich ziehe meine Ringe",
+    232,
+    240,
+    4.0,
     1
    ],
    [
@@ -127566,19 +128838,35 @@
     1
    ],
    [
-    "ohrringe",
-    "und meine Ohrringe an so ich bin fertig für den Tag mein",
-    240,
-    257,
-    3.37,
-    1
-   ],
-   [
     "schminke",
     "ein und jetzt schminke ich mich so jetzt muss ich nur noch meine",
     208,
     223,
-    3.24,
+    3.26,
+    1
+   ],
+   [
+    "aufgetragen",
+    "aufgetragen und zum Schluss habe ich",
+    146,
+    156,
+    3.2,
+    1
+   ],
+   [
+    "pyjama",
+    "Pyjama werde ich jetzt waschen wenn du",
+    250,
+    262,
+    3.09,
+    1
+   ],
+   [
+    "bürste",
+    "Bürste und zu guter Letzt föhne ich",
+    184,
+    196,
+    3.06,
     1
    ],
    [
@@ -127586,7 +128874,7 @@
     "Jeans jetzt kämme ich meine Haare",
     173,
     185,
-    2.73,
+    2.97,
     1
    ],
    [
@@ -127595,6 +128883,14 @@
     162,
     174,
     2.72,
+    1
+   ],
+   [
+    "ohrringe",
+    "und meine Ohrringe an so ich bin fertig für den Tag mein",
+    240,
+    257,
+    2.71,
     1
    ],
    [
@@ -127612,19 +128908,28 @@
     66,
     2.39,
     1
+   ],
+   [
+    "creme",
+    "Föhn ich creme mein Gesicht ein und jetzt schminke ich",
+    197,
+    214,
+    2.25,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.15384615384615385,
+  "vocv": 2,
   "tx": "guten Morgen und Willkommen zu easy frezy German ich bin gerade aufgewacht ich ich habe geschlafen manchmal schlafe ich mit einer Schlafbrille damit alles schön dunkel ist jetzt mache ich das Licht an ich strecke mich als nächstes mache ich meinen Rolladen hoch als nächstes mache ich mein Bett als nächstes gehe ich ins Badezimmer das ist mein Badezimmer hier habe ich meine Zahnbürste und meine Zahncreme jetzt putze ich meine Zähne ich benutze eine elektrische Zahnbürste damit meine Zähne ganz sauber werden manchmal benutze ich auch eine normale Zahnbürste ich trage etwas Zahncreme auf meine Zahnbürste auf jetzt jetzt putze ich meine Zähne als nächstes gehe ich duschen ich hänge mein Handtuch auf ich habe meine Haare mit Shampoo gewaschen danach habe ich eine Spülung aufgetragen und zum Schluss habe ich meinen Körper mit Duschgel gewaschen jetzt gehe ich mich anziehen tada ich trage ein braunes Langarmshirt und schwarze Jeans jetzt kämme ich meine Haare mit einer Bürste und zu guter Letzt föhne ich meine Haare mit einem Föhn ich creme mein Gesicht ein und jetzt schminke ich mich so jetzt muss ich nur noch meine Haare machen so fertig ah da fällt mir ein ich habe noch meinen Schmuck vergessen ich ziehe meine Ringe und meine Ohrringe an so ich bin fertig für den Tag mein Pyjama werde ich jetzt waschen wenn du sehen magst wie ich meine Wäsche wasche schaue als nächstes dieses Video ich hoffe es hat euch gefallen bis ganz bald tschüss",
   "gist": "w",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.15384615384615385,
-  "vocv": 2
+  "src": "auto"
  },
  "JUIxZJ69qoE": {
   "channel": "Easy Breezy German",
   "lang": "de",
-  "checked": "2026-11-24T17:33:35+00:00",
+  "checked": "2026-12-01T04:17:58+00:00",
   "title": "EASY German Conversation About HOBBIES | Slow & Normal Speed + English Translations",
   "duration": 507,
   "published": "20241228",
@@ -127654,19 +128959,27 @@
     11
    ],
    [
-    "spass",
-    "",
-    0,
-    0,
-    5.22,
-    8
-   ],
-   [
     "gehe",
     "fit ich gehe gerne joggen das macht mir",
     4,
     12,
-    4.95,
+    5.65,
+    10
+   ],
+   [
+    "spielst",
+    "itar toll seit wann spielst du",
+    275,
+    287,
+    5.42,
+    8
+   ],
+   [
+    "schwimmen",
+    "schwimmen ich laufe auch manchmal aber",
+    37,
+    51,
+    4.38,
     8
    ],
    [
@@ -127678,14 +128991,6 @@
     6
    ],
    [
-    "schwimmen",
-    "schwimmen ich laufe auch manchmal aber",
-    37,
-    51,
-    4.38,
-    6
-   ],
-   [
     "gitarre",
     "everyday ja ich spiele Gitarre ich übe",
     256,
@@ -127694,11 +128999,11 @@
     6
    ],
    [
-    "strand",
-    "Strand im Sommer gehe ich gern",
-    144,
-    154,
-    4.44,
+    "lieber",
+    "oft ich gehe lieber schwimmen ich laufe auch manchmal aber",
+    33,
+    51,
+    4.47,
     4
    ],
    [
@@ -127718,117 +129023,11 @@
     5
    ],
    [
-    "spielst",
-    "itar toll seit wann spielst du",
-    275,
-    287,
-    3.82,
-    4
-   ],
-   [
     "schlagzeug",
     "Schlagzeug zu lernen nein nur Gitarre aber ich",
     446,
     460,
     3.68,
-    4
-   ],
-   [
-    "far",
-    "unfortunately the sea is very far away",
-    116,
-    125,
-    3.53,
-    2
-   ],
-   [
-    "übe",
-    "everyday ja ich spiele Gitarre ich übe",
-    256,
-    262,
-    3.4,
-    2
-   ],
-   [
-    "once",
-    "once a week ja meistens einmal pro Woche",
-    71,
-    83,
-    3.36,
-    2
-   ],
-   [
-    "entspannend",
-    "beach ich auch es ist so entspannend am",
-    195,
-    203,
-    3.24,
-    2
-   ],
-   [
-    "swimming",
-    "often I prefer swimming ich laufe auch manchmal aber nicht so",
-    26,
-    38,
-    2.86,
-    4
-   ],
-   [
-    "vorspielen",
-    "vorspielen kannst du mir mal etwas",
-    310,
-    324,
-    2.94,
-    2
-   ],
-   [
-    "musikinstrument",
-    "Musikinstrument danke hast du auch ein",
-    366,
-    379,
-    2.75,
-    2
-   ],
-   [
-    "meeresrauschen",
-    "perfect ja das Meeresrauschen und der",
-    217,
-    225,
-    2.44,
-    2
-   ]
-  ],
-  "kx": [
-   [
-    "hast",
-    "und hast du auch noch andere",
-    240,
-    250,
-    5.75,
-    6
-   ],
-   [
-    "you",
-    "schwimmen do you prefer swimming in a",
-    95,
-    100,
-    4.84,
-    6
-   ],
-   [
-    "play",
-    "hobbiys yes I play the guitar i practice",
-    249,
-    261,
-    4.41,
-    4
-   ],
-   [
-    "like",
-    "i like Jogging it's fun and keeps me",
-    0,
-    9,
-    4.26,
     4
    ],
    [
@@ -127840,11 +129039,213 @@
     3
    ],
    [
+    "like",
+    "i like Jogging it's fun and keeps me",
+    0,
+    9,
+    3.0,
+    4
+   ],
+   [
+    "far",
+    "unfortunately the sea is very far away",
+    116,
+    125,
+    3.53,
+    2
+   ],
+   [
+    "spannend",
+    "before Schlagzeug klingt spannend hast du es schon einmal",
+    464,
+    472,
+    3.45,
+    2
+   ],
+   [
+    "once",
+    "once a week ja meistens einmal pro Woche",
+    71,
+    83,
+    3.36,
+    2
+   ],
+   [
+    "spass",
+    "",
+    0,
+    0,
+    2.84,
+    8
+   ],
+   [
+    "swimming",
+    "often I prefer swimming ich laufe auch manchmal aber nicht so",
+    26,
+    38,
+    2.86,
+    4
+   ],
+   [
+    "strand",
+    "Strand im Sommer gehe ich gern",
+    144,
+    154,
+    2.57,
+    4
+   ],
+   [
+    "vorspielen",
+    "vorspielen kannst du mir mal etwas",
+    310,
+    324,
+    2.94,
+    2
+   ]
+  ],
+  "kx": [
+   [
+    "jedes",
+    "jedes Jahr das klingt",
+    161,
+    173,
+    5.62,
+    6
+   ],
+   [
+    "you",
+    "schwimmen do you prefer swimming in a",
+    95,
+    100,
+    4.84,
+    6
+   ],
+   [
+    "einmal",
+    "once a week ja meistens einmal pro Woche",
+    71,
+    83,
+    5.66,
+    5
+   ],
+   [
+    "nein",
+    "piano nein leider nicht aber ich würde",
+    381,
+    390,
+    5.52,
+    4
+   ],
+   [
+    "oft",
+    "oft ich gehe lieber schwimmen ich laufe auch manchmal aber",
+    33,
+    51,
+    5.48,
+    4
+   ],
+   [
+    "leider",
+    "im Meer das Meer ist aber leider sehr",
+    120,
+    126,
+    5.38,
+    4
+   ],
+   [
+    "play",
+    "hobbiys yes I play the guitar i practice",
+    249,
+    261,
+    4.41,
+    4
+   ],
+   [
+    "klingt",
+    "Strand das klingt schön machst du das",
+    158,
+    163,
+    4.21,
+    4
+   ],
+   [
+    "sand",
+    "yes the sound of the waves and the sand",
+    210,
+    218,
+    4.37,
+    3
+   ],
+   [
+    "fit",
+    "fit ich gehe gerne joggen das macht mir",
+    4,
+    12,
+    4.34,
+    3
+   ],
+   [
+    "instrument",
+    "Instrument danke hast du auch ein",
+    361,
+    368,
+    4.25,
+    3
+   ],
+   [
+    "not",
+    "fit i also run sometimes but not that",
+    22,
+    31,
+    4.68,
+    2
+   ],
+   [
+    "ausprobiert",
+    "ausprobiert Schlagzeug klingt",
+    470,
+    482,
+    4.16,
+    2
+   ],
+   [
     "i'm",
     "vorspielen sure but I'm far from being a",
     317,
     328,
     4.11,
+    2
+   ],
+   [
+    "beach",
+    "beach im Sommer gehe ich gerne an den",
+    140,
+    151,
+    4.07,
+    2
+   ],
+   [
+    "entspannend",
+    "beach ich auch es ist so entspannend am",
+    195,
+    203,
+    4.05,
+    2
+   ],
+   [
+    "fun",
+    "i like Jogging it's fun and keeps me",
+    0,
+    9,
+    4.01,
+    2
+   ],
+   [
+    "unterricht",
+    "Unterricht nehmen vielleicht kannst du mal",
+    405,
+    413,
+    3.91,
     2
    ],
    [
@@ -127864,11 +129265,67 @@
     2
    ],
    [
+    "enjoy",
+    "schwimmen i enjoy swimming to schwimmen macht mir auch Spaß gehst",
+    50,
+    62,
+    3.05,
+    2
+   ],
+   [
+    "away",
+    "unfortunately the sea is very far away",
+    116,
+    125,
+    3.56,
+    1
+   ],
+   [
+    "before",
+    "before Schlagzeug klingt spannend hast du es schon einmal",
+    464,
+    472,
+    3.51,
+    1
+   ],
+   [
+    "would",
+    "nehmen yes that would be great do you",
+    412,
+    421,
+    3.5,
+    1
+   ],
+   [
+    "musikinstrument",
+    "Musikinstrument danke hast du auch ein",
+    366,
+    379,
+    2.75,
+    2
+   ],
+   [
+    "meeresrauschen",
+    "perfect ja das Meeresrauschen und der",
+    217,
+    225,
+    2.44,
+    2
+   ],
+   [
     "prefer",
     "often I prefer swimming ich laufe auch manchmal aber nicht so",
     26,
     38,
     2.15,
+    2
+   ],
+   [
+    "klavier",
+    "gerne Klavier spielen lernen nein leider nicht aber ich würde gerne",
+    386,
+    400,
+    2.14,
     2
    ],
    [
@@ -127878,14 +129335,23 @@
     31,
     2.89,
     1
+   ],
+   [
+    "i'd",
+    "I'd like to learn to play the",
+    378,
+    387,
+    2.83,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.15780730897009967,
+  "vocv": 2,
   "tx": "i like Jogging it's fun and keeps me fit ich gehe gerne joggen das macht mir Spaß und hält mich fit ich gehe gerne joggen das macht mir Spaß und hält mich fit i also run sometimes but not that often I prefer swimming ich laufe auch manchmal aber nicht so oft ich gehe lieber schwimmen ich laufe auch manchmal aber nicht so oft ich gehe lieber schwimmen i enjoy swimming to schwimmen macht mir auch Spaß gehst du oft ins Schwimmbad schwimmen macht mir auch Spaß gehst du oft ins Schwimmbad yes usually once a week ja meistens einmal pro Woche ja meistens einmal pro Woche i like swimming in a lake ich gehe gerne in einem See schwimmen ich gehe gerne in einem See schwimmen do you prefer swimming in a lake or in the sea schwimmst du lieber im See oder im Meer schwimmst du lieber im See oder im Meer in the sea but unfortunately the sea is very far away im Meer das Meer ist aber leider sehr weit weg im Meer das Meer ist aber leider sehr weit weg in the summer I love going to the beach im Sommer gehe ich gerne an den Strand im Sommer gehe ich gern an den Strand das klingt schön machst du das jedes Jahr das klingt schön machst du das jedes Jahr yes every love ja fast jedes Jahr ich liebe das mehr ja fast jedes Jahr ich liebe das mer me to so relaxing on the beach ich auch es ist so entspannend am Strand ich auch es ist so entspannend am Strand yes the sound of the waves and the sand just perfect ja das Meeresrauschen und der Sand einfach perfekt ja das Meeresrauschen der Sand einfach perfekt and do you any other Hobbies und hast du auch noch andere Hobbys und hast du auch noch andere hobbiys yes I play the guitar i practice everyday ja ich spiele Gitarre ich übe jeden Tag ja ich spiele Gitarre ich übe jeden itar toll seit wann spielst du Gitarre toll seit wann spielst du Gitarre enjoy seit Z Jahren es macht mir viel Spaß seit 2 Jahren es macht mir viel Spaß can you play something for metime kannst du mir mal etwas vorspielen kannst du mir mal etwas vorspielen sure but I'm far from being a Pro ja gerne aber ich bin noch lange kein Profi ja gerne aber ich bin noch lange kein Profi no problem still like to listen kein Problem ich höre dir trotzdem gerne zu kein Problem ich höre dir trotzdem gerne zuks Instrument danke hast du auch ein Musikinstrument danke hast du auch ein Musikinstrument n unfortunately not but I'd like to learn to play the piano nein leider nicht aber ich würde gerne Klavier spielen lernen nein leider nicht aber ich würde gerne Klavier spielen lernen maybe you can take some lessons sometime vielleicht kannst du mal Unterricht nehmen vielleicht kannst du mal Unterricht nehmen yes that would be great do you play any other instruments ja das wäre toll spielst du noch ein anderes Instrument ja das wäre toll spielst du noch ein anderes Instrument no just guitar but I'm thinking about learning the drums nein nur Gitarre aber ich überlege Schlagzeug zu lernen nein nur Gitarre aber ich überlege Schlagzeug zu lernen Drums Sound exciting have you tried it before Schlagzeug klingt spannend hast du es schon einmal ausprobiert Schlagzeug klingt spannend hast du es schon ein mal ausprobiert yes once it was loud an lot of fun ja einmal es war laut und hat richtig viel Spaß gemacht ja einmal es war laut und es hat richtig viel Spaß gemacht",
   "gist": "w",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.15780730897009967,
-  "vocv": 2
+  "src": "auto"
  },
  "Af0aeoAw1Fs": {
   "channel": "Easy Breezy German",
