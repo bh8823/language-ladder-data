@@ -22693,7 +22693,7 @@
  "8iOQgBms8s4": {
   "channel": "Caillou Deutsch",
   "lang": "de",
-  "checked": "2026-11-24T06:56:52+00:00",
+  "checked": "2026-12-01T02:29:29+00:00",
   "title": "Cowboy Caillou | Cartoons voor kinderen | Caillou auf Deutsch",
   "duration": 3496,
   "published": "20260906",
@@ -22707,36 +22707,44 @@
   "tokens": 5756,
   "kw": [
    [
-    "hallo",
-    "Hallo. Hallo, kleiner Partner. Na, wie wär's",
-    80,
-    86,
-    5.06,
-    23
+    "wollte",
+    "wollte dann doch versuchen, ob er den",
+    374,
+    378,
+    5.71,
+    58
    ],
    [
-    "hast",
-    "Hast du schon mal ein richtiges Lasso",
-    113,
-    119,
-    5.75,
-    22
+    "gesehen",
+    "Cowboy gesehen. Er war schwer beeindruckt.",
+    88,
+    95,
+    5.69,
+    46
    ],
    [
-    "spielen",
-    "seinem Fressen spielen. Im Ernst?",
-    189,
-    194,
-    5.42,
-    20
+    "muss",
+    "stark sein muss, weil er alle in der",
+    365,
+    369,
+    5.78,
+    31
    ],
    [
-    "gemacht",
-    "Nein, Kaiu. Ich habe nur Spaß gemacht.",
-    193,
-    198,
-    5.65,
-    19
+    "komm",
+    "Na komm schon. Wir begrüßen es",
+    217,
+    222,
+    5.71,
+    30
+   ],
+   [
+    "mag",
+    "Ich glaube, das Pferd mag dich.",
+    225,
+    230,
+    4.7,
+    26
    ],
    [
     "leo",
@@ -22744,31 +22752,23 @@
     431,
     437,
     4.27,
-    18
+    20
+   ],
+   [
+    "danke",
+    "Toll, danke sehr. Tschüss Partner.",
+    393,
+    402,
+    4.2,
+    14
    ],
    [
     "guck",
     "Ich guck mal, wo Johnny steckt.",
     48,
     52,
-    4.37,
-    11
-   ],
-   [
-    "wolle",
-    "der Wolle von unseren Schafen machen.",
-    2601,
-    2606,
-    4.5,
-    9
-   ],
-   [
-    "papa",
-    "Planeten Papa. Ich kehre zur Basis",
-    646,
-    651,
-    4.46,
-    8
+    4.48,
+    12
    ],
    [
     "mami",
@@ -22777,6 +22777,14 @@
     313,
     3.61,
     33
+   ],
+   [
+    "schaf",
+    "Ein Schaf! Kommt doch rein, dann zeige ich euch all",
+    2593,
+    2602,
+    3.73,
+    14
    ],
    [
     "wiedersehen",
@@ -22795,20 +22803,12 @@
     10
    ],
    [
-    "lucky",
-    "Kaiu, das ist Lucky. Na komm schon. Wir begrüßen es",
-    214,
-    222,
-    3.75,
-    7
-   ],
-   [
     "papi",
     "Hier, Papi. Weißt du, mein Freund Johnny lebt auf",
     17,
     24,
     3.27,
-    50
+    52
    ],
    [
     "rosie",
@@ -22827,12 +22827,20 @@
     16
    ],
    [
-    "gilbert",
-    "Gilbert! Die Karte ist von Gilbert!",
-    1601,
-    1607,
-    3.58,
-    13
+    "karotten",
+    "Karotten ein. Man kann ja nie wissen.",
+    51,
+    56,
+    3.01,
+    15
+   ],
+   [
+    "spass",
+    "",
+    0,
+    0,
+    2.84,
+    10
    ],
    [
     "hinkel",
@@ -22843,11 +22851,213 @@
     8
    ],
    [
+    "tiger",
+    "Du hast ja auf deinem Hemd einen Tiger.",
+    3321,
+    3326,
+    2.56,
+    6
+   ],
+   [
     "hundebaby",
     "Ein Hundebaby. Eins, zwei, drei.",
     2325,
     2338,
     2.08,
+    6
+   ]
+  ],
+  "kx": [
+   [
+    "spielen",
+    "seinem Fressen spielen. Im Ernst?",
+    189,
+    194,
+    5.42,
+    27
+   ],
+   [
+    "hallo",
+    "Hallo. Hallo, kleiner Partner. Na, wie wär's",
+    80,
+    86,
+    5.06,
+    23
+   ],
+   [
+    "dein",
+    "dein Name steht da drauf. Aber Caillou hatte doch schon von all",
+    1511,
+    1518,
+    5.46,
+    22
+   ],
+   [
+    "fand",
+    "Caillou fand es sehr lustig, dass Pferde",
+    269,
+    274,
+    5.6,
+    21
+   ],
+   [
+    "gehen",
+    "Gehen wir jetzt endlich in den Park?",
+    436,
+    441,
+    5.65,
+    20
+   ],
+   [
+    "glaube",
+    "Ich glaube, Rosie möchte noch mehr",
+    103,
+    108,
+    5.12,
+    20
+   ],
+   [
+    "pferd",
+    "Pferd, Papi. Das ist ein Pony. Pferde sind noch sehr",
+    144,
+    152,
+    4.43,
+    12
+   ],
+   [
+    "karte",
+    "Diese Karte ist für Clementine. Sie mag",
+    1349,
+    1356,
+    4.74,
+    10
+   ],
+   [
+    "papa",
+    "Planeten Papa. Ich kehre zur Basis",
+    646,
+    651,
+    4.46,
+    8
+   ],
+   [
+    "überraschung",
+    "einer Überraschung. Wollen wir Mami und Rosie holen, damit",
+    307,
+    313,
+    4.44,
+    7
+   ],
+   [
+    "tanzen",
+    "du, soll ich dir das Tanzen beibringen?",
+    3185,
+    3191,
+    4.4,
+    7
+   ],
+   [
+    "sarah",
+    "kann. Schick Sarah dann einfach rüber.",
+    2153,
+    2157,
+    4.28,
+    7
+   ],
+   [
+    "liste",
+    "Ich schreibe eine Liste von allen Sachen, die ich heute erledigen",
+    1690,
+    1695,
+    4.09,
+    7
+   ],
+   [
+    "lucky",
+    "Kaiu, das ist Lucky. Na komm schon. Wir begrüßen es",
+    214,
+    222,
+    3.75,
+    7
+   ],
+   [
+    "emma",
+    "für Xavier und eine für Emma.",
+    1392,
+    1397,
+    4.14,
+    6
+   ],
+   [
+    "aufgeregt",
+    "Caillou wurde ganz aufgeregt, als ihm einfiel, dass Leo heute eine",
+    1280,
+    1286,
+    3.9,
+    6
+   ],
+   [
+    "park",
+    "Gehen wir jetzt endlich in den Park?",
+    436,
+    441,
+    3.97,
+    5
+   ],
+   [
+    "schuhe",
+    "seine Schuhe an. Schuhe?",
+    266,
+    272,
+    4.06,
+    4
+   ],
+   [
+    "gilbert",
+    "Gilbert! Die Karte ist von Gilbert!",
+    1601,
+    1607,
+    3.58,
+    13
+   ],
+   [
+    "biber",
+    "angespitzt hat. Diesen Ast hat ein Biber",
+    1098,
+    1104,
+    3.49,
+    8
+   ],
+   [
+    "omi",
+    "Oh toll, Omi Schafe, guck mal!",
+    2536,
+    2542,
+    3.33,
+    8
+   ],
+   [
+    "hause",
+    "zu Hause mit Leo spielen. Toll, dann bauen wir bei dir eine neue",
+    546,
+    553,
+    3.56,
+    7
+   ],
+   [
+    "cowboy",
+    "Ist er ein Cowboy? Aber klar doch.",
+    25,
+    31,
+    3.38,
+    7
+   ],
+   [
+    "mhm",
+    "Mhm. Ihr braucht eine Tür.",
+    694,
+    705,
+    3.53,
     6
    ],
    [
@@ -22863,74 +23073,16 @@
     "Das Rösten von Marshmallows war meine",
     1192,
     1196,
-    2.52,
+    2.63,
     4
-   ]
-  ],
-  "kx": [
-   [
-    "glaube",
-    "Ich glaube, Rosie möchte noch mehr",
-    103,
-    108,
-    5.39,
-    17
    ],
    [
-    "nein",
-    "Nein, Kaiu. Ich habe nur Spaß gemacht.",
-    193,
-    198,
-    5.52,
-    15
-   ],
-   [
-    "sieh",
-    "Sieh mal da Kaiu. Das ist aber ein großes",
-    139,
-    147,
-    4.23,
-    8
-   ],
-   [
-    "sarah",
-    "kann. Schick Sarah dann einfach rüber.",
-    2153,
-    2157,
-    4.28,
-    7
-   ],
-   [
-    "schaf",
-    "Ein Schaf! Kommt doch rein, dann zeige ich euch all",
-    2593,
-    2602,
-    3.73,
-    7
-   ],
-   [
-    "emma",
-    "für Xavier und eine für Emma.",
-    1392,
-    1397,
-    4.14,
-    6
-   ],
-   [
-    "karotten",
-    "Karotten ein. Man kann ja nie wissen.",
-    51,
-    56,
-    3.42,
-    12
-   ],
-   [
-    "omi",
-    "Oh toll, Omi Schafe, guck mal!",
-    2536,
-    2542,
-    3.33,
-    8
+    "libelle",
+    "Das ist eine Libelle. Das ist eine Libelle? Oh, wie schön.",
+    1014,
+    1026,
+    2.84,
+    3
    ],
    [
     "blockhaus",
@@ -22947,14 +23099,23 @@
     1356,
     2.79,
     3
+   ],
+   [
+    "mommy",
+    "Mach dir keine Sorgen. Seine Mommy passt",
+    2418,
+    2423,
+    2.61,
+    3
    ]
   ],
+  "kxv": 2,
+  "voc": 0.15218902015288394,
+  "vocv": 2,
   "tx": "Jaha, wie mein Pferdchen. Schneller. Caillou, wo bist du? Hier, Papi. Weißt du, mein Freund Johnny lebt auf einer Ranch mit sehr vielen Pferden. Möchtest du ihn mal besuchen? Ist er ein Cowboy? Aber klar doch. Dann will ich dahin. Also gut, wir fahren gleich morgen früh los. Oh Mann. Das roch nach Abenteuer, einen echten Cowboy zu besuchen. Caillou konnte den nächsten Tag kaum erwarten. Ich guck mal, wo Johnny steckt. Hier, Caillou, steck mal diese Tüte Karotten ein. Man kann ja nie wissen. Jetzt interessierten Caillou keine Karotten. Er hatte nur eins im Sinn, einen echten Cowboy zu sehen. … Auf zum Park. Ja. Hier, fang ihn Rosie. Meine Weltraumrakete fliegt schneller als deine. Nein, meine. Alles klar, machen zur Landung. Ich werde jetzt auch landen. Hier, das ist unsere Raumstation. Als Rosi sah, welchen Spaß Caillou und Leo hatten, wollte sie auch mitspielen. Oh! Rosi, nein. Papi. Das hat sie bestimmt nicht mit Absicht gemacht. Rosi, spielen. Oh! Nein, Rosi. Jetzt wurde es Caillou zu viel. Er wusste zwar, dass Rosi nur helfen wollte, aber sie machte alles kaputt. Das geht nicht, Papi. Rosi darf nicht mit uns Raumstation spielen. Vielleicht ist Rosi noch zu klein, um euch … Großartige Idee. Tada! Jetzt wird es aber allerhöchste Zeit für den ersten Flug. Ja! Hallo! Rosie, komm auf meinen Schoß! Alles fertig machen zum Starten! Die Sicherheitsgurte anlegen. Fünf, vier, drei, zwei, eins und Start! Und so flogen Leo, Caillou und Rosie mit ihrem Raketenflugzeug und der Raketenflugzeugfahne ab in den Weltraum. Caillou machte mit seinem Vater und seinem Opa einen Ausflug zu einem See, der weit weg von der Stadt lag. Sie würden sogar in einem Blockhaus übernachten. Ich habe früher immer deinen Papi mit hierher gebracht, als er ein kleiner Junge wie du war. Ein … Grillen. Das Lied der Grillen war sehr einschläfernd. Und es dauerte auch gar nicht lange, bis Caillou müde wurde. Ich glaube, wir müssen dich jetzt Bett bringen. Nein. Ich bin nicht müde. Gut, das Beste kommt nämlich erst noch. Das Rösten von Marshmallows war meine Lieblingsbeschäftigung, als ich als kleiner Junge hier war. Meine auch. Caillou beobachtete gern, wie sich die Form der Marshmallows veränderte. Darf ich bitte noch einen für Obi machen und einen für Rexy? Mami mag die auch sehr gern. Rosie Das war ein so aufregender Tag für Caillou, dass er schon einschlief, bevor er im Bett … Wiedersehen, Mami. Sag mal, ist die Karte von dir? Nein, die habe ich nicht gemacht. Du weißt nicht, von wem sie ist? Oh, tja, das ist ja richtig geheimnisvoll. Wir werden mal zu Hause nachforschen. Caillou war entschlossen, rauszukriegen, von wem die geheimnisvolle Valentinskarte war. Papi, Papi, ist die von dir? Nein, die ist nicht von mir. Aber vielleicht entdecken wir Hinweise. Hier ist z.B. einer, der Pfotenabdruck einer Katze. Gilbert! Die Karte ist von Gilbert! Ich glaube nicht, dass Gilbert Karten machen kann. Aber Gilbert muss demjenigen, der sie gemalt hat, zugesehen haben. Jetzt … Hallo, wir sind wieder da. Mami! Wir sind hier. Caillou, Caillou! Rosie auch. Rosie spielen. Papi! Tut mir leid, Rosie, aber diese Arbeit ist nur für Caillou und mich. Ich helfe nämlich, Papi. Hallo, ihr zwei. Was habt ihr uns zu Mittag gekocht? Schrauben- und Muttersuppe? Mittag? Gilbert! Rosie! Mami, Mami! Das ist Papis Liste. Ah, die Liste war wohl verloren gegangen. Warte, Caillou. Rosie möchte gerade etwas ausprobieren. Papi! Rosie will uns auch helfen. Papi, guck mal! Oh, danke, Caillou. Mal sehen. Wir haben das gemacht und das und hey, Mittagessen kochen stand vorhin nicht auf der … Mimi. Sie mag dich. Ich wusste gar nicht, dass Sie eine Hundezucht eröffnen wollen. Ich pass nur auf sie auf. Die Hunde gehören meinem Freund, der gerade umzieht. Die Hundehütte ist eine Überraschung für ihn. Caillou war immer noch ein bisschen vorsichtig, aber er fand die Welpen einfach zu süß. Sie waren so lustig. Die sind ganz aufgeregt, weil sie mit dir spielen wollen. Wo ist das Hundebaby mit dem Fleck geblieben, Mister Hinkel? Es kann nicht weit weg sein. Bestimmt versteckt es sich. Dann werde ich erstmal suchen. Viel Spaß. Wo bist du? Caillou machte es unheimlich Spaß, mit den … dünner als die anderen. Wo war nur sein Fell geblieben? Warum ist denn das Schaf nackt? Mein Papa hat es gerade geschoren. Willst du zusehen? Mary, warte. Caillou konnte nicht glauben, was er da sah. Der Mann nahm die Wolle direkt vom Rücken des Schafes weg. Mein Papa konzentriert sich immer sehr, wenn er bei der Schafschur ist. Ich wette, er hat uns noch gar nicht gesehen. Muss das Schaf jetzt frieren? Oh, nein. Seine Wolle wächst ja wieder nach. Los, Caillou, komm mit. Ich will dir noch etwas zeigen. Was? Das ist eine Überraschung. Caillou war neugierig, was jetzt wohl kommen würde. … merkte er, wie jemand an seiner Karotte zog. Sieh mal, Mami. Oh du meine Güte, es ist ein Kaninchen. Häschen, ich habe dir doch gesagt, ich habe es gesehen. Sei vorsichtig, es kennt dich nicht. Schneebällchen. Also, hier hast du dich versteckt. Ist das Ihr Kaninchen, Mr. Hinkel? Nein, es ist meins. Ich bin Nancy. Ich bin zu Besuch bei meinem Bruder und irgendwie muss Schneebällchen aus seinem Käfig entwischt sein. Wir haben schon überall nach dem Kerlchen gesucht. Möchtest du Schneebällchen gern mal streicheln? Also, ich glaube, jetzt ist der Fall der verschwundenen Karotten gelöst. Und … einen Punkt geholt hatte. Ja! Das haben wir ja noch mal gut hingekriegt. Danke sehr, Caillou. Du bist ja ein prima Wasserträger. Was ist ein Wasserträger? Das ist jemand, der die Aufgabe hat, den durstigen Spielern Wasser zu geben. Ah! Ich glaube, wir gewinnen, Caillou. Ich war der Wasserträger. Hier, sieh mal, Mami. Oh, was für ein schöner Tiger. Können wir jetzt endlich Baseball spielen? Klar, aber natürlich. Los! Ja, Caillou! Ich habe gewonnen. Caillou war sehr stolz, dass er einen Punkt für die Tiger geholt hatte. Wo ist der Ball geblieben? Rosie gehört jetzt auch zum Tiger-Team. Jawohl!",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.16448032290615539,
-  "vocv": 2
+  "src": "auto"
  },
  "_IYlYkibi70": {
   "channel": "Deutsch für Euch",
@@ -27276,7 +27437,7 @@
  "mJrClR7ysms": {
   "channel": "Miffy - Deutsch",
   "lang": "de",
-  "checked": "2026-11-24T17:09:40+00:00",
+  "checked": "2026-12-01T02:26:48+00:00",
   "title": "Miffy trifft Schnuffy | Miffy | Ganze Folge",
   "duration": 1002,
   "published": "20260809",
@@ -27290,19 +27451,19 @@
   "tokens": 1417,
   "kw": [
    [
-    "sagte",
-    "schönes Geschenk mitbringen\", sagte die Mutter. Miffi überlegte, was für ein",
-    18,
-    26,
-    5.48,
-    17
-   ],
-   [
     "mutter",
     "Miffi fragte ihre Mutter, ob sie zu",
     11,
     17,
     5.26,
+    18
+   ],
+   [
+    "sagte",
+    "schönes Geschenk mitbringen\", sagte die Mutter. Miffi überlegte, was für ein",
+    18,
+    26,
+    5.68,
     17
    ],
    [
@@ -27310,16 +27471,16 @@
     "dass Tante Alice für all ihre kleinen",
     259,
     266,
-    5.34,
-    7
+    4.94,
+    15
    ],
    [
-    "ihrer",
-    "Auf dem Weg zu ihrer Tante Alice",
-    85,
-    92,
-    5.76,
-    6
+    "schöne",
+    "Miffi pflückte eine schöne blaue Blume,",
+    50,
+    60,
+    5.52,
+    14
    ],
    [
     "geburtstag",
@@ -27327,7 +27488,15 @@
     516,
     524,
     4.77,
-    12
+    13
+   ],
+   [
+    "fliegen",
+    "Es konnte noch nicht einmal fliegen.",
+    824,
+    830,
+    4.66,
+    7
    ],
    [
     "vogel",
@@ -27338,20 +27507,12 @@
     7
    ],
    [
-    "geschenk",
-    "schönes Geschenk mitbringen\", sagte die Mutter. Miffi überlegte, was für ein",
-    18,
-    26,
-    4.55,
-    5
-   ],
-   [
-    "garten",
-    "dass in ihrem Garten eine Menge bunter",
-    31,
-    37,
-    4.73,
-    4
+    "frische",
+    "Miifi. Ich gebe dir ein paar frische",
+    120,
+    125,
+    4.58,
+    6
    ],
    [
     "tante",
@@ -27370,6 +27531,14 @@
     22
    ],
    [
+    "maske",
+    "\"Das heißt, du musst eine Maske tragen,",
+    277,
+    283,
+    4.12,
+    9
+   ],
+   [
     "schüssel",
     "\"Ich habe eine hübsche Schüssel\", sagte",
     634,
@@ -27378,19 +27547,27 @@
     8
    ],
    [
-    "maske",
-    "\"Das heißt, du musst eine Maske tragen,",
-    277,
-    283,
-    4.12,
-    5
+    "haus",
+    "kam Miffi am Haus von Poppy Pig vorbei.",
+    86,
+    92,
+    3.56,
+    6
+   ],
+   [
+    "ball",
+    "Miffi holte sich einen Ball und ging",
+    788,
+    795,
+    3.12,
+    3
    ],
    [
     "karotten",
     "Karotten aus meinem Garten. Über die",
     122,
     129,
-    3.42,
+    3.01,
     3
    ],
    [
@@ -27399,22 +27576,6 @@
     400,
     412,
     3.55,
-    2
-   ],
-   [
-    "flügeln",
-    "zhaft mit seinen Flügeln zu schlagen.",
-    930,
-    938,
-    3.53,
-    2
-   ],
-   [
-    "geschüttelt",
-    "geschüttelt. Es konnte noch nicht einmal fliegen.",
-    823,
-    830,
-    3.31,
     2
    ],
    [
@@ -27439,23 +27600,55 @@
     86,
     92,
     2.87,
-    4
+    5
    ],
    [
-    "eiscreme",
-    "Bevor es Eiscreme und Kuchen gibt,",
-    364,
-    370,
-    2.91,
-    3
+    "garten",
+    "dass in ihrem Garten eine Menge bunter",
+    31,
+    37,
+    2.82,
+    4
    ]
   ],
   "kx": [
    [
-    "kleine",
-    "Als Schnuffi die schöne kleine Schüssel",
-    710,
-    716,
+    "ging",
+    "Poppy ging mit Miffi in den Garten und",
+    142,
+    148,
+    5.65,
+    9
+   ],
+   [
+    "sah",
+    "Sie schaute aus ihrem Fenster und sah,",
+    27,
+    34,
+    5.69,
+    8
+   ],
+   [
+    "kam",
+    "kam Miffi am Haus von Poppy Pig vorbei.",
+    86,
+    92,
+    5.71,
+    6
+   ],
+   [
+    "gab",
+    "Als Miifi bei Tante Alice es ankam, gab",
+    189,
+    197,
+    5.6,
+    6
+   ],
+   [
+    "bekommt",
+    "Wer alle Namen richtig rät, bekommt eine",
+    375,
+    382,
     5.42,
     6
    ],
@@ -27464,15 +27657,23 @@
     "Miffi dachte, heute wäre ein guter Tag,",
     3,
     12,
-    5.12,
+    5.23,
     6
    ],
    [
-    "schönes",
+    "geschenk",
     "schönes Geschenk mitbringen\", sagte die Mutter. Miffi überlegte, was für ein",
     18,
     26,
-    4.62,
+    4.55,
+    5
+   ],
+   [
+    "rief",
+    "Oh je, rief Poppy erschrocken. Hast du",
+    102,
+    109,
+    4.52,
     4
    ],
    [
@@ -27482,6 +27683,38 @@
     370,
     4.48,
     4
+   ],
+   [
+    "barbara",
+    "und Barbara Bär auch. Sogar Schnuffi war eingeladen.",
+    304,
+    313,
+    4.35,
+    4
+   ],
+   [
+    "bild",
+    "die Mutter. \"Du kannst ein Bild von",
+    636,
+    641,
+    4.72,
+    3
+   ],
+   [
+    "leiter",
+    "eine Leiter zu holen. Plötzlich zwitscherte der kleine Vogel",
+    914,
+    924,
+    4.72,
+    3
+   ],
+   [
+    "blumen",
+    "Blumen blühten. \"Darf ich im Garten ein paar Blumen für",
+    33,
+    42,
+    3.94,
+    7
    ],
    [
     "bär",
@@ -27500,6 +27733,38 @@
     5
    ],
    [
+    "boris",
+    "und Boris Bär hatte auch eine Einladung",
+    297,
+    303,
+    4.02,
+    4
+   ],
+   [
+    "eingeladen",
+    "Mi ist herzlich dazu eingeladen\", schrieb Tante Alice und alle Kinder",
+    265,
+    273,
+    3.99,
+    3
+   ],
+   [
+    "male",
+    "male ein schönes Bild von Schnuffi auf",
+    653,
+    659,
+    4.11,
+    2
+   ],
+   [
+    "flügeln",
+    "zhaft mit seinen Flügeln zu schlagen.",
+    930,
+    938,
+    3.53,
+    2
+   ],
+   [
     "spielsachen",
     "ihre schönen Spielsachen an. Miffi dachte, ich liebe alle meine",
     583,
@@ -27508,12 +27773,44 @@
     2
    ],
    [
-    "hübsches",
-    "auf und ab. So ein hübsches",
-    717,
-    723,
-    3.57,
+    "pflücken",
+    "Tante Alice pflücken?\", fragte Miffi. \"Ja, natürlich\", sagte ihre Mutter.",
+    38,
+    47,
+    3.16,
+    2
+   ],
+   [
+    "blühten",
+    "Blumen blühten. \"Darf ich im Garten ein paar Blumen für",
+    33,
+    42,
+    3.59,
     1
+   ],
+   [
+    "tröstete",
+    "Poppy tröstete sie. Sei nicht traurig,",
+    117,
+    123,
+    3.54,
+    1
+   ],
+   [
+    "sonne",
+    "Doch bald kam die Sonne heraus",
+    772,
+    779,
+    3.51,
+    1
+   ],
+   [
+    "eiscreme",
+    "Bevor es Eiscreme und Kuchen gibt,",
+    364,
+    370,
+    2.91,
+    3
    ],
    [
     "hüpfer",
@@ -27530,14 +27827,39 @@
     278,
     2.31,
     2
+   ],
+   [
+    "luftballon",
+    "einen bunten Luftballon und dann gingen",
+    484,
+    491,
+    2.99,
+    1
+   ],
+   [
+    "wedelte",
+    "mit ihrem Bild darauf sah, wedelte sie",
+    712,
+    718,
+    2.92,
+    1
+   ],
+   [
+    "gras",
+    "ins Gras und gingen ins Haus, um",
+    911,
+    918,
+    2.76,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.1397318278052223,
+  "vocv": 2,
   "tx": "Es war ein wunderschöner Morgen und Miffi dachte, heute wäre ein guter Tag, um meine Tante Alice zu besuchen. Miffi fragte ihre Mutter, ob sie zu Tante Alice gehen dürfe. \"Wenn du Tante Alice besuchst, solltest du ihr ein schönes Geschenk mitbringen\", sagte die Mutter. Miffi überlegte, was für ein Geschenk könnte ich meiner Tante mitbringen? Sie schaute aus ihrem Fenster und sah, dass in ihrem Garten eine Menge bunter Blumen blühten. \"Darf ich im Garten ein paar Blumen für Tante Alice pflücken?\", fragte Miffi. \"Ja, natürlich\", sagte ihre Mutter. Miffi pflückte eine schöne blaue Blume, dann … Alice einen Blumenstrauß. antwortete Miffi. Oh je, rief Poppy erschrocken. Hast du dir weh getan? Nein, sagte Miffi. Aber meine Blumen sind abgebrochen. Jetzt habe ich kein Geschenk für Tante Alice. Poppy tröstete sie. Sei nicht traurig, Miifi. Ich gebe dir ein paar frische Karotten aus meinem Garten. Über die wird sich deine Tante bestimmt freuen. Oh, das ist sehr nett von dir, Poppi. Du bist meine Freundin, Miffi, sagte Poppy. Und Freundinnen helfen einander. Poppy ging mit Miffi in den Garten und holte viele frische, saftige Karotten. Sie legte sie in einen Korb, damit Miffi sie besser … Alice, du hast Glück, eine so gute Freundin zu haben. Ohne Freunde kann keiner glücklich sein. Und keiner kann ohne frische Kekse glücklich sein, sagte Tante Alice, als sie Miffi einen Teller voller warmer Kekse hinstellte. Sie kamen gerade frisch aus dem Ofen. Dachte Miffi. Meine Tante ist auch eine gute Freundin. Eines Tages kam ein Brief von Tante Alice. Miffis Mutter öffnete den Brief und las, dass Tante Alice für all ihre kleinen Freunde ein Maskenfest geben wollte. Mi ist herzlich dazu eingeladen\", schrieb Tante Alice und alle Kinder müssen sich maskieren. \"Oh, wie schön!\", rief … und Barbara Bär auch. Sogar Schnuffi war eingeladen. Tante Alice hatte sie alle zu ihrem Maskenfest eingeladen. Endlich war es soweit und es war sehr lustig. Tante Alice konnte nicht erkennen, wer da hereinkam. Miffi hatte eine Poppy Pig Maske vor dem Gesicht. Poppy Pig kam an und trug eine Barbara Bärmaske. Barbara Bär hatte sich als Tante Alice verkleidet und Tante Alice sah aus wie Boris Bär. Boris Bär hatte sich eine Schnuffimke umgebunden und Schnuffi trug eine Miffi Maske. \"Was haben wir alle für schöne Masken\", sagte Tante Alice. Bevor es Eiscreme und Kuchen gibt, müssen wir raten, … Dann riefen sie alle auf einmal: \"Wir wissen, wer du bist. Du bist Tante Alice. Wir können dich an deiner weißen Schürze erkennen.\" Und dann nahmen sie alle ihre Masken ab. Tante Alice sagte: \"Ihr habt alle erraten, wer ich bin und jetzt bekommt ihr auch alle Eiscreme und Kuchen und ihr alle bekommt eine schöne Belohnung. Sie ließen sich die Eiscreme und den Kuchen schmecken. Oh. Als das Fest zu Ende war, bekam jeder einen bunten Luftballon und dann gingen sie nach Hause. Miffi dachte, das war ein schönes Fest, aber ich bin froh, dass ich ich bin und nicht jemand anderes. In Miffis … Geburtstag, ein Zeichen für Mutters Geburtstag und ein Zeichen für Vaters Geburtstag. Und da ist sogar ein Zeichen für Schnuffis Geburtstag und der ist heute. Es ist gut, dass ich meinen Geburtstagskalender habe, dachte Miffi. Es wäre schrecklich, wenn ich den Geburtstag eines lieben Freundes vergessen würde. Aber was könnte ich Schnuffi Geburtstag schenken? Ob so ein kleiner Hund wohl Eis und Kuchen essen darf? Ich glaube nicht. Miffi bat ihre Mutter um Hilfe. \"Heute ist Schnuffis Geburtstag\", sagte sie. \"Was könnte ich ihr schenken?\" \"Nun\", sagte die Mutter, \"Hunde spielen gerne. Warum … machen, etwas nur für Schnuffi. Sie ging zu ihrer Mutter und fragte: \"Was kann ich für Schnuffi machen?\" \"Ich habe eine hübsche Schüssel\", sagte die Mutter. \"Du kannst ein Bild von Schnuffi darauf malen.\" Dann hat sie eine schöne Wasserschüssel. Die Mutter holte die Schüssel aus dem Schrank und gab sie Miffi. \"Das ist eine gute Idee\", freute sich Miffi. \"Ich nehme meinen Malkasten und male ein schönes Bild von Schnuffi auf die Schüssel. Bald war die Schüssel fertig. Und sie war wirklich wunderschön. Miffi lief nach draußen und rief: \"Schn! Schnuffi, du hast Geburtstag. Hol dir dein … füllte die Schüssel mit frischem Wasser und Schnuffi trank das Wasser aus ihrer neuen Schüssel. Was für ein schöner Geburtstag. Mi sah aus dem Fenster. Es war ein stürmischer Tag. Die Blätter flogen durch die Luft und fielen auf die Erde. Doch bald kam die Sonne heraus und es hörte aufzustürmen. Der Tag war wieder hell und freundlich. Miffi holte sich einen Ball und ging nach draußen zum Spielen. Miffi warf den Ball hoch in die Luft. Als er wieder herunterkam, rollte er bis zu einem Baum. Mii lief, um den Ball zu holen. Und was fand sie da? Ein Vogelbaby. Der Wind hatte es aus seinem Nest … hat es aus einem Nest geschüttelt. Es muss verletzt sein. Die Mutter sah sich den kleinen Vogel an. Ich glaube, es geht ihm gut, Miffi. Oh, wie schön, sagte Miffi. Darf ich ihn behalten? Ich wasche ihn und füttere ihn und mache ihm ein kleines weiches Bett. Aber Miifis Mutter sagte, ich glaube, unser Haus ist nicht der richtige Platz für den kleinen Vogel. Er braucht seine Mutter. Sie wird ihn sicher schon suchen. Sie gingen hinaus. Und da sahen sie die Vogelmutter. Sie flog immer wieder um den Baum herum und suchte ihr Vogelbaby. Wir müssen den kleinen Vogel in sein Nest zurückbringen. … Flügeln zu schlagen. Dann machte er wieder und schlug wieder mit seinen kleinen Flügeln. Miffi und ihre Mutter kamen mit der Leiter zurück und lehnten sie an den Baum. Da machte der kleine Vogel wieder. Er bewegte seine Flügel immer schneller und begann zu fliegen. Er flog rundherum und immer höher bis in sein Nest. Der kleine Vogel ist ganz alleine in sein Nest geflogen, sagte Miffi. Guck mal, die Mutter ist auch wieder da und ihr Baby ist gesund und munter. Miffi und ihre Mutter trugen die Leiter wieder ins Haus zurück und die Vogelmutter war froh, dass ihr Baby wieder bei ihr war. เฮ",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.13432835820895522,
-  "vocv": 2
+  "src": "auto"
  },
  "OYiN3uE0LTo": {
   "channel": "Caillou Deutsch",
@@ -28074,7 +28396,7 @@
  "wJALneM0PX0": {
   "channel": "Deutsch verstehen",
   "lang": "de",
-  "checked": "2026-11-24T18:15:45+00:00",
+  "checked": "2026-12-01T02:18:08+00:00",
   "title": "Mia STIRBT im FEUER?",
   "duration": 603,
   "published": "20260916",
@@ -28088,11 +28410,27 @@
   "tokens": 1332,
   "kw": [
    [
+    "muss",
+    "Immer muss ich bügeln! Oh nein! Mia!",
+    0,
+    5,
+    5.78,
+    15
+   ],
+   [
     "gott",
     "Oh Gott Die Treppe! Lebst du noch, Mia?",
     12,
     18,
     5.26,
+    11
+   ],
+   [
+    "sterben",
+    "Ich will nicht sterben! Vielleicht da!",
+    367,
+    370,
+    4.81,
     11
    ],
    [
@@ -28102,30 +28440,6 @@
     8,
     5.52,
     10
-   ],
-   [
-    "sterben",
-    "Ich will nicht sterben! Vielleicht da!",
-    367,
-    370,
-    4.81,
-    8
-   ],
-   [
-    "fenster",
-    "Ich muss durchs Fenster klettern oder ich sterbe!",
-    359,
-    363,
-    4.88,
-    7
-   ],
-   [
-    "feuer",
-    "Hilf mir, das Feuer zu löschen!",
-    96,
-    98,
-    4.76,
-    13
    ],
    [
     "mama",
@@ -28144,11 +28458,19 @@
     9
    ],
    [
-    "blind",
-    "Ich hasse es, blind zu sein!",
-    34,
-    36,
-    4.26,
+    "rauch",
+    "Hier ist überall Rauch! Kann man Rauch essen?",
+    52,
+    57,
+    4.39,
+    8
+   ],
+   [
+    "retten",
+    "Niemand kommt mich retten! Mia!",
+    474,
+    478,
+    4.6,
     5
    ],
    [
@@ -28160,14 +28482,6 @@
     19
    ],
    [
-    "rauch",
-    "Hier ist überall Rauch! Kann man Rauch essen?",
-    52,
-    57,
-    4.17,
-    8
-   ],
-   [
     "pia",
     "Und jetzt mach mal ein süßes Foto von mir, Pia!",
     104,
@@ -28176,11 +28490,51 @@
     8
    ],
    [
-    "treppe",
-    "Oh Gott Die Treppe! Lebst du noch, Mia?",
-    12,
-    18,
-    4.19,
+    "zimmer",
+    "Okay, darf ich wieder in mein Zimmer?",
+    169,
+    172,
+    3.79,
+    6
+   ],
+   [
+    "brennt",
+    "Unser Haus brennt, Paul! Ich habe mir einen Squishy bestellt!",
+    82,
+    87,
+    4.09,
+    4
+   ],
+   [
+    "feuer",
+    "Hilf mir, das Feuer zu löschen!",
+    96,
+    98,
+    3.47,
+    13
+   ],
+   [
+    "verdammt",
+    "Alex ist so verdammt süß! Auch, wenn ich nicht weiß, wie er aussieht!",
+    308,
+    313,
+    3.08,
+    4
+   ],
+   [
+    "haus",
+    "Unser Haus fackelt ab! Das hilft nicht!",
+    69,
+    74,
+    3.56,
+    2
+   ],
+   [
+    "dringend",
+    "Wir müssen dringend reden! Willst du nicht duschen, Papa?",
+    115,
+    119,
+    3.5,
     2
    ],
    [
@@ -28188,24 +28542,16 @@
     "Furz nicht so viel, Pia! Ich habe das Fenster gefunden!",
     371,
     376,
-    3.23,
+    2.82,
     4
    ],
    [
-    "ausbricht",
-    "Ab heute werden wir gut aufpassen, dass kein Feuer mehr ausbricht!",
-    159,
-    164,
-    3.2,
+    "donner",
+    "Donner! Er fliegt!",
+    435,
+    438,
+    2.94,
     2
-   ],
-   [
-    "regenwolken",
-    "Hier sind Regenwolken! Regenwolken?",
-    41,
-    45,
-    2.5,
-    4
    ],
    [
     "bügeleisen",
@@ -28216,23 +28562,55 @@
     2
    ],
    [
-    "betrüge",
-    "Dann betrüge ich dich halt, wenn du mich nicht schön findest!",
-    239,
-    243,
-    2.56,
-    2
-   ],
-   [
-    "mias",
-    "Das war Mias Furz! Was ist hier los?",
-    445,
-    449,
-    2.37,
+    "aufwecke",
+    "Ich werde sterben, wenn ich Mama und Papa nicht aufwecke!",
+    403,
+    407,
+    2.85,
     2
    ]
   ],
   "kx": [
+   [
+    "kommt",
+    "Das Feuer kommt näher! Ich muss durchs Fenster klettern oder ich sterbe!",
+    357,
+    363,
+    5.71,
+    8
+   ],
+   [
+    "sehen",
+    "Wir sehen uns morgen in der Schule!",
+    306,
+    309,
+    5.69,
+    8
+   ],
+   [
+    "hört",
+    "Ihr hört mir jetzt alle zu!",
+    122,
+    125,
+    5.09,
+    7
+   ],
+   [
+    "fenster",
+    "Ich muss durchs Fenster klettern oder ich sterbe!",
+    359,
+    363,
+    4.88,
+    7
+   ],
+   [
+    "unser",
+    "Unser Haus fackelt ab! Das hilft nicht!",
+    69,
+    74,
+    5.43,
+    6
+   ],
    [
     "los",
     "Was ist los? Gott sei Dank! Du lebst!",
@@ -28242,19 +28620,35 @@
     6
    ],
    [
-    "zimmer",
-    "Okay, darf ich wieder in mein Zimmer?",
-    169,
-    172,
-    4.97,
-    6
+    "süss",
+    "",
+    0,
+    0,
+    4.48,
+    5
    ],
    [
-    "verdammt",
-    "Alex ist so verdammt süß! Auch, wenn ich nicht weiß, wie er aussieht!",
-    308,
-    313,
-    4.67,
+    "blind",
+    "Ich hasse es, blind zu sein!",
+    34,
+    36,
+    4.26,
+    5
+   ],
+   [
+    "passiert",
+    "Was ist passiert? Mia ist geflogen!",
+    6,
+    10,
+    4.78,
+    4
+   ],
+   [
+    "geflogen",
+    "Mia ist geflogen! Wohin ist sie geflogen?",
+    7,
+    12,
+    4.66,
     4
    ],
    [
@@ -28266,11 +28660,35 @@
     4
    ],
    [
-    "geflogen",
-    "Mia ist geflogen! Wohin ist sie geflogen?",
-    7,
+    "bitte",
+    "Bitte gib mir ein bisschen Geld!",
+    79,
+    83,
+    4.51,
+    4
+   ],
+   [
+    "haare",
+    "Ich gehe jetzt duschen und dann Haare föhnen!",
+    225,
+    229,
+    4.1,
+    3
+   ],
+   [
+    "duschen",
+    "Willst du nicht duschen, Papa? Nein, ich sehe cool aus, Schatz!",
+    117,
+    121,
+    4.04,
+    3
+   ],
+   [
+    "treppe",
+    "Oh Gott Die Treppe! Lebst du noch, Mia?",
     12,
-    4.13,
+    18,
+    4.19,
     2
    ],
    [
@@ -28282,12 +28700,36 @@
     2
    ],
    [
-    "donner",
-    "Donner! Er fliegt!",
-    435,
-    438,
-    3.57,
-    1
+    "idiot",
+    "Wo ist Paul, dieser Idiot? Du bist die süßeste Frau in der Welt!",
+    73,
+    80,
+    4.03,
+    2
+   ],
+   [
+    "bett",
+    "Ich lege mich auf mein Bett und warte, bis ich sterbe!",
+    545,
+    549,
+    4.0,
+    2
+   ],
+   [
+    "betrüge",
+    "Dann betrüge ich dich halt, wenn du mich nicht schön findest!",
+    239,
+    243,
+    3.48,
+    2
+   ],
+   [
+    "ausbricht",
+    "Ab heute werden wir gut aufpassen, dass kein Feuer mehr ausbricht!",
+    159,
+    164,
+    3.43,
+    2
    ],
    [
     "vergiftet",
@@ -28306,36 +28748,77 @@
     1
    ],
    [
-    "probiere",
-    "Ich probiere es nochmal! Ich will nicht sterben!",
-    512,
-    516,
-    3.53,
+    "vollidiot",
+    "Ja, du bist aber ein Vollidiot!",
+    282,
+    285,
+    3.47,
     1
    ],
    [
-    "donnert",
-    "Ich hoffe, es donnert nicht! So, fertig geladen!",
-    427,
-    431,
-    2.93,
+    "fackelt",
+    "Unser Haus fackelt ab! Das hilft nicht!",
+    69,
+    74,
+    3.45,
     1
    ],
    [
-    "süsseste",
-    "",
-    0,
-    0,
-    2.87,
+    "föhn",
+    "Oh mein Gott! Ich habe den Föhn vergessen!",
+    327,
+    330,
+    2.56,
+    2
+   ],
+   [
+    "mias",
+    "Das war Mias Furz! Was ist hier los?",
+    445,
+    449,
+    2.37,
+    2
+   ],
+   [
+    "gase",
+    "Ich muss meine Gase heftig laden!",
+    421,
+    424,
+    2.99,
+    1
+   ],
+   [
+    "gekuckt",
+    "Ich wünschte, ich hätte nie in diese Sonnenfinsternis gekuckt!",
+    252,
+    256,
+    2.85,
+    1
+   ],
+   [
+    "zuckerwatte",
+    "Oh, Zuckerwatte! Das war Mias Furz!",
+    443,
+    448,
+    2.81,
+    1
+   ],
+   [
+    "runtergefallen",
+    "Bin ich die Treppe runtergefallen? Ja! das war das sechste Mal diese Woche, Mia!",
+    29,
+    35,
+    2.69,
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.08783783783783784,
+  "vocv": 2,
   "tx": "Immer muss ich bügeln! Oh nein! Mia! Was ist passiert? Mia ist geflogen! Wohin ist sie geflogen? Ich glaube, in den Himmel! Oh Gott Die Treppe! Lebst du noch, Mia? Hm, habe ich nicht irgendwas vergessen? Egal! Wach auf, Mia! Ich gebe dir Döner! Was ist los? Gott sei Dank! Du lebst! Hier riecht irgendwas! Bin ich die Treppe runtergefallen? Ja! das war das sechste Mal diese Woche, Mia! Ich hasse es, blind zu sein! Wir finden bald Augen für dich, Schatz! Äh.. Mama? Was ist los, Max? Hier sind Regenwolken! Regenwolken? Es gibt keine Regenwolken drinnen! Moment Mal! DAS BÜGELEISEN!! Was ist hier … Das ist nicht gut! Unser Haus fackelt ab! Das hilft nicht! Wo ist Paul, dieser Idiot? Du bist die süßeste Frau in der Welt! Bitte gib mir ein bisschen Geld! Unser Haus brennt, Paul! Ich habe mir einen Squishy bestellt! Üheuheu! Steh sofort auf! Ich habe doch nur gesungen! Oh Gott! Hier ist Rauch! Hilf mir, das Feuer zu löschen! Soll ich die Feuerwehr rufen? Nein, dein Mann schafft das! Ich bin nämlich ein richtiger Mann! Und jetzt mach mal ein süßes Foto von mir, Pia! Lösch das Feuer! Mach erst ein Foto von mir für mein Insta! Ich hasse dich so sehr! später am Abend Wir müssen dringend … machen irgendwas falsch als Eltern! Gut, dass ich so eine gute Tochter bin! HAHAHAHA! Wir müssen jetzt reden! Was ist denn passiert, Pia? Wir hatten doch einen sehr schönen Tag heute! Einen schönen Tag? Hast du unser Schlafzimmer gesehen? Ich mag die Farbe Schwarz! Unsere Familie wäre fast gestorben heute! Ich rufe bald das Jugendamt! Ich glaube, Mama ist ein bisschen emotional heute! Ich habe so Angst! Es wird alles gut, mein süßer Elefant! Ab heute werden wir gut aufpassen, dass kein Feuer mehr ausbricht! Du hast doch das Bügeleisen vergessen! Äh, ja! Aber ab heute passen wir alle auf! … heute hier im Wohnzimmer! Dann bin ich ja alleine oben! Ja! Pass auf dich auf, Schatz! Ja, ich schaffe das! Wir müssen dringend neue Augen für Mia finden! Habe ich die Babies verletzt? Die Zwillinge sind stark genug! Stimmt, du bist ja schwanger! Seit wann ist das so, Pia? Gute Nacht! Mia, lass mich nicht alleine mit Mama! Sonst werde ich auch blind! Cool, dann sind wir beide blind! Komm zurück, Mia! Das ist das erste Mal dass ich alleine oben schlafe! Ich dusche jetzt und dann geht es los! Bitte, Gott! Ich brauche neue Augen! Er hört mich nicht! Ich gehe jetzt duschen und dann Haare … ich dich halt, wenn du mich nicht schön findest! Was? Äh, ich betrüge dich? Oh Gott! Ich weine gleich noch ein bisschen und dann schlafe ich! Mein Leben ist so dumm geworden! Ich wünschte, ich hätte nie in diese Sonnenfinsternis gekuckt! Naja. egal! Jetzt kann ich es nicht mehr ändern! Doch, ich muss neue Augen finden! Das ist mein Handy! Das könnte Alex sein! Üheuheu! Niemand liebt mich in dieser Familie! Ich liebe dich! Danke, Max! Wenigstens einer! Wo bist du, Ringi? Ich liebe dich so sehr! Wir lieben dich alle Paul! Echt? Ja, du bist aber ein Vollidiot! Das ist okay! Wie viel Geld haben … später Ja, hat mich auch gefreut, Alex! Wir sehen uns morgen in der Schule! Alex ist so verdammt süß! Auch, wenn ich nicht weiß, wie er aussieht! Hä? Warum ist mein Handy so nass? Meine Haare sind ja auch nass! Aber ich habe doch meine Haare geföhnt! Moment Mal! Jetzt geht's mir besser! Was riecht hier so? Ist das Rauch? Oh mein Gott! Ich habe den Föhn vergessen! Hier ist so viel Rauch! Äh ich kann nichts sehen! Aber ich kann nicht atmen! Oh nein! Brennt es im Bad? Ich glaube, das ist die falsche Richtung! Ich bin so müde! Hier ist es so heiß! Und ich höre Feuer! Mama Papa! Es brennt! … Wo ist das Fenster? Ich will nicht sterben! Vielleicht da! Furz nicht so viel, Pia! Ich habe das Fenster gefunden! Aber es geht nicht auf! Der Rauch vergiftet mich! Ich werde hier sterben! Nein, ich darf hier nicht sterben! Ich muss Mama und Papa aufwecken! Aber wie soll ich das machen? Luft! Mama, Papa! Wacht auf! Warum hört ihr mich nicht? Verdammt! Ich werde hier sterben! Was mache ich denn jetzt? Aua! Das Feuer kommt immer näher! Ich werde sterben, wenn ich Mama und Papa nicht aufwecke! Ich habe eine Idee! Ich wecke sie mit meinem Pups auf! Verdammt! Mein Furz war nicht schnell … nicht! So, fertig geladen! Wacht auf, Mama und Papa! Flieg, Furzi! Donner! Er fliegt! Trenn dich! Bäh, was ist das? Oh, Zuckerwatte! Das war Mias Furz! Was ist hier los? Donnerwolken! Nein! Das ist Rauch! Hm, lecker! Wach auf, Paul! Boah, geil! Siehst du nicht, was hier los ist? Hier sind Furzwolken! Nein! Das ist echter Rauch! Echte Furzwolken? Nein, von Feuer du Idiot! Achso, dann ist es okay! Steh sofort auf, du Trottel! Wir müssen nach Mia sehen! Äh, ja! Es hat nicht funktioniert! Niemand kommt mich retten! Mia! Papa? Bist du da oben, Mia? Ja, bitte rettet mich! Hab keine Angst, Schatz! … etwas nicht! Das ist total heiß! Üheuheu! Papa? Geh in dein Zimmer und klettere durch das Fenster, Mia! Aber ich kann das Fenster nicht öffnen, wenn ich blind bin! Du musst es schaffen! Ich kann nicht zu dir nach oben kommen! Ich probiere es nochmal! Ich will nicht sterben! Spring aus dem Fenster! Ich fange dich auf! Warum hast du Mia nicht gerettet? Ich wusste nicht, dass Feuer so heiß ist! Mia, hörst du mich? Ja ich höre dich! Öffne das Fenster und spring! Ich schaffe es nicht! Ich werde hier sterben! Wo bleibt die Feuerwehr? Meine arme Mia! Ich glaube, das Feuer ist jetzt in meinem … da! Ich hatte ein schönes Leben! Nein! Ich bin noch viel zu jung! Bitte Gott! Ich will nicht sterben! Das Feuer ist gleich bei meinem Bett! Was? Ich kann sehen! Ich bin so glücklich! Ich muss hier schnell raus! Ich glaube, Mia ist tot! Wir haben unsere Tochter verloren! MIA! Ich habe es geschafft! Aber wie? Ich kann wieder sehen! Gott hat mir neue Augen gegeben! Gott sei Dank! Ich bin wieder blind! Was soll das, Gott? Was passiert hier? Ich muss Gott treffen.. Wollt ihr den nächsten Teil? Dann kommentiert, was wohl als nächstes passiert! Und klickt gerne auf dieses Video, bis Part 9 da ist!",
   "gist": "s",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.08490566037735849,
-  "vocv": 2
+  "src": "cc"
  },
  "zYwXE4twq5U": {
   "channel": "Learn German by Listening (DldH)",
@@ -30963,7 +31446,7 @@
  "FJjUNtKBYdg": {
   "channel": "Peppa Pig Deutsch - Offizieller Kanal",
   "lang": "de",
-  "checked": "2026-11-24T05:39:32+00:00",
+  "checked": "2026-12-01T02:35:55+00:00",
   "title": "Peppa Wutz lernt HEISSES und KALTES WETTER kennen! ☀️❄️ | Wetterstation | Neue Ganze Folgen",
   "duration": 3775,
   "published": "20261022",
@@ -30977,36 +31460,36 @@
   "tokens": 7014,
   "kw": [
    [
+    "kommt",
+    "Peppa, Schorsch, kommt schon, wir wollen",
+    552,
+    557,
+    5.71,
+    36
+   ],
+   [
     "herr",
     "Herr Löffel arbeitet im Labor. Hallo zusammen, ich arbeite hier an",
     1266,
     1274,
     5.24,
-    29
+    33
    ],
    [
-    "hallo",
-    "Hallo, Baum. Hast du vielleicht einen",
-    427,
-    433,
-    5.06,
-    26
+    "kleine",
+    "sogar noch viel mehr kleine Äpfel.",
+    296,
+    301,
+    4.94,
+    32
    ],
    [
-    "nein",
-    "Nein, Papa, das ist die beste",
-    789,
-    796,
-    5.52,
-    25
-   ],
-   [
-    "gehen",
-    "Warum gehen wir nicht zum Strand?",
-    648,
-    654,
-    5.65,
-    19
+    "sehen",
+    "Und um zu sehen, wie windig es ganz",
+    141,
+    147,
+    5.69,
+    31
    ],
    [
     "opa",
@@ -31041,12 +31524,20 @@
     20
    ],
    [
-    "erdbeeren",
-    "Erdbeeren. Peppa und Schorsch besuchen Oma und Opa",
-    1887,
-    1894,
-    3.61,
-    33
+    "äpfel",
+    "sogar noch viel mehr kleine Äpfel.",
+    296,
+    301,
+    4.03,
+    18
+   ],
+   [
+    "blume",
+    "Blütenpollen von einer Blume zur nächsten.",
+    1277,
+    1285,
+    3.94,
+    18
    ],
    [
     "madame",
@@ -31057,20 +31548,20 @@
     13
    ],
    [
-    "äpfel",
-    "sogar noch viel mehr kleine Äpfel.",
-    296,
-    301,
-    3.86,
-    11
-   ],
-   [
     "surfen",
     "Surfen lernen. Peppa macht Urlaub bei Katinka Känguru.",
     2697,
     2705,
     3.73,
-    11
+    12
+   ],
+   [
+    "erdbeeren",
+    "Erdbeeren. Peppa und Schorsch besuchen Oma und Opa",
+    1887,
+    1894,
+    3.02,
+    39
    ],
    [
     "pfütze",
@@ -31078,7 +31569,15 @@
     65,
     72,
     3.05,
-    13
+    24
+   ],
+   [
+    "hause",
+    "Zeit nach Hause zu fahren. Das war doch heute wirklich ein",
+    731,
+    737,
+    3.56,
+    19
    ],
    [
     "windrad",
@@ -31086,23 +31585,7 @@
     2221,
     2229,
     3.05,
-    12
-   ],
-   [
-    "elektrizität",
-    "Das macht Elektrizität. Edmund hat recht. Edmund Elefant ist ein",
-    2226,
-    2235,
-    3.53,
-    8
-   ],
-   [
-    "safari",
-    "Die Kribbel-Krabbelige Safari. Heute macht Madame Gazelle mit der",
-    1348,
-    1356,
-    3.43,
-    8
+    18
    ],
    [
     "peppa",
@@ -31139,36 +31622,108 @@
   ],
   "kx": [
    [
-    "sehen",
-    "Und um zu sehen, wie windig es ganz",
-    141,
-    147,
-    5.69,
+    "gehen",
+    "Warum gehen wir nicht zum Strand?",
+    648,
+    654,
+    5.65,
+    27
+   ],
+   [
+    "hallo",
+    "Hallo, Baum. Hast du vielleicht einen",
+    427,
+    433,
+    5.06,
+    26
+   ],
+   [
+    "will",
+    "Schorsch will auch mal schaukeln. Ich schubs dich an, Schorsch.",
+    285,
+    291,
+    5.71,
+    25
+   ],
+   [
+    "nein",
+    "Nein, Papa, das ist die beste",
+    789,
+    796,
+    5.52,
+    25
+   ],
+   [
+    "muss",
+    "Ich muss schon sagen, das ist viel",
+    516,
+    521,
+    5.78,
+    21
+   ],
+   [
+    "richtig",
+    "Richtig windig. Darf ich den Zeiger drehen?",
+    133,
+    139,
+    5.58,
+    20
+   ],
+   [
+    "lieben",
+    "Peppa liebt das Wetter. Alle lieben das",
+    263,
+    269,
+    4.47,
+    18
+   ],
+   [
+    "mag",
+    "Ich mag es, wenn der Wind weht. Dann",
+    29,
+    35,
+    4.7,
     17
    ],
    [
-    "tag",
-    "Oh, ja, Mandy. Ein sonniger Tag am",
-    23,
-    30,
-    5.69,
+    "wünsche",
+    "Ich wünsche, ich wünsche, ich wünsche.",
+    3685,
+    3690,
+    4.77,
     16
    ],
    [
-    "garten",
-    "spielen im Garten. Schau mal, Schorsch, eine schöne",
-    544,
-    553,
-    4.73,
-    19
+    "mama",
+    "Peppa, Schorsch, Mama und Papa Wutz",
+    532,
+    537,
+    4.68,
+    12
    ],
    [
-    "liebt",
-    "Emmy Eisbär liebt den Schnee. Ja!",
-    48,
-    54,
-    4.55,
-    13
+    "tiere",
+    "Tiere auf der Safari? Oh, nein, Klausi. Die Tiere, die wir",
+    1399,
+    1407,
+    4.61,
+    12
+   ],
+   [
+    "regen",
+    "Sonne, Regen, Wind und Schnee. Ich finde sonniges Wetter am besten.",
+    15,
+    24,
+    4.63,
+    11
+   ],
+   [
+    "vögel",
+    "Waldspaziergängen. Die Vögel singen. Das Sonnenlicht flimmert durch die",
+    598,
+    606,
+    3.88,
+    11
    ],
    [
     "löwe",
@@ -31179,28 +31734,92 @@
     10
    ],
    [
-    "blume",
-    "Blütenpollen von einer Blume zur nächsten.",
-    1277,
-    1285,
-    3.94,
+    "wellen",
+    "Guck doch mal das Meer und die Wellen.",
+    2726,
+    2733,
+    4.09,
     9
    ],
    [
-    "schmetterlinge",
-    "gut für Schmetterlinge und Bienen. ",
-    1116,
-    1122,
+    "wiedersehen",
+    "Wiedersehen. Das war genauso wie bei Rotkäppchen und",
+    3089,
+    3098,
+    4.11,
+    8
+   ],
+   [
+    "dankeschön",
+    "mich halten? Dankeschön. Nun können wir",
+    189,
+    195,
+    4.04,
+    8
+   ],
+   [
+    "blätter",
+    "Es ist Herbst. Die Blätter am Apfelbaum",
+    347,
+    353,
+    3.84,
+    8
+   ],
+   [
+    "geregnet",
+    "Schon sehen wir, wie viel es geregnet",
+    210,
+    215,
     3.59,
+    8
+   ],
+   [
+    "elektrizität",
+    "Das macht Elektrizität. Edmund hat recht. Edmund Elefant ist ein",
+    2226,
+    2235,
+    3.53,
+    8
+   ],
+   [
+    "safari",
+    "Die Kribbel-Krabbelige Safari. Heute macht Madame Gazelle mit der",
+    1348,
+    1356,
+    3.43,
+    8
+   ],
+   [
+    "sonne",
+    "Sonne, Regen, Wind und Schnee. Ich finde sonniges Wetter am besten.",
+    15,
+    24,
+    3.51,
     6
    ],
    [
-    "windräder",
-    "Windräder. Peppa und ihre Freunde sind in der",
-    2157,
-    2164,
-    3.48,
+    "gepflückt",
+    "Erdbeeren gepflückt? Ja, aber Mama und Papa haben ihre",
+    1975,
+    1981,
+    3.16,
     6
+   ],
+   [
+    "ball",
+    "Das kleine Geheimnis ist, den Ball mit",
+    1673,
+    1678,
+    3.12,
+    6
+   ],
+   [
+    "garten",
+    "spielen im Garten. Schau mal, Schorsch, eine schöne",
+    544,
+    553,
+    2.82,
+    19
    ],
    [
     "apfelbaum",
@@ -31211,20 +31830,45 @@
     15
    ],
    [
-    "pfützen",
-    "noch andere Pfützen. Wir machen nämlich",
-    562,
-    568,
-    2.91,
-    11
+    "luzie",
+    "Da ist Luzie Locke. Ah, da ist Luzie! Hallo!",
+    893,
+    901,
+    2.42,
+    10
+   ],
+   [
+    "strand",
+    "Dann fahren wir an den Strand.",
+    20,
+    27,
+    2.57,
+    9
+   ],
+   [
+    "gartenzwerge",
+    "Gemeiner Opa Wutz, diese Gartenzwerge da",
+    3619,
+    3625,
+    2.49,
+    9
+   ],
+   [
+    "golf",
+    "Golf spielen. Peppa und Schorsch spielen Golf mit Opa",
+    1617,
+    1624,
+    2.88,
+    8
    ]
   ],
+  "kxv": 2,
+  "voc": 0.16780724265754207,
+  "vocv": 2,
   "tx": "Die Wetterstation. Peppa und ihre Freundinnen und Freunde sind in der Spielgruppe. Guten Morgen, Kinder. Heute werden wir etwas Neues über unser Wetter lernen. Oh! Es gibt verschiedene Arten von Wetter: Sonne, Regen, Wind und Schnee. Ich finde sonniges Wetter am besten. Dann fahren wir an den Strand. Oh, ja, Mandy. Ein sonniger Tag am Strand klingt sehr schön. Ich mag es, wenn der Wind weht. Dann kann ich Drachen steigen lassen. Ja, man braucht Wind, um Drachen steigen zu lassen. Wer weiß noch was? Madame Gazelle? Ja, bitte, Emmy Eisbär. Ich finde Schnee am besten. Dann kann ich Schlitten … im Herbst bist du ein Traum. Rot ist dein Blätterschopf, Äpfel fallen auf Papas Kopf. Es ist Winter. Der Apfelbaum ist mit Schnee bedeckt. Peppa und Schorsch kommen zum Spielen. Hallo, Baum. Hast du vielleicht einen leckeren Apfel für mich? Im Winter wachsen keine Äpfel am Baum, Peppa. Vielleicht ist noch einer übrig geblieben. Tja, ich könnte den Baum ja ein bisschen schütteln und mal schauen, was dabei runterfällt. Der ganze Schnee ist auf Papawutz gefallen. Ich sollte inzwischen wissen, dass man diesen Baum nicht schüttelt. Nanu, es gibt keine Blätter und keine Äpfel. Keine Sorge, Peppa. … Hallo, Mama Wutz. Sind Sie bereit, Ihren perfekten Tag anzutreten? Ja, ich glaube schon. Aber was genau passiert denn da? Oh, viele herrliche Dinge. Wie wäre es mit einer Massage? Lack für die Fingernägel? Oder Sie entspannen bei einer Gesichts-Packung? Oh, das klingt ja alles herrlich. Müssen wir das denn auch machen, Papa? Nein, Peppa. Wir machen uns unseren eigenen perfekten Tag. Oh, super! Tschüss, Mama. Dann bis später. Und wohin gehen wir für unseren perfekten Tag, Papa? Hm, keine Ahnung. Hier gibt's nur Geschäfte und noch mehr Geschäfte und Eine fahrende Zaubertreppe! Das, Peppa, … Hallo zusammen, ich arbeite hier an neuen Pflanzen. Wow! Ja, Schmetterlinge und Bienen bringen Blütenpollen von einer Blume zur nächsten. Die Blumen bilden dann Samen, aus denen neue Blumen wachsen. Mmmh, die Blume hier riecht köstlich. Oh, diese hübsche Blume hier riecht nach gar nichts. Wenn ich die eine mit Pollen von der anderen bestäube, dann wird aus den Samen eine Blume, die gut riecht und gut aussieht. Mmmh, die duftet wunderbar. Sowas kann man auch mit Gemüse machen. Diese kleine leckere Möhre zusammen mit dieser großen nicht so leckeren Möhre große, leckere Möhre. Also, nein, … abzuschlagen. Boah, sie hat den Ball mit einem Schlag ins Loch getroffen. Ja, sowas nennt man ein Ass. Respekt. Opa, hast du auch schon mal ein Ass geschlagen? Nein, leider noch nie. Nur nicht aufgeben, alter Knabe. Wer weiß, irgendwann wird es schon klappen. Tschüss. Kann ich es auch mal probieren? Natürlich, Peppa. Weißt du noch, was du tun musst? Ja, man nimmt einen Ball. Einen Golfball. Und einen Stock. Einen Golfschläger. schlägt man den Ball. Oh, er ist nicht sehr weit geflogen. Jetzt ist Schorsch mal dran. Und denkt dran, ihr habt so viele Schläge, wie ihr wollt. Achtung, fertig, … Leute mögen eben keine Erdbeeren. Ihr habt ja ordentlich Erdbeeren gepflückt. Wo ist der Ausgang? Direkt hier entlang, durch den Hofladen. Was verkaufen Sie in Ihrem Hofladen, Frau Mümmel? Erdbeerkuchen, Erdbeerkekse, Erdbeerquark, Erdbeersaft, Erdbeergelee, Erdbeer auch was ohne Erdbeeren? Äh, nein. Ich glaube, wir hatten genug Erdbeeren für heute. Vielen Dank. Komisch, nie will jemand was im Laden kaufen. Frau Mümmel, schauen Sie mal, wie viele Erdbeeren wir gepflückt haben. Gut gemacht, Peppa und Schorsch. Daraus kochen wir Erdbeermarmelade. Peppa und Schorsch lieben Erdbeeren. Alle … Tier lebt im Wasser. Ist das hier ein Wal? Oder ein Hai? Ihr werdet es gleich sehen. Dann werft mal einen Blick ins Wasser. Ich kann da überhaupt nichts sehen. Ich glaube, da ist niemand drin. Wartet, wenn ihr genau hinschaut, könnt ihr es auch sehen. Krokodil! Hallo, ich bin Frau Krokodil. Ich passe hier auf die Pinguine auf. Oh, Pinguine! Sind sie nicht niedlich? Und jetzt werden sie gefüttert. Pinguine fressen gern Fisch. Oh! Ich finde Pinguine können ganz schön gut fangen. Und watscheln. Und sie schwimmen gern. Wenn ihr durch die Glasscheibe guckt, seht ihr, wie gut die Pinguine tauchen … Pingui. Es war einmal. Peppa und Schorsch schauen sich Märchenbücher an. Guck mal, Schorsch. Die Geschichten hier drin sind richtig spannend. Da sind drei Feen und drei Bären, die nicht aufhören können, Brei zu essen, und ein böser Wolf, der die Großmutter schnappen will. Oh. Keine Sorge, Schorsch. Märchen haben eigentlich immer ein gutes Ende. Ich wünschte, wir wären in einer Märchengeschichte. Schorsch, wir müssen jetzt los. Erleben wir jetzt eine Märchengeschichte? Ja, wir fahren zu Oma und Opa Wutz zum Mittagessen. Aber das ist nicht märchenhaft. Doch, es gibt Kartoffeln. Können wir … paar Vögel kommen angeflogen. Du musst gut aufpassen, dass sie nicht die Samen auffressen. Husch, husch, fliegt schnell weg, ihr Vögel. Hier ist das Wasser. Papa hat die Vögel weggescheucht. Hoho, Papa Wutz sieht auch aus wie eine Vogelscheuche. Peppa, Schorsch, kommt baden. Oh, aber was ist, wenn die Vögel zurückkommen? Keine Sorge, Peppa. Ich passe auf, dass die Vögel die Samen nicht futtern. Dankeschön, Papa. Viel Glück, Papa Wutz. Wir sehen uns morgen. Tschüss. Das tut gut. Papa, du musst doch die Vogelscheuche sein. Was? Oh. Husch, husch, freche Vögel. Genau. Bleib da bitte stehen, … Peppa? Ich habe mir für meinen Garten auch einen Wunschbrunnen und Gartenzwerge gewünscht. Sowas? Da können wir, glaube ich, was machen. Peppa und Schorsch werden nach Hause gefahren. Mama, Papa, ich hatte einen Wunsch und er ist in Erfüllung gegangen. Wirklich? Was hast du dir gewünscht, Peppa? Haufenweise Gartenzwerge und einen Wunschbrunnen für den Garten. Äh, Opa Wutz, ich glaube nicht, dass wir dafür Platz haben. Unsinn. Ihr habt doch hier eine Menge Platz. Äh, ja, es sieht wohl so aus. Peppa und Schorsch lieben Gartenzwerge und Wunschbrunnen. Alle lieben Gartenzwerge und Wunschbrunnen.",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.17309697601668406,
-  "vocv": 2
+  "src": "auto"
  },
  "oFj_fh2omEQ": {
   "channel": "Peppa Pig Deutsch - Offizieller Kanal",
@@ -31495,7 +32139,7 @@
  "MBPdee1r7CI": {
   "channel": "German Stories for Beginners",
   "lang": "de",
-  "checked": "2026-11-24T17:22:49+00:00",
+  "checked": "2026-12-01T02:33:23+00:00",
   "title": "Understand Spoken German with This Simple Cinema Story (A1)",
   "duration": 935,
   "published": "20261015",
@@ -31517,28 +32161,28 @@
     17
    ],
    [
-    "film",
-    "Der Film beginnt um 7 Uhr.",
-    259,
-    265,
-    5.23,
+    "sitzt",
+    "Anna sitzt neben Lisa. Anna sitzt next to Lisa.",
+    274,
+    288,
+    4.9,
+    12
+   ],
+   [
+    "kleine",
+    "Dann bringen sie eine kleine Geburtstagstorte.",
+    445,
+    451,
+    4.94,
+    11
+   ],
+   [
+    "freundin",
+    "ihrer Freundin Lisa. In the morning, gets a message from her",
+    51,
+    65,
+    4.99,
     9
-   ],
-   [
-    "freunde",
-    "Ihre Freunde kommen in den Kinosaal.",
-    396,
-    403,
-    5.18,
-    8
-   ],
-   [
-    "bekommt",
-    "Am Morgen bekommt sie eine Nachricht von",
-    49,
-    56,
-    5.1,
-    8
    ],
    [
     "anna",
@@ -31546,7 +32190,7 @@
     0,
     6,
     4.65,
-    59
+    60
    ],
    [
     "lisa",
@@ -31586,22 +32230,22 @@
     228,
     234,
     4.09,
-    4
+    5
    ],
    [
-    "umschlag",
-    "Lisa gibt Anna einen kleinen Umschlag.",
-    106,
-    112,
-    3.68,
-    4
+    "bunte",
+    "Vor dem Kino hängen bunte Filmplakate.",
+    210,
+    216,
+    4.06,
+    3
    ],
    [
-    "geniesst",
-    "",
-    0,
-    0,
-    4.12,
+    "überrascht",
+    "Anna schaut überrascht nach unten. Anna looks down in surprise.",
+    323,
+    339,
+    4.06,
     3
    ],
    [
@@ -31653,29 +32297,29 @@
     5
    ],
    [
+    "umschlag",
+    "Lisa gibt Anna einen kleinen Umschlag.",
+    106,
+    112,
+    2.78,
+    4
+   ],
+   [
     "geburtstagslied",
     "Sie singen ein Geburtstagslied. They sing a birthday song.",
     413,
     426,
     2.03,
     4
-   ],
-   [
-    "pustet",
-    "Anna pustet die Kerzen aus. Anna blows out the candles.",
-    463,
-    478,
-    2.9,
-    3
    ]
   ],
   "kx": [
    [
-    "sitzt",
-    "Anna sitzt neben Lisa. Anna sitzt next to Lisa.",
-    274,
-    288,
-    4.81,
+    "bekommt",
+    "Am Morgen bekommt sie eine Nachricht von",
+    49,
+    56,
+    5.42,
     8
    ],
    [
@@ -31687,6 +32331,70 @@
     7
    ],
    [
+    "sagt",
+    "Wir gehen heute zusammen ins Kino, sagt",
+    155,
+    163,
+    5.68,
+    6
+   ],
+   [
+    "gehen",
+    "Wir gehen heute zusammen ins Kino, sagt",
+    155,
+    163,
+    5.65,
+    6
+   ],
+   [
+    "plötzlich",
+    "Plötzlich hört Anna ein leises Wimmern.",
+    287,
+    294,
+    5.01,
+    6
+   ],
+   [
+    "freut",
+    "Anna freut sich sehr. über das Geschenk.",
+    138,
+    145,
+    4.92,
+    6
+   ],
+   [
+    "film",
+    "Der Film beginnt um 7 Uhr.",
+    259,
+    265,
+    4.37,
+    9
+   ],
+   [
+    "freunde",
+    "Ihre Freunde kommen in den Kinosaal.",
+    396,
+    403,
+    4.71,
+    8
+   ],
+   [
+    "beginnt",
+    "Der Film beginnt um 7 Uhr.",
+    259,
+    265,
+    4.69,
+    7
+   ],
+   [
+    "hängen",
+    "Vor dem Kino hängen bunte Filmplakate.",
+    210,
+    216,
+    4.6,
+    6
+   ],
+   [
     "geschenk",
     "Anna freut sich sehr. über das Geschenk.",
     138,
@@ -31695,35 +32403,59 @@
     6
    ],
    [
-    "freut",
-    "Anna freut sich sehr. über das Geschenk.",
-    138,
-    145,
-    4.75,
-    4
+    "singen",
+    "Sie singen ein Geburtstagslied. They sing a birthday song.",
+    413,
+    426,
+    4.56,
+    5
    ],
    [
-    "bunte",
-    "Vor dem Kino hängen bunte Filmplakate.",
-    210,
+    "come",
+    "Sly the lights come on. Plötzlich geht das Licht an.",
+    387,
+    397,
+    3.85,
+    3
+   ],
+   [
+    "they",
+    "They buy popcorn and two colas.",
+    234,
+    245,
+    3.83,
+    3
+   ],
+   [
+    "friends",
+    "In the afternoon, the friends meet.",
+    95,
+    103,
+    3.75,
+    3
+   ],
+   [
+    "she",
+    "She turns 22 years old. Sie wird 22 Jahre alt.",
+    39,
+    49,
+    3.74,
+    3
+   ],
+   [
+    "movie",
+    "Colorful Movie Posters Hang outside the",
     216,
-    4.06,
+    222,
+    3.73,
     3
    ],
    [
-    "zettel",
-    "Am Halsband hängt ein roter Zettel.",
-    338,
-    344,
-    4.06,
-    3
-   ],
-   [
-    "leises",
-    "Plötzlich hört Anna ein leises Wimmern.",
-    287,
-    294,
-    3.31,
+    "kerzen",
+    "Anna pustet die Kerzen aus. Anna blows out the candles.",
+    463,
+    478,
+    3.69,
     3
    ],
    [
@@ -31732,6 +32464,62 @@
     338,
     344,
     3.27,
+    3
+   ],
+   [
+    "pustet",
+    "Anna pustet die Kerzen aus. Anna blows out the candles.",
+    463,
+    478,
+    3.07,
+    3
+   ],
+   [
+    "surprise",
+    "Get ready for a heartwming surprise.",
+    5,
+    10,
+    3.05,
+    3
+   ],
+   [
+    "today",
+    "Anna has a birthday today. Anna hat heute Geburtstag.",
+    25,
+    34,
+    3.56,
+    2
+   ],
+   [
+    "ready",
+    "Get ready for a heartwming surprise.",
+    5,
+    10,
+    3.47,
+    2
+   ],
+   [
+    "ticket",
+    "Cinema ticket inside. Darin liegt eine Kinokarte.",
+    129,
+    138,
+    3.46,
+    2
+   ],
+   [
+    "begin",
+    "begin. Im",
+    13,
+    20,
+    2.93,
+    3
+   ],
+   [
+    "zettel",
+    "Am Halsband hängt ein roter Zettel.",
+    338,
+    344,
+    2.85,
     3
    ],
    [
@@ -31749,14 +32537,31 @@
     459,
     2.51,
     3
+   ],
+   [
+    "filmplakate",
+    "Vor dem Kino hängen bunte Filmplakate.",
+    210,
+    216,
+    2.04,
+    3
+   ],
+   [
+    "nanna",
+    "Nanna schaut überrascht nach unten. Am Halsband hängt ein roter Zettel.",
+    332,
+    344,
+    2.31,
+    2
    ]
   ],
+  "kxv": 2,
+  "voc": 0.1801980198019802,
+  "vocv": 2,
   "tx": "What when Anna finds a mysterious message at the cinema on her birthday? Get ready for a heartwming surprise. Watch till the end and test your German with our A1 quiz. Are you ready? Let's begin. Im at the cinema Anna hat heute Geburtstag. Anna has a birthday today. Anna hat heute Geburtstag. Sie wird 22 Jahre alt. She turns 22 years old. Sie wird 22 Jahre alt. Am Morgen bekommt sie eine Nachricht von ihrer Freundin Lisa. In the morning, gets a message from her friend Lisa. Am Morgen bekommt sie eine Nachricht von ihrer Freundin Lisa. Lisa hat eine große Überraschung für sie. Lisa has a big … Lisa hat eine große Überraschung für sie. Am Nachmittag treffen sich die Freundinnen. In the afternoon, the friends meet. Am Nachmittag treffen sich die Freundinnen. Lisa gibt Anna einen kleinen Umschlag. Lisa gives Anna a small envelope. Lisa gibt Anna einen kleinen Umschlag. Darin liegt eine Kinokarte. Cinema ticket inside. Darin liegt eine Kinokarte. Anna freut sich sehr. über das Geschenk. Anna is very happy about the gift. Anna freut sich sehr über das Geschenk. Wir gehen heute zusammen ins Kino, sagt Lisa. We are going to the cinema together today, s Lisa. Wir gehen heute zusammen … Lisa. Anna umarmt ihre Freundin. Anna hugs her friend. Anna umarmt ihre Freundin. Am Abend fahren sie mit dem Bus in die Stadt. Am Abend fahren sie mit dem Bus in die Stadt. Vor dem Kino hängen bunte Filmplakate. Colorful Movie Posters Hang outside the cinema. Vor dem Kino hängen bunte Filmplakate. Sie kaufen Popcorn und zwei Cola. They buy popcorn and two colas. Sie kaufen Popcorn und zwei Cola. Dann suchen Sie ihren Kinosaal. Cinema Hall. Dann suchen Sie ihren Kinosaal. Der Film beginnt um 7 Uhr. Movie starts at 7 o Der Film beginnt um 7 Uhr. Anna sitzt neben Lisa. Anna sitzt next to … neben Lisa. Plötzlich hört Anna ein leises Wimmern. Suddenly Anna hears a quiet wimper. Plötzlich hört Anna ein leises Wimmern. Ein kleiner Hund sitzt unter ihrem Sitz. Little seat. Ein kleiner Hund sitzt unter ihrem Sitz. Anna schaut überrascht nach unten. Anna looks down in surprise. Nanna schaut überrascht nach unten. Am Halsband hängt ein roter Zettel. A red note from its color. Im Halsband hängt ein roter Zettel. Anna liest die Nachricht. Anna reads the message. Anna lie. Alles Gute zum Geburtstag, Anna. Happy birthday, Anna. Alles Gute zum Geburtstag, Anna. Plötzlich geht das Licht … lights come on. Plötzlich geht das Licht an. Ihre Freunde kommen in den Kinosaal. Her friends come into the cinema hall. Ihre Freunde kommen in den Kinosaal. Sie singen ein Geburtstagslied. They sing a birthday song. Sie singen ein Geburtstagslied. Anna lacht und bekommt Tränen in die Augen. Anna laughs andars come to her eyes. Nanna lacht und bekommt Tränen in die Augen. Dann bringen sie eine kleine Geburtstagstorte. Then they bring a small birthday cake. Dann bringen sie eine kleine Geburtstagstorte. Anna pustet die Kerzen aus. Anna blows out the candles. Anna pustet die Kerzen aus. Sie … etwas ganz besonderes. She makes a very special wish. Sie wünscht sich etwas ganz besonderes. Danach beginnt der Film. After that, the movie begins. Danach beginnt der Film. Anna genießt den schönsten Geburtstag ihres Lebens. Anna enjoys the best birthday life. Anna genießt den schönsten Geburtstag ihres Lebens. Am Ende umarmt sie alle ihre Freunde. The end she hugs all her friends. Am Ende umarmt sie alle ihre Freunde. Das vergesse ich niemals, sagt Anna glücklich. I will never forget Anna happily. Das vergesse ich niemals, sagt Anna glücklich. Geritorino. Anna hat heute Geburtstag. Sie … Morgen bekommt sie eine Nachricht von ihrer Freundin Lisa. Lisa hat eine große Überraschung für sie. Am Nachmittag treffen sich die Freundinnen. Lisa gibt Anna einen kleinen Umschlag. Darin liegt eine Kinokarte. Anna freut sich sehr über das Geschenk. Wir gehen heute zusammen ins Kino, sagt Lisa. Anna umarmt ihre Freundin. Am Abend fahren sie mit dem Bus in die Stadt. Vor dem Kino hängen bunte Filmplakate. Sie kaufen Popcorn und zwei Cola. Dann suchen Sie ihren Kinosaal. Der Film Beginn g um 7 Uhr. Anna sitzt neben Lisa. Plötzlich hört Anna ein leises Wimmern. Ein kleiner Hund sitzt unter … Anna schaut überrascht nach unten. Am Halsband hängt ein roter Zettel. Anna liest die Nachricht. Alles Gute zum Geburtstag, Anna. Plötzlich geht das Licht an. Ihre Freunde kommen in den Kinosaal. Sie singen ein Geburtstagslied. Anna lacht und bekommt Tränen in die Augen. Dann bringen sie eine kleine Geburtstagstorte. Anna pustet die Kerzen aus. Sie wünscht sich etwas ganz besonderes. Danach beginnt der Film. Anna genießt den schönsten Geburtstag ihres Lebens. Am Ende umarmt sie alle ihre Freunde. \"Das vergesse ich niemals\", sagt Anna glücklich. Now it's time for a short Gter style German … understanding of the story and see how much you remember. Good luck and let's begin. Erste Multiple Choice. Wie alt wird Anna? A 20 Jahre, B 22 Jahre. C 25 Jahre. Zweite, richtig oder falsch? Lisa schenkt Anna eine Kinokarte. A richtig, B falsch. Dritte. Was kaufen Anna und Lisa im Kino? A Eis und Wasser. B Popcorn und Cola. C Kuchen und Kaffee. Vierte. Ergänze den Satz. Der Film beginnt um Uhr. A 6 B 7 C 8. Fünfte. Wo sitzt der kleine Hund? A unter Annas Sitz. B draußen vor den Kino. C zu Hause bei Lisa. Sechste Wortschatz. Was bedeutet der Umschlag auf Englisch? A Envel, B Ticket C … Was passiert zuerst? A. Anna bekommt eine Nachricht von Lisa. B. Anna sieht den kleinen Hund im Kino. C. Die Freunde singen ein Geburtstagslied. Achte Grammatik. Wähle den richtigen Satz. Ana freut sich über das Geschenk. B Anna freuen sich über das Geschenk. C. Anna freue sich über das Geschenk. Neunte. Warum bekommt Anna Tränen in die Augen? A, sie hat Angst vor dem Film. B, sie ist gerührt und glücklich über die Überraschung. C. Sie hat ihre Kinokarte verloren. Zehnte persönliche Antwort: Was machst du am liebsten im Kino? A, ich sehe einen Film. B, ich esse Popcorn. C, ich treffe Freunde.",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.17933130699088146,
-  "vocv": 2
+  "src": "auto"
  },
  "Ex-ZSGR_Wac": {
   "channel": "Peppa Pig Deutsch - Offizieller Kanal",
@@ -38499,7 +39304,7 @@
  "VeUqRUTonXo": {
   "channel": "Chill German",
   "lang": "de",
-  "checked": "2026-11-24T18:13:43+00:00",
+  "checked": "2026-12-01T02:16:35+00:00",
   "title": "Vlog auf Deutsch: normales Leben, Essen, Reisen, Arbeit / A2 German Learning Video",
   "duration": 1417,
   "published": "20260704",
@@ -38517,8 +39322,16 @@
     "jeden Tag dieser Woche einen kleinen",
     32,
     41,
-    5.69,
-    21
+    5.16,
+    24
+   ],
+   [
+    "video",
+    "anderen Video noch mehr drüber. ",
+    106,
+    117,
+    5.13,
+    20
    ],
    [
     "bisschen",
@@ -38529,36 +39342,28 @@
     18
    ],
    [
-    "video",
-    "anderen Video noch mehr drüber. ",
-    106,
-    117,
-    5.13,
-    14
-   ],
-   [
-    "arbeit",
+    "muss",
     "muss ein bisschen mit der Arbeit",
     82,
     90,
-    5.57,
-    11
+    5.78,
+    17
    ],
    [
-    "ungefähr",
-    "aber ich habe nur ungefähr die Hälfte",
-    988,
-    995,
-    4.7,
-    5
+    "dinge",
+    "ein paar Dinge für das Frühstück morgen",
+    289,
+    296,
+    4.49,
+    8
    ],
    [
-    "donnerstag",
-    "Donnerstag morgen, aber ich spreche über",
-    333,
-    341,
-    4.65,
-    5
+    "anrufen",
+    "aufgehäuft und es war viel Anrufen und",
+    444,
+    453,
+    4.29,
+    8
    ],
    [
     "lösen",
@@ -38566,15 +39371,15 @@
     279,
     288,
     4.63,
-    5
+    6
    ],
    [
-    "freue",
-    "mir passiert ist. Ich freue mich darauf,",
-    40,
-    48,
-    4.61,
-    5
+    "nächsten",
+    "nächsten Monats los. Und dann sind wir",
+    862,
+    870,
+    4.55,
+    6
    ],
    [
     "krankenkasse",
@@ -38585,11 +39390,11 @@
     4
    ],
    [
-    "verbracht",
-    "Vormittag damit verbracht, meine Endokrinologin anzurufen,",
-    378,
-    389,
-    4.18,
+    "angekommen",
+    "angekommen. Sie sind an die falsche",
+    715,
+    720,
+    4.09,
     3
    ],
    [
@@ -38609,36 +39414,36 @@
     3
    ],
    [
-    "dragons",
-    "and Dragons zu finden. Wir waren ein",
-    828,
-    835,
-    3.3,
+    "arbeit",
+    "muss ein bisschen mit der Arbeit",
+    82,
+    90,
+    3.16,
+    11
+   ],
+   [
+    "letzten",
+    "letzten zwei Wochen nicht hier in Nazaré",
+    89,
+    95,
+    3.58,
     4
    ],
    [
-    "anzurufen",
-    "Endokrinologin anzurufen, meine Apotheke anzurufen und den ganzen",
-    381,
-    392,
-    3.53,
-    3
+    "frühstück",
+    "ein paar Dinge für das Frühstück morgen",
+    289,
+    296,
+    3.57,
+    4
    ],
    [
-    "pit",
-    "angefangen haben, The Pit. Die gefällt uns beiden sehr gut und wir",
-    183,
-    195,
-    3.23,
-    3
-   ],
-   [
-    "schmetterlinge",
-    "beide separat draußen Schmetterlinge gefunden haben. Also, tote",
-    1148,
-    1159,
-    3.59,
-    2
+    "hause",
+    "sind einfach nie bei uns zu Hause",
+    712,
+    718,
+    3.56,
+    4
    ],
    [
     "palina",
@@ -38657,30 +39462,38 @@
     5
    ],
    [
-    "dungeons",
-    "oder in der Umgebung Leute für Dungeons",
-    825,
-    833,
-    2.94,
-    4
-   ],
-   [
     "paulina",
     "Frühstück gemacht und Paulina ist danach",
     345,
     354,
     2.92,
     4
+   ],
+   [
+    "vlog",
+    "einem neuen Wochen Vlog. Ich zeige euch",
+    26,
+    37,
+    2.64,
+    3
    ]
   ],
   "kx": [
    [
-    "euch",
-    "einem neuen Wochen Vlog. Ich zeige euch",
-    26,
-    37,
-    5.71,
-    9
+    "gegangen",
+    "Kunstgeschäft gegangen. Das ist jetzt hier nicht so interessant, das habt ihr",
+    223,
+    232,
+    5.65,
+    12
+   ],
+   [
+    "unserer",
+    "Problem im System mit unserer Adresse",
+    701,
+    707,
+    5.43,
+    11
    ],
    [
     "uhr",
@@ -38691,6 +39504,62 @@
     9
    ],
    [
+    "paar",
+    "Serie, die wir vor ein paar Tagen",
+    180,
+    188,
+    5.56,
+    9
+   ],
+   [
+    "arbeiten",
+    "ganzen Tag über arbeiten. Das wird für euch, für diesen Vlog,",
+    899,
+    910,
+    5.4,
+    9
+   ],
+   [
+    "gestern",
+    "Wir haben gestern Abend nicht mehr",
+    323,
+    328,
+    5.15,
+    9
+   ],
+   [
+    "ungefähr",
+    "aber ich habe nur ungefähr die Hälfte",
+    988,
+    995,
+    4.7,
+    5
+   ],
+   [
+    "donnerstag",
+    "Donnerstag morgen, aber ich spreche über",
+    333,
+    341,
+    4.65,
+    5
+   ],
+   [
+    "funktioniert",
+    "Deutschland funktioniert. Es funktioniert halbwegs.",
+    401,
+    410,
+    4.51,
+    5
+   ],
+   [
+    "mag",
+    "Der Algorithmus von YouTube mag das",
+    605,
+    611,
+    4.7,
+    4
+   ],
+   [
     "abends",
     "abends und das reicht für heute. Ich",
     77,
@@ -38699,11 +39568,11 @@
     4
    ],
    [
-    "gearbeitet",
-    "und gearbeitet. Damit habe ich heute Vormittag um 11, 12",
-    65,
-    78,
-    4.66,
+    "verbracht",
+    "Vormittag damit verbracht, meine Endokrinologin anzurufen,",
+    378,
+    389,
+    4.42,
     4
    ],
    [
@@ -38715,12 +39584,76 @@
     2
    ],
    [
+    "erledigen",
+    "erledigen und dafür muss ich ein",
+    1087,
+    1093,
+    4.17,
+    2
+   ],
+   [
+    "veröffentlichen",
+    "Patreon bekommt. Das veröffentlichen wir nirgendwo anders. Und ihr bekommt auch",
+    570,
+    581,
+    4.17,
+    2
+   ],
+   [
     "drum",
     "am Donnerstag, drum kümmern. Da hört ihr dann heute Abend in diesem",
     474,
     484,
     4.16,
     2
+   ],
+   [
+    "vorzubereiten",
+    "mich darauf vorzubereiten. Und hoffentlich geht das dann Anfang",
+    857,
+    867,
+    4.13,
+    2
+   ],
+   [
+    "buch",
+    "noch zwei, drei Kapitel in dem Buch",
+    637,
+    644,
+    4.07,
+    2
+   ],
+   [
+    "dragons",
+    "and Dragons zu finden. Wir waren ein",
+    828,
+    835,
+    3.3,
+    4
+   ],
+   [
+    "dungeons",
+    "oder in der Umgebung Leute für Dungeons",
+    825,
+    833,
+    3.06,
+    4
+   ],
+   [
+    "gespannt",
+    "auch ganz gespannt sind, mit uns",
+    844,
+    850,
+    3.45,
+    3
+   ],
+   [
+    "pit",
+    "angefangen haben, The Pit. Die gefällt uns beiden sehr gut und wir",
+    183,
+    195,
+    3.23,
+    3
    ],
    [
     "jam",
@@ -38731,36 +39664,69 @@
     2
    ],
    [
-    "sushi",
-    "neuen Personen hier in Nazaré für Sushi",
-    814,
-    822,
-    3.59,
-    1
+    "avocados",
+    "konnte aber keine Avocados finden, zumindest keine guten. Und deswegen bin",
+    1126,
+    1135,
+    3.24,
+    2
    ],
    [
-    "vlog",
-    "einem neuen Wochen Vlog. Ich zeige euch",
-    26,
-    37,
-    2.64,
+    "strand",
+    "mit Kisa zum Strand gefahren. Ich konnte leider nicht mitkommen. Ich",
+    349,
+    360,
+    2.57,
     3
    ],
    [
-    "übersetze",
-    "Ich übersetze ja beruflich und habe dann",
-    634,
-    641,
-    2.85,
+    "verantwortungsbewusster",
+    "bisschen verantwortungsbewusster sein. Das heißt natürlich nicht, dass Palina",
+    1089,
+    1099,
+    2.92,
     2
+   ],
+   [
+    "eltern",
+    "Wir haben momentan auch Palinas Eltern",
+    132,
+    138,
+    2.53,
+    2
+   ],
+   [
+    "hormonbehandlung",
+    "für meine Hormonbehandlung. Das heißt, ich habe gestern den ganzen",
+    373,
+    382,
+    2.11,
+    2
+   ],
+   [
+    "lieblingsessen",
+    "eines unserer Lieblingsessen, Tuna Tatar",
+    1196,
+    1204,
+    2.87,
+    1
+   ],
+   [
+    "spass",
+    "",
+    0,
+    0,
+    2.84,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.07679603633360858,
+  "vocv": 2,
   "tx": "Hallo und herzlich willkommen zu einer neuen Folge von Chill German. Mein Name ist Jam. Ich spreche langsam und ihr lernt schnell. Willkommen zu einem neuen Wochen Vlog. Ich zeige euch jeden Tag dieser Woche einen kleinen Teil des Tages und ich erzähle euch, was mir passiert ist. Ich freue mich darauf, diese Tage mit euch zu teilen. Bis morgen. Heute ist Montag und heute war ein reiner Arbeitstag. Ich habe genau dort auf der Couch gesessen und gearbeitet. Damit habe ich heute Vormittag um 11, 12 Uhr angefangen und jetzt ist es 10 Uhr abends und das reicht für heute. Ich muss ein bisschen mit … einen Tagesvlog gedreht. Das heißt, ihr habt dieses Video wahrscheinlich schon längst gesehen. Wenn ihr es gesehen habt, dann wisst ihr, dass wir heute für ein paar Stunden in Leer waren. Ich hatte einen Termin, um mein Gesicht lasern zu lassen. Und wir sind hinterher noch in ein Kunstgeschäft gegangen. Das ist jetzt hier nicht so interessant, das habt ihr schon gesehen. Ich bin gerade mit Kisa draußen gewesen in der Nacht im Dunkeln. Wir sind ein bisschen umher gelaufen, haben die Gegend beschnüffelt, ein paar Katzen getroffen und einen anderen Hund angeschrien. Oder zumindest hat Kisa das … Ich konnte leider nicht mitkommen. Ich musste mich nämlich um einige Dinge kümmern. Und ein großes dieser Dinge ist immer noch meine Krankenversicherung. Um genau zu sein, meine Krankenversicherung für meine Hormonbehandlung. Das heißt, ich habe gestern den ganzen Vormittag damit verbracht, meine Endokrinologin anzurufen, meine Apotheke anzurufen und den ganzen Kram zu klären. Paulina und ich haben vor, demnächst ein Video über dieses Thema zu machen, über meine Hormonbehandlung und meine Erfahrungen damit, wie das in Deutschland funktioniert. Es funktioniert halbwegs. Es gibt Dinge, … Die sind auch, glaube ich, ganz gut geworden und ich freue mich schon darauf, dass ihr sie sehen könnt. Ich weiß jetzt nicht genau, in welcher Reihenfolge die Videos veröffentlicht werden. Vielleicht habt ihr diese Videos schon gesehen, wenn dieses Video herauskommt. Vielleicht ist es etwas, worauf ihr euch in der Zukunft freuen könnt. Auf jeden Fall unterhalte ich mich mit Palina in einem Video über Aberglaube in Deutschland und in Russland. Und das andere Video, das wir gestern noch gefilmt haben, war unser Patreon-exklusives Video. Das könnt ihr also nur auf Patreon diesen Monat sehen. … Videos gedreht haben, habe ich versucht, noch ein bisschen Arbeit zu schaffen. Ich übersetze ja beruflich und habe dann noch zwei, drei Kapitel in dem Buch geschafft, dass ich gerade übersetze. Das ist zwar deutlich weniger, als ich eigentlich gerne pro Tag schaffen würde, aber nach dem ganzen Tag hatte ich einfach keine Energie mehr. Valina hat dann ganz lecker gekocht und dann war ich auch ganz dankbar, dass mir das einen guten Grund gegeben hat, den Tag ein bisschen entspannter zu beenden. Donnerstag war ein weiterer, leider sehr stressiger Tag. Ich musste wieder die erste Hälfte des … dieser Steuersache zum Glück an einem Punkt angekommen, wo wir einigermaßen fertig sind. Es ist zwar noch nicht komplett gelöst, aber zumindest sind alle Dinge, die ich tun kann, fertig. Jetzt müssen wir nur noch warten, bis sie Dinge tun, das Finanzamt und unsere Krankenkasse. Das hat zwar wieder enorm Energie gekostet, aber immerhin ist es jetzt relativ geklärt. Danach habe ich noch ein bisschen gearbeitet, auch wieder nicht ganz so effektiv, wie ich es gerne hätte. Das ist einfach immer ein bisschen schwierig nach so einem Start in den Tag, aber der Abend war dann angenehm. Am Abend haben … Das heißt, ich werde wahrscheinlich den ganzen Tag über arbeiten. Das wird für euch, für diesen Vlog, wahrscheinlich ganz besonders spannend. Freitag war ein ereignisloser Tag. Paulina hat am Vormittag einige Zeit am Strand verbracht. Tschüss. Und ist später am Tag, am frühen Abend zu einem Workout gegangen. Ich habe den ganzen Tag dort in unserem Zimmer auf der Couch verbracht, in unserem Wohnzimmer und habe versucht zu arbeiten. In letzter Zeit tue ich mich mit der Arbeit ein bisschen schwer. Aber jetzt am Freitag hatte ich keine gute Ausrede. Vorher konnte ich immer sagen, ja, … gegangen. Da war ich schon im Reich der Träume. Sie meinte, dass sie ungefähr gegen 2 Uhr nachts schlafen gegangen ist. Ich bin ein bisschen neidisch. Ich möchte eigentlich auch gerne wieder später schlafen gehen. Aber ich muss halt leider die Arbeit erledigen und dafür muss ich ein bisschen verantwortungsbewusster sein. Das heißt natürlich nicht, dass Palina nicht arbeitet. Palina leistet auch ganz ganz viel, aber sie ist einfach bereits ein bisschen verantwortungsbewusster als ich. Sie kriegt das einfach besser auf die Reihe. Samstag war ein weiterer ruhiger Tag. Ich habe, wie in den … Tatar und damit war der Tag dann auch schon mehr oder weniger vorbei. Guten Morgen, wir sind am letzten Tag angekommen. Der Sonntag war eigentlich ein ganz angenehmer Tag. Er war auch anstrengend, aber ich denke, es hat sich gelohnt. Ich bin relativ früh aufgestanden, ungefähr eine Stunde früher als sonst und wollte für Palina Frühstück machen, habe aber gemerkt, dass wir eigentlich nicht wirklich etwas Schönes zu Hause haben. Deshalb bin ich dann zum Supermarkt gegangen und habe ein paar nette Dinge fürs Frühstück besorgt. Palina isst sehr, sehr gerne Datteln mit Bacon. Ich habe das also … gefunden zu haben. Wir fangen dann nächsten Monat tatsächlich an und ich bin die DM. Ich bin total aufgeregt. Ich freue mich unheimlich, endlich wieder spielen zu können. Und das war der Sonntag. Das ging bis relativ spät abends. Ich glaube, Palina und ich sind dann um 2 Uhr nachts schlafen gegangen, ungefähr. Und jetzt sind wir hier am Montagmorgen. Und wir fangen mit der nächsten Woche an. Wir sehen uns im nächsten Video. Ich hoffe, dass euch dieses Video gefallen hat. Und ich hoffe, dass ihr mir unten erzählt, wie eure Woche so aussah. Bis zum nächsten Video. Und bis dahin, Jam out.",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.0690010298661174,
-  "vocv": 2
+  "src": "auto"
  },
  "7A2DbN67eqg": {
   "channel": "Deutsch verstehen",
@@ -47311,7 +48277,7 @@
  "y5c0dTr7K0g": {
   "channel": "Deutsch mit Rieke",
   "lang": "de",
-  "checked": "2026-11-24T22:35:21+00:00",
+  "checked": "2026-12-01T02:09:04+00:00",
   "title": "Deutsche Adjektive mit „-haft“ (B2, C1)",
   "duration": 637,
   "published": "20260531",
@@ -47325,12 +48291,12 @@
   "tokens": 1288,
   "kw": [
    [
-    "bedeutet",
-    "“-haft“ ist also ein Suffix. Das bedeutet, dass es hinten an ein Wort angehängt wird.",
-    16,
-    23,
-    5.09,
-    10
+    "bedeutung",
+    "Aber welche Bedeutung drückt dieses „-haft“ eigentlich aus?",
+    40,
+    45,
+    4.98,
+    11
    ],
    [
     "beispiel",
@@ -47341,28 +48307,28 @@
     9
    ],
    [
-    "bedeutung",
-    "Aber welche Bedeutung drückt dieses „-haft“ eigentlich aus?",
-    40,
-    45,
-    4.98,
+    "kommt",
+    "Das kommt drauf an. Wir schauen uns die drei wichtigsten Bedeutungen an.",
+    44,
+    50,
+    5.71,
     8
    ],
    [
-    "euch",
-    "haben kann. Es wird euch dabei helfen, Adjektive mit “-haft” besser zu verstehen,",
-    5,
-    11,
-    5.71,
-    7
+    "weiteres",
+    "negativ und ein weiteres Beispiel ist “mangelhaft”:",
+    125,
+    130,
+    5.4,
+    6
    ],
    [
-    "haft",
-    "In diesem Video geht es um die verschiedenen Bedeutungen, die das deutsche Suffix „-haft“",
-    0,
-    6,
-    4.33,
-    20
+    "bedeutet",
+    "“-haft“ ist also ein Suffix. Das bedeutet, dass es hinten an ein Wort angehängt wird.",
+    16,
+    23,
+    4.52,
+    10
    ],
    [
     "aussagen",
@@ -47373,11 +48339,11 @@
     5
    ],
    [
-    "weiteres",
-    "negativ und ein weiteres Beispiel ist “mangelhaft”:",
-    125,
-    130,
-    4.74,
+    "katze",
+    "eine Katze, zwei Katzen. Wenn im Plural ein n steht, steht auch vor “haft” ein n: heldenhaft,",
+    369,
+    378,
+    4.49,
     4
    ],
    [
@@ -47387,6 +48353,14 @@
     41,
     4.76,
     3
+   ],
+   [
+    "haft",
+    "In diesem Video geht es um die verschiedenen Bedeutungen, die das deutsche Suffix „-haft“",
+    0,
+    6,
+    3.69,
+    23
    ],
    [
     "verb",
@@ -47405,36 +48379,20 @@
     7
    ],
    [
-    "tante",
-    "- “Seine Tante ist eine sehr schwatzhafte Frau.”",
-    450,
-    455,
-    4.18,
-    2
-   ],
-   [
-    "unsicher",
-    "sondern „riesenhaft“. Wenn ihr unsicher seid, ob ein “n” gesetzt werden muss, hilft euch bei",
-    353,
-    362,
-    4.16,
-    2
+    "schmerzhaft",
+    "Ein weiteres Adjektiv ist “schmerzhaft”: - „Wespenstiche sind viel **schmerzhafter** als Mückenstiche.“",
+    165,
+    174,
+    3.8,
+    3
    ],
    [
     "adjektive",
     "haben kann. Es wird euch dabei helfen, Adjektive mit “-haft” besser zu verstehen,",
     5,
     11,
-    3.08,
-    9
-   ],
-   [
-    "adjektiv",
-    "Wenn wir “-haft” an ein Substantiv oder ein Verb hängen, dann wird aus diesem Wort ein Adjektiv.",
-    22,
-    30,
     3.38,
-    8
+    18
    ],
    [
     "substantiv",
@@ -47442,14 +48400,22 @@
     22,
     30,
     3.21,
+    6
+   ],
+   [
+    "suffix",
+    "In diesem Video geht es um die verschiedenen Bedeutungen, die das deutsche Suffix „-haft“",
+    0,
+    6,
+    3.01,
     5
    ],
    [
-    "glaubhaft",
-    "Es gibt auch noch Adjektive, die ein bisschen anders funktionieren. Zum Beispiel “glaubhaft”:",
-    517,
-    523,
-    3.51,
+    "erschrecken",
+    "von “erschrecken”. Ich sage hier: Unsere Katze erschrickt sehr leicht. Sie hat die Eigenschaft,",
+    421,
+    428,
+    3.57,
     4
    ],
    [
@@ -47477,21 +48443,45 @@
     3
    ],
    [
-    "schreckhaft",
-    "- „Unsere Katze ist extrem schreckhaft. Beim kleinsten",
-    406,
-    412,
-    2.4,
+    "urlaub",
+    "- „Unser Urlaub in Schweden war **traumhaft**.”",
+    229,
+    235,
+    2.72,
     3
    ]
   ],
   "kx": [
+   [
+    "wort",
+    "“-haft“ ist also ein Suffix. Das bedeutet, dass es hinten an ein Wort angehängt wird.",
+    16,
+    23,
+    5.22,
+    6
+   ],
+   [
+    "video",
+    "In diesem Video geht es um die verschiedenen Bedeutungen, die das deutsche Suffix „-haft“",
+    0,
+    6,
+    5.13,
+    6
+   ],
    [
     "vielleicht",
     "auch wenn ihr sie vorher vielleicht noch nie gehört oder gelesen habt.",
     10,
     17,
     5.72,
+    5
+   ],
+   [
+    "sagen",
+    "„-n-“ eingefügt wird. Wir sagen nicht „heldhaft“, sondern „heldenhaft“. Wir sagen nicht „riesehaft“,",
+    344,
+    354,
+    5.68,
     5
    ],
    [
@@ -47503,6 +48493,14 @@
     5
    ],
    [
+    "wichtigsten",
+    "Das kommt drauf an. Wir schauen uns die drei wichtigsten Bedeutungen an.",
+    44,
+    50,
+    5.29,
+    5
+   ],
+   [
     "traum",
     "Traum? Nee. “Traumhaft” bedeutet hier: Der Urlaub war wie ein Traum. Er war so schön,",
     238,
@@ -47511,12 +48509,68 @@
     3
    ],
    [
-    "wichtigsten",
-    "Das kommt drauf an. Wir schauen uns die drei wichtigsten Bedeutungen an.",
-    44,
-    50,
-    4.69,
+    "übersetzung",
+    "- „Deine Übersetzung des Textes ist **fehlerhaft**.“",
+    53,
+    59,
+    4.54,
     3
+   ],
+   [
+    "entschuldigung",
+    "die Adresse nicht gefunden. Was für eine lachhafte Entschuldigung: Er war ja schon zweimal hier!”",
+    556,
+    564,
+    4.28,
+    3
+   ],
+   [
+    "held",
+    "ein Held. Jungenhaft – wie ein Junge, laienhaft – wie ein Laie.",
+    292,
+    299,
+    4.22,
+    3
+   ],
+   [
+    "fehlt",
+    "Das Substantiv ist hier “der Mangel”. Wenn etwas einen Mangel hat, dann fehlt ihm etwas",
+    133,
+    140,
+    4.78,
+    2
+   ],
+   [
+    "bewegt",
+    "- “Er bewegt sich beim Tanzen mit Absicht so **roboterhaft**.”",
+    327,
+    333,
+    4.63,
+    2
+   ],
+   [
+    "meister",
+    "aus “lachen” wird “lachhaft”, aus “Meister” wird “meisterhaft”.",
+    33,
+    41,
+    3.75,
+    3
+   ],
+   [
+    "tante",
+    "- “Seine Tante ist eine sehr schwatzhafte Frau.”",
+    450,
+    455,
+    4.18,
+    2
+   ],
+   [
+    "unsicher",
+    "sondern „riesenhaft“. Wenn ihr unsicher seid, ob ein “n” gesetzt werden muss, hilft euch bei",
+    353,
+    362,
+    4.16,
+    2
    ],
    [
     "sofa",
@@ -47527,12 +48581,28 @@
     2
    ],
    [
-    "übungen",
-    "dort findet ihr Beispielsätze und Übungen, auch mit diesen Adjektiven.",
-    219,
-    226,
-    4.07,
+    "gestrichen",
+    "- “Die Wand wurde sehr **laienhaft** gestrichen.”",
+    318,
+    322,
+    4.14,
     2
+   ],
+   [
+    "geräusch",
+    "Geräusch versteckt sie sich unter dem Sofa.“",
+    411,
+    414,
+    3.93,
+    2
+   ],
+   [
+    "glaubhaft",
+    "Es gibt auch noch Adjektive, die ein bisschen anders funktionieren. Zum Beispiel “glaubhaft”:",
+    517,
+    523,
+    3.51,
+    4
    ],
    [
     "mangelhaft",
@@ -47543,12 +48613,52 @@
     4
    ],
    [
-    "suffix",
-    "In diesem Video geht es um die verschiedenen Bedeutungen, die das deutsche Suffix „-haft“",
-    0,
-    6,
-    3.01,
-    4
+    "vorteilhaft",
+    "Dann haben wir noch das Adjektiv “vorteilhaft”. Das ist mal ein positives Adjektiv:",
+    186,
+    192,
+    3.53,
+    3
+   ],
+   [
+    "fehlerhaft",
+    "Aus “der Fehler” wird zum Beispiel “fehlerhaft”,",
+    29,
+    34,
+    3.47,
+    3
+   ],
+   [
+    "laie",
+    "ein Held. Jungenhaft – wie ein Junge, laienhaft – wie ein Laie.",
+    292,
+    299,
+    3.27,
+    3
+   ],
+   [
+    "plural",
+    "den meisten Wörtern der Plural des Substantivs. Ein Held, zwei Helden, ein Riese, zwei Riesen,",
+    361,
+    370,
+    3.59,
+    2
+   ],
+   [
+    "schwatzen",
+    "Das kommt von dem Verb “schwatzen”. Wenn eine Person schwatzt, dann redet sie sehr viel und",
+    438,
+    445,
+    2.63,
+    3
+   ],
+   [
+    "schreckhaft",
+    "- „Unsere Katze ist extrem schreckhaft. Beim kleinsten",
+    406,
+    412,
+    2.4,
+    3
    ],
    [
     "laienhaft",
@@ -47559,25 +48669,42 @@
     3
    ],
    [
-    "erschrickt",
-    "von “erschrecken”. Ich sage hier: Unsere Katze erschrickt sehr leicht. Sie hat die Eigenschaft,",
-    421,
-    428,
-    2.84,
+    "mangel",
+    "Das Substantiv ist hier “der Mangel”. Wenn etwas einen Mangel hat, dann fehlt ihm etwas",
+    133,
+    140,
+    2.87,
+    2
+   ],
+   [
+    "englischkenntnisse",
+    "- “Seine Englischkenntnisse sind **mangelhaft**.” Das Substantiv ist hier “der Mangel”. Wenn etwas einen Mangel hat, dann fehlt ihm etwas",
+    129,
+    140,
+    2.77,
+    2
+   ],
+   [
+    "rieke",
+    "Wenn ihr Mitglieder von Deutsch mit Rieke seid, schaut im Mitgliederbereich vorbei,",
+    215,
+    220,
+    2.67,
     2
    ]
   ],
+  "kxv": 2,
+  "voc": 0.13121118012422361,
+  "vocv": 2,
   "tx": "In diesem Video geht es um die verschiedenen Bedeutungen, die das deutsche Suffix „-haft“ haben kann. Es wird euch dabei helfen, Adjektive mit “-haft” besser zu verstehen, auch wenn ihr sie vorher vielleicht noch nie gehört oder gelesen habt. “-haft“ ist also ein Suffix. Das bedeutet, dass es hinten an ein Wort angehängt wird. Wenn wir “-haft” an ein Substantiv oder ein Verb hängen, dann wird aus diesem Wort ein Adjektiv. Aus “der Fehler” wird zum Beispiel “fehlerhaft”, aus “lachen” wird “lachhaft”, aus “Meister” wird “meisterhaft”. Aber welche Bedeutung drückt dieses „-haft“ eigentlich aus? … in deiner Übersetzung. “etwas ist X-haft” bedeutet also so viel wie: etwas hat X; etwas ist charakterisiert durch X. X ist eine Eigenschaft von etwas. X ist hier ein Substantiv. Das Suffix “-haft” ist sprachgeschichtlich verwandt mit dem Verb “haften”. “An etwas haften” bedeutet so viel wie “an oder auf etwas kleben oder hängen bleiben”. Wenn etwas an mir haftet, dann kann ich es schwer entfernen. Ich versuche es, aber es klappt nicht. Es geht nicht ab. Im übertragenen Sinn können wir uns vorstellen, dass dieses etwas zu einer Eigenschaft von mir wird, weil ich es nicht entfernen kann. So … sind **mangelhaft**.” Das Substantiv ist hier “der Mangel”. Wenn etwas einen Mangel hat, dann fehlt ihm etwas Wichtiges. In seinen Englischkenntnissen “fehlt” etwas. Vielleicht hat er nur einen sehr kleinen Wortschatz. Vielleicht kennt er die Grammatikregeln nicht. Auf jeden Fall ist sein Englisch nicht gut. Übrigens: „Mangelhaft“ ist auch eine Schulnote, nämlich die Note 5. Wer in einer Prüfung die Note „mangelhaft“ bekommt, hat die Prüfung nicht bestanden. Ein weiteres Adjektiv ist “schmerzhaft”: - „Wespenstiche sind viel **schmerzhafter** als Mückenstiche.“ Wenn etwas schmerzhaft ist, … Es hat Vorteile. Dass der Sohn zwei Sprachen gleichzeitig lernt, ist ein Vorteil für ihn. Es ist gut für ihn. Weitere Adjektive in dieser Gruppe sind zum Beispiel “zweifelhaft”, “dauerhaft”, “lückenhaft”, “ekelhaft” und “ernsthaft”. Wenn ihr Mitglieder von Deutsch mit Rieke seid, schaut im Mitgliederbereich vorbei, dort findet ihr Beispielsätze und Übungen, auch mit diesen Adjektiven. Kommen wir zur zweiten Bedeutung von “-haft”. Schaut mal: - „Unser Urlaub in Schweden war **traumhaft**.” Hier passt meine erste Erklärung von “-haft” nicht. Der Urlaub hatte einen Traum? Nee. “Traumhaft” … was er will.“ Sein Verhalten ist für mich wie ein Rätsel. Ich verstehe es nicht. Oder: - “Hast du schon mal gehört, wie gut Marie Klavier spielen kann?” – “Ja, sie spielt wirklich **meisterhaft**.” Marie spielt wie ein Meister. Also wie jemand, der ein absoluter Profi ist. Das Suffix “-haft” steht in dieser Bedeutung häufig hinter Personenbezeichnungen. Meisterhaft – wie ein Meister. Heldenhaft – wie ein Held. Jungenhaft – wie ein Junge, laienhaft – wie ein Laie. Ein Laie ist jemand, der keine Ausbildung oder kein Fachwissen in einem bestimmten Bereich hat – also das Gegenteil von einem … gemacht. Oder: - “Er bewegt sich beim Tanzen mit Absicht so **roboterhaft**.” Er bewegt sich beim Tanzen wie ein Roboter. Vielleicht ist euch aufgefallen, dass bei manchen Wörtern zwischen dem Substantiv und „-haft“ ein „-n-“ eingefügt wird. Wir sagen nicht „heldhaft“, sondern „heldenhaft“. Wir sagen nicht „riesehaft“, sondern „riesenhaft“. Wenn ihr unsicher seid, ob ein “n” gesetzt werden muss, hilft euch bei den meisten Wörtern der Plural des Substantivs. Ein Held, zwei Helden, ein Riese, zwei Riesen, eine Katze, zwei Katzen. Wenn im Plural ein n steht, steht auch vor “haft” ein n: … im Mitgliederbereich. Kommen wir zur dritten Bedeutung von “-haft”. Hier ist ein Beispiel: - „Unsere Katze ist extrem schreckhaft. Beim kleinsten Geräusch versteckt sie sich unter dem Sofa.“ “Schreckhaft” – dieses Adjektiv kommt von dem Verb “schrecken”. Das ist eine gehobene Form von “erschrecken”. Ich sage hier: Unsere Katze erschrickt sehr leicht. Sie hat die Eigenschaft, leicht und schnell zu erschrecken. Sie muss nur ein leises Geräusch hören, und sofort erschrickt sie und läuft unters Sofa. Oder nehmen wir das Adjektiv “schwatzhaft”. Das kommt von dem Verb “schwatzen”. Wenn eine Person … etwas ist X-haft” bedeutet hier also: Jemand hat die Eigenschaft, X zu tun. Die Person macht X. Es ist typisch für sie, X zu tun. X ist ein Verb. Ein weiteres Beispiel ist hier “zaghaft”. Das kommt von dem Verb “zagen”. Dieses Verb benutzt man heute nur noch sehr, sehr selten, aber das Adjektiv hört man häufiger. - “Er klopfte zaghaft an die Tür.” “Zagen” bedeutet so viel wie “ängstlich und unsicher sein und zögern”. Er klopfte sehr vorsichtig, ängstlich und zögerlich an die Tür. Es gibt nicht so viele Adjektive mit “-haft”, die diese Bedeutung haben. “Schreckhaft” ist eines der … waren so, dass man sie glauben konnte. Die Aussagen hatten diese Eigenschaft. Hier geht es also nicht darum, dass die Aussagen selbst etwas tun, sondern dass man etwas mit ihnen tun kann. Ein weiteres Adjektiv ist hier “lachhaft”: - „Der Handwerker ist schon wieder nicht zum vereinbarten Termin erschienen. Er sagte, er hätte die Adresse nicht gefunden. Was für eine lachhafte Entschuldigung: Er war ja schon zweimal hier!” “Lachhaft” kommt von “lachen”. Eine lachhafte Entschuldigung ist eine Entschuldigung, über die man nur lachen kann, weil sie dumm ist. Ein anderes Wort dafür ist … ich sechs solcher Adjektive erkläre. Im Mitgliederbereich findet ihr natürlich auch wieder Übungen zu diesem Video, könnt euch das Video ohne Werbung anschauen und mehr. Mehr Informationen zur Mitgliedschaft findet ihr auf deutsch-mit-rieke.de/mitglied Wenn euch dieses Video gefallen hat, schaut euch auf jeden Fall mal meine Playlist über die deutschen Präfixe an. Die verlinke ich euch hier. Und wenn ihr Themenwünsche für neue Videos habt, dann schreibt die sehr gerne unten in die Kommentare. Über einen Daumen nach oben freu’ ich mich natürlich auch sehr. Vielen Dank und bis nächste Woche!",
   "gist": "s",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.1279826464208243,
-  "vocv": 2
+  "src": "cc"
  },
  "jqTR73SsJuU": {
   "channel": "Natürlich German",
   "lang": "de",
-  "checked": "2026-11-24T20:31:26+00:00",
+  "checked": "2026-12-01T02:12:51+00:00",
   "title": "Guess the Musical 🎭 // Learn German with Games│Intermediate German",
   "duration": 1160,
   "published": "20220212",
@@ -47591,11 +48718,11 @@
   "tokens": 2028,
   "kw": [
    [
-    "junge",
-    "und dieser junge mann und dieses junge",
-    119,
-    128,
-    5.31,
+    "mann",
+    "sich und es gibt auch einen jungen mann",
+    89,
+    98,
+    5.73,
     21
    ],
    [
@@ -47607,20 +48734,28 @@
     18
    ],
    [
-    "mann",
-    "sich und es gibt auch einen jungen mann",
-    89,
-    98,
-    5.73,
+    "gibt",
+    "einmal gibt es eine gruppe mit",
+    57,
+    65,
+    5.6,
     17
    ],
    [
-    "jungen",
-    "us-amerikanischen jungen leuten und dann gibt es eine gruppe mit",
-    61,
-    71,
-    5.13,
-    13
+    "vater",
+    "wer ihr vater ist es gab immer nur sie",
+    702,
+    711,
+    5.21,
+    16
+   ],
+   [
+    "junge",
+    "und dieser junge mann und dieses junge",
+    119,
+    128,
+    4.7,
+    34
    ],
    [
     "oper",
@@ -47639,19 +48774,11 @@
     9
    ],
    [
-    "amerikanischen",
-    "us-amerikanischen jungen leuten und dann gibt es eine gruppe mit",
-    61,
-    71,
-    4.64,
-    5
-   ],
-   [
-    "hochzeit",
-    "eine junge frau ihre hochzeit steht",
-    687,
-    695,
-    4.48,
+    "passiert",
+    "passiert sie möchte dass das verhindert",
+    167,
+    175,
+    4.78,
     5
    ],
    [
@@ -47660,7 +48787,7 @@
     17,
     25,
     4.01,
-    13
+    15
    ],
    [
     "tagebuch",
@@ -47703,20 +48830,28 @@
     6
    ],
    [
-    "cliff",
-    "lernt der junge cliff auch den kit kat",
-    971,
-    981,
-    3.19,
+    "amerikanischen",
+    "us-amerikanischen jungen leuten und dann gibt es eine gruppe mit",
+    61,
+    71,
+    3.46,
     5
    ],
    [
-    "christin",
-    "gefangen und er sagt zu christin",
-    611,
-    619,
-    3.2,
-    4
+    "leuten",
+    "us-amerikanischen jungen leuten und dann gibt es eine gruppe mit",
+    61,
+    71,
+    3.37,
+    5
+   ],
+   [
+    "schneider",
+    "gehört fräulein schneider und fräulein schneider verlobt sich mit herrn schulz",
+    1011,
+    1024,
+    2.68,
+    5
    ],
    [
     "traualtar",
@@ -47727,38 +48862,86 @@
     3
    ],
    [
-    "verlobungsfeier",
-    "verlobungsfeier und es werden gäste eingeladen und unter",
-    1023,
-    1033,
-    2.02,
+    "toni",
+    "kommt dann auch toni ja so heißt der",
+    305,
+    311,
+    2.17,
+    3
+   ],
+   [
+    "wütend",
+    "maria ist erst total wütend sie ist",
+    310,
+    321,
+    2.96,
     2
    ]
   ],
   "kx": [
+   [
+    "will",
+    "junge frau dass er nur will dass sie ihn",
+    433,
+    440,
+    5.71,
+    15
+   ],
    [
     "drei",
     "drei und in diesem musical geht es um",
     683,
     692,
     5.72,
-    12
+    14
    ],
    [
-    "vater",
-    "wer ihr vater ist es gab immer nur sie",
-    702,
-    711,
-    5.21,
+    "gruppe",
+    "einmal gibt es eine gruppe mit",
+    57,
+    65,
+    4.9,
     11
    ],
    [
-    "schneider",
-    "gehört fräulein schneider und fräulein schneider verlobt sich mit herrn schulz",
-    1011,
-    1024,
-    4.4,
+    "geht",
+    "es geht auch hauptsächlich um einen",
+    48,
+    58,
+    5.65,
+    10
+   ],
+   [
+    "anderen",
+    "sie sagen der anderen person dass sie",
+    144,
+    150,
+    5.0,
+    10
+   ],
+   [
+    "geliebten",
+    "ende will das phantom auch den geliebten",
+    598,
+    608,
+    4.87,
+    10
+   ],
+   [
+    "hochzeit",
+    "eine junge frau ihre hochzeit steht",
+    687,
+    695,
+    4.48,
     5
+   ],
+   [
+    "erzählt",
+    "beobachtet hat und der mann erzählt der",
+    430,
+    438,
+    4.71,
+    4
    ],
    [
     "geist",
@@ -47769,28 +48952,100 @@
     4
    ],
    [
-    "väter",
-    "potenzielle väter zu ihrer hochzeit ein",
-    775,
-    783,
-    4.05,
+    "messer",
+    "bande ein messer und dann hat der bruder",
+    242,
+    249,
+    4.49,
     4
    ],
    [
-    "geliebten",
-    "ende will das phantom auch den geliebten",
-    598,
-    608,
-    4.0,
+    "insel",
+    "auf einer griechischen insel und als die drei potenziellen väter auf",
+    788,
+    800,
+    4.77,
+    3
+   ],
+   [
+    "verhindern",
+    "kampf zu verhindern und er geht zu der",
+    190,
+    199,
+    4.76,
+    3
+   ],
+   [
+    "pension",
+    "einer pension unter also er übernachtet",
+    955,
+    963,
+    3.95,
     4
+   ],
+   [
+    "aufgebracht",
+    "aufgebracht und ganz aufgeregt und er",
+    201,
+    210,
+    3.7,
+    4
+   ],
+   [
+    "bande",
+    "dieser bande aus dieser gruppe aber er",
+    103,
+    110,
+    4.18,
+    3
+   ],
+   [
+    "aufgeregt",
+    "aufgebracht und ganz aufgeregt und er",
+    201,
+    210,
+    3.9,
+    3
+   ],
+   [
+    "kit",
+    "lernt der junge cliff auch den kit kat",
+    971,
+    981,
+    3.82,
+    3
+   ],
+   [
+    "sticht",
+    "bruder nimmt das messer und er sticht er",
+    258,
+    268,
+    3.82,
+    3
+   ],
+   [
+    "cliff",
+    "lernt der junge cliff auch den kit kat",
+    971,
+    981,
+    3.19,
+    5
    ],
    [
     "potenziellen",
     "und als die drei potenziellen väter auf",
     790,
     800,
-    3.56,
-    3
+    3.37,
+    4
+   ],
+   [
+    "christin",
+    "gefangen und er sagt zu christin",
+    611,
+    619,
+    3.2,
+    4
    ],
    [
     "erraten",
@@ -47801,11 +49056,43 @@
     3
    ],
    [
-    "verlobter",
-    "ihr verlobter und dann findet sie das",
-    710,
-    718,
-    2.88,
+    "verlobt",
+    "schneider verlobt sich mit herrn schulz",
+    1015,
+    1024,
+    3.4,
+    3
+   ],
+   [
+    "kristin",
+    "ihnen auch dass kristin die junge frau",
+    537,
+    545,
+    3.26,
+    3
+   ],
+   [
+    "verlobungsfeier",
+    "verlobungsfeier und es werden gäste eingeladen und unter",
+    1023,
+    1033,
+    2.02,
+    2
+   ],
+   [
+    "donner",
+    "donner und die musik oder die lieder die",
+    921,
+    929,
+    2.94,
+    1
+   ],
+   [
+    "spass",
+    "",
+    0,
+    0,
+    2.84,
     1
    ],
    [
@@ -47833,12 +49120,13 @@
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.07692307692307693,
+  "vocv": 2,
   "tx": "hallo heute werden wir musicals erraten also westend oder broadway musicals und ich werde euch die handlung von den musikern erzählen und ihr müsst dann erraten über welches musical ich spreche viel spaß also musical nummer eins spielt in new york city in den 1950 er jahren und ist eine moderne version von romeo und julia von shakespeare es ist also eine liebesgeschichte aber es geht auch hauptsächlich um einen bandenkrieg zwischen zwei gruppen also einmal gibt es eine gruppe mit us-amerikanischen jungen leuten und dann gibt es eine gruppe mit puertoricanischen jungen leuten und das musical … es auch eine art balkon zähne wie aus romeo und julia wo sie sich gegenseitig ihre liebe gestehen ja sie sagen der anderen person dass sie sich verliebt haben es soll auch bald einen offiziellen kampf zwischen diesen zwei gruppen geben also sie wollen sich treffen und dann wollen sie gegeneinander kämpfen aber die junge frau möchte nicht dass das passiert sie möchte dass das verhindert wird dass das gestoppt wird denn ihr eigener bruder ist in einer der gruppen in der gruppe in der bande mit den puertoricanischen leuten und der junge mann in denen die junge frau verliebt ist er versucht … sie gehen aufeinander los sie gehen aufeinander los und dann passiert ist tatsächlich einer der jungen männer stirbt der bruder nimmt das messer und er sticht er sticht den anderen mann von der us amerikanischen gruppe und der stirbt und der der junge verliebte man unsere hauptfigur ist dann auch wieder ganz aufgebracht und er nimmt dann das messer von seinem freund und er sticht den bruder von der jungen frau und dann muss die polizei kommen und die polizei beendet dann die ganze sache die junge frau also maria heißt sie maria erfährt von dem tod ihres bruders und später kommt dann auch … frau verliebt sehr stark verliebt und aber eher er versteckt sich vor ihr zuerst und er naja sie auch ein bisschen irgendwann zeigt er ihr doch seine wahre identität und dann entführt er sie sogar also wenn man jemanden entführt dann nimmt man jemanden mit gegen seinen willen aber die frau geht doch irgendwie freiwillig mit dem man mit mehr oder weniger dann gesteht der mann der frau seine liebe seine liebe zu ihr er sagt ihr dass er in sie verliebt ist und dass er sie auch schon seit längerer zeit beobachtet hat und der mann erzählt der junge frau dass er nur will dass sie ihn auch … alles in einer oper spielt in einer oper in paris und dass die junge frau eine opernsängerin ist und dass der mann auch ein musiker ist ein komponist und ein sänger und der so genannte geist in der oper denn er lebt unter der oper im keller in den katakomben da lebt er und er wird nie von irgendwem in der oper gesehen aber er gibt den leuten die in der oper arbeiten immer weisungen also er sagt ihnen was sie machen sollen und er sagt ihnen auch dass kristin die junge frau in die er verliebt ist dass sie immer die hauptrolle in einer oper spielen sollen denn er ist in ihre stimme und in sie … und ich lasse wohl frei den geliebten oder du gehst und sein geliebter muss sterben aber am ende hat christin mitleid mit dem phantom und christin umarmt das phantom und sie küsst ihn und in dem moment kommen dann auch schon andere leute die das phantom suchen und mitnehmen wollen also leute die das phantom verfolgen und dann sagt das phantom zu christin dass sie schnell gehen sollen mit ihrem geliebten und und ja er er gibt auf er gibt auf er weiß dass er die liebe von kristin nicht erzwingen kann und er gibt auf und er er verlässt die oper und wurde dann nie wieder gesehen und klar dass … in dem tagebuch erzählt die mutter von ihr von diesen drei jungen männern die sie getroffen hat alle ungefähr zur gleichen zeit das heißt alle drei kommen in frage alle drei männer könnten theoretisch der vater von der jungen frau seien und die junge frau wünscht sich doch sehr dass ihr vater bei ihrer hochzeit dabei sein kann und deswegen lädt sie alle drei potenzielle väter zu ihrer hochzeit ein aber sie erzählt ihre mutter davon nichts und die junge frau und ihre mutter leben wie in griechenland auf einer griechischen insel und als die drei potenziellen väter auf die insel kommen und … also die frau die heirat zu dem traualtar führt also wenn man heiratet dann steht der der zukünftige ehemann der bräutigam normalerweise vorne am traualtar und die braut wird von dem vater zu dem traualtar geführt aber sophie kann sich nicht entscheiden wer von den dreien das machen soll und am ende entscheidet sie dass ihr eigentlich egal ist wer von den dreien der echte vater ist und sie entscheidet sich keinen vaterschaftstest zu machen und sie entscheidet ich niemals wirklich herauszufinden wer ihr biologischer vater ist und sie sagt dann ich habe einfach drei väter fertig also die … der junge cliff auch den kit kat club kennen und der kit kat club ist ein kabarett und dort in dem kit kat club lernt er sally kennen sie ist eine englische sängerin die dort arbeitet und die zwei cliff und sally werden dann ein paar sally ist eigentlich der star der show aber später wird sie entlassen er das heißt sie wird gefeiert sie verliert ihren job dort die pension wo sally und cliff jetzt zusammen wohnen gehört fräulein schneider und fräulein schneider verlobt sich mit herrn schulz in dem musical und dann gibt es eine verlobungsfeier und es werden gäste eingeladen und unter den … von einer großen karriere in berlin dann ist sally auch noch schwanger sie ist schwanger aber sie will das kind nicht haben sie treibt es ab sie treibt ab und damit war clif gar nicht einverstanden und dann hält ihn nichts mehr in deutschland und er geht weg er verlässt deutschland ohne schelling und klar dass musik heißt kabarett und wenn ihr solche und andere spiele einmal mit mir zusammen live spielen wollt oder einfach nur eine konversation mit mir führen wollt dann guckt euch den link unten in der infobox an da könnt ihr eine stunde mit mir buchen alles klar dann bis zum nächsten mal",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.08049242424242424,
-  "vocv": 2
+  "src": "auto"
  },
  "etrxLHoQEJs": {
   "channel": "Learn German by Listening (DldH)",
@@ -120120,7 +121408,7 @@
  "5Yu66V7u01w": {
   "channel": "Deutsch Lernen Haus",
   "lang": "de",
-  "checked": "2026-11-24T05:46:07+00:00",
+  "checked": "2026-12-01T02:41:46+00:00",
   "title": "Business Deutsch C1: Schwieriges Meeting über Projektverzug, Risiken & Teamkommunikation",
   "duration": 2172,
   "published": "20251128",
@@ -120134,28 +121422,28 @@
   "tokens": 4285,
   "kw": [
    [
+    "wochen",
+    "Guten Morgen. Nach der aktuellen Auswertung liegen wir knapp vier Wochen hinter dem vereinbarten",
+    24,
+    30,
+    5.38,
+    27
+   ],
+   [
     "deutlich",
     "Ich erlebe diese Situation im Alltag sehr deutlich. Wir arbeiten seit Monaten an der",
     52,
     58,
     5.3,
-    20
+    25
    ],
    [
-    "bedeutung",
-    "Ausdruck 1: der deutliche Verzug Bedeutung: Eine klare und spürbare zeitliche",
-    364,
-    373,
-    4.98,
-    20
-   ],
-   [
-    "wochen",
-    "Guten Morgen. Nach der aktuellen Auswertung liegen wir knapp vier Wochen hinter dem vereinbarten",
-    24,
-    30,
-    5.26,
-    19
+    "klar",
+    "Ausdruck 2: die präzise Erklärung Bedeutung: Eine sehr genaue, klar formulierte",
+    390,
+    397,
+    5.56,
+    22
    ],
    [
     "arbeiten",
@@ -120163,7 +121451,7 @@
     52,
     58,
     5.4,
-    18
+    20
    ],
    [
     "ausdruck",
@@ -120174,60 +121462,60 @@
     20
    ],
    [
-    "verantwortung",
-    "kann Verantwortung nur übernehmen, wenn ich die tatsächliche Lage kenne. Mir ist wichtig, dass",
-    177,
-    183,
-    4.74,
-    11
-   ],
-   [
     "entsteht",
     "arbeiten und sich gleichzeitig zurückhalten, entsteht eine gefährliche Kombination. Ich",
     172,
     178,
-    4.63,
-    11
+    4.76,
+    17
    ],
    [
-    "zusätzliche",
-    "Hauptursachen sind mehrere krankheitsbedingte Ausfälle, zusätzliche Anforderungen seitens",
-    35,
-    41,
-    4.51,
-    10
+    "plan",
+    "eine präzise Erklärung und einen belastbaren neuen Plan. Bevor wir über Lösungen sprechen,",
+    11,
+    18,
+    4.35,
+    17
    ],
    [
-    "rückstand",
-    "brauche ich eine klare Einschätzung: Wie groß ist der Rückstand und wie ist er entstanden?",
-    17,
-    25,
-    3.95,
-    10
+    "risiken",
+    "in dem Fortschritt, Risiken und Kapazitäten transparent dargestellt werden. Drittens",
+    730,
+    736,
+    4.64,
+    13
+   ],
+   [
+    "vereinbarten",
+    "Guten Morgen. Nach der aktuellen Auswertung liegen wir knapp vier Wochen hinter dem vereinbarten",
+    24,
+    30,
+    3.8,
+    13
+   ],
+   [
+    "realistisch",
+    "wichtigen Termin verschoben hat, war eindeutig, dass die Frist nicht mehr realistisch war.",
+    130,
+    137,
+    3.96,
+    12
+   ],
+   [
+    "etappen",
+    "Etappen und Verantwortlichkeiten ausarbeiten. Parallel dazu vereinbare ich mit der beteiligten",
+    878,
+    884,
+    3.81,
+    12
    ],
    [
     "kolleginnen",
     "Kapazitätsgrenze. Die Kolleginnen und Kollegen erledigen ihre Aufgaben mit hoher Sorgfalt,",
     57,
     65,
-    3.76,
+    3.98,
     10
-   ],
-   [
-    "rahmenbedingungen",
-    "Termin. Unter den bestehenden Rahmenbedingungen würden daraus eher fünf bis sechs Wochen werden.",
-    29,
-    35,
-    3.97,
-    9
-   ],
-   [
-    "steuerung",
-    "weniger in der fachlichen Steuerung als in den Strukturen. Frau Scholz kennt die",
-    665,
-    672,
-    3.97,
-    9
    ],
    [
     "geschäftsleitung",
@@ -120238,28 +121526,28 @@
     12
    ],
    [
-    "etappen",
-    "Etappen und Verantwortlichkeiten ausarbeiten. Parallel dazu vereinbare ich mit der beteiligten",
-    878,
-    884,
-    3.48,
-    8
-   ],
-   [
     "verbindliche",
     "wir verbindliche Prioritäten fest. Aufgaben, die nicht direkt zum Projektziel beitragen,",
     716,
     722,
-    3.47,
+    3.57,
     7
    ],
    [
-    "überlastung",
-    "wir eine Kultur etablieren, in der Überlastung und Terminrisiken frühzeitig benannt werden.",
-    182,
-    189,
-    3.29,
-    6
+    "verlässlichen",
+    "Ursachenanalyse. Ich brauche einen Vorschlag, wie wir wieder zu einer verlässlichen Planung kommen.",
+    264,
+    272,
+    3.44,
+    7
+   ],
+   [
+    "personelle",
+    "dass ich auch personelle Konsequenzen ziehe. Und genau darüber müssen wir jetzt sprechen.",
+    351,
+    365,
+    3.23,
+    7
    ],
    [
     "projektgruppe",
@@ -120270,20 +121558,20 @@
     22
    ],
    [
+    "fortschritt",
+    "der sichtbare Fortschritt im Projekt aber hinter dem tatsächlichen Aufwand zurückbleibt.",
+    76,
+    82,
+    2.88,
+    8
+   ],
+   [
     "projektleitung",
     "Dazu gehört, dass die Projektleitung solche Signale konsequent sammelt und weitergibt.",
     188,
     195,
     2.83,
     8
-   ],
-   [
-    "verantwortlichkeiten",
-    "zum Beispiel Verantwortlichkeiten ändern oder Personalentscheidungen treffen.",
-    421,
-    429,
-    2.88,
-    6
    ],
    [
     "fachabteilung",
@@ -120296,12 +121584,12 @@
   ],
   "kx": [
    [
-    "werde",
-    "Diesen Punkt nehme ich auf. In der nächsten Bereichsbesprechung werde ich klar formulieren,",
-    844,
-    851,
-    5.6,
-    16
+    "bedeutung",
+    "Ausdruck 1: der deutliche Verzug Bedeutung: Eine klare und spürbare zeitliche",
+    364,
+    373,
+    4.98,
+    20
    ],
    [
     "projekt",
@@ -120309,22 +121597,118 @@
     5,
     12,
     4.97,
+    17
+   ],
+   [
+    "zusätzliche",
+    "Hauptursachen sind mehrere krankheitsbedingte Ausfälle, zusätzliche Anforderungen seitens",
+    35,
+    41,
+    4.84,
+    17
+   ],
+   [
+    "müssen",
+    "dass kleine Unstimmigkeiten zunehmen, weil wir häufig zwischen Themen wechseln müssen. Dennoch",
+    312,
+    319,
+    5.78,
+    16
+   ],
+   [
+    "jeder",
+    "wenn wir die sechs Wochen in klar gekennzeichnete Etappen unterteilen. Nach jeder Etappe sehen wir,",
+    895,
+    902,
+    5.62,
     15
+   ],
+   [
+    "neuen",
+    "eine präzise Erklärung und einen belastbaren neuen Plan. Bevor wir über Lösungen sprechen,",
+    11,
+    18,
+    5.36,
+    15
+   ],
+   [
+    "verantwortung",
+    "kann Verantwortung nur übernehmen, wenn ich die tatsächliche Lage kenne. Mir ist wichtig, dass",
+    177,
+    183,
+    4.74,
+    11
+   ],
+   [
+    "bericht",
+    "Der Bericht zeigt einen deutlichen Verzug im Projektfortschritt.",
+    377,
+    383,
+    4.61,
+    11
+   ],
+   [
+    "nächsten",
+    "Wir brauchen dringend eine verlässliche Planung für die nächsten Projektphasen.",
+    565,
+    572,
+    4.55,
+    11
+   ],
+   [
+    "strukturen",
+    "Vorgaben und Strukturen, unter denen ein Projekt durchgeführt wird.",
+    451,
+    458,
+    4.44,
+    10
+   ],
+   [
+    "kollegen",
+    "Kapazitätsgrenze. Die Kolleginnen und Kollegen erledigen ihre Aufgaben mit hoher Sorgfalt,",
+    57,
+    65,
+    4.31,
+    10
+   ],
+   [
+    "darstellung",
+    "Darstellung nach außen. Damit habe ich auch Ihre Steuerungsmöglichkeiten ungewollt eingeschränkt.",
+    212,
+    219,
+    4.63,
+    9
+   ],
+   [
+    "rückstand",
+    "brauche ich eine klare Einschätzung: Wie groß ist der Rückstand und wie ist er entstanden?",
+    17,
+    25,
+    3.95,
+    10
+   ],
+   [
+    "konsequenzen",
+    "dass ich auch personelle Konsequenzen ziehe. Und genau darüber müssen wir jetzt sprechen.",
+    351,
+    365,
+    4.09,
+    9
    ],
    [
     "bedingungen",
     "unter solchen Bedingungen die Konzentration. Die Zahl kleiner Korrekturschleifen nimmt zu.",
     148,
     156,
-    4.67,
+    4.01,
     9
    ],
    [
-    "klare",
-    "brauche ich eine klare Einschätzung: Wie groß ist der Rückstand und wie ist er entstanden?",
-    17,
-    25,
-    4.48,
+    "steuerung",
+    "weniger in der fachlichen Steuerung als in den Strukturen. Frau Scholz kennt die",
+    665,
+    672,
+    3.97,
     9
    ],
    [
@@ -120336,27 +121720,59 @@
     8
    ],
    [
-    "schlage",
-    "vereinbar. Parallel dazu schlage ich vor, die Rahmenbedingungen konsequent zu stabilisieren.",
-    291,
-    299,
-    3.86,
-    8
+    "anpassen",
+    "Wir müssen die Rahmenbedingungen anpassen, damit das Team effizienter arbeiten kann.",
+    466,
+    472,
+    4.06,
+    7
    ],
    [
-    "ausfälle",
-    "Hauptursachen sind mehrere krankheitsbedingte Ausfälle, zusätzliche Anforderungen seitens",
-    35,
-    41,
-    3.57,
+    "überlastung",
+    "wir eine Kultur etablieren, in der Überlastung und Terminrisiken frühzeitig benannt werden.",
+    182,
+    189,
+    3.29,
+    6
+   ],
+   [
+    "sicht",
+    "Aus meiner Sicht ist diese Einschätzung eher konservativ als zu optimistisch.",
+    298,
+    304,
+    3.22,
+    6
+   ],
+   [
+    "verantwortlichkeiten",
+    "zum Beispiel Verantwortlichkeiten ändern oder Personalentscheidungen treffen.",
+    421,
+    429,
+    3.2,
+    6
+   ],
+   [
+    "strukturierten",
+    "In der kommenden Woche könnten wir mit der neu strukturierten Arbeitsweise starten.",
+    888,
+    894,
+    3.02,
+    6
+   ],
+   [
+    "verzug",
+    "Wir sitzen heute hier, weil das Projekt deutlichen Verzug hat. Die Geschäftsleitung erwartet von mir",
+    5,
+    12,
+    3.41,
     5
    ],
    [
-    "personelle",
-    "dass ich auch personelle Konsequenzen ziehe. Und genau darüber müssen wir jetzt sprechen.",
-    351,
-    365,
-    3.41,
+    "puffer",
+    "die Puffer vollständig aufgebraucht und darüber hinaus zu einem strukturellen Rückstand geführt.",
+    46,
+    53,
+    3.31,
     5
    ],
    [
@@ -120368,25 +121784,58 @@
     5
    ],
    [
+    "schutzräume",
+    "Ergänzend halte ich Schutzräume für konzentriertes Arbeiten für unverzichtbar.",
+    740,
+    746,
+    2.69,
+    5
+   ],
+   [
     "unvorhergesehene",
     "Unvorhergesehene Entwicklungen gehören zu jedem Projekt. Irritierend ist für",
     81,
     87,
-    2.78,
+    2.28,
     5
+   ],
+   [
+    "kapazitätsgrenze",
+    "Kapazitätsgrenze. Die Kolleginnen und Kollegen erledigen ihre Aufgaben mit hoher Sorgfalt,",
+    57,
+    65,
+    2.24,
+    5
+   ],
+   [
+    "präzise",
+    "eine präzise Erklärung und einen belastbaren neuen Plan. Bevor wir über Lösungen sprechen,",
+    11,
+    18,
+    2.24,
+    5
+   ],
+   [
+    "verspätete",
+    "der internen Auftraggebenden und eine verspätete Zuarbeit einer Fachabteilung. Diese Faktoren haben",
+    40,
+    47,
+    2.56,
+    4
    ]
   ],
+  "kxv": 2,
+  "voc": 0.1852975495915986,
+  "vocv": 2,
   "tx": "Guten Morgen, Frau Scholz, guten Morgen, Herr Graf. Danke, dass Sie sich Zeit genommen haben. Wir sitzen heute hier, weil das Projekt deutlichen Verzug hat. Die Geschäftsleitung erwartet von mir eine präzise Erklärung und einen belastbaren neuen Plan. Bevor wir über Lösungen sprechen, brauche ich eine klare Einschätzung: Wie groß ist der Rückstand und wie ist er entstanden? Guten Morgen. Nach der aktuellen Auswertung liegen wir knapp vier Wochen hinter dem vereinbarten Termin. Unter den bestehenden Rahmenbedingungen würden daraus eher fünf bis sechs Wochen werden. Hauptursachen sind mehrere … Schere deutlich spürbar. Wir wussten, dass die Lage angespannt ist, aber nicht, welche Informationen an die Bereichsleitung weitergegeben wurden. Dadurch entstand der Eindruck, dass die Verantwortung für den Rückstand fast ausschließlich im operativen Bereich liegt. Viele Kolleginnen und Kollegen engagieren sich sehr, sehen aber gleichzeitig, dass der Abstand zum Zieltermin weiter wächst. Ich schätze dieses Engagement, doch gegenüber der Geschäftsleitung reicht es nicht aus, auf hohe Einsatzbereitschaft zu verweisen. Entscheidend ist, ob die zugesagte Leistung zum vereinbarten Zeitpunkt … Die eingeplante Reservezeit oder zusätzliche Kapazität vollständig verbrauchen. Beispielsätze: Durch mehrere Ausfälle wurden die Puffer komplett aufgebraucht. Sobald der Puffer aufgebraucht ist, führen kleine Probleme schnell zu Verzögerungen. Ausdruck 6: an der Kapazitätsgrenze arbeiten Bedeutung: Mit maximaler Auslastung arbeiten, ohne zusätzliche Reserven oder Spielräume. Beispielsätze: Das Team arbeitet seit Wochen an der Kapazitätsgrenze. Wenn wir dauerhaft an der Kapazitätsgrenze arbeiten, steigt die Fehlerquote deutlich. Ausdruck 7: unvorhergesehene Entwicklungen Bedeutung: … weitgehend von spontanen Anfragen freigestellt wird. In dieser Zeit arbeiten wir ausschließlich an den zentralen Meilensteinen. An den übrigen Tagen können wir definierte Unterstützungsleistungen für andere Bereiche erbringen. So entsteht ein Gleichgewicht zwischen berechtigtem Unterstützungsbedarf und planbarem Fortschritt. Diese Struktur klingt überzeugend. Trotzdem bleibt die Frage der persönlichen Verbindlichkeit. Frau Scholz, sind Sie bereit, in Zukunft deutlich früher zu eskalieren, wenn Risiken auftreten. Ich erwarte, dass Sie kritische Entwicklungen nicht filtern, sondern … damit jede und jeder die eigene Rolle in der nächsten Phase klar versteht und Fragen direkt klären kann. Von meiner Seite kann ich zusichern, dass die Kolleginnen und Kollegen die Chance nutzen werden. Sie wünschen sich vor allem Klarheit und realistische Erwartungen. Wenn sichtbar wird, dass Überlastung nicht mehr als selbstverständlich gilt, sondern als Problem ernst genommen wird, entsteht neue Energie. Unter diesen Bedingungen halte ich es für realistisch, das Projekt innerhalb der verlängerten Frist in guter Qualität abzuschließen. Dann fassen wir zusammen. Wir arbeiten mit einer … bearbeiten können. Ohne Schutzräume steigt die Anzahl der Unterbrechungen deutlich. Ausdruck 6: die persönliche Verbindlichkeit Bedeutung: Die individuelle Bereitschaft, Zusagen einzuhalten und Verantwortung zu übernehmen. Beispielsätze: Für dieses Projekt brauchen wir eine stärkere persönliche Verbindlichkeit. Ohne persönliche Verbindlichkeit bleiben Maßnahmen wirkungslos. Ausdruck 7: wesentliche Risiken Bedeutung: Die wichtigsten oder bedeutendsten Gefahren, die den Projekterfolg beeinträchtigen könnten. Beispielsätze: Alle wesentlichen Risiken müssen dokumentiert werden. Wir haben die … Phasen mit guten Zwischenergebnissen. Erst als die externe Fachabteilung erneut einen wichtigen Termin verschoben hat, war eindeutig, dass die Frist nicht mehr realistisch war. In der Projektgruppe war die Belastung schon viel früher außergewöhnlich hoch. Über mehrere Wochen hatten wir regelmäßig Überstunden, teilweise auch an aufeinanderfolgenden Tagen. Auf Dauer sinkt unter solchen Bedingungen die Konzentration. Die Zahl kleiner Korrekturschleifen nimmt zu. Mehrere Kolleginnen und Kollegen haben deutlich signalisiert, dass sie an einer Grenze arbeiten. Gleichzeitig bestand Unsicherheit, … fragen, weshalb ich glaube, dass es diesmal bei dieser Korrektur bleibt. Ich muss der Geschäftsleitung entweder einen wirklich überzeugenden Plan vorlegen oder deutlich machen, dass ich auch personelle Konsequenzen ziehe. Und genau darüber müssen wir jetzt sprechen. Wenn Sie von personellen Konsequenzen sprechen, verstehe ich das als Kritik an meiner Rolle als Projektleitung. Ich übernehme Verantwortung für die verspätete Kommunikation. Gleichzeitig bin ich überzeugt, dass ich das Projekt in der nächsten Phase stabil führen kann, wenn wir die Rahmenbedingungen anpassen. Deshalb bitte ich … Darstellungen, sinkt die Hemmschwelle für kritische Hinweise. Das würde die Zusammenarbeit spürbar verbessern. Diesen Punkt nehme ich auf. In der nächsten Bereichsbesprechung werde ich klar formulieren, dass Transparenz Vorrang vor einer geschönten Darstellung hat. Gleichzeitig erwarte ich, dass sich die Projektgruppe an die vereinbarten Strukturen hält. Wenn wir Fokuszeiten definieren, müssen diese konsequent geschützt werden. Ich werde entsprechende Anfragen anderer Bereiche zurückweisen, sofern sie im Widerspruch zu dieser Regelung stehen. Dann haben wir einen Rahmen, in dem sich die … Wenn deutlich wird, dass Hinweise ernst genommen werden und zu Entscheidungen führen, wächst das Vertrauen. Dann kann die jetzige Verzögerung zu einem Ausgangspunkt für eine professionellere Zusammenarbeit werden, von der auch zukünftige Vorhaben profitieren. Gut. Dann danke ich Ihnen beiden für die Offenheit und die konstruktiven Vorschläge. Die Situation ist ernst, aber nicht aussichtslos. Entscheidend ist, dass wir aus dieser Besprechung nicht nur mit einem neuen Plan gehen, sondern mit einer Veränderung in der gemeinsamen Arbeitsweise. Daran werden wir uns alle messen lassen.",
   "gist": "s",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.16066838046272494,
-  "vocv": 2
+  "src": "cc"
  },
  "U5wMrrKD_zQ": {
   "channel": "Deutsch Lernen Haus",
   "lang": "de",
-  "checked": "2026-11-24T05:46:29+00:00",
+  "checked": "2026-12-01T02:42:07+00:00",
   "title": "Warum Ablehnung so weh tut | Deutsch B2 - C1 Podcast | Wichtige Deutsch-Vokabeln",
   "duration": 2005,
   "published": "20251106",
@@ -120408,6 +121857,14 @@
     49
    ],
    [
+    "unsere",
+    "Geschichte verwurzelt. Für unsere Vorfahren bedeutete der Ausschluss aus der Gruppe oft eine",
+    66,
+    72,
+    5.43,
+    33
+   ],
+   [
     "nein",
     "Genau. Aber warum ist das so? Warum trifft uns ein \"Nein\" oder ein Mangel an Interesse",
     24,
@@ -120424,14 +121881,6 @@
     23
    ],
    [
-    "oft",
-    "Geschichte verwurzelt. Für unsere Vorfahren bedeutete der Ausschluss aus der Gruppe oft eine",
-    66,
-    72,
-    5.48,
-    18
-   ],
-   [
     "ausdruck",
     "Ausdruck 1: die Zurückweisung Bedeutung: Der Akt, eine Person, eine Bitte",
     363,
@@ -120440,28 +121889,28 @@
     20
    ],
    [
-    "fühlt",
-    "so tief? Es fühlt sich manchmal fast wie eine körperliche Bedrohung an.",
-    30,
-    36,
-    4.76,
-    10
+    "bedeutet",
+    "\"Prokrastinieren\" bedeutet, wichtige Aufgaben immer wieder zu verschieben.",
+    167,
+    173,
+    4.52,
+    18
    ],
    [
-    "unseres",
-    "Herzlich willkommen zu einer neuen Folge unseres Podcasts. Heute haben wir ein Thema,",
-    0,
-    5,
-    4.64,
-    8
-   ],
-   [
-    "strategie",
-    "Aus den Daten können wir die Schlussfolgerung ziehen, dass die Strategie erfolgreich war.",
-    502,
-    509,
+    "strategien",
+    "die konkreten Strategien. Wie können wir diese Angst aktiv angehen und überwinden? Wie schaffen",
+    337,
+    344,
     4.44,
-    7
+    15
+   ],
+   [
+    "positive",
+    "aber man vermeidet damit auch jede Chance auf Erfolg oder positive Rückmeldung.",
+    196,
+    202,
+    4.75,
+    8
    ],
    [
     "ablehnung",
@@ -120472,6 +121921,14 @@
     25
    ],
    [
+    "eigenen",
+    "Personalisieren, also das Beziehen einer externen Handlung auf den eigenen Wert,",
+    139,
+    144,
+    3.88,
+    14
+   ],
+   [
     "lena",
     "einmal beschäftigt hat. Lena, wir sprechen heute über die Angst vor Zurückweisung.",
     7,
@@ -120480,19 +121937,11 @@
     8
    ],
    [
-    "strategien",
-    "die konkreten Strategien. Wie können wir diese Angst aktiv angehen und überwinden? Wie schaffen",
-    337,
-    344,
-    3.94,
-    8
-   ],
-   [
     "absage",
     "Wir schreiben die Bewerbung nicht, weil wir Angst vor der Absage haben. Wir beginnen das",
     181,
     187,
-    3.85,
+    3.77,
     8
    ],
    [
@@ -120509,7 +121958,7 @@
     797,
     803,
     3.37,
-    9
+    11
    ],
    [
     "selbstwertgefühl",
@@ -120544,23 +121993,39 @@
     9
    ],
    [
+    "kognitive",
+    "mächtigste Strategie ist die \"kognitive Umdeutung\", auch bekannt als \"Reframing\".",
+    646,
+    653,
+    2.77,
+    9
+   ],
+   [
     "passung",
     "die Bedürfnisse der anderen Person oder die Passung einer Idee zu einem bestimmten",
     288,
     293,
     2.22,
     9
-   ],
-   [
-    "prokrastination",
-    "Sie äußert sich oft sehr subtil. Ein häufiges Symptom ist \"Prokrastination\"",
-    157,
-    163,
-    2.47,
-    5
    ]
   ],
   "kx": [
+   [
+    "wichtiges",
+    "das ist ein sehr wichtiges Thema. Es ist ein universelles menschliches Gefühl.",
+    14,
+    20,
+    5.29,
+    20
+   ],
+   [
+    "oft",
+    "Geschichte verwurzelt. Für unsere Vorfahren bedeutete der Ausschluss aus der Gruppe oft eine",
+    66,
+    72,
+    5.48,
+    18
+   ],
    [
     "person",
     "Im Deutschen beschreiben diese Wörter den Akt, eine Person oder eine Sache",
@@ -120570,20 +122035,44 @@
     16
    ],
    [
-    "bedeutet",
-    "\"Prokrastinieren\" bedeutet, wichtige Aufgaben immer wieder zu verschieben.",
-    167,
-    173,
-    5.09,
+    "situation",
+    "Das ist der Kern des Problems. Wir \"personalisieren\" die Situation. Dieses",
+    134,
+    140,
+    5.01,
     16
    ],
    [
-    "bestimmten",
-    "die Bedürfnisse der anderen Person oder die Passung einer Idee zu einem bestimmten",
-    288,
-    293,
-    4.75,
-    6
+    "genau",
+    "Genau. Aber warum ist das so? Warum trifft uns ein \"Nein\" oder ein Mangel an Interesse",
+    24,
+    31,
+    5.65,
+    15
+   ],
+   [
+    "gefühl",
+    "das ist ein sehr wichtiges Thema. Es ist ein universelles menschliches Gefühl.",
+    14,
+    20,
+    5.05,
+    15
+   ],
+   [
+    "erfolg",
+    "aber man vermeidet damit auch jede Chance auf Erfolg oder positive Rückmeldung.",
+    196,
+    202,
+    4.5,
+    8
+   ],
+   [
+    "gemocht",
+    "gemocht zu werden, sondern authentisch zu handeln.",
+    908,
+    912,
+    4.7,
+    7
    ],
    [
     "erleben",
@@ -120594,12 +122083,68 @@
     6
    ],
    [
+    "vermeidet",
+    "Das ist ein Teufelskreis. Man vermeidet die mögliche Ablehnung,",
+    193,
+    197,
+    4.55,
+    6
+   ],
+   [
+    "bitten",
+    "Es muss kontrolliert geschehen. Fangen Sie klein an. Bitten Sie in einem Geschäft höflich um einen",
+    828,
+    834,
+    4.51,
+    6
+   ],
+   [
+    "gehirn",
+    "ernste Gefahr für das Überleben. Diese alte Angst ist in unserem Gehirn noch immer sehr präsent.",
+    71,
+    78,
+    4.43,
+    6
+   ],
+   [
+    "abgelehnt",
+    "Niemand wird gerne abgelehnt, sei es im Beruf, im Freundeskreis oder in der Liebe.",
+    19,
+    25,
+    3.94,
+    7
+   ],
+   [
     "authentisch",
     "Das heißt, die Angst vor Zurückweisung hält uns davon ab, authentisch zu leben und unser",
     242,
     248,
     3.74,
     7
+   ],
+   [
+    "definieren",
+    "was wir genau meinen. Lass uns den Begriff \"Zurückweisung\" oder \"Ablehnung\" definieren.",
+    39,
+    46,
+    3.96,
+    6
+   ],
+   [
+    "wertvoll",
+    "wertvoll zu sein. Wenn wir nun Zurückweisung erleben,",
+    111,
+    116,
+    3.96,
+    6
+   ],
+   [
+    "gesamte",
+    "Wir beziehen die Ablehnung also direkt auf unsere gesamte Person. Statt zu denken:",
+    124,
+    129,
+    3.89,
+    6
    ],
    [
     "konsequenz",
@@ -120610,12 +122155,12 @@
     5
    ],
    [
-    "kognitive",
-    "mächtigste Strategie ist die \"kognitive Umdeutung\", auch bekannt als \"Reframing\".",
-    646,
-    653,
-    3.48,
-    7
+    "rückschlag",
+    "Ausdruck 9: der Rückschlag Bedeutung: Ein negatives Ereignis, das den Fortschritt stoppt oder eine Person in ihrer",
+    1219,
+    1229,
+    3.43,
+    6
    ],
    [
     "schlussfolgerung",
@@ -120626,6 +122171,62 @@
     5
    ],
    [
+    "aufschlussreich",
+    "Das war schon sehr aufschlussreich, Lena. Wir haben nun verstanden, was Zurückweisung ist,",
+    317,
+    323,
+    3.28,
+    5
+   ],
+   [
+    "verwurzelt",
+    "Geschichte verwurzelt. Für unsere Vorfahren bedeutete der Ausschluss aus der Gruppe oft eine",
+    66,
+    72,
+    3.28,
+    5
+   ],
+   [
+    "widersprüchlich",
+    "Wie kann eine Ablehnung positiv sein? Das fühlt sich widersprüchlich an.",
+    674,
+    679,
+    3.26,
+    5
+   ],
+   [
+    "universelles",
+    "das ist ein sehr wichtiges Thema. Es ist ein universelles menschliches Gefühl.",
+    14,
+    20,
+    3.2,
+    5
+   ],
+   [
+    "validiert",
+    "Man \"validiert\" die eigenen Gefühle. \"Validieren\" heißt,",
+    774,
+    779,
+    2.26,
+    7
+   ],
+   [
+    "prokrastination",
+    "Sie äußert sich oft sehr subtil. Ein häufiges Symptom ist \"Prokrastination\"",
+    157,
+    163,
+    2.47,
+    5
+   ],
+   [
+    "zurückgewiesen",
+    "kann man auch nicht scheitern oder zurückgewiesen werden.",
+    190,
+    194,
+    2.96,
+    4
+   ],
+   [
     "entwertung",
     "Eine \"Invalidierung\", also eine Entwertung. Wir",
     298,
@@ -120634,20 +122235,29 @@
     4
    ],
    [
-    "validiert",
-    "Man \"validiert\" die eigenen Gefühle. \"Validieren\" heißt,",
-    774,
-    779,
-    2.61,
+    "personalisieren",
+    "Das ist der Kern des Problems. Wir \"personalisieren\" die Situation. Dieses",
+    134,
+    140,
+    2.36,
+    4
+   ],
+   [
+    "anzuecken",
+    "Richtig. Diese Angst \"anzuecken\" – also durch eine eigene Meinung oder Handlung negativ aufzufallen –",
+    229,
+    237,
+    2.3,
     4
    ]
   ],
+  "kxv": 2,
+  "voc": 0.13579403053087263,
+  "vocv": 2,
   "tx": "Herzlich willkommen zu einer neuen Folge unseres Podcasts. Heute haben wir ein Thema, das, glaube ich, fast jeden von uns in irgendeiner Form schon einmal beschäftigt hat. Lena, wir sprechen heute über die Angst vor Zurückweisung. Hallo Paul, und hallo an alle da draußen. Ja, das ist ein sehr wichtiges Thema. Es ist ein universelles menschliches Gefühl. Niemand wird gerne abgelehnt, sei es im Beruf, im Freundeskreis oder in der Liebe. Genau. Aber warum ist das so? Warum trifft uns ein \"Nein\" oder ein Mangel an Interesse so tief? Es fühlt sich manchmal fast wie eine körperliche Bedrohung an. … mögliche Ablehnung, aber man vermeidet damit auch jede Chance auf Erfolg oder positive Rückmeldung. Genau. Ein weiteres Anzeichen ist extremes \"Harmoniebedürfnis\" oder was man im Englischen \"People Pleasing\" nennt. Man sagt zu allem \"Ja\", auch wenn man \"Nein\" meint, nur um Konflikte oder die Missbilligung anderer zu vermeiden. Man stellt die eigenen Bedürfnisse komplett zurück. Das kenne ich. Man möchte es allen recht machen und verliert sich dabei selbst. Man hat Angst, dass andere einen nicht mehr mögen, wenn man eine eigene Meinung vertritt oder eine Grenze zieht. Richtig. Diese Angst … einen Ursprung in etwas haben (oft im übertragenen Sinne). Beispielsätze: Diese Tradition ist tief in der Kultur des Landes verwurzelt. Die Angst vor Ablehnung ist oft tief in der Kindheit verwurzelt. Ausdruck 4: das Selbstwertgefühl Bedeutung: Die subjektive Bewertung, die eine Person von sich selbst hat; wie wertvoll man sich selbst einschätzt. Beispielsätze: Ein stabiles Selbstwertgefühl hilft dabei, mit Kritik besser umzugehen. Ständige Zurückweisung kann das Selbstwertgefühl stark beeinträchtigen. Ausdruck 5: etwas erläutern Bedeutung: Etwas detailliert und verständlich erklären; einen … wäre: \"Dieser spezifische Job war nicht die richtige Passung für mich\" oder \"Jede Absage bringt mich näher an die richtige Zusage, weil ich Erfahrung im Bewerbungsprozess sammle.\" Man ändert also die Perspektive. Man trennt das Ergebnis von der eigenen Kompetenz. Die Absage ist kein Urteil über meinen Wert, sondern über die Passung in diesem Moment. Exakt. Man \"entpersonalisiert\" die Situation. Fragen Sie sich: Was bedeutet diese Ablehnung wirklich? Meistens bedeutet sie nichts über Sie als Person, sondern etwas über die Präferenzen, das Budget oder den Zeitplan der anderen Person. Das … gefragt zu haben. Das ist die perfekte Zusammenfassung, Paul. Feiern Sie den Mut, nicht das Ergebnis. Wenn Sie es gewagt haben zu fragen, obwohl Sie Angst hatten, haben Sie bereits gewonnen, unabhängig von der Antwort. Das stärkt das \"Selbstvertrauen\" von innen heraus, anstatt es von der Zustimmung anderer abhängig zu machen. Das ändert die gesamte Definition von Erfolg. Erfolg ist nicht, gemocht zu werden, sondern authentisch zu handeln. Exakt. Erkennen Sie, dass Sie die Reaktion anderer Menschen nicht kontrollieren können. Sie können nie garantieren, ein \"Ja\" zu bekommen. Aber Sie haben … zu bewerten. Er fühlte sich durch das positive Feedback in seiner Arbeit validiert. Ausdruck 6: die Exposition (Im psychologischen Kontext) Bedeutung: Das gezielte und kontrollierte Aussetzen gegenüber einer Situation, die Angst oder Unbehagen auslöst. Beispielsätze: Die Exposition gegenüber der Angst ist ein zentraler Bestandteil der Verhaltenstherapie. Durch schrittweise Exposition konnte er seine Flugangst überwinden. Ausdruck 7: sich desensibilisieren Bedeutung: Die eigene emotionale Empfindlichkeit gegenüber einem bestimmten Reiz oder einer Situation systematisch verringern. … Schmerz empfinden. Deshalb fühlt es sich so intensiv an. Diese Angst ist oft eng mit unserem \"Selbstwertgefühl\" verbunden. Kannst du das näher erläutern? Was genau ist das Selbstwertgefühl in diesem Kontext? Gerne. Das Selbstwertgefühl ist die Bewertung, die wir von uns selbst haben. Es ist das Gefühl, wertvoll zu sein. Wenn wir nun Zurückweisung erleben, interpretieren wir das oft fälschlicherweise als Beweis dafür, dass wir nicht gut genug, nicht klug genug oder nicht liebenswert genug sind. Wir beziehen die Ablehnung also direkt auf unsere gesamte Person. Statt zu denken: \"Meine … einer Idee zu einem bestimmten Zeitpunkt. Es ist selten eine \"Validierung\" oder \"Invalidierung\" unseres gesamten Wertes. Eine \"Invalidierung\", also eine Entwertung. Wir müssen also lernen, die Ablehnung nicht als Entwertung unserer Person zu sehen. Das ist der erste Schritt. Die \"Entkopplung\" von Ereignis und Selbstwert. \"Entkoppeln\" bedeutet, zwei Dinge voneinander zu lösen, die wir fälschlicherweise miteinander verbunden haben. Das war schon sehr aufschlussreich, Lena. Wir haben nun verstanden, was Zurückweisung ist, warum sie evolutionär so tief sitzt und wie sie sich in unserem … Also statt sich innerlich zu beschimpfen – \"Wie konntest du nur denken, dass das klappt?\" – würde man sich selbst trösten. Genau. Man würde sagen: \"Es ist in Ordnung, dass du enttäuscht bist. Es war ein mutiger Versuch. Die Ablehnung fühlt sich nicht gut an, aber sie definiert dich nicht.\" Man \"validiert\" die eigenen Gefühle. \"Validieren\" heißt, die Gefühle als gültig und berechtigt anzuerkennen, ohne sie zu übertreiben. Das gefällt mir. Den Schmerz anerkennen, statt ihn zu bekämpfen oder sich von ihm definieren zu lassen. Das nimmt der Angst sicher viel von ihrer Macht. Ja. Und wenn … das zu sehr viel mehr Freiheit und Selbstsicherheit führt. Vielen Dank, Lena. Das waren unglaublich wertvolle Einsichten und sehr konkrete Strategien, die unsere Zuhörerinnen und Zuhörer sicher anwenden können. Und an Sie, liebe Zuschauerinnen und Zuschauer: Das Thema Zurückweisung ist sehr persönlich. Welche Erfahrungen haben Sie damit gemacht? Welche Strategien helfen Ihnen, mit dieser Angst umzugehen? Teilen Sie Ihre Gedanken gerne in den Kommentaren. Wir sind gespannt auf Ihre Perspektiven. Vielen Dank fürs Zuhören und Mitlernen. Bis zum nächsten Mal. Machen Sie es gut. Auf Wiedersehen.",
   "gist": "s",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.12714776632302405,
-  "vocv": 2
+  "src": "cc"
  },
  "ZufnH9z-3Ds": {
   "channel": "Easy Breezy German",
@@ -121466,7 +123076,7 @@
  "tza9OXFUq1I": {
   "channel": "Easy Breezy German",
   "lang": "de",
-  "checked": "2026-11-24T05:47:55+00:00",
+  "checked": "2026-12-01T02:43:24+00:00",
   "title": "Meal Planning in EASY German! Learn Useful Words & Phrases 🇩🇪🍽️",
   "duration": 230,
   "published": "20250325",
@@ -121479,14 +123089,6 @@
   "speech_s": 226.4,
   "tokens": 202,
   "kw": [
-   [
-    "möchte",
-    "Montag und heute möchte ich ein Zucchini",
-    30,
-    39,
-    5.49,
-    4
-   ],
    [
     "dazu",
     "kochen und als Beilage mache ich dazu",
@@ -121510,6 +123112,22 @@
     39,
     5.01,
     3
+   ],
+   [
+    "samstag",
+    "Samstag Sonntag heute ist",
+    24,
+    37,
+    4.93,
+    3
+   ],
+   [
+    "möchte",
+    "Montag und heute möchte ich ein Zucchini",
+    30,
+    39,
+    4.7,
+    4
    ],
    [
     "mittwoch",
@@ -121536,14 +123154,6 @@
     3
    ],
    [
-    "kochen",
-    "kochen und als Beilage mache ich dazu",
-    38,
-    45,
-    4.52,
-    3
-   ],
-   [
     "salat",
     "Salat am Dienstag möchte ich Spaghetti",
     44,
@@ -121552,11 +123162,19 @@
     3
    ],
    [
-    "reis",
-    "machen dazu gibt es dann Reis und",
-    74,
-    87,
-    4.14,
+    "fisch",
+    "machen und am Sonntag mache ich Fisch",
+    98,
+    108,
+    3.86,
+    2
+   ],
+   [
+    "kartoffel",
+    "Kartoffel das Hähnchen ich hoffe du konntest heute",
+    219,
+    230,
+    3.74,
     2
    ],
    [
@@ -121582,25 +123200,9 @@
     123,
     2.89,
     2
-   ],
-   [
-    "kichererbsen",
-    "Kichererbsen Kokosnuss Curry machen dazu gibt es dann Reis und",
-    70,
-    87,
-    2.81,
-    2
    ]
   ],
   "kx": [
-   [
-    "samstag",
-    "Samstag Sonntag heute ist",
-    24,
-    37,
-    4.93,
-    3
-   ],
    [
     "freitag",
     "Freitag Samstag",
@@ -121610,20 +123212,92 @@
     3
    ],
    [
+    "montag",
+    "Montag Dienstag",
+    12,
+    20,
+    4.87,
+    3
+   ],
+   [
+    "gerichte",
+    "Spinat jetzt habe ich alle Gerichte für",
+    107,
+    116,
+    4.82,
+    3
+   ],
+   [
+    "geben",
+    "geben und dazu einen klein gemischten",
+    86,
+    97,
+    5.6,
+    2
+   ],
+   [
     "schreibe",
     "German ich schreibe den Essensplan für",
     5,
     11,
-    4.38,
+    5.25,
     2
    ],
    [
-    "wörter",
-    "Wörter der Essensplan die",
-    133,
-    145,
-    4.35,
+    "leicht",
+    "Einkaufsliste es leicht haben brauchen",
+    172,
+    182,
+    5.24,
     2
+   ],
+   [
+    "kochen",
+    "kochen und als Beilage mache ich dazu",
+    38,
+    45,
+    4.52,
+    3
+   ],
+   [
+    "reis",
+    "machen dazu gibt es dann Reis und",
+    74,
+    87,
+    4.68,
+    2
+   ],
+   [
+    "hoffe",
+    "Hähnchen ich hoffe du konntest heute",
+    223,
+    230,
+    4.67,
+    1
+   ],
+   [
+    "german",
+    "German ich schreibe den Essensplan für",
+    5,
+    11,
+    4.49,
+    1
+   ],
+   [
+    "geplant",
+    "die Woche geplant und als nächstes",
+    111,
+    120,
+    4.35,
+    1
+   ],
+   [
+    "gemüse",
+    "Salat am Samstag möchte ich eine Gemüse",
+    91,
+    99,
+    4.33,
+    1
    ],
    [
     "supermarkt",
@@ -121631,14 +123305,6 @@
     119,
     126,
     4.17,
-    1
-   ],
-   [
-    "kartoffeln",
-    "Kartoffeln und Spinat jetzt habe ich alle Gerichte für",
-    104,
-    116,
-    4.12,
     1
    ],
    [
@@ -121655,6 +123321,22 @@
     229,
     233,
     3.96,
+    1
+   ],
+   [
+    "gemischten",
+    "geben und dazu einen klein gemischten",
+    86,
+    97,
+    3.88,
+    1
+   ],
+   [
+    "knoblauch",
+    "Knoblauch die Kichererbsen der Reis",
+    202,
+    212,
+    3.76,
     1
    ],
    [
@@ -121690,6 +123372,22 @@
     1
    ],
    [
+    "tomate",
+    "Tomate das Risotto der",
+    189,
+    198,
+    3.36,
+    1
+   ],
+   [
+    "hühnchen",
+    "am Mittwoch möchte ich Hühnchen Wraps",
+    60,
+    71,
+    3.26,
+    1
+   ],
+   [
     "bolognese",
     "Bolognese kochen und als",
     48,
@@ -121706,11 +123404,11 @@
     1
    ],
    [
-    "wochentage",
-    "Wochentage Montag",
-    144,
-    152,
-    2.79,
+    "wraps",
+    "am Mittwoch möchte ich Hühnchen Wraps",
+    60,
+    71,
+    2.74,
     1
    ],
    [
@@ -121722,17 +123420,18 @@
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.16831683168316833,
+  "vocv": 2,
   "tx": "hallo und willkommen zu easy brezy German ich schreibe den Essensplan für eine Woche Montag Dienstag Mittwoch Donnerstag Freitag Samstag Sonntag heute ist Montag und heute möchte ich ein Zucchini tomatenrisotto kochen und als Beilage mache ich dazu noch einen Salat am Dienstag möchte ich Spaghetti Bolognese kochen und als Beilage werde ich ein knoblauchbaguett machen am Mittwoch möchte ich Hühnchen Wraps machen am Donnerstag werde ich ein Kichererbsen Kokosnuss Curry machen dazu gibt es dann Reis und Fladenbrot am Freitag wird es Pizza geben und dazu einen klein gemischten Salat am Samstag möchte ich eine Gemüse Reispfanne machen und am Sonntag mache ich Fisch Kartoffeln und Spinat jetzt habe ich alle Gerichte für die Woche geplant und als nächstes schreibe ich mir eine Einkaufsliste auf dann habe ich es später im Supermarkt leichter zu sehen was ich für meine Gerichte brauche ein kaufsliste wichtige Wörter der Essensplan die Woche die Wochentage Montag Dienstag Mittwoch Donnerstag Freitag Samstag Sonntag kochen die Beilage das Gericht die Einkaufsliste es leicht haben brauchen die Zucchini die Tomate das Risotto der Salat der Knoblauch die Kichererbsen der Reis der Fisch die Kartoffel das Hähnchen ich hoffe du konntest heute viele neue Wörter lernen bis bald tschüss",
   "gist": "w",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.16831683168316833,
-  "vocv": 2
+  "src": "auto"
  },
  "NtSXiQ80_nc": {
   "channel": "Easy Breezy German",
   "lang": "de",
-  "checked": "2026-11-24T05:48:03+00:00",
+  "checked": "2026-12-01T02:43:31+00:00",
   "title": "You have B2-Level GERMAN if you understand this Video! | Advanced German",
   "duration": 662,
   "published": "20250320",
@@ -121754,6 +123453,14 @@
     6
    ],
    [
+    "unseren",
+    "entdecken. Geduldig lesen wir unseren Blick über die ruhige endlose Weite des",
+    153,
+    165,
+    5.43,
+    6
+   ],
+   [
     "wahl",
     "Mit Glück könnte man sogar einen Wahl in",
     114,
@@ -121762,19 +123469,11 @@
     5
    ],
    [
-    "wasser",
-    "aus dem Wasser hob und durch sein",
-    280,
-    289,
-    5.32,
-    4
-   ],
-   [
-    "glück",
-    "Mit Glück könnte man sogar einen Wahl in",
-    114,
-    123,
-    5.24,
+    "gesehen",
+    "gesehen. Doch die Suche war auf ihre",
+    193,
+    202,
+    5.69,
     4
    ],
    [
@@ -121786,6 +123485,14 @@
     6
    ],
    [
+    "ferne",
+    "Ferne. Und plötzlich war es soweit.",
+    232,
+    241,
+    4.27,
+    4
+   ],
+   [
     "spannung",
     "und der Spannung jeden Moment etwas",
     173,
@@ -121794,20 +123501,20 @@
     3
    ],
    [
-    "weite",
+    "ruhig",
+    "spannend oder D ruhig. Schreib mir deine Antwort in die",
+    625,
+    637,
+    4.76,
+    2
+   ],
+   [
+    "blick",
     "Blick über die ruhige endlose Weite des",
     156,
     165,
-    4.33,
-    3
-   ],
-   [
-    "standen",
-    "Nun standen wir dort voller Vorfreude",
-    138,
-    148,
-    4.67,
-    2
+    4.17,
+    4
    ],
    [
     "anblick",
@@ -121818,11 +123525,11 @@
     4
    ],
    [
-    "ferne",
-    "Ferne. Und plötzlich war es soweit.",
-    232,
-    241,
-    4.07,
+    "ozeans",
+    "Ozeans schweifen. Die",
+    162,
+    170,
+    3.91,
     4
    ],
    [
@@ -121834,35 +123541,11 @@
     3
    ],
    [
-    "ausgerüstet",
-    "Expedition bestens ausgerüstet waren. Nun standen wir dort voller Vorfreude",
-    133,
-    148,
-    3.82,
-    3
-   ],
-   [
     "sprachlos",
     "sprachlos da, während die Wellen weiter",
     356,
     363,
     3.5,
-    3
-   ],
-   [
-    "ozeans",
-    "Ozeans schweifen. Die",
-    162,
-    170,
-    3.24,
-    3
-   ],
-   [
-    "einmaliges",
-    "einmaliges Erlebnis. Jetzt kommen wir zu den",
-    385,
-    395,
-    3.23,
     3
    ],
    [
@@ -121874,45 +123557,61 @@
     3
    ],
    [
+    "gespannt",
+    "und gespannt, ob wir tatsächlich das",
+    143,
+    153,
+    3.45,
+    2
+   ],
+   [
+    "redewendungen",
+    "Redewendungen aus der Geschichte. Und ganz zum Schluss gibt es noch ein Quiz.",
+    66,
+    76,
+    3.17,
+    2
+   ],
+   [
     "malerisch",
     "Malerisch. ",
     397,
     404,
     2.99,
-    3
-   ],
-   [
-    "meeresbrise",
-    "Meeresbrise wehte uns um die Nase,",
-    98,
-    108,
-    2.06,
-    3
+    4
    ],
    [
     "majestätischer",
     "majestätischer Buckelwahl tauchte langsam auf.",
     265,
     276,
-    2.02,
-    3
+    2.8,
+    4
    ],
    [
-    "fontäne",
-    "Fontäne. Die Fontäne, das Wasser, das der Wahl in die",
-    555,
-    566,
-    2.6,
-    2
+    "glück",
+    "Mit Glück könnte man sogar einen Wahl in",
+    114,
+    123,
+    2.11,
+    4
+   ],
+   [
+    "ausgerüstet",
+    "Expedition bestens ausgerüstet waren. Nun standen wir dort voller Vorfreude",
+    133,
+    148,
+    2.74,
+    3
    ]
   ],
   "kx": [
    [
-    "blick",
-    "Blick über die ruhige endlose Weite des",
-    156,
-    165,
-    5.14,
+    "wasser",
+    "aus dem Wasser hob und durch sein",
+    280,
+    289,
+    5.32,
     4
    ],
    [
@@ -121924,11 +123623,51 @@
     4
    ],
    [
+    "lassen",
+    "lassen, den Blick in die Ferne schweifen",
+    463,
+    473,
+    5.76,
+    3
+   ],
+   [
+    "weiter",
+    "weiter. In regelmäßigen Abständen wanderten wir ein Stück weiter, hielten",
+    219,
+    231,
+    5.75,
+    3
+   ],
+   [
+    "mann",
+    "Nachmittag spazierte ich mit meinem Mann",
+    85,
+    96,
+    5.73,
+    3
+   ],
+   [
+    "weite",
+    "Blick über die ruhige endlose Weite des",
+    156,
+    165,
+    5.4,
+    3
+   ],
+   [
+    "englands",
+    "Englands. Wie funktioniert das Video? Zuerst lese ich die Geschichte vor, höre",
+    44,
+    59,
+    4.72,
+    2
+   ],
+   [
     "steigt",
     "steigt. Die Spannung steigt. Es wird immer",
     513,
     524,
-    4.65,
+    4.6,
     2
    ],
    [
@@ -121940,6 +123679,38 @@
     2
    ],
    [
+    "entdecken",
+    "entdecken. Geduldig lesen wir unseren Blick über die ruhige endlose Weite des",
+    153,
+    165,
+    4.32,
+    2
+   ],
+   [
+    "küste",
+    "Erlebnis an der Küste Englands. Wie funktioniert das Video?",
+    41,
+    54,
+    4.3,
+    2
+   ],
+   [
+    "wunderschönen",
+    "wunderschönen sonnigen Februar Nachmittag spazierte ich mit meinem Mann",
+    81,
+    96,
+    4.27,
+    2
+   ],
+   [
+    "einmaliges",
+    "einmaliges Erlebnis. Jetzt kommen wir zu den",
+    385,
+    395,
+    3.78,
+    3
+   ],
+   [
     "geduldig",
     "entdecken. Geduldig lesen wir unseren Blick über die ruhige endlose Weite des",
     153,
@@ -121948,12 +123719,36 @@
     3
    ],
    [
-    "englands",
-    "Englands. Wie funktioniert das Video? Zuerst lese ich die Geschichte vor, höre",
-    44,
-    59,
-    3.62,
+    "sanft",
+    "während die Wellen sanft an die Felsen",
+    102,
+    112,
+    4.01,
     2
+   ],
+   [
+    "einzigartig",
+    "einzigartig. Nach einer guten halben Stunde hatten",
+    182,
+    194,
+    3.88,
+    2
+   ],
+   [
+    "gemälde",
+    "Gemälde. Die Meeresbrise.",
+    408,
+    417,
+    4.17,
+    1
+   ],
+   [
+    "abwarten",
+    "sein, sondern etwas abwarten können. Die Spannung",
+    504,
+    519,
+    4.14,
+    1
    ],
    [
     "fernglas",
@@ -121964,19 +123759,67 @@
     2
    ],
    [
-    "redewendungen",
-    "Redewendungen aus der Geschichte. Und ganz zum Schluss gibt es noch ein Quiz.",
-    66,
-    76,
-    3.07,
-    2
+    "zurückhalten",
+    "nicht zurückhalten und ließ einen lauten",
+    335,
+    344,
+    3.57,
+    1
    ],
    [
-    "aufregender",
-    "aufregender. Ein majestätischer",
-    521,
-    529,
-    2.99,
+    "gänsehaut",
+    "dieser Geschichte noch einmal Gänsehaut bekommen, denn es war wirklich ein",
+    377,
+    388,
+    3.55,
+    1
+   ],
+   [
+    "ungeduldig",
+    "sein, nicht ungeduldig sein, sondern etwas abwarten",
+    501,
+    514,
+    3.54,
+    1
+   ],
+   [
+    "übertroffen",
+    "Erlebnis könnte nicht mehr übertroffen werden, geschah das Unglaubliche.",
+    311,
+    325,
+    3.53,
+    1
+   ],
+   [
+    "magischen",
+    "Wasser. Für einen kurzen, magischen Moment schien die Zeit",
+    324,
+    336,
+    3.46,
+    1
+   ],
+   [
+    "fontäne",
+    "Fontäne. Die Fontäne, das Wasser, das der Wahl in die",
+    555,
+    566,
+    2.6,
+    3
+   ],
+   [
+    "meeresbrise",
+    "Meeresbrise wehte uns um die Nase,",
+    98,
+    108,
+    2.06,
+    3
+   ],
+   [
+    "faszinierend",
+    "eigene Weise faszinierend. Dann trafen wir auf eine kleine Gruppe",
+    196,
+    208,
+    2.98,
     1
    ],
    [
@@ -121986,14 +123829,31 @@
     266,
     2.95,
     1
+   ],
+   [
+    "staunenden",
+    "Mit staunenden Augen verfolgten wir, wie",
+    271,
+    281,
+    2.85,
+    1
+   ],
+   [
+    "wahlbeobachter",
+    "Wahlbeobachter, die mit demselben Ziel hier waren. Auch sie hatten bisher",
+    207,
+    216,
+    2.67,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.16120218579234974,
+  "vocv": 2,
   "tx": "Hallo und willkommen bei Easy Breasy German. Vorsicht, heute gibt es Deutsch für Fortgeschrittene. Diese Geschichte ist auf B2 C1 Niveau und perfekt für dich, wenn du schon gut Deutsch verstehst und dein Sprachgefühl verbessern möchtest. Es ist eine wahre Geschichte aus meinem Leben von einem ganz besonderen Erlebnis an der Küste Englands. Wie funktioniert das Video? Zuerst lese ich die Geschichte vor, höre genau zu und versuche so viel wie möglich zu verstehen. Danach erkläre ich einige wichtige Wörter und Redewendungen aus der Geschichte. Und ganz zum Schluss gibt es noch ein Quiz. Bist du bereit? Dann los geht's. An einem wunderschönen sonnigen Februar Nachmittag spazierte ich mit meinem Mann entlang der malerischen Küste Englands. Die salzige Meeresbrise wehte uns um die Nase, während die Wellen sanft an die Felsen schlugen. Wir hatten gehört, dass gerade Wahlsaison ist. Mit Glück könnte man sogar einen Wahl in freier Wildbahn sehen. Eine Woche zuvor hatte mein Mann extra ein neues Fernglas im Internet bestellt, damit wir für unsere Expedition bestens ausgerüstet waren. Nun standen wir dort voller Vorfreude und gespannt, ob wir tatsächlich das Glück haben würden, einen Wahl zu entdecken. Geduldig lesen wir unseren Blick über die ruhige endlose Weite des Ozeans schweifen. Die Kombination aus frischer Seeluft, dem sanften Rauschen der Wellen und der Spannung jeden Moment etwas Besonderes zu entdecken, machte den Moment einzigartig. Nach einer guten halben Stunde hatten wir noch immer kein Zeichen eines Wahls gesehen. Doch die Suche war auf ihre eigene Weise faszinierend. Dann trafen wir auf eine kleine Gruppe anderer Wahlbeobachter, die mit demselben Ziel hier waren. Auch sie hatten bisher keinen Erfolg gehabt, aber gemeinsam hofften wir weiter. In regelmäßigen Abständen wanderten wir ein Stück weiter, hielten an und späten durch unser Fernglas in die Ferne. Und plötzlich war es soweit. Mein Mann hielt abrupt inne und rief aufgeregt: \"Da, ich glaube, ich habe etwas Schwarzes an der Wasseroberfläche gesehen.\" Sofort richteten wir unseren Blick auf die besagte Stelle, Sekunden verstrichen und dann sahen wir es auch. Tatsächlich ein majestätischer Buckelwahl tauchte langsam auf. Mit staunenden Augen verfolgten wir, wie er immer wieder seinen massiven Rücken aus dem Wasser hob und durch sein Blasloch hohe Fontänen in die Luft sprühte. Es war ein atemberaubender Anblick. 10 Minuten lang durften wir dieses beeindruckende Geschöpf beobachten, dass sich scheinbar an unserer Anwesenheit nicht störte. Und als wir dachten, dieses Erlebnis könnte nicht mehr übertroffen werden, geschah das Unglaubliche. Der Wahl sprang mit voller Kraft aus dem Wasser. Für einen kurzen, magischen Moment schien die Zeit stillzustehen. Ich konnte meine Freude nicht zurückhalten und ließ einen lauten Freudenschrei los. Es war einfach unbeschreiblich. Ein Anblick, den ich niemals vergessen werde. Noch lange nach diesem einzigartigen Erlebnis standen wir sprachlos da, während die Wellen weiter an den Strand rollten. Was für ein Tag, ein Abenteuer, das für immer in unserer Erinnerung bleiben wird. Ich habe sogar beim Lesen dieser Geschichte noch einmal Gänsehaut bekommen, denn es war wirklich ein einmaliges Erlebnis. Jetzt kommen wir zu den wichtigen Wörtern und Redewendungen aus der Geschichte. Malerisch. Malerisch. Sehr schön. und idyllisch fast wie auf einem Gemälde. Die Meeresbrise. Meeresbrise, der leichte Wind, der vom Meer kommt. Wahlsaison. Wahlsaison, die Jahreszeit, in der man Wale besonders gut beobachten kann. Mit etwas Glück, wenn man Glück hat. Ausgerüstet sein. Ausgerüstet sein. Die richtigen Dinge dabei haben, um etwas gut machen zu können. den Blick in die Ferne schweifen lassen, den Blick in die Ferne schweifen lassen, in die Ferne schauen, ohne dabei einen festen Punkt zu fokussieren. Die Weite des Ozeans. Die Weite des Ozeans. Ein poetischer Ausdruck für den riesigen offenen Ozean. Geduldig sein, geduldig sein, nicht ungeduldig sein, sondern etwas abwarten können. Die Spannung steigt. Die Spannung steigt. Es wird immer aufregender. Ein majestätischer Anblick. Ein majestätischer Anblick. Ein wunderschönes, beeindruckendes Bild. Das Blasloch. Das Blasloch. Die Öffnung am Kopf eines Wahls, durch die er atmet. Die Fontäne. Die Fontäne, das Wasser, das der Wahl in die Luft pustet. Sprachlos sein. Sprachlos sein. So. überrascht oder beeindruckt sein, dass man nichts sagen kann. Ein einmaliges Erlebnis. Ein einmaliges Erlebnis. Etwas, dass man nie vergessen wird, weil es so besonders ist. Und jetzt die Quizfrage für dich. Welches Wort beschreibt am besten den Moment, als der Wahl aus dem Wasser gesprungen ist? A malerisch, B majestätisch, C spannend oder D ruhig. Schreib mir deine Antwort in die Kommentare. Bis bald ihr Lieben.",
   "gist": "w",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.16120218579234974,
-  "vocv": 2
+  "src": "auto"
  },
  "-O-fp8i9mDY": {
   "channel": "German Stories for Beginners",
@@ -122683,7 +124543,7 @@
  "VR7bDzwStDE": {
   "channel": "Easy Breezy German",
   "lang": "de",
-  "checked": "2026-11-24T05:48:19+00:00",
+  "checked": "2026-12-01T02:43:45+00:00",
   "title": "Learn GERMAN Naturally While I Make a DELICIOUS Lunch!",
   "duration": 499,
   "published": "20250223",
@@ -122705,6 +124565,22 @@
     3
    ],
    [
+    "nehme",
+    "Gurke ich nehme die Tomaten vom",
+    174,
+    189,
+    5.45,
+    3
+   ],
+   [
+    "esse",
+    "esse ich gerne Obst da dachte ich mir",
+    357,
+    368,
+    5.33,
+    3
+   ],
+   [
     "drei",
     "toasten dazu schneide ich es in drei",
     102,
@@ -122713,28 +124589,20 @@
     2
    ],
    [
-    "sagen",
-    "Orange manche Leute sagen orange man kann orange oder orange sagen",
-    400,
-    413,
-    5.68,
-    2
+    "schneide",
+    "schneide ich mir ein Stückchen Baguette",
+    90,
+    97,
+    4.3,
+    6
    ],
    [
-    "leute",
-    "Plastikfolie manche Leute schälen die Gurke aber ich lasse gerne die Schale",
-    196,
-    211,
-    5.63,
+    "möchte",
+    "ab ich möchte das spaguett",
+    97,
+    109,
+    4.7,
     2
-   ],
-   [
-    "nehme",
-    "Gurke ich nehme die Tomaten vom",
-    174,
-    189,
-    4.71,
-    3
    ],
    [
     "brot",
@@ -122761,12 +124629,12 @@
     6
    ],
    [
-    "schneide",
-    "schneide ich mir ein Stückchen Baguette",
-    90,
-    97,
-    3.63,
-    6
+    "apfel",
+    "Apfel der Apfel die",
+    439,
+    451,
+    4.03,
+    5
    ],
    [
     "scheiben",
@@ -122777,11 +124645,11 @@
     5
    ],
    [
-    "butter",
-    "Butter und mein Baguette zuerst schneide ich mir ein Stückchen Baguette",
-    84,
-    97,
-    4.18,
+    "dünne",
+    "dünne Scheiben ich habe das",
+    108,
+    121,
+    4.09,
     3
    ],
    [
@@ -122789,7 +124657,7 @@
     "Gurke das ist eine biogurke das heißt die Gurke wurde nicht",
     67,
     81,
-    3.39,
+    3.57,
     7
    ],
    [
@@ -122801,6 +124669,14 @@
     5
    ],
    [
+    "tomate",
+    "Tomate und die Gurke ich nehme die Tomaten vom",
+    170,
+    189,
+    3.36,
+    4
+   ],
+   [
     "baguette",
     "Butter und mein Baguette zuerst schneide ich mir ein Stückchen Baguette",
     84,
@@ -122809,12 +124685,20 @@
     4
    ],
    [
-    "salami",
-    "Salami gute deutsche Salami",
-    51,
-    64,
-    3.39,
+    "butter",
+    "Butter und mein Baguette zuerst schneide ich mir ein Stückchen Baguette",
+    84,
+    97,
+    2.24,
     3
+   ],
+   [
+    "mandarine",
+    "Mandarine die Mandarine das ist eine",
+    422,
+    435,
+    2.97,
+    2
    ],
    [
     "limette",
@@ -122825,15 +124709,39 @@
     2
    ],
    [
-    "mandarine",
-    "Mandarine die Mandarine das ist eine",
-    422,
-    435,
-    2.51,
+    "getoastet",
+    "Minuten bis mein Baguett getoastet ist",
+    157,
+    166,
+    2.25,
     2
    ]
   ],
   "kx": [
+   [
+    "sagen",
+    "Orange manche Leute sagen orange man kann orange oder orange sagen",
+    400,
+    413,
+    5.68,
+    2
+   ],
+   [
+    "gegangen",
+    "gegangen ich habe verkleckert",
+    341,
+    355,
+    5.65,
+    2
+   ],
+   [
+    "leute",
+    "Plastikfolie manche Leute schälen die Gurke aber ich lasse gerne die Schale",
+    196,
+    211,
+    5.63,
+    2
+   ],
    [
     "paar",
     "Toaster läuft jetzt dauert es ein paar",
@@ -122843,19 +124751,43 @@
     2
    ],
    [
-    "meinen",
-    "meinen Toaster dieses Stück muss ich noch",
-    129,
-    138,
-    5.52,
+    "raus",
+    "Teller aus dem Schrank raus mein",
+    231,
+    241,
+    5.19,
     2
    ],
    [
-    "dauert",
-    "Toaster läuft jetzt dauert es ein paar",
-    151,
-    164,
-    4.68,
+    "drauf",
+    "drauf machen UPS etwas ist daneben",
+    328,
+    346,
+    5.05,
+    2
+   ],
+   [
+    "minuten",
+    "Minuten bis mein Baguett getoastet ist",
+    157,
+    166,
+    4.79,
+    1
+   ],
+   [
+    "kommentare",
+    "Kommentare bis ganz bald tschüss",
+    494,
+    501,
+    4.71,
+    1
+   ],
+   [
+    "passt",
+    "passt ich schiebe den Schalter nach",
+    142,
+    152,
+    4.64,
     1
    ],
    [
@@ -122867,20 +124799,36 @@
     1
    ],
    [
-    "lasse",
-    "Gurke aber ich lasse gerne die Schale",
-    201,
-    211,
-    4.58,
+    "gesunde",
+    "gesunde Vitamine und Nährstoffe ich nehme einen",
+    221,
+    231,
+    4.56,
     1
    ],
    [
-    "apfel",
-    "Apfel der Apfel die",
-    439,
-    451,
-    4.03,
+    "stecke",
+    "Toaster jetzt stecke ich das Baguette in",
+    124,
+    133,
+    4.55,
+    1
+   ],
+   [
+    "bananen",
+    "Bananen eine Banane viele Bananen",
+    468,
+    477,
+    3.66,
     3
+   ],
+   [
+    "manche",
+    "Plastikfolie manche Leute schälen die Gurke aber ich lasse gerne die Schale",
+    196,
+    211,
+    4.17,
+    2
    ],
    [
     "mittagessen",
@@ -122891,6 +124839,38 @@
     2
    ],
    [
+    "teller",
+    "Teller aus dem Schrank raus mein",
+    231,
+    241,
+    4.09,
+    2
+   ],
+   [
+    "stück",
+    "Toaster dieses Stück muss ich noch",
+    133,
+    138,
+    3.92,
+    2
+   ],
+   [
+    "birne",
+    "Grapefruit das hier ist eine Birne die",
+    385,
+    394,
+    3.6,
+    2
+   ],
+   [
+    "salami",
+    "Salami gute deutsche Salami",
+    51,
+    64,
+    3.39,
+    3
+   ],
+   [
     "zitrone",
     "Zitrone die Zitrone das ist ein",
     430,
@@ -122899,19 +124879,35 @@
     2
    ],
    [
-    "tomate",
-    "Tomate und die Gurke ich nehme die Tomaten vom",
-    170,
-    189,
-    3.36,
+    "schale",
+    "Gurke aber ich lasse gerne die Schale",
+    201,
+    211,
+    3.48,
     2
    ],
    [
-    "schmiere",
-    "Messer schmiere ich jetzt Butter auf mein",
-    284,
-    293,
-    2.87,
+    "mango",
+    "eine Mango die",
+    375,
+    381,
+    3.35,
+    2
+   ],
+   [
+    "halbieren",
+    "halbieren damit es in den Toaster",
+    137,
+    147,
+    3.13,
+    2
+   ],
+   [
+    "nachtisch",
+    "Kühlschrank als Nachtisch esse ich gerne Obst da dachte ich mir",
+    354,
+    368,
+    3.39,
     1
    ],
    [
@@ -122923,11 +124919,11 @@
     1
    ],
    [
-    "obstsorten",
-    "Obstsorten in meiner Obstschale zeigen das hier ist",
-    367,
-    378,
-    2.61,
+    "nährstoffe",
+    "Nährstoffe ich nehme einen Teller aus dem Schrank raus mein",
+    224,
+    241,
+    2.7,
     1
    ],
    [
@@ -122937,14 +124933,23 @@
     211,
     2.6,
     1
+   ],
+   [
+    "obstschale",
+    "Obstsorten in meiner Obstschale zeigen das hier ist",
+    367,
+    378,
+    2.09,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.22125813449023862,
+  "vocv": 2,
   "tx": "hallo und willkommen zu easy brazy German ich habe gerade Mittagspause jetzt mache ich mir etwas zum Essen ich habe gedacht vielleicht möchtest Du mir dabei zuschauen wie ich mein Mittagessen vorbereite heute mache ich mir ein Baguett mit Käse chedderkäse mit Salami gute deutsche Salami mit tomateen das sind kleine cocktailomateen und ein bisschen Gurke das ist eine biogurke das heißt die Gurke wurde nicht gespritzt und natürlich auch etwas Butter und mein Baguette zuerst schneide ich mir ein Stückchen Baguette ab ich möchte das spaguett toasten dazu schneide ich es in drei dünne Scheiben ich habe das Baguett in drei eilt hier ist mein Toaster jetzt stecke ich das Baguette in meinen Toaster dieses Stück muss ich noch einmal halbieren damit es in den Toaster passt ich schiebe den Schalter nach unten und ein rotes Licht geht an der Toaster läuft jetzt dauert es ein paar Minuten bis mein Baguett getoastet ist in der Zwischenzeit wasche ich meine Tomate und die Gurke ich nehme die Tomaten vom ab ich schneide ein Stück Gurke ab ich entferne die Plastikfolie manche Leute schälen die Gurke aber ich lasse gerne die Schale dran vor allem wenn es eine biogurke also eine ungespritzte Gurke ist denn in der Schale sind viele gesunde Vitamine und Nährstoffe ich nehme einen Teller aus dem Schrank raus mein Baguette ist jetzt fertig getoast ich nehme die Scheiben aus dem Toaster raus und lege sie auf meinen Teller ich schneide die Gurke in Scheiben und ich Viertel die Tomaten das heißt ich schneide die Tomate in vier Teile halbieren und vierteln hier ist ein streichmesser mit dem Messer schmiere ich jetzt Butter auf mein Brot ich verschließe die Butter und bringe sie wieder in den Kühlschrank jetzt schneide ich mir ein paar dünne Scheiben cheddderkäse ich lege zwei Scheiben Salami auf mein Brot auf die zwei dünnen Brotscheiben werde ich jetzt Frischkäse drauf machen UPS etwas ist daneben gegangen ich habe verkleckert so Deckel drauf und ab in den Kühlschrank als Nachtisch esse ich gerne Obst da dachte ich mir ich kann euch die verschiedenen Obstsorten in meiner Obstschale zeigen das hier ist eine Mango die Mango das ist eine Grapefruit das hier ist eine Birne die Birne das ist eine Orange manche Leute sagen orange man kann orange oder orange sagen die Orange das hier sieht so ähnlich aus wie eine orange ist aber eine Mandarine die Mandarine das ist eine Zitrone die Zitrone das ist ein Apfel der Apfel die Äpfel ein zwei Äpfel und das ist eine Limette die Limette und hier habe ich Bananen eine Banane viele Bananen ich suche mir den Apfel aus und das ist mein Mittagessen was isst du gerne zum Mittag schreib mir in die Kommentare bis ganz bald tschüss",
   "gist": "w",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.22125813449023862,
-  "vocv": 2
+  "src": "auto"
  },
  "7psutjg9b8E": {
   "channel": "Easy Breezy German",

@@ -18355,7 +18355,7 @@
  "njCmZ-CbZco": {
   "channel": "Dr Wasim Zahid",
   "lang": "no",
-  "checked": "2026-11-24T20:37:02+00:00",
+  "checked": "2026-12-01T02:18:27+00:00",
   "title": "Jeg GRILLET leger om deres helse! Hvor sunne er de?",
   "duration": 1024,
   "published": "20260522",
@@ -18369,20 +18369,174 @@
   "tokens": 3253,
   "kw": [
    [
+    "spiser",
+    "er heldig. Maria, når spiser du ditt",
+    114,
+    119,
+    5.2,
+    28
+   ],
+   [
     "sånn",
     ">> Så sånn Instagram frokost da egentlig.",
     185,
     190,
     5.6,
-    23
+    24
    ],
    [
-    "spiser",
-    "er heldig. Maria, når spiser du ditt",
-    114,
-    119,
-    4.97,
-    20
+    "uka",
+    "ganger i uka trener du? Jeg vet ikke hel om jeg tør å si det,",
+    347,
+    355,
+    5.24,
+    21
+   ],
+   [
+    "vet",
+    ">> Jeg får 8 timer vet du. Det er bra.",
+    102,
+    107,
+    5.35,
+    12
+   ],
+   [
+    "middag",
+    "løper etter middag. >> H er bra nå man.",
+    95,
+    99,
+    4.73,
+    11
+   ],
+   [
+    "frokost",
+    "første måltid for dagen? Ja, frokost er",
+    116,
+    121,
+    4.4,
+    9
+   ],
+   [
+    "trener",
+    "ganger i uka trener du? Jeg vet ikke hel om jeg tør å si det,",
+    347,
+    355,
+    4.68,
+    7
+   ],
+   [
+    "sosiale",
+    "Mossi på alle sosiale medier. >> Jeg heter Noman Isak og er også lege og",
+    11,
+    18,
+    4.74,
+    6
+   ],
+   [
+    "klokken",
+    "Klokken k:15 hal 12 og må si du da?",
+    27,
+    35,
+    3.97,
+    6
+   ],
+   [
+    "måltid",
+    "første måltid for dagen? Ja, frokost er",
+    116,
+    121,
+    3.94,
+    6
+   ],
+   [
+    "relasjoner",
+    "relasjoner? >> Der er jeg veldig flink. Jeg liker",
+    900,
+    906,
+    3.78,
+    6
+   ],
+   [
+    "teller",
+    "sånn som teller kalorier? >> Absolutt ikke. Det teller ikke kalorier.",
+    527,
+    534,
+    4.14,
+    5
+   ],
+   [
+    "blodprøve",
+    "sånn lege som tar blodprøve på deg selv",
+    284,
+    289,
+    3.57,
+    4
+   ],
+   [
+    "hal",
+    "Klokken k:15 hal 12 og må si du da?",
+    27,
+    35,
+    3.48,
+    3
+   ],
+   [
+    "tomat",
+    "makrell i tomat. Eh, jeg pleier å spise",
+    213,
+    220,
+    3.48,
+    3
+   ],
+   [
+    "makrell",
+    "makrell i tomat. Eh, jeg pleier å spise",
+    213,
+    220,
+    3.3,
+    2
+   ],
+   [
+    "kalorier",
+    "sånn som teller kalorier? >> Absolutt ikke. Det teller ikke kalorier.",
+    527,
+    534,
+    2.67,
+    10
+   ],
+   [
+    "ehm",
+    "Ok. Eh, Maria ehm hva spiser du",
+    160,
+    166,
+    2.95,
+    9
+   ],
+   [
+    "sukkerfri",
+    "eller sukkerfri brus? Altså det",
+    583,
+    593,
+    2.83,
+    4
+   ],
+   [
+    "kreatin",
+    ">> jeg tar tre kostutskudd. Det er kreatin.",
+    685,
+    691,
+    2.41,
+    4
+   ]
+  ],
+  "kx": [
+   [
+    "kommer",
+    "Hvordan kommer du deg på jobb?",
+    236,
+    242,
+    5.74,
+    11
    ],
    [
     "altså",
@@ -18401,44 +18555,76 @@
     8
    ],
    [
-    "uka",
-    "ganger i uka trener du? Jeg vet ikke hel om jeg tør å si det,",
-    347,
-    355,
-    4.71,
-    18
+    "absolutt",
+    "jeg absolutt. Og så ønsker jeg meg en",
+    414,
+    418,
+    5.13,
+    8
    ],
    [
-    "middag",
-    "løper etter middag. >> H er bra nå man.",
-    95,
-    99,
-    4.73,
-    10
-   ],
-   [
-    "frokost",
-    "første måltid for dagen? Ja, frokost er",
-    116,
-    121,
-    4.4,
+    "alltid",
+    ">> og jeg også. Jeg driver alltid med mobil",
+    59,
+    64,
+    5.78,
     7
    ],
    [
-    "trener",
-    "ganger i uka trener du? Jeg vet ikke hel om jeg tør å si det,",
-    347,
-    355,
-    4.78,
-    6
+    "holdt",
+    "Den den holdt på å gå fortsatt. Det var",
+    274,
+    277,
+    5.56,
+    7
    ],
    [
-    "kalorier",
-    "sånn som teller kalorier? >> Absolutt ikke. Det teller ikke kalorier.",
-    527,
-    534,
-    3.86,
-    10
+    "flink",
+    "Ehm, hvor flink er du på sosiale",
+    897,
+    902,
+    4.78,
+    5
+   ],
+   [
+    "helt",
+    "hvnøtter og et helt grønt eple. Og så",
+    174,
+    181,
+    4.78,
+    5
+   ],
+   [
+    "kjøtt",
+    "kjøtt som regel. Typisk iransk. Vi er",
+    201,
+    206,
+    4.73,
+    5
+   ],
+   [
+    "fisk",
+    "uka har du fisk til middag?",
+    488,
+    494,
+    4.71,
+    5
+   ],
+   [
+    "egg",
+    "også. Ok. Ehm. Marie, hvor mange egg",
+    780,
+    786,
+    4.61,
+    5
+   ],
+   [
+    "minutter",
+    ">> Bil. Jeg har 45 minutter med bil, så det",
+    252,
+    257,
+    4.58,
+    5
    ],
    [
     "dessert",
@@ -18465,102 +18651,20 @@
     4
    ],
    [
-    "blodprøve",
-    "sånn lege som tar blodprøve på deg selv",
-    284,
-    289,
-    3.57,
-    3
-   ],
-   [
-    "hal",
-    "Klokken k:15 hal 12 og må si du da?",
-    27,
-    35,
-    3.48,
-    3
-   ],
-   [
-    "tomat",
-    "makrell i tomat. Eh, jeg pleier å spise",
-    213,
-    220,
-    3.48,
-    3
-   ],
-   [
-    "måltidet",
-    "jo det viktigste måltidet for meg og for",
-    118,
-    123,
-    3.29,
-    3
-   ],
-   [
-    "ehm",
-    "Ok. Eh, Maria ehm hva spiser du",
-    160,
-    166,
-    2.95,
-    9
-   ],
-   [
-    "sukkerfri",
-    "eller sukkerfri brus? Altså det",
-    583,
-    593,
-    2.83,
+    "inneholder",
+    "maten inneholder omtrentlig av kalorier? Det er et godt spørsmål. Ehm, det vet",
+    533,
+    541,
+    3.92,
     4
    ],
    [
-    "kreatin",
-    ">> jeg tar tre kostutskudd. Det er kreatin.",
-    685,
-    691,
-    2.41,
+    "vitamin",
+    ">> Ja. Mhm. og vitamin D i eh i sesongen og",
+    669,
+    675,
+    3.9,
     4
-   ],
-   [
-    "godis",
-    "jeg er veldig glad i godis og sjokolade",
-    639,
-    644,
-    2.74,
-    2
-   ]
-  ],
-  "kx": [
-   [
-    "absolutt",
-    "jeg absolutt. Og så ønsker jeg meg en",
-    414,
-    418,
-    5.13,
-    8
-   ],
-   [
-    "alltid",
-    ">> og jeg også. Jeg driver alltid med mobil",
-    59,
-    64,
-    5.78,
-    7
-   ],
-   [
-    "relasjoner",
-    "relasjoner? >> Der er jeg veldig flink. Jeg liker",
-    900,
-    906,
-    4.23,
-    6
-   ],
-   [
-    "kjøtt",
-    "kjøtt som regel. Typisk iransk. Vi er",
-    201,
-    206,
-    4.73,
-    5
    ],
    [
     "omega",
@@ -18571,19 +18675,27 @@
     4
    ],
    [
-    "måltid",
-    "første måltid for dagen? Ja, frokost er",
-    116,
-    121,
-    3.94,
-    3
-   ],
-   [
     "kvantitet",
     "kvalitet for en kvantitet. >> Mhm.",
     819,
     824,
     3.15,
+    2
+   ],
+   [
+    "nøtter",
+    ">> med masse nøtter. Eh, altså mandler,",
+    171,
+    178,
+    3.07,
+    2
+   ],
+   [
+    "mølla",
+    "jeg 15 på mølla, 15 incline eh i 15",
+    467,
+    474,
+    3.0,
     2
    ],
    [
@@ -18595,6 +18707,54 @@
     1
    ],
    [
+    "pille",
+    "pille derfra. Så og da når jeg sjekker",
+    713,
+    718,
+    3.56,
+    1
+   ],
+   [
+    "treningssenter",
+    ">> Må si. Jeg er på treningssenter tre til",
+    375,
+    381,
+    3.56,
+    1
+   ],
+   [
+    "brus",
+    "eller sukkerfri brus? Altså det",
+    583,
+    593,
+    2.92,
+    3
+   ],
+   [
+    "vekte",
+    "tredje mølle. Og så løfter jeg vekte",
+    484,
+    489,
+    2.87,
+    2
+   ],
+   [
+    "godis",
+    "jeg er veldig glad i godis og sjokolade",
+    639,
+    644,
+    2.74,
+    2
+   ],
+   [
+    "sukker",
+    "ikke sukker brus. >> Ok.",
+    607,
+    610,
+    2.5,
+    2
+   ],
+   [
     "meal",
     ">> Jeg er på det som heter One Meal a day,",
     131,
@@ -18603,19 +18763,21 @@
     2
    ],
    [
-    "nattbordet",
-    "nattbordet og sånn. I så tar jeg en",
-    710,
-    716,
-    2.95,
+    "turer",
+    ">> Eh, så jeg ringer når jeg går turer så",
+    907,
+    912,
+    2.93,
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.07983719474013776,
+  "vocv": 2,
   "tx": "Hei og velkommen til dagens video. I dag så skal dere få møte tre profilerte leger. >> Jeg heter Marie Len Larsen. Jeg er lege og forsker. >> Mossi Marwati fastlege kjent som doktor Mossi på alle sosiale medier. >> Jeg heter Noman Isak og er også lege og Jim Bro deltid. >> Men hvor flinke er de til å ta vare på sin egen helse? Det skal vi finne ut. Maria, når går du til sengs på en hverdag? Klokken k:15 hal 12 og må si du da? >> Eh, det blir rundt to tiden dessverre. >> Wow. Og n man >> klokken 11 >> og jeg legger meg rundt 10 hal 10:3 tiden. Maria, driver du med mobilen i senga før du legger … 7 og en halv til 8 timer jeg også hvis jeg er heldig. Maria, når spiser du ditt første måltid for dagen? Ja, frokost er jo det viktigste måltidet for meg og for kroppen for å komme igjen og få en metabolsk bus på morgen. Ja. >> Så jeg spist det egentlig en halvtime etter at jeg våkne. >> Ja. >> Ok. >> Mhm. >> Og Mossi, hva med deg? >> Jeg er på det som heter One Meal a day, så det er middag eh som regel. Og så lunsj av og til, men som regel kun middag. >> Kun middag? Ja. >> Kun middag. >> Nan, hva med deg? >> Jeg dropper frokosten. Jeg spiser ikke frokost. Så jeg synes det er en det er … et eller annet proteinkilde i form av tunfisk eller kylling eller sånt noe. Så ganske godt bra måltid som jeg blir holder meg mett på frem til jeg spiser middag litt senere på dagen. Hvordan kommer du deg på jobb? Jeg jobber veldig mye hjemmefra, så da går jeg egentlig bare ned trappa >> og så går jeg inn på et annet rom. >> Mm. >> Og så slår jeg på datamaskinen. Eh, så det kan jo være både en fordel og en ulempe. >> Mosi, hvordan kommer du deg på jobb? >> Bil. Jeg har 45 minutter med bil, så det kjører >> man. >> Jeg kjører >> og jeg kjører også bil. Jeg bor 4 mil unna jobben min. Så det … i det da tidligere vært insulin resistens så følg litt med det. >> Akkurat. >> Hva koster sånne nåler da? >> Ehm, et sted mellom 1000 og 2000 kroner. >> Ja. Ok. >> Og jeg pleier også å ta blodprøve på meg selv. Jeg sjekker blodprøvene mine årlig. Og da sjekker jeg sånn type kolesterol, eh blodsukker, langtidssukker, nyreprøver, leveprøver og jeg vet ikke om det er noe smart å gjøre det, men jeg gjør noe det jeg er litt nysgjerrig da. Maria, hvor mange ganger i uka trener du? Jeg vet ikke hel om jeg tør å si det, men altså null. >> Ok. Hva slags fysisk aktivitet har du da? >> Eh, altså jeg … da. >> Mhm. >> Mosi, hva med deg? Kardio styrke? Eh, jeg er veldig dårlig på cardio. Det er styrketrening det går i. >> Jeg har prøvd cardio før, jeg har prøvd etter trening, men det bare funker dårlig for meg. Så det er kun vekter. Men jeg må si at jeg har jo hund, så jeg går jo 10 15000 skritt. Jeg føler det er min cardio. >> Absolut. Ja. >> Ja, det er kjempebra. >> Hvis det er innenfor for hjertelegen. >> Absolutt. Hva med deg nå, man? Hva er fordelingen kardiostyrke på deg? Du, jeg er jo tradisjonelt, det vil si klassisk gym bro, så jeg har i 16 år bare trent styrke, vært anti vært … hva maten inneholder omtrentlig av kalorier? Det er et godt spørsmål. Ehm, det vet jeg jo siden at jeg jobber innenfor det her feltet har gjort de siste 20 årene. Eh, men jeg vet også at selv om det kommer mye kalorier inn, for eksempel i form av nøtter, så betyr det ikke at min kropp nødvendigvis legger på seg av det. Kroppen behandler kalorier forskjellig, så jeg gjør ikke det. >> Ok. Må si >> jeg fokuserer på sult og mettet. >> Ok. >> Ja. >> Må si du det? Aldri selt kalorier, men øyemåling. Eh, om det jeg tellende. >> Ok. >> Ja, >> nå man >> jeg teller heller ikke kalorier, men jeg vet … vet ikke logikken bak det, men eh sånn er det. Maria, eh personlig spørsmål. Du kan velge om du svarer eller ikke. Hva tar du av tilskudd? >> Oh, godt spørsmål. Altså, jeg har jo alle og tatt omega 3. >> Eh, og så er det jo kommet flere studier som er litt sånn negative i forhold til kanskje ikke den har den effekten som vi har tenkt, men jeg har valgt å liksom personlig ignorere de studiene litt selv. Så jeg tar omega 3. >> Omega 3. >> Ja. Mhm. og vitamin D i eh i sesongen og det er mørketid. Jeg bor jo for tross alt i Nord-Norge. >> Ok. >> Ja. >> Må si. >> For meg så er det omega 3 med … 3 350 gram. Ja. Men det er fordi jeg får mye Jeg spiser mye kylling da, så jeg får mye protein derifra. >> Ja. >> Så >> Mm. >> Samme her. Eh jeg kommer meg greit under 350 gram fordi jeg er ikke så veldig glad i rødt kjøtt. Eh det er bare fredagstacoen som inneholder kjøttet. Det er der jeg får rødt kjøtt. Ellers så er det kylling og fisk og sånn på meg også. Ok. Ehm. Marie, hvor mange egg spiser du i uka? >> Oh, elsker egg. Eh, spis kanskje to om dagen. >> To om dagen, ja. Ok. Må si >> cirka 4 i uken. >> Fire i uken. Aha. >> Ja, jeg er på det samme. Et sted fra mellom 3 og 4 i uka. >> Ok. … Det er >> Å det er godt. >> Norsk jæbaks. Det er veldig godt. >> Det er litt som slår det. Jeg er veldig glad i sjokoladedesserer. Eh, og hvis noen av dere inviterer meg hjem til dere og og dere serverer no sånn her fruktsmakt dessert, da kommer ikke jeg tilbake. Altså, det skal dessert skal inneholde sjokolade og mørk dyp tung sjokolade. Da da er jeg fornøyd. Helt til slutt, Maria, siste spørsmålet. Ehm, hvor flink er du på sosiale relasjoner? >> Der er jeg veldig flink. Jeg liker apropos det å gå tur og være ute. Jeg liker å ringe vennene mine. >> Ja. >> Eh, så jeg ringer når jeg går … Det tror jeg veldig mange kjenner seg igjen i. Eh, så og det er jo viktig som du sier Maria at det å ha en partner å prate med eh bruke tid med barna sine absolutt sosiale relasjoner og man har veldig godt av det også. >> Absolutt. >> Ok doktor, tusen takk for at dere tok dere tid til å utlevere deres innerste hemmeligheter. >> Takk. >> Det tror jeg var, altså jeg lærte mye om dere nå, så dette var veldig bra. Er jo der som treller null null timer i uka, men allikevel har deltoides. >> Ok. Takk for at dere så på videoen denne gang. Vi sees igjen en annen dag. >> Ha det bra. Å, perfekt.",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.0730804810360777
+  "src": "auto"
  },
  "6PCf_4jh3UY": {
   "channel": "NRK",
@@ -21203,7 +21365,7 @@
  "_iBY_xjn8sU": {
   "channel": "NRK",
   "lang": "no",
-  "checked": "2026-11-24T20:30:16+00:00",
+  "checked": "2026-12-01T02:11:37+00:00",
   "title": "Stillongs er flaut!",
   "duration": 1658,
   "published": "20251208",
@@ -21222,7 +21384,7 @@
     30,
     34,
     5.6,
-    68
+    69
    ],
    [
     "liksom",
@@ -21233,28 +21395,36 @@
     27
    ],
    [
-    "synes",
-    "jeg synes er veldig godt h jeg bare sånn",
-    206,
-    211,
-    5.54,
-    19
+    "kommer",
+    "så kommer jeg. Hvis jeg orker jeg skal",
+    122,
+    126,
+    5.74,
+    26
    ],
    [
-    "altså",
-    "altså. Hvor i ringen? Ehm, vi setter oss",
-    228,
-    235,
-    5.52,
-    17
+    "vet",
+    "date og sier, \"Du må bli med meg. Du vet",
+    244,
+    250,
+    5.35,
+    22
    ],
    [
-    "skjønte",
-    "Skjønner du skjønte du følte du",
-    1135,
-    1142,
-    4.51,
-    7
+    "helt",
+    ">> skjønner ikke helt hvor det kom fra",
+    197,
+    202,
+    4.78,
+    26
+   ],
+   [
+    "mener",
+    ">> Eh jeg vet ikke og jeg jeg mener ikke",
+    668,
+    672,
+    4.37,
+    15
    ],
    [
     "date",
@@ -21262,54 +21432,46 @@
     161,
     167,
     4.48,
-    7
+    13
    ],
    [
-    "vinteren",
-    "kler vi oss liksom på vinteren.",
-    1010,
-    1016,
-    4.58,
+    "skjønte",
+    "Skjønner du skjønte du følte du",
+    1135,
+    1142,
+    4.62,
+    10
+   ],
+   [
+    "lue",
+    ">> Altså lue >> det er sant altså. Det er sant altså.",
+    1299,
+    1305,
+    3.65,
+    6
+   ],
+   [
+    "jakken",
+    ">> eh den jakken gir hfsa",
+    1245,
+    1252,
+    3.88,
     5
    ],
    [
-    "orker",
-    "ikkeje orker køre toene dine >> ok",
-    94,
-    100,
-    4.48,
-    5
+    "kjekke",
+    "veldig kjekke. >> Ja. Og net som at jeg finner brune menn.",
+    867,
+    875,
+    4.12,
+    3
    ],
    [
-    "sjarmerende",
-    "sjarmerende i 30 minutter så bli kastet",
-    593,
-    596,
-    4.15,
-    4
-   ],
-   [
-    "fryser",
-    "kaldt. Det er surt, vi fryser og vi vil",
-    624,
-    631,
-    3.93,
-    4
-   ],
-   [
-    "sokker",
-    "opp så ser du at jeg har sokker og så",
-    650,
-    654,
-    3.9,
-    4
-   ],
-   [
-    "bryllupet",
-    ">> Men meg og Galvan får komme i bryllupet.",
-    80,
-    85,
-    3.89,
+    "hytta",
+    ">> Hvis du hadde vært på hytta så hadde det",
+    817,
+    820,
+    4.09,
     3
    ],
    [
@@ -21321,28 +21483,28 @@
     6
    ],
    [
-    "jakken",
-    ">> eh den jakken gir hfsa",
-    1245,
-    1252,
-    3.46,
-    5
-   ],
-   [
     "kafeen",
     "kafeen, sitter og venter på han, så",
     221,
     225,
-    3.37,
+    3.12,
     5
    ],
    [
-    "daten",
-    "før denne daten og sier sånn der ehm",
-    173,
-    179,
-    3.36,
+    "orker",
+    "ikkeje orker køre toene dine >> ok",
+    94,
+    100,
+    3.07,
     5
+   ],
+   [
+    "mobber",
+    ">> mobber >> mobber mobbeoffer",
+    1254,
+    1258,
+    3.13,
+    4
    ],
    [
     "ehm",
@@ -21361,23 +21523,47 @@
     5
    ],
    [
+    "sjarmerende",
+    "sjarmerende i 30 minutter så bli kastet",
+    593,
+    596,
+    2.79,
+    4
+   ],
+   [
     "stalking",
     "Tenk det der liksom. Jeg synes stalking",
     448,
     453,
     2.49,
     4
-   ],
-   [
-    "tyter",
-    ">> tyter ut >> tyter litt tyter litt. Vi Jeg ser inn",
-    782,
-    787,
-    2.67,
-    3
    ]
   ],
   "kx": [
+   [
+    "synes",
+    "jeg synes er veldig godt h jeg bare sånn",
+    206,
+    211,
+    5.54,
+    19
+   ],
+   [
+    "altså",
+    "altså. Hvor i ringen? Ehm, vi setter oss",
+    228,
+    235,
+    5.52,
+    17
+   ],
+   [
+    "mann",
+    "perfekt her mann. >> Mhm.",
+    147,
+    155,
+    5.62,
+    15
+   ],
    [
     "lov",
     "at du ikke har lov til å være på denne",
@@ -21387,11 +21573,43 @@
     12
    ],
    [
-    "gir",
-    ">> eh den jakken gir hfsa",
-    1245,
-    1252,
-    5.8,
+    "tror",
+    ">> Tror det er Vins. >> Vins. Vin.",
+    898,
+    903,
+    5.51,
+    10
+   ],
+   [
+    "film",
+    "film tror dere jeg skal vise eller sånn",
+    1221,
+    1227,
+    5.13,
+    9
+   ],
+   [
+    "vinteren",
+    "kler vi oss liksom på vinteren.",
+    1010,
+    1016,
+    4.62,
+    8
+   ],
+   [
+    "hardt",
+    "hardt under broet, men da er vi.",
+    51,
+    55,
+    4.61,
+    8
+   ],
+   [
+    "sant",
+    "kanskje litt sant han bare jeg Jeg har",
+    768,
+    773,
+    4.27,
     8
    ],
    [
@@ -21400,6 +21618,14 @@
     558,
     565,
     4.43,
+    7
+   ],
+   [
+    "handler",
+    "handler det ikke om mot overlevelse.",
+    1335,
+    1341,
+    4.76,
     5
    ],
    [
@@ -21407,8 +21633,16 @@
     "faktisk. Åh, de er stygt ass. Det er så",
     1422,
     1426,
-    4.28,
+    4.27,
     5
+   ],
+   [
+    "klokk",
+    "vi skal dra og hva klokk og sånn deilig",
+    210,
+    216,
+    3.97,
+    3
    ],
    [
     "pride",
@@ -21427,19 +21661,83 @@
     3
    ],
    [
-    "mobber",
-    ">> mobber >> mobber mobbeoffer",
-    1254,
-    1258,
-    3.32,
+    "lyttere",
+    "lyttere. Ehm, >> våre kjære lyttere.",
+    1593,
+    1600,
+    4.19,
+    2
+   ],
+   [
+    "sinnsykt",
+    ">> Det er helt sinnsykt. >> Det er helt sinnsykt. Jeg må ikke Jeg",
+    1541,
+    1546,
+    4.13,
+    2
+   ],
+   [
+    "sliter",
+    ">> jeg sliter når jeg ser en voksen mann",
+    764,
+    769,
+    4.13,
+    2
+   ],
+   [
+    "fryser",
+    "kaldt. Det er surt, vi fryser og vi vil",
+    624,
+    631,
+    3.01,
     4
    ],
    [
-    "eia",
-    "i Mummidalen på en måte. Eia",
-    1127,
-    1136,
-    3.37,
+    "hyttetur",
+    "hyttetur på fjellet. Du har med deg for",
+    823,
+    830,
+    3.21,
+    3
+   ],
+   [
+    "biten",
+    ">> Men han hadde han hørt biten fra deg på",
+    428,
+    431,
+    3.54,
+    2
+   ],
+   [
+    "kjære",
+    "I dag har jeg ment hardt, mine kjære",
+    1591,
+    1596,
+    3.51,
+    2
+   ],
+   [
+    "tommel",
+    "tommel opp til de jentene da som har",
+    357,
+    362,
+    3.51,
+    2
+   ],
+   [
+    "pengene",
+    "pengene. >> You put a childf college vær så snill",
+    391,
+    396,
+    3.44,
+    2
+   ],
+   [
+    "vakt",
+    "minutter og så kommer det en vakt, en",
+    234,
+    241,
+    2.13,
     3
    ],
    [
@@ -21451,19 +21749,45 @@
     3
    ],
    [
+    "chill",
+    "menneskefolket bare gå og chill. ",
+    1148,
+    1153,
+    2.97,
+    2
+   ],
+   [
+    "vent",
+    ">> Vent litt vent litt. Ok",
+    565,
+    569,
+    2.91,
+    2
+   ],
+   [
     "ullundertøy",
     "ullundertøy er så usexy. Ser jeg en mann",
     633,
     642,
     2.76,
     2
+   ],
+   [
+    "snart",
+    "snart gift. >> Ah, ikke snart. Det er fortsatt et år",
+    64,
+    70,
+    2.72,
+    2
    ]
   ],
+  "kxv": 2,
+  "voc": 0.07379337854008776,
+  "vocv": 2,
   "tx": "En podcast fra NRK. >> Velkommen, >> velkommen til Misforstå meg rett. Mitt navn er Galvan Meid og dette er Marvestad. >> Galvan Levestad. Hva var det du skulle si baby? vanligt. Er ikke var det ikke litt deilig med sånn bass under? Si et eller annet sånn. >> Hei Marestad og jeg skal fortelle dere en syk historie. Jeg skal faktisk fortelle dere en sy historie. Vi må bare hoppe. Her du og er her. Velkommen. >> Hallo. >> Hei. Eh jeg skal fortelle dere syk historie. >> Fortell d sy historie >> fordi at nå nå har det jo seg sånn at både meg og deg er singlegalvanen. >> Mhm. >> Sorry. Det var ikke … ringe meg hvis det er noe sa jeg bare ja ja men gar skal bare på en date. Det er en kaffedate liksom. skal gå fint >> og så ringer du meg opp igjen som du aldri gjør hvis eller jo masse men ikke du skal bare si en kjapp ting og da er men jeg matte m ring meg om det er noe >> ja >> og jeg sånn >> skjønner ikke helt hvor det kom fra slapp av liksom ja ja drar og møter denne daten min han har jo skrevet til meg tidspunkt og hvor vi skal møtes som jeg synes er veldig godt h jeg bare sånn hei her er det en kar som bestemmer hvor vi skal dra og hva klokk og sånn deilig liksom for ofte er det … liksom. Eh, hvis det tommel opp til de jentene da som har sått og sett på meg med gjennom glasset liksom. Jeg bare sånn tommel opp. Ehm, går hiver meg på en bolt, ringer deg Galvan og bare sånn, Galvan du hadde rett, du hadde rett. Var gal >> kom så går vi og spiser. Så gikk vi og spiste. >> Og meg og Galvan spiste kyllingsalat med ekstra kylling. Eh, chips eh hver vår brus. Ket ut. >> Du vet at du ikke har lov til å være her gis for mye kylling. >> Du spiser for kylling og så vi har ikke mer kylling igjen. >> Og du er for god for businessen vår. Slutt med det der. Vi går i pluss. Vi går i … >> Det er helt vanvittig. >> Men han er jo og det sier jeg ikke for å det gå ned. Jeg blir sånn jeg har lyst til å riste han og bare sånn du er jo syk syk mann kom deg legg deg inn gjør et eller annet. >> Ja gje. Men du må få du må skjønne hva du driver på med. Men det er da de ikke klarer da. Den er veldig god den stalker episodene altså der det er han mest han som har fått størst straff. Han var jo bare veldig opptatt av kompisen sin i militæret og så ble han bare mer og mer opptatt. Flyttet til Hembygdo som kompisen var fra. Ehm liksom >> han st en kompis. >> Han stk en kompis. Ja det er … jo. Nei, du er du er såd det jeg prøver å si er at når jeg ser liksom jeg vil ikke legge dette på mann. Jeg har ikke lyst til det. Jeg vil være >> Kommer det noen mann kvinnegreier nå? >> Nei, det gjør det ikke. Men jeg vil bare >> Hvordan er dette også et problem med skjønn? >> Nei, >> jeg husker jeg var pångang apropos det der. Ja, >> jeg var på et vente en gang som handlet om miljø og klimaendringer og sånn. >> Og så var det noen og så var det og så var det spørsmål fra salen >> og så var det noen som stilte spørsmålet er klimakamp kvinnekamp? Så var jeg sånn hva hvor er det >> er … stilongsen og jeg er helt enig med deg. Hvis det er liksom han høye Nico og Vince da blir jo jeg sånn er det ikke heter nå sant nå >> det er bare så morsomt. >> Ok da synes du jeg >> er det Nico eller Vins? >> Tror det er Vins. >> Vins. Vin. >> Ok. Hvis jeg er på hyttetur med Vins da Vins hvis du hører Halla hall. Eh jeg er på hyttetur med han og han har på seg supernøty så klart. Så klar for at da har vi kommet oss til hutto. Det går fint. >> Og så skal han hjem etterpå. Han blir med de hjem. Er det et problem da og? >> Å ja, men er ikke Å ja, men jeg trodde kanskje vi var langt inn i … >> Ok. >> Beste vinterskolen jeg noensinne eid i hele mitt liv. >> Å shit. Vet du hva? Jeg skal spandere på meg selv noen skikkelig bra vintersko >> Ja, gjør det. >> Det trenger jeg. >> Gjør det. >> Men jeg har et spørsmål til dere da, boys. >> Og dere må svare helt ærlig. Kan jeg gå opp og hente det? >> Ja. >> Hva da? Oi, dette her er >> du ser ut som en av danserne til Rihanna på Super Bowl. >> Det ser ut som du er det ser ut som du er dømt for en del ting på stalking for eksempel. >> Det gjør da Jan for dette er spørsmålet mitt. Har jeg l Kan jeg Kan jeg gå rundt til dette? >> Er det din? … hfsa >> ja den jakken gir eh den jakken gir Upult den jakken gir >> mobber >> mobber mobbeoffer >> og mobber >> og mobber og å fy g du kunne sovne nå jeg ser det >> å jeg har det så bra nå >> nå har du det deilig altså vi går over til meldingen det er mye gøy på vintermotteet er dere klare >> klar >> det er en som sier at de er veldig enige med meg 100% enig stongs er ekstremt usexy >> ja men det er deg om det har ikke Sex der jeg har fransk åpning. >> Æsj, vi kjører om det. Ok, >> rumpeballen her klippt ut også fryser ikke der. Glohett >> det er så vanskelig å se kul ut i lua som jenta … ass. De er stygt ass. Hva? Hva refleks? De er stygt asss. øret varmere. så stygt. Ø varm. >> Nei, de kan være ganske søte de klokkene. >> Og jeg liker de så godt på tantebarnet mitt. Hun hun er 8 år gammel. Hun ser så søt ut med de. >> Tr uenig. Kan ikke være mer uenig. Det er >> Nei, jeg kan ikke være uenig. Tror tror du mente meg med tid som år gammel? Jeg kjekk på. >> Jeg synes ørvarmere i alle aldre funker for damer. >> Nei, for menn og vet du hva? >> Nei, jeg vil ikke ha det på menn. >> Jo, så >> jeg vil ikke ha det på menn. >> Skal vi meld så hardt på folk har lyst å føle seg … på meg Jakko som Galvan har på seg nå ehm et par >> Så sier du noe knekker vi deg, skjønte. >> Bare ikke kommenter da. La meg gå videre med dagen min. Jeg lyst å knekke galven det da. Sk >> skjønte du. Takk for at du hørt på dagens episode. Unnskyld for at vi er så tullinger. >> Ha en nydelig dag. >> Love you. >> Denne podcasten er produsert av BFF for NRK. Produsent i BAF er Hermann Henriksen. Og prosjektredaktør i NRK er Jan Terje >> >> Østerberg. Har du lyst til å fortelle oss noe eller kanskje du har en brannfakkel? Da kan du sende det til oss via meldingsfunksjon i appen NRK Radio. >>",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.07317073170731707
+  "src": "auto"
  },
  "KUBfbh4k66Q": {
   "channel": "Norwegian Teacher - Karin",
@@ -24497,7 +24821,7 @@
  "Vt0ibQDeOVs": {
   "channel": "Ett Lite Bildeglimt",
   "lang": "no",
-  "checked": "2026-11-24T20:31:30+00:00",
+  "checked": "2026-12-01T02:12:54+00:00",
   "title": "#10: Å slå på tråden (Norwegian Idioms)",
   "duration": 302,
   "published": "20230708",
@@ -24516,47 +24840,39 @@
     0,
     4,
     5.11,
-    10
+    14
    ],
    [
     "mister",
     "Du mister tråden og og og kommer ikke videre i historien.",
     135,
     142,
-    4.89,
-    8
+    4.87,
+    12
    ],
    [
     "bruker",
     "Ja, jeg er også bruker dette.",
     6,
     9,
-    5.65,
-    5
+    5.68,
+    7
    ],
    [
-    "betyr",
-    "Ja, og så å slå. Hva betyr det?",
-    8,
-    13,
-    5.54,
-    5
+    "historien",
+    "eksempel, og glemmer hvor du er i historien.",
+    131,
+    136,
+    5.14,
+    7
    ],
    [
     "tråden",
     "Har du hørt uttrykket og slå på tråden?",
     0,
     4,
-    4.36,
-    18
-   ],
-   [
-    "tråd",
-    "Så en tråd, det er tråd.",
-    61,
-    65,
     4.47,
-    10
+    28
    ],
    [
     "rød",
@@ -24564,15 +24880,31 @@
     233,
     239,
     4.69,
-    6
+    7
    ],
    [
-    "ansiktet",
-    "Ja, man kan slå noen i ansiktet, men hvis jeg",
-    18,
-    24,
-    4.66,
-    3
+    "uttrykket",
+    "Har du hørt uttrykket og slå på tråden?",
+    0,
+    4,
+    4.77,
+    5
+   ],
+   [
+    "betyr",
+    "Ja, og så å slå. Hva betyr det?",
+    8,
+    13,
+    4.54,
+    5
+   ],
+   [
+    "videre",
+    "Du mister tråden og og og kommer ikke videre i historien.",
+    135,
+    142,
+    3.81,
+    4
    ],
    [
     "gitar",
@@ -24583,19 +24915,19 @@
     2
    ],
    [
-    "argumentet",
-    "Ja med argumentet. Så det blir du?",
-    158,
-    162,
-    4.04,
+    "tankegangen",
+    "Da kommer du da, eller mister tankegangen din måte.",
+    149,
+    155,
+    3.73,
     2
    ],
    [
-    "programmene",
-    "og at det er viktig at jeg bruker de samme uttrykkene som de andre programmene vi",
-    253,
-    259,
-    3.75,
+    "syr",
+    "Det er det man syr med.",
+    64,
+    66,
+    3.72,
     2
    ],
    [
@@ -24607,27 +24939,19 @@
     3
    ],
    [
+    "telefonsamtale",
+    "En telefonsamtale. Ja, men det har ikke noe med det å gjøre.",
+    224,
+    229,
+    3.16,
+    3
+   ],
+   [
     "kneet",
     "Man kan slå kneet i bordkanten.",
     27,
     30,
-    3.56,
-    2
-   ],
-   [
-    "tankegangen",
-    "Da kommer du da, eller mister tankegangen din måte.",
-    149,
-    155,
-    3.38,
-    2
-   ],
-   [
-    "syr",
-    "Det er det man syr med.",
-    64,
-    66,
-    3.29,
+    2.63,
     2
    ],
    [
@@ -24641,28 +24965,60 @@
   ],
   "kx": [
    [
-    "historien",
-    "eksempel, og glemmer hvor du er i historien.",
-    131,
-    136,
-    5.03,
-    5
-   ],
-   [
-    "videre",
+    "kommer",
     "Du mister tråden og og og kommer ikke videre i historien.",
     135,
     142,
-    5.52,
+    5.74,
+    5
+   ],
+   [
+    "annet",
+    "Jeg bruker litt kraft med hånda eller noe annet og å.",
+    12,
+    19,
+    5.6,
     4
    ],
    [
-    "uttrykket",
-    "Har du hørt uttrykket og slå på tråden?",
-    0,
-    4,
-    4.39,
+    "tilbake",
+    "tilbake den tråden man mistet, men det er det ikke.",
+    181,
+    185,
+    5.78,
     3
+   ],
+   [
+    "gjerne",
+    "Så da er det liksom og dulter borti hardt, og det blir gjerne et vondt blåmerke.",
+    30,
+    36,
+    5.57,
+    3
+   ],
+   [
+    "eksempel",
+    "For eksempel hvis du. Hvis du syr, så har du nål og tråd, og så bruker du tråden for å feste ting.",
+    65,
+    73,
+    5.46,
+    3
+   ],
+   [
+    "snakker",
+    "og jobber videre med det eller snakker videre om det.",
+    210,
+    213,
+    5.46,
+    3
+   ],
+   [
+    "hele",
+    "Nei, ikke i det hele tatt, nei.",
+    59,
+    62,
+    4.78,
+    4
    ],
    [
     "telefon",
@@ -24670,6 +25026,46 @@
     81,
     84,
     4.74,
+    3
+   ],
+   [
+    "ringe",
+    "Bare å ringe meg hvis det er noe.",
+    105,
+    109,
+    4.65,
+    3
+   ],
+   [
+    "ansiktet",
+    "Ja, man kan slå noen i ansiktet, men hvis jeg",
+    18,
+    24,
+    4.51,
+    3
+   ],
+   [
+    "argumentet",
+    "Ja med argumentet. Så det blir du?",
+    158,
+    162,
+    4.21,
+    3
+   ],
+   [
+    "hånda",
+    "Jeg bruker litt kraft med hånda eller noe annet og å.",
+    12,
+    19,
+    4.79,
+    2
+   ],
+   [
+    "vondt",
+    "Så da er det liksom og dulter borti hardt, og det blir gjerne et vondt blåmerke.",
+    30,
+    36,
+    3.72,
     2
    ],
    [
@@ -24681,11 +25077,11 @@
     1
    ],
    [
-    "telefoner",
-    "Ja, og det har ingenting med telefoner å",
-    121,
-    125,
-    4.15,
+    "rekkefølgen",
+    "Nå mister jeg troen og mister mister rekkefølgen i tankegangen.",
+    168,
+    176,
+    4.14,
     1
    ],
    [
@@ -24694,6 +25090,22 @@
     66,
     73,
     4.12,
+    1
+   ],
+   [
+    "element",
+    "helhet, at det er noe et element som man kjenner igjen i alle delene av historien.",
+    285,
+    293,
+    4.01,
+    1
+   ],
+   [
+    "fortellinger",
+    "Og ofte så brukes det i når de snakker om fortellinger eller romaner.",
+    272,
+    277,
+    3.93,
     1
    ],
    [
@@ -24709,31 +25121,33 @@
     "hvor det gikk ledninger som man snakket gjennom, for nå er det jo trådløst.",
     87,
     92,
-    3.35,
+    3.2,
     1
    ],
    [
-    "telefonsamtalen",
-    "Da er det ikke det at telefonsamtalen blir avbrutt.",
-    114,
-    120,
-    2.63,
+    "trådløst",
+    "hvor det gikk ledninger som man snakket gjennom, for nå er det jo trådløst.",
+    87,
+    92,
+    3.13,
     1
    ],
    [
-    "dørkarmen",
-    "Du kan hektar slått skulderen i dørkarmen eller?",
-    39,
-    43,
-    2.25,
+    "klasker",
+    "tar hånda mi og klasker til deg i ansiktet, da har jeg slått deg i ansiktet.",
+    23,
+    28,
+    2.27,
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.046134663341645885,
+  "vocv": 2,
   "tx": "Har du hørt uttrykket og slå på tråden? Ja, dette uttrykket veldig vanlig. Ja, jeg er også bruker dette. Ja, og så å slå. Hva betyr det? Jeg bruker litt kraft med hånda eller noe annet og å. Ja, man kan slå noen i ansiktet, men hvis jeg tar hånda mi og klasker til deg i ansiktet, da har jeg slått deg i ansiktet. Man kan slå kneet i bordkanten. Så da er det liksom og dulter borti hardt, og det blir gjerne et vondt blåmerke. Hvis du har slått deg, så har du sa du gjerne. Du kan hektar slått skulderen i dørkarmen eller? Og jeg har slått kneet i bordkanten da. Da er det litt vondt. Og så er det er det gjerne et blåmerke når det blir blålilla og gult. Og hvis du spiller gitar, så kan du slå på tråden som en del av musikklagingen din. Så kanskje det er det det betyr? Nei, ikke i det hele tatt, nei. Så en tråd, det er tråd. Det er det man syr med. For eksempel hvis du. Hvis du syr, så har du nål og tråd, og så bruker du tråden for å feste ting. Og gitar har strenger og ikke tråder. Det er sant. Men å slå på tråden, hva betyr det egentlig? Det å ta en telefon til noen. Ja. Så dette er jo fra den tiden hvor hvor det gikk ledninger som man snakket gjennom, for nå er det jo trådløst. Ja, alt sammen. Ja, ja. Så det å slå på tråden da er det man tar opp telefonen, ringer noen. Ja, ja så og vi bruker det veldig sånn til vanlig og bare å slå på tråden. Bare å ringe meg hvis det er noe. Så det å slå på tråden er å ringe noen. Da er det å miste tråden. Da er det ikke det at telefonsamtalen blir avbrutt. Nei, å miste tråden, det er et annet uttrykk. Ja, og det har ingenting med telefoner å gjøre, og ingenting med telefonsamtaler å gjøre og miste tråden. Det er når du forteller en historie for eksempel, og glemmer hvor du er i historien. Du mister tråden og og og kommer ikke videre i historien. Eller du kan hektar et innlegg hvis det er en debatt, og så har du argumenter, og så mister du tråden da. Da kommer du da, eller mister tankegangen din måte. Så du husker ikke helt hvor du skulle og hva du skulle si? Ja med argumentet. Så det blir du? Du kommer ikke i mål med argumentet eller med historien du mister. Ja, hvor du mister. Nå mister jeg troen og mister mister rekkefølgen i tankegangen. Men så har vi jo også da å ta opp tråden, og da kunne man tro at det er man får tilbake den tråden man mistet, men det er det ikke. Nei, ikke i det hele tatt. Så når man tar opp tråden da, for eksempel, så har jeg og du en samtale og så blir som så må vi hvert vårt, og vi må. Vi må. Du må kanskje hjelpe barnet med å legge seg, og så må jeg på jobb og så. Men vi tar opp tråden senere. Det er at vi kommer tilbake til samme tema og jobber videre med det eller snakker videre om det. Ja, ja, så det å komme tilbake til temaet igjen ja, og å ta den diskusjonen videre som man hadde, og det kan jo hende at det var. En telefonsamtale. Ja, men det har ikke noe med det å gjøre. Det har liksom ingen ingenting med det å gjøre. Så har de en annen tråd, en som er med, farge, en rød tråd. Og ja, det har ikke med noe av noen av disse å gjøre. En rød tråd var en rød tråd. Så jeg har faktisk brukt dette veldig mye på jobb i det siste, fordi jeg skal prøve å forklare at jeg har laget et analyseprogram, og at det er viktig at jeg bruker de samme uttrykkene som de andre programmene vi har, sånn at det er en rød tråd mellom alle programmene våre. Så det den røde tråden betyr at det er noe som er likt mellom dem, og å gjøre at de henger i hop. Og ofte så brukes det i når de snakker om fortellinger eller romaner. En historie hvor det går en rød tråd gjennom hele historien som binder det sammen på en måte. Ja, det er med på å få det til å hektar en helhet, at det er noe et element som man kjenner igjen i alle delene av historien. Så det er en rød tråd? Ja, men det uttrykket som jeg egentlig starter med, det er å slå på tråden som betyr å ta en telefon.",
   "gist": "w",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.046134663341645885
+  "src": "cc"
  },
  "GsMGcfNdjTc": {
   "channel": "Ett Lite Bildeglimt",
@@ -24749,7 +25163,7 @@
  "XLzgu_l_Cgo": {
   "channel": "Simply Norsk",
   "lang": "no",
-  "checked": "2026-11-24T20:32:19+00:00",
+  "checked": "2026-12-01T02:13:43+00:00",
   "title": "Daily Norwegian Vlog For Beginners | Norwegian for Beginners",
   "duration": 418,
   "published": "20251012",
@@ -24763,12 +25177,12 @@
   "tokens": 925,
   "kw": [
    [
-    "minutter",
-    "15 minutter langs elva. Jeg har hatt veldig flaks med frisøren",
-    246,
-    254,
-    5.28,
-    4
+    "bøker",
+    "og mer franske bøker. Det skjer nok naturlig etter hvert som",
+    165,
+    174,
+    4.99,
+    7
    ],
    [
     "spise",
@@ -24776,22 +25190,22 @@
     44,
     51,
     5.2,
+    5
+   ],
+   [
+    "tror",
+    "for jeg tror vi er hakker mer effektive",
+    285,
+    291,
+    5.51,
     4
    ],
    [
-    "bøker",
-    "og mer franske bøker. Det skjer nok naturlig etter hvert som",
-    165,
-    174,
-    4.99,
-    4
-   ],
-   [
-    "mitt",
-    "håret mitt. Som du ser så begynner håret mitt å bli",
-    228,
-    235,
-    5.68,
+    "finne",
+    "Men først, la oss finne noe å spise.",
+    44,
+    51,
+    5.74,
     3
    ],
    [
@@ -24803,28 +25217,36 @@
     8
    ],
    [
-    "dyrere",
-    "han er kanskje av de dyrere",
-    350,
-    356,
-    4.25,
+    "minutter",
+    "15 minutter langs elva. Jeg har hatt veldig flaks med frisøren",
+    246,
+    254,
+    4.58,
+    5
+   ],
+   [
+    "spesielt",
+    "er ikke spesielt billig som alt annet",
+    332,
+    339,
+    4.72,
     3
    ],
    [
-    "håret",
-    "håret mitt. Som du ser så begynner håret mitt å bli",
-    228,
-    235,
-    4.7,
-    2
+    "lokale",
+    "selvsagt nysgjerrig på hvor de lokale",
+    60,
+    66,
+    4.54,
+    3
    ],
    [
-    "nemlig",
-    "jeg bruker. Han er nemlig ikke bare",
-    251,
-    258,
-    4.67,
-    2
+    "frisøren",
+    "gjøre. Da må man gå til frisøren og",
+    234,
+    240,
+    3.74,
+    10
    ],
    [
     "dessert",
@@ -24835,14 +25257,6 @@
     5
    ],
    [
-    "frisør",
-    "frisør, men også fransklærer. Og de kundene han har som er utlendinger",
-    253,
-    263,
-    3.74,
-    4
-   ],
-   [
     "klippe",
     "neste jeg skal fikse nå, det er å klippe",
     225,
@@ -24851,20 +25265,28 @@
     3
    ],
    [
-    "fuglene",
-    "Men man må være obs på fuglene som står",
-    83,
-    91,
-    3.97,
+    "klipp",
+    "Men heldigvis så rakk jeg en siste klipp",
+    401,
+    408,
+    4.0,
     2
    ],
    [
-    "frisøren",
-    "gjøre. Da må man gå til frisøren og",
-    234,
-    240,
-    3.48,
-    5
+    "utlending",
+    "Som utlending i dette landet så er man",
+    57,
+    63,
+    3.59,
+    2
+   ],
+   [
+    "fikse",
+    "Det neste jeg skal fikse, det er en ny",
+    151,
+    158,
+    3.57,
+    2
    ],
    [
     "pensjonere",
@@ -24873,15 +25295,55 @@
     380,
     3.36,
     2
+   ],
+   [
+    "unormalt",
+    "Det er ikke unormalt for den her",
+    10,
+    15,
+    3.03,
+    2
    ]
   ],
   "kx": [
+   [
+    "kommer",
+    "og utover høsten så kommer det bare til",
+    28,
+    35,
+    5.74,
+    3
+   ],
+   [
+    "hver",
+    "Man vil jo ikke gå i en turistfelle hver",
+    65,
+    70,
+    5.73,
+    3
+   ],
+   [
+    "ofte",
+    "veldig ofte legger seg et lag med skyer",
+    21,
+    29,
+    5.61,
+    3
+   ],
    [
     "ganske",
     "og det er en ganske grå dag.",
     5,
     13,
     5.52,
+    3
+   ],
+   [
+    "langt",
+    "litt langt. Så da er det bare en ting å",
+    231,
+    237,
+    5.39,
     3
    ],
    [
@@ -24893,6 +25355,30 @@
     3
    ],
    [
+    "billig",
+    "Bøker i Sveits er ikke billig. Denne",
+    207,
+    213,
+    4.22,
+    3
+   ],
+   [
+    "håret",
+    "håret mitt. Som du ser så begynner håret mitt å bli",
+    228,
+    235,
+    4.72,
+    2
+   ],
+   [
+    "nemlig",
+    "jeg bruker. Han er nemlig ikke bare",
+    251,
+    258,
+    4.67,
+    2
+   ],
+   [
     "frank",
     "nesten 38 frank, som blir cirka 470",
     212,
@@ -24901,35 +25387,75 @@
     2
    ],
    [
-    "fikse",
-    "Det neste jeg skal fikse, det er en ny",
-    151,
-    158,
-    4.51,
+    "høsten",
+    "På høsten så skaper sjøen en",
+    14,
+    22,
+    4.63,
     2
    ],
    [
-    "unormalt",
-    "Det er ikke unormalt for den her",
-    10,
-    15,
-    3.6,
+    "franske",
+    "men i den franske kulturen vet man å",
+    111,
+    117,
+    4.54,
     2
    ],
    [
-    "kunnet",
-    "hvis jeg hadde kunnet, men det er",
-    396,
-    402,
-    4.18,
+    "kroner",
+    "norske kroner. Så bøker er luksusvare her i Sveits. Det",
+    218,
+    229,
+    4.17,
     1
    ],
    [
-    "utlending",
-    "Som utlending i dette landet så er man",
-    57,
-    63,
-    3.59,
+    "obs",
+    "Men man må være obs på fuglene som står",
+    83,
+    91,
+    4.17,
+    1
+   ],
+   [
+    "sjøen",
+    "På høsten så skaper sjøen en",
+    14,
+    22,
+    4.17,
+    1
+   ],
+   [
+    "påstå",
+    "men jeg vil faktisk tørre å påstå at vi",
+    316,
+    324,
+    4.11,
+    1
+   ],
+   [
+    "serverer",
+    "spiser lunsj. Her serverer de et rikt",
+    72,
+    79,
+    4.08,
+    1
+   ],
+   [
+    "heter",
+    "byen ligger her på et sted som heter",
+    52,
+    58,
+    4.02,
+    1
+   ],
+   [
+    "interesserer",
+    "å lese om ting som interesserer så kan",
+    189,
+    197,
+    3.49,
     1
    ],
    [
@@ -24941,19 +25467,27 @@
     1
    ],
    [
-    "flokker",
-    "Selvfølgelig flokker fuglene seg rundt meg. Bare venter på at jeg skal søle",
-    129,
-    139,
-    3.33,
-    1
-   ],
-   [
     "cookie",
     "Det her er en kroasang med cookie dough.",
     122,
     132,
     3.31,
+    1
+   ],
+   [
+    "kjempegod",
+    "Det var en kjempegod lunsj. Nå er det på tide med litt dessert.",
+    91,
+    101,
+    3.25,
+    1
+   ],
+   [
+    "meteorologisk",
+    "meteorologisk effekt som gjør at det",
+    18,
+    25,
+    3.12,
     1
    ],
    [
@@ -24965,11 +25499,27 @@
     1
    ],
    [
-    "matretter",
-    "utvalg av matretter fra regionen. Og",
-    76,
-    82,
-    2.9,
+    "årstiden",
+    "årstiden. På høsten så skaper sjøen en",
+    12,
+    22,
+    2.98,
+    1
+   ],
+   [
+    "bokhandlerne",
+    "begynne å gå til de lokale bokhandlerne",
+    175,
+    182,
+    2.79,
+    1
+   ],
+   [
+    "skyer",
+    "veldig ofte legger seg et lag med skyer",
+    21,
+    29,
+    2.78,
     1
    ],
    [
@@ -24981,35 +25531,21 @@
     1
    ],
    [
-    "hakker",
-    "for jeg tror vi er hakker mer effektive",
-    285,
-    291,
-    2.75,
-    1
-   ],
-   [
-    "modifikasjon",
-    "litt modifikasjon. Vi nordmenn er ikke helt perfekte når",
-    309,
-    317,
-    2.66,
-    1
-   ],
-   [
-    "bokhyllen",
-    "bokhyllen hjemme. Så da kan vi ta turen",
-    157,
-    163,
-    2.43,
+    "snart",
+    "Så ses vi i en ny video snart. Ha det",
+    414,
+    420,
+    2.72,
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.07793633369923161,
+  "vocv": 2,
   "tx": "God morgen. I dag så er jeg i Geneva og det er en ganske grå dag. Det er ikke unormalt for den her årstiden. På høsten så skaper sjøen en meteorologisk effekt som gjør at det veldig ofte legger seg et lag med skyer og tåke over byen og utover høsten så kommer det bare til å bli grovere og groere. Jeg har et par ting som jeg skal gjøre i dag, så jeg tenkte at jeg rett og slett kan ta med meg kameraet og lage en liten vlogg i dag. Men først, la oss finne noe å spise. Først litt lunsj. Et av mine favorittsteder for lunsj i byen ligger her på et sted som heter Bandeparki. Som utlending i dette landet så er man selvsagt nysgjerrig på hvor de lokale går for å spise lunsj. Man vil jo ikke gå i en turistfelle hver gang. Vandepar er et typisk sted hvor lokale spiser lunsj. Her serverer de et rikt utvalg av matretter fra regionen. Og bestiller man en dags men så blir man aldri skuffet. Men man må være obs på fuglene som står klar til å stjele maten din. Det var en kjempegod lunsj. Nå er det på tide med litt dessert. >> Det er herlig å bo i et land hvor det nærmest er en selvfølge at man skal ha dessert etter lunsj. I Norge kan man kanskje spise dessert etter middag ved spesielle anledninger, men i den franske kulturen vet man å nyte livet. Dessert etter lunsj er ikke unormalt. >> Det her er livsfarlig. Det her er en kroasang med cookie dough. Selvfølgelig flokker fuglene seg rundt meg. Bare venter på at jeg skal søle litt cro på bakken. Det her er så utrolig godt, men det er definitivt ikke noe du kan spise hver dag. Så da har vi fått i oss lunsj og dessert. Det neste jeg skal fikse, det er en ny bok. Jeg har behov for litt påfyllige bokhyllen hjemme. Så da kan vi ta turen til en bokbutikk. Jeg har på senere tid begynt å lese mer og mer franske bøker. Det skjer nok naturlig etter hvert som jeg forstår mer og mer av språket. Jeg synes det er gøy å endelig kunne begynne å gå til de lokale bokhandlerne fremfor å bestille norske eller engelske bøker online. Det er fortsatt en lang vei å gå før jeg kan lese hva som helst her inne. Men ved å lese om ting som interesserer så kan jeg forstå ganske mye. Så her er boka jeg endte opp med å kjøpe. Den handler om en tysk formel 1 fører. Det kan hende at du allerede har hørt om han. Bøker i Sveits er ikke billig. Denne boken kostet nesten 38 frank, som blir cirka 470 norske kroner. Så bøker er luksusvare her i Sveits. Det neste jeg skal fikse nå, det er å klippe håret mitt. Som du ser så begynner håret mitt å bli litt langt. Så da er det bare en ting å gjøre. Da må man gå til frisøren og klippe seg. Frisøren jeg går til er ikke så veldig langt unna bokbutikken. Det er bare en kort spasertur på cirka 15 minutter langs elva. Jeg har hatt veldig flaks med frisøren jeg bruker. Han er nemlig ikke bare frisør, men også fransklærer. Og de kundene han har som er utlendinger er hjertelig velkommen til å øve på å snakke mens de klipper seg hos han. >> Jeg må bare vente utenfor et par minutter før jeg går inn. Jeg kom nemlig 10 minutt før tiden. Sveitzerne har jo rykte på seg for å være veldig punktlige og effektive, så det er litt gøy å vise de hvor standarden egentlig skal ligge for jeg tror vi er hakker mer effektive og punktelig i Norge. En Sveits her møter ofte opp 5 minutter før avtaltid, men i Norge er det ikke uvanlig å møte opp 10 minutter før avtaltid. Så der er vi litt like sweizerne, men ikke litt bedre. Det kan selvsagt være en sannhet med litt modifikasjon. Vi nordmenn er ikke helt perfekte når det kommer til punktelighet, men jeg vil faktisk tørre å påstå at vi er punkteligere enn i Sveits. >> Da er jeg ferdig hos frisøren. Ferdig å klippe meg. Det å gå til frisør i Sveits er ikke spesielt billig som alt annet her i Sveits. I dag så betalte jeg 60 frank for hårklippen, men frisørene går til. Jeg tror ikke han er spesielt billig heller. Jeg tror nok han er kanskje av de dyrere alternativene når man ser etter en herreklipp i Geneva. Og jeg vil tro at det er mye dyrere for damer å gå til frisør. En dameklipp er jo som oftest ganske mye dyrere enn en herreklipp. Frisøren som jeg går til, han skal forøvrig pensjonere seg om to uker. Fint for han. Ikke så fint for meg. Det betyr jo at jeg er nødt til å finne meg en ny frisør her i Geneva. Når jeg har funnet noe som fungerer, så vil jeg helst bare at det skal være sånn. Men det er klart, han skal få lov til å pensjonere seg. Det hadde jeg og gjort hvis jeg hadde kunnet, men det er kanskje litt tidlig. Men heldigvis så rakk jeg en siste klipp før han gikk av med pensjon. Så det var jo bra i det minste. Jeg er ferdig med mitt for i dag. Så dagens video er slutt. Tusen takk for at du har sett på. Så ses vi i en ny video snart. Ha det bra. Ja.",
   "gist": "w",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.07793633369923161
+  "src": "auto"
  },
  "w8XHIdUEnrQ": {
   "channel": "Simply Norsk",
@@ -25790,7 +26326,7 @@
  "AWMmakzUZUo": {
   "channel": "Norsk med Aria",
   "lang": "no",
-  "checked": "2026-11-24T19:35:40+00:00",
+  "checked": "2026-12-01T02:05:59+00:00",
   "title": "3 ting bare EKTE nordmenn sier 🇳🇴",
   "duration": 236,
   "published": "20241004",
@@ -25828,11 +26364,11 @@
     5
    ],
    [
-    "tur",
-    "ute i skogen eller bare en tur i nabolaget.",
-    30,
-    35,
-    5.24,
+    "eksempel",
+    "Hvis du for eksempel møter noen du kjenner, i butikken, på handletur,",
+    72,
+    77,
+    5.46,
     5
    ],
    [
@@ -25844,6 +26380,14 @@
     18
    ],
    [
+    "nordmenn",
+    "tre ting som bare ekte nordmenn sier.",
+    8,
+    13,
+    4.21,
+    6
+   ],
+   [
     "fett",
     "Ah, fett, ass. Fett, fett. Men du, kan ikke du ta med noen øl til meg først, da, så kjører vi vors.",
     146,
@@ -25852,20 +26396,12 @@
     3
    ],
    [
-    "fest",
-    "fest før en fest, altså en slags forfest.",
-    182,
-    186,
-    4.79,
-    2
-   ],
-   [
     "bety",
     "denne håndbevegelsen, bety sånn passe, litt under middels.",
     136,
     141,
     4.54,
-    2
+    3
    ],
    [
     "middels",
@@ -25876,11 +26412,27 @@
     3
    ],
    [
+    "sliter",
+    "og drukket ganske mye, og nå sliter han",
+    219,
+    223,
+    4.13,
+    2
+   ],
+   [
+    "naboen",
+    "Eller hvis du møter naboen din utenfor huset, kanskje",
+    80,
+    84,
+    4.0,
+    2
+   ],
+   [
     "small",
     "Nordmenn elsker å small-talke. Eller gjør de egentlig det?",
     17,
     23,
-    3.47,
+    3.13,
     2
    ],
    [
@@ -25896,18 +26448,26 @@
     "For i denne lille sketsjen så møter vi en ung mann som har vært på vorspiel",
     215,
     220,
-    2.86,
+    2.91,
     2
    ]
   ],
   "kx": [
    [
-    "nordmenn",
-    "tre ting som bare ekte nordmenn sier.",
-    8,
-    13,
-    5.04,
+    "tur",
+    "ute i skogen eller bare en tur i nabolaget.",
+    30,
+    35,
+    5.24,
     5
+   ],
+   [
+    "bruker",
+    "Legg merke til at jeg gjerne bruker mange ja-er også.",
+    89,
+    93,
+    5.68,
+    4
    ],
    [
     "faktisk",
@@ -25918,11 +26478,67 @@
     4
    ],
    [
-    "naboen",
-    "Eller hvis du møter naboen din utenfor huset, kanskje",
-    80,
-    84,
-    4.26,
+    "sånn",
+    "Næh, sånn bob-bob. Og så var det bob-bob.",
+    98,
+    104,
+    5.6,
+    4
+   ],
+   [
+    "liten",
+    "Ja, du er ute på en liten tur?",
+    38,
+    42,
+    5.54,
+    4
+   ],
+   [
+    "møter",
+    "veldig ofte hører nordmenn si når de møter hverandre,",
+    25,
+    29,
+    5.38,
+    4
+   ],
+   [
+    "fest",
+    "fest før en fest, altså en slags forfest.",
+    182,
+    186,
+    4.79,
+    2
+   ],
+   [
+    "handler",
+    "Det handler altså om å starte en samtale med",
+    58,
+    62,
+    4.76,
+    2
+   ],
+   [
+    "kjenner",
+    "Hvis du for eksempel møter noen du kjenner, i butikken, på handletur,",
+    72,
+    77,
+    4.76,
+    2
+   ],
+   [
+    "butikken",
+    "enten det er på butikken, ute i skogen eller bare en tur i nabolaget.",
+    28,
+    35,
+    4.72,
+    2
+   ],
+   [
+    "sant",
+    "Ikke sant. Og det kan bety DET på norsk.",
+    171,
+    177,
+    4.27,
     2
    ],
    [
@@ -25938,23 +26554,23 @@
     "Og jeg vet egentlig ikke hva jeg skal kalle dette fenomenet.",
     50,
     55,
-    4.15,
-    1
-   ],
-   [
-    "nabolaget",
-    "ute i skogen eller bare en tur i nabolaget.",
-    30,
-    35,
-    4.06,
-    1
-   ],
-   [
-    "drukket",
-    "og drukket ganske mye, og nå sliter han",
-    219,
-    223,
     4.05,
+    1
+   ],
+   [
+    "het",
+    "Det ble egentlig kjent fra en TV-serie på 90-tallet som het “The julekalender”.",
+    110,
+    116,
+    4.02,
+    1
+   ],
+   [
+    "innstillingene",
+    "husk at du kan skru på engelsk tekst på innstillingene her på YouTube.",
+    231,
+    235,
+    3.98,
     1
    ],
    [
@@ -25966,11 +26582,35 @@
     1
    ],
    [
-    "lønnsomt",
-    "Så hvis man ønsker å bli veldig full, så er det egentlig ganske lønnsomt å møtes på",
-    199,
+    "åpenbart",
+    "å si noe som er helt åpenbart.",
+    61,
+    65,
+    3.87,
+    1
+   ],
+   [
+    "nabolaget",
+    "ute i skogen eller bare en tur i nabolaget.",
+    30,
+    35,
+    3.8,
+    1
+   ],
+   [
+    "utestedet",
+    "med å komme inn på utestedet.",
+    222,
+    226,
+    3.52,
+    1
+   ],
+   [
+    "penger",
+    "Det koster mye penger. Så hvis man ønsker å bli veldig full, så er det egentlig ganske lønnsomt å møtes på",
+    198,
     205,
-    3.72,
+    3.44,
     1
    ],
    [
@@ -25994,23 +26634,7 @@
     "Halla! Skal du på den der 30-års-reunionen på fredag, eller?",
     141,
     147,
-    3.09,
-    1
-   ],
-   [
-    "utestedet",
-    "med å komme inn på utestedet.",
-    222,
-    226,
-    3.03,
-    1
-   ],
-   [
-    "innstillingene",
-    "husk at du kan skru på engelsk tekst på innstillingene her på YouTube.",
-    231,
-    235,
-    2.86,
+    3.07,
     1
    ],
    [
@@ -26018,7 +26642,7 @@
     "Denne videoen har undertekster på både norsk og engelsk.",
     12,
     17,
-    2.82,
+    2.66,
     1
    ],
    [
@@ -26036,13 +26660,23 @@
     77,
     2.53,
     1
+   ],
+   [
+    "obvious",
+    "Så la oss bruke det engelske begrepet “state the obvious”.",
+    54,
+    59,
+    2.31,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.0528,
+  "vocv": 2,
   "tx": "- Hvordan gikk intervjuet? - Næh, bob-bob. Bob-bob? Ja. Bob-bob. I dag skal jeg vise deg tre ting som bare ekte nordmenn sier. Denne videoen har undertekster på både norsk og engelsk. Nordmenn elsker å small-talke. Eller gjør de egentlig det? Det er i hvert fall én spesiell ting du veldig ofte hører nordmenn si når de møter hverandre, enten det er på butikken, ute i skogen eller bare en tur i nabolaget. Ta bare en titt på den her. Ja, du er ute på en liten tur? Ja, ute på en liten tur. Du også? Ja, jeg er også ute på en liten tur. Og jeg vet egentlig ikke hva jeg skal kalle dette fenomenet. Så la oss bruke det engelske begrepet “state the obvious”. Det handler altså om å starte en samtale med å si noe som er helt åpenbart. Så hvis du ønsker å small-talke som en ekte nordmann, så bør du begynne med det du også. Her er noen eksempler: Hvis du for eksempel møter noen du kjenner, i butikken, på handletur, så kan du faktisk bare si: “Jasså? Du er ute og handler?” Eller hvis du møter naboen din utenfor huset, kanskje og naboen jobber i hagen, så kan du for eksempel si: “Ja, da var det tid for litt hagearbeid?” Legg merke til at jeg gjerne bruker mange ja-er også. For eksempel: Ja, det var din tur å hente barna i dag, ja? Hvordan var maten på hotellet? Næh, sånn bob-bob. Og så var det bob-bob. Bob-bob bruker vi gjerne når vi skal si at noe er sånn passe bra, eller kanskje egentlig litt under middels bra. Det ble egentlig kjent fra en TV-serie på 90-tallet som het “The julekalender”. Hvis noen for eksempel spør deg om du er fornøyd med jobben din, og du egentlig kanskje ikke er så veldig fornøyd, eller du synes det kanskje er litt sånn passe, kanskje litt under middels. Da kan du svare: “Næh, bob-bob.” Og vi gjør det da gjerne sammen med denne håndbevegelsen. Æh, bob-bob. Bob-bob. Ofte kan faktisk denne håndbevegelsen alene, altså bare denne håndbevegelsen, bety sånn passe, litt under middels. Halla! Skal du på den der 30-års-reunionen på fredag, eller? Ah, fett, ass. Fett, fett. Men du, kan ikke du ta med noen øl til meg først, da, så kjører vi vors. Den neste tingen som bare ekte nordmenn sier, er: “vorspiel”. Du kjenner det kanskje som “foreplay”, fra engelsk. Men vi sier altså vorspiel på norsk. Og mange tror kanskje at vorspiel, eller “foreplay”, det er noe man gjør før... Du vet... Du vet. Ikke sant. Og det kan bety DET på norsk. Det kan det. Men det betyr faktisk noe annet også. For vi bruker faktisk ordet vorspiel om en fest før en fest, altså en slags forfest. Et vorspiel kan man altså ha, enten før en vanlig hjemmefest eller før man drar ut på byen. For nordmenn, de liker jo å drikke mye, ikke sant. Og alkohol på byen, det er jo ganske dyrt. Det koster mye penger. Så hvis man ønsker å bli veldig full, så er det egentlig ganske lønnsomt å møtes på forhånd, kanskje hjemme hos en person, på et lite vorspiel. Husk forresten at du må ta med egen drikke når du skal på et norsk vorspiel. Men pass på at du ikke blir som han her. For i denne lille sketsjen så møter vi en ung mann som har vært på vorspiel og drukket ganske mye, og nå sliter han med å komme inn på utestedet. I denne sketsjen snakker jeg kanskje litt fort. Hvis du sliter med å forstå hva jeg sier, så husk at du kan skru på engelsk tekst på innstillingene her på YouTube.",
   "gist": "w",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.0528
+  "src": "cc"
  },
  "hFh7vVkc5Wk": {
   "channel": "Norsklærer Karense",
@@ -26058,7 +26692,7 @@
  "_FDyFQuQXBg": {
   "channel": "Norsklærer Karense",
   "lang": "no",
-  "checked": "2026-11-24T22:33:33+00:00",
+  "checked": "2026-12-01T02:07:26+00:00",
   "title": "Video 1225 KEBABNORSK - hva er det?",
   "duration": 1689,
   "published": "20250614",
@@ -26077,7 +26711,7 @@
     135,
     141,
     5.6,
-    76
+    77
    ],
    [
     "liksom",
@@ -26088,20 +26722,36 @@
     45
    ],
    [
+    "kommer",
+    "kommer ikke noe kebabnorsk enå, men vi",
+    82,
+    87,
+    5.74,
+    41
+   ],
+   [
+    "snakker",
+    "Ehm, og så hvis jeg hører de snakker",
+    36,
+    42,
+    5.46,
+    29
+   ],
+   [
+    "helt",
+    "Ok. Skjært at du er helt Du er ferdig.",
+    293,
+    300,
+    4.78,
+    30
+   ],
+   [
     "betyr",
     "betyr en mann på somalisk. Eh, så da er",
     193,
     199,
-    5.54,
-    21
-   ],
-   [
-    "måte",
-    "sånn norske ting. Ja, på en måte kanskje",
-    168,
-    174,
-    5.48,
-    21
+    4.54,
+    22
    ],
    [
     "ass",
@@ -26109,7 +26759,7 @@
     426,
     432,
     4.39,
-    11
+    13
    ],
    [
     "dramatisk",
@@ -26117,23 +26767,7 @@
     86,
     95,
     4.25,
-    10
-   ],
-   [
-    "stikke",
-    "stikke liksom. Ja. Det er jo Ja. Bounse.",
-    1105,
-    1113,
-    4.51,
-    7
-   ],
-   [
-    "ungdommer",
-    "vel egentlig ungdommer. Mhm. Ikke sant?",
-    33,
-    41,
-    4.5,
-    6
+    12
    ],
    [
     "kebab",
@@ -26141,7 +26775,15 @@
     14,
     22,
     3.75,
-    20
+    24
+   ],
+   [
+    "potet",
+    "potet ifølge kebabnorsk. Eh, fordi jeg er",
+    112,
+    120,
+    3.65,
+    9
    ],
    [
     "spa",
@@ -26152,20 +26794,20 @@
     8
    ],
    [
-    "potet",
-    "potet ifølge kebabnorsk. Eh, fordi jeg er",
-    112,
-    120,
-    3.65,
-    6
+    "tulle",
+    "Men jeg må tulle litt for at det som er",
+    734,
+    739,
+    3.78,
+    7
    ],
    [
-    "snus",
-    "Prell. Snus. Snus. Ja. Snus under leppa.",
-    912,
-    920,
-    4.11,
-    5
+    "sverger",
+    "fra islam. Mm. Eh walla, jeg sverger ved",
+    218,
+    224,
+    3.14,
+    7
    ],
    [
     "setting",
@@ -26173,31 +26815,23 @@
     86,
     95,
     3.43,
-    4
+    5
    ],
    [
-    "aggressivt",
-    "aggressivt. Ja. Eh, og hookke er da når",
-    447,
-    453,
-    3.34,
-    4
+    "dop",
+    "ikke lov å bruke kokain. Det er dop. Det",
+    954,
+    960,
+    3.14,
+    3
    ],
    [
-    "drikken",
-    "maten var spa. Den drikken var alt kan",
-    409,
-    415,
-    3.46,
-    2
-   ],
-   [
-    "jets",
-    "det. Ja. Til slutt. Til slutt. Eh jets",
-    1235,
-    1242,
-    3.44,
-    2
+    "sigaretter",
+    "Eh garro. Garro. Garro er sigaretter.",
+    961,
+    968,
+    3.06,
+    3
    ],
    [
     "beef",
@@ -26239,7 +26873,31 @@
     31,
     37,
     5.39,
-    20
+    29
+   ],
+   [
+    "bruker",
+    "eh, som også man bruker om nordmenn, at",
+    123,
+    131,
+    5.68,
+    23
+   ],
+   [
+    "måte",
+    "sånn norske ting. Ja, på en måte kanskje",
+    168,
+    174,
+    5.48,
+    22
+   ],
+   [
+    "annet",
+    "norsk og hvit og ja, nordmann. Et annet",
+    116,
+    124,
+    5.6,
+    18
    ],
    [
     "altså",
@@ -26250,19 +26908,83 @@
     16
    ],
    [
+    "dårlig",
+    "eller dårlig uttrykk ord. Ja. Mhm. Det",
+    349,
+    356,
+    5.49,
+    13
+   ],
+   [
     "bror",
     "liksom bro, altså bror. Ja. Ja. Og så er",
     211,
     219,
     4.76,
+    10
+   ],
+   [
+    "sant",
+    "vel egentlig ungdommer. Mhm. Ikke sant?",
+    33,
+    41,
+    4.27,
+    8
+   ],
+   [
+    "greit",
+    "greit. Eh, ok. Mashallah. Vi må ta den også da.",
+    264,
+    272,
+    4.7,
+    7
+   ],
+   [
+    "stikke",
+    "stikke liksom. Ja. Det er jo Ja. Bounse.",
+    1105,
+    1113,
+    4.51,
+    7
+   ],
+   [
+    "forskjellige",
+    "forskjellige ord som brukes av det er",
+    31,
+    37,
+    4.68,
+    6
+   ],
+   [
+    "skjønner",
+    "skjønner hva de snakker om. Eh, og dere",
+    41,
+    47,
+    4.62,
+    6
+   ],
+   [
+    "heter",
+    "Ok, så jeg heter Cornelia. Jeg er 19 år",
+    68,
+    75,
+    4.02,
+    6
+   ],
+   [
+    "krangler",
+    "beifer nå vi krangler litt eller at vi",
+    1364,
+    1370,
+    4.12,
     5
    ],
    [
-    "videoen",
-    "videoen eh som handler om en veldig",
-    5,
-    12,
-    4.57,
+    "snus",
+    "Prell. Snus. Snus. Ja. Snus under leppa.",
+    912,
+    920,
+    4.11,
     5
    ],
    [
@@ -26274,12 +26996,36 @@
     5
    ],
    [
-    "tulle",
-    "Men jeg må tulle litt for at det som er",
-    734,
-    739,
-    3.78,
+    "aggressivt",
+    "aggressivt. Ja. Eh, og hookke er da når",
+    447,
+    453,
+    3.94,
     5
+   ],
+   [
+    "skjært",
+    "da. Jeg begynner på ordet skjært. Og",
+    283,
+    289,
+    3.94,
+    5
+   ],
+   [
+    "jets",
+    "det. Ja. Til slutt. Til slutt. Eh jets",
+    1235,
+    1242,
+    3.44,
+    2
+   ],
+   [
+    "penger",
+    "Ingenting er logisk. Pluss penger. Penger. Det er arabisk. Jaha.",
+    886,
+    896,
+    3.44,
+    2
    ],
    [
     "somalisk",
@@ -26298,12 +27044,28 @@
     2
    ],
    [
-    "skjært",
-    "da. Jeg begynner på ordet skjært. Og",
-    283,
-    289,
-    2.82,
-    5
+    "uformelt",
+    "de synes det var veldig uformelt av oss.",
+    1576,
+    1582,
+    3.24,
+    2
+   ],
+   [
+    "forvirrer",
+    "Det forvirrer deg på en måte. Ja, det",
+    1309,
+    1314,
+    3.03,
+    2
+   ],
+   [
+    "chilleren",
+    "Ok. Chilleren. Chilleren. Slapper av. Chilleren. Ja. Eh skekk nå. Skekker du",
+    1538,
+    1549,
+    2.97,
+    4
    ],
    [
     "walla",
@@ -26312,13 +27074,47 @@
     224,
     2.54,
     4
+   ],
+   [
+    "kebabnorsk",
+    "kommer ikke noe kebabnorsk enå, men vi",
+    82,
+    87,
+    2.39,
+    4
+   ],
+   [
+    "kølle",
+    "Eh ok. Et annet ord er kølle.",
+    1016,
+    1022,
+    2.92,
+    3
+   ],
+   [
+    "ratt",
+    "ratt eller ratt og rette meg ut. Du er",
+    1045,
+    1052,
+    2.89,
+    3
+   ],
+   [
+    "dunder",
+    "Som vi har også dunder også. Spa og",
+    398,
+    404,
+    2.6,
+    3
    ]
   ],
+  "kxv": 2,
+  "voc": 0.0763430725730443,
+  "vocv": 2,
   "tx": "Du er TT altså. Hei alle sammen og velkommen til denne videoen eh som handler om en veldig spesiell dialekt. Eh og den dialekten vi kan ikke kalle dialekt sosiolekt eh det er kebab norsk. Og nå har jeg to gjester her som kan kebab norsk. Jeg kan ikke kebab norsk. Jeg skal ikke prøve å late som jeg kan kebab norsk heller for det blir jo bare tull. Eh, men jeg har en ganske lang liste med forskjellige ord som brukes av det er vel egentlig ungdommer. Mhm. Ikke sant? Ehm, og så hvis jeg hører de snakker kebab norsk, så er det ikke alltid jeg skjønner hva de snakker om. Eh, og dere som er foreldre … en mann på somalisk. Eh, så da er det vel logisk at man kan si det liksom du hei du mann Abdi, kom hit. I hvert fall for meg da så har jeg bare hørt gutter bruk det. Jeg hører ikke jenter si det. Nei. Nei. Så det det er mest normalt for gutter å si det, ikke for jenter. Og det ble brukt som bro bro liksom bro, altså bror. Ja. Ja. Og så er det jo alle de der eh ordene som kommer fra islam. Mm. Eh walla, jeg sverger ved Gud. Men det brukes veldig ofte. Ja. Jeg bruker jeg føler det bruker i hver setning hver hver eneste setning og så har jeg hørt også noen sier walla koran at de også sier … dem, lig. La oss gå og jumpe dem. La oss bare gå. La dem. Ok. Kan du si war? War. Hvor er Abdi? Hvor er Abdi? La oss gå jump. Nå begynner vi. Nå bygger vi opp setning her. Eh, spa. Spa Det er det samme. Ja. Som vi har også dunder også. Spa og dunder. Det er akkurat nesten det samme. Ok. Og hva betyr det? Det betyr at det er veldig deilig at det var veldig bra. Ok. Hva er det som kan være spa da? Den maten var spa. Den drikken var alt kan være spa. Ok. Det betyr at det er bra. Det betyr jeg er bra. Ok. Altså hvis du fikk en veldig god drikke så kan du si den var dunder eller den var spa. … er litt mer rolig, litt mer sånn kal liksom. Bare sånn avslappet. Men når du kommer til å snakke kebab norsk, da blir jeg veldig sånn, å gutta, nå skjer det. Ja, det er det. Det er det er. Herregud. Løp løp. Den var løp. Ja, den var løs. Du er løst. Du er du er dum. Eh, dum. Teit. Du er veldig teit. Lame. Ja, nå var du lø altså. Ok. Nå var du lø så det er ikke noe kul. Ikke Nei, ikke det. Det er motsatt av kul. Det er motsatt av kul. Ok. Teit. Sjof. C. Ja, det er arabisk. Sjof sjof. Sånn sjof den der eller sjof de skoene. Å ja, så se de skoene som man du skal kjøpe par sko så sjof de skoene. … er nesten er på sånn gamle hjem snart. Men jeg må tulle litt for at det som er veldig morsomt og da, ikke sant, i språk så har man jo forskjellige hva som utvikles der man bor og sånn. Mm. Eh, og kebab norsk har ikke jeg fått med meg fordi der jeg kom fra så hadde vi ikke så mye kebab faktisk. Jeg hadde ikke mye kebab norsk heller, så jeg er jeg er fra gamle dager. Ok. Greit. Eh, vi går videre dere. Nå er vi på sof persje perse. Stjele. Stjele. Ok. Næbe, det betyr dame. Jente. Dame. Og så er det et annet ord som ikke er noe bra. Ke. K det betyr altså prostituert. Ja. Ja. Ja. Men brukes det … helt annet ord da. Eller sni eller sli. Sni, prell. M. Ja, men vent da. Fordi det her også, jeg tror faktisk også noen bruker det til eh kokain. Ok. Så det er sånne kodeord da. Ja. Kan være. For det kan også være med for det er ungdommer som bruker det og som er i diverse miljøer. Ja. Mhm. Så det er eh Ja. Så prell kan være forskjellige ting. Prell kan være forskjellige ting. Jeg tror en del foreldre som kanskje ser den videoen her blir litt sånn nå kommer det inn. Men jeg tenker det det er viktig at vi snakker om det og da fordi det det er ikke lov å bruke kokain. Det er dop. Det er … Ok. Stikke. Ja. For for så kommer jeg for nå kommer bausjen. Ja, det er så bra satt opp etter hverandre. For hva er Baus? Det er politi. Ok, det er så hvis bausen kommer da må man av. Da må vi av. Ja. For hvis noen har snitch seg på deg Ja. da kommer bansen kanskje. Da kommer bounsen fordi du har gjort et eller annet. Jeg har gjort et eller annet. Jeg har tjent fly, vet du. Men jeg har ikke tjent Jeg har ikke tjent fly på en bra måte. Nei, da kommer barsen. Ok. Det kanskje det kanskje man Det er derfor man må drive å stikke seg fart at det er man har gjort noe man ikke skal eller noe sånt. … ikke dra den. Ja, det blir litt sånn følsomt på en måte. Å ja, det er ikke gøy. Det er ikke morsomt. Ikke gøy i det hele tatt. Da må man slutte å tulle. Da må man slutte å tulle. Ja. Og hva skjer hvis du ikke tuller da? Da må du av da cas. Ja, da er de herregud. Eh, mindfuck. Mind Det er jo engelsk. Ja. Ja, det var mindfucks. Sånn det det ga ikke mening. Det deg over. Det fucker deg opp. Det forvirrer deg på en måte. Ja, det forvirrer deg. Men det er sterke ord dette her da. Veldig wow. Dramatisk. Skikkelig dramatisk. Eh, et annet ord som på en måte er litt sånn vi diskuterte om vi … Ja kom igjen. Kom igjen. Jalla jalla jalla. Det er litt sånn jal habibi kanskje. Ja hab bruker du habibi habibi for at det er noe som er eh som du er glad i vet. Habibi og habibi. Ok. Nå må dere le av meg da. Ok. Å lø å lø å lø da. Det var det var vel kanskje å lø det akkurat det. Ja men det var jo bra du sa det bra. L båte. Ja, men det er bare komisk når jeg sier det som er liksom gamle her og lø det betyr eh det er også en reaksjon som vi snakket om i stad. Ja. Det kan brukes på positiv og negativ setting. Men er det er dette betyr det at det er morsomt eller? For man kan bruke det i … Det snakkes jo overalt hvor en du går så hører du det. Så ja, hvis du har lyst til å kunne liksom høre hva barna dine eller kompisene dine sier, så læ litt burde lære deg. Læ litt. Ja. Ja. Eh, men nå må vi jo av måette. Vi må jetsk fordi at nå kommer Hvem er det som kommer nå? Ben kommer så vi bare må bare av vår fort. Men dere takk for at dere så på videoen. Si dere ha det på en spesiell måte eller er det dere bare chattis chattis chatt chattis på den nå. Ja, men det var bra til slutt. Så så sier vi chattis. Snakkes liksom. Snakkes chattis chattis chattis chattis. Det er helt r. Ha det.",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.0926517571884984
+  "src": "auto"
  },
  "whdxHLMTTxg": {
   "channel": "Norwegian with Ilys",
@@ -32595,7 +33391,7 @@
  "I_oOaLAdnPc": {
   "channel": "Norwegian Teacher - Karin",
   "lang": "no",
-  "checked": "2026-11-24T20:34:25+00:00",
+  "checked": "2026-12-01T02:15:39+00:00",
   "title": "Besøker familier i slummen - NMS i Bangkok - Giving Tuesday",
   "duration": 319,
   "published": "20171119",
@@ -32613,7 +33409,39 @@
     "Hun bor bare sammen det ene barnet sitt fordi hun betaler noen for å passe på barnet sitt..",
     184,
     190,
-    4.87,
+    5.74,
+    10
+   ],
+   [
+    "andre",
+    "Og hvordan en mamma bare kan gi bort barnet sitt til noen andre fordi hun ikke har penger til å ta vare på det.",
+    235,
+    242,
+    5.6,
+    4
+   ],
+   [
+    "mammaen",
+    "VI besøker hun mammaen hun har tre barn som hun har fått på tre år. Hun er bare 19 år...",
+    0,
+    9,
+    5.1,
+    4
+   ],
+   [
+    "bor",
+    "Der ute er vannet. Rett under gulvet er også bare vannet. Og her bor de 10 stykker.",
+    48,
+    59,
+    4.96,
+    3
+   ],
+   [
+    "barnehagen",
+    "Nå skal vi på hjemmebesøk til et av barna som går i barnehagen. Han har så lang reisevei at han må ta båt.",
+    9,
+    20,
+    4.49,
     5
    ],
    [
@@ -32621,32 +33449,8 @@
     "Det er litt rart. Hvis du ser ned ved føttene mine så ser du at vannet er rett under gulvet. Se nå:",
     93,
     102,
-    5.16,
+    4.32,
     4
-   ],
-   [
-    "vannet",
-    "Der ute er vannet. Rett under gulvet er også bare vannet. Og her bor de 10 stykker.",
-    48,
-    59,
-    4.83,
-    4
-   ],
-   [
-    "fått",
-    "VI besøker hun mammaen hun har tre barn som hun har fått på tre år. Hun er bare 19 år...",
-    0,
-    9,
-    5.75,
-    3
-   ],
-   [
-    "flotte",
-    "Det var vel kanskje litt av poenget med å dra hit og... Se hvor nærme det rike og flotte er det fattige og ikke så flotte.",
-    296,
-    312,
-    4.71,
-    2
    ],
    [
     "båt",
@@ -32657,11 +33461,19 @@
     2
    ],
    [
-    "senga",
-    "Der har de lagt paller under senga fordi, når vannet stiger så slipper de å ødelegge senga.",
-    83,
-    92,
-    4.41,
+    "rik",
+    "Det er kort mellom fattig og rik.",
+    316,
+    319,
+    4.52,
+    2
+   ],
+   [
+    "fattig",
+    "Det er kort mellom fattig og rik.",
+    316,
+    319,
+    4.16,
     2
    ],
    [
@@ -32669,16 +33481,16 @@
     "Der ute er vannet. Rett under gulvet er også bare vannet. Og her bor de 10 stykker.",
     48,
     59,
-    4.35,
+    3.63,
     2
    ],
    [
-    "barnehagen",
-    "Nå skal vi på hjemmebesøk til et av barna som går i barnehagen. Han har så lang reisevei at han må ta båt.",
-    9,
-    20,
-    4.07,
-    5
+    "vannet",
+    "Der ute er vannet. Rett under gulvet er også bare vannet. Og her bor de 10 stykker.",
+    48,
+    59,
+    3.21,
+    4
    ],
    [
     "hjemmebesøk",
@@ -32689,30 +33501,78 @@
     3
    ],
    [
-    "mammaen",
-    "VI besøker hun mammaen hun har tre barn som hun har fått på tre år. Hun er bare 19 år...",
-    0,
-    9,
-    3.3,
+    "shoppe",
+    "Det føles litt rart. Det er en bismak av å drive å shoppe, etter at man har sett på andre som ikke har noen ting.",
+    283,
+    296,
+    3.52,
     2
    ]
   ],
   "kx": [
    [
-    "barn",
-    "VI besøker hun mammaen hun har tre barn som hun har fått på tre år. Hun er bare 19 år...",
-    0,
-    9,
-    5.74,
-    3
+    "faktisk",
+    "Nå tok vi faktisk motorsykkeltaxi fra det stedet vi har besøkt for å ta båt fra en annen kai og det var kjempefin sånn motorsykkelvei.",
+    127,
+    140,
+    5.64,
+    2
    ],
    [
-    "sitt",
+    "flotte",
+    "Det var vel kanskje litt av poenget med å dra hit og... Se hvor nærme det rike og flotte er det fattige og ikke så flotte.",
+    296,
+    312,
+    5.27,
+    2
+   ],
+   [
+    "betaler",
     "Hun bor bare sammen det ene barnet sitt fordi hun betaler noen for å passe på barnet sitt..",
     184,
     190,
-    5.74,
-    3
+    5.15,
+    2
+   ],
+   [
+    "huset",
+    "Forrige uke ble det oversvømmelse inn i huset. Dette er en av mammaene som har barn i barnehagen som vi besøkte.",
+    58,
+    68,
+    5.09,
+    2
+   ],
+   [
+    "føles",
+    "Da har man faktisk shoppet. Og det føles litt rart.",
+    274,
+    284,
+    4.95,
+    2
+   ],
+   [
+    "nummer",
+    "Nå skal vi på hjemmebesøk nummer 2.",
+    139,
+    141,
+    4.95,
+    2
+   ],
+   [
+    "besøkt",
+    "Nå tok vi faktisk motorsykkeltaxi fra det stedet vi har besøkt for å ta båt fra en annen kai og det var kjempefin sånn motorsykkelvei.",
+    127,
+    140,
+    4.49,
+    2
+   ],
+   [
+    "senga",
+    "Der har de lagt paller under senga fordi, når vannet stiger så slipper de å ødelegge senga.",
+    83,
+    92,
+    4.37,
+    2
    ],
    [
     "besøker",
@@ -32723,35 +33583,27 @@
     2
    ],
    [
+    "hit",
+    "Det var vel kanskje litt av poenget med å dra hit og... Se hvor nærme det rike og flotte er det fattige og ikke så flotte.",
+    296,
+    312,
+    4.76,
+    1
+   ],
+   [
+    "forskjellig",
+    "Det er bare trist å se hvordan det er så forskjellig verden.",
+    227,
+    235,
+    4.68,
+    1
+   ],
+   [
     "opplevd",
     "Litt kontrast fra det andre vi har opplevd da..",
     266,
     273,
-    4.79,
-    1
-   ],
-   [
-    "stiger",
-    "Der har de lagt paller under senga fordi, når vannet stiger så slipper de å ødelegge senga.",
-    83,
-    92,
-    4.19,
-    1
-   ],
-   [
-    "fattig",
-    "Det er kort mellom fattig og rik.",
-    316,
-    319,
-    4.16,
-    1
-   ],
-   [
-    "føttene",
-    "Hvis du ser ned ved føttene mine så ser du at vannet er rett under gulvet. Se nå:",
-    95,
-    102,
-    4.08,
+    4.57,
     1
    ],
    [
@@ -32763,19 +33615,35 @@
     1
    ],
    [
+    "stiger",
+    "Der har de lagt paller under senga fordi, når vannet stiger så slipper de å ødelegge senga.",
+    83,
+    92,
+    4.08,
+    1
+   ],
+   [
     "inngangen",
     "Det her er inngangen til det huset..",
     150,
     154,
-    4.07,
+    3.87,
     1
    ],
    [
-    "shoppe",
-    "Det føles litt rart. Det er en bismak av å drive å shoppe, etter at man har sett på andre som ikke har noen ting.",
-    283,
-    296,
-    3.52,
+    "kontrast",
+    "Litt kontrast fra det andre vi har opplevd da..",
+    266,
+    273,
+    3.81,
+    1
+   ],
+   [
+    "penger",
+    "Og hvordan en mamma bare kan gi bort barnet sitt til noen andre fordi hun ikke har penger til å ta vare på det.",
+    235,
+    242,
+    3.44,
     1
    ],
    [
@@ -32784,14 +33652,6 @@
     127,
     140,
     3.38,
-    1
-   ],
-   [
-    "shoppet",
-    "Da har man faktisk shoppet. Og det føles litt rart.",
-    274,
-    284,
-    3.11,
     1
    ],
    [
@@ -32807,7 +33667,7 @@
     "Der har de lagt paller under senga fordi, når vannet stiger så slipper de å ødelegge senga.",
     83,
     92,
-    2.76,
+    2.87,
     1
    ],
    [
@@ -32843,11 +33703,13 @@
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.04871794871794872,
+  "vocv": 2,
   "tx": "VI besøker hun mammaen hun har tre barn som hun har fått på tre år. Hun er bare 19 år... Nå skal vi på hjemmebesøk til et av barna som går i barnehagen. Han har så lang reisevei at han må ta båt. Der ute er vannet. Rett under gulvet er også bare vannet. Og her bor de 10 stykker. Forrige uke ble det oversvømmelse inn i huset. Dette er en av mammaene som har barn i barnehagen som vi besøkte. Der har de lagt paller under senga fordi, når vannet stiger så slipper de å ødelegge senga. Det er litt rart. Hvis du ser ned ved føttene mine så ser du at vannet er rett under gulvet. Se nå: Det er veldig rart. Nå tok vi faktisk motorsykkeltaxi fra det stedet vi har besøkt for å ta båt fra en annen kai og det var kjempefin sånn motorsykkelvei. Nå skal vi på hjemmebesøk nummer 2. Det her er inngangen til det huset.. En av barna går i barnehagen og en er så liten så hun skal begynne i barnehagen. VI besøker hun mammaen hun har tre barn som hun har fått på tre år. Hun er bare 19 år... Hun bor bare sammen det ene barnet sitt fordi hun betaler noen for å passe på barnet sitt.. Treåring og en toåring liksom... De bor bare på ett rom her Lille barnet på 9 måneder hun betaler for at noen passer på henne fordi hun ikke har barnehageplass Hun må jobbe da.. Nå er vi ferdig med hjemmebesøk nummer 2. Det er bare trist å se hvordan det er så forskjellig verden. Og hvordan en mamma bare kan gi bort barnet sitt til noen andre fordi hun ikke har penger til å ta vare på det. Det siste barnet burde jo gått i barnehagen, men hun har bare ikke fått sendt søknaden... Og det er liksom grunnen da.. Litt kontrast fra det andre vi har opplevd da.. Da har man faktisk shoppet. Og det føles litt rart. Det føles litt rart. Det er en bismak av å drive å shoppe, etter at man har sett på andre som ikke har noen ting. Det var vel kanskje litt av poenget med å dra hit og... Se hvor nærme det rike og flotte er det fattige og ikke så flotte. Det er Bangkok. Det er kort mellom fattig og rik.",
   "gist": "w",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.04871794871794872
+  "src": "cc"
  },
  "LSUstZJjICA": {
   "channel": "Norwegian with Ilys",
@@ -61602,7 +62464,7 @@
  "2oRiaxM_LjI": {
   "channel": "Mikael's Norwegian Lessons",
   "lang": "no",
-  "checked": "2026-11-24T06:52:58+00:00",
+  "checked": "2026-12-01T02:25:12+00:00",
   "title": "Learn Norwegian on a Snowy Forest Walk",
   "duration": 461,
   "published": "20260215",
@@ -61616,6 +62478,14 @@
   "tokens": 574,
   "kw": [
    [
+    "tenker",
+    "Jeg tenker at det hadde vært morsomt å se noen",
+    326,
+    332,
+    5.41,
+    5
+   ],
+   [
     "lyst",
     "Hei. Hvis du har lyst til å støtte meg, kan du bli med på Patreon.",
     0,
@@ -61624,11 +62494,11 @@
     5
    ],
    [
-    "tenker",
-    "Jeg tenker at det hadde vært morsomt å se noen",
-    326,
-    332,
-    5.41,
+    "hører",
+    "Det blåser ganske mye som dere hører, men det går fint.",
+    139,
+    150,
+    5.42,
     4
    ],
    [
@@ -61636,16 +62506,16 @@
     "Det blåser ganske mye som dere hører, men det går fint.",
     139,
     150,
-    5.5,
+    5.21,
     3
    ],
    [
-    "mitt",
-    "fordi kameraet mitt er dyrt. Her kan dere se litt av hvor fuktig det",
-    199,
-    211,
-    5.68,
-    2
+    "snø",
+    "Det er ikke veldig kaldt, men det har fortsatt lagt seg veldig mye snø.",
+    84,
+    98,
+    4.58,
+    5
    ],
    [
     "blad",
@@ -61660,114 +62530,8 @@
     "Så i dag skal vi gå en tur i skogen.",
     42,
     50,
-    4.59,
-    4
-   ],
-   [
-    "snø",
-    "Det er ikke veldig kaldt, men det har fortsatt lagt seg veldig mye snø.",
-    84,
-    98,
-    4.58,
-    4
-   ],
-   [
-    "blåser",
-    "fra videoen, da dere kanskje kan høre at det blåser mye.",
-    60,
-    71,
     4.43,
-    3
-   ],
-   [
-    "stien",
-    "grener som henger over stien. Her ligger det også et blad. Ett blad. (et blad = a leaf | ett blad = one leaf)",
-    156,
-    171,
-    3.84,
-    3
-   ],
-   [
-    "filme",
-    "Det gjør det litt enklere for meg å filme mens jeg går.",
-    129,
-    139,
-    4.16,
-    2
-   ],
-   [
-    "kameraet",
-    "Jeg må tørke av noen dråper fra kameraet fordi når det blåser så drypper det litt",
-    183,
-    194,
-    4.14,
-    2
-   ],
-   [
-    "sporene",
-    "Jeg går i sporene som noen andre har gått i før.",
-    121,
-    130,
-    3.88,
-    2
-   ],
-   [
-    "pinner",
-    "masse snø, så ville jeg vise dere det. Se der. Der er det noen pinner",
-    401,
-    410,
-    3.55,
-    2
-   ],
-   [
-    "fotspor",
-    "fotspor til noen dyr, men dessverre så så jeg ingen.",
-    331,
-    341,
-    3.44,
-    2
-   ],
-   [
-    "leaf",
-    "Her ligger det også et blad. Ett blad. (et blad = a leaf | ett blad = one leaf)",
-    163,
-    171,
-    3.4,
-    2
-   ],
-   [
-    "fotavtrykk",
-    "Enda mer fotavtrykk. Så det der er fotavtrykk",
-    240,
-    248,
-    3.28,
-    2
-   ],
-   [
-    "snøball",
-    "Så dette er en snøball. Snøball.",
-    271,
-    278,
-    2.63,
     4
-   ]
-  ],
-  "kx": [
-   [
-    "ligger",
-    "Her ligger det også et blad. Ett blad. (et blad = a leaf | ett blad = one leaf)",
-    163,
-    171,
-    5.56,
-    2
-   ],
-   [
-    "ett",
-    "Her ligger det også et blad. Ett blad. (et blad = a leaf | ett blad = one leaf)",
-    163,
-    171,
-    5.53,
-    2
    ],
    [
     "snu",
@@ -61778,11 +62542,181 @@
     2
    ],
    [
-    "videoen",
-    "liker videoen. Hei alle sammen. Så i dag skal vi gå en tur i skogen.",
-    36,
-    50,
-    4.57,
+    "filme",
+    "Det gjør det litt enklere for meg å filme mens jeg går.",
+    129,
+    139,
+    4.16,
+    3
+   ],
+   [
+    "blåser",
+    "fra videoen, da dere kanskje kan høre at det blåser mye.",
+    60,
+    71,
+    4.08,
+    3
+   ],
+   [
+    "stien",
+    "grener som henger over stien. Her ligger det også et blad. Ett blad. (et blad = a leaf | ett blad = one leaf)",
+    156,
+    171,
+    3.74,
+    3
+   ],
+   [
+    "sporene",
+    "Jeg går i sporene som noen andre har gått i før.",
+    121,
+    130,
+    4.12,
+    2
+   ],
+   [
+    "fotspor",
+    "fotspor til noen dyr, men dessverre så så jeg ingen.",
+    331,
+    341,
+    3.44,
+    3
+   ],
+   [
+    "fotavtrykk",
+    "Enda mer fotavtrykk. Så det der er fotavtrykk",
+    240,
+    248,
+    3.28,
+    3
+   ],
+   [
+    "hanske",
+    "Jeg har hanske på meg så det er veldig veldig lett å ta litt snø og bare kose",
+    255,
+    265,
+    3.04,
+    3
+   ],
+   [
+    "leaf",
+    "Her ligger det også et blad. Ett blad. (et blad = a leaf | ett blad = one leaf)",
+    163,
+    171,
+    3.4,
+    2
+   ],
+   [
+    "snøball",
+    "Så dette er en snøball. Snøball.",
+    271,
+    278,
+    2.63,
+    5
+   ]
+  ],
+  "kx": [
+   [
+    "dyr",
+    "fotspor til noen dyr, men dessverre så så jeg ingen.",
+    331,
+    341,
+    5.04,
+    3
+   ],
+   [
+    "ganske",
+    "Det blåser ganske mye som dere hører, men det går fint.",
+    139,
+    150,
+    5.52,
+    2
+   ],
+   [
+    "begge",
+    "Hvis du har lyst til å se begge tekster samtidig,",
+    8,
+    14,
+    5.5,
+    2
+   ],
+   [
+    "hjem",
+    "så jeg tenker at straks skal vi snu oss og gå på vei hjem igjen.",
+    369,
+    380,
+    5.49,
+    2
+   ],
+   [
+    "lett",
+    "Jeg har hanske på meg så det er veldig veldig lett å ta litt snø og bare kose",
+    255,
+    265,
+    5.43,
+    2
+   ],
+   [
+    "ett",
+    "Her ligger det også et blad. Ett blad. (et blad = a leaf | ett blad = one leaf)",
+    163,
+    171,
+    5.38,
+    2
+   ],
+   [
+    "kameraet",
+    "Jeg må tørke av noen dråper fra kameraet fordi når det blåser så drypper det litt",
+    183,
+    194,
+    4.37,
+    2
+   ],
+   [
+    "kose",
+    "Jeg har hanske på meg så det er veldig veldig lett å ta litt snø og bare kose",
+    255,
+    265,
+    4.31,
+    2
+   ],
+   [
+    "fugler",
+    "Og jeg hører fugler langt borte i skogen der.",
+    318,
+    326,
+    4.29,
+    2
+   ],
+   [
+    "kaldt",
+    "Det er ikke veldig kaldt, men det har fortsatt lagt seg veldig mye snø.",
+    84,
+    98,
+    4.23,
+    2
+   ],
+   [
+    "hånd",
+    "og det her er håndavtrykk. Fot. Hånd.",
+    247,
+    254,
+    4.79,
+    1
+   ],
+   [
+    "hele",
+    "Som dere ser så er hele gårdsplassen vår måkt for",
+    448,
+    456,
+    4.78,
+    1
+   ],
+   [
+    "videre",
+    "der borte er det også et blad. Vi fortsetter å gå videre på stien.",
+    170,
+    183,
+    3.81,
     2
    ],
    [
@@ -61794,27 +62728,83 @@
     1
    ],
    [
-    "snøen",
-    "Som dere kanskje la merke til, så er snøen veldig kram,",
-    290,
-    300,
-    4.12,
+    "planten",
+    "Se på denne planten. Den har tagger på seg.",
+    98,
+    107,
+    4.07,
     1
    ],
    [
-    "hanske",
-    "Jeg har hanske på meg så det er veldig veldig lett å ta litt snø og bare kose",
-    255,
-    265,
-    3.04,
-    2
+    "heter",
+    "Og nå skal vi kaste snøballen. Så det heter å kaste en snøball.",
+    277,
+    289,
+    4.02,
+    1
    ],
    [
-    "hansker",
+    "fuktig",
+    "fordi kameraet mitt er dyrt. Her kan dere se litt av hvor fuktig det",
+    199,
+    211,
+    3.95,
+    1
+   ],
+   [
+    "separat",
+    "I denne så har jeg lyst til å ta opp lyden av stemmen min separat",
+    50,
+    61,
+    3.88,
+    1
+   ],
+   [
+    "dråper",
+    "Jeg må tørke av noen dråper fra kameraet fordi når det blåser så drypper det litt",
+    183,
+    194,
+    3.56,
+    1
+   ],
+   [
+    "stua",
+    "Jeg har lyst til å sette meg inne i stua og kose meg litt.",
+    379,
+    387,
+    3.56,
+    1
+   ],
+   [
+    "måkt",
+    "Som dere ser så er hele gårdsplassen vår måkt for",
+    448,
+    456,
+    3.35,
+    1
+   ],
+   [
+    "tagger",
+    "Se på denne planten. Den har tagger på seg.",
+    98,
+    107,
+    3.03,
+    1
+   ],
+   [
+    "taggene",
     "Heldigvis gjør ikke taggene vondt fordi jeg har hansker på meg.",
     106,
     118,
-    3.56,
+    2.82,
+    1
+   ],
+   [
+    "gårdsplassen",
+    "Som dere ser så er hele gårdsplassen vår måkt for",
+    448,
+    456,
+    2.68,
     1
    ],
    [
@@ -61822,7 +62812,7 @@
     "Jeg må tørke av noen dråper fra kameraet fordi når det blåser så drypper det litt",
     183,
     194,
-    2.91,
+    2.63,
     1
    ],
    [
@@ -61834,40 +62824,34 @@
     1
    ],
    [
-    "snøballen",
-    "Og nå skal vi kaste snøballen. Så det heter å kaste en snøball.",
-    277,
-    289,
-    2.4,
-    1
-   ],
-   [
-    "taggene",
-    "Heldigvis gjør ikke taggene vondt fordi jeg har hansker på meg.",
-    106,
-    118,
-    2.36,
-    1
-   ],
-   [
     "snødd",
     "Som dere ser så har det snødd masse i Norge i det siste.",
     72,
     84,
     2.32,
     1
+   ],
+   [
+    "grener",
+    "grener som henger over stien. Her ligger det også et blad. Ett blad. (et blad = a leaf | ett blad = one leaf)",
+    156,
+    171,
+    2.17,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.07017543859649122,
+  "vocv": 2,
   "tx": "Hei. Hvis du har lyst til å støtte meg, kan du bli med på Patreon. Hvis du har lyst til å se begge tekster samtidig, norsk og engelsk, kan du gå til nettsiden min. Der kan du velge bare norsk eller begge tekster. Der finner du også full transkripsjon. Tusen takk for at du ser på. Håper du liker videoen. Hei alle sammen. Så i dag skal vi gå en tur i skogen. I denne så har jeg lyst til å ta opp lyden av stemmen min separat fra videoen, da dere kanskje kan høre at det blåser mye. Som dere ser så har det snødd masse i Norge i det siste. Det er ikke veldig kaldt, men det har fortsatt lagt seg veldig mye snø. Se på denne planten. Den har tagger på seg. Heldigvis gjør ikke taggene vondt fordi jeg har hansker på meg. Jeg går i sporene som noen andre har gått i før. Det gjør det litt enklere for meg å filme mens jeg går. Det blåser ganske mye som dere hører, men det går fint. Som dere også ser så er det litt forskjellige trær og grener som henger over stien. Her ligger det også et blad. Ett blad. (et blad = a leaf | ett blad = one leaf) der borte er det også et blad. Vi fortsetter å gå videre på stien. Jeg må tørke av noen dråper fra kameraet fordi når det blåser så drypper det litt ned fra trærne. Og det er litt skummelt fordi kameraet mitt er dyrt. Her kan dere se litt av hvor fuktig det kan bli. Og som dere ser så var det fotavtrykket mitt. Det er veldig fint ute nå. Litt oppi skogen der så er det veldig mye mørkere. Det er heldigvis ganske lyst på turen her. Enda mer fotavtrykk. Så det der er fotavtrykk og det her er håndavtrykk. Fot. Hånd. Jeg har hanske på meg så det er veldig veldig lett å ta litt snø og bare kose meg. Det er ikke kaldt, for jeg har hanske. Så dette er en snøball. Snøball. Og nå skal vi kaste snøballen. Så det heter å kaste en snøball. Som dere kanskje la merke til, så er snøen veldig kram, så det var veldig lett å lage en snøball. Det er veldig mye interessant som ligger langs stien i skogen. Og jeg hører fugler langt borte i skogen der. Jeg tenker at det hadde vært morsomt å se noen fotspor til noen dyr, men dessverre så så jeg ingen. Litt senere så ser jeg et fotspor til noe jeg tror var en katt eller en hund. Og der er den. Der har et dyr gått. Utenom dette fotsporet så hørte jeg egentlig bare fugler, så jeg tenker at straks skal vi snu oss og gå på vei hjem igjen. Jeg har lyst til å sette meg inne i stua og kose meg litt. Det er søndag kveld når jeg filmer denne, Og jeg tenkte kanskje å filme noe inne, men siden det var så fint vær og så masse snø, så ville jeg vise dere det. Se der. Der er det noen pinner og det der er et tre. Så, pinner og tre. Vi følger sporene videre. Jeg tenker nå er det kanskje på tide å snu og gå hjem. Hva tenker dere? Som dere ser så er hele gårdsplassen vår måkt for snø. Så her kan bilen stå trygt. Ha det bra.",
   "gist": "w",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.07017543859649122
+  "src": "cc"
  },
  "1GoYflx5S9o": {
   "channel": "Mikael's Norwegian Lessons",
   "lang": "no",
-  "checked": "2026-11-24T17:08:08+00:00",
+  "checked": "2026-12-01T02:25:25+00:00",
   "title": "Learn Kitchen Words in Norwegian | Fork, Knife and Spoon",
   "duration": 631,
   "published": "20260201",
@@ -61889,12 +62873,126 @@
     13
    ],
    [
+    "maten",
+    "Da får man tak i maten veldig mye lettere.",
+    157,
+    167,
+    5.4,
+    7
+   ],
+   [
+    "spise",
+    "å både spise og drikke med. Så vi starter",
+    47,
+    56,
+    5.2,
+    7
+   ],
+   [
     "skje",
     "Dette er en skje. Vanligvis, når vi spiser middag",
     77,
     90,
     5.16,
     6
+   ],
+   [
+    "kniv",
+    "Dette er en kniv. Dette er en skje.",
+    71,
+    84,
+    4.38,
+    6
+   ],
+   [
+    "glass",
+    "Dette er et glass. Glass. Dette er en kopp. Kopp har håndtak.",
+    342,
+    363,
+    4.59,
+    5
+   ],
+   [
+    "håper",
+    "Der finner du også full transkripsjon. Tusen takk for at du ser på. Håper du",
+    28,
+    37,
+    4.68,
+    2
+   ],
+   [
+    "episode",
+    "Og så ses vi i neste episode. Ha det bra.",
+    624,
+    633,
+    4.6,
+    2
+   ],
+   [
+    "koppen",
+    "Nå har jeg lyst til å tømme vann i koppen også.",
+    418,
+    428,
+    4.04,
+    11
+   ],
+   [
+    "suppe",
+    "Hvis man skal spise suppe... Dette er en bolle.",
+    110,
+    121,
+    3.91,
+    9
+   ],
+   [
+    "bolle",
+    "Dette er en bolle. Da passer det fint hvis man har suppe.",
+    116,
+    129,
+    3.74,
+    5
+   ],
+   [
+    "tømme",
+    "tømme vann i glasset.",
+    381,
+    389,
+    3.86,
+    3
+   ],
+   [
+    "gaffel",
+    "Dette er en gaffel. Dette er en kniv.",
+    64,
+    78,
+    3.27,
+    9
+   ],
+   [
+    "rennende",
+    "Her har jeg litt vann. Vann er også rennende.",
+    203,
+    214,
+    3.49,
+    5
+   ],
+   [
+    "bestikk",
+    "og dette til sammen - til sammen kalles bestikk.",
+    507,
+    517,
+    3.05,
+    3
+   ]
+  ],
+  "kx": [
+   [
+    "bruke",
+    "å bruke gaffel. Da renner maten igjennom hullene på gaffelen.",
+    180,
+    194,
+    5.68,
+    5
    ],
    [
     "bort",
@@ -61913,125 +63011,27 @@
     3
    ],
    [
-    "glass",
-    "Dette er et glass. Glass. Dette er en kopp. Kopp har håndtak.",
-    342,
-    363,
-    4.59,
-    5
-   ],
-   [
-    "kniv",
-    "Dette er en kniv. Dette er en skje.",
-    71,
-    84,
-    4.38,
-    5
-   ],
-   [
-    "maten",
-    "Da får man tak i maten veldig mye lettere.",
-    157,
-    167,
-    4.68,
-    4
-   ],
-   [
-    "tekster",
-    "Hvis du har lyst til å se begge tekster samtidig,",
-    8,
-    14,
-    4.49,
-    2
-   ],
-   [
-    "suppe",
-    "Hvis man skal spise suppe... Dette er en bolle.",
-    110,
-    121,
-    3.91,
-    7
-   ],
-   [
-    "kopp",
-    "Dette er en kopp. Kopp har håndtak.",
-    351,
-    363,
-    4.04,
-    5
-   ],
-   [
-    "glasset",
-    "i glasset. Nå har vi en kopp uten vann,",
-    385,
-    406,
-    4.0,
-    5
-   ],
-   [
-    "tømme",
-    "tømme vann i glasset.",
-    381,
-    389,
-    3.86,
-    3
-   ],
-   [
-    "gaffel",
-    "Dette er en gaffel. Dette er en kniv.",
-    64,
-    78,
-    3.27,
-    7
-   ],
-   [
-    "koppen",
-    "Nå har jeg lyst til å tømme vann i koppen også.",
-    418,
-    428,
-    3.36,
-    6
-   ],
-   [
-    "rennende",
-    "Her har jeg litt vann. Vann er også rennende.",
-    203,
-    214,
-    3.31,
-    3
-   ],
-   [
-    "bestikk",
-    "og dette til sammen - til sammen kalles bestikk.",
-    507,
-    517,
-    3.17,
-    3
-   ],
-   [
-    "gaffelen",
-    "Da stikker man gaffelen ned og skjærer",
-    97,
-    105,
-    2.66,
-    2
-   ]
-  ],
-  "kx": [
-   [
-    "mat",
-    "hvis man har fast mat som ikke er rennende,",
-    276,
-    287,
-    5.4,
-    3
-   ],
-   [
     "legger",
     "Jeg holder en gaffel, en skje og en kniv, og nå legger jeg de bort.",
     536,
     551,
-    5.32,
+    5.47,
+    3
+   ],
+   [
+    "hei",
+    "Hei. Hvis du har lyst til å støtte meg, kan du bli med på Patreon.",
+    0,
+    9,
+    5.3,
+    3
+   ],
+   [
+    "lyst",
+    "Hei. Hvis du har lyst til å støtte meg, kan du bli med på Patreon.",
+    0,
+    9,
+    5.21,
     3
    ],
    [
@@ -62051,43 +63051,75 @@
     1
    ],
    [
-    "bolle",
-    "Dette er en bolle. Da passer det fint hvis man har suppe.",
-    116,
-    129,
-    3.74,
-    3
+    "hullene",
+    "Da renner maten igjennom hullene på gaffelen.",
+    183,
+    194,
+    4.64,
+    1
    ],
    [
-    "renner",
-    "Suppe må være i en bolle fordi det renner masse.",
-    138,
-    149,
-    4.18,
-    2
+    "stikker",
+    "Da stikker man gaffelen ned og skjærer",
+    97,
+    105,
+    4.51,
+    1
    ],
    [
-    "suppen",
-    "så får vi ikke spist suppen med gaffel.",
-    242,
-    252,
-    3.1,
-    2
+    "ses",
+    "Og så ses vi i neste episode. Ha det bra.",
+    624,
+    633,
+    4.46,
+    1
    ],
    [
-    "bollen",
-    "Nå har vi litt vann i bollen.",
-    221,
-    229,
-    3.08,
-    2
+    "nettsiden",
+    "norsk og engelsk, kan du gå til nettsiden min.",
+    13,
+    21,
+    4.45,
+    1
+   ],
+   [
+    "skjærer",
+    "Da stikker man gaffelen ned og skjærer",
+    97,
+    105,
+    4.02,
+    1
+   ],
+   [
+    "skjære",
+    "og skjære maten. Ved siden av maten så pleier man å ha",
+    317,
+    337,
+    3.94,
+    1
+   ],
+   [
+    "håndtak",
+    "Dette er en kopp. Kopp har håndtak.",
+    351,
+    363,
+    3.56,
+    1
+   ],
+   [
+    "tallerken",
+    "Dette er en asjett eller tallerken.",
+    299,
+    306,
+    3.28,
+    1
    ],
    [
     "bestikket",
     "Jeg holder bestikket. Jeg holder en gaffel, en skje og en kniv, og nå legger jeg de bort.",
     531,
     551,
-    2.51,
+    3.17,
     1
    ],
    [
@@ -62099,11 +63131,13 @@
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.10351966873706005,
+  "vocv": 2,
   "tx": "Hei. Hvis du har lyst til å støtte meg, kan du bli med på Patreon. Hvis du har lyst til å se begge tekster samtidig, norsk og engelsk, kan du gå til nettsiden min. Der kan du velge bare norsk eller begge tekster. Der finner du også full transkripsjon. Tusen takk for at du ser på. Håper du liker videoen. Hei hei. I dag skal vi snakke om en del ting å både spise og drikke med. Så vi starter med disse tre. En, to, tre. Dette er en gaffel. Dette er en kniv. Dette er en skje. Vanligvis, når vi spiser middag så bruker vi kniv og gaffel. Da stikker man gaffelen ned og skjærer med kniven. Hvis man skal spise suppe... Dette er en bolle. Da passer det fint hvis man har suppe. Suppe kan ikke være på en asjett. Suppe må være i en bolle fordi det renner masse. Når man spiser suppe så bruker man en skje. Da får man tak i maten veldig mye lettere. Hvis man spiser suppe, så går det ikke å bruke gaffel. Da renner maten igjennom hullene på gaffelen. Da er skje korrekt. Her har jeg litt vann. Vann er også rennende. Nå har vi litt vann i bollen. Vann i bollen. som du ser... Hvis dette var suppe, så får vi ikke spist suppen med gaffel. Det går ikke an. Men det går fint hvis man har en skje. Da får man tak i suppen hvis man har fast mat som ikke er rennende, ikke rennende mat... så kan Det være på en asjett. Dette er en asjett eller tallerken. Da kan man bruke kniv og gaffel og skjære maten. Ved siden av maten så pleier man å ha noe å drikke. Dette er et glass. Glass. Dette er en kopp. Kopp har håndtak. Så dette er en kopp. Og dette er et glass. Nå skal jeg tømme vann i glasset. Nå har vi en kopp uten vann, og vi har et glass med vann. Nå har jeg lyst til å tømme vann i koppen også. Så det er vann i glasset. Det er ikke vann i koppen, men nå skal jeg tømme vann i koppen. Nå har vi vann i glasset og i koppen. Så dette var litt om... skje gaffel kniv, asjett bolle kopp og glass Dette brukes for å spise mat, og dette til sammen - til sammen kalles bestikk. Dette er bestikk. Så hvis du tar alt sammen - bestikk. Jeg holder bestikket. Jeg holder en gaffel, en skje og en kniv, og nå legger jeg de bort. Nå tar jeg asjetten og legger den bort. Da har vi bare koppen og glasset igjen. Begge har vann i seg. Da legger vi glasset bort og koppen bort. Og det var slutten på denne episoden. Jeg håper du har synes det var gøy. Og så ses vi i neste episode. Ha det bra.",
   "gist": "w",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.10351966873706005
+  "src": "cc"
  },
  "d5JUJYqbZ-g": {
   "channel": "Norsk Tolk | NTN Skole",
@@ -64555,7 +65589,7 @@
  "sRpM-kzVCA8": {
   "channel": "Mikael's Norwegian Lessons",
   "lang": "no",
-  "checked": "2026-11-24T17:08:23+00:00",
+  "checked": "2026-12-01T02:25:38+00:00",
   "title": "Learn Norwegian with a Cat Story | Milo Explores the Apartment",
   "duration": 748,
   "published": "20260114",
@@ -64577,27 +65611,27 @@
     6
    ],
    [
-    "klarer",
-    "Så han klarer å hoppe opp på bordet.",
-    530,
-    539,
-    5.48,
-    5
-   ],
-   [
-    "tur",
-    "Så... Milo skal gå en tur i dag.",
-    115,
-    123,
-    5.24,
-    5
-   ],
-   [
     "sove",
     "Da legger han seg til for å sove der i 5 minutter.",
     213,
     223,
     4.86,
+    6
+   ],
+   [
+    "tror",
+    "Tror du Milo får lov til å sitte på bordet?",
+    380,
+    387,
+    5.51,
+    5
+   ],
+   [
+    "klarer",
+    "Så han klarer å hoppe opp på bordet.",
+    530,
+    539,
+    5.26,
     5
    ],
    [
@@ -64606,15 +65640,7 @@
     259,
     268,
     4.45,
-    10
-   ],
-   [
-    "kjøkkenet",
-    "kjøkkenet. Dette er kjøkkenet.",
-    319,
-    335,
-    4.52,
-    7
+    11
    ],
    [
     "hopper",
@@ -64625,11 +65651,35 @@
     7
    ],
    [
+    "fugler",
+    "Noen ganger så flyr det fugler.",
+    415,
+    421,
+    4.29,
+    6
+   ],
+   [
     "bordet",
     "på bordet. Tror du Milo får lov til å sitte på bordet?",
     376,
     387,
-    4.59,
+    4.63,
+    5
+   ],
+   [
+    "kjøkkenet",
+    "kjøkkenet. Dette er kjøkkenet.",
+    319,
+    335,
+    4.11,
+    7
+   ],
+   [
+    "gulvet",
+    "så han hopper ned på gulvet og går så videre i leiligheten.",
+    158,
+    172,
+    3.63,
     5
    ],
    [
@@ -64638,42 +65688,50 @@
     305,
     312,
     4.07,
-    2
+    4
    ],
    [
-    "stolen",
-    "Milo liker veldig godt denne stolen, så han har hoppet ned fra sofaen",
-    173,
-    185,
-    4.01,
-    2
-   ],
-   [
-    "planten",
-    "forbi planten. Dette er en plante.",
-    305,
-    312,
-    3.71,
-    2
-   ],
-   [
-    "kjøkkenbenken",
-    "Da pleier han å hoppe ned på gulvet og gå bort, hoppe opp på kjøkkenbenken.",
-    479,
-    489,
-    2.81,
-    2
+    "sofaen",
+    "Milo setter seg først på sofaen.",
+    130,
+    138,
+    3.74,
+    4
    ],
    [
     "kommoden",
     "Milo får ikke lov til å hoppe opp på kommoden,",
     259,
     268,
-    2.59,
-    2
+    2.38,
+    3
    ]
   ],
   "kx": [
+   [
+    "tur",
+    "Så... Milo skal gå en tur i dag.",
+    115,
+    123,
+    5.24,
+    5
+   ],
+   [
+    "sitte",
+    "Tror du Milo får lov til å sitte på bordet?",
+    380,
+    387,
+    5.09,
+    5
+   ],
+   [
+    "setter",
+    "Milo setter seg først på sofaen.",
+    130,
+    138,
+    5.43,
+    4
+   ],
    [
     "lov",
     "Milo får ikke lov til å hoppe opp på kommoden,",
@@ -64687,7 +65745,15 @@
     "liker videoen. Hei og velkommen. I dag skal vi snakke om katten Milo.",
     36,
     51,
-    5.67,
+    5.77,
+    3
+   ],
+   [
+    "egentlig",
+    "Egentlig ikke lov... men Milo har gjort det likevel.",
+    289,
+    300,
+    5.62,
     3
    ],
    [
@@ -64695,39 +65761,111 @@
     "Milo skal gå en tur rundt i leiligheten.",
     122,
     130,
-    4.42,
+    4.59,
     5
    ],
    [
-    "gulvet",
-    "så han hopper ned på gulvet og går så videre i leiligheten.",
-    158,
-    172,
-    4.35,
+    "sengen",
+    "Milo sitter nå på gulvet foran sengen.",
+    649,
+    657,
+    4.37,
     4
    ],
    [
-    "katten",
-    "liker videoen. Hei og velkommen. I dag skal vi snakke om katten Milo.",
-    36,
-    51,
-    4.18,
-    1
+    "minutter",
+    "Da legger han seg til for å sove der i 5 minutter.",
+    213,
+    223,
+    4.58,
+    3
    ],
    [
-    "vindu",
-    "Dette er et vindu. Der kan man se ut.",
-    407,
-    416,
-    4.13,
-    1
+    "beveger",
+    "Etter en stund hopper han ned og beveger seg så videre",
+    299,
+    306,
+    4.31,
+    3
    ],
    [
-    "treet",
-    "i treet utenfor. Dette skapet er veldig høyt oppe.",
-    510,
+    "katt",
+    "Så Milo er en katt, ikke en hund.",
+    52,
+    62,
+    4.22,
+    3
+   ],
+   [
+    "pleier",
+    "Da pleier han å hoppe ned på gulvet og gå bort, hoppe opp på kjøkkenbenken.",
+    479,
+    489,
+    4.76,
+    2
+   ],
+   [
+    "skapet",
+    "Dette skapet er veldig høyt oppe.",
+    516,
     522,
-    4.11,
+    4.17,
+    3
+   ],
+   [
+    "vinduet",
+    "vinduet på kjøkkenet. Og da blir Milo veldig interessert.",
+    468,
+    480,
+    4.13,
+    3
+   ],
+   [
+    "heter",
+    "Husker du hva dette heter for noe?",
+    343,
+    350,
+    4.02,
+    3
+   ],
+   [
+    "videre",
+    "så han hopper ned på gulvet og går så videre i leiligheten.",
+    158,
+    172,
+    3.81,
+    3
+   ],
+   [
+    "stolen",
+    "Milo liker veldig godt denne stolen, så han har hoppet ned fra sofaen",
+    173,
+    185,
+    4.18,
+    2
+   ],
+   [
+    "soverom",
+    "Så dette rommet er et soverom.",
+    641,
+    648,
+    3.79,
+    2
+   ],
+   [
+    "stua",
+    "Han var ikke i stua. Han var ikke på kjøkkenet",
+    674,
+    685,
+    3.56,
+    1
+   ],
+   [
+    "interessert",
+    "Og da blir Milo veldig interessert.",
+    473,
+    480,
+    3.49,
     1
    ],
    [
@@ -64739,27 +65877,29 @@
     1
    ],
    [
+    "katten",
+    "liker videoen. Hei og velkommen. I dag skal vi snakke om katten Milo.",
+    36,
+    51,
+    2.82,
+    1
+   ],
+   [
     "transkripsjon",
     "Der finner du også full transkripsjon. Tusen takk for at du ser på. Håper du",
     28,
     37,
     2.46,
     1
-   ],
-   [
-    "kommode",
-    "Dette er en TV. Dette er en kommode under TV-en.",
-    247,
-    259,
-    2.38,
-    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.02170767004341534,
+  "vocv": 2,
   "tx": "Hei. Hvis du har lyst til å støtte meg, kan du bli med på Patreon. Hvis du har lyst til å se begge tekster samtidig, norsk og engelsk, kan du gå til nettsiden min. Der kan du velge bare norsk eller begge tekster. Der finner du også full transkripsjon. Tusen takk for at du ser på. Håper du liker videoen. Hei og velkommen. I dag skal vi snakke om katten Milo. Så Milo er en katt, ikke en hund. Så Milo er en katt. Milo er ikke en hund. Katt. Så... Milo skal gå en tur i dag. Milo skal gå en tur rundt i leiligheten. Milo setter seg først på sofaen. Dette er sofaen. Milo sitter på venstre side av sofaen, men han har lyst til å bevege seg mer rundt i leiligheten, så han hopper ned på gulvet og går så videre i leiligheten. Milo liker veldig godt denne stolen, så han har hoppet ned fra sofaen og nå hopper han opp på stolen. Der liker Milo seg veldig godt. Og... etter å ha sittet der i ett minutt så blir Milo trøtt. Da legger han seg til for å sove der i 5 minutter. Etter å ha sovet i 5 minutter, så våkner Milo igjen. Og han har lyst til å gå rundt i leiligheten og se om det er noe mer å finne på. Dette er en TV. Dette er en kommode under TV-en. Milo får ikke lov til å hoppe opp på kommoden, men det er ingen mennesker rundt som kan fortelle han nei. Så Milo ser seg litt fram og tilbake og hopper opp på kommoden. Så det må vi være stille om... Egentlig ikke lov... men Milo har gjort det likevel. Etter en stund hopper han ned og beveger seg så videre forbi planten. Dette er en plante. Dette er også en plante. Og han går forbi planten og inn på kjøkkenet. Dette er kjøkkenet. Milo har tatt seg en tur inn på kjøkkenet. Husker du hva dette heter for noe? Hva heter dette? som Milo står på nå? det heter gulv. Så Milo står på gulvet. Milo tar seg en tur bortover og hopper opp på bordet. Tror du Milo får lov til å sitte på bordet? Egentlig ikke. Men det er ingen mennesker rundt som kan si nei. Så Milo setter seg på bordet. Dette er et vindu. Der kan man se ut. Noen ganger så flyr det fugler. En fugl. Og hvis man har flere... en fugl, to fugler. Noen ganger så flyr det fugler utenfor vinduet på kjøkkenet. Og da blir Milo veldig interessert. Da pleier han å hoppe ned på gulvet og gå bort, hoppe opp på kjøkkenbenken. Dette er kjøkkenet. Dette er kjøkkenbenken. Da pleier han å hoppe opp. og se ut vinduet. For det er veldig interessant for Milo og se på fuglene fly rundt og sette seg i treet utenfor. Dette skapet er veldig høyt oppe. Milo kan hoppe veldig høyt. Hoppe. Så han klarer å hoppe opp på bordet. Men da er spørsmålet mitt til deg, tror du Milo klarer å hoppe opp på dette skapet? Tror du Milo klarer det? Ja, det klarer Milo. Han klarer akkurat å komme seg opp på skapet. Milo er veldig flink til å hoppe, men akkurat som bordet så får egentlig ikke Milo lov til å sitte oppå der. Men det er ingen mennesker rundt, så Milo hopper noen ganger opp dit bare fordi han kan. Så etter en stund på kjøkkenet så hopper Milo ned og beveger seg videre. Milo har nå gått inn på soverommet. Så... dette kalles å sove. Så... sove. Så dette rommet er et soverom. Milo sitter nå på gulvet foran sengen. Han går stille til venstre for sengen og lurer på: hvor er eieren min tro? Han var ikke... Han var ikke i stua. Han var ikke på kjøkkenet og han er ikke her. Hvor er eieren min tro? Ja, kanskje han er ute og handler mat? Det setter Milo pris på. Men før Milo skal spise så har han lyst til å sove. Nå har han vært mye rundt i leiligheten, så nå har han lyst til å hoppe opp på sengen og legge seg til og sove. Nå har Milo vært masse på tur, så nå vil han kose seg i sengen fram til eieren hans kommer hjem. God natt, Milo.",
   "gist": "w",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.02170767004341534
+  "src": "cc"
  },
  "MG0-uL7-wyI": {
   "channel": "Erlend - Way 2 Norway",
@@ -65130,7 +66270,7 @@
  "7bibK8h9hPE": {
   "channel": "Ola Norwegian",
   "lang": "no",
-  "checked": "2026-11-24T18:38:05+00:00",
+  "checked": "2026-12-01T02:32:34+00:00",
   "title": "Norwegian dialogue about excessive car infrastructure | Intermediate listening practice",
   "duration": 1162,
   "published": "20250122",
@@ -65149,7 +66289,15 @@
     60,
     68,
     5.6,
-    43
+    49
+   ],
+   [
+    "bil",
+    "samfunnet på en måte der hvor alle har hver sin bil og skal komme seg rundt",
+    32,
+    39,
+    5.26,
+    40
    ],
    [
     "måte",
@@ -65157,7 +66305,7 @@
     32,
     39,
     5.48,
-    21
+    25
    ],
    [
     "liksom",
@@ -65168,28 +66316,182 @@
     18
    ],
    [
-    "bil",
-    "samfunnet på en måte der hvor alle har hver sin bil og skal komme seg rundt",
-    32,
-    39,
-    5.26,
-    16
+    "sant",
+    "Jeg tror at, ikke sant... Nå er vi på Nesodden.",
+    143,
+    151,
+    4.27,
+    15
    ],
    [
-    "sånne",
-    "Kiwi og Rema, og du har liksom et par sånne. Kanskje det vil ha skjedd uansett;",
-    247,
-    254,
-    4.74,
-    6
+    "hele",
+    "jeg er ikke fan av at vi har tenkt at vi kan organisere hele",
+    27,
+    33,
+    4.78,
+    11
    ],
+   [
+    "butikken",
+    "butikken vi kjøpte mat i. Det var det. Og så kjørte vi tilbake igjen i vår",
+    364,
+    371,
+    4.72,
+    8
+   ],
+   [
+    "mener",
+    "-I hvert fall den kjøpesenter-kulturen, da. Det mener jeg... Det er",
+    268,
+    274,
+    4.37,
+    7
+   ],
+   [
+    "bygning",
+    "eller en hytte ... type lite sted å bo i. Liten bygning å bo i.",
+    340,
+    348,
+    4.13,
+    4
+   ],
+   [
+    "urban",
+    "urban spredning, da. Sånn halv-urban spredning",
+    669,
+    674,
+    3.87,
+    4
+   ],
+   [
+    "trikk",
+    "drive kollektivtransport, det var en bra business. Å drive trikk kunne du",
+    454,
+    463,
+    3.86,
+    4
+   ],
+   [
+    "teknologisk",
+    "dette sånn... en uunngåelig utvikling av teknologisk fremgang egentlig?",
+    537,
+    547,
+    3.79,
+    4
+   ],
+   [
+    "isolert",
+    "hvor alle gjør egentlig bare det som gir mening for seg selv isolert sett. Isolert sett",
+    521,
+    528,
+    3.52,
+    4
+   ],
+   [
+    "penger",
+    "tjene penger på, og det ga mening økonomisk, men når folk begynte å få sine",
+    462,
+    469,
+    3.44,
+    4
+   ],
+   [
+    "sentralisering",
+    "sentralisering. Og det gjør ting veldig... Ja, kanskje det ville skjedd",
+    229,
+    239,
+    3.11,
+    3
+   ],
+   [
+    "interaksjon",
+    "tilfeldigheter som jeg tror samfunnet egentlig trenger. -Og menneskelig interaksjon og samhold generelt.",
+    382,
+    387,
+    3.25,
+    2
+   ],
+   [
+    "interagerer",
+    "Interagerer ikke med noen; interagerer ikke med samfunnet i det hele tatt; vi",
+    347,
+    353,
+    2.3,
+    5
+   ],
+   [
+    "kollektivtilbud",
+    "-Det er det, og og det er bra kollektivtilbud og sånne ting, så vi er",
+    829,
+    835,
+    2.86,
+    3
+   ],
+   [
+    "revet",
+    "USA ble bygget på tog. USA ble revet ned på grunn av bilen. Hvis du ser",
+    609,
+    618,
+    2.83,
+    3
+   ],
+   [
+    "parkeringshus",
+    "hvor mye av det som blir brukt på å lage parkeringshus",
+    864,
+    870,
+    2.97,
+    2
+   ]
+  ],
+  "kx": [
    [
     "byer",
     "bilder av før og etter i byer i USA, så er det liksom... så ser du flotte",
     617,
     625,
-    4.7,
-    5
+    5.2,
+    11
+   ],
+   [
+    "kjøre",
+    "bilen sin, kjøre dit, kjøpe det de skal ha, kjøre hjem igjen. Men det er en",
+    187,
+    194,
+    5.23,
+    9
+   ],
+   [
+    "kommer",
+    "setter deg i en lenestol, og så bare kommer du frem til der hvor du skal uten",
+    410,
+    417,
+    5.74,
+    8
+   ],
+   [
+    "sted",
+    "kjøpesenter hvor alt... Du har alt... -Alt er samlet ett sted. -Alt er samlet, og så kan folk ta",
+    182,
+    188,
+    5.48,
+    8
+   ],
+   [
+    "tenker",
+    "- Tenker du sånn isteden for å da kjenne hvem som er slakteren, hvem som er",
+    201,
+    209,
+    5.41,
+    8
+   ],
+   [
+    "altså",
+    "er det ille nok til at... Altså, i Oslo, da, hvor jeg bor, så er",
+    90,
+    98,
+    5.52,
+    7
    ],
    [
     "overalt",
@@ -65200,84 +66502,140 @@
     5
    ],
    [
-    "butikker",
-    "små butikker og alle mulige businesser, da, rundt omkring på Nesodden. Melkebutikk,",
-    162,
-    170,
-    4.64,
-    4
+    "trenger",
+    "minst av alt trenger bil. Likevel så er alle gatene tapetsert",
+    116,
+    124,
+    4.39,
+    5
+   ],
+   [
+    "infrastruktur",
+    "er på en måte bare bil-infrastruktur nesten ... sånn jeg ser det, da.",
+    60,
+    68,
+    4.34,
+    5
    ],
    [
     "leide",
     "- Sørvestlandet. -Og vi skulle surfe, og vi leide en bil",
     309,
     319,
-    3.87,
+    4.54,
     4
    ],
    [
-    "urban",
-    "urban spredning, da. Sånn halv-urban spredning",
-    669,
-    674,
-    3.87,
+    "fordeler",
+    "Ikke sant, hvis du bodde i by - da hadde du noen fordeler. Hvis du bodde på landet, så",
+    1043,
+    1048,
+    4.73,
     3
    ],
    [
-    "teknologisk",
-    "dette sånn... en uunngåelig utvikling av teknologisk fremgang egentlig?",
-    537,
-    547,
-    3.79,
+    "amerikansk",
+    "koster veldig mye. Og Strong Towns er en amerikansk tenketank som har",
+    704,
+    713,
+    4.7,
     3
    ],
    [
-    "bygning",
-    "eller en hytte ... type lite sted å bo i. Liten bygning å bo i.",
-    340,
-    348,
-    4.13,
-    2
+    "kjøpesenter",
+    "kjøpesenter hvor alt... Du har alt... -Alt er samlet ett sted. -Alt er samlet, og så kan folk ta",
+    182,
+    188,
+    3.84,
+    3
+   ],
+   [
+    "vidt",
+    "Så vidt jeg har skjønt, da; jeg er ikke så veldig involvert i dette... eller, jeg er ikke",
+    934,
+    938,
+    3.81,
+    3
    ],
    [
     "parkeringsplasser",
     "Du har ekstremt som i USA, ja. Der er jo bare... Alt er jo parkeringsplasser og",
     71,
     79,
-    3.58,
+    3.79,
     3
    ],
    [
-    "praten",
-    "-Sykl. Sykl! - Det er alltid vanskelig i imperativ, det verbet. Men OK! Ja, takk for praten!",
-    1139,
-    1147,
-    3.33,
-    3
-   ],
-   [
-    "isolerte",
-    "satt inne i den isolerte metallboksen, kom oss dit. Vi interagerte med han vi leide",
-    352,
-    359,
-    3.58,
+    "innbyggere",
+    "det 600 000 innbyggere, 700 000 innbyggere eller noe sånn, og 400 000",
+    97,
+    104,
+    4.06,
     2
    ],
    [
-    "pakka",
-    "fører til sentralisering? Eller er det forurensning? Eller er det liksom hele pakka på en måte?",
-    426,
-    432,
-    3.38,
+    "organisere",
+    "jeg er ikke fan av at vi har tenkt at vi kan organisere hele",
+    27,
+    33,
+    4.04,
     2
    ],
    [
-    "kollektivtilbud",
-    "-Det er det, og og det er bra kollektivtilbud og sånne ting, så vi er",
-    829,
-    835,
-    2.86,
+    "tunnel",
+    "person nå har på en måte en sånn tunnel mellom der hvor de bor og der",
+    397,
+    403,
+    4.04,
     2
+   ],
+   [
+    "villmark",
+    "vi bare gjennom villmark, som det var helt åpenbart at for noen år",
+    324,
+    330,
+    3.04,
+    2
+   ],
+   [
+    "quo",
+    "status quo-bias, kanskje... At du bare tror at ting er som de er som de er fordi",
+    980,
+    987,
+    3.59,
+    1
+   ],
+   [
+    "produktiv",
+    "det gjør at man på en måte får vært mer produktiv, Ikke sant. Men det er jo ikke",
+    1022,
+    1027,
+    3.57,
+    1
+   ],
+   [
+    "uunngåelig",
+    "dette sånn... en uunngåelig utvikling av teknologisk fremgang egentlig?",
+    537,
+    547,
+    3.56,
+    1
+   ],
+   [
+    "aspekt",
+    "liksom han som selger melk, kjenne bakeren... -Det er et aspekt ja.",
+    208,
+    213,
+    3.55,
+    1
+   ],
+   [
+    "surfe",
+    "- Sørvestlandet. -Og vi skulle surfe, og vi leide en bil",
+    309,
+    319,
+    3.49,
+    1
    ],
    [
     "ponzi",
@@ -65296,106 +66654,50 @@
     2
    ],
    [
-    "interagerer",
-    "Interagerer ikke med noen; interagerer ikke med samfunnet i det hele tatt; vi",
-    347,
-    353,
-    2.26,
-    2
-   ]
-  ],
-  "kx": [
-   [
-    "sant",
-    "Jeg tror at, ikke sant... Nå er vi på Nesodden.",
-    143,
-    151,
-    5.17,
-    15
-   ],
-   [
-    "biler",
-    "veldig opptatt av, for du er nemlig ikke noen stor fan av biler? -Nei, eller",
-    21,
-    28,
-    4.94,
-    14
-   ],
-   [
-    "byene",
-    "De har bulldosert hele nabolag for å lage enorme veier inn til byene, ikke sant",
-    637,
-    644,
-    4.49,
-    4
-   ],
-   [
-    "infrastruktur",
-    "er på en måte bare bil-infrastruktur nesten ... sånn jeg ser det, da.",
-    60,
-    68,
-    4.34,
-    4
-   ],
-   [
-    "isolert",
-    "hvor alle gjør egentlig bare det som gir mening for seg selv isolert sett. Isolert sett",
-    521,
-    528,
-    4.1,
-    2
-   ],
-   [
-    "organisere",
-    "jeg er ikke fan av at vi har tenkt at vi kan organisere hele",
-    27,
-    33,
-    4.04,
-    2
-   ],
-   [
-    "interaksjon",
-    "tilfeldigheter som jeg tror samfunnet egentlig trenger. -Og menneskelig interaksjon og samhold generelt.",
-    382,
-    387,
-    3.25,
-    2
-   ],
-   [
-    "sentralisering",
-    "sentralisering. Og det gjør ting veldig... Ja, kanskje det ville skjedd",
-    229,
-    239,
-    3.11,
-    2
-   ],
-   [
-    "parkeringshus",
-    "hvor mye av det som blir brukt på å lage parkeringshus",
-    864,
-    870,
-    2.97,
+    "anekdote",
+    "anekdote, da, for eksempel: Jeg og noen kompiser, vi dro til Jæren på",
+    298,
+    305,
+    2.82,
     1
    ],
    [
-    "utveksler",
-    "mennesker møtes og diskuterer - altså utveksler ideer. Og det gjorde man lenge",
-    594,
-    601,
-    2.95,
+    "insentivet",
+    "øker insentivet for for å ha egen bil, som igjen gjør at kollektivtilbudet",
+    496,
+    504,
+    2.77,
+    1
+   ],
+   [
+    "skalerer",
+    "omkring i verden på den måten fordi det skalerer veldig dårlig.",
+    38,
+    45,
+    2.75,
+    1
+   ],
+   [
+    "utkanten",
+    "at man har liksom tenkt at alle skal kunne ha hvert sitt hus i utkanten av",
+    657,
+    664,
+    2.74,
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.05308734939759036,
+  "vocv": 2,
   "tx": "Hei hei, alle sammen! Velkommen til en video hvor jeg her skal prate om et litt avansert tema med min kamerat Samuel her. Vi skal prate om et tema som du er veldig opptatt av, for du er nemlig ikke noen stor fan av biler? -Nei, eller jeg er ikke fan av at vi har tenkt at vi kan organisere hele samfunnet på en måte der hvor alle har hver sin bil og skal komme seg rundt omkring i verden på den måten fordi det skalerer veldig dårlig. Og det ser vi jo. Og for meg... Det er veldig rart at vi har latt det skje. Men nå... Vi har jo endt opp med en verden nå hvor det er biler overalt. Hele … på bekostning av, både kulturelt, men òg økonomisk. Jeg tror at, ikke sant... Nå er vi på Nesodden. Her er det... Det er jo ikke en by, men det er et - Hva skal man kalle det - et tettsted kanskje. For 100 år siden så var det fullt av små butikker og alle mulige businesser, da, rundt omkring på Nesodden. Melkebutikk, ikke sant, og alt sånn. Men det finnes ikke lenger, og grunnen til det er at når folk har biler, så gir det mye mer økonomisk mening å bare ta et stort kjøpesenter hvor alt... Du har alt... -Alt er samlet ett sted. -Alt er samlet, og så kan folk ta bilen sin, kjøre dit, kjøpe … sentraliseringen. -I hvert fall den kjøpesenter-kulturen, da. Det mener jeg... Det er kun på grunn av bilen. Det ville ikke gitt mening... - Det var jo kanskje ikke kjøpesenteret sånn i år 1850. Nei, fordi folk kunne ikke bære med seg ting... Det var ikke noe vits å ha et sted hvor du skaffet alt. Du skaffet de tingene du trengte på det lokale stedet, og så var det gøy når noen kanskje kom hjem med noen ting fra en by et annet sted, ikke sant. Nå er det sånn ... en annen anekdote, da, for eksempel: Jeg og noen kompiser, vi dro til Jæren på Vestlandet i Norge. Ja, kanskje Sørvestlandet? - … generelt. -Ja, menneskelig interaksjon generelt. Så, det er en en sånn ting som skjer, da, at på en måte hver eneste person nå har på en måte en sånn tunnel mellom der hvor de bor og der hvor de skal fordi liksom bilen er som en sånn... Du går jo bare... Du bare setter deg i en lenestol, og så bare kommer du frem til der hvor du skal uten å på en måte, ja, interagere med samfunnet rundt. Så det er liksom litt som en tunnel. -Men hva er liksom det største problemet sånn som du ser det? At det fører til sentralisering? Eller er det forurensning? Eller er det liksom hele pakka på en måte? -Det … en veldig sånn selvforsterkende effekt og som gjør at... Ja, til slutt så ender man opp... Det er litt sånn \"almuens tragedie\"-problem hvor alle gjør egentlig bare det som gir mening for seg selv isolert sett. Isolert sett så er det jo digg å ha bil. Det er veldig praktisk og alt sånn, men når alle gjør det, så blir samlet sett... så blir effekten veldig negativ, da. -Men er ikke dette sånn... en uunngåelig utvikling av teknologisk fremgang egentlig? -Nei, absolutt ikke. Eller mener du at det på en måte har skjedd noe her som kunne vært annerledes? -Ja, i Nederland, i Amsterdam så har du … Og så ser du at de har revet dem for å lage parkeringsplasser. De har revet bygninger. De har... De har bulldosert hele nabolag for å lage enorme veier inn til byene, ikke sant Og det som også er, er at det er en veldig uøkonomisk måte å å bygge samfunnet på fordi det man har gjort, er at man har liksom tenkt at alle skal kunne ha hvert sitt hus i utkanten av byen og sånn, og så skal man kunne kjøre bil inn til jobben. Men da får du en sånn urban spredning, da. Sånn halv-urban spredning for det er jo ikke egentlig urbant. Men man kaller det \"urban sprawl\" på engelsk. Og det gjør at byene … koste mer enn den initielle inntjeningen, så de må selge mer. Så det blir som et sånt ponzi scheme der hvor de må på en måte... De må få inn nye penger for å kunne betale tilbake eller for å dekke kostnadene ved det gamle de har allerede solgt. Og de mener at det er det som ruinerer amerikanske byer, da. Og i Norge så har vi jo åpenbart ikke den samme utviklingen, men vi har vi har nok noe som ligner litt. -Litt tendenser, kanskje. Ja, ja. Men vi har ikke helt det samme på grunn av andre lover med... når det kommer til liksom butikker og sånn i nærheten, da. Så her er det ikke sånn at … nå som... Altså gitt dagens forutsetninger, da - hva skal vi ... hva bør vi gjøre fra nå hvis du kunne liksom være president eller leder for videre utvikling av byer i Norge? Hva ville du gjort? -Jeg ville gjort det som de grønne (MdG), som styrte Oslo i åtte år, frem til ganske nylig, har gjort. Som er å legge mer til rette for sykkel og kollektivtilbud, få bilene ut av byene og bygge tettere. Ja, gjøre sånn som... -Bygge mer i høyden? ----Mer i høyden, ja. Gjøre sånn... Og det er mange byer som har begynt med det, ikke sant. Paris og sånne ting har jo lært av Oslo, faktisk. Det har vært … er at det er ingen økonomisk gevinst ved at en person kommer seg hjemmefra til kontoret sitt i bil. Det er ingenting som ikke kunne... Det er ingenting ved det som krever bil... at en person liksom er på et kontor eller... Og det er jo ikke engang sånn at vi... det som er - folk tenker at biler gjør at vi på en måte kommer oss fortere til arbeidet og at det gjør at man på en måte får vært mer produktiv, Ikke sant. Men det er jo ikke det egentlig. Det biler har gjort, er at vi har begynt å bo annerledes. Nå er det sånn at vi ... før så pleide det å være en en... en akseptert, eller hva … så vi har liksom... Vi har funnet... Vi fant masse, masse energi i bakken for om lag 100 år siden, og det har vi brent opp på å bare flytte metallbokser frem og tilbake, og det ser vi konsekvensen av nå, da. Så det er den dummeste måten å organisere verden på, da, mener jeg. -Ja, OK så moralen er: Bygg mer kollektivt? Legg mer opp til sykkel? -Sykl. Sykl! - Det er alltid vanskelig i imperativ, det verbet. Men OK! Ja, takk for praten! Betraktninger til ettertanke. Så, håper du har funnet det interessant å høre på oss om denne litt mer politiske saken. OK, så takk for praten. -Takk for praten!",
   "gist": "s",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.05008787346221441
+  "src": "cc"
  },
  "vATbaJZgByI": {
   "channel": "Norwegian Connect",
   "lang": "no",
-  "checked": "2026-11-24T18:23:43+00:00",
+  "checked": "2026-12-01T02:23:10+00:00",
   "title": "Learn Norwegian with Real Life Conversation (A1-A2) | Norwegian Connect",
   "duration": 1389,
   "published": "20251228",
@@ -65429,15 +66731,15 @@
     "Enig. Jeg liker å pynte treet med rødt og gull.",
     255,
     263,
-    5.67,
+    5.77,
     8
    ],
    [
-    "hyggelig",
+    "kom",
     "Hei! Så hyggelig at dere kom!",
     21,
     28,
-    5.1,
+    5.74,
     8
    ],
    [
@@ -65454,55 +66756,55 @@
     371,
     378,
     4.74,
-    7
+    9
    ],
    [
-    "brus",
-    "Du har til og med laget brus med frukt!",
-    94,
-    99,
-    4.21,
-    5
+    "helt",
+    "Oi, den ser helt nydelig ut.",
+    70,
+    75,
+    4.78,
+    6
    ],
    [
-    "sol",
-    "Å, jeg elsker Italia! Pasta, sol og is!",
-    444,
-    453,
-    4.49,
-    4
+    "håper",
+    "Jeg håper den smaker like godt som den ser ut.",
+    74,
+    81,
+    4.68,
+    6
    ],
    [
-    "fjellene",
-    "Wow, ja. Og fjellene bak – utrolig vakkert.",
-    945,
-    954,
-    4.16,
-    2
+    "hytter",
+    "Her er et tips: spør folk om turer eller hytter.",
+    606,
+    612,
+    4.09,
+    3
    ],
    [
-    "studerer",
-    "Jeg studerer design. Jeg elsker å tegne og reise.",
-    423,
-    431,
-    4.14,
-    2
+    "pølse",
+    "Hehe, bare vær avslappet og ta en pølse eller brus.",
+    580,
+    587,
+    3.89,
+    3
    ],
    [
-    "fisker",
-    "Perfekt. Hva fisker vi etter i dag?",
-    711,
-    718,
-    4.11,
-    2
+    "pyntet",
+    "Wow, du har pyntet fint her!",
+    47,
+    53,
+    3.88,
+    3
    ],
    [
-    "utsikten",
-    "Men utsikten blir bedre for hvert steg.",
-    933,
-    939,
-    4.11,
-    2
+    "campingen",
+    "Hehe, ja. Hvor langt er det til campingen?",
+    1090,
+    1098,
+    3.61,
+    3
    ],
    [
     "grille",
@@ -65510,7 +66812,15 @@
     818,
     825,
     3.52,
-    3
+    5
+   ],
+   [
+    "vannet",
+    "Mest ørret her i vannet. Åh, jeg håper jeg får én!",
+    717,
+    725,
+    3.21,
+    4
    ],
    [
     "snacks",
@@ -65518,72 +66828,6 @@
     87,
     95,
     3.58,
-    2
-   ],
-   [
-    "gavene",
-    "Jeg tviler ikke. Skal jeg sette gavene på bordet?",
-    80,
-    87,
-    3.41,
-    2
-   ],
-   [
-    "pyntet",
-    "Wow, du har pyntet fint her!",
-    47,
-    53,
-    3.36,
-    2
-   ]
-  ],
-  "kx": [
-   [
-    "fint",
-    "Wow, du har pyntet fint her!",
-    47,
-    53,
-    5.5,
-    7
-   ],
-   [
-    "elsker",
-    "Ja, takk! Et stort stykke, jeg elsker sjokolade.",
-    153,
-    162,
-    5.37,
-    7
-   ],
-   [
-    "rolig",
-    "Takk, jeg liker å komme hit – god kaffe og rolig stemning.",
-    371,
-    378,
-    4.78,
-    3
-   ],
-   [
-    "date",
-    "❤️ Gå på date Hei! Er det du som er Erik?",
-    350,
-    360,
-    4.48,
-    3
-   ],
-   [
-    "avslutning",
-    "Hehe, det høres ut som en perfekt avslutning.",
-    1043,
-    1052,
-    4.04,
-    2
-   ],
-   [
-    "bestiller",
-    "Samme her. Jeg bestiller. (han bestiller og kommer tilbake)",
-    392,
-    403,
-    4.04,
     2
    ],
    [
@@ -65595,6 +66839,168 @@
     2
    ],
    [
+    "brus",
+    "Du har til og med laget brus med frukt!",
+    94,
+    99,
+    2.92,
+    5
+   ],
+   [
+    "turer",
+    "Så du liker kaffe og turer – du må være veldig norsk.",
+    455,
+    462,
+    2.93,
+    3
+   ]
+  ],
+  "kx": [
+   [
+    "hyggelig",
+    "Hei! Så hyggelig at dere kom!",
+    21,
+    28,
+    5.1,
+    8
+   ],
+   [
+    "elsker",
+    "Ja, takk! Et stort stykke, jeg elsker sjokolade.",
+    153,
+    162,
+    5.37,
+    7
+   ],
+   [
+    "fint",
+    "Wow, du har pyntet fint her!",
+    47,
+    53,
+    5.21,
+    7
+   ],
+   [
+    "allerede",
+    "Jeg også. Har du pyntet hjemme allerede?",
+    221,
+    228,
+    5.54,
+    6
+   ],
+   [
+    "enig",
+    "Enig. Jeg liker å pynte treet med rødt og gull.",
+    255,
+    263,
+    5.36,
+    6
+   ],
+   [
+    "etterpå",
+    "Det merkes. Vil du danse etterpå?",
+    666,
+    673,
+    4.9,
+    6
+   ],
+   [
+    "rolig",
+    "Takk, jeg liker å komme hit – god kaffe og rolig stemning.",
+    371,
+    378,
+    4.78,
+    4
+   ],
+   [
+    "gavene",
+    "Jeg tviler ikke. Skal jeg sette gavene på bordet?",
+    80,
+    87,
+    4.63,
+    4
+   ],
+   [
+    "sol",
+    "Å, jeg elsker Italia! Pasta, sol og is!",
+    444,
+    453,
+    4.49,
+    4
+   ],
+   [
+    "feire",
+    "Feire bursdag. Hei! Så hyggelig at dere kom!",
+    17,
+    28,
+    4.44,
+    4
+   ],
+   [
+    "senere",
+    "(senere) Skal vi synge før jeg blåser ut lysene?",
+    107,
+    116,
+    4.25,
+    4
+   ],
+   [
+    "frisk",
+    "Ja, fjelllufta er frisk! Men sola kommer nå.",
+    876,
+    884,
+    4.68,
+    3
+   ],
+   [
+    "bursdag",
+    "Feire bursdag. Hei! Så hyggelig at dere kom!",
+    17,
+    28,
+    4.12,
+    2
+   ],
+   [
+    "blåser",
+    "Skal vi synge før jeg blåser ut lysene?",
+    110,
+    116,
+    4.08,
+    2
+   ],
+   [
+    "avslutning",
+    "Hehe, det høres ut som en perfekt avslutning.",
+    1043,
+    1052,
+    4.04,
+    2
+   ],
+   [
+    "bratt",
+    "Cirka to timer opp, men det er bratt i starten.",
+    918,
+    925,
+    3.99,
+    2
+   ],
+   [
+    "bade",
+    "Samme her. Vi kan bade i elva også.",
+    1119,
+    1127,
+    3.96,
+    2
+   ],
+   [
+    "lukten",
+    "Ekte, selvfølgelig. Lukten er halve gleden.",
+    248,
+    256,
+    3.95,
+    2
+   ],
+   [
     "fjelltur",
     "🏔️ Gå på fjelltur God morgen! Sov du godt?",
     860,
@@ -65603,27 +67009,51 @@
     2
    ],
    [
+    "kakao",
+    "Enig. Nå er jeg klar for vafler og kakao etterpå.",
+    1035,
+    1044,
+    3.58,
+    1
+   ],
+   [
+    "vafler",
+    "Enig. Nå er jeg klar for vafler og kakao etterpå.",
+    1035,
+    1044,
+    3.58,
+    1
+   ],
+   [
+    "napp",
+    "Åh! Jeg tror jeg fikk napp!",
+    793,
+    799,
+    3.55,
+    1
+   ],
+   [
+    "biten",
+    "Hehe, takk. Skal vi gå siste biten til toppen?",
+    1003,
+    1011,
+    3.54,
+    1
+   ],
+   [
+    "potetgull",
+    "Her, potetgull og brus. Takk. Det er faktisk veldig hyggelig her.",
+    629,
+    641,
+    3.53,
+    1
+   ],
+   [
     "fyrstikker",
     "Perfekt. Har du også fyrstikker? Ja, og jeg tok med litt ved fra hjemme.",
     1067,
     1078,
     2.98,
-    1
-   ],
-   [
-    "pølsene",
-    "Pass på pølsene, de blir fort brent.",
-    1294,
-    1300,
-    2.98,
-    1
-   ],
-   [
-    "iskaldt",
-    "Tørr du? Det er sikkert iskaldt!",
-    1126,
-    1133,
-    2.97,
     1
    ],
    [
@@ -65643,24 +67073,42 @@
     1
    ],
    [
-    "pepperkaker",
+    "julelys",
     "Jeg elsker julelys, pepperkaker og alt det der.",
     215,
     222,
-    2.78,
+    2.73,
+    1
+   ],
+   [
+    "snart",
+    "Snart et år. Språket ditt er allerede kjempebra!",
+    653,
+    662,
+    2.72,
+    1
+   ],
+   [
+    "hjemmelaget",
+    "Sjokoladekake med bringebær. Hjemmelaget! Oi, den ser helt nydelig ut.",
+    63,
+    75,
+    2.68,
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.07377049180327869,
+  "vocv": 2,
   "tx": "“Hei alle sammen, velkommen til Norwegian Connect! I dag lærer vi norsk gjennom ekte, naturlige samtaler fra hverdagen. La oss starte!” Feire bursdag. Hei! Så hyggelig at dere kom! Gratulerer med dagen, Emma! Gratulerer! Her er en liten gave. Åh, tusen takk! Så snilt av dere. Kom inn, kom inn! Wow, du har pyntet fint her! Hehe, jeg prøvde! Litt ballonger og kake må til. Hva slags kake er det? Sjokoladekake med bringebær. Hjemmelaget! Oi, den ser helt nydelig ut. Jeg håper den smaker like godt som den ser ut. Jeg tviler ikke. Skal jeg sette gavene på bordet? Ja, takk. Dere kan ta litt snacks … Klassisk. Hehe. Skal jeg skjære kake? Ja, takk! Et stort stykke, jeg elsker sjokolade. Jeg også. Dette er den beste bursdagen på lenge. Så hyggelig å høre! Jeg er glad dere kom. Selvfølgelig! Venner feirer sammen. Skål for bursdagsbarnet! Skål! 🥂 🎄 Feire jul Hei, gleder du deg til jul? Ja, veldig! Det er den beste tiden på året. Hehe, du høres ut som et barn igjen. Jeg vet! Jeg elsker julelys, pepperkaker og alt det der. Jeg også. Har du pyntet hjemme allerede? Ja, jeg satte opp juletreet i helga. Allerede? Det er jo bare begynnelsen av desember! Hehe, jeg kunne ikke vente. Har du … gaver om kvelden. Akkurat som oss! Julen handler om familie og god mat. Ja, og litt stress. Hehe, sant! Gavene, maten, alt skal være perfekt. Men det blir alltid hyggelig til slutt. Ja. Hva skal du gjøre i år? Reise til foreldrene mine i Trondheim. Så fint. Jeg skal feire i Bergen i år. Da får vi håpe på hvit jul! Ja, det er ikke det samme uten snø. Helt enig. God jul på forskudd, da! God jul, Kari! 🎅 ❤️ Gå på date Hei! Er det du som er Erik? Hei, ja, hyggelig å møte deg! I like måte. Så fint sted du valgte. Takk, jeg liker å komme hit – god kaffe og rolig stemning. Perfekt for en første … – der har vi noe til felles! Ja? Hvor har du vært? Jeg var i Italia i sommer. Å, jeg elsker Italia! Pasta, sol og is! Ja, og god kaffe. Så du liker kaffe og turer – du må være veldig norsk. Hehe, kanskje litt for norsk. Jeg synes det er fint. (kaffen kommer) Så, liker du å gå ut mye? Litt, men jeg liker også rolige kvelder hjemme. Samme her. Jeg er ikke så glad i store fester. Da passer vi bra sammen, hehe. Ja, det virker sånn. Skal vi gå en tur etter kaffen? Gjerne! Det er sol ute. Perfekt. Kanskje vi finner en park i nærheten. Det høres koselig ut. Dette var faktisk en veldig hyggelig date. … på en norsk fest? Nei, men jeg lærer fortsatt hvordan man gjør det her. Hehe, bare vær avslappet og ta en pølse eller brus. Hehe, jeg ser det. Mange står og snakker om været. Ja, det er den norske isbryteren. Jeg må øve på small talk. Det går bra. Her er et tips: spør folk om turer eller hytter. Hytter? Ja, alle nordmenn elsker å snakke om hytta. Haha, godt å vite. Skal jeg hente litt snacks? Gjerne! Her, potetgull og brus. Takk. Det er faktisk veldig hyggelig her. Ja, folk blir alltid mer pratsomme etter litt tid. Hehe, jeg merker det. Hvor lenge har du bodd i Norge? Snart et år. Språket … Jeg har to stenger – én til deg. Perfekt. Hva fisker vi etter i dag? Mest ørret her i vannet. Åh, jeg håper jeg får én! Det håper jeg også. Først må vi sette mark på kroken. Æsj! Den beveger seg jo! Haha, du venner deg til det. Vi får se. Sånn, nå kaster du ut – hold stanga sånn. Ok… kaster – wow, det gikk langt! Bra! Nå venter vi. Hvor lenge? Tålmodighet er viktig når man fisker. Hehe, det blir vanskelig for meg. Du får nyte stillheten. Hør – ingen biler, bare natur. Det er faktisk veldig fredelig. Ja, jeg liker å fiske for å slappe av. (etter en stund) Åh! Jeg tror jeg fikk napp! Dra inn! … Vi må gjøre det igjen en dag. Ja, helt klart! 🏔️ Gå på fjelltur God morgen! Sov du godt? Ja, ganske bra, men det var kaldt i natt. Ja, fjelllufta er frisk! Men sola kommer nå. Flott. Er du klar for dagens tur? Ja! Jeg har kart, vann og nistepakke. Perfekt. Jeg tok med appelsiner og sjokolade. Nam! Skal vi følge den røde stien? Ja, den går opp til utsiktspunktet. Hvor lang tid tar det? Cirka to timer opp, men det er bratt i starten. Det går fint, jeg trenger litt trening. Puh! Bratt ja. Men utsikten blir bedre for hvert steg. Se! Der nede er vannet vi badet i i går. Wow, ja. Og … i fjor. Du virker som en proff allerede. Hehe, takk. Skal vi gå siste biten til toppen? Ja, la oss gjøre det. (på toppen) For en utsikt! Jeg må ta bilde. Ta ett av oss begge! Smil! Ferdig. Dette var verdt hver meter. Enig. Nå er jeg klar for vafler og kakao etterpå. Hehe, det høres ut som en perfekt avslutning. 🏕️ Dra på camping Hei, er du klar for campingturen? Ja! Jeg pakket telt, sovepose og grill. Perfekt. Har du også fyrstikker? Ja, og jeg tok med litt ved fra hjemme. Supert. Jeg tok med mat og kaffe. Fantastisk. Vi må ha kaffe på tur! Hehe, ja. Hvor langt er det til campingen? … på campingen) Åh, se på utsikten! For et sted! Ja, fjellene og vannet – helt stille her. Jeg kjenner meg så rolig. Det er derfor nordmenn elsker naturen. Ja, og det lukter så friskt. Skal vi sette opp teltet? Ja. Hvilken side skal vi ha døra på? Mot vannet, selvfølgelig! Hehe, bra valg. (etterpå) Ferdig! Ikke verst. Vi er et bra team. Skal vi tenne bål nå? Ja, men ikke for nært trærne. Jeg henter vann i tilfelle. Bra. Jeg tar fram grillpølsene! Åh, det lukter allerede godt. Dette er livet! Ja. Ingen stress, bare natur og god mat. Og kaffe etterpå! Selvfølgelig. 🍖 Grille i parken Hei … sulten allerede. Grillen er klar. Pass på pølsene, de blir fort brent. Hehe, du er alltid grillmester. Jeg tar rollen seriøst! Hva drikker dere? Jeg har brus og litt saft. Brus for meg, takk. Samme her. Åh, hør på fuglene! Så hyggelig stemning. Ja, og folk spiller volleyball der borte. Vi kan bli med etterpå. God idé! Men først – mat! (senere) Disse burgerne ble faktisk veldig gode. Ja, saftige! Jeg elsker å grille ute. Det er noe spesielt med lukten av grill. Enig. Skal vi ta is etterpå? Ja, det er en kiosk rett ved parken. Perfekt avslutning på dagen! Dette må vi gjøre oftere. Helt enig. ❣️",
   "gist": "s",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.07051282051282051
+  "src": "cc"
  },
  "45RBn7grkM0": {
   "channel": "Norwegian Connect",
   "lang": "no",
-  "checked": "2026-11-24T18:24:01+00:00",
+  "checked": "2026-12-01T02:23:24+00:00",
   "title": "Hverdagsdialoger på jobb – fra intervju til lunsj A1-A2 | Norwegian Connect",
   "duration": 972,
   "published": "20251211",
@@ -65690,20 +67138,20 @@
     11
    ],
    [
+    "jobber",
+    "Jeg har lest at dere jobber med bærekraftige løsninger, og det liker jeg.",
+    132,
+    140,
+    5.29,
+    10
+   ],
+   [
     "liker",
     "Flott. Hva liker du best med den jobben?",
     71,
     79,
-    5.67,
+    5.77,
     8
-   ],
-   [
-    "flott",
-    "Flott. Hva liker du best med den jobben?",
-    71,
-    79,
-    5.27,
-    7
    ],
    [
     "kaffe",
@@ -65711,7 +67159,15 @@
     45,
     51,
     4.74,
-    8
+    9
+   ],
+   [
+    "prosjektene",
+    "Vi starter med et kort morgenmøte, og så jobber alle med prosjektene sine.",
+    163,
+    171,
+    4.75,
+    4
    ],
    [
     "hehe",
@@ -65722,11 +67178,125 @@
     4
    ],
    [
+    "trenger",
+    "Jeg kan hjelpe litt hvis dere trenger flere hender.",
+    264,
+    269,
+    4.39,
+    4
+   ],
+   [
+    "heter",
+    "Ja. Jeg heter Leila, kommer fra Bergen, og har jobbet tre år i kundeservice.",
+    62,
+    72,
+    4.02,
+    3
+   ],
+   [
+    "sjø",
+    "Du må dra! Fjell, sjø og god mat.",
+    906,
+    914,
+    4.17,
+    2
+   ],
+   [
+    "meny",
+    "Restauranten har dagens meny. Hva er dagens meny?",
+    673,
+    682,
+    3.99,
+    2
+   ],
+   [
+    "klokka",
+    "Vi har felles kaffe klokka ti, da samles alle litt.",
+    417,
+    424,
+    3.97,
+    2
+   ],
+   [
     "turer",
     "Vi drar også på turer. Turer? Hvor?",
     547,
     558,
-    4.23,
+    2.93,
+    4
+   ],
+   [
+    "pudding",
+    "Frukt eller pudding. Pudding, jeg elsker det.",
+    746,
+    755,
+    2.78,
+    4
+   ],
+   [
+    "snart",
+    "Ikke vær bekymret, du ser det snart.",
+    622,
+    628,
+    2.72,
+    2
+   ]
+  ],
+  "kx": [
+   [
+    "flott",
+    "Flott. Hva liker du best med den jobben?",
+    71,
+    79,
+    5.27,
+    7
+   ],
+   [
+    "hyggelig",
+    "Hei, velkommen! Så hyggelig å møte deg.",
+    31,
+    39,
+    5.1,
+    7
+   ],
+   [
+    "alltid",
+    "Kaffe høres alltid bra ut! Hehe, ja, det er viktig for nordmenn.",
+    423,
+    432,
+    5.78,
+    6
+   ],
+   [
+    "møte",
+    "Hei, velkommen! Så hyggelig å møte deg.",
+    31,
+    39,
+    5.38,
+    6
+   ],
+   [
+    "velkommen",
+    "Hei, velkommen! Så hyggelig å møte deg.",
+    31,
+    39,
+    5.08,
+    6
+   ],
+   [
+    "perfekt",
+    "Perfekt. Jeg trives med å snakke med mennesker.",
+    94,
+    102,
+    5.06,
+    5
+   ],
+   [
+    "kollega",
+    "Kollega Greit. Ellers – hvordan går det med prosjektet?",
+    240,
+    248,
+    4.22,
     4
    ],
    [
@@ -65742,23 +67312,31 @@
     "Restauranten har dagens meny. Hva er dagens meny?",
     673,
     682,
-    4.13,
+    4.35,
+    3
+   ],
+   [
+    "supert",
+    "Supert, tusen takk for praten. Bare hyggelig. Lykke til videre!",
+    177,
+    189,
+    4.22,
+    3
+   ],
+   [
+    "haha",
+    "Haha! Så, hvordan går det med prosjektet ditt?",
+    843,
+    851,
+    4.76,
     2
    ],
    [
-    "hyggelige",
-    "Veldig bra. Folk er hyggelige, og jeg lærer mye allerede.",
-    443,
-    450,
-    4.12,
-    2
-   ],
-   [
-    "meny",
-    "Restauranten har dagens meny. Hva er dagens meny?",
-    673,
-    682,
-    3.99,
+    "kjøtt",
+    "God idé. Og så kjøtt eller fisk?",
+    727,
+    735,
+    4.73,
     2
    ],
    [
@@ -65770,45 +67348,11 @@
     2
    ],
    [
-    "pudding",
-    "Frukt eller pudding. Pudding, jeg elsker det.",
-    746,
-    755,
-    2.78,
-    4
-   ]
-  ],
-  "kx": [
-   [
-    "alltid",
-    "Kaffe høres alltid bra ut! Hehe, ja, det er viktig for nordmenn.",
-    423,
-    432,
-    5.78,
-    6
-   ],
-   [
-    "velkommen",
-    "Hei, velkommen! Så hyggelig å møte deg.",
-    31,
-    39,
-    5.08,
-    6
-   ],
-   [
-    "supert",
-    "Supert, tusen takk for praten. Bare hyggelig. Lykke til videre!",
-    177,
-    189,
-    4.22,
-    3
-   ],
-   [
-    "prosjektet",
-    "Ellers – hvordan går det med prosjektet?",
-    242,
-    248,
-    4.77,
+    "travelt",
+    "Travelt, da! Ja, men jeg liker presset litt.",
+    868,
+    877,
+    3.93,
     2
    ],
    [
@@ -65820,6 +67364,14 @@
     2
    ],
    [
+    "videre",
+    "Bare hyggelig. Lykke til videre! Takk, ha en fin dag.",
+    182,
+    193,
+    3.81,
+    2
+   ],
+   [
     "dessert",
     "To retter, brød, drikke og dessert.",
     681,
@@ -65828,11 +67380,11 @@
     2
    ],
    [
-    "stressa",
-    "Jeg blir bare stressa, haha. Hehe, jeg skjønner.",
-    882,
-    891,
-    3.54,
+    "forberede",
+    "Skal vi forberede en presentasjon? Ja, bare en kort en.",
+    227,
+    236,
+    4.17,
     1
    ],
    [
@@ -65844,67 +67396,51 @@
     1
    ],
    [
-    "skrivebordet",
-    "Her er skrivebordet ditt. Takk! Jeg gleder meg til å starte.",
-    358,
-    366,
-    3.51,
-    1
-   ],
-   [
-    "travle",
-    "Lurt. Vi har mange travle dager her.",
-    114,
-    121,
-    3.51,
-    1
-   ],
-   [
     "motiverende",
     "Flott, det er motiverende. Vi drar også på turer.",
     543,
     553,
-    3.49,
+    3.47,
     1
    ],
    [
-    "hovedkontoret",
-    "Neste uke får vi besøk fra hovedkontoret.",
-    214,
-    220,
-    3.48,
+    "stressa",
+    "Jeg blir bare stressa, haha. Hehe, jeg skjønner.",
+    882,
+    891,
+    3.4,
     1
    ],
    [
-    "infoen",
-    "Takk for infoen. Bare hyggelig.",
-    627,
-    635,
-    2.98,
+    "jobbintervju",
+    "jobbintervju Hei, velkommen! Så hyggelig å møte deg.",
+    28,
+    39,
+    3.35,
     1
    ],
    [
-    "feiringer",
-    "Er det også feiringer? Ja, spesielt til jul.",
-    580,
-    589,
-    2.89,
+    "deadline",
+    "Ja, vi har deadline på fredag.",
+    864,
+    869,
+    3.26,
     1
    ],
    [
-    "firkantede",
-    "Øynene mine er firkantede snart. Haha! Så, hvordan går det med prosjektet ditt?",
-    839,
-    851,
-    2.79,
+    "skrivebordet",
+    "Her er skrivebordet ditt. Takk! Jeg gleder meg til å starte.",
+    358,
+    366,
+    3.19,
     1
    ],
    [
-    "arbeidstider",
-    "Vi har gode arbeidstider. Når slutter du vanligvis?",
-    491,
-    501,
-    2.59,
+    "hjemmelaget",
+    "Liker du hjemmelaget mat? Ja, veldig.",
+    698,
+    707,
+    2.68,
     1
    ],
    [
@@ -65914,13 +67450,47 @@
     339,
     2.57,
     1
+   ],
+   [
+    "pizzeria",
+    "Det er en restaurant og en pizzeria.",
+    664,
+    670,
+    2.49,
+    1
+   ],
+   [
+    "lunsjpause",
+    "Lunsjpause. Hei, er det lunsj nå?",
+    636,
+    644,
+    2.28,
+    1
+   ],
+   [
+    "feriedager",
+    "Og vi har mange feriedager. Hvor mange?",
+    508,
+    516,
+    2.27,
+    1
+   ],
+   [
+    "anytime",
+    "Anytime. Vi tar en ny på fredag.",
+    949,
+    956,
+    2.05,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.04819277108433735,
+  "vocv": 2,
   "tx": "jobbintervju Hei, velkommen! Så hyggelig å møte deg. Hei, takk for at jeg fikk komme. Selvfølgelig. Vil du ha litt vann eller kaffe før vi begynner? Gjerne et glass vann, takk. Her, vær så god. Så – kan du fortelle litt om deg selv? Ja. Jeg heter Leila, kommer fra Bergen, og har jobbet tre år i kundeservice. Flott. Hva liker du best med den jobben? Jeg liker å hjelpe folk og løse problemer. Det gir meg energi. Det er bra! Denne stillingen handler også mye om kundekontakt. Perfekt. Jeg trives med å snakke med mennesker. Hvordan takler du stress? Jeg prøver å holde roen og planlegge godt. Jeg lager ofte lister. Lurt. Vi har mange travle dager her. Det passer meg fint. Jeg liker når det skjer ting. Hva vet du om bedriften vår? Jeg har lest at dere jobber med bærekraftige løsninger, og det liker jeg. Så bra! Det er viktig for oss også. Jeg synes det er spennende å jobbe med noe som har mening. Enig. Har du noen spørsmål til oss? Ja, hvordan ser en vanlig arbeidsdag ut her? Vi starter med et kort morgenmøte, og så jobber alle med prosjektene sine. Det høres bra ut. Vi gir beskjed innen neste uke. Supert, tusen takk for praten. Bare hyggelig. Lykke til videre! Takk, ha en fin dag. I like måte! møte på jobb Hei alle sammen, velkommen til ukens møte. Hei! God morgen! Først litt praktisk informasjon. Neste uke får vi besøk fra hovedkontoret. Oi, spennende. Ja, de skal se hvordan vi jobber med kundeservice. Skal vi forberede en presentasjon? Ja, bare en kort en. Jeg sender mal senere i dag. Kollega Greit. Ellers – hvordan går det med prosjektet? Vi ligger litt bak planen, men vi jobber på. Hva mangler dere? Vi venter på noen filer fra designavdelingen. Ok, jeg tar kontakt med dem. Jeg kan hjelpe litt hvis dere trenger flere hender. Takk, det setter vi pris på. Flott samarbeid! Husk også at neste fredag er det felles lunsj. Å ja, med taco? Ja, selvfølgelig – det er jo fredag! Hehe, bra tradisjon. Ok, da sier vi oss ferdige for i dag. Supert. Takk for møtet. Takk selv. Ha en fin dag videre! Takk, i like måte! Første dag på jobb. Hei, du må være den nye kollegaen vår! Ja, hei! Jeg heter Daniel. Velkommen, Daniel! Jeg heter Tone, jeg er teamleder her. Hyggelig å møte deg. La meg vise deg kontoret først. Her sitter IT, der sitter markedsavdelingen. Flott. Det ser ut som et hyggelig sted. Ja, vi har et godt miljø. Her er skrivebordet ditt. Takk! Jeg gleder meg til å starte. Du får møte noen av kollegaene i dag. Supert. Her kommer Ingrid, hun sitter rett ved deg. Hei, velkommen hit! Hei, takk! Første dag, ja? Ja, litt spent, men det føles bra. Du kommer til å trives her. Det er et rolig, men morsomt sted å jobbe. Det høres lovende ut. Ingrid, kan du vise Daniel hvordan systemet fungerer? Ja, selvfølgelig. Her logger du inn, og her finner du prosjektene. Ok, enkelt nok. Vi har felles kaffe klokka ti, da samles alle litt. Kaffe høres alltid bra ut! Hehe, ja, det er viktig for nordmenn. Jeg skal passe inn da, jeg elsker kaffe. Perfekt! (etter lunsj) Hvordan går det, Daniel? Veldig bra. Folk er hyggelige, og jeg lærer mye allerede. Så bra å høre. Bare si ifra hvis du trenger noe. Skal gjøre det. Velkommen til teamet! Tusen takk! Fordelene med å jobbe her . Hei, første dag. Går det bra? Ja, litt trøtt, men glad. Flott. Det er veldig bra å jobbe her. Å ja? Fortell. Vi har gode arbeidstider. Når slutter du vanligvis? Nesten alltid klokka seks. Perfekt, det er bra. Og vi har mange feriedager. Hvor mange? Tretti per år. Flott, mer enn før. Ja, her tenker vi på de ansatte. Er det også bonuser? Ja, arbeidsbonuser. Hver måned? Nei, hver tredje måned. Flott, det er motiverende. Vi drar også på turer. Turer? Hvor? Noen ganger til fjellet, noen ganger til sjøen. Wow, jeg har aldri hatt det før. Det er små turer, men hyggelige. Jeg elsker turer. Da vil du like dette. Er det også feiringer? Ja, spesielt til jul. Vi feiret mye før også. Ja, vi liker å være sammen. Det er som en familie. Nettopp, derfor blir jeg her. Hvor lenge har du vært her? Fem år. Da kan du alt. Ja, og jeg er fornøyd. Det roer meg. Ikke vær bekymret, du ser det snart. Takk for infoen. Bare hyggelig. Lunsjpause. Hei, er det lunsj nå? Ja, nå. Er du sulten? Ja, veldig. Jeg spiste ingenting i morges. Vi skal spise nå. Ok, hvor? Det er en restaurant og en pizzeria. Hva foretrekker du? Restauranten har dagens meny. Hva er dagens meny? To retter, brød, drikke og dessert. Flott, er det dyrt? Nei, cirka 10 Kroner. Perfekt. Liker du hjemmelaget mat? Ja, veldig. Det er enkelt og godt der. Bra. Hva tar du? Suppe eller salat… vi får se. Jeg tar suppe. Det er kaldt. God idé. Og så kjøtt eller fisk? Kjøtt, det liker jeg best. Meg også, jeg spiste fisk i går. Og dessert? Frukt eller pudding. Pudding, jeg elsker det. Jeg også, alltid pudding. Da tar vi det samme. Ja, lettere. Og hvis det ikke er pudding? Da frukt. Bra, enklere. Vil du ha kaffe etterpå? Ja, jeg trenger kaffe. Jeg også, alltid kaffe. Da er vi like. Akkurat. Skal vi gå til restauranten? Ja, takk for at du inviterer meg. Velkommen til teamet. Takk. Snakke med kollegaer. Hei, Erik! Har du tid til en kopp kaffe? Alltid! Jeg trengte en pause. Samme her. Jeg har sittet foran skjermen hele morgenen. Ja, jeg også. Øynene mine er firkantede snart. Haha! Så, hvordan går det med prosjektet ditt? Ganske bra, men jeg venter på svar fra IT. Ja, det tar alltid litt tid. Og du, jobber fortsatt med kampanjen? Ja, vi har deadline på fredag. Travelt, da! Ja, men jeg liker presset litt. Det gir energi. Du er flink. Jeg blir bare stressa, haha. Hehe, jeg skjønner. Skal du noe spennende i helga? Ja, jeg skal besøke søsteren min i Bergen. Åh, koselig. Jeg har aldri vært der. Du må dra! Fjell, sjø og god mat. Kanskje jeg gjør det til sommeren. Gjør det. Og du da? Jeg skal bare slappe av og kanskje gå på kino. Høres perfekt ut. Ja, litt tid uten e-post. Hehe, ja, det er sunt. Ok, tilbake til virkeligheten! Ja, men takk for kaffen. Anytime. Vi tar en ny på fredag. Avtale! ;)",
   "gist": "w",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.04819277108433735
+  "src": "cc"
  },
  "kbWj4mtNybU": {
   "channel": "Mikael's Norwegian Lessons",
@@ -66929,7 +68499,7 @@
  "wak0c-eBMNo": {
   "channel": "Erlend - Way 2 Norway",
   "lang": "no",
-  "checked": "2026-11-24T18:32:07+00:00",
+  "checked": "2026-12-01T02:30:38+00:00",
   "title": "How To Learn Norwegian #8 What To Do When You’re In Norway",
   "duration": 484,
   "published": "20260114",
@@ -66948,47 +68518,47 @@
     4,
     13,
     5.46,
-    8
+    11
    ],
    [
-    "ditt",
-    "bruker oppholdet ditt i Norge som et",
-    74,
-    79,
-    5.57,
-    6
-   ],
-   [
-    "begynner",
-    "begynner å lære norsk, begynner du også",
-    30,
-    36,
-    5.42,
-    5
-   ],
-   [
-    "lære",
-    "begynner å lære norsk, begynner du også",
-    30,
-    36,
-    5.28,
-    5
+    "bruke",
+    "bruke språket på reise senere. Men jeg",
+    19,
+    27,
+    5.68,
+    9
    ],
    [
     "språket",
     "bruke språket på reise senere. Men jeg",
     19,
     27,
-    4.58,
-    6
+    5.0,
+    9
    ],
    [
-    "hjernen",
-    "Hjernen din har mye passiv kunnskap fra",
-    267,
-    273,
-    4.59,
-    3
+    "reise",
+    "bruke språket på reise senere. Men jeg",
+    19,
+    27,
+    5.1,
+    7
+   ],
+   [
+    "nordmenn",
+    "å forstå hvordan nordmenn tenker. Å ha et mål om å besøke Norge er den",
+    45,
+    55,
+    4.21,
+    7
+   ],
+   [
+    "studerer",
+    "Man studerer hjemme slik at man kan",
+    17,
+    24,
+    4.55,
+    4
    ],
    [
     "lytte",
@@ -66996,15 +68566,15 @@
     113,
     120,
     4.39,
-    3
+    4
    ],
    [
-    "reisen",
-    "Språklæring er selve reisen. Når du",
-    26,
-    33,
-    4.34,
-    3
+    "helt",
+    "de første timene. Dette er helt normalt.",
+    259,
+    268,
+    4.78,
+    2
    ],
    [
     "way",
@@ -67015,19 +68585,101 @@
     4
    ],
    [
-    "studerer",
-    "Man studerer hjemme slik at man kan",
-    17,
-    24,
-    4.14,
+    "hjernen",
+    "Hjernen din har mye passiv kunnskap fra",
+    267,
+    273,
+    3.84,
+    3
+   ],
+   [
+    "lander",
+    "du lander på flyplassen. Målet er å bygge nok forståelse til at",
+    135,
+    143,
+    4.01,
     2
    ],
    [
-    "atmosfæren",
-    "seg til lyden, tempoet og atmosfæren i",
-    280,
-    288,
-    4.03,
+    "felle",
+    "nordmenn, men dette er en felle. Å kunne",
+    174,
+    182,
+    3.9,
+    2
+   ],
+   [
+    "stresse",
+    "verdifull input uten stresse med å måtte",
+    372,
+    379,
+    3.4,
+    2
+   ]
+  ],
+  "kx": [
+   [
+    "lære",
+    "begynner å lære norsk, begynner du også",
+    30,
+    36,
+    5.28,
+    6
+   ],
+   [
+    "begynner",
+    "begynner å lære norsk, begynner du også",
+    30,
+    36,
+    5.2,
+    6
+   ],
+   [
+    "forstå",
+    "å forstå hvordan nordmenn tenker. Å ha et mål om å besøke Norge er den",
+    45,
+    55,
+    5.18,
+    6
+   ],
+   [
+    "video",
+    "er ikke lenger bare en video på en",
+    296,
+    301,
+    4.87,
+    6
+   ],
+   [
+    "målet",
+    "om livet i den byen. Målet ditt her er",
+    129,
+    136,
+    5.41,
+    5
+   ],
+   [
+    "tenk",
+    "til å bygge en base. Tenk på det som en",
+    108,
+    114,
+    5.41,
+    5
+   ],
+   [
+    "aktiv",
+    "aktiv. Det er akkurat som en muskel som",
+    323,
+    330,
+    4.77,
+    2
+   ],
+   [
+    "kjenne",
+    "vil du kjenne igjen når du står i",
+    145,
+    151,
+    4.76,
     2
    ],
    [
@@ -67035,58 +68687,88 @@
     "toalettet eller hva koster kaffen. De",
     168,
     175,
-    4.0,
-    2
-   ]
-  ],
-  "kx": [
-   [
-    "engelsk",
-    "i. Det er veldig lett å gå i engelsk",
-    65,
-    71,
-    5.07,
-    5
-   ],
-   [
-    "bruke",
-    "bruke språket på reise senere. Men jeg",
-    19,
-    27,
-    5.68,
-    4
-   ],
-   [
-    "svarer",
-    "svarer deg på engelsk. Ikke tenk at du",
-    223,
-    229,
-    4.77,
+    4.74,
     2
    ],
    [
-    "overalt",
-    "lært å dukke opp overalt. Du hører dem",
-    287,
-    294,
-    4.57,
+    "butikken",
+    "butikken eller sitter på bussen. Når du",
+    147,
+    153,
+    4.72,
     2
    ],
    [
-    "lander",
-    "du lander på flyplassen. Målet er å bygge nok forståelse til at",
-    135,
+    "forståelse",
+    "Målet er å bygge nok forståelse til at",
+    137,
     143,
-    3.88,
+    4.7,
     2
    ],
    [
-    "nordmannen",
+    "rask",
     "nordmannen svare deg på naturlig og rask",
     192,
     198,
-    3.81,
+    4.62,
     2
+   ],
+   [
+    "passiv",
+    "Hjernen din har mye passiv kunnskap fra",
+    267,
+    273,
+    3.9,
+    2
+   ],
+   [
+    "grammatikk",
+    "grammatikk, men bekvemmelighet. Siden nesten alle nordmenn snakker",
+    333,
+    341,
+    3.74,
+    2
+   ],
+   [
+    "atmosfæren",
+    "seg til lyden, tempoet og atmosfæren i",
+    280,
+    288,
+    3.73,
+    2
+   ],
+   [
+    "forbereder",
+    "studere. Du forbereder deg på en",
+    99,
+    105,
+    4.17,
+    1
+   ],
+   [
+    "vender",
+    "eller tre dager før hjernen din vender",
+    278,
+    284,
+    4.17,
+    1
+   ],
+   [
+    "triks",
+    "triks er å finne sosiale arenaer hvor",
+    378,
+    385,
+    4.16,
+    1
+   ],
+   [
+    "boblen",
+    "bryte ut av denne boblen. En fantastisk",
+    350,
+    358,
+    3.59,
+    1
    ],
    [
     "laboratorium",
@@ -67097,11 +68779,11 @@
     1
    ],
    [
-    "passive",
-    "passive forståelsen din begynner å bli",
-    321,
-    327,
-    3.53,
+    "stua",
+    "sitter hjemme i stua din, reiser du i",
+    35,
+    43,
+    3.56,
     1
    ],
    [
@@ -67113,19 +68795,19 @@
     1
    ],
    [
-    "filosofien",
-    "filosofien. Finn en nordmann som vil",
-    359,
-    366,
-    3.49,
+    "oppsummere",
+    "oppsummere, språket er nøkkelen til menneskene, historien og livet i Norge.",
+    413,
+    422,
+    3.42,
     1
    ],
    [
-    "verktøyet",
-    "norsk er verktøyet ikke målet. Ikke bare",
-    380,
-    389,
-    3.49,
+    "forberedelse",
+    "forberedelse. Man studerer hjemme slik at man kan",
+    15,
+    24,
+    3.33,
     1
    ],
    [
@@ -67133,39 +68815,7 @@
     "noen få fraser er veldig høflig og",
     178,
     185,
-    3.43,
-    1
-   ],
-   [
-    "skrus",
-    "Norway. Men denne kunnskapen må skrus på",
-    272,
-    279,
-    2.98,
-    1
-   ],
-   [
-    "boblen",
-    "bryte ut av denne boblen. En fantastisk",
-    350,
-    358,
-    2.96,
-    1
-   ],
-   [
-    "instinktivt",
-    "på et visst nivå, vil folk instinktivt",
-    206,
-    212,
-    2.96,
-    1
-   ],
-   [
-    "feilfritt",
-    "snakke feilfritt med en gang. Et annet",
-    375,
-    381,
-    2.78,
+    2.84,
     1
    ],
    [
@@ -67177,19 +68827,45 @@
     1
    ],
    [
+    "flyreisen",
+    "en dato for flyreisen din endrer alt",
+    94,
+    100,
+    2.51,
+    1
+   ],
+   [
     "skoleprosjekt",
     "Da slutter norsk å være et skoleprosjekt",
     400,
     407,
     2.46,
     1
+   ],
+   [
+    "lytt",
+    "Gå hjem, lytt mer til way to Norway",
+    233,
+    240,
+    2.45,
+    1
+   ],
+   [
+    "bekvemmelighet",
+    "grammatikk, men bekvemmelighet. Siden nesten alle nordmenn snakker",
+    333,
+    341,
+    2.32,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.06592465753424658,
+  "vocv": 2,
   "tx": "Hei, velkommen tilbake til serien vår. I dag skal vi snakke om noe spennende. Hva gjør du når du faktisk kommer til Norge? Mange tenker at språklæring bare er en forberedelse. Man studerer hjemme slik at man kan bruke språket på reise senere. Men jeg vil at du skal tenke annerledes. Språklæring er selve reisen. Når du begynner å lære norsk, begynner du også å utforske en ny verden. Selv om du sitter hjemme i stua din, reiser du i tid og rom. Du lærer om norsk historie. Du ser bilder av fjordene og du begynner å forstå hvordan nordmenn tenker. Å ha et mål om å besøke Norge er den beste … når grammatikken føles vanskelig. Men det er en viktig ting du må vite. Norge er et spesielt land å lære språk i. Det er veldig lett å gå i engelsk fellen fordi nesten alle her snakker perfekt engelsk. I denne videoen skal vi se på hvordan du bruker oppholdet ditt i Norge som et personlig laboratorium. Vi skal snakke om hvordan du unngår de vanlige feilene og hvordan du går fra å bare forstå litt til å faktisk begynne å snakke. Det å vite at du skal reise til Norge er som å ha en motor i ryggen. Når du har en dato for flyreisen din endrer alt seg. Du studerer ikke lenger bare for å … Jeg anbefaler å bruke tiden før reisen til å bygge en base. Tenk på det som en oppvarming. Akkurat som den kjente språklæreren Steve Kalfman, bør du lytte til innhold om norsk historie, geografi og kultur før du drar. Hvis du skal til Bergen bør du høre på podcaster om Vestlandet. Hvis du skal til Oslo, bør du se videoer om livet i den byen. Målet ditt her er ikke å være perfekt eller flytende når du lander på flyplassen. Målet er å bygge nok forståelse til at du føler deg komfortabel. Jo mer du har lyttet på forhånd, jo mer vil du kjenne igjen når du står i butikken eller sitter på … du mindre stresset. Denne tryggheten gjør det mye lettere å faktisk prøve å snakke med folk når du endelig er her. Bruk reisen som din største motivasjon. Mange tror at de bare trenger en liten frasebok med setninger som hvor er toalettet eller hva koster kaffen. De tror at dette er nok til å snakke med nordmenn, men dette er en felle. Å kunne noen få fraser er veldig høflig og hyggelig, men det er ikke ekte. kommunikasjon. Hvorfor er det slik? Fordi hvis du sier en perfekt setning fra en bok, vil nordmannen svare deg på naturlig og rask norsk. Da forstår du ingenting og samtalen stopper … opplevd dette veldig mange ganger. Mange sier at hvis språket ditt ikke er på et visst nivå, vil folk instinktivt bytte til engelsk. De gjør dette for å være effektive. De er ikke lærerne dine. De vil bare selge deg kaffen eller hjelpe deg med veien så fort som mulig. Derfor må ikke du bli skuffet hvis folk svarer deg på engelsk. Ikke tenk at du har mislyktes. Bruk det heller som informasjon. Det betyr bare at du trenger mer innput. Gå hjem, lytt mer til way to Norway videoer og prøv igjen neste dag. En frasebok er positivt og åpner kanskje døren, men det er hundrevis av timer med lyting … rommet. Når du endelig lander i Norge kan du få et lite sjokk. Selv om du har studert mye hjemme, føles det kanskje som om du ikke forstår noe de første timene. Dette er helt normalt. Det er dette vi kaller aktiveringsfasen. Hjernen din har mye passiv kunnskap fra all lytingen du har gjort med Way to Norway. Men denne kunnskapen må skrus på i den virkelige verden. Ofte tar det to eller tre dager før hjernen din vender seg til lyden, tempoet og atmosfæren i Norge. Plutselig begynner ordene du har lært å dukke opp overalt. Du hører dem på t-banen, i butikken og på gata. I Norge er språket … på en skjerm. Det er en nødvendighet for å forstå skiltene på perongen eller menyen i kafeen. Denne atmosfæren tvinger hjernen din til å prioritere norsk. Ikke få panikk hvis du føler deg litt fortapt den første dagen. Bare fortsett å lytte. Etter noen dager vil du merke at den passive forståelsen din begynner å bli aktiv. Det er akkurat som en muskel som må varmes opp før den kan brukes til å løpe. Den største fienden din i Norge er ikke grammatikk, men bekvemmelighet. Siden nesten alle nordmenn snakker engelsk, er det veldig lett å aldri bruke norsk. Dette kaller vi engelskfellen. Hvis … aldri lære språket skikkelig. Du må ta aktive valg for å bryte ut av denne boblen. En fantastisk metode er Cross Talk. Dette er en av de viktigste delene av Way to Norway filosofien. Finn en nordmann som vil lære ditt språk. Dere møtes, men dere gjør en avtale. Nordmannen snakker bare norsk til deg og du svarer på ditt eget morsmål. På denne måten får du mye verdifull input uten stresse med å måtte snakke feilfritt med en gang. Et annet triks er å finne sosiale arenaer hvor norsk er verktøyet ikke målet. Ikke bare gå på språkskole hver kveld. Bli heller med i en lokal klatrekklubb, et kor … aktivitet sammen med nordmenn må du bruke språket for å løse oppgaver. Da slutter norsk å være et skoleprosjekt og blir en naturlig del av livet ditt. Det er i disse øyeblikkene når du glemmer at du lærer et språk at den virkelige fremgangen skjer. For å oppsummere, språket er nøkkelen til menneskene, historien og livet i Norge. Ikke se på norsk som en kjedelig jobb eller et vanskelig fag. Se på det som en dør som åpner en helt ny verden for deg. Når du lærer norsk, endrer du også din egen identitet. Du blir en person som kan delta i det norske samfunnet på ordentlig. Jeg har store planer … og treffe dere som ser på denne kanalen. Det hadde vært fantastisk å snakke om språklæring med dere ansikt til ansikt i byer som Oslo, Bergen eller kanskje Tromsø. I neste video skal vi se på denne fremtiden. Hvordan vil språklæring forandre seg? Vi skal snakke om hvordan Way to Norway og andre ting bruker ny teknologi for å hjelpe deg med å lære enda raskere. Målet mitt er å bygge det beste systemet i verden for alle som vil mestre norsk. Tusen takk for at du så på denne videoen. Husk ikke vær redd for å gjøre feil når du er i Norge. Vær nysgjerrig. Vær sta fortsett å lytte. Vi ses i neste",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.06906077348066299
+  "src": "auto"
  },
  "73yx4TTiO1A": {
   "channel": "Erlend - Way 2 Norway",
