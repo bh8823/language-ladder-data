@@ -35071,7 +35071,7 @@
  "lX9VLxS-QWg": {
   "channel": "Mascha und der Bär",
   "lang": "de",
-  "checked": "2026-11-24T07:07:47+00:00",
+  "checked": "2026-12-01T15:39:05+00:00",
   "title": "💥 NEUE FOLGE 💥Verliere nie den Kopf! 🐻🏨🤔 Episodensammlung 🎬 Mascha und der Bär",
   "duration": 1205,
   "published": "20261016",
@@ -35085,20 +35085,28 @@
   "tokens": 678,
   "kw": [
    [
-    "bist",
-    "Ich hab dich berührt und jetzt bist du",
-    19,
-    25,
-    5.61,
-    6
-   ],
-   [
     "schneller",
     "Ich bin sie schneller als du.",
     81,
     86,
-    4.86,
+    5.51,
     6
+   ],
+   [
+    "foto",
+    "Foto machen, dann kannst du reinhauen.",
+    940,
+    945,
+    5.02,
+    6
+   ],
+   [
+    "sieh",
+    "Sieh mal. Okay, meinetwegen. Dann werde ich eben",
+    93,
+    105,
+    5.69,
+    5
    ],
    [
     "los",
@@ -35109,44 +35117,36 @@
     5
    ],
    [
-    "foto",
-    "Foto machen, dann kannst du reinhauen.",
-    940,
-    945,
-    5.02,
-    5
-   ],
-   [
     "hübsch",
     "Jedoch ist es nicht hübsch. Lieber Bär, wir brauchen kein",
     1045,
     1055,
     4.3,
+    5
+   ],
+   [
+    "grossartig",
+    "",
+    0,
+    0,
+    4.55,
     3
    ],
    [
-    "wow",
-    "Oh wow, alles für mich allein.",
-    143,
-    147,
-    4.71,
-    2
+    "bitte",
+    "Ich bitte jetzt um eure Aufmerksamkeit",
+    202,
+    209,
+    4.51,
+    3
    ],
    [
-    "lächeln",
-    "Und lächeln. Bereit? Stillhalten.",
-    1156,
-    1162,
-    4.48,
-    2
-   ],
-   [
-    "sieh",
-    "Sieh mal. Okay, meinetwegen. Dann werde ich eben",
-    93,
-    105,
-    4.23,
-    2
+    "stopp",
+    "Hey, stopp, stopp, stopp! Gib das her! Du musst erst ein gutes",
+    936,
+    944,
+    4.3,
+    3
    ],
    [
     "bär",
@@ -35165,28 +35165,12 @@
     4
    ],
    [
-    "stopp",
-    "Hey, stopp, stopp, stopp! Gib das her! Du musst erst ein gutes",
-    936,
-    944,
-    3.87,
-    3
-   ],
-   [
     "bravo",
     "Bravo, bravo und jetzt gibt es Süßigkeiten.",
     314,
     322,
     3.95,
     2
-   ],
-   [
-    "picknick",
-    "Picknick im Bio Letten. ",
-    810,
-    817,
-    3.48,
-    3
    ],
    [
     "snack",
@@ -35205,12 +35189,28 @@
     3
    ],
    [
+    "hause",
+    "schneller zu Hause sein als du.",
+    100,
+    105,
+    3.56,
+    2
+   ],
+   [
     "hallöchen",
     "Hallöchen. Was bist du nur für ein kopfloser",
     357,
     366,
     3.1,
     2
+   ],
+   [
+    "picknick",
+    "Picknick im Bio Letten. ",
+    810,
+    817,
+    2.58,
+    3
    ],
    [
     "jippie",
@@ -35223,19 +35223,51 @@
   ],
   "kx": [
    [
-    "mach",
-    "Mann, Bella, jetzt mach doch mal ein",
-    335,
-    339,
-    5.1,
-    4
+    "erste",
+    "Ich bin erste, ich bin erste.",
+    126,
+    132,
+    5.76,
+    3
    ],
    [
-    "hast",
-    "Trick? Hier hast du deinen Kopf und da",
-    352,
-    358,
-    5.75,
+    "nie",
+    "Verliere nie den Kopf. Ich hab dich berührt und jetzt bist du",
+    12,
+    25,
+    5.67,
+    3
+   ],
+   [
+    "gehen",
+    "Zeit nach Hause zu gehen, Bär.",
+    381,
+    385,
+    5.65,
+    3
+   ],
+   [
+    "kopf",
+    "Verliere nie den Kopf. Ich hab dich berührt und jetzt bist du",
+    12,
+    25,
+    5.3,
+    3
+   ],
+   [
+    "dran",
+    "mal dran mit Fangen. ",
+    21,
+    43,
+    4.95,
+    3
+   ],
+   [
+    "hey",
+    "Hey Bär, was ist das denn für ein cooler",
+    349,
+    355,
+    4.93,
     3
    ],
    [
@@ -35244,15 +35276,47 @@
     585,
     595,
     4.79,
-    1
+    2
    ],
    [
-    "möchten",
-    "möchten. Zeit nach Hause zu gehen, Bär.",
+    "wow",
+    "Oh wow, alles für mich allein.",
+    143,
+    147,
+    4.71,
+    2
+   ],
+   [
+    "möchte",
+    "Ich möchte mich für Ihre Hilfe bedanken.",
+    370,
     375,
-    385,
-    4.79,
-    1
+    4.7,
+    2
+   ],
+   [
+    "beginnen",
+    "Dann beginnen wir mal mit der Suche.",
+    1186,
+    1193,
+    4.69,
+    2
+   ],
+   [
+    "guck",
+    "Bär, guck dir mal, was ich gemacht hab.",
+    563,
+    570,
+    4.48,
+    2
+   ],
+   [
+    "lächeln",
+    "Und lächeln. Bereit? Stillhalten.",
+    1156,
+    1162,
+    4.48,
+    2
    ],
    [
     "helfer",
@@ -35271,19 +35335,83 @@
     1
    ],
    [
-    "hübsches",
-    "hübsches Bild. ",
-    1054,
-    1060,
+    "trick",
+    "Trick? Hier hast du deinen Kopf und da",
+    352,
+    358,
+    4.14,
+    1
+   ],
+   [
+    "beeindruckt",
+    "Wow! Ich bin sehr beeindruckt. Hm.",
+    676,
+    686,
+    4.13,
+    1
+   ],
+   [
+    "malen",
+    "perfekte Tag zum Malen und Basteln.",
+    450,
+    456,
+    4.11,
+    1
+   ],
+   [
+    "reiten",
+    "Komm schon, wir reiten noch schneller.",
+    329,
+    333,
+    4.11,
+    1
+   ],
+   [
+    "posen",
+    "ganzen Posen mache? Du bist zu nichts zu",
+    887,
+    893,
     3.57,
     1
    ],
    [
-    "meisters",
-    "Handschrift des Meisters. Schau, Rosi, siehst du dieses",
-    928,
-    937,
-    3.57,
+    "verziehen",
+    "Kein Problem, wir verziehen uns jetzt.",
+    1133,
+    1138,
+    3.42,
+    1
+   ],
+   [
+    "yep",
+    "Hi, yep. Hop, hop, hop.",
+    763,
+    770,
+    3.37,
+    1
+   ],
+   [
+    "beeil",
+    "Beeil dich doch ein bisschen, ich fall",
+    867,
+    872,
+    3.27,
+    1
+   ],
+   [
+    "bezaubernde",
+    "bezaubernde Fotos von mir machen? ",
+    904,
+    916,
+    3.11,
+    1
+   ],
+   [
+    "fegst",
+    "Aber du fegst immer noch und bist noch nicht umgezogen.",
+    64,
+    71,
+    3.11,
     1
    ],
    [
@@ -35325,14 +35453,23 @@
     785,
     2.84,
     1
+   ],
+   [
+    "spass",
+    "",
+    0,
+    0,
+    2.84,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.11209439528023599,
+  "vocv": 2,
   "tx": "Verliere nie den Kopf. Ich hab dich berührt und jetzt bist du mal dran mit Fangen. Gleich beginnt unsere Kinderparty. Aber du fegst immer noch und bist noch nicht umgezogen. Ich bin sie schneller als du. Sieh mal. Okay, meinetwegen. Dann werde ich eben schneller zu Hause sein als du. Ich bin erste, ich bin erste. Ui. Wie kann es sein, dass Bär vor mir hier ist? Oh wow, alles für mich allein. Alles klar, dann kann es losgehen. Alle warten schon auf dich, während du Pilze sammeln gehst. Los jetzt. Ich bitte jetzt um eure Aufmerksamkeit und präsentiere den Bären. Habt keine Angst, liebe Kinder, das ist nur mein Gehilfe Timon. Applaus, bitte. Und nun wollen wir mal sehen, wer schneller rutschen kann. Jippie, jippie und jetzt machen wir einen Ausflug auf dem Pferd. Bravo, bravo und jetzt gibt es Süßigkeiten. Komm schon, wir reiten noch schneller. Mann, Bella, jetzt mach doch mal ein bisschen schneller. Na los, ich will doch viel, viel schneller. Hey Bär, was ist das denn für ein cooler Trick? Hier hast du deinen Kopf und da drüben, da hast du ihn nicht. Hallöchen. Was bist du nur für ein kopfloser Helfer? Aber Onkel Ich möchte mich für Ihre Hilfe bedanken. Sie sind uns hier jederzeit herzlich willkommen, wann immer Sie möchten. Zeit nach Hause zu gehen, Bär. Aber versprich mir, dass du deinen Kopf nicht verlierst. Künstlertag. Und der Preis für den besten Fischer des Jahres geht an Bär. Guten Morgen, Bär. Heute ist der perfekte Tag zum Malen und Basteln. Sei leise. Ich bin ganz kreativ gerade. Bär! Schau mal! Mach mir einen Snack. Bär! Bär, na los! Die Künstlerin ist ziemlich hungrig. Du kommst genau richtig. Mach mir einen Snack. Bär, guck dir mal, was ich gemacht hab. Oh, halt, noch nicht gucken, warte. Tada! Jetzt kannst du die Augen aufmachen. Es gefällt dir, oder? Ja, ist cool geworden. Sei doch nicht traurig, Bär. Eines Tages wird dir auch sowas Tolles gelingen. Hm, gar nicht so schlecht. Ich trete jetzt gegen dich an. Bist du bereit? Auf die Plätze und stich! Hier! Oh! Gar nicht schlecht. Aber ich kann es besser. Hoho! Bin fertig! Hier! Oh! Wow! Ich bin sehr beeindruckt. Hm. Hä? Oh. Ah. Bär. Würdest du mir einen Snack machen? War nur ein Spaß. Ah. Hi, yep. Hop, hop, hop. Hop. Und nicht vergessen, Bärchen. Man kann nie zu viel Kunst in seinem Leben haben. Stimmt doch. Aha. Picknick im Bio Letten. Sieh mal, dieser Ort ist einfach perfekt. Hallöchen Bär. Rosie knips los. Beeil dich doch ein bisschen, ich fall bald herunter. Rosilein, was glaubst du für wen ich die ganzen Posen mache? Du bist zu nichts zu gebrauchen. Lieber Bär, du bist der beste Fotograf weit und breit. Kannst du ein paar bezaubernde Fotos von mir machen? Na also, man sieht sofort die Handschrift des Meisters. Schau, Rosi, siehst du dieses Meisterwerk? Hey, stopp, stopp, stopp! Gib das her! Du musst erst ein gutes Foto machen, dann kannst du reinhauen. Das ist eine großartige Idee von dir. Los, Bär, mach ein Foto von uns beim Picknick. Hey, Bär, sei doch nicht so ein Spielverderber. Rosi hat noch nie zuvor ein Picknick gemacht. Hör mal, Bär, meine Rosi hier ist unzufrieden. Du hast nicht ihre Schokoladenseite genommen. Du musst ein neues Foto machen. Oh, das hier ist großartig geworden. Jedoch ist es nicht hübsch. Lieber Bär, wir brauchen kein großartiges Foto, wir brauchen ein hübsches Bild. Habe ich etwa was Falsches gesagt? Na also, das ist doch hübsch. Ach Bär, das ist das hübscheste Foto, das jemals jemand auf dieser Welt gemacht hat. Guten Tag. Kein Problem, wir verziehen uns jetzt. Und lächeln. Bereit? Stillhalten. Der nächste, bitte. Hübsch lächeln. Wer ist jetzt dran? Und schön lachen. So, so, so, so. Warum sind denn alle meine Videos verschwunden? Dann beginnen wir mal mit der Suche. 1 2 3 4 5 und 6. Vielleicht finde ich sie ja hier oben rechts. Das Mikrofon klicke ich jetzt an und sage \"Mascha und der Bär ist dran.\" Das war einfach. Und jetzt probiert ihr es mal.",
   "gist": "w",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.11209439528023599,
-  "vocv": 2
+  "src": "auto"
  },
  "MveQKM5tdAM": {
   "channel": "Daily Deutsch",
@@ -36684,7 +36821,7 @@
  "vNK-0YF6_ZM": {
   "channel": "Bluey - Deutsch Offizieller Kanal",
   "lang": "de",
-  "checked": "2026-11-24T17:28:00+00:00",
+  "checked": "2026-12-01T15:37:37+00:00",
   "title": "Baby-Krankenhaus 🍼🏥 | Spielzeit mit Bluey | Bluey – Deutscher Offizieller Kanal",
   "duration": 1910,
   "published": "20260904",
@@ -36697,6 +36834,14 @@
   "speech_s": 1780.3,
   "tokens": 3927,
   "kw": [
+   [
+    "muss",
+    "früh gekommen ist, muss sie noch ganz",
+    23,
+    28,
+    5.78,
+    33
+   ],
    [
     "okay",
     "Klasse. Okay, wer ist der nächste?",
@@ -36714,52 +36859,44 @@
     26
    ],
    [
-    "hey",
-    "Hey, halt, ich komme doch. Die Bahn hält an.",
-    218,
-    225,
-    4.93,
-    21
+    "sehen",
+    "arbeiten, arbeiten. Wir sehen uns dann",
+    185,
+    188,
+    5.69,
+    23
    ],
    [
-    "los",
-    "So, los geht's, Polly. Sie mag gerne ein Nachtlicht anhaben.",
-    59,
-    66,
-    5.26,
-    17
+    "danke",
+    "Danke. Bevor du sie anfassen darfst,",
+    34,
+    40,
+    4.2,
+    16
    ],
    [
     "guck",
     "kitzeln. Guck. Kitzel, kitzel. Siehst du?",
     177,
     183,
-    4.37,
-    12
+    4.48,
+    15
    ],
    [
-    "fährt",
-    "Die Bahn fährt ein. Nächster Halt, die",
-    123,
-    128,
-    4.78,
+    "bitte",
+    "Oh, klar doch. Hier, bitte sehr.",
+    237,
+    244,
+    4.51,
     9
    ],
    [
-    "eier",
-    "hier sind keine Eier drin. Bei mir ist auch nichts. Er hat uns",
-    371,
-    378,
-    4.53,
-    7
-   ],
-   [
-    "wow",
-    "Louis, siehst du, da ist ein Ei. Wow.",
-    446,
-    452,
-    4.71,
-    6
+    "möchtest",
+    "einem Erwachsenen rede und du möchtest",
+    1272,
+    1276,
+    4.7,
+    8
    ],
    [
     "bingo",
@@ -36778,20 +36915,20 @@
     14
    ],
    [
-    "mom",
-    "Poppi. Deine Mom ist hier. Sie hat heute",
-    197,
-    202,
-    3.78,
-    7
+    "bahn",
+    "Die Bahn fährt ein. Nächster Halt, die",
+    123,
+    128,
+    4.16,
+    10
    ],
    [
-    "statue",
-    "lieber wieder eine Statue aus ihm. Gib",
-    1105,
-    1109,
-    3.82,
-    6
+    "schulter",
+    "Du hast mir gerade auf die Schulter",
+    1730,
+    1733,
+    4.06,
+    7
    ],
    [
     "indy",
@@ -36800,6 +36937,14 @@
     69,
     3.01,
     8
+   ],
+   [
+    "hause",
+    "ich zum Schlafen nach Hause gehen soll.",
+    68,
+    73,
+    3.56,
+    5
    ],
    [
     "schätzchen",
@@ -36815,14 +36960,6 @@
     1867,
     1871,
     3.21,
-    3
-   ],
-   [
-    "poly",
-    "Hallo, ich werde Sie Poly nennen.",
-    15,
-    22,
-    3.04,
     3
    ],
    [
@@ -36842,45 +36979,101 @@
     4
    ],
    [
-    "bandit",
-    "Guten Morgen, Bandit. Du bist aber früh",
-    1314,
-    1321,
-    2.91,
-    3
+    "spass",
+    "",
+    0,
+    0,
+    2.84,
+    4
    ],
    [
-    "koko",
-    "Koko, das klingt ja ganz furchtbar",
-    1006,
-    1010,
-    2.67,
+    "kitzel",
+    "kitzeln. Guck. Kitzel, kitzel. Siehst du?",
+    177,
+    183,
+    2.93,
     3
    ]
   ],
   "kx": [
    [
-    "danke",
-    "Danke. Bevor du sie anfassen darfst,",
-    34,
-    40,
-    5.64,
+    "hey",
+    "Hey, halt, ich komme doch. Die Bahn hält an.",
+    218,
+    225,
+    4.93,
+    21
+   ],
+   [
+    "willst",
+    "mitspielen, wenn du willst. Ja, gut. Du musst dich nur an ihre",
+    116,
+    124,
+    5.71,
+    20
+   ],
+   [
+    "komm",
+    "Komm schon. Und sind die Eier da drin?",
+    404,
+    413,
+    5.71,
+    18
+   ],
+   [
+    "los",
+    "So, los geht's, Polly. Sie mag gerne ein Nachtlicht anhaben.",
+    59,
+    66,
+    5.26,
+    17
+   ],
+   [
+    "gesagt",
+    "Aber du hast mir den Grund nicht gesagt.",
+    338,
+    343,
+    5.68,
     16
    ],
    [
-    "hast",
-    "Hast du Hunger, mein kleines Eisbärchen?",
-    153,
-    157,
-    5.75,
+    "weiss",
+    "",
+    0,
+    0,
+    5.55,
     13
    ],
    [
-    "warte",
-    "Warte, was ist denn?",
-    377,
-    381,
-    4.62,
+    "bestimmt",
+    "Da ist sie. Ja, sie ist bestimmt",
+    313,
+    317,
+    4.38,
+    7
+   ],
+   [
+    "wow",
+    "Louis, siehst du, da ist ein Ei. Wow.",
+    446,
+    452,
+    4.71,
+    6
+   ],
+   [
+    "lieber",
+    "das hättest du lieber lassen sollen. Se,",
+    765,
+    770,
+    4.47,
+    6
+   ],
+   [
+    "plan",
+    "Dad, ich habe einen Plan. Es ist nicht",
+    1238,
+    1243,
+    4.35,
     6
    ],
    [
@@ -36892,6 +37085,46 @@
     5
    ],
    [
+    "nächster",
+    "Die Bahn fährt ein. Nächster Halt, die",
+    123,
+    128,
+    4.55,
+    5
+   ],
+   [
+    "eier",
+    "hier sind keine Eier drin. Bei mir ist auch nichts. Er hat uns",
+    371,
+    378,
+    3.8,
+    7
+   ],
+   [
+    "mom",
+    "Poppi. Deine Mom ist hier. Sie hat heute",
+    197,
+    202,
+    3.78,
+    7
+   ],
+   [
+    "erwachsene",
+    "Erwachsene haben auf unserer Insel überhaupt nicht zu suchen.",
+    1613,
+    1619,
+    4.11,
+    6
+   ],
+   [
+    "statue",
+    "lieber wieder eine Statue aus ihm. Gib",
+    1105,
+    1109,
+    3.82,
+    6
+   ],
+   [
     "hurra",
     "Da kommt es schon. Plop! Hurra!",
     5,
@@ -36900,12 +37133,28 @@
     6
    ],
    [
-    "wildnis",
-    "Hä? Tochter der Wildnis. Tochter der Wildnis, entschuldige, dass",
-    974,
-    983,
-    3.61,
+    "fisch",
+    "Fisch. Spieß.",
+    1652,
+    1658,
+    3.86,
     5
+   ],
+   [
+    "arbeit",
+    "hole dich nach der Arbeit wieder ab,",
+    136,
+    140,
+    3.16,
+    3
+   ],
+   [
+    "poly",
+    "Hallo, ich werde Sie Poly nennen.",
+    15,
+    22,
+    3.04,
+    3
    ],
    [
     "spiess",
@@ -36924,6 +37173,54 @@
     2
    ],
    [
+    "fahrstuhl",
+    "der Fahrstuhl. Man muss nur diesen Knopf drücken. Dut.",
+    863,
+    869,
+    3.48,
+    2
+   ],
+   [
+    "hunger",
+    "Hast du Hunger, mein kleines Eisbärchen?",
+    153,
+    157,
+    3.45,
+    2
+   ],
+   [
+    "pinke",
+    "was ist denn? Da ist die pinke Hexe des",
+    1041,
+    1045,
+    2.93,
+    3
+   ],
+   [
+    "bandit",
+    "Guten Morgen, Bandit. Du bist aber früh",
+    1314,
+    1321,
+    2.91,
+    3
+   ],
+   [
+    "osterhase",
+    "der Osterhase kennt wirklich meine Lieblingsfarbe.",
+    435,
+    441,
+    2.88,
+    3
+   ],
+   [
+    "koko",
+    "Koko, das klingt ja ganz furchtbar",
+    1006,
+    1010,
+    2.67,
+    3
+   ],
+   [
     "pferdekutsche",
     "Tja, wir können doch Pferdekutsche spielen.",
     689,
@@ -36940,12 +37237,13 @@
     3
    ]
   ],
+  "kxv": 2,
+  "voc": 0.12503183091418385,
+  "vocv": 2,
   "tx": "Ich mache mir echt Sorgen. Nein, es wird sicher alles gut. Ind die, ich habe hier ein nasses Tuch. Da kommt es schon. Plop! Hurra! Es ist ein Junge. Nein, ein Mädchen. Ich meinte, es ist ein Mädchen. Hallo, ich werde Sie Poly nennen. Klasse. Okay, wer ist der nächste? Nein, Blu. Weil Poly doch viel viel zu früh gekommen ist, muss sie noch ganz ganz lange im Krankenhaus bleiben, weil sie noch sehr sehr klein ist. Oh. Oh. Okay, wir können uns ja um sie kümmern. Ja, wir können mein nasses Tuch dafür benutzen. Danke. Bevor du sie anfassen darfst, musst du dir erst die Hände mit Seife waschen. … Guck. Kitzel, kitzel. Siehst du? Was würden wir nur ohne dich machen, Glender? Die Bahn fährt ein. arbeiten, arbeiten. Wir sehen uns dann morgen. Bis dann, Glender. Die Bahn fährt los. Nächster Halt. Tagespflege. Danke, Poppi. Deine Mom ist hier. Sie hat heute ganz viel Spaß gehabt. Oh, das ist mein großes Mädchen. Die Bahn fährt ein. Vielen Dank. Die Bahn fährt los. Schlaf, schlaf, schlaf. Guten Morgen, Papi. Ich muss jetzt schnell zur Arbeit. Wiedersehen, Ehemann. Die Bahn lässt diese Station aus. Hey, halt, ich komme doch. Die Bahn hält an. Kann losgehen. Entschuldigen Sie, kein Essen, … auch leid. Bingo. Hey, der kleine Streit war eigentlich gut. Ja, aber wie stellen wir jetzt den Brief zu? H Bingo, wir können ein Flugzeug falten. Ja, es ist Ostern. Bingo, wach auf. Ist er gekommen? Ich bin nicht sicher, hier sind keine Eier drin. Bei mir ist auch nichts. Er hat uns schon wieder vergessen. Warte, was ist denn? Hier ist ein Kasten. Ah, die Eier müssen da drin sein. Er ist aber leer. Oh, wir gucken bei dir noch mal. Da ist etwas. Oh, es ist nur ein Bö. Wir sind ihm irgendwie voll egal. So ein Quatsch. Bingo. Ich glaube, dass das Hinweise sind, um die versteckten Eier zu … Ich sagte, bitte um das Verkehrshütchen herumfahren. Oh Ehemann, vielen Dank, dass du mich heute zu der Ballufführung mitgenommen hast. Immer gerne Puppe. D. Ich tanze wundervoll. Ganz Krass Puppe Blu, der Samen fängt an zu wachsen. Muffin Schätzchen, du kannst den Schutzkrangen jetzt. Danke, dass du blühst, du wunderschöne Sonnenblume. Wir lieben dich. Bis dann Bingo. Bis dann BL. Wir sehen uns Kinder. Wir sehen uns Donnerstag. Wir sind gleich bei Blue und Bingo Muffin. Hurra! Hey Dad, guck doch mal. Hey, Bingo, sind deine Beine immer noch müde? Oh ja. Oh, wie schade. Ich wollte für Mom … läuft überhaupt nicht gut, Kinder. Ich schlage vor, wir gehen wieder nach Hause. Nein, ich kriege das schon hin. Sean. Dieses Verhalten kann ich nicht akzeptieren. Hast du mich verstanden? M er hat zugehört. Braver Junge Shan. So gefällt mir das. Hey Bendet, wie läuft's bei dir? Runter von ihm. Tut mir leid, er mag keine Hunde. Runter von ist wieder da. Los, los ma Oh nein, jetzt rennt er auch noch dem Vogel hinterher. Okay, das kann funktionieren. Klickup. Hey, halten Sie die Tür auf. Oh ja, hier bitte sehr. Danke. Uh, sie habe ich hier noch nie gesehen. Sind Sie neu? Ja, heute ist mein … ein Mädchen in der Wildnis denn so gut? Der Besen und das Indie uns Essen besorgt. Und das Tanz mit Indie ist schön. Ich spiele einfach gerne mit Indy. Okay. Glaubst du, du könntest eine Vogelscheäuche erschrecken? Ah, was ist denn? Da ist die pinke Hexe des Waldes. Hey, Koko ist keine pinke Hexe. Doch ist sie. Sie hat ein Besen. Nein, mit dem macht sie doch nur Warte. Oh nein. Seht doch, unser Korn ist total verschrumpelt. Unser ganzes Essen. Das muss das Werk der pinken Hexe sein. Die Hexe hat unsere ganze Ernte verzaubert. Also, für Hexen habe ich jetzt echt keine Zeit. Ich habe gerade … unterbrich mich nicht einfach. Okay. Dad, ich habe einen Plan. Es ist nicht erlaubt, den Bollerwagen anzuhalten und mit Freunden zu reden. Du musst uns aufreem Weg zum Klettergerüst fahren. Nicht anhalten. Hm, interessanter Plan. Hör zu, was hältst du von diesem Plan? Ich mache, was ich will und du sagst mir nicht, was ich zu tun habe. Nein, der Plan gefällt mir nicht. Wir halten uns lieber an meinen. Danke. Okay, gar kein Problem. Warte. Nein. Juhu. Wir fahren wieder nach Hause. Okay, dein Plan. Gute Entscheidung. Okay. Was hältst du davon? Wenn ich mit einem Erwachsenen rede und du … sein. Gut gemacht, Bluis. Hey Bingo, wenn dir jemand im Kindergarten einen gemeinen Namen gibt, sagst du es Miss Retriever. Okay. Okay, Mama. M, kann ich eine Vogelscheuche sein, wenn ich groß bin? Wenn du willst. Hurra! Danke, Wman. Okay, Team, wir müssen langsam los. Wie war's heute im Kindergarten? Gut und schlecht. Benjo hat mich Pupskopf genannt. Schon wieder? Und was hast du gemacht? Es Mes Retriever gesagt. Und was hat sie gesagt? Sie hat gesagt, ciao, Pingo, bist du da dein Pupskopf? Ich habe gesagt, nein. Und sie hat gesagt, ciao, Bingo, da hast du's. Dann habe ich mit Felix im … Eine Frucht. Ah, ist ja einfach. Früchte. Das ist eine Schlange. Weg von mir. Spieß. Fisch. Spieß. Oh, schon okay. Fisch. Ah, ich verstehe. Karotte. Ja, du verstehst es. Guck doch mal, was er kann. Wusch. Feuer Erwachsene. Au, ein Popo. Schnell ausmachen. Schnell ausmachen. Fisch. Ja, Fisch. Koch, Koch, Koch. Teller. Danke. Willst du rote Beete? Ah, danke. Banane. Ah, vergiss dich den Salat. Oh. Oh, diese Vegetation. Wow, das sieht gut aus, Kinder. Danke. Oh, Dad. Was denn? Ja. Hä, Dad, wieso sagt jeder meinen Namen in einem Tonfall, der den Eindruck erweckt, als würde ich etwas Nerviges … zusammengerufen, um Ihnen mitzuteilen, es ist jemand aus diesem Raum. Und woher wissen Sie das, Herr Braunbär? Ich habe alle Ihre Schultern mit feinem Glitzer bestreut, als sie gerade nicht hingeguckt haben. Warum? Damit derjenige, der hier auf die Schultern tippt, Glitzer am Finger haben wird. Uh, gute Idee. Also müssen wir uns jetzt nur alle Finger angucken und derjenige mit Glitzer drauf ist der tippende Übeltäter. Dad, ich muss gerade ganz dringend mein Buchhalter anrufen. Schnappt ihn. Erwischt. Hur ein weiterer gelöster Fall und ich kümmere mich wieder um das, was ich am besten kann. เฮ",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.13829787234042554,
-  "vocv": 2
+  "src": "auto"
  },
  "WzjDs8BWCR4": {
   "channel": "Peppa Pig Deutsch - Offizieller Kanal",
@@ -53346,7 +53644,7 @@
  "KxqtZAiTPTE": {
   "channel": "Authentic German Learning",
   "lang": "de",
-  "checked": "2026-11-24T20:43:32+00:00",
+  "checked": "2026-12-01T15:23:55+00:00",
   "title": "Präpositionen und ihre Fälle – Einfach erklärt! 🇩🇪📚",
   "duration": 488,
   "published": "20250207",
@@ -53364,39 +53662,47 @@
     "Was bedeutet es, dass eine Präposition einen Fall erfordert?",
     33,
     42,
-    5.54,
+    4.95,
     7
-   ],
-   [
-    "arbeit",
-    "nach (nach der Arbeit, nach dem Essen) bei (bei der Arbeit, bei einem Freund)",
-    123,
-    138,
-    5.57,
-    5
    ],
    [
     "richtigen",
     "dass du nach der Präposition ein Nomen oder Pronomen im richtigen Fall setzen musst.",
     78,
     89,
-    4.84,
+    5.58,
+    6
+   ],
+   [
+    "beispiel",
+    "Beispiel: „Mit“ erfordert den Dativ, also heißt es: „mit dem Freund“ (nicht „mit den Freund“ oder „mit der Freund“!).",
+    88,
+    103,
+    5.35,
+    6
+   ],
+   [
+    "lernen",
+    "dir das Schritt für Schritt erklären, damit du es einfach und verständlich lernen kannst.",
+    23,
+    34,
+    5.14,
     5
    ],
    [
-    "wegen",
-    "wegen (wegen des Staus, wegen der Krankheit) trotz (trotz des Regens, trotz der Arbeit)",
-    253,
-    269,
-    5.67,
-    4
+    "verwendest",
+    "Wenn du über eine Bewegung sprichst, verwendest du den Akkusativ, wenn du einen Zustand beschreibst,",
+    342,
+    353,
+    4.63,
+    6
    ],
    [
-    "fälle",
-    "Präpositionen, die bestimmte Fälle erfordern. Aber keine Sorge, ich werde",
-    16,
-    24,
-    4.7,
+    "bedeutet",
+    "Was bedeutet es, dass eine Präposition einen Fall erfordert?",
+    33,
+    42,
+    4.52,
     4
    ],
    [
@@ -53416,35 +53722,27 @@
     3
    ],
    [
-    "zustand",
-    "je nachdem, ob die Handlung eine Bewegung oder einen Zustand beschreibt. Diese nennt",
-    302,
-    311,
-    4.79,
-    2
-   ],
-   [
     "erfordern",
     "Präpositionen, die bestimmte Fälle erfordern. Aber keine Sorge, ich werde",
     16,
     24,
     3.81,
-    7
+    10
    ],
    [
-    "erfordert",
-    "Was bedeutet es, dass eine Präposition einen Fall erfordert?",
-    33,
-    42,
-    4.17,
-    3
+    "staus",
+    "wegen (wegen des Staus, wegen der Krankheit) trotz (trotz des Regens, trotz der Arbeit)",
+    253,
+    269,
+    3.95,
+    2
    ],
    [
-    "achte",
-    "Achte darauf, dass nach diesen Präpositionen der Genitiv folgt: „wegen des Staus“ oder",
-    282,
-    291,
-    4.02,
+    "zimmer",
+    "in (in das Zimmer – Akkusativ, im Zimmer – Dativ) auf (auf den Tisch – Akkusativ,",
+    316,
+    332,
+    3.79,
     2
    ],
    [
@@ -53456,6 +53754,14 @@
     11
    ],
    [
+    "arbeit",
+    "nach (nach der Arbeit, nach dem Essen) bei (bei der Arbeit, bei einem Freund)",
+    123,
+    138,
+    3.16,
+    5
+   ],
+   [
     "genitiv",
     "den Urlaub“ oder „gegen den Wind“. Präpositionen mit dem Genitiv",
     218,
@@ -53464,28 +53770,20 @@
     5
    ],
    [
-    "nomen",
-    "Satz zu zeigen. Sie wird oft zusammen mit einem Nomen oder Pronomen verwendet. Aber",
-    58,
-    69,
-    3.33,
-    2
-   ],
-   [
-    "staus",
-    "wegen (wegen des Staus, wegen der Krankheit) trotz (trotz des Regens, trotz der Arbeit)",
-    253,
-    269,
-    3.33,
-    2
+    "tisch",
+    "ohne (ohne die Hilfe, ohne das Buch) um (um den Tisch, um die Ecke)",
+    200,
+    214,
+    3.52,
+    3
    ],
    [
     "präpositionen",
     "Präpositionen, die bestimmte Fälle erfordern. Aber keine Sorge, ich werde",
     16,
     24,
-    2.75,
-    20
+    2.69,
+    24
    ],
    [
     "akkusativ",
@@ -53496,21 +53794,29 @@
     10
    ],
    [
-    "präposition",
-    "Was bedeutet es, dass eine Präposition einen Fall erfordert?",
-    33,
-    42,
-    2.69,
-    4
+    "urlaub",
+    "für (für den Urlaub, für die Arbeit) gegen (gegen den Wind, gegen die Regeln)",
+    186,
+    201,
+    2.72,
+    2
    ]
   ],
   "kx": [
    [
-    "beispiel",
-    "Beispiel: „Mit“ erfordert den Dativ, also heißt es: „mit dem Freund“ (nicht „mit den Freund“ oder „mit der Freund“!).",
-    88,
-    103,
-    5.35,
+    "musst",
+    "dass du nach der Präposition ein Nomen oder Pronomen im richtigen Fall setzen musst.",
+    78,
+    89,
+    5.78,
+    4
+   ],
+   [
+    "wegen",
+    "wegen (wegen des Staus, wegen der Krankheit) trotz (trotz des Regens, trotz der Arbeit)",
+    253,
+    269,
+    5.67,
     4
    ],
    [
@@ -53522,12 +53828,36 @@
     4
    ],
    [
+    "freund",
+    "also heißt es: „mit dem Freund“ (nicht „mit den Freund“ oder „mit der Freund“!).",
+    94,
+    103,
+    5.11,
+    4
+   ],
+   [
+    "fälle",
+    "Präpositionen, die bestimmte Fälle erfordern. Aber keine Sorge, ich werde",
+    16,
+    24,
+    4.82,
+    4
+   ],
+   [
+    "kommt",
+    "hier kommt das Besondere: Manche Präpositionen „fordern“ einen bestimmten Fall, was bedeutet,",
+    68,
+    79,
+    5.71,
+    3
+   ],
+   [
     "bestimmte",
     "Präpositionen, die bestimmte Fälle erfordern. Aber keine Sorge, ich werde",
     16,
     24,
-    4.75,
-    2
+    4.38,
+    3
    ],
    [
     "wind",
@@ -53536,6 +53866,54 @@
     201,
     4.69,
     2
+   ],
+   [
+    "achte",
+    "Achte darauf, dass nach diesen Präpositionen der Genitiv folgt: „wegen des Staus“ oder",
+    282,
+    291,
+    4.54,
+    2
+   ],
+   [
+    "tipps",
+    "Es ist nicht immer einfach, die richtigen Fälle zu lernen, aber hier ein paar Tipps:",
+    358,
+    368,
+    4.51,
+    2
+   ],
+   [
+    "kontext",
+    "musst du auf den Kontext achten. Ich hoffe, dieses Video hat dir geholfen,",
+    436,
+    444,
+    4.35,
+    2
+   ],
+   [
+    "üben",
+    "Verwende Flashcards oder Apps, um die Präpositionen und ihre Fälle zu üben.",
+    390,
+    398,
+    4.34,
+    2
+   ],
+   [
+    "bereitet",
+    "In diesem Video geht es um ein Thema, das vielen Deutschlernern Kopfzerbrechen bereitet:",
+    7,
+    17,
+    4.19,
+    1
+   ],
+   [
+    "manche",
+    "hier kommt das Besondere: Manche Präpositionen „fordern“ einen bestimmten Fall, was bedeutet,",
+    68,
+    79,
+    4.17,
+    1
    ],
    [
     "benötigen",
@@ -53554,28 +53932,60 @@
     1
    ],
    [
-    "buches",
-    "während (während des Urlaubs, während der Pause) anstatt (anstatt des Buches, anstatt der Antwort)",
-    268,
-    283,
+    "buch",
+    "ohne (ohne die Hilfe, ohne das Buch) um (um den Tisch, um die Ecke)",
+    200,
+    214,
     4.07,
     1
    ],
    [
-    "pronomen",
+    "park",
+    "Akkusativ erfordern. Hier einige wichtige: durch (durch den Park, durch das Fenster)",
+    174,
+    187,
+    3.97,
+    1
+   ],
+   [
+    "nomen",
     "Satz zu zeigen. Sie wird oft zusammen mit einem Nomen oder Pronomen verwendet. Aber",
     58,
     69,
-    3.19,
+    3.33,
     2
    ],
    [
-    "verwendest",
-    "Wenn du über eine Bewegung sprichst, verwendest du den Akkusativ, wenn du einen Zustand beschreibst,",
-    342,
-    353,
-    3.02,
+    "wand",
+    "auf dem Tisch – Dativ) an (an die Wand – Akkusativ, an der Wand – Dativ)",
+    331,
+    343,
+    3.33,
     2
+   ],
+   [
+    "schritt",
+    "dir das Schritt für Schritt erklären, damit du es einfach und verständlich lernen kannst.",
+    23,
+    34,
+    3.25,
+    2
+   ],
+   [
+    "zustand",
+    "je nachdem, ob die Handlung eine Bewegung oder einen Zustand beschreibt. Diese nennt",
+    302,
+    311,
+    3.18,
+    2
+   ],
+   [
+    "achten",
+    "musst du auf den Kontext achten. Ich hoffe, dieses Video hat dir geholfen,",
+    436,
+    444,
+    3.47,
+    1
    ],
    [
     "schriftsprache",
@@ -53583,6 +53993,14 @@
     237,
     246,
     2.98,
+    1
+   ],
+   [
+    "schlüssel",
+    "die Präpositionen besser zu verstehen! Denk daran, üben ist der Schlüssel zum Erfolg.",
+    443,
+    453,
+    2.94,
     1
    ],
    [
@@ -53600,14 +54018,31 @@
     8,
     2.82,
     1
+   ],
+   [
+    "besondere",
+    "hier kommt das Besondere: Manche Präpositionen „fordern“ einen bestimmten Fall, was bedeutet,",
+    68,
+    79,
+    2.56,
+    1
+   ],
+   [
+    "authentic",
+    "Hallo, liebe Deutschlerner! Ich bin’s, Mark von Authentic German Learning.",
+    0,
+    8,
+    2.1,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.1486697965571205,
+  "vocv": 2,
   "tx": "Hallo, liebe Deutschlerner! Ich bin’s, Mark von Authentic German Learning. In diesem Video geht es um ein Thema, das vielen Deutschlernern Kopfzerbrechen bereitet: Präpositionen, die bestimmte Fälle erfordern. Aber keine Sorge, ich werde dir das Schritt für Schritt erklären, damit du es einfach und verständlich lernen kannst. Was bedeutet es, dass eine Präposition einen Fall erfordert? Zunächst einmal: Was bedeutet es eigentlich, dass eine Präposition einen Fall erfordert? Eine Präposition ist ein kleines Wort, das dir hilft, Verhältnisse zwischen Wörtern in einem Satz zu zeigen. Sie wird oft zusammen mit einem Nomen oder Pronomen verwendet. Aber hier kommt das Besondere: Manche Präpositionen „fordern“ einen bestimmten Fall, was bedeutet, dass du nach der Präposition ein Nomen oder Pronomen im richtigen Fall setzen musst. Beispiel: „Mit“ erfordert den Dativ, also heißt es: „mit dem Freund“ (nicht „mit den Freund“ oder „mit der Freund“!). Präpositionen mit dem Dativ Schauen wir uns ein paar Präpositionen an, die immer den Dativ erfordern: mit (mit dem Auto, mit der Freundin) nach (nach der Arbeit, nach dem Essen) bei (bei der Arbeit, bei einem Freund) von (von dem Mann, von der Stadt) zu (zu dem Konzert, zu der Schule) Alle diese Präpositionen benötigen den Dativ, das bedeutet, du musst den richtigen Dativartikel benutzen. Zum Beispiel: „mit der Freundin“ oder „bei dem Arzt“. Präpositionen mit dem Akkusativ Jetzt kommen Präpositionen, die den Akkusativ erfordern. Hier einige wichtige: durch (durch den Park, durch das Fenster) für (für den Urlaub, für die Arbeit) gegen (gegen den Wind, gegen die Regeln) ohne (ohne die Hilfe, ohne das Buch) um (um den Tisch, um die Ecke) Mit diesen Präpositionen musst du den Akkusativ benutzen, zum Beispiel: „für den Urlaub“ oder „gegen den Wind“. Präpositionen mit dem Genitiv Nun noch ein schwierigerer Fall: Präpositionen, die den Genitiv erfordern. Der Genitiv wird in der gesprochenen Sprache heutzutage weniger verwendet, aber in der Schriftsprache und in formaleren Kontexten kommt er noch häufig vor. Einige Beispiele: wegen (wegen des Staus, wegen der Krankheit) trotz (trotz des Regens, trotz der Arbeit) während (während des Urlaubs, während der Pause) anstatt (anstatt des Buches, anstatt der Antwort) Achte darauf, dass nach diesen Präpositionen der Genitiv folgt: „wegen des Staus“ oder „trotz der Arbeit“. Wechselpräpositionen Es gibt auch Präpositionen, die entweder den Akkusativ oder den Dativ erfordern, je nachdem, ob die Handlung eine Bewegung oder einen Zustand beschreibt. Diese nennt man „Wechselpräpositionen“. Hier sind einige Beispiele: in (in das Zimmer – Akkusativ, im Zimmer – Dativ) auf (auf den Tisch – Akkusativ, auf dem Tisch – Dativ) an (an die Wand – Akkusativ, an der Wand – Dativ) Wenn du über eine Bewegung sprichst, verwendest du den Akkusativ, wenn du einen Zustand beschreibst, verwendest du den Dativ. Wie kannst du dir das merken? Es ist nicht immer einfach, die richtigen Fälle zu lernen, aber hier ein paar Tipps: Übung macht den Meister! Versuche, Sätze mit den Präpositionen zu bilden und achte immer darauf, den richtigen Fall zu benutzen. Lerne Präpositionen in kleinen Gruppen – zum Beispiel alle Präpositionen mit dem Dativ oder Akkusativ. Verwende Flashcards oder Apps, um die Präpositionen und ihre Fälle zu üben. Höre dir viel authentisches Deutsch an, um ein Gefühl für die richtige Verwendung der Präpositionen zu bekommen. Zusammenfassung Also, wir haben heute gelernt, dass Präpositionen bestimmte Fälle erfordern und dass es wichtig ist, den richtigen Fall zu verwenden, um korrekt zu sprechen und zu schreiben. Es gibt Präpositionen, die den Dativ, Akkusativ oder Genitiv erfordern, und bei den Wechselpräpositionen musst du auf den Kontext achten. Ich hoffe, dieses Video hat dir geholfen, die Präpositionen besser zu verstehen! Denk daran, üben ist der Schlüssel zum Erfolg. Wenn du noch mehr zu diesem Thema lernen möchtest oder Fragen hast, schau dir gerne auch meine anderen Videos an. Und vergiss nicht, dich für meinen Newsletter anzumelden, um regelmäßig neue Tipps und Lernmaterialien zu bekommen! AuthenticGermanLearning.com/free Danke fürs Zuschauen! Bis zum nächsten Mal — tschüss!",
   "gist": "w",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.1486697965571205,
-  "vocv": 2
+  "src": "cc"
  },
  "4PNmKidtXJk": {
   "channel": "Miffy - Deutsch",
@@ -54571,7 +55006,7 @@
  "rBgvqnYvD5o": {
   "channel": "Chill German",
   "lang": "de",
-  "checked": "2026-11-25T01:07:44+00:00",
+  "checked": "2026-12-01T15:17:23+00:00",
   "title": "Kaffeeklatsch / Intermediate German Comprehensible Input B1 B2",
   "duration": 805,
   "published": "20260530",
@@ -54601,20 +55036,28 @@
     10
    ],
    [
-    "dort",
-    "dann dort gegen Kleidung von anderen",
-    130,
-    137,
-    5.78,
-    8
+    "video",
+    "geteilte Video hilft uns weiterhin, diese Videos machen",
+    251,
+    259,
+    5.13,
+    9
    ],
    [
-    "endlich",
-    "habe ich endlich endlich wieder Zugang",
-    44,
-    52,
-    5.29,
-    8
+    "monat",
+    "ein exklusives Video einmal im Monat,",
+    271,
+    279,
+    4.99,
+    9
+   ],
+   [
+    "möchte",
+    "nicht mehr haben möchte und kann sie",
+    127,
+    135,
+    4.7,
+    6
    ],
    [
     "termin",
@@ -54633,19 +55076,19 @@
     4
    ],
    [
-    "freue",
-    "Ich freue mich total, dass ihr uns",
-    212,
-    218,
-    4.61,
+    "nächsten",
+    "dass wir beide am Anfang nächsten Monat",
+    343,
+    351,
+    4.55,
     4
    ],
    [
-    "unterstützen",
-    "unterstützen möchtet. Und sowohl ich als auch Paulina",
-    215,
-    225,
-    4.76,
+    "haar",
+    "Haar. Ich habe sehr helles Haar im Gesicht,",
+    514,
+    521,
+    4.1,
     3
    ],
    [
@@ -54657,35 +55100,19 @@
     3
    ],
    [
-    "monats",
-    "Ende diesen Monats auch hierher und dann",
-    389,
-    396,
-    4.19,
-    2
-   ],
-   [
-    "porto",
-    "Ausflug für ein paar Tage nach Porto.",
-    660,
-    667,
-    3.95,
-    2
-   ],
-   [
     "vernünftigen",
     "Es gibt jetzt tatsächlich vernünftigen Kaffee hier in Nazareth.",
     299,
     309,
-    3.74,
+    4.12,
     2
    ],
    [
-    "möchtet",
-    "unterstützen möchtet. Und sowohl ich als auch Paulina",
-    215,
-    225,
-    3.44,
+    "professionellen",
+    "einen sehr professionellen Eindruck gemacht. Ja, sie waren sehr freundlich,",
+    584,
+    591,
+    4.03,
     2
    ],
    [
@@ -54694,6 +55121,14 @@
     10,
     23,
     3.4,
+    2
+   ],
+   [
+    "kleidungsstück",
+    "Kleidungsstück gefunden, das ich hier trage.",
+    149,
+    156,
+    3.25,
     2
    ],
    [
@@ -54731,6 +55166,30 @@
   ],
   "kx": [
    [
+    "dort",
+    "dann dort gegen Kleidung von anderen",
+    130,
+    137,
+    5.78,
+    8
+   ],
+   [
+    "neues",
+    "und vielleicht findet man etwas Neues.",
+    141,
+    150,
+    5.36,
+    8
+   ],
+   [
+    "endlich",
+    "habe ich endlich endlich wieder Zugang",
+    44,
+    52,
+    5.29,
+    8
+   ],
+   [
     "einmal",
     "Jahr auch schon einmal waren. Wenn ihr ein paar ältere Videos gesehen",
     31,
@@ -54747,11 +55206,51 @@
     6
    ],
    [
+    "jeder",
+    "Jeder bringt etwas mit und dann kann man",
+    136,
+    142,
+    5.62,
+    6
+   ],
+   [
+    "trinken",
+    "Und heute trinken wir tatsächlich echt",
+    16,
+    23,
+    4.76,
+    3
+   ],
+   [
+    "unterstützen",
+    "unterstützen möchtet. Und sowohl ich als auch Paulina",
+    215,
+    225,
+    4.76,
+    3
+   ],
+   [
+    "reise",
+    "bevor wir unsere Reise begonnen haben",
+    693,
+    699,
+    4.68,
+    3
+   ],
+   [
     "konzert",
     "ein Konzert. Und zwar habe ich mir kurz",
     689,
     697,
     4.61,
+    3
+   ],
+   [
+    "funktioniert",
+    "geguckt, wie gut es funktioniert hat,",
+    484,
+    490,
+    4.51,
     3
    ],
    [
@@ -54763,12 +55262,36 @@
     3
    ],
    [
-    "kennengelernt",
-    "ein paar Leute kennengelernt, die hier",
-    184,
-    192,
-    4.18,
-    1
+    "weitermachen",
+    "und wie wir weitermachen. Eventuell machen wir einfach mit einer",
+    489,
+    498,
+    3.96,
+    2
+   ],
+   [
+    "porto",
+    "Ausflug für ein paar Tage nach Porto.",
+    660,
+    667,
+    3.95,
+    2
+   ],
+   [
+    "laser",
+    "benutzt wird, Laser oder Elektrolyse, wenn alles gut geht, habe ich in drei",
+    527,
+    536,
+    3.89,
+    2
+   ],
+   [
+    "nähe",
+    "Nähe zu fahren, um etwas Neues zu sehen",
+    430,
+    436,
+    3.65,
+    2
    ],
    [
     "unendlich",
@@ -54779,11 +55302,19 @@
     1
    ],
    [
-    "passender",
-    "Das ist dann ein bisschen passender als",
-    373,
-    380,
-    3.59,
+    "verlaufen",
+    "verlaufen sind. Wir haben in Bilbao sehr viele Leute",
+    89,
+    95,
+    4.17,
+    1
+   ],
+   [
+    "letzten",
+    "dazu, wie die letzten paar Monate so",
+    87,
+    92,
+    3.58,
     1
    ],
    [
@@ -54795,11 +55326,11 @@
     1
    ],
    [
-    "blaues",
-    "Pullover, es ist einfach ein blaues",
-    160,
-    168,
-    3.56,
+    "riesen",
+    "natürlich ein riesen Kontrast dazu, wie die letzten paar Monate so",
+    85,
+    92,
+    3.57,
     1
    ],
    [
@@ -54808,6 +55339,22 @@
     550,
     555,
     3.56,
+    1
+   ],
+   [
+    "buy",
+    "möchtet, dann könnt ihr das auf Buy Me",
+    261,
+    269,
+    3.52,
+    1
+   ],
+   [
+    "umständlich",
+    "umständlich mit Bussen fahren müssen. Das öffnet uns tatsächlich einfach sehr",
+    443,
+    453,
+    3.5,
     1
    ],
    [
@@ -54825,14 +55372,47 @@
     23,
     2.46,
     2
+   ],
+   [
+    "clothing",
+    "Nazaré bei einem Clothing Swap, einem",
+    116,
+    123,
+    2.3,
+    2
+   ],
+   [
+    "gesichtsbehaarung",
+    "mir die Gesichtsbehaarung entfernen zu lassen. Ich hatte jetzt vor ungefähr",
+    455,
+    464,
+    2.08,
+    2
+   ],
+   [
+    "paulina",
+    "Und sowohl ich als auch Paulina",
+    217,
+    225,
+    2.92,
+    1
+   ],
+   [
+    "musikfestival",
+    "Portugal auf ein Musikfestival, wo wir dann Tickets für ein David Byrne",
+    722,
+    732,
+    2.9,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.07544672402382528,
+  "vocv": 2,
   "tx": "Hallo und herzlich willkommen zu einer neuen Folge von Chill German und einem neuen Kaffeeklatsch mit Jam. Und heute trinken wir tatsächlich echt einen Kaffee im Kaffeeklatsch. Man soll es kaum glauben. Wir sind jetzt in Nazaré in einer Wohnung, in der wir vor ungefähr einem Jahr auch schon einmal waren. Wenn ihr ein paar ältere Videos gesehen habt, dann erkennt ihr die Wohnung vielleicht wieder. Und weil wir hier sind, habe ich endlich endlich wieder Zugang zu einer richtigen Kaffeemaschine. Deswegen trinke ich einen Cappuccino, den ich gerade selber gemacht habe. Das habe ich sehr vermisst. … sehr viel unterwegs, wir haben sehr viel gemacht und hier kochen wir ganz viel, wir machen ganz ganz viel leckeres Essen, aber hauptsächlich sind wir einfach nur unter uns. Wir haben gestern zum ersten Mal etwas daran geändert. Wir waren gestern hier in Nazaré bei einem Clothing Swap, einem Kleidertausch. Bei einem Clothing Swap, Kleidertausch, bringt man alte Kleidung mit, die man nicht mehr haben möchte und kann sie dann dort gegen Kleidung von anderen Personen tauschen. Jeder bringt etwas mit und dann kann man die ganzen Kleidungsstücke durchsuchen und vielleicht findet man etwas … haben sie inzwischen auch ein neues Zuhause gefunden. Und tatsächlich haben wir dann dort auch ein paar Leute kennengelernt, die hier in Nazaré und in der Umgebung leben. Es ist sehr erfreulich, dass man auch hier in Nazaré neue Leute treffen kann. Das ist eine Erfahrung, die wir hier bisher noch nicht so gemacht haben und die vielleicht jetzt häufiger auch vorkommt. Ich möchte einmal all unseren Patreon Subscribern danken. Ich freue mich total, dass ihr uns unterstützen möchtet. Und sowohl ich als auch Paulina hätten niemals so viel Motivation, das Ganze so weiterzumachen, wenn ihr nicht … machen. Auf Patreon bekommt ihr dann auch immer ein exklusives Video einmal im Monat, alle diese Videos ohne Untertitel und Transkripte zu jedem Video, das wir hochladen. Also, noch einmal ein großes Dankeschön an alle unsere Patreon Subscriber. Ganz neu auch, das gab es hier in der Stadt letztes Jahr noch nicht, als wir hier waren, ist ein neues Café. Es gibt jetzt tatsächlich vernünftigen Kaffee hier in Nazareth. Das war vorher nicht möglich. Das konnte man hier einfach nicht finden und jetzt kann man, ich glaube, vier Tage die Woche in diesem Café vernünftigen Kaffee trinken. Wir … fliegen. Dort können wir dann endlich Freunde besuchen und Leute, die wir jetzt schon seit fünf Monaten nicht mehr gesehen haben, endlich wiedersehen. Man wird schon ein bisschen einsam, wenn man so reist wie wir und wir haben diese Leute einfach sehr vermisst. Wir werden dann in Berlin auch Palinas Geburtstag feiern. Das ist dann ein bisschen passender als das hier in Nazaré alleine zu machen. Wir haben die Wohnung hier zumindest für die ersten zwei Monate nicht ganz für uns alleine. Palinas Familie kommt zum Ende diesen Monats auch hierher und dann müssen wir uns die Wohnung mit … erreichen. Wir können uns jetzt spontan einfach entscheiden, mal in eine Stadt in der Nähe zu fahren, um etwas Neues zu sehen oder etwas zu tun, was man hier in Nazaré einfach nicht tun kann. Und wir können jetzt die anderen Strände erreichen, ohne dass wir ganz umständlich mit Bussen fahren müssen. Das öffnet uns tatsächlich einfach sehr die Welt hier. Und ich habe deswegen jetzt auch angefangen, mir die Gesichtsbehaarung entfernen zu lassen. Ich hatte jetzt vor ungefähr einer Woche meinen ersten Termin in Leiria, eine kleine portugiesische Stadt, die in der Nähe von Nazaré liegt, und … ist, dann versuchen wir es mit Elektrolyse. Elektrolyse ist leider aufwendiger, ein bisschen teurer und auch ein bisschen schmerzhafter, aber es funktioniert auch bei hellem Haar. Ich habe sehr helles Haar im Gesicht, deswegen kann es sein, dass die Laserbehandlung einfach nicht funktioniert. Aber egal, welche Version am Ende benutzt wird, Laser oder Elektrolyse, wenn alles gut geht, habe ich in drei Monaten endlich keine Gesichtsbehaarung mehr. Und da freue ich mich schon wirklich sehr, sehr drauf, dass Ich kann mir das noch gar nicht vorstellen, wie wundervoll das sein wird, endlich mich … professionellen Eindruck gemacht. Ja, sie waren sehr freundlich, aber sie schienen auch wirklich zu wissen, wovon sie sprechen. Ich hatte einmal schon vorher einen Termin für eine Laserbehandlung in Berlin, aber das hat mir kein so gutes Gefühl gegeben. Das hat sich hier deutlich besser und deutlich professioneller angefühlt zu einem Bruchteil des Preises. In Berlin habe ich damals 40 Euro bezahlt für eine Session, für einen Termin und hier hat das Ganze 17 Euro gekostet mit einer kostenlosen Beratung vorher. Und deswegen möchte ich jetzt gerne die Gelegenheit wirklich nutzen, während wir … ist eine Stadt, die Palina und ich sehr gerne mögen und auch dort haben wir schon früher zu den Anfängen dieses Kanals ein paar Videos gemacht. Die könnt ihr auch unten in der Beschreibung finden. Eine große Sache, die jetzt in der nahen Zukunft liegt, auf die ich mich unheimlich freue, ist ein Konzert. Und zwar habe ich mir kurz bevor wir unsere Reise begonnen haben überlegt, dass ich ja jetzt vielleicht eigentlich die Möglichkeit habe, auf ein David Byrne Konzert zu gehen. Ich persönlich liebe David Byrne. Er ist mit Abstand einer meiner absoluten Lieblingsmusikerinnen. Und ja, im Juli … passiert. Da mache ich ganz sicherlich auch noch ein kleines Video zu, wenn wir dann dort sind. Ich glaube, viel mehr gibt es im Moment gar nicht wirklich zu erzählen. Wie gesagt, hier in Nazaré ist alles ein bisschen langsamer, alles ein bisschen ruhiger. Und ich glaube, die wichtigsten Dinge habe ich jetzt schon erzählt. Wenn ihr Fragen für mich habt, dann schreibt sie unten in die Kommentare. Ich würde mich sehr, sehr freuen, alle eure Fragen zu beantworten. Ansonsten sehen wir uns natürlich im nächsten Video. Und bis dahin wünsche ich euch allen einen wunderschönen Tag. Und Jam out.",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.08066184074457083,
-  "vocv": 2
+  "src": "auto"
  },
  "BpLwfuKDLXc": {
   "channel": "Deutsch verstehen",
@@ -56246,7 +56826,7 @@
  "omfb5tjFSIM": {
   "channel": "Easy German",
   "lang": "de",
-  "checked": "2026-11-25T04:16:37+00:00",
+  "checked": "2026-12-01T15:08:44+00:00",
   "title": "Ugly vs. Beautiful German Words (Easy German Podcast from Köln)",
   "duration": 1984,
   "published": "20260721",
@@ -56265,7 +56845,7 @@
     259,
     265,
     5.22,
-    85
+    104
    ],
    [
     "schön",
@@ -56273,23 +56853,23 @@
     320,
     324,
     5.52,
-    30
+    58
    ],
    [
-    "genau",
-    "möchte. Genau. Es gibt hunderte Tutorinnen für Deutsch, aber auch für",
-    162,
-    170,
-    5.65,
-    21
+    "sagen",
+    "hier und ich muss sagen, ich bin ein",
+    49,
+    55,
+    5.68,
+    43
    ],
    [
-    "okay",
-    "aber ja, Pilz. Ja, okay. Ist leider",
-    278,
-    283,
-    4.97,
-    21
+    "finde",
+    "Ich finde Sucht hat schon was Negatives,",
+    379,
+    383,
+    5.6,
+    32
    ],
    [
     "publikum",
@@ -56300,28 +56880,28 @@
     21
    ],
    [
-    "wörter",
-    "sind schöne und hässliche Wörter. Es",
-    228,
-    237,
-    4.35,
-    16
-   ],
-   [
-    "schönes",
-    "dem Kopf ein besonders schönes Wort, was",
-    259,
-    265,
-    4.62,
-    13
-   ],
-   [
     "schrecklich",
     "von 1 bis 10. Ein ist ganz schrecklich.",
     316,
     323,
     4.22,
-    9
+    18
+   ],
+   [
+    "möchte",
+    "möchte und persönliches Feedback haben möchte. Genau. Es gibt hunderte",
+    160,
+    168,
+    4.7,
+    13
+   ],
+   [
+    "klingt",
+    "klingt, aber wir haben das damals",
+    467,
+    473,
+    4.21,
+    8
    ],
    [
     "manuel",
@@ -56332,12 +56912,20 @@
     18
    ],
    [
+    "gemütlich",
+    "So viele, z.B. gemütlich. Mhm.",
+    264,
+    272,
+    4.12,
+    13
+   ],
+   [
     "hack",
     "Wort Hack, man hackt etwas, das ist so",
     504,
     510,
-    3.73,
-    12
+    3.79,
+    13
    ],
    [
     "schmetterling",
@@ -56348,14 +56936,6 @@
     11
    ],
    [
-    "ähm",
-    "andersrum gemacht und haben ähm all die",
-    469,
-    475,
-    4.12,
-    10
-   ],
-   [
     "hackfleisch",
     "Das nächste Wort ist Hackfleisch. Manuel, du ziehst dir das Gesicht",
     487,
@@ -56364,36 +56944,36 @@
     10
    ],
    [
-    "lebensfreude",
-    "Lebensfreude. Du merkst viele Kompositer heute,",
-    1483,
-    1491,
+    "sehnen",
+    "nach etwas sehnen. Wenn man etwas",
+    360,
+    368,
+    3.58,
+    7
+   ],
+   [
+    "handschuhe",
+    "Handschuhe, was sagt ihr? Wir haben ja viele Kompositer heute und",
+    1274,
+    1285,
+    3.24,
+    6
+   ],
+   [
+    "hause",
+    "jetzt zu Hause hört oder sieht, was",
+    297,
+    303,
     3.56,
     5
-   ],
-   [
-    "jain",
-    "Jain, das ist ein Wort, da habe ich mich",
-    1128,
-    1137,
-    3.03,
-    5
-   ],
-   [
-    "negatives",
-    "Sucht ist ja eigentlich etwas Negatives,",
-    367,
-    374,
-    3.55,
-    4
    ],
    [
     "popel",
     "Unser nächstes Wort ist der Popel.",
     859,
     866,
-    2.71,
-    9
+    2.2,
+    10
    ],
    [
     "weltschmerz",
@@ -56412,30 +56992,62 @@
     5
    ],
    [
-    "fressnapf",
-    "es ist das Wort Fressnapf. Oh ja.",
-    1514,
-    1522,
-    2.49,
+    "code",
+    "Code Easy Live 10 bekommt ihr 10 €",
+    182,
+    191,
+    2.51,
     5
    ]
   ],
   "kx": [
    [
-    "finde",
-    "Ich finde Sucht hat schon was Negatives,",
-    379,
-    383,
-    5.3,
-    18
+    "unser",
+    "Ist das unser lieber Jane Schamerski?",
+    85,
+    90,
+    5.43,
+    29
    ],
    [
-    "sagen",
-    "hier und ich muss sagen, ich bin ein",
-    49,
-    55,
-    5.68,
-    16
+    "deutschen",
+    "schönsten Wörter der deutschen Sprache und was sind die hässlichsten Wörter der",
+    251,
+    260,
+    5.24,
+    24
+   ],
+   [
+    "genau",
+    "möchte. Genau. Es gibt hunderte Tutorinnen für Deutsch, aber auch für",
+    162,
+    170,
+    5.65,
+    21
+   ],
+   [
+    "okay",
+    "aber ja, Pilz. Ja, okay. Ist leider",
+    278,
+    283,
+    4.97,
+    21
+   ],
+   [
+    "gibt",
+    "möchte. Genau. Es gibt hunderte Tutorinnen für Deutsch, aber auch für",
+    162,
+    170,
+    5.6,
+    17
+   ],
+   [
+    "sprache",
+    "geht um die deutsche Sprache und wir",
+    232,
+    240,
+    5.07,
+    13
    ],
    [
     "youtube",
@@ -56446,12 +57058,52 @@
     7
    ],
    [
+    "tiere",
+    "aber Tiere essen nicht. Tiere fressen.",
+    1526,
+    1533,
+    4.61,
+    6
+   ],
+   [
+    "nächste",
+    "Das nächste Wort ist Hackfleisch. Manuel, du ziehst dir das Gesicht",
+    487,
+    499,
+    4.55,
+    6
+   ],
+   [
+    "negatives",
+    "Sucht ist ja eigentlich etwas Negatives,",
+    367,
+    374,
+    4.4,
+    6
+   ],
+   [
     "nee",
     "Nee, in Berlin sagen die Leute einfach",
     73,
     78,
     4.35,
     6
+   ],
+   [
+    "beschreibt",
+    "Das Wort Hack beschreibt, was man hört.",
+    511,
+    517,
+    4.33,
+    6
+   ],
+   [
+    "ähm",
+    "andersrum gemacht und haben ähm all die",
+    469,
+    475,
+    4.12,
+    10
    ],
    [
     "feierabend",
@@ -56462,28 +57114,100 @@
     9
    ],
    [
-    "gemütlich",
-    "So viele, z.B. gemütlich. Mhm.",
-    264,
-    272,
-    4.12,
-    7
+    "sehnsucht",
+    "Sehnsucht und ihr könnt jetzt live auf",
+    291,
+    298,
+    4.1,
+    5
+   ],
+   [
+    "hässlich",
+    "hässlich gemacht. Na ja, gut, aber das Publikum kann sich",
+    1560,
+    1567,
+    4.02,
+    5
+   ],
+   [
+    "mikrofon",
+    "einfach ungefragt ins Mikrofon? ",
+    82,
+    90,
+    3.72,
+    5
+   ],
+   [
+    "wahnsinnig",
+    "wahnsinnig freundliche liebe Menschen. Wir haben gestern Straßeninterviews",
+    57,
+    65,
+    4.18,
+    4
+   ],
+   [
+    "lebensfreude",
+    "Lebensfreude. Du merkst viele Kompositer heute,",
+    1483,
+    1491,
+    3.56,
+    5
+   ],
+   [
+    "jain",
+    "Jain, das ist ein Wort, da habe ich mich",
+    1128,
+    1137,
+    3.03,
+    5
+   ],
+   [
+    "nippel",
+    "also ich finde Nippel irgendwie schöner.",
+    1059,
+    1065,
+    3.42,
+    3
+   ],
+   [
+    "dänisch",
+    "Ja. Oder dänisch. Dänisch. Dänisch. Und ähm aber es ist,",
+    683,
+    689,
+    3.24,
+    3
+   ],
+   [
+    "gemütlichkeit",
+    "Gemütlichkeit. Manchmal sagt man auch dieses Wort gibt",
+    667,
+    675,
+    3.21,
+    3
+   ],
+   [
+    "arbeit",
+    "den das Ende der Arbeit. Genau. Wenn die Arbeit zu Ende ist, das",
+    595,
+    604,
+    3.16,
+    3
+   ],
+   [
+    "fressnapf",
+    "es ist das Wort Fressnapf. Oh ja.",
+    1514,
+    1522,
+    2.49,
+    5
    ],
    [
     "schleim",
     "Schleim und Beutel, aber ich bin nicht",
     1656,
     1661,
-    3.31,
-    4
-   ],
-   [
-    "sehnen",
-    "nach etwas sehnen. Wenn man etwas",
-    360,
-    368,
-    3.58,
-    3
+    2.23,
+    5
    ],
    [
     "fernweh",
@@ -56494,20 +57218,37 @@
     4
    ],
    [
-    "schrecklichste",
-    "schrecklichste Wort? Manuel, hast du ein",
-    1789,
-    1794,
-    2.54,
+    "schleimbeutel",
+    "Ja. Und warum das Schleimbeutel sind,",
+    1612,
+    1618,
+    2.31,
     4
+   ],
+   [
+    "kari",
+    "Hallo Kari. Na,",
+    41,
+    46,
+    2.81,
+    3
+   ],
+   [
+    "beutel",
+    "Schleim und Beutel, aber ich bin nicht",
+    1656,
+    1661,
+    2.46,
+    3
    ]
   ],
+  "kxv": 2,
+  "voc": 0.09965397923875433,
+  "vocv": 2,
   "tx": "Halli hallo. Oh. Halli hallo, herzlich willkommen heute Abend aus Köln mit einer Live Aufzeichnung des Easy German Podcasts. Willkommen Manuel. Hallo Kari. Na, na, wie geht's dir hier in Köln? Sehr gut. Wir sind schon seit zwei Tagen hier und ich muss sagen, ich bin ein bisschen in Köln verliebt. So geht's mir auch. Köln hat einfach wahnsinnig freundliche liebe Menschen. Wir haben gestern Straßeninterviews gemacht und selbst diejenigen, die nein gesagt haben, haben immer eine Erklärung mitgeliefert. Es tut mir sehr leid, aber ich habe jetzt einen wichtigen Termin. Das passiert in Berlin … dran gedacht hast. Wir wollen gleich mit euch zusammen herausfinden, was sind eigentlich die schönsten Wörter der deutschen Sprache und was sind die hässlichsten Wörter der deutschen Sprache? Janusch, hast du aus dem Kopf ein besonders schönes Wort, was wo du immer schon gedacht hast, das mag ich? So viele, z.B. gemütlich. Mhm. Oder Ja, na gut. Pilzner Urkfell, das ist kein Wort der deutschen Sprache, aber ja, Pilz. Ja, okay. Ist leider nicht auf unserer Liste. Wir testen das einfach mal, indem wir anfangen. Manuel, sehr gerne. Das ganze funktioniert so. Ich werde euch ein Wort zeigen, z. … vergleichen. Dann ist das, wie heißt das auf Spanisch? Maripossa. Auf Französisch. Papillon. Oh, auf polnisch Janusch Mottel. Und dann auf Deutsch Schmetterling. Schmetterling. Genau. Deswegen denken viele Leute, dass Deutsch nicht gut klingt, aber wir haben das damals andersrum gemacht und haben ähm all die anderen alle schrecklich ausgesprochen und das Video ging damals viral. Da gibt's ein Video, das verlinken wir mal. Weiter geht's. Also, wir sind beim Schmetterling bei 6,5 gelandet. Hm, ich hätte da mehr erwartet. Das nächste Wort ist Hackfleisch. Manuel, du ziehst dir das Gesicht … nämlich Tschüssikowski, ich gehe nach Hause. Ja, San Francisco. Scheiß auf die Arbeit, ich habe Feierabend. Das nächste Wort ist ein Wort ähm das uns an etwas Positives erinnert, die Gemütlichkeit. Manchmal sagt man auch dieses Wort gibt es nicht in allen Sprachen. Was heißt Gemütlichkeit? Die Gemütlichkeit, also es gibt das sowas ähnliches auf Schwedisch. Hüge. Ja. Oder dänisch. Dänisch. Dänisch. Und ähm aber es ist, glaube ich, immer ein bisschen was anderes. Also im Deutschen würde ich sagen, man kann es sich zu Hause gemütlich machen, ein gemütliches Wohnzimmer, wenn das Licht … eine Zwischenfrage fragen? Woher kommt diese Liste an Wörtern? Wer hat die ausgesucht? Ja, Manuel, diese Liste habe ich ausgesucht. Ja, es ist eine Mischung an Wörtern, die ihr vorgeschlagen habt, denn wir haben auf YouTube schon mal gesucht. Kennst du die Community Section auf YouTube? Ja, klar. Da geht's heiß her auf unserem YouTube-Kanal. Da gibt's manchmal Quisse und manchmal gibt's auch einfach Fragen und neulich haben wir gefragt, was ist das schönste deutsche Wort? Und das war nicht auf der Liste. Ah, ich habe dann noch ein paar Wörter dazu gemischt mit meiner eigenen Recherche. Okay. … Betonung? Nippel. Okay, Manuel. Ja, also die Brustwarze hat eine 3,7 bekommen auf unserer Skala. Gut, das passt. Es ist nicht das schlimmste Wort, aber nah dran. Wir machen weiter mit dem Augenblick. Der Augenblick. Wow. Also die Augen, mit denen guckt man und der Blick, das ist auch das, was man macht und Augenblick zusammen. Also mit den Augen kann man blicken, aber Augenblick zusammen, das heißt ein ganz kurzer Moment und ich finde, das ist wirklich ein perfektes Wort, weil man kann ja mit den Augen auch immer nur eine Sache fokussieren und das ist so der Augenblick und dann ist er schon … was man an die Hände macht? Ganz klar im Winter Handschuhe. Richtig. Schuhe für die Hände. Das ist eigentlich eine schöne Idee, oder? Ich finde, das ist genau wie Stefan gesagt hat, das ist ein Wort, was seinen Zweck erfüllt. Da muss man jetzt kein Wort sich ausdenken, sondern man nimmt einfach die beiden Wörter, die zusammenpassen, dann versteht jeder, was gemeint ist. In unserem YouTube Publikum waren da sehr viele positive Antworten. Hier nur eine 7,0. Immerhin 7,0 solides Mittelfeld für die Handschuhe. Janusch, was hast du dazu zu sagen? Das Problem mit dem Wort Handschuhe ist, ich … ich find es auch ein schönes Wort. Die Freude am Leben, Lebensfreude. Ich glaube, das könnte eins unserer Topwörter werden. Wir haben eine solide 9,0. Manuel. Ja, Manuel, das nächste Wort finde ich richtig gut. Ja, es ist das Wort Fressnapf. Oh ja. Was ist ein Fressnapf? Aus irgendeinem Grund haben wir beschlossen, dass wir Menschen essen, aber Tiere essen nicht. Tiere fressen. Ich weiß nicht, warum man da man wollte das Wort ein bisschen hässlicher machen für die Tiere. Und der Napf ist der Teller. Wir haben Teller, die Tiere haben Nepfe oder zumindest Hunde und Katzen haben Nepfe, wenn sie … das Borsa, das heißt Beutel und Schleim, weil es es gibt Schleim drin und es hilft äh damit damit die sehnen und eben das, was eben äh also die Sehnen und und Gelenke halt ähm sagen wir mal so geölt, gut geölt sind und solche reiben. Okay. Aber warum findest du es schön? Weil es gut geht. Ja, ich meine Schleimbeutel, das klingt so das es klingt cool und dann Entzündung und so. Okay. Was ist hier? Wir brauchen alle Schleim. Gen. Danke. Danke Janus. Danke Janos für diesen Beitrag. Ja. Schön. Ich freue mich ähm, dass wir so viel Spaß haben mit der deutschen Sprache. Da bist du selber … versucht die Wörter noch ähm ein bisschen, na ja, nicht so schrecklich zu lassen. Ja, Leute, was sagt ihr zu dieser Episode? War das ein Top oder Flop? Ah, schön, toll vorbereitet, Karri. Ich würde sagen, wenn ihr noch besonders schöne oder schreckliche Wörter kennt, schreibt mal einen Kommentar, ja, bei easygerman.fm FM oder auf YouTube. Genau. Und ansonsten werdet ein Mitglied von Easy German, dann könnt ihr jetzt noch unsere Aftershow hören und vielen Dank, dass ihr hier alle aus Köln und aus vielen anderen Städten extra heute vorbeigekommen seid. Schön, dass ihr da wart. Danke schön. เ",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.0972644376899696,
-  "vocv": 2
+  "src": "auto"
  },
  "O1g4gm0nbYQ": {
   "channel": "Deutsch mit Marija",
@@ -58925,7 +59666,7 @@
  "CCwPtCxJUCQ": {
   "channel": "Learn German with Anja",
   "lang": "de",
-  "checked": "2026-11-25T00:54:16+00:00",
+  "checked": "2026-12-01T15:05:42+00:00",
   "title": "Don’t Get Fined! How to Use Tram Tickets in Germany",
   "duration": 189,
   "published": "20251023",
@@ -58955,44 +59696,28 @@
     10
    ],
    [
+    "siehst",
+    "So und hier siehst du, haben wir ein",
+    0,
+    5,
+    5.69,
+    4
+   ],
+   [
     "kind",
     "für Kind. So und das hier ist jetzt die",
     48,
     55,
     5.27,
-    3
-   ],
-   [
-    "and",
-    "and control if you actually have a",
-    105,
-    109,
-    5.22,
-    3
-   ],
-   [
-    "ticket",
-    "Vierer-Ticket für Erwachsene. Was ist eine Straßenbahn?",
-    1,
-    10,
-    4.27,
-    12
-   ],
-   [
-    "erwachsene",
-    "Vierer-Ticket für Erwachsene. Was ist eine Straßenbahn?",
-    1,
-    10,
-    4.41,
-    8
-   ],
-   [
-    "siehst",
-    "So und hier siehst du, haben wir ein",
-    0,
-    5,
-    4.65,
     4
+   ],
+   [
+    "steige",
+    "Kontrolle. So und jetzt steige ich aus.",
+    108,
+    116,
+    4.6,
+    7
    ],
    [
     "this",
@@ -59003,12 +59728,36 @@
     4
    ],
    [
+    "what",
+    "diesem Video gelernt? What did we learn",
+    123,
+    128,
+    4.21,
+    4
+   ],
+   [
+    "off",
+    "get off, ja? Ich steige aus der",
+    115,
+    121,
+    4.27,
+    3
+   ],
+   [
     "strassenbahn",
     "",
     0,
     0,
     3.92,
     9
+   ],
+   [
+    "erwachsene",
+    "Vierer-Ticket für Erwachsene. Was ist eine Straßenbahn?",
+    1,
+    10,
+    4.11,
+    8
    ],
    [
     "say",
@@ -59027,12 +59776,12 @@
     5
    ],
    [
-    "get",
-    "get on it. Einsteigen bedeutet in die Straßenbahn steigen, ja?",
-    54,
-    63,
-    4.11,
-    4
+    "ticket",
+    "Vierer-Ticket für Erwachsene. Was ist eine Straßenbahn?",
+    1,
+    10,
+    3.46,
+    12
    ],
    [
     "value",
@@ -59057,14 +59806,6 @@
     10,
     3.37,
     4
-   ],
-   [
-    "away",
-    "means like you take the value away.",
-    95,
-    100,
-    3.56,
-    2
    ],
    [
     "entwerten",
@@ -59093,43 +59834,107 @@
   ],
   "kx": [
    [
-    "heisst",
-    "",
-    0,
-    0,
-    5.48,
-    2
-   ],
-   [
-    "strasse",
-    "",
-    0,
-    0,
-    5.27,
-    2
-   ],
-   [
-    "what",
-    "diesem Video gelernt? What did we learn",
-    123,
-    128,
-    4.21,
-    4
-   ],
-   [
-    "off",
-    "get off, ja? Ich steige aus der",
-    115,
-    121,
-    4.27,
+    "and",
+    "and control if you actually have a",
+    105,
+    109,
+    5.22,
     3
    ],
    [
-    "steige",
-    "Kontrolle. So und jetzt steige ich aus.",
-    108,
-    116,
-    3.65,
+    "muss",
+    "Ja, ich muss raus. Aussteigen means to",
+    112,
+    119,
+    5.78,
+    2
+   ],
+   [
+    "will",
+    "Straßenbahn und wir steigen ein. We will",
+    51,
+    58,
+    5.71,
+    2
+   ],
+   [
+    "sag",
+    "what other words you learned. Sag mal",
+    175,
+    181,
+    5.68,
+    2
+   ],
+   [
+    "fahren",
+    "fahren ganz viele Straßenbahnen. Auch in",
+    12,
+    17,
+    5.2,
+    2
+   ],
+   [
+    "gelernt",
+    "diesem Video gelernt? What did we learn",
+    123,
+    128,
+    5.14,
+    2
+   ],
+   [
+    "kontrolle",
+    "die Kontrolle. Sometimes they will come",
+    103,
+    107,
+    4.79,
+    2
+   ],
+   [
+    "bedeutet",
+    "Kurzstrecke Erwachsene. Das bedeutet eine kurze Strecke, so a short way.",
+    25,
+    35,
+    4.52,
+    2
+   ],
+   [
+    "can",
+    "festhalten, festhalten, so you can hold",
+    74,
+    81,
+    4.22,
+    2
+   ],
+   [
+    "fahrten",
+    "Erwachsene, vier Fahrten. Und 24-Stunden-Ticket,",
+    43,
+    49,
+    4.71,
+    1
+   ],
+   [
+    "strecke",
+    "eine kurze Strecke, so a short way.",
+    28,
+    35,
+    4.32,
+    1
+   ],
+   [
+    "werten",
+    "werten. And let me know in the comments",
+    173,
+    179,
+    4.2,
+    1
+   ],
+   [
+    "get",
+    "get on it. Einsteigen bedeutet in die Straßenbahn steigen, ja?",
+    54,
+    63,
+    4.11,
     4
    ],
    [
@@ -59141,11 +59946,67 @@
     3
    ],
    [
+    "festhalten",
+    "festhalten, festhalten, so you can hold",
+    74,
+    81,
+    4.14,
+    2
+   ],
+   [
+    "have",
+    "and control if you actually have a",
+    105,
+    109,
+    4.14,
+    2
+   ],
+   [
+    "einsteigen",
+    "get on it. Einsteigen bedeutet in die Straßenbahn steigen, ja?",
+    54,
+    63,
+    4.0,
+    2
+   ],
+   [
+    "machine",
+    "ticket machine, where do you buy this?",
+    139,
+    146,
+    3.7,
+    2
+   ],
+   [
+    "like",
+    "Erwachsene ist like adults, for adults.",
+    31,
+    37,
+    3.0,
+    3
+   ],
+   [
+    "away",
+    "means like you take the value away.",
+    95,
+    100,
+    3.56,
+    2
+   ],
+   [
     "did",
     "diesem Video gelernt? What did we learn",
     123,
     128,
     3.48,
+    2
+   ],
+   [
+    "strasse",
+    "",
+    0,
+    0,
+    3.15,
     2
    ],
    [
@@ -59157,11 +60018,27 @@
     2
    ],
    [
+    "learn",
+    "diesem Video gelernt? What did we learn",
+    123,
+    128,
+    3.09,
+    2
+   ],
+   [
     "entwertet",
     "Jetzt ist das Ticket entwertet und jetzt",
     96,
     102,
     2.98,
+    1
+   ],
+   [
+    "zack",
+    "zwar so, reinstecken, zack, entwerten. Wert ist der value. So und entwerten",
+    88,
+    97,
+    2.95,
     1
    ],
    [
@@ -59179,14 +60056,31 @@
     107,
     2.89,
     1
+   ],
+   [
+    "learned",
+    "what other words you learned. Sag mal",
+    175,
+    181,
+    2.71,
+    1
+   ],
+   [
+    "fahrkartenautomat",
+    "Der Fahrkartenautomat. Und das ist eine Fahrkarte oder ein",
+    142,
+    151,
+    2.01,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.1891304347826087,
+  "vocv": 2,
   "tx": "So und hier siehst du, haben wir ein Vierer-Ticket für Erwachsene. Was ist eine Straßenbahn? Das ist eine Bahn in der Straße. Auf Englisch heißt das Tram, ja? Und hier fahren ganz viele Straßenbahnen. Auch in großen Städten, aber auch in kleineren, ja? Hier sind wir jetzt in Köln. Und ich zeig dir jetzt mal, wie du ein Ticket kaufst auf Deutsch. Das ist ein Ticketautomat. Und hier siehst du Kurzstrecke Erwachsene. Das bedeutet eine kurze Strecke, so a short way. Erwachsene ist like adults, for adults. Hier ist ein Einzelticket Erwachsene, also das ist nur für eine Fahrt, Einzelticket. Dann haben wir ein Vierer-Ticket, Vierer-Ticket Erwachsene, vier Fahrten. Und 24-Stunden-Ticket, Kurzstrecke und so weiter. Hier ist noch für Kind. So und das hier ist jetzt die Straßenbahn und wir steigen ein. We will get on it. Einsteigen bedeutet in die Straßenbahn steigen, ja? Hier siehst du auch, wo die Straßenbahn hinfährt, zum Neumarkt, Aachener Straße, okay? Und so, und jetzt sind wir in der Straßenbahn. Und hier oben kann man sich festhalten, festhalten, so you can hold yourself. So und hier siehst du, haben wir ein Vierer-Ticket für Erwachsene. So und wenn du in die Straßenbahn steigst, musst du dieses Ticket entwerten. Und zwar so, reinstecken, zack, entwerten. Wert ist der value. So und entwerten means like you take the value away. Jetzt ist das Ticket entwertet und jetzt kannst du es so nutzen. Now you can use it like this. Weil manchmal kommt auch die Kontrolle. Sometimes they will come and control if you actually have a ticket, ja? Da sagen wir dazu die Kontrolle. So und jetzt steige ich aus. Ja, ich muss raus. Aussteigen means to get off, ja? Ich steige aus der Straßenbahn aus. Alles klar? Also, was haben wir in diesem Video gelernt? What did we learn in this video? To get on the tram, how do you say this? Einsteigen. Ich steige in die Straßenbahn ein. How do you say to get off the tram? Ich steige aus der Straßenbahn aus. How do you say the ticket machine, where do you buy this? Der Fahrkartenautomat. Und das ist eine Fahrkarte oder ein Ticket. How do you say adults? You say Erwachsene. Z.B. ich bin eine Erwachsene. But when you have a child, you would say ein Ticket fürs Kind. Ja, das Kind oder die Kinder. And what else did we learn? Do you remember how to say to take off the value, what you do in the in the machine, in the tram? Das heißt entwerten. So you take away the value, ja? Ent werten. And let me know in the comments what other words you learned. Sag mal Bescheid, was du noch gelernt hast. So, und jetzt gehen wir nach Hause. Okay, bye.",
   "gist": "w",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.1891304347826087,
-  "vocv": 2
+  "src": "auto"
  },
  "ChLPI3EWwGc": {
   "channel": "Deutsch für Euch",
@@ -59898,7 +60792,7 @@
  "5-bbhld91lQ": {
   "channel": "Deutsch mit Rieke",
   "lang": "de",
-  "checked": "2026-11-25T04:20:37+00:00",
+  "checked": "2026-12-01T15:12:21+00:00",
   "title": "Das Präfix \"miss-\": So funktioniert es (B2/C1)",
   "duration": 559,
   "published": "20260412",
@@ -59912,11 +60806,27 @@
   "tokens": 1146,
   "kw": [
    [
+    "jemandem",
+    "sollte. Und damit schadet man jemandem. Wir sagen aber nicht “etwas missgebrauchen”,",
+    186,
+    194,
+    5.5,
+    16
+   ],
+   [
     "beispiel",
     "oder “nicht so, wie es erwartet wurde”. Ein Beispiel ist das Verb “etwas missverstehen”.",
     25,
     34,
     5.35,
+    11
+   ],
+   [
+    "falsch",
+    "Die grundsätzliche Bedeutung, die “miss-” ausdrückt, ist “falsch” oder “nicht gut”",
+    19,
+    26,
+    5.02,
     10
    ],
    [
@@ -59925,31 +60835,7 @@
     38,
     44,
     5.68,
-    7
-   ],
-   [
-    "person",
-    "einer anderen Person nicht so, wie sie gemeint waren. Wir können sagen:",
-    38,
-    44,
-    5.29,
-    7
-   ],
-   [
-    "falsch",
-    "Die grundsätzliche Bedeutung, die “miss-” ausdrückt, ist “falsch” oder “nicht gut”",
-    19,
-    26,
-    5.02,
-    7
-   ],
-   [
-    "jemandem",
-    "sollte. Und damit schadet man jemandem. Wir sagen aber nicht “etwas missgebrauchen”,",
-    186,
-    194,
-    4.38,
-    10
+    9
    ],
    [
     "gegenteil",
@@ -59960,28 +60846,28 @@
     8
    ],
    [
+    "bedeutet",
+    "bedeutet, dass man etwas nicht beachtet. Man ignoriert etwas. Zum Beispiel:",
+    108,
+    116,
+    4.52,
+    6
+   ],
+   [
     "behandelt",
     "- “Die Gefangenen in diesem Gefängnis werden gut behandelt.”",
     247,
     252,
-    4.73,
-    5
+    4.43,
+    6
    ],
    [
-    "beschreibt",
-    "wir mal, was dieses Präfix genau beschreibt und wie es die Bedeutung von Wörtern verändern kann.",
-    12,
-    19,
-    4.5,
-    4
-   ],
-   [
-    "miss",
-    "„be-\" und „er-\" gesprochen. Heute kommt ein weiteres Präfix dazu, nämlich „miss-\". Schauen",
-    5,
-    13,
-    4.17,
-    12
+    "film",
+    "- “Wieso schaust du dir den Film noch mal an? Du hast doch gesagt,",
+    65,
+    69,
+    4.37,
+    6
    ],
    [
     "verb",
@@ -59989,15 +60875,23 @@
     25,
     34,
     3.72,
-    11
+    12
    ],
    [
-    "gefangenen",
-    "- “Die Gefangenen in diesem Gefängnis werden gut behandelt.”",
-    247,
-    252,
-    4.08,
-    5
+    "gelingen",
+    "Das Verb “misslingen” ist das Gegenteil von “gelingen”. Wenn mir etwas gelingt,",
+    441,
+    448,
+    4.1,
+    3
+   ],
+   [
+    "ausdrückt",
+    "Die grundsätzliche Bedeutung, die “miss-” ausdrückt, ist “falsch” oder “nicht gut”",
+    19,
+    26,
+    4.06,
+    3
    ],
    [
     "ampel",
@@ -60008,20 +60902,20 @@
     3
    ],
    [
+    "miss",
+    "„be-\" und „er-\" gesprochen. Heute kommt ein weiteres Präfix dazu, nämlich „miss-\". Schauen",
+    5,
+    13,
+    3.37,
+    12
+   ],
+   [
     "missbrauchen",
     "Dafür gibt es noch weitere Beispiele: Das Verb “etwas missbrauchen” beschreibt, dass man etwas",
     169,
     176,
     3.54,
-    3
-   ],
-   [
-    "missverstanden",
-    "- “Ich habe seine E-Mail missverstanden. Ich dachte,",
-    43,
-    48,
-    3.5,
-    3
+    6
    ],
    [
     "substantiv",
@@ -60029,7 +60923,7 @@
     86,
     96,
     3.21,
-    3
+    6
    ],
    [
     "missachten",
@@ -60037,7 +60931,7 @@
     102,
     109,
     3.17,
-    3
+    5
    ],
    [
     "präfix",
@@ -60045,49 +60939,97 @@
     5,
     13,
     2.96,
-    5
+    8
    ],
    [
-    "substantive",
-    "Wir können mit “miss-” nicht nur Verben bilden, sondern auch Substantive.",
-    284,
-    289,
-    2.82,
+    "mail",
+    "- “Ich habe seine E-Mail missverstanden. Ich dachte,",
+    43,
+    48,
+    2.86,
     3
    ],
    [
-    "präfixe",
-    "In meiner Videoreihe über deutsche Präfixe habe ich bisher über „ver-\",",
-    0,
-    6,
-    2.23,
-    3
+    "misshandeln",
+    "Denken wir auch an das Verb „etwas oder jemanden misshandeln\". „Jemanden behandeln\" kennt ihr – das",
+    232,
+    241,
+    2.7,
+    2
    ],
    [
-    "missfällt",
-    "- “Seinen Eltern missfällt, dass er Kunst studiert.”",
-    378,
-    384,
-    2.97,
+    "rieke",
+    "aber ich werde im Mitgliederbereich von Deutsch mit Rieke eine Übung für euch einstellen, damit",
+    301,
+    308,
+    2.67,
     2
    ]
   ],
   "kx": [
    [
-    "film",
-    "- “Wieso schaust du dir den Film noch mal an? Du hast doch gesagt,",
-    65,
-    69,
-    5.23,
-    6
+    "person",
+    "einer anderen Person nicht so, wie sie gemeint waren. Wir können sagen:",
+    38,
+    44,
+    5.29,
+    8
    ],
    [
-    "bedeutet",
-    "bedeutet, dass man etwas nicht beachtet. Man ignoriert etwas. Zum Beispiel:",
-    108,
-    116,
-    5.09,
-    6
+    "anderen",
+    "einer anderen Person nicht so, wie sie gemeint waren. Wir können sagen:",
+    38,
+    44,
+    5.0,
+    8
+   ],
+   [
+    "weiteres",
+    "„be-\" und „er-\" gesprochen. Heute kommt ein weiteres Präfix dazu, nämlich „miss-\". Schauen",
+    5,
+    13,
+    5.4,
+    5
+   ],
+   [
+    "deutsch",
+    "aber ich werde im Mitgliederbereich von Deutsch mit Rieke eine Übung für euch einstellen, damit",
+    301,
+    308,
+    5.24,
+    5
+   ],
+   [
+    "videos",
+    "Dieses und weitere Extravideos, Übungsaufgaben und die Skripte zu meinen Videos finden Mitglieder von",
+    327,
+    335,
+    5.13,
+    5
+   ],
+   [
+    "politiker",
+    "- „Der Politiker hat seine Macht missbraucht, um sich selbst zu bereichern.\"",
+    197,
+    204,
+    4.99,
+    5
+   ],
+   [
+    "erfolg",
+    "- „Manche Leute missgönnen anderen jeden Erfolg.\"",
+    502,
+    507,
+    4.5,
+    5
+   ],
+   [
+    "gefangenen",
+    "- “Die Gefangenen in diesem Gefängnis werden gut behandelt.”",
+    247,
+    252,
+    4.31,
+    5
    ],
    [
     "kuchen",
@@ -60106,6 +61048,30 @@
     4
    ],
    [
+    "beschreibt",
+    "wir mal, was dieses Präfix genau beschreibt und wie es die Bedeutung von Wörtern verändern kann.",
+    12,
+    19,
+    4.33,
+    4
+   ],
+   [
+    "mag",
+    "dass sie den Film nicht mag. Das stimmt aber nicht. Ich habe sie",
+    82,
+    87,
+    4.7,
+    3
+   ],
+   [
+    "zweck",
+    "für einen falschen, schlechten Zweck gebraucht; dass man etwas für einen falschen Zweck benutzt.",
+    175,
+    183,
+    3.83,
+    3
+   ],
+   [
     "misstrauen",
     "Ein weiteres Verb in dieser Kategorie ist „jemandem misstrauen\". Das ist das",
     399,
@@ -60122,44 +61088,133 @@
     3
    ],
    [
-    "missachtet",
-    "- „Der Autofahrer hat die rote Ampel missachtet.\"",
-    115,
-    120,
-    3.47,
+    "ignoriert",
+    "bedeutet, dass man etwas nicht beachtet. Man ignoriert etwas. Zum Beispiel:",
+    108,
+    116,
+    4.17,
     2
    ],
    [
-    "ausdrückt",
-    "Die grundsätzliche Bedeutung, die “miss-” ausdrückt, ist “falsch” oder “nicht gut”",
-    19,
-    26,
-    3.37,
+    "verschoben",
+    "das Meeting fällt aus. Aber eigentlich wurde es nur auf Freitag verschoben.”",
+    47,
+    53,
+    4.05,
     2
    ],
    [
-    "gehobener",
+    "ver",
+    "In meiner Videoreihe über deutsche Präfixe habe ich bisher über „ver-\",",
+    0,
+    6,
+    3.97,
+    2
+   ],
+   [
+    "missverstanden",
+    "- “Ich habe seine E-Mail missverstanden. Ich dachte,",
+    43,
+    48,
+    3.03,
+    5
+   ],
+   [
+    "missfällt",
+    "- “Seinen Eltern missfällt, dass er Kunst studiert.”",
+    378,
+    384,
+    3.09,
+    3
+   ],
+   [
+    "formeller",
     "das Gegenteil von “jemandem gefallen”, klingt aber formeller und gehobener. Ein Beispielsatz:",
     371,
     379,
-    2.85,
+    3.46,
     2
    ],
    [
-    "misshandeln",
-    "Denken wir auch an das Verb „etwas oder jemanden misshandeln\". „Jemanden behandeln\" kennt ihr – das",
-    232,
-    241,
-    2.7,
+    "misserfolg",
+    "ist „der Misserfolg\" – das Gegenteil von “der Erfolg”. Zum Beispiel:",
+    522,
+    530,
+    3.36,
     2
+   ],
+   [
+    "misshandelt",
+    "- “Die Gefangenen in diesem Gefängnis werden misshandelt.”",
+    269,
+    274,
+    3.5,
+    1
+   ],
+   [
+    "playlist",
+    "schaut gerne direkt in meine Playlist. Dort sind schon ein paar Videos und in den nächsten Wochen",
+    546,
+    553,
+    3.46,
+    1
+   ],
+   [
+    "eltern",
+    "- “Seinen Eltern missfällt, dass er Kunst studiert.”",
+    378,
+    384,
+    2.53,
+    2
+   ],
+   [
+    "misslingen",
+    "Das Verb “misslingen” ist das Gegenteil von “gelingen”. Wenn mir etwas gelingt,",
+    441,
+    448,
+    2.42,
+    2
+   ],
+   [
+    "dazukommen",
+    "werden auch noch welche dazukommen. Vielen Dank fürs Zuschauen und bis nächste Woche!",
+    552,
+    558,
+    2.94,
+    1
+   ],
+   [
+    "misslungen",
+    "- „Der Kuchen ist mir leider misslungen. Er ist total verbrannt.\"",
+    467,
+    473,
+    2.82,
+    1
+   ],
+   [
+    "verneinung",
+    "des Grundverbs ausdrücken. Es funktioniert dann wie eine Verneinung. “miss-X-en” bedeutet also:",
+    353,
+    361,
+    2.76,
+    1
+   ],
+   [
+    "skripte",
+    "Dieses und weitere Extravideos, Übungsaufgaben und die Skripte zu meinen Videos finden Mitglieder von",
+    327,
+    335,
+    2.47,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.10034904013961606,
+  "vocv": 2,
   "tx": "In meiner Videoreihe über deutsche Präfixe habe ich bisher über „ver-\", „be-\" und „er-\" gesprochen. Heute kommt ein weiteres Präfix dazu, nämlich „miss-\". Schauen wir mal, was dieses Präfix genau beschreibt und wie es die Bedeutung von Wörtern verändern kann. Die grundsätzliche Bedeutung, die “miss-” ausdrückt, ist “falsch” oder “nicht gut” oder “nicht so, wie es erwartet wurde”. Ein Beispiel ist das Verb “etwas missverstehen”. Das beschreibt, dass man etwas falsch versteht. Man interpretiert die Worte einer anderen Person nicht so, wie sie gemeint waren. Wir können sagen: - “Ich habe seine … das Meeting ausfällt. Eigentlich wurde es aber verschoben. Ich habe die E-Mail falsch verstanden. Oder: - “Wieso schaust du dir den Film noch mal an? Du hast doch gesagt, dass du ihn nicht magst.” – “Da hast du mich missverstanden. Der Film gefällt mir!” Auch hier gab es also ein Kommunikationsproblem. Ich dachte, dass die andere Person gesagt hat, dass sie den Film nicht mag. Das stimmt aber nicht. Ich habe sie falsch verstanden. Das passende Substantiv zu “etwas missverstehen” ist “das Missverständnis”. Statt “Du hast mich missverstanden” könnte ich auch sagen: “Das war ein Missverständnis. … - „Der Autofahrer hat die rote Ampel missachtet.\" Wenn ein Autofahrer die rote Ampel beachtet, dann hält er an der Ampel an. Wenn er sie missachtet, ignoriert er sie und fährt einfach weiter. “Etwas miss-X-en” bedeutet also: etwas falsch machen, nicht gut machen oder nicht so machen, wie es erwartet wurde. An dem Beispiel “missachten” sehen wir eine interessante Eigenschaft von “miss-”. Das Verb “etwas beachten” hat ja schon ein Präfix, nämlich “be-”. Wenn “miss-” sich vor ein Verb setzt, das schon ein Präfix hat, fällt dieses erste Präfix oft weg. Wir sagen also nicht “missbeachten”, … dass man etwas für einen falschen Zweck benutzt. Man benutzt etwas auf eine Art und Weise, in der man es eigentlich nicht benutzen sollte. Und damit schadet man jemandem. Wir sagen aber nicht “etwas missgebrauchen”, sondern “etwas missbrauchen”. Ein Beispielsatz: - „Der Politiker hat seine Macht missbraucht, um sich selbst zu bereichern.\" Ein Politiker soll seine Macht ja eigentlich gebrauchen, um Gutes für die Menschen in seinem Land zu tun. Er hat seine Macht aber falsch gebraucht; für einen falschen Zweck. Er hat seine Macht genutzt, um Vorteile für sich selbst zu schaffen. Um sich … behandeln\" kennt ihr – das beschreibt, dass man auf eine bestimmte Art mit einer Person umgeht. Wir können sagen: - “Die Gefangenen in diesem Gefängnis werden gut behandelt.” Man geht gut mit den Gefangenen um. Den Gefangenen passiert in diesem Gefängnis nichts Schlimmes. „Jemanden misshandeln\" bedeutet, dass man eine Person sehr, sehr schlecht behandelt. Man behandelt die Person mit Gewalt. Zum Beispiel: - “Die Gefangenen in diesem Gefängnis werden misshandelt.” Das bedeutet: Die Gefangenen in dem Gefängnis werden überhaupt nicht gut behandelt. Sie werden mit Gewalt behandelt. Wir … nicht zu lang wird, werde ich hier jetzt nicht so viel über die Substantive sprechen, aber ich werde im Mitgliederbereich von Deutsch mit Rieke eine Übung für euch einstellen, damit ihr auch die Substantive mit “miss-” üben könnt. Für Mitglieder habe ich diese Woche wieder ein kleines Extravideo gedreht. Darin spreche ich über den Unterschied zwischen miss- und ver-. Beide Präfixe können ja die Bedeutung “etwas falsch machen” haben, aber es gibt wichtige Unterschiede. Dieses und weitere Extravideos, Übungsaufgaben und die Skripte zu meinen Videos finden Mitglieder von Deutsch mit Rieke … hat noch eine etwas andere Bedeutungsnuance. Es kann das Gegenteil des Grundverbs ausdrücken. Es funktioniert dann wie eine Verneinung. “miss-X-en” bedeutet also: “nicht X-en” oder “das Gegenteil von X machen”. X ist ein Verb. Ein Beispiel dafür ist das Verb “jemandem missfallen”. Das ist das Gegenteil von “jemandem gefallen”, klingt aber formeller und gehobener. Ein Beispielsatz: - “Seinen Eltern missfällt, dass er Kunst studiert.” Also: Seinen Eltern gefällt nicht, dass er Kunst studiert. Sie mögen das nicht. Sie sind unzufrieden damit. „Das missfällt mir\" klingt formeller und … jemandem „vertraut\", dann glaubt man, dass diese Person ehrlich und gut ist. Man fühlt sich sicher bei dieser Person. „Jemandem misstrauen\" ist das Gegenteil: Man glaubt nicht, dass jemand ehrlich ist. Man ist skeptisch und vorsichtig. Zum Beispiel: - “Viele Menschen misstrauen diesem Politiker.” Viele Menschen haben kein Vertrauen in diesen Politiker. Sie glauben nicht, dass dieser Politiker ehrlich ist. Das Verb “misslingen” ist das Gegenteil von “gelingen”. Wenn mir etwas gelingt, dann habe ich etwas erfolgreich gemacht. Es hat gut funktioniert. Zum Beispiel: - “Der Kuchen ist mir … kann sagen: - „Der Kuchen ist mir leider misslungen. Er ist total verbrannt.\" Ich habe versucht, einen Kuchen zu backen, aber das Ergebnis ist nicht gut geworden. Der Kuchen ist nicht so geworden, wie er werden sollte. Dann gibt es noch das Verb „jemandem etwas missgönnen\". „Jemandem etwas gönnen\" bedeutet, dass man sich für jemanden freut, weil er etwas Schönes hat oder etwas Gutes erlebt. Man freut sich, dass es dem anderen gut geht. „Jemandem etwas missgönnen\" ist das Gegenteil: Man kann sich nicht für jemanden freuen. Man findet es unfair oder ärgerlich, dass der andere etwas hat oder … sondern ärgern sich. Sie wollen diesen Erfolg für sich selbst haben. Ein Substantiv, in dem “miss-” diese Bedeutungsnuance ausdrückt, ist „der Misserfolg\" – das Gegenteil von “der Erfolg”. Zum Beispiel: - “Dieser Film war der größte Misserfolg des Regisseurs.” Der Regisseur hatte mit keinem Film so wenig Erfolg wie mit diesem Film. Falls ihr meine anderen Videos über deutsche Präfixe noch nicht angeschaut habt, schaut gerne direkt in meine Playlist. Dort sind schon ein paar Videos und in den nächsten Wochen werden auch noch welche dazukommen. Vielen Dank fürs Zuschauen und bis nächste Woche!",
   "gist": "s",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.09684439608269858,
-  "vocv": 2
+  "src": "cc"
  },
  "V8wuWcfhLho": {
   "channel": "Natürlich German",
@@ -125847,7 +126902,7 @@
  "PigcePcjOr0": {
   "channel": "Deutsch Lernen Haus",
   "lang": "de",
-  "checked": "2026-11-24T17:31:19+00:00",
+  "checked": "2026-12-01T15:41:12+00:00",
   "title": "Fernbeziehung meistern 💌 | Kommunikation, Vertrauen & Tipps | Deutsch Podcast C1 | German Podcast C1",
   "duration": 1974,
   "published": "20250925",
@@ -125869,28 +126924,28 @@
     31
    ],
    [
-    "partner",
-    "Das stelle ich mir schwierig vor. Man bekommt ja nicht mit, was der Partner den ganzen Tag",
-    129,
-    134,
-    4.8,
+    "gemeinsame",
+    "Ziel vor Augen haben. Das ist unser dritter Punkt: gemeinsame Ziele und eine klare Perspektive.",
+    190,
+    198,
+    5.1,
+    25
+   ],
+   [
+    "wichtig",
+    "sondern um Teilhabe am Leben des anderen. Wichtig ist hier der Ausdruck \"ein gesundes",
+    154,
+    160,
+    5.29,
+    22
+   ],
+   [
+    "muss",
+    "Exakt. Es muss eine Perspektive geben, wie und wann man plant,",
+    207,
+    212,
+    5.78,
     21
-   ],
-   [
-    "bedeutet",
-    "bedeutet das, es ist nicht oberflächlich. Man spricht über Gefühle, Ängste, Träume und wichtige",
-    82,
-    90,
-    5.09,
-    17
-   ],
-   [
-    "oft",
-    "Heute haben wir ein Thema, das viele Menschen betrifft und oft als große",
-    12,
-    16,
-    5.48,
-    16
    ],
    [
     "ausdruck",
@@ -125909,6 +126964,14 @@
     18
    ],
    [
+    "bedeutet",
+    "bedeutet das, es ist nicht oberflächlich. Man spricht über Gefühle, Ängste, Träume und wichtige",
+    82,
+    90,
+    4.52,
+    17
+   ],
+   [
     "beziehung",
     "Beziehung stärken. Der Schlüssel zu allem liegt, wie so oft, in der Kommunikation.",
     43,
@@ -125917,12 +126980,12 @@
     15
    ],
    [
-    "gemeinsame",
-    "Ziel vor Augen haben. Das ist unser dritter Punkt: gemeinsame Ziele und eine klare Perspektive.",
-    190,
-    198,
-    4.61,
-    15
+    "eigene",
+    "Ein Tagebuch zu schreiben kann helfen, das eigene innere Erleben zu verstehen.",
+    498,
+    506,
+    3.88,
+    21
    ],
    [
     "lena",
@@ -125933,28 +126996,20 @@
     8
    ],
    [
-    "virtuelle",
-    "man muss mehr tun, als nur zu telefonieren. Man kann zum Beispiel virtuelle Dates organisieren.",
-    784,
-    791,
-    3.69,
+    "ziele",
+    "Ziel vor Augen haben. Das ist unser dritter Punkt: gemeinsame Ziele und eine klare Perspektive.",
+    190,
+    198,
+    4.09,
     6
    ],
    [
-    "weitem",
-    "Prüfung für jedes Paar, aber sie ist bei Weitem nicht zum Scheitern verurteilt.",
-    33,
-    39,
-    4.16,
-    5
-   ],
-   [
-    "herausforderungen",
-    "Moment der Wiedervereinigung. Und auch dieser Schritt birgt seine eigenen Herausforderungen.",
-    852,
-    858,
-    4.1,
-    5
+    "begriff",
+    "wie sie tatsächlich funktionieren können. Lena, wenn du den Begriff Fernbeziehung hörst,",
+    21,
+    26,
+    4.07,
+    6
    ],
    [
     "tiefgang",
@@ -125981,12 +127036,12 @@
     7
    ],
    [
-    "räumliche",
-    "Ohne Vertrauen kann die räumliche Distanz schnell zu Misstrauen und Eifersucht führen.",
-    124,
-    130,
+    "zusammenfassend",
+    "selbst. Aber es ist ein schöner und lohnender Prozess. Zusammenfassend lässt sich sagen:",
+    911,
+    919,
     3.55,
-    5
+    6
    ],
    [
     "fernbeziehung",
@@ -125994,7 +127049,7 @@
     21,
     26,
     2.84,
-    18
+    24
    ],
    [
     "vertrauensvorschuss",
@@ -126005,38 +127060,70 @@
     7
    ],
    [
-    "fernbeziehungen",
-    "Herausforderung angesehen wird. Wir sprechen über Fernbeziehungen und möchten herausfinden,",
-    16,
-    22,
-    2.14,
-    6
+    "gemeinschaftsgefühl",
+    "schaffen ein Gemeinschaftsgefühl. Dieses Wort beschreibt das Gefühl,",
+    814,
+    819,
+    2.73,
+    5
    ],
    [
-    "gemeisselt",
-    "",
-    0,
-    0,
-    2.97,
+    "unerschütterliches",
+    "Beziehung zu investieren – durch ehrliche Kommunikation, unerschütterliches Vertrauen,",
+    923,
+    929,
+    2.6,
     5
    ]
   ],
   "kx": [
+   [
+    "partner",
+    "Das stelle ich mir schwierig vor. Man bekommt ja nicht mit, was der Partner den ganzen Tag",
+    129,
+    134,
+    4.8,
+    21
+   ],
+   [
+    "neue",
+    "Eine neue Sprache zu lernen, kann als große Herausforderung angesehen werden.",
+    327,
+    334,
+    5.36,
+    19
+   ],
    [
     "geben",
     "Exakt. Es muss eine Perspektive geben, wie und wann man plant,",
     207,
     212,
     5.6,
-    10
+    18
    ],
    [
-    "eigene",
-    "Ein Tagebuch zu schreiben kann helfen, das eigene innere Erleben zu verstehen.",
-    498,
-    506,
-    5.2,
-    10
+    "oft",
+    "Heute haben wir ein Thema, das viele Menschen betrifft und oft als große",
+    12,
+    16,
+    5.48,
+    16
+   ],
+   [
+    "geht",
+    "was du meinst? Oder geht es um mehr als nur die Häufigkeit des Kontakts?",
+    56,
+    61,
+    5.65,
+    13
+   ],
+   [
+    "unseres",
+    "Hallo und herzlich willkommen zu einer neuen Folge unseres Podcasts. Hier bei uns lernt",
+    0,
+    5,
+    5.43,
+    13
    ],
    [
     "distanz",
@@ -126044,7 +127131,7 @@
     124,
     130,
     4.2,
-    14
+    15
    ],
    [
     "kommunikation",
@@ -126055,6 +127142,78 @@
     12
    ],
    [
+    "nächste",
+    "also zum Beispiel zusammenzuziehen. Dieser Plan kann aus kleineren Schritten bestehen: das nächste",
+    228,
+    235,
+    4.55,
+    12
+   ],
+   [
+    "punkt",
+    "Das ist ein sehr wichtiger Punkt. Es geht definitiv um Qualität statt Quantität.",
+    60,
+    67,
+    4.64,
+    11
+   ],
+   [
+    "gestalten",
+    "sein Leben selbstständig und unabhängig zu gestalten. Anstatt also das eigene Leben auf",
+    724,
+    730,
+    4.56,
+    11
+   ],
+   [
+    "herausforderung",
+    "Herausforderung angesehen wird. Wir sprechen über Fernbeziehungen und möchten herausfinden,",
+    16,
+    22,
+    4.34,
+    10
+   ],
+   [
+    "kreativ",
+    "wie man den Alltag kreativ gestaltet, um sich nahe zu bleiben, und was beim",
+    287,
+    292,
+    4.03,
+    6
+   ],
+   [
+    "enorm",
+    "ein stabiler Freundeskreis und berufliche Ziele sind enorm wichtig. Sie geben einem",
+    735,
+    741,
+    4.19,
+    5
+   ],
+   [
+    "einblicke",
+    "Vielen Dank, Lena, für diese tiefen und praxisnahen Einblicke. Ich denke, das",
+    934,
+    939,
+    4.14,
+    5
+   ],
+   [
+    "eis",
+    "Eis zu legen und auf den Partner zu warten, sollte man es aktiv gestalten. Eigene Hobbys,",
+    729,
+    736,
+    4.12,
+    5
+   ],
+   [
+    "nachhaltig",
+    "Ständige Erreichbarkeit kann Druck erzeugen und ist oft nicht nachhaltig.",
+    66,
+    71,
+    4.11,
+    5
+   ],
+   [
     "pflegen",
     "die eigene Eigenständigkeit zu pflegen. Das Wort Eigenständigkeit beschreibt die Fähigkeit,",
     719,
@@ -126063,11 +127222,27 @@
     5
    ],
    [
-    "fasst",
-    "Das fasst es ziemlich gut zusammen, Paul. Eine Fernbeziehung ist zweifellos eine",
-    29,
-    34,
-    4.07,
+    "virtuelle",
+    "man muss mehr tun, als nur zu telefonieren. Man kann zum Beispiel virtuelle Dates organisieren.",
+    784,
+    791,
+    3.27,
+    6
+   ],
+   [
+    "schritt",
+    "großen Schritt der Wiedervereinigung zu beachten ist. Bleibt also dran.",
+    291,
+    297,
+    3.25,
+    6
+   ],
+   [
+    "innere",
+    "erfordert sicherlich eine gewisse innere Stärke und Sicherheit.",
+    181,
+    185,
+    3.55,
     5
    ],
    [
@@ -126079,6 +127254,14 @@
     5
    ],
    [
+    "räumliche",
+    "Ohne Vertrauen kann die räumliche Distanz schnell zu Misstrauen und Eifersucht führen.",
+    124,
+    130,
+    3.51,
+    5
+   ],
+   [
     "pfeiler",
     "Genau. Und das führt uns direkt zum nächsten fundamentalen Pfeiler einer Fernbeziehung:",
     113,
@@ -126087,11 +127270,11 @@
     5
    ],
    [
-    "gemeinschaftsgefühl",
-    "schaffen ein Gemeinschaftsgefühl. Dieses Wort beschreibt das Gefühl,",
-    814,
-    819,
-    2.73,
+    "gemeisselt",
+    "",
+    0,
+    0,
+    2.35,
     5
    ],
    [
@@ -126099,21 +127282,54 @@
     "Das leuchtet ein. Es geht also nicht darum, den anderen mit Belanglosigkeiten zu überhäufen,",
     95,
     101,
-    2.36,
+    2.29,
     5
+   ],
+   [
+    "zusammenzieht",
+    "Worauf muss man sich einstellen, wenn man nach langer Zeit endlich zusammenzieht? Man",
+    857,
+    862,
+    2.99,
+    4
+   ],
+   [
+    "überhäufen",
+    "Das leuchtet ein. Es geht also nicht darum, den anderen mit Belanglosigkeiten zu überhäufen,",
+    95,
+    101,
+    2.34,
+    4
+   ],
+   [
+    "zermürbend",
+    "Eine Fernbeziehung auf unbestimmte Zeit zu führen, ist für die meisten Menschen sehr zermürbend.",
+    197,
+    203,
+    2.24,
+    4
+   ],
+   [
+    "urlaub",
+    "Wiedersehen, der nächste gemeinsame Urlaub und schließlich die langfristige Zusammenführung.",
+    234,
+    241,
+    2.72,
+    3
    ]
   ],
+  "kxv": 2,
+  "voc": 0.13023591718825228,
+  "vocv": 2,
   "tx": "Hallo und herzlich willkommen zu einer neuen Folge unseres Podcasts. Hier bei uns lernt ihr Deutsch auf eine unterhaltsame und authentische Weise. Ich bin Paul. Und ich bin Lena. Wir freuen uns, dass ihr wieder eingeschaltet habt. Heute haben wir ein Thema, das viele Menschen betrifft und oft als große Herausforderung angesehen wird. Wir sprechen über Fernbeziehungen und möchten herausfinden, wie sie tatsächlich funktionieren können. Lena, wenn du den Begriff Fernbeziehung hörst, was ist dein erster Gedanke dazu? Schwierig, aber machbar? Das fasst es ziemlich gut zusammen, Paul. Eine … Absolut. Und diese Sicherheit wächst, wenn beide Partner an einem Strang ziehen und ein gemeinsames Ziel vor Augen haben. Das ist unser dritter Punkt: gemeinsame Ziele und eine klare Perspektive. Eine Fernbeziehung auf unbestimmte Zeit zu führen, ist für die meisten Menschen sehr zermürbend. Du meinst also, es braucht einen Plan? Einen Horizont, auf den man hinarbeitet? Exakt. Es muss eine Perspektive geben, wie und wann man plant, die Distanz zu überbrücken. Das muss kein exaktes Datum sein, das in Stein gemeißelt ist, aber ein gemeinsamer Plan schafft Verbindlichkeit und Motivation. \"Die … neue Herangehensweise, um dieses Problem zu lösen. Seine strategische Herangehensweise an das Spiel führte ihn zum Sieg. Ausdruck 5: nachhaltig Bedeutung: so, dass etwas eine lange Zeit andauert oder wirkt; dauerhaft. Beispielsätze: Ständiger Stress am Arbeitsplatz ist keine nachhaltige Situation. Wir müssen nachhaltige Lösungen für die Umweltkrise finden. Ausdruck 6: entscheidend Bedeutung: sehr wichtig, von großer Bedeutung für den Ausgang von etwas. Beispielsätze: Die letzten Minuten des Spiels waren entscheidend für den Sieg. Deine Mitarbeit war der entscheidende Faktor für den Erfolg … aufschlussreich. Deine Analyse der Daten war sehr aufschlussreich für unser weiteres Vorgehen. Willkommen zurück zum zweiten Teil unseres Gesprächs über Fernbeziehungen. Wir haben bereits über die Grundlagen gesprochen: Kommunikation, Vertrauen und gemeinsame Ziele. Lena, lass uns nun über einen Aspekt sprechen, der wohl unvermeidlich ist: das Gefühl der Einsamkeit. Wie geht man damit um? Das ist eine wichtige Frage, denn diese Gefühle zu ignorieren oder zu unterdrücken, funktioniert auf Dauer nicht. Es ist entscheidend, die eigene Eigenständigkeit zu pflegen. Das Wort Eigenständigkeit … oder eine Person hat. Oft idealisiert man den Partner und die Beziehung während der Fernphase. Wenn man dann zusammenlebt, prallt dieses Idealbild auf die Realität des Alltags mit all seinen kleinen Macken und Gewohnheiten. Man muss sich bewusst Zeit geben, sich an das Zusammenleben zu gewöhnen und neue Routinen zu entwickeln. Das bedeutet, man muss geduldig miteinander sein und verstehen, dass man sich quasi neu kennenlernen muss – im Kontext eines gemeinsamen Alltags. Das ist ein sehr wertvoller Hinweis, den man leicht vergisst. Richtig. Es ist ein Übergang, der genauso viel bewusste … nach dem Schicksalsschlag den nötigen Halt gegeben. Ausdruck 6: sich auseinanderleben Bedeutung: wenn zwei Menschen (z.B. ein Paar oder Freunde) sich emotional langsam voneinander entfernen und Interessen verlieren. Beispielsätze: Nach vielen Jahren haben sie sich einfach auseinandergelebt und sich deshalb getrennt. Es ist traurig, wenn Freundschaften enden, weil man sich auseinanderlebt. Ausdruck 7: den Alltagstrott durchbrechen Bedeutung: die tägliche, oft langweilige Routine mit neuen und abwechslungsreichen Aktivitäten verändern. Beispielsätze: Ein spontaner Ausflug am Wochenende ist … zukünftigen Beruf. Der Vortrag des Experten bot viele praxisnahe Einblicke in die Marketingbranche. Hallo und herzlich willkommen zu einer neuen Folge unseres Podcasts. Hier bei uns lernt ihr Deutsch auf eine unterhaltsame und authentische Weise. Ich bin Paul. Und ich bin Lena. Wir freuen uns, dass ihr wieder eingeschaltet habt. Heute haben wir ein Thema, das viele Menschen betrifft und oft als große Herausforderung angesehen wird. Wir sprechen über Fernbeziehungen und möchten herausfinden, wie sie tatsächlich funktionieren können. Lena, wenn du den Begriff Fernbeziehung hörst, was ist … Kleinigkeit das Schlimmste anzunehmen. Das erfordert sicherlich eine gewisse innere Stärke und Sicherheit. Absolut. Und diese Sicherheit wächst, wenn beide Partner an einem Strang ziehen und ein gemeinsames Ziel vor Augen haben. Das ist unser dritter Punkt: gemeinsame Ziele und eine klare Perspektive. Eine Fernbeziehung auf unbestimmte Zeit zu führen, ist für die meisten Menschen sehr zermürbend. Du meinst also, es braucht einen Plan? Einen Horizont, auf den man hinarbeitet? Exakt. Es muss eine Perspektive geben, wie und wann man plant, die Distanz zu überbrücken. Das muss kein exaktes Datum … Universums ist. Das verringert den Druck auf die Beziehung enorm, nehme ich an. Besteht da nicht die Gefahr, dass man sich auseinanderlebt, wenn jeder zu sehr sein eigenes Ding macht? Diese Gefahr besteht, und deshalb ist der nächste Punkt so wichtig: Kreativität und das Schaffen von Gemeinsamkeiten trotz der Distanz. Man muss Wege finden, den Alltagstrott zu durchbrechen. Der Alltagstrott ist die tägliche Routine, die oft langweilig und monoton werden kann. In einer Fernbeziehung bedeutet das, man muss mehr tun, als nur zu telefonieren. Man kann zum Beispiel virtuelle Dates organisieren. … keine leichte Reise, aber eine, die sich lohnen kann. Und damit sind wir am Ende unserer heutigen Folge. Wir hoffen, es hat euch gefallen und ihr konntet sowohl für euer Deutsch als auch für das Thema etwas mitnehmen. Wir sind natürlich sehr neugierig auf eure Erfahrungen. Habt ihr schon einmal eine Fernbeziehung geführt? Was waren eure Strategien, um die Distanz zu meistern? Schreibt uns eure Gedanken und Erlebnisse gerne in die Kommentare. Wir lesen sie mit großem Interesse. Wir wünschen euch alles Gute und freuen uns auf das nächste Mal. Passt auf euch auf! Bis zum nächsten Mal! Tschüss.",
   "gist": "s",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.12585812356979406,
-  "vocv": 2
+  "src": "cc"
  },
  "pOtl4mCCnGo": {
   "channel": "Easy Breezy German",
   "lang": "de",
-  "checked": "2026-11-24T18:48:20+00:00",
+  "checked": "2026-12-01T15:43:06+00:00",
   "title": "Learn GERMAN Fast with These 35 Must-Know Phrases!",
   "duration": 480,
   "published": "20241201",
@@ -126151,11 +127367,19 @@
     5
    ],
    [
+    "finde",
+    "to ja finde ich auch ja finde ich auch I have an",
+    253,
+    266,
+    5.6,
+    3
+   ],
+   [
     "bitte",
     "repeat kannst du das bitte wiederholen",
     145,
     154,
-    5.7,
+    4.51,
     4
    ],
    [
@@ -126167,19 +127391,11 @@
     3
    ],
    [
-    "brauche",
-    "help ich brauche hilfe ich brauche",
-    21,
-    32,
-    4.76,
-    2
-   ],
-   [
-    "freut",
-    "you freut mich Dich kennenzulernen freut mich Dich",
-    40,
-    53,
-    4.75,
+    "möchte",
+    "ich möchte etwas zu Essen bestellen ich möchte etwas zu Essen",
+    300,
+    313,
+    4.7,
     2
    ],
    [
@@ -126231,11 +127447,27 @@
     3
    ],
    [
+    "hunger",
+    "Hunger ich habe Hunger i am",
+    167,
+    177,
+    3.45,
+    2
+   ],
+   [
+    "like",
+    "Restaurant i would like to order to eat",
+    295,
+    304,
+    3.0,
+    2
+   ],
+   [
     "gestresst",
     "gestresst ich fühle mich gestresst i feel",
     103,
     116,
-    3.37,
+    2.95,
     2
    ],
    [
@@ -126255,23 +127487,15 @@
     2
    ],
    [
-    "sentences",
-    "dazu if you got any words or sentences",
-    436,
-    445,
-    2.14,
+    "time",
+    "nicht what time is it wie spät ist",
+    130,
+    142,
+    2.15,
     2
    ]
   ],
   "kx": [
-   [
-    "kannst",
-    "repeat kannst du das bitte wiederholen",
-    145,
-    154,
-    5.54,
-    3
-   ],
    [
     "bald",
     "bald bis bald yes",
@@ -126281,11 +127505,43 @@
     3
    ],
    [
-    "fühle",
-    "stressed ich fühle mich gestresst ich fühle mich",
-    99,
-    112,
-    4.64,
+    "and",
+    "making requests and SM Talk Anforderungen stellen und SM",
+    0,
+    12,
+    5.22,
+    3
+   ],
+   [
+    "schlecht",
+    "schlecht mir ist schlecht he ich habe",
+    204,
+    219,
+    5.13,
+    3
+   ],
+   [
+    "hotel",
+    "hotel ich suche ein Hotel ich suche ein",
+    408,
+    424,
+    4.91,
+    3
+   ],
+   [
+    "komme",
+    "aination wie komme ich zum Bahnhof wie komme ich zum",
+    361,
+    374,
+    5.71,
+    2
+   ],
+   [
+    "geht",
+    "dan es geht mir gut danke es geht mir gut",
+    240,
+    254,
+    5.65,
     2
    ],
    [
@@ -126297,6 +127553,46 @@
     2
    ],
    [
+    "heiss",
+    "",
+    0,
+    0,
+    4.61,
+    2
+   ],
+   [
+    "rechnung",
+    "lecker the bill please die Rechnung",
+    342,
+    354,
+    4.61,
+    2
+   ],
+   [
+    "termin",
+    "Termin ich habe jetzt einen Termin",
+    265,
+    276,
+    4.6,
+    2
+   ],
+   [
+    "kalt",
+    "kalt mir ist kalt I'm",
+    73,
+    84,
+    4.56,
+    2
+   ],
+   [
+    "nächste",
+    "ATM wo ist der nächste Geldautomat wo ist der nächste",
+    373,
+    387,
+    4.55,
+    2
+   ],
+   [
     "don't",
     "i don't understand ich verstehe",
     121,
@@ -126305,12 +127601,60 @@
     2
    ],
    [
-    "langsamer",
-    "slowly können sie langsamer sprechen können sie langsamer",
-    11,
-    22,
-    4.08,
+    "bye",
+    "s ja bis dann ja bis dann bye",
+    280,
+    292,
+    3.92,
     2
+   ],
+   [
+    "next",
+    "won miss a lesson until next time cheers",
+    461,
+    469,
+    3.86,
+    2
+   ],
+   [
+    "durst",
+    "Durst ich habe Durst where the",
+    176,
+    188,
+    3.75,
+    2
+   ],
+   [
+    "please",
+    "es can you please repeat kannst du das bitte wiederholen",
+    141,
+    154,
+    3.71,
+    2
+   ],
+   [
+    "help",
+    "help ich brauche hilfe ich brauche",
+    21,
+    32,
+    3.68,
+    2
+   ],
+   [
+    "feelings",
+    "feelings Gesundheit und Emotionen i feel sick mir ist",
+    195,
+    211,
+    3.59,
+    1
+   ],
+   [
+    "turn",
+    "to turn on the notification Bell so you",
+    459,
+    466,
+    3.5,
+    1
    ],
    [
     "would",
@@ -126318,6 +127662,22 @@
     295,
     304,
     3.5,
+    1
+   ],
+   [
+    "anforderungen",
+    "Anforderungen stellen und SM Talk could you speak more",
+    3,
+    15,
+    3.47,
+    1
+   ],
+   [
+    "emotionen",
+    "Emotionen i feel sick mir ist",
+    199,
+    211,
+    3.46,
     1
    ],
    [
@@ -126329,20 +127689,12 @@
     1
    ],
    [
-    "cold",
-    "cold mir ist kalt mir ist",
-    69,
-    81,
-    3.45,
-    1
-   ],
-   [
-    "could",
-    "Talk could you speak more slowly können sie langsamer",
-    7,
-    19,
-    3.4,
-    1
+    "sentences",
+    "dazu if you got any words or sentences",
+    436,
+    445,
+    2.14,
+    2
    ],
    [
     "forget",
@@ -126350,6 +127702,14 @@
     455,
     462,
     2.99,
+    1
+   ],
+   [
+    "kopfschmerzen",
+    "Kopfschmerzen ich habe kopfchmerzen I'm",
+    213,
+    224,
+    2.82,
     1
    ],
    [
@@ -126367,14 +127727,23 @@
     154,
     2.77,
     1
+   ],
+   [
+    "everyday",
+    "Fehler helpful phrases for everyday hilfreiche Sätze für den Alltag I'm",
+    61,
+    74,
+    2.73,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.17564870259481039,
+  "vocv": 2,
   "tx": "making requests and SM Talk Anforderungen stellen und SM Talk could you speak more slowly können sie langsamer sprechen können sie langsamer sprechen I need help ich brauche hilfe ich brauche hilfe what's your name wie heißt du wie heißt du nice to meet you freut mich Dich kennenzulernen freut mich Dich kennenzulernen sorry that was my mistake entschuldigung das war mein Fehler entschuldigung das war mein Fehler helpful phrases for everyday hilfreiche Sätze für den Alltag I'm cold mir ist kalt mir ist kalt I'm hot mir ist heiß mir ist heiß i'm tired ich bin müde ich bin müde i feel stressed ich fühle mich gestresst ich fühle mich gestresst i feel relaxed ich bin entspannt ich bin entspannt i don't understand ich verstehe nicht ich verstehe nicht what time is it wie spät ist es wie spät ist es can you please repeat kannst du das bitte wiederholen kannst du das bitte wiederholen ALR alles klar alles klar i am hungry ich habe Hunger ich habe Hunger i am thirsty ich habe Durst ich habe Durst where the toilet wo ist die Toilette wo ist die Toilette health and feelings Gesundheit und Emotionen i feel sick mir ist schlecht mir ist schlecht he ich habe Kopfschmerzen ich habe kopfchmerzen I'm happy ich bin glücklich ich bin glücklich ein sad ich bin traurig ich bin traurig fein dan es geht mir gut danke es geht mir gut danke i think so to ja finde ich auch ja finde ich auch I have an appointment now ich habe jetzt einen Termin ich habe jetzt einen Termin sie bis bald bis bald yes s ja bis dann ja bis dann bye tschüs the restaurant im Restaurant i would like to order to eat ich möchte etwas zu Essen bestellen ich möchte etwas zu Essen bestellen i am vegetarian ich bin Vegetarierin ich bin Vegetarierin do you have any recommendations haben sie eine Empfehlung haben sie eine Empfehlung that was delicious das war lecker das war lecker the bill please die Rechnung bitte die Rechnung bitte traveling reisen aination wie komme ich zum Bahnhof wie komme ich zum Bahnhof where is the nearest ATM wo ist der nächste Geldautomat wo ist der nächste Geldautomat can you help me können Sie mir helfen können Sie mir helfen i am lost ich habe mich verlaufen ich habe mich verlaufen i am looking for a hotel ich suche ein Hotel ich suche ein Hotel wenn du ein paar Wörter oder Sätze hast die dir schwer fallen oder die du schlecht aussprechen kannst schreibe sie mir in die Kommentare und ich mache einen Video dazu if you got any words or sentences that you find hard to say in German let me in descriptionx pronce sentences in GER be hitscri button and like Video also don't forget to turn on the notification Bell so you won miss a lesson until next time cheers see you in the next Video bis bald in einem neuen Video see you in a new video bye",
   "gist": "w",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.17564870259481039,
-  "vocv": 2
+  "src": "auto"
  },
  "5iDhIpoKCsw": {
   "channel": "Deutsch Lernen Haus",

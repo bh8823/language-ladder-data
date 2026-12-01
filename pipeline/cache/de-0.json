@@ -28493,7 +28493,7 @@
  "yrFYrElUcUs": {
   "channel": "Caillou Deutsch",
   "lang": "de",
-  "checked": "2026-11-24T18:30:59+00:00",
+  "checked": "2026-12-01T15:28:51+00:00",
   "title": "Genau wie Papa | Cartoons voor kinderen | Caillou auf Deutsch",
   "duration": 3496,
   "published": "20260802",
@@ -28507,44 +28507,60 @@
   "tokens": 5833,
   "kw": [
    [
+    "will",
+    "Sachen, die ich heute erledigen will.",
+    10,
+    15,
+    5.71,
+    55
+   ],
+   [
     "spielen",
     "Rosi auch. Ros spielen. ",
     300,
     308,
     5.42,
-    26
+    40
    ],
    [
-    "hallo",
-    "Hallo, wir sind wieder da. Mami,",
-    284,
-    293,
-    5.06,
-    24
+    "gesehen",
+    "Hast du das gesehen, Mami? Wir sind",
+    583,
+    589,
+    5.69,
+    38
    ],
    [
-    "glaube",
-    "Ich glaube, das Stück, das du hast,",
-    181,
-    185,
-    5.39,
-    22
+    "muss",
+    "Oh. Oh, schon so spät. Jetzt muss ich",
+    49,
+    55,
+    5.78,
+    37
    ],
    [
-    "nein",
-    "Nein, ich will hier bei Papi bleiben.",
-    18,
-    25,
-    5.52,
-    21
+    "mochte",
+    "K mochte seinen neuen Schneeanzug jetzt",
+    1422,
+    1427,
+    4.7,
+    25
    ],
    [
     "guck",
     "Guck, jetzt rasiere ich mich auch.",
     147,
     153,
-    4.37,
-    15
+    4.48,
+    17
+   ],
+   [
+    "danke",
+    "Danke sehr. Ich möchte auch Kaffee",
+    25,
+    33,
+    4.2,
+    12
    ],
    [
     "karten",
@@ -28553,22 +28569,6 @@
     2093,
     4.74,
     8
-   ],
-   [
-    "mochte",
-    "K mochte seinen neuen Schneeanzug jetzt",
-    1422,
-    1427,
-    4.23,
-    8
-   ],
-   [
-    "begeistert",
-    "Kayu war begeistert. Er und sein bester",
-    429,
-    434,
-    4.52,
-    6
    ],
    [
     "mami",
@@ -28600,7 +28600,7 @@
     1981,
     1985,
     3.93,
-    6
+    9
    ],
    [
     "papi",
@@ -28608,7 +28608,7 @@
     7,
     14,
     3.27,
-    39
+    40
    ],
    [
     "rosi",
@@ -28627,12 +28627,12 @@
     14
    ],
    [
-    "bagger",
-    "ein Bagger. Diese mächtigen Bagger faszinierten",
-    2297,
-    2305,
-    3.46,
-    13
+    "kau",
+    "Komm, beeil dich, Kau. Wir wollen jetzt",
+    1072,
+    1077,
+    3.35,
+    12
    ],
    [
     "rosy",
@@ -28643,12 +28643,20 @@
     48
    ],
    [
-    "kau",
-    "Komm, beeil dich, Kau. Wir wollen jetzt",
-    1072,
-    1077,
-    2.96,
-    12
+    "spass",
+    "",
+    0,
+    0,
+    2.84,
+    15
+   ],
+   [
+    "bagger",
+    "ein Bagger. Diese mächtigen Bagger faszinierten",
+    2297,
+    2305,
+    2.57,
+    14
    ],
    [
     "spieldose",
@@ -28657,47 +28665,119 @@
     3130,
     2.07,
     10
-   ],
-   [
-    "hinkel",
-    "Hallo, Mr. Hinkel. Hallo, Jungs. Ich habe gerade einen",
-    671,
-    678,
-    2.52,
-    8
    ]
   ],
   "kx": [
-   [
-    "hast",
-    "Hier hast du deinen ganz persönlichen",
-    37,
-    41,
-    5.75,
-    18
-   ],
    [
     "komm",
     "dann komm mit. ",
     255,
     268,
-    4.91,
-    18
+    5.71,
+    34
    ],
    [
-    "papa",
-    "Okay, ihr zwei fliegt zum Planeten Papa.",
-    644,
-    651,
-    4.46,
+    "gehen",
+    "Gehen wir jetzt endlich in den Park?",
+    436,
+    442,
+    5.65,
+    25
+   ],
+   [
+    "glaube",
+    "Ich glaube, das Stück, das du hast,",
+    181,
+    185,
+    5.12,
+    25
+   ],
+   [
+    "hallo",
+    "Hallo, wir sind wieder da. Mami,",
+    284,
+    293,
+    5.06,
+    24
+   ],
+   [
+    "dein",
+    "dein Gesicht ab, bevor du davon dühst.",
+    165,
+    170,
+    5.46,
+    23
+   ],
+   [
+    "fand",
+    "Kaju fand, dass das Gesicht von seinem",
+    115,
+    121,
+    5.6,
+    21
+   ],
+   [
+    "passt",
+    "passt da genau rein. Wir werden es",
+    183,
+    187,
+    4.64,
+    8
+   ],
+   [
+    "tanzen",
+    "Soll ich dir das Tanzen beibringen? Ja,",
+    1535,
+    1540,
+    4.4,
+    8
+   ],
+   [
+    "tiere",
+    "wilde Tiere. Kayu war von dieser Idee",
+    2189,
+    2195,
+    4.61,
+    7
+   ],
+   [
+    "bitte",
+    "Darf ich bitte noch ein für Opi machen",
+    2022,
+    2030,
+    4.51,
+    7
+   ],
+   [
+    "fliegt",
+    "Meine Weltraumrakete fliegt schneller als deine. Nein, meine.",
+    454,
+    462,
+    4.66,
     6
    ],
    [
-    "vorsichtig",
-    "ganz vorsichtig drücken. ",
-    190,
-    196,
-    4.44,
+    "begeistert",
+    "Kayu war begeistert. Er und sein bester",
+    429,
+    434,
+    4.52,
+    6
+   ],
+   [
+    "liste",
+    "Ich schreibe eine Liste von allen",
+    9,
+    14,
+    4.09,
+    7
+   ],
+   [
+    "riesigen",
+    "in einem riesigen Karton verpackt. Der",
+    677,
+    682,
+    4.04,
     6
    ],
    [
@@ -28709,12 +28789,44 @@
     5
    ],
    [
-    "meins",
-    "Meins. Oh.",
-    381,
-    391,
-    4.0,
+    "haustier",
+    "Sie hat ein neues Haustier und hat uns",
+    2859,
+    2863,
+    3.6,
     5
+   ],
+   [
+    "hügel",
+    "richtig großen Hügel runterzurudeln. Komm, beeil dich, Kau. Wir wollen jetzt",
+    1070,
+    1077,
+    4.07,
+    4
+   ],
+   [
+    "bett",
+    "Ich glaube, wir müssen dich ins Bett",
+    1992,
+    1996,
+    4.0,
+    4
+   ],
+   [
+    "hause",
+    "Du kannst zu Hause mit Leo spielen.",
+    545,
+    550,
+    3.56,
+    10
+   ],
+   [
+    "karotten",
+    "Karotten aus dem Garten holt? Daraus",
+    859,
+    863,
+    3.01,
+    10
    ],
    [
     "schlitten",
@@ -28733,6 +28845,30 @@
     8
    ],
    [
+    "biber",
+    "angespitzt hat. Diesen Ast hat ein Biber",
+    1908,
+    1914,
+    3.49,
+    8
+   ],
+   [
+    "omi",
+    "Kayu war sehr enttäuscht. Omi hatte",
+    1458,
+    1463,
+    3.33,
+    6
+   ],
+   [
+    "hinkel",
+    "Hallo, Mr. Hinkel. Hallo, Jungs. Ich habe gerade einen",
+    671,
+    678,
+    2.52,
+    8
+   ],
+   [
     "ros",
     "Rosi auch. Ros spielen. ",
     300,
@@ -28747,14 +28883,39 @@
     2975,
     2.75,
     7
+   ],
+   [
+    "hundebaby",
+    "Ein Hundebaby. Ein Z 3.",
+    2686,
+    2696,
+    2.08,
+    6
+   ],
+   [
+    "clementine",
+    "Das war gerade Clementine am Telefon.",
+    2857,
+    2861,
+    2.79,
+    5
+   ],
+   [
+    "schneeanzug",
+    "Schneeanzug nicht? Nein, ich will den nicht anziehen.",
+    1045,
+    1052,
+    2.06,
+    5
    ]
   ],
+  "kxv": 2,
+  "voc": 0.15189439396536944,
+  "vocv": 2,
   "tx": "Bie bie. Was machst du da, Papi? Ich schreibe eine Liste von allen Sachen, die ich heute erledigen will. Was für Sachen? Ich gehe nachher mit Rosy einkaufen. Willst du mitkommen, Ku? Nein, ich will hier bei Papi bleiben. Danke sehr. Ich möchte auch Kaffee haben. Der Kaffee ist vielleicht noch ein bisschen zu stark für dich, Kaju. Hier hast du deinen ganz persönlichen Becher. Stell dir einfach vor, es ist Kaffee drin. Danke sehr, Mami. Kaju liebte es genau dasselbe wie sein Papi zu machen. Oh. Oh, schon so spät. Jetzt muss ich aber loslegen, Papi. Halt, lass mich noch mal kurz einen Blick auf … Nein, meine. Alles klar, machen zur Landung. Ich werde jetzt auch landen. Hier, das ist unsere Raumstation. Als Rosy sah, welchen Spaß CU und Leo hatten, wollte sie auch mitspielen. Oh, Ros! Nein, Papi, das hat sie bestimmt nicht mit Absicht gemacht. Rosi spielen. Oh nein, Rosi. Jetzt wurde es Kaju zu viel. Er wusste zwar, dass Rosy nur helfen wollte, aber sie machte alles kaputt. Das geht nicht, Papi. Ros darf nicht mit uns Raumstation spielen. Na schön, vielleicht ist Rosy noch zu klein, um euch bei der Raumstation zu helfen. Rosy, wollen wir beide Ball spielen? Bald spielen? Na gut, … anlegen. 5 4 3 2 1 und Start! Und so flogen Leo Cu und Rosie mit ihrem Raketenflugzeug und der Raketenflugzeug fahne ab in den Weltraum. Teddy hat Hunger, Mami. Oh, Rosi auch Hunger. Das Essen ist noch nicht fertig. Ihr müsst noch ein paar Minuten warten. Eine Minute, 2 Minuten, 3 Minuten ist das Essen jetzt fertig? Jetzt fertig. Wie wä es denn, wenn ihr mir rasch zwei Karotten aus dem Garten holt? Daraus mache ich Häschenkarotten. Die könnt ihr mümeln, während ihr wartet. Ja, Hächen Hächen Karotten. Cou und Rosy gingen raus zum Gemüsegarten, wo die Karotten wachsen. … Nein, wir waren zwar schneller, aber Mami und Rosy waren mit ihrem Schlitten zuerst unten. Komm, steh auf, Papi. Gleich noch mal. Ich will gewinnen. Da ist ein Hund. Können wir uns den ansehen? Na klar, den gucken wir uns an. Kaju hatte noch nie einen Hund gesehen, der einen Schlitten zog. Er war beeindruckt, wie genau der Hund den Befehlen gehorchte. Also, das wär es dann für heute, Leute. Nadu, wie heißt du denn? K. Ich bin Tom und das ist Shinuk. Er ist ein Schlittenhund und mag Schnee sehr gern. K war begeistert von Shinuk. Siehst du, Shinuks Fell ist genauso wie dein Schneeanzug. … neuen Tanz erfunden. Weil du so ein ausgezeichneter Tänzer bist, gewinnst du hiermit den ersten Preis. Hallo, wir sind im Wohnzimmer, Schatz. Hallo, ihr zwei. Sieht so aus, als ob hier jemand eine Tanzstunde bekommt. Omi hat mir das beigebracht. Ausgezeichnet. Das ist Mami. Halli hallo ihr Lieben. Zum Glück hat es endlich aufgehört zu regnen. K hatte die Tanzerei so viel Spaß gemacht, dass er gar nicht gemerkt hatte, dass es nicht mehr regnete. Guck mal, ich habe den ersten Preis fürs Tanzen bekommen. Rosi auch. Darf ich um den nächsten Tanz bitten? Kayu machte mit seinem Vater und … an dem wärmenden Feuer zu sitzen und Kaju war sicher, dass sein nasser Dinosaurier das auch mochte. Was ist das für ein Geräusch? Das sind Grillen. Das Lied der Grillen war sehr einschläfernd und es dauerte auch gar nicht lange, bis Kai müde wurde. Ich glaube, wir müssen dich ins Bett bringen. Nein, ich bin nicht müde. Gut, das Beste kommt nämlich erst noch. Das Rösten von Marshmallows war meine Lieblingsbeschäftigung, als ich als kleiner Junge hier war. Meine auch. Kayu beobachtete gern, wie sich die Form der Marshmallows veränderte. Darf ich bitte noch ein für Opi machen und ein für … ein Bagger zu sein, dass er alles um sich herum vergaß. Aber das gefiel nicht jedem. Ciao Ku. Kayu dachte, dass Rosy auch Bagger spielen wollte. Deshalb merkte er nicht, dass Rosy ihm eigentlich ihren schönen Turm zeigen wollte. Nein, Kaju, guck mal, Rosi. Bagger können aber auch beim Bauen helfen. Und bald baute Rosy ihren Turm allein weiter auf und Kau der Bagger, musste sich eine neue Arbeit suchen. Danke sehr. Ich muss in den Garten und Laubbrechen. Ich brauche dringend einen Bagger, der mir hilft. Willst du mitkommen? Ja. Eine Arbeit für einen Bagger. K war schwer begeistert. Er … lustig. Die sind ganz aufgeregt, weil sie mit dir spielen wollen. Oh, wo ist das Hundebaby mit dem Fleck geblieben, Mr. Hinkel? Es kann nicht weit weg sein. Bestimmt versteckt es sich. Dann werde ich es mal suchen. Viel Spaß. Wo bist du Kau? Machte es unheimlich Spaß mit dem Welpen zu spielen. Deshalb vergaß er ganz den anderen zu suchen. Aber dann fiel es ihm wieder ein. Wo ist denn dein Baby mit dem Fleck? Das ist doch kein Hundebaby, das ist ein Ball. Wo bist du? Ich kann das Hundebaby einfach nicht finden. Mr. Hinkel, mach dir keine Sorgen. Seine Mami passt immer gut auf ihre kleinen … meinem Mantel verhädert? Ich weiß nicht. Was machst du denn da, Mami? Ich will diese Sachen nach oben auf den Speicher tragen. Ich will dir helfen. Das ist nett. Du darfst diesen Hut tragen. Danke, Ku. K ging gern auf den Speicher, weil der voller Überraschung war. Guck mal, Mami, was für eine Überraschung. Die habe ich ja schon völlig vergessen. Das war meine Spieldose, als ich noch klein war. Killu mochte die Musik, die die Spieldose machte. Oh, und das war mein Lieblingssteddybär. Aber der arme Bär hat ein Loch im Kopf. Das werden wir gleich beheben. Hm. So, und jetzt ist da ein … konnte. Hast du den Dinosaurier schon gefunden? Dinosaurier? Ich habe gedacht, das war ein Monster. Vielleicht war es auch ein Raumschiff. Ein Monster? Ein Dinosaurier, ein Raumschiff? Was kann denn nur solche Geräusche machen? Los, komm mit, Mami. Konnte es einfach nicht glauben. Niemand war im Zimmer außer Gilbert. Aber wie hätte Gilbert solche Geräusche machen sollen? Natürlich, das ist ja ein altes Babyspielzeug von Rosy. Gilbert muss es sich aus der Spielzeugkiste im Badezimmer geholt haben. Tja, jetzt wissen wir endlich, was gequetscht, gerasselt und auch gepocht hat, nicht wahr? Das",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.15467980295566502,
-  "vocv": 2
+  "src": "auto"
  },
  "XVHltpZj9Wo": {
   "channel": "tagesschau",
@@ -39855,7 +40016,7 @@
  "udt4_s-8aJg": {
   "channel": "German Stories for Beginners",
   "lang": "de",
-  "checked": "2026-11-24T20:52:34+00:00",
+  "checked": "2026-12-01T15:32:15+00:00",
   "title": "How to Describe Clothes in German | Simple A1 Story",
   "duration": 743,
   "published": "20261004",
@@ -39869,6 +40030,14 @@
   "tokens": 706,
   "kw": [
    [
+    "trage",
+    "Im Winter trage ich einen Mantel.",
+    171,
+    177,
+    5.04,
+    17
+   ],
+   [
     "winter",
     "Im Winter trage ich einen Mantel.",
     171,
@@ -39881,32 +40050,24 @@
     "",
     0,
     0,
-    5.75,
-    7
-   ],
-   [
-    "mag",
-    "mag meine Kleidung. I like my clothes.",
-    29,
-    42,
-    5.32,
-    7
-   ],
-   [
-    "welche",
-    "Welche Farbe hat Annas andes T-Shirt?",
-    569,
-    575,
     5.55,
-    5
+    7
    ],
    [
-    "trage",
-    "Im Winter trage ich einen Mantel.",
-    171,
-    177,
-    4.23,
-    15
+    "schwarze",
+    "Ich habe eine schwarze Hose. I have black trousers. Ich habe eine",
+    94,
+    108,
+    5.01,
+    7
+   ],
+   [
+    "shirt",
+    "Mein T-Shirt ist weiß. My T-Shirt is white.",
+    66,
+    79,
+    4.33,
+    16
    ],
    [
     "anna",
@@ -39914,7 +40075,7 @@
     3,
     15,
     4.65,
-    12
+    14
    ],
    [
     "kleidung",
@@ -39925,12 +40086,12 @@
     12
    ],
    [
-    "shirt",
-    "Mein T-Shirt ist weiß. My T-Shirt is white.",
-    66,
-    79,
-    4.33,
-    12
+    "blau",
+    "Mein Schal ist blau. My scarf is blue.",
+    310,
+    323,
+    4.65,
+    9
    ],
    [
     "jeans",
@@ -39957,18 +40118,34 @@
     8
    ],
    [
+    "pullover",
+    "Ich habe einen roten Pullover. I have a red sweater.",
+    144,
+    158,
+    3.73,
+    7
+   ],
+   [
     "schal",
     "Ich habe auch einen Schal. also scarf.",
     298,
     311,
-    3.72,
+    3.48,
     8
    ],
    [
-    "blaues",
-    "habe auch ein blaues T-Shirt. I also have a blue T-shirt.",
-    79,
-    94,
+    "kleid",
+    "Im Sommer trage ich ein Kleid.",
+    322,
+    328,
+    3.33,
+    6
+   ],
+   [
+    "hause",
+    "Zu Hause trage ich eine Jogginghose.",
+    349,
+    358,
     3.56,
     3
    ],
@@ -39978,22 +40155,6 @@
     45,
     54,
     3.41,
-    3
-   ],
-   [
-    "jogginghose",
-    "Zu Hause trage ich eine Jogginghose.",
-    349,
-    358,
-    3.13,
-    3
-   ],
-   [
-    "wear",
-    "In winter wear a coat. Im Winter trage ich einen Mantel.",
-    177,
-    187,
-    3.05,
     3
    ],
    [
@@ -40031,6 +40192,22 @@
   ],
   "kx": [
    [
+    "richtige",
+    "Teil 2. Wähle die richtige Antwort.",
+    560,
+    570,
+    5.58,
+    5
+   ],
+   [
+    "welche",
+    "Welche Farbe hat Annas andes T-Shirt?",
+    569,
+    575,
+    5.03,
+    5
+   ],
+   [
     "teil",
     "Good luck and let's begin. Teil 1.",
     497,
@@ -40047,6 +40224,22 @@
     4
    ],
    [
+    "alt",
+    "Ich bin 22 Jahre alt. I 22 years old.",
+    14,
+    28,
+    5.16,
+    4
+   ],
+   [
+    "wähle",
+    "Teil 2. Wähle die richtige Antwort.",
+    560,
+    570,
+    4.95,
+    4
+   ],
+   [
     "hose",
     "Ich habe eine schwarze Hose. I have black trousers. Ich habe eine",
     94,
@@ -40055,20 +40248,52 @@
     8
    ],
    [
+    "mag",
+    "mag meine Kleidung. I like my clothes.",
+    29,
+    42,
+    4.7,
+    7
+   ],
+   [
+    "jacke",
+    "habe auch eine Jacke. I also have a jacket.",
+    199,
+    212,
+    4.24,
+    6
+   ],
+   [
+    "bequem",
+    "Die Hose ist bequem. The trousers are comfortable.",
+    107,
+    119,
+    4.22,
+    6
+   ],
+   [
+    "farbe",
+    "Welche Farbe hat Annas andes T-Shirt?",
+    569,
+    575,
+    4.73,
+    4
+   ],
+   [
+    "warm",
+    "Der Pullover ist warm. The sweater is warm.",
+    158,
+    171,
+    4.51,
+    4
+   ],
+   [
     "schuhe",
     "Ich trage gerne Schuhe. I like wearing shoes.",
     224,
     237,
-    4.62,
+    4.06,
     6
-   ],
-   [
-    "pullover",
-    "Ich habe einen roten Pullover. I have a red sweater.",
-    144,
-    158,
-    3.73,
-    7
    ],
    [
     "socken",
@@ -40079,20 +40304,84 @@
     6
    ],
    [
-    "dress",
-    "In summer I wear a dress.",
-    327,
-    338,
-    3.31,
+    "mütze",
+    "Im Winter trage ich eine Mütze.",
+    272,
+    278,
+    3.86,
+    6
+   ],
+   [
+    "blue",
+    "I also have a blue T-shirt.",
+    85,
+    94,
+    4.17,
+    3
+   ],
+   [
+    "bunt",
+    "Meine Socken sind bunt. Mycks colorful.",
+    259,
+    273,
+    4.06,
+    3
+   ],
+   [
+    "much",
+    "I like my clothes very much. Ich mag",
+    369,
+    379,
+    3.76,
     2
    ],
    [
-    "annas",
-    "Welche Farbe hat Annas andes T-Shirt?",
-    569,
-    575,
+    "jogginghose",
+    "Zu Hause trage ich eine Jogginghose.",
+    349,
+    358,
+    3.13,
+    3
+   ],
+   [
+    "wear",
+    "In winter wear a coat. Im Winter trage ich einen Mantel.",
+    177,
+    187,
     3.05,
-    2
+    3
+   ],
+   [
+    "like",
+    "I like my clothes. Ich mag meine Kleidung.",
+    34,
+    42,
+    3.0,
+    3
+   ],
+   [
+    "gray",
+    "My hat gray. Meine Mütze ist grau.",
+    291,
+    299,
+    3.53,
+    1
+   ],
+   [
+    "beautiful",
+    "My beautiful andable. Meine Kleidung ist schön und bequem.",
+    384,
+    394,
+    3.5,
+    1
+   ],
+   [
+    "luck",
+    "Good luck and let's begin. Teil 1.",
+    497,
+    504,
+    3.24,
+    1
    ],
    [
     "coat",
@@ -40103,20 +40392,53 @@
     2
    ],
    [
+    "dress",
+    "In summer I wear a dress.",
+    327,
+    338,
+    2.19,
+    2
+   ],
+   [
     "begin",
     "Good luck and let's begin. Teil 1.",
     497,
     504,
     2.93,
     1
+   ],
+   [
+    "pants",
+    "At home I wear sweat pants.",
+    354,
+    364,
+    2.9,
+    1
+   ],
+   [
+    "understanding",
+    "quiz. Test your understanding of the",
+    492,
+    498,
+    2.87,
+    1
+   ],
+   [
+    "sweat",
+    "At home I wear sweat pants.",
+    354,
+    364,
+    2.74,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.10616929698708752,
+  "vocv": 2,
   "tx": "Meine Kleidung. Ich heiße Anna. My name is Anna. Ich heiße Anna. Ich bin 22 Jahre alt. I 22 years old. Ich bin 22 Jahre alt. Ich mag meine Kleidung. I like my clothes. Ich mag meine Kleidung. Ich habe viele Kleider. I have many clothes. Ich habe viele Kleider. Ich habe viele T-Shirts. I have many T-shirts. Ich habe viele T-Shirts. Mein T-Shirt ist weiß. My T-Shirt is white. Mein T-Shirt ist weiß. Ich habe auch ein blaues T-Shirt. I also have a blue T-shirt. Ich habe auch ein blaues T-Shirt. Ich habe eine schwarze Hose. I have black trousers. Ich habe eine schwarze Hose. Die Hose ist bequem. The trousers are comfortable. Die Hose ist bequem. Ich habe eine blaue Jeans. I have blue jeans. Ich habe eine blaue Jeans. Meine Jeans ist neu. My jeans are new. Meine Jeans ist neu. Ich habe einen roten Pullover. I have a red sweater. I habe einen roten Pullover. Der Pullover ist warm. The sweater is warm. Der Pullover ist warm. Im Winter trage ich einen Mantel. In winter wear a coat. Im Winter trage ich einen Mantel. Mein Mantel ist schwarz. My coat is black. Mein Mantel ist schwarz. Ich habe auch eine Jacke. I also have a jacket. Ich habe auch eine Jacke. Meine Jacke ist grün. My Jacket is green. Meine Jacke ist grün. Ich trage gerne Schuhe. I like wearing shoes. Ich trage gerne Schuhe. Meine Schuhe sind weiß. My shoes are white. Meine Schuhe sind weiß. Ich habe viele Socken. I have many socks. Ich habe viele Socken. Meine Socken sind bunt. Mycks colorful. Meine Socken sind bunt. Im Winter trage ich eine Mütze. In winter we. Im Winter trage ich eine Mütze. Meine Mütze ist grau. My hat gray. Meine Mütze ist grau. Ich habe auch einen Schal. also scarf. Ich habe auch einen Schal. Mein Schal ist blau. My scarf is blue. Mein Schal ist blau. Im Sommer trage ich ein Kleid. In summer I wear a dress. Im Sommer trage ich ein Kleid. Mein Kleid ist rosa. My dress is pink. Mein Kleid ist rosa. Zu Hause trage ich eine Jogginghose. At home I wear sweat pants. Zu Hause trage ich eine Jogginghose. Ich mag meine Kleidung sehr. I like my clothes very much. Ich mag meine Kleidung sehr. Meine Kleidung ist schön und bequem. My beautiful andable. Meine Kleidung ist schön und bequem. English meine Kleidung. Ich heiße Anna. Ich bin 22 Jahre alt. Ich mag meine Kleidung. Ich habe viele Kleider. Ich habe viele T-Shirts. Mein T-Shirt ist weiß. Ich habe auch ein blaues T-Shirt. Ich habe eine schwarze Hose. Die Hose ist bequem. Ich habe eine blaue Jeans. Meine Jeans ist neu. Ich habe einen roten Pullover. Der Pullover ist warm. Im Winter trage ich einen Mantel. Mein Mantel ist schwarz. Ich habe auch eine Jacke. Meine Jacke ist grün. Ich trage gerne Schuhe. Meine Schuhe sind weiß. Ich habe viele Socken. Meine Socken sind bunt. Im Winter trage ich eine Mütze. Meine Mütze ist grau. Ich habe auch einen Schal. Mein Schal ist blau. Im Sommer trage ich ein Kleid. Mein Kleid ist rosa. Zu Hause trage ich eine Jogginghose. Ich mag meine Kleidung sehr. Meine Kleidung ist schön und bequem. Now it's time for a short G style German quiz. Test your understanding of the story and see how much you remember. Good luck and let's begin. Teil 1. Richtig oder falsch. Höre die Geschichte und entscheide richtig oder falsch. Anna ist 22 Jahre alt. Anna mag ihre Kleidung. Anna hat nur ein T-Shirt. Ihr T-Shirt ist weiß. Anna hat eine schwarze Hose. Teil 2. Wähle die richtige Antwort. Wähle A, B oder C. Welche Farbe hat Annas andes T-Shirt? Wie ist die Hose? Welche Jeans hat Anna? Was ist neu? Welche Farbe hat Annas Pullover? Teil 3. Was passt? Wähle die richtige Antwort. Was trägt Anna im Winter? Welche Farbe hat ihr Mantel? Was trägt Anna um den Hals? Welche Farbe hat ihr Schal? Was macht Anna mit ihrem Schal? Teil 4. Ergänze den Satz. Wähle das richtige Wort. Ich habe viele. Mein T-Shirt ist meine Jeans ist mein Mantel ist. Ich habe auch einen.",
   "gist": "w",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.10616929698708752,
-  "vocv": 2
+  "src": "auto"
  },
  "5fiGR9PC7tQ": {
   "channel": "Deutsch mit Lari",
@@ -48737,7 +49059,7 @@
  "WHe4vFh5GE4": {
   "channel": "Deutsch verstehen",
   "lang": "de",
-  "checked": "2026-11-25T01:08:40+00:00",
+  "checked": "2026-12-01T15:18:14+00:00",
   "title": "Mia geht BLIND in die SCHULE!",
   "duration": 705,
   "published": "20260827",
@@ -48751,6 +49073,14 @@
   "tokens": 1746,
   "kw": [
    [
+    "gehen",
+    "Ich will nicht zur Schule gehen!",
+    69,
+    72,
+    5.65,
+    18
+   ],
+   [
     "nein",
     "Nein, das kann nicht sein! Rede mit mir, Mia!",
     21,
@@ -48759,28 +49089,20 @@
     17
    ],
    [
-    "bist",
-    "Warum hast du so getan, als bist du tot, Mia?",
-    66,
-    70,
-    5.61,
-    13
+    "will",
+    "Ja, der Mann will sich gleich einen Döner holen!",
+    42,
+    46,
+    5.71,
+    16
    ],
    [
-    "schule",
-    "Du musst zur Schule, Mia! Was ist hier los?",
-    0,
-    4,
-    5.34,
-    10
-   ],
-   [
-    "augen",
-    "Siehst du meine Augen? Ja, was soll mit deinen Augen sein?",
-    79,
-    84,
-    5.25,
-    9
+    "dein",
+    "Dann klaue ich dein Auto! Mach, was du willst!",
+    63,
+    67,
+    5.46,
+    12
    ],
    [
     "blind",
@@ -48788,7 +49110,7 @@
     102,
     105,
     4.26,
-    16
+    19
    ],
    [
     "mama",
@@ -48799,19 +49121,19 @@
     5
    ],
    [
-    "bekomme",
-    "Bekomme ich noch mein Geld? Verschwinden Sie!",
-    61,
-    64,
-    4.57,
-    5
-   ],
-   [
     "witzig",
     "Haha! Das war witzig! Können wir jetzt fahren, Papa?",
     264,
     269,
     4.53,
+    5
+   ],
+   [
+    "bitte",
+    "Bitte sag etwas, Mia! Du machst mir Angst!",
+    6,
+    10,
+    4.51,
     5
    ],
    [
@@ -48847,6 +49169,14 @@
     6
    ],
    [
+    "verdammt",
+    "Oh verdammt! Was war das Mia?",
+    56,
+    60,
+    3.08,
+    3
+   ],
+   [
     "turnhalle",
     "Warum seid ihr in der Turnhalle, Herr Schmidt?",
     519,
@@ -48871,14 +49201,6 @@
     2
    ],
    [
-    "bestatter",
-    "Ich rufe jetzt einen Bestatter! Es tut mir sehr leid!",
-    31,
-    36,
-    3.04,
-    2
-   ],
-   [
     "nachsitzen",
     "Krass! Normalerweise hätte ich Nachsitzen bekommen!",
     363,
@@ -48895,6 +49217,14 @@
     5
    ],
    [
+    "stress",
+    "Wilst du Stress? Komm doch! Was willst du machen?",
+    223,
+    227,
+    2.95,
+    2
+   ],
+   [
     "emre",
     "Jetzt sehe ich Emre wieder, nachdem er Schluss gemacht hat!",
     336,
@@ -48905,20 +49235,52 @@
   ],
   "kx": [
    [
-    "klasse",
-    "Ich finde meine Klasse nicht! Ich bin jetzt nämlich blind!",
-    350,
-    354,
-    5.16,
-    9
+    "muss",
+    "Nein Mia! Mama muss nur AA machen!",
+    110,
+    113,
+    5.78,
+    10
    ],
    [
-    "warum",
-    "Warum hast du so getan, als bist du tot, Mia?",
-    66,
-    70,
-    5.75,
-    8
+    "komm",
+    "Pia, komm schnell her! Du darfst nicht tot sein, Mia!",
+    9,
+    14,
+    5.71,
+    10
+   ],
+   [
+    "sehe",
+    "Ich sehe doch nichts! Äh, kein Problem!",
+    152,
+    156,
+    5.69,
+    10
+   ],
+   [
+    "stunden",
+    "Das gibt 2 Stunden Nachsitzen, Maria!",
+    483,
+    486,
+    5.36,
+    10
+   ],
+   [
+    "schule",
+    "Du musst zur Schule, Mia! Was ist hier los?",
+    0,
+    4,
+    4.8,
+    10
+   ],
+   [
+    "bekomme",
+    "Bekomme ich noch mein Geld? Verschwinden Sie!",
+    61,
+    64,
+    5.42,
+    9
    ],
    [
     "schmidt",
@@ -48937,12 +49299,52 @@
     4
    ],
    [
+    "robin",
+    "Das gibt 4 Stunden Nachsitzen, Robin!",
+    547,
+    550,
+    4.21,
+    4
+   ],
+   [
+    "lacht",
+    "Hä? Warum lacht niemand? Das war doch witzig!",
+    426,
+    430,
+    4.76,
+    3
+   ],
+   [
+    "tot",
+    "Du darfst nicht tot sein, Mia!",
+    11,
+    14,
+    4.75,
+    3
+   ],
+   [
+    "benutzt",
+    "Nein! Du benutzt den Stock! Gib mir 500€!",
+    307,
+    312,
+    4.67,
+    3
+   ],
+   [
     "pia",
     "Pia, komm schnell her! Du darfst nicht tot sein, Mia!",
     9,
     14,
     3.65,
     4
+   ],
+   [
+    "klauen",
+    "Der will wirklich mein Auto klauen!",
+    221,
+    223,
+    4.0,
+    3
    ],
    [
     "döner",
@@ -48953,12 +49355,68 @@
     3
    ],
    [
+    "eklig",
+    "Nein, das war wirklich eklig von dir, Mia!",
+    602,
+    606,
+    3.74,
+    3
+   ],
+   [
+    "ignoriere",
+    "Ich ignoriere diesen Idiot einfach! Äh, alles in Ordnung, Mia?",
+    339,
+    346,
+    4.17,
+    2
+   ],
+   [
+    "boss",
+    "Ich bin dein Boss, Lan! Der soll sich bei mir entschuldigen!",
+    250,
+    254,
+    4.16,
+    2
+   ],
+   [
+    "stinkt",
+    "In einen Kühlschrank, damit die Leiche nicht stinkt!",
+    37,
+    40,
+    3.35,
+    2
+   ],
+   [
+    "stock",
+    "Nein! Du benutzt den Stock! Gib mir 500€!",
+    307,
+    312,
+    3.33,
+    2
+   ],
+   [
+    "bestatter",
+    "Ich rufe jetzt einen Bestatter! Es tut mir sehr leid!",
+    31,
+    36,
+    3.04,
+    2
+   ],
+   [
     "jamal",
     "Halt deinen Mund, Jamal! Wir machen, was Mia sagt!",
     464,
     467,
     3.04,
     2
+   ],
+   [
+    "hause",
+    "Kann ich bitte heute zu Hause bleiben?",
+    116,
+    119,
+    3.56,
+    1
    ],
    [
     "sporthalle",
@@ -48969,36 +49427,61 @@
     1
    ],
    [
-    "laberst",
-    "Was? Du laberst nur! Tod? Kommst du mal?",
-    236,
-    240,
-    2.94,
+    "eltern",
+    "Ich rufe alle eure Eltern an! Bewegt euch!",
+    596,
+    600,
+    2.53,
+    2
+   ],
+   [
+    "glück",
+    "Viel Glück! Ich muss weiter arbeiten!",
+    289,
+    293,
+    2.11,
+    2
+   ],
+   [
+    "deal",
+    "Deal! Ich bin so dumm!",
+    314,
+    316,
+    2.82,
     1
    ],
    [
-    "nerve",
-    "Nerve ich, weil ich blind bin?",
-    643,
-    646,
-    2.87,
+    "sporttaschen",
+    "Los! Holt eure Sporttaschen, Leute! Ich will aber zuerst Mathe machen!",
+    459,
+    464,
+    2.77,
     1
    ],
    [
-    "berühre",
-    "Wenn ich dich berühre, bist du tot!",
-    254,
-    257,
-    2.81,
+    "hingefallen",
+    "Oh, ich bin hingefallen! Hä? Warum lacht niemand?",
+    424,
+    429,
+    2.72,
+    1
+   ],
+   [
+    "mias",
+    "Was denkt ihr über Mias Verhalten?",
+    697,
+    700,
+    2.37,
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.1002290950744559,
+  "vocv": 2,
   "tx": "Du musst zur Schule, Mia! Was ist hier los? Lebst du noch, Mia? Oh mein Gott! Bitte sag etwas, Mia! Du machst mir Angst! Pia, komm schnell her! Du darfst nicht tot sein, Mia! Was ist los, Paul? Mia bewegt sich nicht! Oh mein Gott! Ist sie..? Ich glaube, ja! Nein, das kann nicht sein! Rede mit mir, Mia! Wir haben unsere Tochter verloren, Pia! Mein Herz tut so weh! Ich rufe jetzt einen Bestatter! Es tut mir sehr leid! Wohin bringen Sie Mia? In einen Kühlschrank, damit die Leiche nicht stinkt! Und danach hole ich einen Döner! Döner? Ja, der Mann will sich gleich einen Döner holen! Aber erst … jetzt? Siehst du meine Augen? Ja, was soll mit deinen Augen sein? Meine Augen sind so hässlich! Was? So will ich nicht in die Schule gehen! Ich bin viel zu hässlich! Du bist wunderschön, mein Engel! Deine Mutter hat Recht, Mia! Du bist das schönste Mädchen der Welt! Mia tut mir so leid! Meint ihr das wirklich ernst? Vielleicht sollte ich auf eine Blindenschule gehen! Da sind nämlich alle blind wie ich! Ich halte das nicht aus! Komm zurück, Pia! Mama denkt auch, ich bin hässlich! Nein Mia! Mama muss nur AA machen! Ach so! Geh jetzt bitte zur Schule, Mia! Kann ich bitte heute zu Hause bleiben? … Du hast ein Weihnachtskostüm an! Ich sehe doch nichts! Äh, kein Problem! Ich helfe dir beim Anziehen! Mama soll mir helfen! Pia! Wie sehe ich aus, Mama? Ich bin hier, Mia! Ich bin hässlich, oder? Hör mir zu, Mia! Du bist eine heftige, baddie! Wie heftig? Sehr heftig! Du wirst heute in der Schule richtig slayen! Das heißt slayen, Mama! Ja, du bist eine coole Socke! Und was ist mit meinen Augen? Deine Augen sind wunderschön, Mia! Und wenn die Anderen über mich lachen? Dann schlage ich die kaputt! Na gut! Ich vertraue dir und Papa! Gut! Geh jetzt zu deinem Vater! Andere Richtung, Schatz! … Bestatter und kenne den Tod! Der kann dich töten! Ach, ja? Dann hol ihn doch! Äh, das geht nicht.. Soll ich ihn mal holen? Ich kenne den Tod! Was? Du laberst nur! Tod? Kommst du mal? Hey, Bruder! Hey, Paul, was gibt's? Dieser Mann wollte mein Auto klauen! Und er hat gesagt, dass er dich kennt! Bist du nicht Dieter Furzgesicht? Woher kennst du mich? Ich bin dein Boss, Lan! Der soll sich bei mir entschuldigen! Wenn ich dich berühre, bist du tot! Es tut mir leid, Paul! Gut, und jetzt hole ich den Teufel! Wir könnten auch Gott holen! Oder DV! Haha! Das war witzig! Können wir jetzt fahren, Papa? … benutze ich nicht! Warum? Ich will nicht, dass du dich verletzt in der Schule! Ich will nicht, dass man sieht, dass ich blind bin! Nein! Du benutzt den Stock! Gib mir 500€! Ich gebe dir 1000€, wenn du den Stock benutzt! Deal! Ich bin so dumm! Was machst du mit den 1000€? Ich kaufe mir neue Augen! Ich glaube, niemand gibt dir seine Augen für 1000€! Das werden wir sehen! Geh jetzt rein Mia! Du bist schon zu spät! Herr Schmidt kann mich mal! So, jetzt beginnt mein 1. Tag als blinde Schülerin! Ich wünsche dir viel Glück, Mia! Jetzt sehe ich Emre wieder, nachdem er Schluss gemacht hat! Ich … ist witzig! Äh, ja! Sehr witzig! Wie geil ist das denn? Ich werde nicht mehr bestraft! Vielleicht ist blind sein doch nicht so schlimm! Mal sehen, wie es in der Klasse wird! Hallo, Leute! Oh! Hey, Mia! Wir haben gerade Mathe gemacht! Wisst ihr schon, dass ich blind bin? Ja, meine Süße! Wir wissen es alle! Findet ihr mich jetzt hässlich? Nein, du siehst gut aus, Mia! Warum antwortet mir denn niemand? Mia ignoriert mich! Das hast du verdient, Emre! Ich finde dich immer noch richtig heiß, Mia! Danke, Niklas! Wir können mal auf ein Date gehen! Ja, sehr gerne! Was? Setzt du dich jetzt bitte hin, … Mathe, dann Deutsch und dann Sport! Nö, das gefällt mir nicht! Äh, was? Wir machen zuerst Sport und dann Deutsch! Und Mathe machen wir gar nicht! Aber wir müssen Mathe machen! Okay, dann aber zum Schluss! Los! Holt eure Sporttaschen, Leute! Ich will aber zuerst Mathe machen! Halt deinen Mund, Jamal! Wir machen, was Mia sagt! Nur, weil sie blind ist! Nein, das hat damit nichts zu tun! Wer jetzt nochmal in die Klasse redet muss, nachsitzen! Das ist voll unfair! So, nachsitzen, Jamal! Will noch jemand nachsitzen? Mir ist langweilig! Mia hat gerade in die Klasse geredet! Das gibt 2 Stunden … Genau! Wir gehen jetzt! Ja, Boss! Kommt! Warum seid ihr in der Turnhalle, Herr Schmidt? Genau! Eure Klasse hat doch erst in der 3. Stunde Sport! Ja, aber Mia wollte jetzt Sport haben! Genau! Habt ihr ein Problem damit? Ja, wir haben jetzt Sport! Aber ich bin doch blind! Nein, nein! Ihr könnt jetzt Sport machen, Mia! Können wir dann in der 3. Stunde in die Turnhalle? Nein, das geht nicht! Wir schreiben einen Test in der 3. Stunde! Das ist unfair! Das gibt 4 Stunden Nachsitzen, Robin! Ich hätte Robin 10 Stunden gegeben! Äh! Gute Idee, Mia! Du bleibst heute bis 23 Uhr in der Schule, Robin! … Freunde sein, weil ich blind bin! Oh mein Gott! 100 Stunden Nachsitzen! Das stimmt nicht! Mia's Charakter ist sehr schlimm! Genau! Ich rufe alle eure Eltern an! Bewegt euch! Das haben die verdient! Nein, das war wirklich eklig von dir, Mia! Niemand hat mit dir geredet, du Schlussmacher! Ihr werdet jetzt auf den Korb werfen! Wenn ihr trefft, bekommt ihr eine 1! Ich fange an! Habe ich getroffen? Ja! Gut gemacht, Mia! Juhu! Ich bekomme eine 1! Mia hat nicht getroffen! Echt nicht? Du bekommst eine 6, Maria! Mia hat getroffen! Seid ihr blind? Das ist richtig gemein! Ich habe getroffen! Nein! … in Mathe! Falsche Richtung, Mia! Was steht da für eine Aufgabe? 1+1! Okay, das ist einfach! Ist das richtig? Äh.. Ja! Gut gemacht, Mia! Juhu! Ich bekomme eine 1! Das ist krass unfair! Beruhigt euch sofort! Nein! Das sage ich meinen Eltern! Ihr behandelt mich schlecht, weil ich blind bin! Nein, Mia! Du warst heute richtig eklig zu uns! Dein Charakter ist sehr hässlich! Wisst ihr was? Wenn ihr so über mich denkt, wechsle ich halt auf die Blindenschule! Mach das! Ich hasse euch! Was denkt ihr über Mias Verhalten? Schreibt es in die Kommentare! Und klickt gerne auf diese Folge, bis Part 4 da ist!",
   "gist": "s",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.08857142857142856,
-  "vocv": 2
+  "src": "cc"
  },
  "zXpHqGsWEP8": {
   "channel": "Learn German by Listening (DldH)",
@@ -53877,7 +54360,7 @@
  "xzNXjRjvKPU": {
   "channel": "Learn German by Listening (DldH)",
   "lang": "de",
-  "checked": "2026-11-24T22:46:19+00:00",
+  "checked": "2026-12-01T15:20:42+00:00",
   "title": "#922 Emilia [Deutsch lernen durch Hören] Learn German with stories A1-A2 @DldH",
   "duration": 268,
   "published": "20260414",
@@ -53895,8 +54378,16 @@
     "stressig, aber ihre Kinder machen sie glücklich. Emilia ist 37 Jahre alt und hat zwei Söhne, Manuel",
     36,
     47,
-    5.6,
-    7
+    5.27,
+    10
+   ],
+   [
+    "jeden",
+    "Emilia lebt mit ihren zwei kleinen Kindern zusammen. Sie hat jeden Tag viel zu tun. Trotzdem",
+    19,
+    28,
+    5.62,
+    6
    ],
    [
     "oft",
@@ -53907,19 +54398,11 @@
     6
    ],
    [
-    "jeden",
-    "Emilia lebt mit ihren zwei kleinen Kindern zusammen. Sie hat jeden Tag viel zu tun. Trotzdem",
-    19,
-    28,
-    5.5,
-    5
-   ],
-   [
     "tag",
     "Emilia lebt mit ihren zwei kleinen Kindern zusammen. Sie hat jeden Tag viel zu tun. Trotzdem",
     19,
     28,
-    5.69,
+    5.16,
     4
    ],
    [
@@ -53939,14 +54422,6 @@
     2
    ],
    [
-    "schuhe",
-    "bleibt im Bett. Patrick sucht jedes Mal seine Schuhe. Sie sind nicht im Regal.",
-    66,
-    75,
-    4.62,
-    2
-   ],
-   [
     "müde",
     "Kinder in die Kita. Aber das ist nicht einfach. Manuel will oft nicht aufstehen. Er ist müde und",
     56,
@@ -53963,6 +54438,14 @@
     4
    ],
    [
+    "bett",
+    "bleibt im Bett. Patrick sucht jedes Mal seine Schuhe. Sie sind nicht im Regal.",
+    66,
+    75,
+    4.0,
+    3
+   ],
+   [
     "sofa",
     "Meistens liegen sie unter dem Tisch oder hinter dem Sofa. Emilia sagt dann oft: „Warum stellst du",
     74,
@@ -53971,12 +54454,20 @@
     2
    ],
    [
+    "schuhe",
+    "bleibt im Bett. Patrick sucht jedes Mal seine Schuhe. Sie sind nicht im Regal.",
+    66,
+    75,
+    4.06,
+    2
+   ],
+   [
     "emilia",
     "Emilia Emilia lebt mit ihren zwei kleinen Kindern zusammen. Sie hat jeden Tag viel zu tun. Trotzdem",
     16,
     28,
     3.39,
-    11
+    12
    ],
    [
     "stressig",
@@ -53988,6 +54479,14 @@
    ]
   ],
   "kx": [
+   [
+    "will",
+    "Kinder in die Kita. Aber das ist nicht einfach. Manuel will oft nicht aufstehen. Er ist müde und",
+    56,
+    67,
+    5.71,
+    3
+   ],
    [
     "morgen",
     "und Patrick. Manuel ist vier Jahre alt und Patrick ist drei. Jeden Morgen bringt sie die beiden",
@@ -54003,6 +54502,30 @@
     114,
     5.19,
     3
+   ],
+   [
+    "kleinen",
+    "Emilia lebt mit ihren zwei kleinen Kindern zusammen. Sie hat jeden Tag viel zu tun. Trotzdem",
+    19,
+    28,
+    4.94,
+    3
+   ],
+   [
+    "mann",
+    "Emilia und ihr Mann sind geschieden. Sie lebt jetzt in Stuttgart. Ihr Ex-Mann lebt in der Türkei",
+    119,
+    128,
+    5.73,
+    2
+   ],
+   [
+    "sehen",
+    "einfach mal ins Kino zu gehen und einen Film zu sehen oder einfach mal in Ruhe",
+    163,
+    170,
+    5.69,
+    2
    ],
    [
     "froh",
@@ -54021,19 +54544,43 @@
     1
    ],
    [
+    "türkei",
+    "Emilia und ihr Mann sind geschieden. Sie lebt jetzt in Stuttgart. Ihr Ex-Mann lebt in der Türkei",
+    119,
+    128,
+    4.78,
+    1
+   ],
+   [
+    "wünscht",
+    "Emilia hätte gerne ein bisschen mehr Zeit für sich. Manchmal wünscht sie sich,",
+    157,
+    164,
+    4.77,
+    1
+   ],
+   [
+    "trinken",
+    "einen Kaffee zu trinken. Ihre Freundinnen fragen oft: „Wann hast du mal Zeit, Emilia?“",
+    169,
+    179,
+    4.76,
+    1
+   ],
+   [
+    "wohnen",
+    "und besucht die Kinder nur selten. Auch Emilias Eltern wohnen nicht in der Nähe. Sie leben in",
+    127,
+    138,
+    4.73,
+    1
+   ],
+   [
     "anziehen",
     "anziehen! Zähne putzen! Denk an die Brotdose!“ Sie müssen schnell losfahren. Aber manchmal",
     103,
     114,
     4.16,
-    1
-   ],
-   [
-    "schläft",
-    "sieht ein bisschen fern. Das ist ihre kleine Pause am Tag. Aber oft schläft sie dabei ein.",
-    197,
-    207,
-    4.13,
     1
    ],
    [
@@ -54053,11 +54600,59 @@
     1
    ],
    [
+    "buch",
+    "Manchmal, wenn die Kinder im Bett sind, setzt sich Emilia auf das Sofa und liest ein Buch oder",
+    190,
+    198,
+    4.07,
+    1
+   ],
+   [
+    "kita",
+    "Kinder in die Kita. Aber das ist nicht einfach. Manuel will oft nicht aufstehen. Er ist müde und",
+    56,
+    67,
+    4.05,
+    1
+   ],
+   [
+    "putzen",
+    "anziehen! Zähne putzen! Denk an die Brotdose!“ Sie müssen schnell losfahren. Aber manchmal",
+    103,
+    114,
+    3.99,
+    1
+   ],
+   [
+    "letzter",
+    "wollen die Kinder in letzter Minute noch auf die Toilette gehen.",
+    113,
+    120,
+    3.58,
+    1
+   ],
+   [
+    "tisch",
+    "Meistens liegen sie unter dem Tisch oder hinter dem Sofa. Emilia sagt dann oft: „Warum stellst du",
+    74,
+    83,
+    3.52,
+    1
+   ],
+   [
     "losfahren",
     "anziehen! Zähne putzen! Denk an die Brotdose!“ Sie müssen schnell losfahren. Aber manchmal",
     103,
     114,
     3.23,
+    1
+   ],
+   [
+    "eltern",
+    "und besucht die Kinder nur selten. Auch Emilias Eltern wohnen nicht in der Nähe. Sie leben in",
+    127,
+    138,
+    2.53,
     1
    ],
    [
@@ -54069,12 +54664,13 @@
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.057065217391304345,
+  "vocv": 2,
   "tx": "Emilia Emilia lebt mit ihren zwei kleinen Kindern zusammen. Sie hat jeden Tag viel zu tun. Trotzdem ist sie meistens fröhlich. Emilia erzählt uns heute von ihrem Alltag. Ihr Tag ist oft stressig, aber ihre Kinder machen sie glücklich. Emilia ist 37 Jahre alt und hat zwei Söhne, Manuel und Patrick. Manuel ist vier Jahre alt und Patrick ist drei. Jeden Morgen bringt sie die beiden Kinder in die Kita. Aber das ist nicht einfach. Manuel will oft nicht aufstehen. Er ist müde und bleibt im Bett. Patrick sucht jedes Mal seine Schuhe. Sie sind nicht im Regal. Meistens liegen sie unter dem Tisch oder hinter dem Sofa. Emilia sagt dann oft: „Warum stellst du deine Schuhe nicht an ihren Platz?“ Jeden Morgen ist es stressig. Die Kinder sind langsam. Alles dauert lange. Manuel zieht sich sehr langsam an. Patrick will noch spielen. Emilia ruft immer wieder: „Jacke anziehen! Zähne putzen! Denk an die Brotdose!“ Sie müssen schnell losfahren. Aber manchmal wollen die Kinder in letzter Minute noch auf die Toilette gehen. Emilia und ihr Mann sind geschieden. Sie lebt jetzt in Stuttgart. Ihr Ex-Mann lebt in der Türkei und besucht die Kinder nur selten. Auch Emilias Eltern wohnen nicht in der Nähe. Sie leben in einem anderen Teil von Süddeutschland. Das ist ziemlich weit von Stuttgart entfernt. Deshalb ist sie alleine mit den Kindern. Jeden Morgen, jeden Abend und am Wochenende ist sie für sie da. Emilia hätte gerne ein bisschen mehr Zeit für sich. Manchmal wünscht sie sich, einfach mal ins Kino zu gehen und einen Film zu sehen oder einfach mal in Ruhe einen Kaffee zu trinken. Ihre Freundinnen fragen oft: „Wann hast du mal Zeit, Emilia?“ Am Tag hat sie viel zu tun. Am Abend ist sie oft sehr müde und sagt: „Heute nicht, ich bin kaputt.“ Manchmal, wenn die Kinder im Bett sind, setzt sich Emilia auf das Sofa und liest ein Buch oder sieht ein bisschen fern. Das ist ihre kleine Pause am Tag. Aber oft schläft sie dabei ein. Am Ende des Tages freut sich Emilia auf ihr Bett. Es ist nicht immer einfach mit zwei kleinen Kindern. Aber sie liebt sie sehr und ist froh, dass sie ihre Kinder hat.",
   "gist": "w",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.057065217391304345,
-  "vocv": 2
+  "src": "cc"
  },
  "cMxv4sMVJ5U": {
   "channel": "Miffy - Deutsch",
@@ -56420,7 +57016,7 @@
  "WHj1ZcJlrIA": {
   "channel": "Learn German by Listening (DldH)",
   "lang": "de",
-  "checked": "2026-11-24T22:46:22+00:00",
+  "checked": "2026-12-01T15:20:46+00:00",
   "title": "#921 Geschenksuche an Weihnachten [Deutsch lernen durch Hören] Learn German with stories A1-A2 @DldH",
   "duration": 206,
   "published": "20260401",
@@ -56434,11 +57030,19 @@
   "tokens": 270,
   "kw": [
    [
+    "kauft",
+    "Dort kauft Melanie die Tasche und die Schuhe. Für ihren Bruder kauft Melanie ein neues Lego-Set.",
+    76,
+    86,
+    5.14,
+    7
+   ],
+   [
     "sagt",
     "sagt sie. Lisa überlegt. „Was haben deine Eltern für Hobbys?“ „Mein Vater spielt gerne Tennis. Und",
     43,
     54,
-    5.59,
+    5.68,
     6
    ],
    [
@@ -56446,24 +57050,16 @@
     "meine Mutter geht gerne wandern“, antwortet Melanie. „Du kannst deinem Vater eine neue",
     53,
     60,
-    5.77,
-    2
+    5.36,
+    4
    ],
    [
-    "deine",
-    "sagt sie. Lisa überlegt. „Was haben deine Eltern für Hobbys?“ „Mein Vater spielt gerne Tennis. Und",
-    43,
-    54,
-    5.56,
-    2
-   ],
-   [
-    "meinen",
-    "ihrer Freundin Lisa. „Ich weiß nicht, was ich meinen Eltern schenken soll.“,",
-    37,
-    44,
-    5.52,
-    2
+    "antwortet",
+    "meine Mutter geht gerne wandern“, antwortet Melanie. „Du kannst deinem Vater eine neue",
+    53,
+    60,
+    4.81,
+    4
    ],
    [
     "lisa",
@@ -56474,6 +57070,14 @@
     8
    ],
    [
+    "geschenk",
+    "kauft Melanie ein neues Buch für sie. „Ich brauche noch ein Geschenk für meinen",
+    92,
+    99,
+    4.55,
+    4
+   ],
+   [
     "weihnachten",
     "Geschenksuche an Weihnachten In wenigen Tagen ist Weihnachten. Doch Melanie hat ein Problem. Sie hat noch keine Geschenke gekauft!",
     13,
@@ -56482,19 +57086,11 @@
     3
    ],
    [
-    "kauft",
-    "Dort kauft Melanie die Tasche und die Schuhe. Für ihren Bruder kauft Melanie ein neues Lego-Set.",
-    76,
-    86,
-    4.36,
-    3
-   ],
-   [
-    "schuhe",
-    "Sporttasche schenken. Für deine Mutter kaufst du neue Schuhe“, sagt Lisa. „Wow, das ist eine tolle",
-    59,
-    68,
-    4.62,
+    "schenken",
+    "ihrer Freundin Lisa. „Ich weiß nicht, was ich meinen Eltern schenken soll.“,",
+    37,
+    44,
+    4.25,
     2
    ],
    [
@@ -56506,19 +57102,19 @@
     12
    ],
    [
-    "antwortet",
-    "meine Mutter geht gerne wandern“, antwortet Melanie. „Du kannst deinem Vater eine neue",
-    53,
-    60,
-    4.08,
-    4
-   ],
-   [
     "werkzeug",
     "Opa. Aber was?“, sagt Melanie. Lisa nimmt einen Werkzeugkasten und zeigt ihn Melanie. „Werkzeug",
     98,
     109,
     4.07,
+    2
+   ],
+   [
+    "schuhe",
+    "Sporttasche schenken. Für deine Mutter kaufst du neue Schuhe“, sagt Lisa. „Wow, das ist eine tolle",
+    59,
+    68,
+    4.06,
     2
    ],
    [
@@ -56528,9 +57124,57 @@
     86,
     3.76,
     2
+   ],
+   [
+    "eltern",
+    "ihrer Freundin Lisa. „Ich weiß nicht, was ich meinen Eltern schenken soll.“,",
+    37,
+    44,
+    2.53,
+    2
    ]
   ],
   "kx": [
+   [
+    "deine",
+    "sagt sie. Lisa überlegt. „Was haben deine Eltern für Hobbys?“ „Mein Vater spielt gerne Tennis. Und",
+    43,
+    54,
+    5.46,
+    3
+   ],
+   [
+    "idee",
+    "Idee! Vielen Dank“, antwortet Melanie glücklich. Am nächsten Tag fährt sie mit Lisa in die Stadt.",
+    67,
+    77,
+    5.2,
+    3
+   ],
+   [
+    "muss",
+    "Jetzt muss sie sich beeilen. Aber was soll sie kaufen? Melanie hat keine Ideen. Sie redet mit",
+    27,
+    38,
+    5.78,
+    2
+   ],
+   [
+    "geht",
+    "meine Mutter geht gerne wandern“, antwortet Melanie. „Du kannst deinem Vater eine neue",
+    53,
+    60,
+    5.65,
+    2
+   ],
+   [
+    "soll",
+    "Jetzt muss sie sich beeilen. Aber was soll sie kaufen? Melanie hat keine Ideen. Sie redet mit",
+    27,
+    38,
+    5.51,
+    2
+   ],
    [
     "gerne",
     "sagt sie. Lisa überlegt. „Was haben deine Eltern für Hobbys?“ „Mein Vater spielt gerne Tennis. Und",
@@ -56540,28 +57184,52 @@
     2
    ],
    [
-    "eltern",
-    "ihrer Freundin Lisa. „Ich weiß nicht, was ich meinen Eltern schenken soll.“,",
-    37,
-    44,
-    5.26,
+    "opa",
+    "Opa. Aber was?“, sagt Melanie. Lisa nimmt einen Werkzeugkasten und zeigt ihn Melanie. „Werkzeug",
+    98,
+    109,
+    4.21,
     2
    ],
    [
-    "geschenk",
-    "kauft Melanie ein neues Buch für sie. „Ich brauche noch ein Geschenk für meinen",
-    92,
-    99,
-    4.55,
-    2
+    "schlimm",
+    "ich es nicht schlimm.“ „Du hast recht. Jetzt muss ich noch ein Geschenk für dich kaufen“,",
+    141,
+    149,
+    4.78,
+    1
    ],
    [
-    "geschenke",
-    "In wenigen Tagen ist Weihnachten. Doch Melanie hat ein Problem. Sie hat noch keine Geschenke gekauft!",
-    18,
-    28,
-    4.27,
-    2
+    "bezahlt",
+    "ist sehr alt. Er freut sich bestimmt darüber.“ Melanie geht zur Kasse und bezahlt die Geschenke.",
+    116,
+    127,
+    4.76,
+    1
+   ],
+   [
+    "lacht",
+    "antwortet Lisa und lacht. „Das stimmt. Ich habe schon eine gute Idee.“",
+    155,
+    186,
+    4.76,
+    1
+   ],
+   [
+    "wow",
+    "Sporttasche schenken. Für deine Mutter kaufst du neue Schuhe“, sagt Lisa. „Wow, das ist eine tolle",
+    59,
+    68,
+    4.71,
+    1
+   ],
+   [
+    "praktisch",
+    "ist immer praktisch“, sagt sie. Melanie nickt. „Danke für den Tipp! Das Werkzeug meines Opas",
+    108,
+    117,
+    4.62,
+    1
    ],
    [
     "tennis",
@@ -56572,19 +57240,19 @@
     1
    ],
    [
-    "hobbys",
-    "sagt sie. Lisa überlegt. „Was haben deine Eltern für Hobbys?“ „Mein Vater spielt gerne Tennis. Und",
-    43,
-    54,
-    3.63,
+    "buch",
+    "kauft Melanie ein neues Buch für sie. „Ich brauche noch ein Geschenk für meinen",
+    92,
+    99,
+    4.07,
     1
    ],
    [
-    "kaufst",
-    "Sporttasche schenken. Für deine Mutter kaufst du neue Schuhe“, sagt Lisa. „Wow, das ist eine tolle",
-    59,
-    68,
-    3.59,
+    "tipp",
+    "ist immer praktisch“, sagt sie. Melanie nickt. „Danke für den Tipp! Das Werkzeug meines Opas",
+    108,
+    117,
+    3.76,
     1
    ],
    [
@@ -56592,7 +57260,7 @@
     "ist immer praktisch“, sagt sie. Melanie nickt. „Danke für den Tipp! Das Werkzeug meines Opas",
     108,
     117,
-    3.31,
+    3.32,
     1
    ],
    [
@@ -56601,14 +57269,6 @@
     27,
     38,
     3.27,
-    1
-   ],
-   [
-    "opas",
-    "ist immer praktisch“, sagt sie. Melanie nickt. „Danke für den Tipp! Das Werkzeug meines Opas",
-    108,
-    117,
-    3.22,
     1
    ],
    [
@@ -56628,12 +57288,13 @@
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.08148148148148149,
+  "vocv": 2,
   "tx": "Geschenksuche an Weihnachten In wenigen Tagen ist Weihnachten. Doch Melanie hat ein Problem. Sie hat noch keine Geschenke gekauft! Jetzt muss sie sich beeilen. Aber was soll sie kaufen? Melanie hat keine Ideen. Sie redet mit ihrer Freundin Lisa. „Ich weiß nicht, was ich meinen Eltern schenken soll.“, sagt sie. Lisa überlegt. „Was haben deine Eltern für Hobbys?“ „Mein Vater spielt gerne Tennis. Und meine Mutter geht gerne wandern“, antwortet Melanie. „Du kannst deinem Vater eine neue Sporttasche schenken. Für deine Mutter kaufst du neue Schuhe“, sagt Lisa. „Wow, das ist eine tolle Idee! Vielen Dank“, antwortet Melanie glücklich. Am nächsten Tag fährt sie mit Lisa in die Stadt. Dort kauft Melanie die Tasche und die Schuhe. Für ihren Bruder kauft Melanie ein neues Lego-Set. Er spielt sehr gern mit Lego. Ihre Oma liest sehr viel. Deshalb kauft Melanie ein neues Buch für sie. „Ich brauche noch ein Geschenk für meinen Opa. Aber was?“, sagt Melanie. Lisa nimmt einen Werkzeugkasten und zeigt ihn Melanie. „Werkzeug ist immer praktisch“, sagt sie. Melanie nickt. „Danke für den Tipp! Das Werkzeug meines Opas ist sehr alt. Er freut sich bestimmt darüber.“ Melanie geht zur Kasse und bezahlt die Geschenke. „Das ist ganz schön teuer“, sagt sie. Lisa antwortet: „Ja, das stimmt. Ich gebe auch immer sehr viel Geld aus. Aber Weihnachten ist nur einmal im Jahr. Deswegen finde ich es nicht schlimm.“ „Du hast recht. Jetzt muss ich noch ein Geschenk für dich kaufen“, sagt Melanie zu Lisa. „Dabei kann ich dir nicht helfen. Sonst ist es keine Überraschung mehr“, antwortet Lisa und lacht. „Das stimmt. Ich habe schon eine gute Idee.“",
   "gist": "w",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.08148148148148149,
-  "vocv": 2
+  "src": "cc"
  },
  "JBunC0w-4dw": {
   "channel": "Authentic German Learning",
@@ -60476,7 +61137,7 @@
  "lJlp2QE7YPM": {
   "channel": "Deutsch mit Marija",
   "lang": "de",
-  "checked": "2026-11-25T04:18:49+00:00",
+  "checked": "2026-12-01T15:10:40+00:00",
   "title": "Diese Sätze braucht jeder Arzt! Medizinisches Deutsch C1",
   "duration": 1043,
   "published": "20251105",
@@ -60495,7 +61156,7 @@
     123,
     129,
     5.68,
-    17
+    36
    ],
    [
     "genau",
@@ -60506,20 +61167,28 @@
     13
    ],
    [
-    "sagt",
-    "das, was der Patient sagt. So, dann",
-    270,
-    276,
-    5.59,
-    10
-   ],
-   [
     "z.b",
     "ist z.B. für eine interessante Sache",
     53,
     58,
     5.03,
     10
+   ],
+   [
+    "fall",
+    "Fall, bevor ich es vergesse, gibt es auf",
+    153,
+    160,
+    4.95,
+    10
+   ],
+   [
+    "patient",
+    "Der Patient gibt an sein 3 Tagen Fieber",
+    199,
+    207,
+    4.21,
+    12
    ],
    [
     "untersuchung",
@@ -60530,28 +61199,20 @@
     7
    ],
    [
-    "patient",
-    "Der Patient gibt an sein 3 Tagen Fieber",
-    199,
-    207,
-    4.21,
+    "bedeutet",
+    "Hexenwerk. Also, das bedeutet, es ist",
+    111,
+    117,
+    4.52,
     7
    ],
    [
-    "durchgeführt",
-    "durchgeführt. So, das ist relativ einfach auch wieder",
-    466,
-    473,
-    4.65,
+    "bitte",
+    "hat mich die Bitte erreicht, äh ich",
+    3,
+    8,
+    4.51,
     6
-   ],
-   [
-    "medizinischen",
-    "sich aber eher auf die medizinischen",
-    40,
-    45,
-    4.24,
-    5
    ],
    [
     "passiv",
@@ -60559,6 +61220,14 @@
     410,
     417,
     3.76,
+    9
+   ],
+   [
+    "medizinischen",
+    "sich aber eher auf die medizinischen",
+    40,
+    45,
+    3.74,
     9
    ],
    [
@@ -60570,20 +61239,12 @@
     8
    ],
    [
-    "wortschatz",
-    "Wortschatz zu sortieren, der für einen",
-    60,
-    66,
-    3.6,
-    5
-   ],
-   [
-    "eingeleitet",
-    "eingeleitet. wurde eingeleitet, also wurde begonnen,",
-    676,
-    687,
-    4.0,
-    4
+    "durchgeführt",
+    "durchgeführt. So, das ist relativ einfach auch wieder",
+    466,
+    473,
+    4.11,
+    6
    ],
    [
     "konjunktiv",
@@ -60592,6 +61253,14 @@
     101,
     3.12,
     11
+   ],
+   [
+    "eingeleitet",
+    "eingeleitet. wurde eingeleitet, also wurde begonnen,",
+    676,
+    687,
+    3.55,
+    5
    ],
    [
     "hausarzt",
@@ -60606,16 +61275,8 @@
     "Allergien zu haben. Das ist deine",
     297,
     302,
-    3.34,
-    4
-   ],
-   [
-    "runterladen",
-    "dieses Kurses runterladen. Ihr könnt sie",
-    177,
-    183,
     3.45,
-    3
+    5
    ],
    [
     "anamnese",
@@ -60624,6 +61285,14 @@
     83,
     2.96,
     7
+   ],
+   [
+    "antibiotika",
+    "Bei bei Antibiotika müsst ihr aufpassen,",
+    691,
+    697,
+    2.89,
+    6
    ],
    [
     "anatomy",
@@ -60640,23 +61309,23 @@
     706,
     2.82,
     3
-   ],
-   [
-    "gpt",
-    "Aber zum Glück gibt es Chat GPT und zum",
-    26,
-    33,
-    2.13,
-    3
    ]
   ],
   "kx": [
    [
-    "gesagt",
-    "Und zuerst habe ich gesagt, na ja, ich",
-    11,
-    17,
-    5.43,
+    "müsst",
+    "Ihr müsst mich entschuldigen, bei den",
+    336,
+    341,
+    5.78,
+    9
+   ],
+   [
+    "gibt",
+    "Aber zum Glück gibt es Chat GPT und zum",
+    26,
+    33,
+    5.6,
     9
    ],
    [
@@ -60668,27 +61337,91 @@
     9
    ],
    [
-    "fiel",
-    "Es fiel eine leichte Tachikardie auf.",
-    571,
-    579,
-    4.74,
+    "sprechen",
+    "normal sprechen? Also, der Anästhesiologe, der mich aufklären",
+    838,
+    846,
+    5.13,
+    9
+   ],
+   [
+    "sollte",
+    "irgendwas falsch sein sollte. Ich schließe es nicht aus. KI ist KI und ich",
+    46,
+    54,
+    5.51,
+    8
+   ],
+   [
+    "glaube",
+    "ich glaube 21 Staffeln Grace Anatomy.",
+    22,
+    31,
+    5.12,
+    7
+   ],
+   [
+    "kurs",
+    "meiner Seite gibt es einen Kurs bzw.",
+    155,
+    162,
+    4.65,
     4
    ],
    [
-    "zeigte",
-    "So, im Röngenbild zeigte sich eine",
-    519,
-    526,
-    4.72,
+    "festgestellt",
+    "Hautausschlag am Thorax festgestellt. Jetzt Achtung, die Tatsache, dass wir",
+    474,
+    484,
+    4.33,
     4
    ],
    [
-    "antibiotika",
-    "Bei bei Antibiotika müsst ihr aufpassen,",
-    691,
-    697,
-    3.75,
+    "klingt",
+    "verstehen, was ich vorlese. Es klingt",
+    527,
+    532,
+    4.21,
+    4
+   ],
+   [
+    "normal",
+    "normal sprechen? Also, der Anästhesiologe, der mich aufklären",
+    838,
+    846,
+    4.77,
+    3
+   ],
+   [
+    "benutzen",
+    "benutzen Konjunktiv 1, der Tatsache zu distanzieren. Wir können",
+    358,
+    367,
+    4.67,
+    3
+   ],
+   [
+    "hoffe",
+    "hoffe, am Ende dieses Videos habt ihr",
+    128,
+    133,
+    4.67,
+    3
+   ],
+   [
+    "wortschatz",
+    "Wortschatz zu sortieren, der für einen",
+    60,
+    66,
+    3.6,
+    5
+   ],
+   [
+    "erhoben",
+    "ausführliche Anamnese erhoben. Auch hier super wichtig, dass wir eigentlich nur",
+    400,
+    411,
+    4.17,
     4
    ],
    [
@@ -60697,6 +61430,46 @@
     236,
     245,
     4.04,
+    4
+   ],
+   [
+    "zitieren",
+    "immer, wenn wir den Patienten zitieren,",
+    223,
+    228,
+    3.7,
+    4
+   ],
+   [
+    "grammatik",
+    "der Grammatik und mit dem Wortschatz.",
+    65,
+    73,
+    3.99,
+    3
+   ],
+   [
+    "relevant",
+    "Arztbrief relevant wäre, außer auch mit",
+    63,
+    69,
+    3.92,
+    3
+   ],
+   [
+    "runterladen",
+    "dieses Kurses runterladen. Ihr könnt sie",
+    177,
+    183,
+    3.45,
+    3
+   ],
+   [
+    "verneint",
+    "und das Problem.\" So, dann sie verneint",
+    292,
+    301,
+    3.16,
     3
    ],
    [
@@ -60716,6 +61489,38 @@
     2
    ],
    [
+    "plural",
+    "ist Plural. Also die Leute, die Latein",
+    700,
+    706,
+    3.59,
+    2
+   ],
+   [
+    "formell",
+    "kein Mensch. Das ist zu formell und zu",
+    645,
+    652,
+    3.46,
+    2
+   ],
+   [
+    "unpersönlich",
+    "wieder unpersönlich. Also, es ist nicht",
+    540,
+    547,
+    2.69,
+    3
+   ],
+   [
+    "gpt",
+    "Aber zum Glück gibt es Chat GPT und zum",
+    26,
+    33,
+    2.13,
+    3
+   ],
+   [
     "hypertonie",
     "Arterie der Hypertonie. Ihr müsst mich entschuldigen, bei den",
     332,
@@ -60730,14 +61535,31 @@
     324,
     2.9,
     2
+   ],
+   [
+    "kopfschmerzen",
+    "Kopfschmerzen. Wir können es nicht bewerten. Also, wir",
+    242,
+    250,
+    2.82,
+    2
+   ],
+   [
+    "kompliziert",
+    "nicht super kompliziert. Deswegen werde ich immer, wenn wir hier",
+    114,
+    122,
+    2.18,
+    2
    ]
   ],
+  "kxv": 2,
+  "voc": 0.12037871956717763,
+  "vocv": 2,
   "tx": "Hallo meine Lieben, vor ein paar Tagen hat mich die Bitte erreicht, äh ich sollle doch bitte etwas für medizinisches Deutsch C1 vorbereiten. Und zuerst habe ich gesagt, na ja, ich bin keine Medizinerin. Meine medizinische Ausbildung besteht in exakt gesprochen acht Staffeln Dr. Haus und ich glaube 21 Staffeln Grace Anatomy. Aber zum Glück gibt es Chat GPT und zum Glück habe ich auch ein Gehirn, um zu überprüfen, was Chat GPT da geschrieben hat. Es kann trotzdem sein, dass da irgendwas komisches kommt. Das würden sich aber eher auf die medizinischen Begrifflichkeiten beziehen. Bitte schreibt … man Konjunktiv 1setzt. Also, es ist kein Hexenwerk. Also, das bedeutet, es ist nicht super kompliziert. Deswegen werde ich immer, wenn wir hier irgendwo in den Beispiel setzen Konjunktiv 1 haben werden, werde ich kurz drauf eingehen und ich werde sagen, hier ist Konjunktiv 1, weil und ich hoffe, am Ende dieses Videos habt ihr nicht nur den relevanten Wortschatz wiederholt, der für euren Arztbrief interessant sein könnte oder aber um Patienten allgemein zu besprechen, hauptsächlich um schriftlich etwas zu kommentieren, um mit Kolleg legen zu kommunizieren und so weiter oder aber falls ihr … Konjunktiv 1. Also wir immer, wenn wir den Patienten zitieren, aber nicht zitieren, brauchen wir Konjunktiv 1, das abzutrennen, sozusagen von dem, was wir selbst denken als Mediziner. Die Patientin berichtet, sie habe seit gestern starke Kopfschmerzen. Wir können es nicht bewerten. Also, wir können nicht sagen, die Patientin hat seit gestern starke Kopfschmerzen, könnte man sagen, aber man verweist auf die Worte der Patientin. Vermutlich ist da auch eine rechtliche Komponente dabei. Falls die Patientin irgendwie doch etwas ausgedacht haben sollte, dann hat der Arzt es nicht bestätigt. Er, … Englischen viel mehr vertraut wegen Crazy Anatomy hauptsächlich. Genau. Also, was haben wir hier? Warum genau? Das ist keine Info von der Patientin, das ist eine Info vom Hausarzt. Und auch hier zitieren wir sozusagen, also wir benutzen Konjunktiv 1, der Tatsache zu distanzieren. Wir können das nicht überprüfen, aber wir verweisen aus den auf den Hauthausarzt. Das ist also ein bisschen ein Umleiten der Verantwortung, aber so läuft es. So, laut Hausarzt bestehe, also der Hausarzt hat gesagt, dass eine äh bekannte, nein, dass eine arterielle Hypertonie äh bekannt ist, z.B. könnten wir auch … Untersuchung und Diagnostik. Es wurde eine körperliche Untersuchung durchgeführt. So, das ist relativ einfach auch wieder passiv unsere Lieblingsgrammatikform. Bei der Untersuchung wurde ein Hautausschlag am Thorax festgestellt. Jetzt Achtung, die Tatsache, dass wir sagen, bei der Untersuchung wurde eine Ausschlag festgestellt. Das bedeutet, die Person, die den Patienten oder die Patientin dieses Mal untersucht hat, das festgestellt hat. Wir könnten aber auch sagen, z.B. Wenn das in der Anamnese vorgekommen wäre, dann wäre es wahrscheinlich konjunktiv 1. Also die Patientin … also etwas zeigte sich. Es fiel eine leichte Tachikardie auf. Etwas fiel auf. Normalerweise würde man sagen, mir fiel etwas auf. Also, das würde ich als normalsterblicher Mensch sagen. Ich bin keine Ärztin. Aber hier wird gesagt, es fiel eine leichte Tachykardie auf. Also wem? Dem Arzt, der die Untersuchung durchgeführt hat. Also offensichtlich. Dann es wurde die Diagnose Pneumonie gestellt. Die Diagnose wurde gestellt auch wieder passiv. Zur weiteren Abklärung wurde ein CT des Abdommens angeordnet. Äh genau, wurde angeordnet auch wieder passiv. Also an sich ist passiv die Grammatikform, … man aber nicht. Etwas wurde eingeleitet, also man hat damit angefangen. Genau. Bei bei Antibiotika müsst ihr aufpassen, das ist witzigerweise auch ein Fehler, den Muttersprachler machen. Antibiotika ist Plural. Also die Leute, die Latein können, müssten Ärzte eigentlich, die wissen das ein Antibiotikum und viele Antibiotika. Das heißt, wenn euch der Arzt sagt oder wenn ihr also okay, ihr seid Ärzte, wenn ihr sagt, ich verschreibe Ihnen jetzt Antibiotika, das sind mehrere, ein Antibiotikum. So, dem Patienten wurde Paracetamol 500 mg verabreicht. Das heißt, er hat es bekommen, aber wurde … und so weiter. So und macht zumindest nicht die Fehler, die Muttersprachler machen. Okay, dann haben wir die Medikation wurde an die Nierenfunktion angepasst. Auch wieder passiv. Es gibt kaum einen Satz ohne passiv, denn man sagt einfach nicht, wir haben das und das gemacht. Das präoperative Aufklärungsgespräch wurde durchgeführt. Das klingt also für meine Ohren, wenn ich also als ich letztens, na, letztens ist schon bisschen her, aber als ich im Krankenhaus war, habe ich das auch alles äh machen müssen, z.B. das präoperative Aufklärungsgespräch und ich musste dann die ganze Zeit lachen bei … noch. eine, ich kann es aussprechen, laparoskopische Apentektomie wurde durchgeführt. Genau. Auch hier glaube ich nichts Auffälliges. Dann eine periphäre Infusion wurde gelegt. Eine Infusion legen, glaube ich, auch ein zentraler Begriff. Die Dosis des Analgetikums wurde reduziert. Also die Dosis kann entweder erhöht werden oder reduziert werden. Sie kann auch verringert werden. Die Dosis wird verringert. Das bedeutet, sie wird weniger. Reduziert ist so das Fremdwort. Die Narkose wurde problemlos eingeleitet. Einleiten ist, glaube ich, ein Wort, das sowieso recht häufig bei euch vorkommt. … Das heißt, unter diesem Video findet ihr einen Link zu meinem Google Drive, wo ihr das Dokument runterladen könnt. Äh, ihr könnt mir auch in den Kommentaren schreiben, welche Übersetzung wäre für euch interessant. Ich kann es zwar in eine beliebige Sprache übersetzen, ich kann nicht alles kontrollieren, ob es richtig ist. Aber wenn ihr mir sagt, keine Ahnung, russisch, Englisch, ist auf jeden Fall kein Problem. Spanisch könnte ich auch ohne Probleme machen oder weitere Sprachen. Also sagt mir einfach Bescheid. Ich hoffe, das war hilfreich. Wir sehen uns beim nächsten Mal wieder. Ciao. Ciao.",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.13230429988974643,
-  "vocv": 2
+  "src": "auto"
  },
  "gHHXHdbzFr8": {
   "channel": "comprehensible GERMANi",
@@ -129356,7 +130178,7 @@
  "Af0aeoAw1Fs": {
   "channel": "Easy Breezy German",
   "lang": "de",
-  "checked": "2026-11-24T18:48:24+00:00",
+  "checked": "2026-12-01T15:43:09+00:00",
   "title": "Master GERMAN Travelling Vocabulary in Minutes!",
   "duration": 143,
   "published": "20241127",
@@ -129378,11 +130200,11 @@
     3
    ],
    [
-    "bitte",
-    "that kannst du das bitte wiederholen kannst du das bitte",
-    109,
-    121,
-    5.7,
+    "komme",
+    "station wie komme ich zum Bahnhof wie komme ich zum",
+    7,
+    20,
+    5.71,
     2
    ],
    [
@@ -129394,19 +130216,11 @@
     2
    ],
    [
-    "kannst",
-    "that kannst du das bitte wiederholen kannst du das bitte",
-    109,
-    121,
-    5.54,
-    2
-   ],
-   [
-    "brauche",
-    "help ich brauche hilfe ich brauche",
-    77,
-    88,
-    4.76,
+    "hilfe",
+    "hilfe ich brauche hilfe i don't",
+    80,
+    92,
+    5.24,
     2
    ],
    [
@@ -129418,19 +130232,27 @@
     2
    ],
    [
+    "nächste",
+    "ATM wo ist der nächste Geldautomat wo ist der nächste",
+    19,
+    31,
+    4.55,
+    2
+   ],
+   [
+    "bitte",
+    "that kannst du das bitte wiederholen kannst du das bitte",
+    109,
+    121,
+    4.51,
+    2
+   ],
+   [
     "wiederholen",
     "wiederholen kannst du das bitte wiederholen",
     113,
     123,
     4.25,
-    2
-   ],
-   [
-    "can",
-    "can you help me können Sie mir",
-    30,
-    40,
-    4.22,
     2
    ],
    [
@@ -129447,14 +130269,6 @@
     132,
     139,
     4.13,
-    2
-   ],
-   [
-    "langsamer",
-    "slowly können sie langsamer sprechen können sie langsamer",
-    67,
-    78,
-    4.08,
     2
    ],
    [
@@ -129476,19 +130290,59 @@
   ],
   "kx": [
    [
-    "hilfe",
-    "hilfe ich brauche hilfe i don't",
-    80,
-    92,
-    5.24,
-    2
-   ],
-   [
     "helfen",
     "helfen können Sie mir helfen i am",
     35,
     46,
     5.18,
+    2
+   ],
+   [
+    "verstehe",
+    "understand ich verstehe nicht ich verstehe",
+    87,
+    98,
+    5.17,
+    2
+   ],
+   [
+    "brauche",
+    "help ich brauche hilfe ich brauche",
+    77,
+    88,
+    5.16,
+    2
+   ],
+   [
+    "sprechen",
+    "sprechen können sie langsamer sprechen I need",
+    70,
+    81,
+    5.13,
+    2
+   ],
+   [
+    "langsamer",
+    "slowly können sie langsamer sprechen können sie langsamer",
+    67,
+    78,
+    5.06,
+    2
+   ],
+   [
+    "hotel",
+    "Hotel ich ein",
+    57,
+    64,
+    4.91,
+    2
+   ],
+   [
+    "can",
+    "can you help me können Sie mir",
+    30,
+    40,
+    4.22,
     2
    ],
    [
@@ -129508,6 +130362,30 @@
     1
    ],
    [
+    "station",
+    "station wie komme ich zum Bahnhof wie komme ich zum",
+    7,
+    20,
+    4.47,
+    1
+   ],
+   [
+    "more",
+    "Hotel speak more slowly können sie langsamer",
+    63,
+    75,
+    4.25,
+    1
+   ],
+   [
+    "what",
+    "nicht what time is it wie spät ist",
+    95,
+    107,
+    4.21,
+    1
+   ],
+   [
     "how",
     "Reisen how do I get to the train",
     3,
@@ -129524,6 +130402,38 @@
     1
    ],
    [
+    "don't",
+    "hilfe i don't understand ich verstehe nicht",
+    84,
+    96,
+    4.1,
+    1
+   ],
+   [
+    "atm",
+    "ATM wo ist der nächste Geldautomat wo ist der nächste",
+    19,
+    31,
+    4.03,
+    1
+   ],
+   [
+    "please",
+    "es can you please repeat that kannst du das bitte",
+    106,
+    118,
+    3.71,
+    1
+   ],
+   [
+    "need",
+    "sprechen I need help ich brauche",
+    74,
+    85,
+    3.67,
+    1
+   ],
+   [
     "train",
     "Reisen how do I get to the train",
     3,
@@ -129532,19 +130442,19 @@
     1
    ],
    [
+    "lost",
+    "lost ich habe mich verlaufen ich habe mich",
+    42,
+    55,
+    3.35,
+    1
+   ],
+   [
     "looking",
     "verlaufen looking for Hel ich suche ein",
     50,
     61,
     3.22,
-    1
-   ],
-   [
-    "atm",
-    "ATM wo ist der nächste Geldautomat wo ist der nächste",
-    19,
-    31,
-    3.19,
     1
    ],
    [
@@ -129594,14 +130504,23 @@
     139,
     2.24,
     1
+   ],
+   [
+    "traveling",
+    "traveling Reisen how do I get to the train",
+    1,
+    11,
+    2.16,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.1223021582733813,
+  "vocv": 2,
   "tx": "traveling Reisen how do I get to the train station wie komme ich zum Bahnhof wie komme ich zum Bahnhof where is the nearest ATM wo ist der nächste Geldautomat wo ist der nächste Geldautomat can you help me können Sie mir helfen können Sie mir helfen i am lost ich habe mich verlaufen ich habe mich verlaufen looking for Hel ich suche ein Hotel ich ein Hotel speak more slowly können sie langsamer sprechen können sie langsamer sprechen I need help ich brauche hilfe ich brauche hilfe i don't understand ich verstehe nicht ich verstehe nicht what time is it wie spät ist es wie spät ist es can you please repeat that kannst du das bitte wiederholen kannst du das bitte wiederholen all alles klar alles klar W ist the toilet wo ist die Toilette wo ist die Toilette",
   "gist": "w",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.1223021582733813,
-  "vocv": 2
+  "src": "auto"
  },
  "beiWDbJ3cKs": {
   "channel": "Easy Breezy German",
