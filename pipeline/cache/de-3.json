@@ -54645,7 +54645,7 @@
  "QMCvJyOu2G8": {
   "channel": "Easy German",
   "lang": "de",
-  "checked": "2026-11-25T00:56:38+00:00",
+  "checked": "2026-12-01T05:20:00+00:00",
   "title": "What a German B1 (Telc) Exam Actually Looks Like",
   "duration": 1450,
   "published": "20260805",
@@ -54659,6 +54659,14 @@
   "tokens": 3003,
   "kw": [
    [
+    "gibt",
+    "gerade beim schriftlichen Teil. Es gibt",
+    85,
+    91,
+    5.6,
+    16
+   ],
+   [
     "okay",
     "Okay, das heißt, du kommst aus dem Iran,",
     39,
@@ -54671,24 +54679,16 @@
     "Ja, ich glaube, ich schaffe es.",
     46,
     51,
-    5.39,
+    5.12,
     14
    ],
    [
-    "teil",
-    "gerade beim schriftlichen Teil. Es gibt",
-    85,
-    91,
-    5.59,
-    11
-   ],
-   [
-    "gemacht",
-    "Deutschprüfung gemacht? Ja, aber meine erste Deutschprüfung war",
-    22,
-    31,
-    5.65,
-    10
+    "muss",
+    "Oh, es geht, aber man muss sich schon",
+    128,
+    134,
+    5.78,
+    13
    ],
    [
     "prüfung",
@@ -54696,31 +54696,31 @@
     0,
     6,
     4.63,
-    30
+    37
    ],
    [
-    "polen",
-    "komme aus Polen. Das ist ein sehr",
-    340,
-    344,
-    4.72,
-    5
+    "reise",
+    "auf die Reise gehen. Das stimmt,",
+    693,
+    700,
+    4.68,
+    12
    ],
    [
-    "iran",
-    "Okay, das heißt, du kommst aus dem Iran,",
-    39,
-    44,
-    4.43,
-    4
+    "wohne",
+    "Ich wohne in einer Wohnung mit meinem",
+    349,
+    356,
+    4.73,
+    7
    ],
    [
-    "spreche",
-    "Ich spreche Polnisch ist meine Muttersprache immer noch. Also ich",
-    429,
-    436,
-    4.27,
-    4
+    "mag",
+    "dürfen mich duzen. Ich mag das sehr",
+    328,
+    333,
+    4.7,
+    6
    ],
    [
     "ähm",
@@ -54731,12 +54731,12 @@
     20
    ],
    [
-    "prüfungen",
-    "keine offizielle Prüfungen gemacht. Okay, das heißt, du kommst aus dem Iran,",
-    36,
-    44,
-    4.05,
-    7
+    "schriftlichen",
+    "gerade beim schriftlichen Teil. Es gibt",
+    85,
+    91,
+    4.08,
+    5
    ],
    [
     "ellen",
@@ -54747,12 +54747,12 @@
     5
    ],
    [
-    "wohne",
-    "Ich wohne in einer Wohnung mit meinem",
-    349,
-    356,
-    4.14,
-    4
+    "polnisch",
+    "Ich spreche Polnisch ist meine Muttersprache immer noch. Also ich",
+    429,
+    436,
+    3.61,
+    5
    ],
    [
     "mhm",
@@ -54763,28 +54763,28 @@
     17
    ],
    [
+    "mündlichen",
+    "mündlichen Teil und weil viele von euch",
+    267,
+    274,
+    3.47,
+    5
+   ],
+   [
+    "leuten",
+    "Gruppe zu den Leuten gehören, die an die",
+    724,
+    730,
+    3.37,
+    5
+   ],
+   [
     "karaoke",
     "Machst du gerne Karaoke? Ich",
     953,
     962,
     3.18,
     5
-   ],
-   [
-    "mündlichen",
-    "mündlichen Teil und weil viele von euch",
-    267,
-    274,
-    3.54,
-    3
-   ],
-   [
-    "niveaus",
-    "Es gibt ja diese verschiedenen Niveaus:",
-    1163,
-    1170,
-    3.04,
-    3
    ],
    [
     "janosch",
@@ -54803,38 +54803,78 @@
     5
    ],
    [
-    "stadtführer",
-    "Stadtführer. Ich habe auch noch nie eine",
-    738,
-    746,
-    2.77,
+    "spass",
+    "",
+    0,
+    0,
+    2.84,
     2
    ],
    [
-    "gruppenreisen",
-    "Gruppenreisen sind dafür da, dass man sich",
-    609,
-    618,
-    2.61,
+    "fertigkeiten",
+    "sie vier Fertigkeiten testen: Lesen, Schreiben, Hören und Sprechen. Jetzt in",
+    100,
+    112,
+    2.77,
     2
    ]
   ],
   "kx": [
    [
-    "euch",
-    "Das kann ich bestätigen. Viele von euch",
-    220,
-    225,
-    5.71,
-    9
+    "sagen",
+    "Und wir sagen meistens, na ja, geh zu",
+    647,
+    652,
+    5.68,
+    12
    ],
    [
-    "leute",
-    "immer neue Leute kennenzulernen, äh kennenlernen und ähm dass es immer eine",
-    564,
-    577,
-    5.63,
-    9
+    "teil",
+    "gerade beim schriftlichen Teil. Es gibt",
+    85,
+    91,
+    5.59,
+    11
+   ],
+   [
+    "komme",
+    "komme aus Polen. Das ist ein sehr",
+    340,
+    344,
+    5.71,
+    10
+   ],
+   [
+    "finden",
+    "finden? ",
+    646,
+    650,
+    5.6,
+    10
+   ],
+   [
+    "spreche",
+    "Ich spreche Polnisch ist meine Muttersprache immer noch. Also ich",
+    429,
+    436,
+    5.13,
+    10
+   ],
+   [
+    "gruppe",
+    "dass äh mit einer Gruppe äh kann sie nur",
+    559,
+    568,
+    4.9,
+    10
+   ],
+   [
+    "polen",
+    "komme aus Polen. Das ist ein sehr",
+    340,
+    344,
+    4.72,
+    5
    ],
    [
     "kurs",
@@ -54842,22 +54882,46 @@
     224,
     229,
     4.65,
+    4
+   ],
+   [
+    "niveaus",
+    "Es gibt ja diese verschiedenen Niveaus:",
+    1163,
+    1170,
+    4.57,
+    4
+   ],
+   [
+    "iran",
+    "Okay, das heißt, du kommst aus dem Iran,",
+    39,
+    44,
+    4.43,
+    4
+   ],
+   [
+    "wünschen",
+    "trifft, die auch, wenn sie wünschen,",
+    209,
+    214,
+    4.77,
     3
    ],
    [
-    "geblieben",
-    "bin ich drei Monate geblieben oder es",
-    144,
-    151,
-    4.62,
+    "lieder",
+    "aber ich singe meine Lieder oder meine",
+    964,
+    970,
+    4.73,
     3
    ],
    [
-    "reist",
-    "Sabine hat gesagt, dass sie reist, also,",
-    539,
-    547,
-    3.95,
+    "verschiedene",
+    "für die deutsche Sprache verschiedene Prüfungsanbieter.",
+    88,
+    94,
+    4.03,
     4
    ],
    [
@@ -54869,26 +54933,106 @@
     4
    ],
    [
-    "singe",
-    "ich ich singe schon seit zwei Jahren,",
-    961,
-    968,
-    3.52,
+    "muttersprache",
+    "Muttersprache immer noch. Also ich bleibe bei der beim Polen bei der",
+    430,
+    439,
+    3.76,
+    3
+   ],
+   [
+    "organisieren",
+    "organisieren, ja? Mhm.",
+    828,
+    835,
+    4.18,
     2
    ],
    [
-    "fertigkeiten",
-    "sie vier Fertigkeiten testen: Lesen, Schreiben, Hören und Sprechen. Jetzt in",
-    100,
-    112,
-    3.46,
+    "trainieren",
+    "online trainieren? Ja, es gibt Modelltests, damit kann man",
+    1328,
+    1335,
+    4.15,
     2
    ],
    [
-    "beherrsche",
-    "hundertprozentig beherrsche. Mhm.",
-    466,
-    471,
+    "vorbereiten",
+    "vorbereiten? Ja, also wichtig ist auch, wie wir jetzt",
+    1309,
+    1315,
+    4.13,
+    2
+   ],
+   [
+    "sinn",
+    "Aber ich glaube, es macht Sinn. Man",
+    745,
+    751,
+    3.56,
+    2
+   ],
+   [
+    "gequatscht",
+    "dann ganz viel gequatscht. Ja, und dabei habe ich den Fehler",
+    1402,
+    1408,
+    3.53,
+    2
+   ],
+   [
+    "tofu",
+    "kaufen? Tofu? Kann man Tofu grillen?",
+    1070,
+    1079,
+    3.27,
+    2
+   ],
+   [
+    "bierchen",
+    "paar Bierchen zusammen und und man lernt sich kennen und womöglich",
+    666,
+    675,
+    3.15,
+    2
+   ],
+   [
+    "duzen",
+    "Darf ich Sie duzen? Äh, Sie",
+    325,
+    331,
+    3.06,
+    2
+   ],
+   [
+    "sportverein",
+    "einem Sportverein, ja? Äh aber Gruppenreisen ist wahrscheinlich",
+    649,
+    657,
+    3.59,
+    1
+   ],
+   [
+    "stadtführer",
+    "Stadtführer. Ich habe auch noch nie eine",
+    738,
+    746,
+    2.77,
+    2
+   ],
+   [
+    "besondere",
+    "denn das Besondere an dieser Schule?",
+    196,
+    201,
+    2.56,
+    2
+   ],
+   [
+    "gast",
+    "in Polen jetzt auch eher ein Gast. Auch",
+    414,
+    421,
     2.99,
     1
    ],
@@ -54899,14 +55043,31 @@
     1149,
     2.97,
     1
+   ],
+   [
+    "vorbereitungszeit",
+    "Vorbereitungszeit. Sie lesen schon ihre Aufgaben und dürfen",
+    287,
+    294,
+    2.96,
+    1
+   ],
+   [
+    "abstufung",
+    "Ich glaube, wir hatten diese Abstufung",
+    61,
+    66,
+    2.85,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.0959040959040959,
+  "vocv": 2,
   "tx": "Wie läuft eigentlich eine B1 Prüfung im Deutschen ab? Das wollen wir heute herausfinden in einer echten Sprachschule im GLS Sprachenzentrum in Berlin und mit einer echten Prüfungssimulation. Und unsere Prüflinge heute sind Janosch und Nilofar. Hallo! Hallo. Nilofar, hast du schon mal eine Deutschprüfung gemacht? Ja, aber meine erste Deutschprüfung war eigentlich eine A1 A1 Prüfung, die ich vor ich nach Deutschland umgezogen bin gemacht habe. Ich habe hier in Deutschland auch durchgelernt, aber keine offizielle Prüfungen gemacht. Okay, das heißt, du kommst aus dem Iran, seitdem keine … Ich bin gegangen, ich bin gefahren, das glaube ich. Okay. Ist mir egal. Dann äh mach fleißig weiter. Okay. Während Janosch und Nilofar noch in der schriftlichen Prüfung sitzen, quatsche ich mal eine Runde mit Ellen. Ellen wird nämlich gleich die mündliche Prüfung abnehmen und du arbeitest tatsächlich hier im GLS Sprachenzentrum. Was ist denn das Besondere an dieser Schule? Also, das Besondere ist natürlich, dass wir im Herzen von Berlin sind, ähm ein großes Angebot an verschiedenen Kursen haben und man hier auf dem Campus wirklich Menschen aus der ganzen Welt trifft, die auch, wenn … Das ist meine Kollegin Beate Wolfenbüttel und wir begleiten Sie zusammen durch die Prüfung. Die Prüfung besteht aus drei Teilen und wir starten gleich mit dem Teil 1. Bitte stellen Sie sich gegenseitig vor und stellen Sie sich auch Fragen dazu. Okay. Guten Tag. Guten Tag. Darf ich Sie duzen? Äh, Sie dürfen mich duzen. Ich mag das sehr gern, ja. Okay. Äh, wie heißt du? Ich heiße Janosch. Mein Nachname ist Janosch Hamerski. Ich komme aus Polen. Das ist ein sehr polnischer Name. Mhm. Und ich heiße Nilofar. Ich komme aus dem Iran. Ich wohne in einer Wohnung mit meinem Mann. Mann, wo wohnst … Muttersprache. Ich spreche Deutsch natürlich. Mhm. Nicht perfekt, aber immerhin, wir können uns verständigen. Mhm. Äh, ich habe 35 Jahre Spanisch gelernt. Mhm. Aber kam ziemlich ohne Erfolg. Mhm. Okay, super. Vielen Dank. Das war schon Teil eins. Schon geschafft. Kommen wir ähm zu Teil zwei, ja? Sie haben äh beide eine äh kurze Meinung, einen kurzen Text äh gelesen, ja? Bitte ähm stellen Sie vor, was Sie gelesen haben und tauschen Sie dann Ihre Meinung und Ihre Erfahrungen darüber aus, ja? Ähm Frau Amini, ähm bitte starten Sie. Ja, danke. Äh, es geht um Gruppenreise und zwar, ich habe … und abends macht man wahrscheinlich eine Party und vielleicht trinkt man ähm paar Bierchen zusammen und und man lernt sich kennen und womöglich bleiben diese Bekanntschaften auch bestehen. Also in dem Sinne, obwohl ich vom Naturell her Gruppenreise nicht toll finden würde, aber wenn ich keine Freunde hätte, dann würde ich mit der Gruppe auf die Reise gehen. Das stimmt, aber meine Meinung nach, wenn es eine sehr große Gruppe gibt, es gibt so viele Meinungen und es wird schwieriger Entscheidungen zu treffen und beim Reisen, man muss so viele Entscheidungen treffen. Das stimmt, aber die die … stellst du es dir vor? Ich glaube, die erste Frage ist, wie viele Leute erwarten wir? Mhm. Also, in diesem Reise Reise waren wir in einer Gruppe mit zehn Leute. So, ich glaube, wir müssen alle einladen einzuladen. Ja, zehn Leute sind gar nicht so viele. Das heißt, mit zehn Leuten können wir auch in einen Biergarten gehen. Und die können Sie vielleicht stellen wir zwei Tische zusammen. Und dafür müssen wir dann nicht organisieren, glaube ich. Ja, aber dann können wir kein Musik spielen, können wir? Nein, können wir nicht. Ja, und so möglich ist das eine bayerische Volksmusik. Ist auch ein … zu dir passen. Amy Winehouse. Das ist mein Go-to-Karaoke-Lied. Toll. Ja. Und äh wie sollen wir bezahlen für alle diese Kosten? Das ist eine gute Idee, aber ich glaube, unsere deutschen Freunde sind gewöhnt, die Rechnung zu teilen. Mhm. Ja, dann können wir den Leuten sagen, pass auf, wir bezahlen zuerst ähm alles und dann kriegt ihr von uns einen Zettel mit, wie viel Geld ihr euch dann beteiligen könnt. wir können dafür ein App benutzen. Das auch, ja. Heutzutage natürlich eine App. Ja, genau. Okay und ähm warte und aha, Essen, Grillen, dann haben wir eigentlich alles besprochen, oder? … Mhm. Aber ich muss auch sagen, also beide haben so tolle Deutschkenntnisse, das war deutlich besser als B1. Mhm. Läuft denn so eine B1-Prüfung normalerweise ab? Wie realistisch war diese Simulation? Die Simulation war schon sehr realistisch, also vom ganzen äh Prozess und der Vorgehensweise kann man wirklich äh davon ausgehen, dass eine Prüfung so auch stattfindet. Hm. Ja. Es gibt ja diese verschiedenen Niveaus: B1, A1, C1. Und wenn man ganz neu in Deutschland ist, findet man das vielleicht verwirrend. Wofür stehen denn diese Niveaus? Mhm. Also, es gibt tatsächlich die Niveaus A1 bis C2, … also man sagt, das Wortschatz und äh auch Grammatik doch ein bisschen schwerer ist ähm als bei telc z.B. Und äh dann wurde eben äh telc auch äh ins Leben gerufen und das wird als eher praxisnah beschrieben, ja? Also das ist für Menschen, die hier leben wollen, eben auch gerade die B1 für die Integration. Und ich denke, das sind so die Unterschiede, aber formal gesehen, es werden alle vier Fertigkeiten geprüft und also von von der Idee und vom System unterscheiden sie sich nicht großartig. Wenn man jetzt eine Deutschprüfung machen muss bald und ein bisschen Angst davor hat, was würdest du … vergessen, dass das eine Prüfung war, sondern ich habe mich mit Nilüfer dann unterhalten. dann ganz viel gequatscht. Ja, und dabei habe ich den Fehler gemacht, dass ich vom Thema gekommen bin, natürlich. Das solltet ihr nicht. Das passiert ja alles öfters. Habt ihr noch Fragen zur B1 Prüfung auf Deutsch? Schreibt sie uns auf gerne in die Kommentare und wir versuchen sie mal zu beantworten. Und wenn ihr euch gerade für eine Prüfung vorbereitet, dann drücken wir euch die Daumen, wünschen euch ganz viel Glück und sagen, ihr schafft das. Ihr schafft das. Tschüss und bis zum nächsten Mal. Ciao.",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.0986908358509567,
-  "vocv": 2
+  "src": "auto"
  },
  "JEoZRSBVlJY": {
   "channel": "Deutsch mit Benjamin",
@@ -58586,7 +58747,7 @@
  "FgXi74c4Mws": {
   "channel": "Learn German with Anja",
   "lang": "de",
-  "checked": "2026-11-24T22:28:03+00:00",
+  "checked": "2026-12-01T05:16:07+00:00",
   "title": "German Fruit Names You MUST Know Before Shopping!",
   "duration": 283,
   "published": "20251106",
@@ -58600,28 +58761,20 @@
   "tokens": 702,
   "kw": [
    [
-    "andere",
-    "Apfel. Hier haben wir noch andere Äpfel.",
-    24,
-    30,
-    5.75,
-    5
-   ],
-   [
-    "erde",
-    "Die Erde ist actually Säule, also hier",
-    232,
-    239,
-    4.9,
-    5
-   ],
-   [
     "sagen",
     "ist der Apfel. Und wir sagen auch hier",
     18,
     25,
     5.68,
-    4
+    6
+   ],
+   [
+    "andere",
+    "Apfel. Hier haben wir noch andere Äpfel.",
+    24,
+    30,
+    5.0,
+    5
    ],
    [
     "the",
@@ -58629,6 +58782,14 @@
     247,
     252,
     5.62,
+    3
+   ],
+   [
+    "gross",
+    "",
+    0,
+    0,
+    5.21,
     3
    ],
    [
@@ -58640,28 +58801,28 @@
     4
    ],
    [
-    "schmeckt",
-    "schmeckt gut. Und das hier sind",
-    84,
-    89,
-    4.47,
-    4
+    "bedeutet",
+    "bedeutet auch, wenn man jemanden eine",
+    162,
+    167,
+    4.52,
+    3
    ],
    [
     "dunkle",
     "dunkle und so weiter. Und hier diese",
     60,
     66,
-    4.3,
+    4.43,
     3
    ],
    [
-    "geil",
-    "Oh, geil. Ein bisschen hart, aber",
-    83,
-    87,
-    4.69,
-    2
+    "helle",
+    "eine andere Sorte Pflaumen, helle, dunkle und so weiter. Und hier diese",
+    57,
+    66,
+    4.3,
+    3
    ],
    [
     "feige",
@@ -58669,7 +58830,15 @@
     3,
     11,
     3.74,
-    9
+    10
+   ],
+   [
+    "erde",
+    "Die Erde ist actually Säule, also hier",
+    232,
+    239,
+    3.95,
+    5
    ],
    [
     "birne",
@@ -58680,28 +58849,20 @@
     5
    ],
    [
-    "sorte",
-    "eine andere Sorte Pflaumen, helle, dunkle und so weiter. Und hier diese",
-    57,
-    66,
-    4.05,
-    3
-   ],
-   [
-    "apfel",
-    "ist der Apfel. Und wir sagen auch hier",
-    18,
-    25,
-    4.03,
-    3
+    "schmeckt",
+    "schmeckt gut. Und das hier sind",
+    84,
+    89,
+    4.17,
+    4
    ],
    [
     "pflaume",
     "Pflaume. Die Pflaume. Wir sagen das auch",
     40,
     47,
-    3.09,
-    5
+    3.11,
+    7
    ],
    [
     "glühbirne",
@@ -58712,28 +58873,20 @@
     4
    ],
    [
+    "mango",
+    "Mango. Die Mango. Und es sind echt groß.",
+    143,
+    149,
+    3.35,
+    3
+   ],
+   [
     "many",
     "comments how many points you got",
     251,
     256,
     3.41,
     2
-   ],
-   [
-    "hightech",
-    "voll cool. Ja, das ist voll Hightech.",
-    125,
-    130,
-    3.35,
-    2
-   ],
-   [
-    "weintrauben",
-    "Weintrauben. Das hier sind dunkle Weintrauben und das hier sind helle",
-    99,
-    109,
-    2.98,
-    3
    ],
    [
     "wassermelone",
@@ -58744,11 +58897,19 @@
     3
    ],
    [
-    "mandarinen",
-    "ich mir ein paar Mandarinen. Ich mag",
-    34,
+    "weintrauben",
+    "Weintrauben. Das hier sind dunkle Weintrauben und das hier sind helle",
+    99,
+    109,
+    2.37,
+    3
+   ],
+   [
+    "mandarine",
+    "Mandarine. Die Mandarine. Danach kaufe ich mir ein paar Mandarinen. Ich mag",
+    29,
     39,
-    2.74,
+    2.97,
     2
    ],
    [
@@ -58770,11 +58931,19 @@
     3
    ],
    [
-    "bedeutet",
-    "bedeutet auch, wenn man jemanden eine",
-    162,
-    167,
-    5.09,
+    "z.b",
+    "so sehr, aber der hier z.B. ist sehr",
+    72,
+    78,
+    5.03,
+    3
+   ],
+   [
+    "you",
+    "stupid and you say, \"Ah, du Pflaume,",
+    47,
+    52,
+    4.84,
     3
    ],
    [
@@ -58782,7 +58951,47 @@
     "normale Birne zum Essen. Aber siehst du,",
     195,
     201,
-    4.65,
+    5.69,
+    2
+   ],
+   [
+    "gibt",
+    "Feige gibt, bedeutet das, ey, das ist",
+    164,
+    170,
+    5.6,
+    2
+   ],
+   [
+    "deinem",
+    "deinem Licht, in deiner Lampe zu Hause",
+    184,
+    189,
+    5.46,
+    2
+   ],
+   [
+    "grüne",
+    "haben wir einen grünen Apfel. Der grüne",
+    21,
+    28,
+    4.75,
+    2
+   ],
+   [
+    "geil",
+    "Oh, geil. Ein bisschen hart, aber",
+    83,
+    87,
+    4.69,
+    2
+   ],
+   [
+    "planet",
+    "unserer Planet. It's also our planet.",
+    238,
+    245,
+    4.35,
     2
    ],
    [
@@ -58794,6 +59003,38 @@
     2
    ],
    [
+    "obst",
+    "wir über Obst auf Deutsch. Das hier ist",
+    12,
+    19,
+    4.23,
+    2
+   ],
+   [
+    "normale",
+    "normale Birne zum Essen. Aber siehst du,",
+    195,
+    201,
+    4.77,
+    1
+   ],
+   [
+    "apfel",
+    "ist der Apfel. Und wir sagen auch hier",
+    18,
+    25,
+    4.03,
+    4
+   ],
+   [
+    "sorte",
+    "eine andere Sorte Pflaumen, helle, dunkle und so weiter. Und hier diese",
+    57,
+    66,
+    4.05,
+    3
+   ],
+   [
     "bär",
     "Bäere, wichtig. Der Bär, das ist ein Bär",
     208,
@@ -58802,18 +59043,34 @@
     3
    ],
    [
-    "helle",
-    "eine andere Sorte Pflaumen, helle, dunkle und so weiter. Und hier diese",
-    57,
-    66,
-    3.98,
-    3
+    "how",
+    "comments how many points you got",
+    251,
+    256,
+    4.19,
+    2
    ],
    [
-    "mango",
-    "Mango. Die Mango. Und es sind echt groß.",
-    143,
-    149,
+    "know",
+    "Quiz, short Quiz. Let me know in the",
+    249,
+    254,
+    4.17,
+    2
+   ],
+   [
+    "flach",
+    "Tellerfürsig. Ja, ein Teller ist flach",
+    68,
+    73,
+    4.1,
+    2
+   ],
+   [
+    "hightech",
+    "voll cool. Ja, das ist voll Hightech.",
+    125,
+    130,
     3.35,
     2
    ],
@@ -58826,9 +59083,41 @@
     2
    ],
    [
-    "mandarine",
-    "Mandarine. Die Mandarine. Danach kaufe ich mir ein paar Mandarinen. Ich mag",
-    29,
+    "wochenmarkt",
+    "Willkommen zurück zum Wochenmarkt. Wir sind wieder auf dem Wochenmarkt in",
+    5,
+    13,
+    3.22,
+    2
+   ],
+   [
+    "comments",
+    "comments how many points you got",
+    251,
+    256,
+    3.15,
+    2
+   ],
+   [
+    "hause",
+    "deinem Licht, in deiner Lampe zu Hause",
+    184,
+    189,
+    3.56,
+    1
+   ],
+   [
+    "points",
+    "comments how many points you got",
+    251,
+    256,
+    3.4,
+    1
+   ],
+   [
+    "mandarinen",
+    "ich mir ein paar Mandarinen. Ich mag",
+    34,
     39,
     2.51,
     2
@@ -58840,14 +59129,47 @@
     48,
     2.19,
     2
+   ],
+   [
+    "shape",
+    "die Form ist gleich, der Shape ist same.",
+    197,
+    203,
+    2.96,
+    1
+   ],
+   [
+    "stupid",
+    "stupid and you say, \"Ah, du Pflaume,",
+    47,
+    52,
+    2.96,
+    1
+   ],
+   [
+    "actually",
+    "Die Erde ist actually Säule, also hier",
+    232,
+    239,
+    2.93,
+    1
+   ],
+   [
+    "himbeere",
+    "wir Himbeären. Die Himbeere. Was ist",
+    217,
+    223,
+    2.84,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.1697841726618705,
+  "vocv": 2,
   "tx": "Oh, das hier ist auch cool. Das ist eine Feige. Willkommen zurück zum Wochenmarkt. Wir sind wieder auf dem Wochenmarkt in Leipzig. Schau mal. Und heute sprechen wir über Obst auf Deutsch. Das hier ist alles Obst. Und was ist das hier? Das ist der Apfel. Und wir sagen auch hier haben wir einen grünen Apfel. Der grüne Apfel. Hier haben wir noch andere Äpfel. Und was ist das hier? Das ist eine Mandarine. Die Mandarine. Danach kaufe ich mir ein paar Mandarinen. Ich mag sehr gerne Mandarinen. Dann haben wir hier noch, das ist ganz wichtig, die Pflaume. Die Pflaume. Wir sagen das auch manchmal as a little insult cute insult. Wenn when wenn somebody does something stupid and you say, \"Ah, du Pflaume, du bist eine Pflaume.\" Nur wenn comes from this one. Die Pflaume. Und das hier sind auch Pflaumen. Ja, das ist eine andere Sorte Pflaumen, helle, dunkle und so weiter. Und hier diese liebe ich auch. Das sind Fürsiche, der Fürsig. Und in diesem Fall ist das ein Tellerfürsig. Ja, ein Teller ist flach und dieser Fürsig ist auch dieser nicht so sehr, aber der hier z.B. ist sehr flach. Ja, ein Teller 40 und guck mal, die sind ja auch aufgeschnitten. Ich glaube, das ist für mich. Oh, geil. Ein bisschen hart, aber schmeckt gut. Und das hier sind Nektarinen. Die Nektarine. Hier haben wir auch wieder Fürsiche, eine andere Sorte, helle Fürsiche, dunkle Fürsiche. Und hier, das kennt ihr auch, das sind Weintrauben. Das hier sind dunkle Weintrauben und das hier sind helle Weintrauben. Sehr gesund, sehr lecker. Und was haben wir hier? Das ist eine Wassermelone. Die Wassermelone. Das hier ist eine andere. In Deutschland haben wir auch Honigmelone, aber die ist etwas größer. Das hier ist eine Kanterlock Melone. Schmeckt so ähnlich wie Honigmelone. Ich glaube, also auch ein bisschen süßlich. Und das hier, das ist voll cool. Ja, das ist voll Hightech. Hightech sagen wir auch auf Deutsch. Das ist eine Kokosnuss. Und das hier ist ein Trinkrörchen. Und dann kannst du das Trinkkürchen da rein maachen und das Kokosnusswasser trinken. Wie geil, oder? Voll cool. Das kaufe ich mir dann. Das schmeckt. Der Herr da sagt, es schmeckt. Und was haben wir hier? Das ist eine Mango. Die Mango. Und es sind echt groß. Echte große Mangos. Hier haben wir noch eine Avocado. Die Avocado und oh, das hier ist auch cool. Das ist eine Feige. Die Feige. Die sind sehr süß, aber ich finde die total lecker. Ah, eine Feige bedeutet auch, wenn man jemanden eine Feige gibt, bedeutet das, ey, das ist auch eine Feige. Und das hier, keine Ahnung, was das ist. Ach, das istind auch Feigen. Und zwar steht hier eine Kaktusfeige. Also ist das eine andere Sorte. Feige. Was sind das? Die Birne. Die Birne z.B. gibt es auch eine Glühbirne. Die ist in deinem Licht, in deiner Lampe zu Hause hast du eine Glühbirne. Wenn du z.B. die sagst, ich muss die Glühbirne wechseln. Bedeutet das, du brauchst eine neue Glühbirne. Aber das hier ist eine normale Birne zum Essen. Aber siehst du, die Form ist gleich, der Shape ist same. Hier haben wir Bananen. Noch mal die Bananen, Wassermelone, die Papaya und jetzt das hier sind alles Bären. Die Bäere, wichtig. Der Bär, das ist ein Bär mit Umlaut. Bär und das sind die Bären. Hier haben wir Himbeären. Die Himbeere. Was ist das? Siehst du das? Das sind Heidelbeären. Manche Leute sagen auch Blaubeären. Ja, Heidelbären oder Blaubeären. Und das letzte, das sind Erdbeären. Die Erde ist actually Säule, also hier drunter ist Erde, aber die Erde ist auch unserer Planet. It's also our planet. Und das ist eine Erdbeere, da sie nicht in der Erde, aber über der Erde wächst. It grows just above the ground. Kurzes Quiz, short Quiz. Let me know in the comments how many points you got correct. Erstmal, was ist das? Die Heidelbeere oder die Blaubeere? Nummer ein. Was haben wir hier? Das hier. Was ist das? Das ist eine Birne. Die Birne. Und Nummer 3, was ist das? Die feige. Feige. Alles klar. Let me know in the comments how many you got correct. Danke schön und tschüss.",
   "gist": "w",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.1697841726618705,
-  "vocv": 2
+  "src": "auto"
  },
  "EhOONXEZRTA": {
   "channel": "Easy German",
@@ -62881,7 +63203,7 @@
  "fByAvhEMqdw": {
   "channel": "Deutsch mit Marija",
   "lang": "de",
-  "checked": "2026-11-25T02:42:09+00:00",
+  "checked": "2026-12-01T05:22:33+00:00",
   "title": "Schlechte Deutschkurse sind KEIN Zufall!",
   "duration": 597,
   "published": "20260303",
@@ -62894,6 +63216,14 @@
   "speech_s": 597.2,
   "tokens": 1210,
   "kw": [
+   [
+    "systems",
+    "machen, trotz des Systems, nicht wegen",
+    103,
+    109,
+    5.11,
+    9
+   ],
    [
     "wirklich",
     "Und ich habe wirklich Infos aus allen",
@@ -62911,6 +63241,128 @@
     8
    ],
    [
+    "neue",
+    "z.B. neue Prüfungen einführt. Es dauert",
+    213,
+    219,
+    5.36,
+    7
+   ],
+   [
+    "kurse",
+    "B2 Berufskurse, alle möglichen Kurse, die sie gemacht haben, waren nicht",
+    16,
+    25,
+    4.65,
+    8
+   ],
+   [
+    "konzept",
+    "wir ein tolles Konzept haben von Kursen",
+    399,
+    406,
+    4.74,
+    5
+   ],
+   [
+    "möchte",
+    "und deswegen möchte ich nicht alles",
+    108,
+    113,
+    4.7,
+    4
+   ],
+   [
+    "entwickeln",
+    "entwickeln. Es gibt so viele Profis in",
+    364,
+    369,
+    4.63,
+    4
+   ],
+   [
+    "ähm",
+    "Medikamente brauchen. Ähm, die Unterhaltungsindustrie",
+    154,
+    162,
+    4.12,
+    3
+   ],
+   [
+    "staatlich",
+    "staatlich geförderten Deutschkurse ist, möglichst vielen Migranten möglichst",
+    123,
+    133,
+    3.97,
+    3
+   ],
+   [
+    "arbeitsmarkt",
+    "Arbeitsmarkt zu kommen. Vielleicht.",
+    205,
+    212,
+    4.09,
+    2
+   ],
+   [
+    "effektiv",
+    "Deutschkurse nicht effektiv waren, Integrationskurse,",
+    11,
+    19,
+    4.05,
+    2
+   ],
+   [
+    "verschwörungstheorien",
+    "Magst du Verschwörungstheorien genauso wie ich?",
+    1,
+    7,
+    3.24,
+    3
+   ],
+   [
+    "migranten",
+    "möglichst vielen Migranten möglichst viel Deutsch beizubringen?",
+    126,
+    135,
+    3.14,
+    3
+   ],
+   [
+    "ausnahmen",
+    "Es gibt Ausnahmen und die Ausnahmen",
+    75,
+    81,
+    3.08,
+    2
+   ],
+   [
+    "deutschkurse",
+    "Deutschkurse nicht effektiv waren, Integrationskurse,",
+    11,
+    19,
+    2.76,
+    5
+   ],
+   [
+    "integrationskurse",
+    "Integrationskurse, B2 Berufskurse, alle möglichen Kurse,",
+    14,
+    22,
+    2.45,
+    3
+   ]
+  ],
+  "kx": [
+   [
+    "muss",
+    "andere Beispiele ein. Ich muss hier",
+    176,
+    180,
+    5.78,
+    6
+   ],
+   [
     "weiter",
     "so weiter. Erstens kommen nur die, die",
     30,
@@ -62923,129 +63375,55 @@
     "",
     0,
     0,
-    5.75,
+    5.55,
+    6
+   ],
+   [
+    "lernen",
+    "weil die anderen lernen Deutsch und",
+    34,
+    40,
+    5.14,
+    6
+   ],
+   [
+    "kommen",
+    "so weiter. Erstens kommen nur die, die",
+    30,
+    35,
+    5.71,
     5
    ],
    [
-    "konzept",
-    "wir ein tolles Konzept haben von Kursen",
-    399,
-    406,
-    4.74,
+    "sagen",
+    "Immer wenn Leute mir sagen, dass ihre",
+    8,
+    15,
+    5.68,
     5
-   ],
-   [
-    "systems",
-    "machen, trotz des Systems, nicht wegen",
-    103,
-    109,
-    4.39,
-    5
-   ],
-   [
-    "entwickeln",
-    "entwickeln. Es gibt so viele Profis in",
-    364,
-    369,
-    4.63,
-    3
-   ],
-   [
-    "möglichen",
-    "B2 Berufskurse, alle möglichen Kurse, die sie gemacht haben, waren nicht",
-    16,
-    25,
-    4.61,
-    3
-   ],
-   [
-    "kurse",
-    "B2 Berufskurse, alle möglichen Kurse, die sie gemacht haben, waren nicht",
-    16,
-    25,
-    4.17,
-    7
    ],
    [
     "prüfungen",
     "z.B. neue Prüfungen einführt. Es dauert",
     213,
     219,
-    4.05,
+    4.63,
     4
    ],
    [
-    "ähm",
-    "Medikamente brauchen. Ähm, die Unterhaltungsindustrie",
-    154,
-    162,
-    4.12,
-    3
-   ],
-   [
-    "arbeitsmarkt",
-    "Arbeitsmarkt zu kommen. Vielleicht.",
-    205,
-    212,
-    4.09,
-    2
-   ],
-   [
-    "verschwörungstheorien",
-    "Magst du Verschwörungstheorien genauso wie ich?",
-    1,
-    7,
-    3.5,
-    2
-   ],
-   [
-    "deutschkurse",
-    "Deutschkurse nicht effektiv waren, Integrationskurse,",
-    11,
-    19,
-    2.78,
+    "funktionieren",
+    "gut funktionieren. Dann hätten wir nach",
+    405,
+    411,
+    4.51,
     4
    ],
    [
-    "integrationskurse",
-    "Integrationskurse, B2 Berufskurse, alle möglichen Kurse,",
-    14,
-    22,
-    2.61,
-    2
-   ],
-   [
-    "kompetentesten",
-    "wenn man die kompetentesten Leute in",
-    381,
-    388,
-    2.02,
-    2
-   ]
-  ],
-  "kx": [
-   [
-    "z.b",
-    "z.B. nur so als Idee, z.B. umzulenken,",
-    194,
-    203,
-    5.03,
-    5
-   ],
-   [
-    "okay",
-    "Phase über und überlegst, okay, was kann ich denn hier überhaupt essen?",
-    317,
-    327,
-    4.97,
-    5
-   ],
-   [
-    "migranten",
-    "möglichst vielen Migranten möglichst viel Deutsch beizubringen?",
-    126,
-    135,
-    4.34,
+    "anbieten",
+    "anbieten, man könnte von mir aus mit KI",
+    436,
+    442,
+    4.44,
     3
    ],
    [
@@ -63057,11 +63435,27 @@
     2
    ],
    [
-    "effektiv",
-    "Deutschkurse nicht effektiv waren, Integrationskurse,",
-    11,
-    19,
-    4.05,
+    "verantwortung",
+    "mehr Verantwortung für das, was du",
+    265,
+    270,
+    4.74,
+    2
+   ],
+   [
+    "erzählen",
+    "herantreten, erzählen über negative Erfahrungen.",
+    70,
+    78,
+    4.71,
+    2
+   ],
+   [
+    "verschiedene",
+    "verschiedene Menschen Deutsch gelernt haben. So, das heißt, es ist meine",
+    59,
+    67,
+    4.03,
     2
    ],
    [
@@ -63073,18 +63467,50 @@
     2
    ],
    [
-    "sinnvoller",
-    "geäußert, dass es sinnvoller wäre, statt",
-    421,
-    428,
+    "einführt",
+    "z.B. neue Prüfungen einführt. Es dauert",
+    213,
+    219,
+    3.89,
+    2
+   ],
+   [
+    "faktisch",
+    "auf Papier, aber auch nicht faktisch,",
+    523,
+    529,
+    3.83,
+    2
+   ],
+   [
+    "beibringt",
+    "jemand kommt und dir das beibringt, was",
+    273,
+    281,
+    3.75,
+    2
+   ],
+   [
+    "überlegung",
+    "dann habe ich folgende Überlegung. Und ich habe wirklich Infos aus allen",
+    47,
+    55,
+    3.72,
+    2
+   ],
+   [
+    "zertifikats",
+    "des Zertifikats nicht die nötigen Kenntnisse haben. Die einzige Erklärung,",
+    528,
+    537,
     3.59,
     1
    ],
    [
-    "kursen",
-    "wir ein tolles Konzept haben von Kursen",
-    399,
-    406,
+    "kompensiert",
+    "kompensiert. Das kann ich mir gut vorstellen,",
+    94,
+    101,
     3.58,
     1
    ],
@@ -63105,49 +63531,82 @@
     1
    ],
    [
-    "wahrheiten",
-    "Wahrheiten. Also, ich denke, euch fallen viele",
-    171,
-    179,
-    3.56,
+    "germanistik",
+    "Lehrstuhl für Germanistik leiten können an einer Uni, aber du wirst auf jeden",
+    506,
+    515,
+    3.55,
     1
    ],
    [
-    "globalisierten",
-    "globalisierten Welt, wenn ihr wollt, wo",
-    139,
-    147,
-    2.94,
+    "konstruktive",
+    "Und dann gehst du in die konstruktive",
+    314,
+    321,
+    3.55,
     1
    ],
    [
-    "überlegst",
-    "Phase über und überlegst, okay, was kann ich denn hier überhaupt essen?",
-    317,
-    327,
-    2.93,
+    "weile",
+    "wirst du eine Weile ziemlich schockiert",
+    311,
+    315,
+    2.89,
     1
    ],
    [
-    "bestmöglichen",
-    "und dann die bestmöglichen Kurse entwickeln. Es gibt so viele Profis in",
+    "durchfallen",
+    "durchfallen bei den Prüfungen, nachdem neue Prüfungen eingeführt worden sind.",
+    223,
+    232,
+    2.86,
+    1
+   ],
+   [
+    "herumliegen",
+    "sind, die im Supermarkt so herumliegen.",
+    301,
+    307,
+    2.84,
+    1
+   ],
+   [
+    "verteufeln",
+    "pauschal verteufeln, aber weil ich euch",
+    110,
+    115,
+    2.77,
+    1
+   ],
+   [
+    "bürokratischen",
+    "sehr bürokratischen System, wo einfach nicht alle Beteiligten oder alle",
+    350,
     362,
-    369,
-    2.91,
+    2.71,
+    1
+   ],
+   [
+    "unterhaltungsindustrie",
+    "Unterhaltungsindustrie ist auch nicht dazu da, um uns",
+    157,
+    164,
+    2.53,
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.0768595041322314,
+  "vocv": 2,
   "tx": "Magst du Verschwörungstheorien genauso wie ich? Dann bleib dran, ich habe eine interessante für dich. Immer wenn Leute mir sagen, dass ihre Deutschkurse nicht effektiv waren, Integrationskurse, B2 Berufskurse, alle möglichen Kurse, die sie gemacht haben, waren nicht besonders effektiv. Jetzt kann ich das natürlich nicht pauschalisieren. Ich kann nicht sagen, alle Kurse sind schlecht, alle Leute beschweren sich und so weiter. Erstens kommen nur die, die sich beschweren zu mir, logischerweise, weil die anderen lernen Deutsch und haben damit scheinbar kein Problem. Aber wenn ich alle Fälle … wo verschiedene Menschen Deutsch gelernt haben. So, das heißt, es ist meine persönliche Statistik, sozusagen. 95% der Menschen, die an mich herantreten, erzählen über negative Erfahrungen. Es gibt Ausnahmen und die Ausnahmen klingen ungefähr so: Das System ist schlecht, die Kurse sind schlecht, wir waren viel zu viele Leute in der Gruppe, das Buch war idiotisch und und und, aber wir hatten eine gute Lehrkraft und das hat es irgendwie kompensiert. Das kann ich mir gut vorstellen, tatsächlich. Es gibt viele Kollegen, die einfach einen richtig tollen Job machen, trotz des Systems, … Warum glaubt ihr, dass es das Ziel der staatlich geförderten Deutschkurse ist, möglichst vielen Migranten möglichst viel Deutsch beizubringen? Überlegt mal. Warum geht ihr davon aus? Wir leben in einer Gesellschaft oder in einer globalisierten Welt, wenn ihr wollt, wo das Essen dazu da ist, uns dick, krank und nicht wirklich lebenstauglich zu machen. Idealerweise dauerkrank, damit wir dann ständig irgendwelche Medikamente brauchen. Ähm, die Unterhaltungsindustrie ist auch nicht dazu da, um uns intellektuell zu fördern und so weiter und so fort. Unsere Medien erzählen alternative Wahrheiten. … Deutschkurse ein Instrument sind, z.B. nur so als Idee, z.B. umzulenken, wie viele Migranten in einem bestimmten Zeitpunkt die Chance haben, auf den Arbeitsmarkt zu kommen. Vielleicht. Und das kann man ganz gut lenken, indem man z.B. neue Prüfungen einführt. Es dauert immer, bis man sich an die neuen Prüfungen gewöhnt hat und so weiter. Das heißt, es gibt mehr Menschen, die durchfallen bei den Prüfungen, nachdem neue Prüfungen eingeführt worden sind. Nebenbei kann man natürlich noch ein bisschen oder viel Geld verdienen mit neuen Büchern, neuen Kursplänen und so weiter. Das ist natürlich … kümmert und dir die optimalen Kurse anbietet, damit du möglichst schnell Deutsch lernst, dann hast du mehr Verantwortung für das, was du lernst, aber es ist irgendwie entspannter. Weil dann erwartest du nicht mehr, dass jemand kommt und dir das beibringt, was du brauchst. Es ist genauso, wie wenn du die Verantwortung dafür übernimmst, dass das, was du isst, wirklich gesundheitsförderlich ist und nicht das Gegenteil. Und um das zu bewerkstelligen, muss man sich ein bisschen damit beschäftigen, aus was die die Lebensmittel gemacht sind, die im Supermarkt so herumliegen. Und dann wirst du … okay, was kann ich denn hier überhaupt essen? Das ist einfach ein Beispiel aus einem Bereich, der für uns alle relevant ist. Also, nur so als Idee. Denk einfach nicht, dass diese staatlichen Kurse, und ich möchte wirklich niemandem unterstellen, dass diese Kurse mit Absicht schlecht gemacht sind. Ich weiß es nicht. Das kann ein sein, das kann ein Fehler sein von einem sehr bürokratischen System, wo einfach nicht alle Beteiligten oder alle zuständigen Parteien sich zusammensetzen und dann die bestmöglichen Kurse entwickeln. Es gibt so viele Profis in diesem Bereich. Ich meine, damit meine … Leute in Sachen Sprachenlernen und Lernpsychologie und was weiß ich, Gedächtnistraining, wenn man sie einmal in so einem Camp versammelt und sagt, Leute, ihr kommt hier erst raus, wenn wir ein tolles Konzept haben von Kursen oder von anderen Maßnahmen, die wirklich gut funktionieren. Dann hätten wir nach einer Woche spätestens wahrscheinlich noch früher das Konzept von perfekten Integrationskursen. Und es muss nicht mein Konzept sein. Also, ich hatte nur die Vermutung geäußert, dass es sinnvoller wäre, statt alle im Synchronunterricht zu haben und große Gruppen zu haben, man … es muss nicht mein Konzept sein, es muss einfach nur ein funktionierendes Konzept sein. Ich meine, in Sachen Militär z.B. funktioniert das hervorragend, wenn man eine Lösung braucht, eine neue, weiß ich nicht, Waffe oder sowas, dann kommen die kompetentesten Leute aus der zusammen, okay, bei irgendeiner geheimen Veranstaltung und entwickeln dann das, was entwickelt werden soll. Warum man nicht die gleiche Methode anwenden kann auf die Entwicklung der Deutschkurse, weiß ich nicht, aber die einzige Erklärung, die ich habe, ist, es ist nicht erwünscht. Weil stell dir vor, jeder, der in einen … mit dem du auf jeden Fall arbeiten kannst und in der Gesellschaft funktionieren. Okay, du wirst wahrscheinlich noch nicht den Lehrstuhl für Germanistik leiten können an einer Uni, aber du wirst auf jeden Fall ein gutes Deutschniveau haben. So, und wenn man jetzt schaut, wie viel Zeit vergeht, bis Leute z.B. B2 erreicht haben, und das, wenn überhaupt, dann nur auf Papier, aber auch nicht faktisch, weil sie dann faktisch meistens trotz des Zertifikats nicht die nötigen Kenntnisse haben. Die einzige Erklärung, die ich dafür habe, ist, dass es einfach nicht das Ziel dieses Systems ist. … rausfallen, nachdem sie merken, okay, irgendwie hat das alles nicht so gut funktioniert. Und mir als Steuerzahlerin in Deutschland tut es wirklich weh, zu sehen, wie viel Geld zum Fenster rausgeschmissen wird, ohne dass es wirklich effizient ist, ohne dass die Leute wirklich schnell die Sprache lernen und schnell auf dem Arbeitsmarkt landen und arbeiten und Steuern zahlen und so weiter. Also, dieser Aspekt ist vielleicht auch interessant. Das wollte ich mal mit euch teilen. Lasst mich mal wissen in den Kommentaren, was ihr davon haltet und ob ihr Verschwörungstheorien genauso mögt wie ich.",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.07926167209554831,
-  "vocv": 2
+  "src": "auto"
  },
  "lslqveAtvLk": {
   "channel": "Deutsch mit Marija",
   "lang": "de",
-  "checked": "2026-11-25T02:42:12+00:00",
+  "checked": "2026-12-01T05:22:36+00:00",
   "title": "\"Deutsch mit Marija\" wird 10 Jahre alt!",
   "duration": 1326,
   "published": "20260117",
@@ -63161,12 +63620,12 @@
   "tokens": 3011,
   "kw": [
    [
-    "weiter",
-    "für meine Kurse mache und so weiter.",
-    136,
-    143,
-    5.75,
-    13
+    "video",
+    "kurzes Video für euch aufzunehmen. Also,",
+    25,
+    31,
+    5.13,
+    20
    ],
    [
     "sagen",
@@ -63174,23 +63633,23 @@
     602,
     607,
     5.68,
-    11
+    18
    ],
    [
-    "überhaupt",
-    "überhaupt ausreicht, um ein wenigstens kurzes Video für euch aufzunehmen. Also,",
-    22,
-    31,
-    5.34,
-    10
+    "gelernt",
+    "ich viel dazu gelernt habe, aber meine",
+    417,
+    422,
+    5.14,
+    16
    ],
    [
-    "video",
-    "kurzes Video für euch aufzunehmen. Also,",
-    25,
-    31,
-    5.13,
-    10
+    "muss",
+    "Öffentlichkeit ist muss man einfach mit",
+    165,
+    173,
+    5.78,
+    13
    ],
    [
     "kanal",
@@ -63201,27 +63660,27 @@
     12
    ],
    [
+    "aufgenommen",
+    "aufgenommen mit dem Handy und habe es",
+    545,
+    550,
+    4.51,
+    10
+   ],
+   [
+    "kommentare",
+    "Kommentare zusammengefasst werden und auf dem russischen Kanal sah ich einen",
+    121,
+    130,
+    4.71,
+    9
+   ],
+   [
     "youtube",
     "an an dem Tag, an dem mein YouTube-Kanal",
     13,
     21,
     4.78,
-    8
-   ],
-   [
-    "kamera",
-    "Kamera sprechen. Ich kann euch sagen,",
-    988,
-    994,
-    4.76,
-    8
-   ],
-   [
-    "gelernt",
-    "ich viel dazu gelernt habe, aber meine",
-    417,
-    422,
-    4.74,
     8
    ],
    [
@@ -63233,12 +63692,12 @@
     6
    ],
    [
-    "aufzunehmen",
-    "kurzes Video für euch aufzunehmen. Also,",
-    25,
-    31,
-    4.19,
-    4
+    "zimmer",
+    "Zwei-Zimmer-Apartment und in dem einen Zimmer war Schlafzimmer, da habe ich",
+    1116,
+    1122,
+    3.79,
+    5
    ],
    [
     "sofa",
@@ -63249,11 +63708,11 @@
     4
    ],
    [
-    "lerne",
-    "die ganze Zeit lerne. Ich lerne",
-    655,
-    661,
-    4.07,
+    "unterricht",
+    "noch kaum jemand Online-Unterricht gemacht, freiwillig. Danach kam Corona",
+    304,
+    312,
+    3.91,
     4
    ],
    [
@@ -63265,6 +63724,14 @@
     4
    ],
    [
+    "letzten",
+    "Hauptprojekt gewesen in den letzten 10",
+    56,
+    62,
+    3.58,
+    3
+   ],
+   [
     "dänisch",
     "Dänisch. Ich hatte nach der Schule",
     896,
@@ -63273,20 +63740,12 @@
     3
    ],
    [
-    "corona",
-    "wuchs. Dann kam Corona, also ich habe",
-    299,
-    305,
-    3.44,
-    2
-   ],
-   [
-    "herzliches",
-    "Deswegen ein ganz ganz herzliches Dankeschön an jeden und jede, die meine",
-    1287,
-    1297,
-    3.44,
-    2
+    "ausgerechnet",
+    "sehr ironisch, dass ausgerechnet heute am 17. Januar 2026",
+    3,
+    14,
+    3.17,
+    3
    ],
    [
     "klonen",
@@ -63303,40 +63762,112 @@
     843,
     2.13,
     2
+   ],
+   [
+    "glück",
+    "können, dass es sozusagen Glück im",
+    389,
+    394,
+    2.11,
+    2
    ]
   ],
   "kx": [
    [
-    "videos",
-    "erzähle in meinen Videos und nur Werbung",
-    132,
-    139,
-    4.84,
-    10
-   ],
-   [
-    "weiss",
-    "",
-    0,
-    0,
+    "weiter",
+    "für meine Kurse mache und so weiter.",
+    136,
+    143,
     5.75,
-    8
+    13
    ],
    [
-    "kommentare",
-    "Kommentare zusammengefasst werden und auf dem russischen Kanal sah ich einen",
-    121,
-    130,
-    4.51,
-    6
+    "gibt",
+    "auf Deutsch und dann gibt es noch den",
+    71,
+    77,
+    5.6,
+    12
    ],
    [
     "sprachen",
     "Sprachen, ich ich lerne ganz verschiedene Dinge, ich beschäftige mich",
     657,
     665,
-    4.64,
+    5.13,
+    11
+   ],
+   [
+    "weiss",
+    "",
+    0,
+    0,
+    5.55,
+    10
+   ],
+   [
+    "überhaupt",
+    "überhaupt ausreicht, um ein wenigstens kurzes Video für euch aufzunehmen. Also,",
+    22,
+    31,
+    5.34,
+    10
+   ],
+   [
+    "kam",
+    "wuchs. Dann kam Corona, also ich habe",
+    299,
+    305,
+    5.71,
+    9
+   ],
+   [
+    "kamera",
+    "Kamera sprechen. Ich kann euch sagen,",
+    988,
+    994,
+    4.76,
+    8
+   ],
+   [
+    "erzählen",
+    "hast, konnte man in 3 Minuten erzählen.\"",
+    783,
+    788,
+    4.71,
+    8
+   ],
+   [
+    "dinge",
+    "die Dinge, die ich kann, nicht zu",
+    485,
+    492,
+    4.49,
+    7
+   ],
+   [
+    "angefangen",
+    "2016 angefangen, damals hat glaube ich",
+    301,
+    307,
+    4.66,
     5
+   ],
+   [
+    "unterstützen",
+    "Projekten unterstützen unterstützten",
+    377,
+    383,
+    4.76,
+    4
+   ],
+   [
+    "euer",
+    "euer Feedback, ohne euer eure Fragen.",
+    1284,
+    1290,
+    4.65,
+    4
    ],
    [
     "loben",
@@ -63347,12 +63878,52 @@
     4
    ],
    [
-    "schläft",
-    "Sofa ist da und darauf schläft Sherlock",
-    1198,
-    1204,
+    "text",
+    "Text zusammengeschrieben hat und da steht drin, in der Einleitung sagst du",
+    724,
+    733,
+    4.16,
+    3
+   ],
+   [
+    "vorbereiten",
+    "vorbereiten, sagen dann immer: \"Oh mein Gott, ich",
+    600,
+    607,
     4.13,
     3
+   ],
+   [
+    "ähm",
+    "ähm habt ein bisschen Nachsicht. Aber",
+    41,
+    48,
+    4.12,
+    3
+   ],
+   [
+    "gedacht",
+    "ich habe einfach gedacht, ich kann",
+    45,
+    54,
+    4.11,
+    3
+   ],
+   [
+    "russischen",
+    "den russischen Podcast, aber mein Hauptprojekt ist tatsächlich",
+    77,
+    87,
+    4.09,
+    3
+   ],
+   [
+    "corona",
+    "wuchs. Dann kam Corona, also ich habe",
+    299,
+    305,
+    3.44,
+    2
    ],
    [
     "arbeitszimmer",
@@ -63371,27 +63942,67 @@
     2
    ],
    [
-    "schwankte",
-    "dann schwankte ich so zwischen Vorlesen",
-    1007,
-    1013,
-    2.92,
+    "auslegen",
+    "auslegen, ich kann es aber auch",
+    700,
+    705,
+    3.35,
+    2
+   ],
+   [
+    "pragmatisch",
+    "Das klingt jetzt so pragmatisch, aber",
+    1222,
+    1229,
+    3.29,
+    2
+   ],
+   [
+    "irgendwelchen",
+    "irgendwelchen Teamsitzungen. Tatsächlich ist das so",
+    433,
+    442,
+    3.21,
+    2
+   ],
+   [
+    "ungebildeter",
+    "sehr viel ungebildeter Kritik klarkommen und nein ich bin keine Fitness",
+    169,
+    179,
+    2.94,
     1
    ],
    [
-    "separates",
-    "separates Büro habe, wo ich nichts",
-    1162,
-    1168,
-    2.86,
+    "weile",
+    "Jahren und es bleibt noch eine Weile",
+    59,
+    63,
+    2.89,
     1
    ],
    [
-    "losgeworden",
-    "Team losgeworden, das heißt, ich habe",
-    356,
-    362,
+    "abonnenten",
+    "weiß ich nicht, sieben Abonnenten und",
+    939,
+    944,
     2.85,
+    1
+   ],
+   [
+    "spass",
+    "",
+    0,
+    0,
+    2.84,
+    1
+   ],
+   [
+    "angeschlagen",
+    "ihr hört, ich bin noch angeschlagen. Ich",
+    28,
+    34,
+    2.83,
     1
    ],
    [
@@ -63403,12 +64014,13 @@
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.06775157754898704,
+  "vocv": 2,
   "tx": "Hallo meine Lieben. Es ist tatsächlich sehr ironisch, dass ausgerechnet heute am 17. Januar 2026 an an dem Tag, an dem mein YouTube-Kanal 10 Jahre alt geworden ist, da sitze ich hier und überlege, ob meine Stimme überhaupt ausreicht, um ein wenigstens kurzes Video für euch aufzunehmen. Also, ihr hört, ich bin noch angeschlagen. Ich bin seit knapp einem Monat mit einer Grippe beschäftigt und diese hat es leider auf meine Stimme abgesehen und deswegen ähm habt ein bisschen Nachsicht. Aber ich habe einfach gedacht, ich kann diesen Tag nicht einfach ignorieren. Das Projekt \"Deutsch mit Maria\" ist … muss man einfach mit sehr viel ungebildeter Kritik klarkommen und nein ich bin keine Fitness Influencerin oder Beauty irgendwas aber so viele Kommentare die die ich bekomme die also ich bekomme nicht viele ich glaube ich habe gar nicht so viele Hater aber es gibt schon einige die mich kritisieren deswegen entweder man lernt damit umzugehen ich hoffe ich habe es das bedeutet nicht dass es mich überhaupt nicht mehr tangiert aber es bedeutet einfach dass es mich jetzt nicht tief in meiner Seele verwundet wenn ich sowas lese ich ärgere mich ich bin ein lebendiger Mensch aber es es macht mich … kam Corona und alle machten Online-Unterricht, unfreiwillig. Und ich hatte dann ein großes und noch größeres Team. Und dann 2022 fing der Krieg in der Ukraine an und die Leute glauben es immer nicht, dass es Auswirkungen auf so ein Business wie meins hatte. Es hat eine Auswirkung. Das war auch der Grund oder einer der wesentlichen Gründe, warum ich 22 im Sommer, also im Sommer habe ich es beantragt, im äh im Oktober 22 fing dann meine Insolvenz an, also das Insolvenzverfahren. und es dauerte 3 Jahre und also am Anfang von diesen 3 Jahren bin ich dann entsprechend mein ganzes Team … jetzt in den Wochen, wo ich nicht sprechen konnte, das war schon sehr ärgerlich, aber soweit bin ich noch nicht tatsächlich. Vielleicht so das größte Learning, also die die man sagt tatsächlich auf Deutsch eher Learning. Also das, was ich gelernt habe in diesen 10 Jahren. Das Wichtigste, wenn ihr mich jetzt fragt, ich habe gelernt, die Dinge, die ich kann, nicht zu hinterfragen und nicht zu schauen, was können die Kollegen rechts und links besser als ich. Und das ist wahrscheinlich das Wichtigste überhaupt. Denn am Anfang hatte ich bei den allerersten Videos gedacht, oh mein Gott, ich muss … sagen dann immer: \"Oh mein Gott, ich weiß nicht, was ich über mich sagen soll und ich weiß nicht, wie ich mich loben soll und ich bin es nicht gewohnt, mich zu loben\" und so weiter. Darum geht's eigentlich nicht, sich zu loben. Es geht darum, realistisch die eigenen Möglichkeiten einzuschätzen und zu sagen: \"Okay, das und das und das kann ich besonders gut und dann gibt es Dinge, die kann ich nicht besonders gut, aber man muss sie ja auch nicht immer so betonen.\" Also, ich kann viele Dinge überhaupt nicht, ich kann nicht besonders gut kochen, aber ich interessiere mich auch nicht wahnsinnig … als ich ein Team hatte, da musste ich das ab und zu machen wegen irgendwelchen Verkaufsgeschichten und so weiter, so aus Marketing-Perspektive. Ich habe es gehasst. Und ich dachte, okay, es ist etwas für, was ich überhaupt nicht kann. Wahrscheinlich muss ich das lernen. Ein Scheißdreck muss ich lernen. Also, ganz ehrlich, in dem Moment, wo ich mir erlaubt habe zu sagen, \"Nee, das, also, das, was ich am liebsten mache, ist improvisieren.\" Das hat zur Folge, dass ich manchmal Videos habe, wo ich vielleicht mehr rede, als man unbedingt reden musste, um dieses Thema zu erklären. Und dann … in den letzten zehn Jahren sind noch ein paar Sprachen dazu gekommen und dann habe ich vor kurzem festgestellt, dass ich einige Sprachen sogar vergessen habe, dass ich sie gelernt habe. Zum Beispiel sowas wie Dänisch. Ich hatte nach der Schule mindestens sechs Monate lang intensiv Dänisch gelernt und dann habe ich es nie für irgendwas gebraucht. Und weitestgehend vergessen und jetzt kamen die Nachrichten mit Grönland. Und dann kam irgendein Video auf Dänisch auf YouTube und plötzlich hatte ich so den Hammereffekt, also so, als hätte mir jemand mit einem Hammer auf den Kopf gehauen. Ich … konnte mich nicht dran gewöhnen, einfach mit mit nichts zu sprechen. Ne, schaue ich in die Kamera und ähm ich weiß gar nicht mehr, wessen Tipp das war, irgendjemand von den erfahrenen YouTubern, damals erfahrener, also vor 10 Jahren, hat er gesagt, du stellst dir einfach eine Person vor hinter der Kamera, der du das erzählst, was du erzählen möchtest. Und danach wurde es deutlich einfacher, weil ab dem Moment oder ab den ersten Kommentaren, die ich begann, hatte ich nicht mehr das Gefühl, dass ich mit der Kamera spreche. Es ist ganz komisch, mit der Kamera zu sprechen, das kennt ihr bestimmt, … und ha, dein Hund darf nicht auf dem Sofa schlafen und keine Ahnung was. also ich habe sehr viele Tipps bekommen und irgendwann zog ich um 2020 oder so, also jetzt in diese Wohnung, wo ich ein separates Büro habe, wo ich nichts anderes mache, außer Videos aufzunehmen und Wäsche zu trocknen tatsächlich. Genau und dann hat mich total überrascht, dass einmal jemand schrieb so ja, es ist alles schön, aber irgendwie fehlt uns Sherlock und wieso ist er so selten zu sehen? Naja, er ist selten zu sehen, weil das mein Arbeitszimmer ist und er hängt meistens im im Erdgeschoss rum, also es ist eine … was er jetzt ist, ohne euch, ohne eure Kommentare, ohne euer Feedback, ohne euer eure Fragen. Deswegen ein ganz ganz herzliches Dankeschön an jeden und jede, die meine Videos gerne schauen, oft oder nicht oft, ist egal. Herzliches Dankeschön und wir sehen uns sehr bald mit mehr Videos, denn die wichtigste Message jetzt von dem Ganzen ist, ja, 10 Jahre ist Deutsch mit Maria, aber das bedeutet nicht, dass ich irgendwann bald aufhören werde. Ich mache weiter, solange ihr mich braucht und solange meine Videos euch Spaß machen. Also, wir sehen uns ganz bald. Alles alles Liebe für euch. Ciao, ciao.",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.06467661691542288,
-  "vocv": 2
+  "src": "auto"
  },
  "T3fzdFY2ikY": {
   "channel": "Get Germanized",
@@ -188505,5 +189117,755 @@
   "gist": "s",
   "status": "ok",
   "src": "auto"
+ },
+ "i32dJ6YOTd4": {
+  "channel": "News Zentrale",
+  "lang": "de",
+  "checked": "2026-12-01T05:13:18+00:00",
+  "title": "Deutsch lernen mit Nachrichten, 30 11 2026 - langsam gesprochen",
+  "duration": 489,
+  "published": "20261130",
+  "spoken": "de",
+  "spoken_v": 2,
+  "pace": 71.4,
+  "rare": 0.1538,
+  "var": 0.8731,
+  "cl": null,
+  "speech_s": 469.5,
+  "tokens": 559,
+  "kw": [
+   [
+    "präsident",
+    "Israels Präsident Jitzrak Herzog den früheren Militärchef Eisenkott",
+    258,
+    265,
+    4.97,
+    4
+   ],
+   [
+    "weitere",
+    "Seine neue Amtszeit beträgt weitere vier Jahre Einen",
+    358,
+    366,
+    5.4,
+    3
+   ],
+   [
+    "treffen",
+    "Israelische Medien berichteten, es seien keine weiteren Treffen geplant",
+    228,
+    236,
+    5.25,
+    3
+   ],
+   [
+    "regierung",
+    "Die Proteste gegen Albaniens Regierung eskalieren erneut",
+    118,
+    125,
+    5.23,
+    3
+   ],
+   [
+    "ministerpräsident",
+    "Damit ist der linke Ministerpräsident, Pedro Sánchez, nach",
+    48,
+    56,
+    4.23,
+    4
+   ],
+   [
+    "israel",
+    "Vorerst keine Aussicht auf Einheitsregierung in Israel",
+    193,
+    200,
+    4.67,
+    3
+   ],
+   [
+    "spanien",
+    "Rechtes Lager erzielt bei Parlamentswahl in Spanien",
+    20,
+    27,
+    4.67,
+    3
+   ],
+   [
+    "proteste",
+    "Die Proteste gegen Albaniens Regierung eskalieren erneut",
+    118,
+    125,
+    4.29,
+    3
+   ],
+   [
+    "juden",
+    "Josef Schuster bleibt Präsident des Zentralrats der Juden in Deutschland",
+    342,
+    350,
+    3.95,
+    3
+   ],
+   [
+    "merz",
+    "Bundeskanzler Merz besucht Italien Bundeskanzler Friedrich Merz ist an diesem Montag zu",
+    407,
+    417,
+    3.66,
+    3
+   ],
+   [
+    "medien",
+    "Israelische Medien berichteten, es seien keine weiteren Treffen geplant",
+    228,
+    236,
+    4.15,
+    2
+   ],
+   [
+    "italienischen",
+    "Gast in der italienischen Hauptstadt Rom",
+    416,
+    420,
+    4.03,
+    2
+   ],
+   [
+    "parlamentswahl",
+    "Rechtes Lager erzielt bei Parlamentswahl in Spanien",
+    20,
+    27,
+    3.29,
+    3
+   ],
+   [
+    "albanien",
+    "Bei Protesten gegen die Regierung in Albanien ist",
+    124,
+    132,
+    3.55,
+    2
+   ],
+   [
+    "vox",
+    "Volkspartei PP und die Rechtspopulisten von VOX zusammen",
+    66,
+    75,
+    3.49,
+    2
+   ],
+   [
+    "zentralrat",
+    "Als Präsident vertritt Schuster den Zentralrat bei Gesprächen",
+    393,
+    400,
+    3.16,
+    2
+   ],
+   [
+    "duterte",
+    "mit der Regierungsbildung beauftragt Duterte Prozess am internationalen Strafgerichtshof beginnt",
+    264,
+    276,
+    2.42,
+    3
+   ],
+   [
+    "netanyahu",
+    "In Israel hat Ministerpräsident Benjamin Netanyahu mit seinem",
+    199,
+    208,
+    2.79,
+    2
+   ],
+   [
+    "strafgerichtshof",
+    "mit der Regierungsbildung beauftragt Duterte Prozess am internationalen Strafgerichtshof beginnt",
+    264,
+    276,
+    2.73,
+    2
+   ]
+  ],
+  "kx": [
+   [
+    "menschen",
+    "in Folge zu gewaltsamen Ausschreitungen gekommen Tausende Menschen",
+    135,
+    143,
+    5.21,
+    3
+   ],
+   [
+    "montag",
+    "DW Deutsch lernen mit Nachrichten Montag, 30. November",
+    1,
+    12,
+    4.87,
+    3
+   ],
+   [
+    "gespräch",
+    "Nach einem zweistündigen Gespräch mit Oppositionsführer Gadi Eisenkott",
+    213,
+    222,
+    4.8,
+    3
+   ],
+   [
+    "gekommen",
+    "in Folge zu gewaltsamen Ausschreitungen gekommen Tausende Menschen",
+    135,
+    143,
+    5.71,
+    2
+   ],
+   [
+    "will",
+    "Der 65-Jährige will eine Koalition mit der rechtspopulistischen VOX bilden",
+    108,
+    119,
+    5.71,
+    2
+   ],
+   [
+    "während",
+    "zahlreichen Menschen während seines sogenannten Kriegs gegen den",
+    308,
+    314,
+    5.68,
+    2
+   ],
+   [
+    "mehrheit",
+    "Absolute Mehrheit In Spanien gibt es nach den vorgezogenen Parlamentswahlen einen Machtwechsel",
+    26,
+    40,
+    4.73,
+    2
+   ],
+   [
+    "bilden",
+    "Der 65-Jährige will eine Koalition mit der rechtspopulistischen VOX bilden",
+    108,
+    119,
+    4.72,
+    2
+   ],
+   [
+    "internationalen",
+    "mit der Regierungsbildung beauftragt Duterte Prozess am internationalen Strafgerichtshof beginnt",
+    264,
+    276,
+    4.68,
+    2
+   ],
+   [
+    "zwölf",
+    "Nach Angaben von Behördenvertretern wurden zwölf Menschen verletzt",
+    165,
+    173,
+    4.62,
+    2
+   ],
+   [
+    "hauptstadt",
+    "es in der Hauptstadt Tirana den zweiten Tag",
+    131,
+    136,
+    4.56,
+    2
+   ],
+   [
+    "papst",
+    "Am Vormittag gewährt ihm Papst Leo XIV.",
+    419,
+    425,
+    4.47,
+    2
+   ],
+   [
+    "bundeskanzler",
+    "Bundeskanzler Merz besucht Italien Bundeskanzler Friedrich Merz ist an diesem Montag zu",
+    407,
+    417,
+    3.92,
+    2
+   ],
+   [
+    "rücktritt",
+    "forderten am Sonntag den Rücktritt von Ministerpräsident Eddie Rama",
+    142,
+    149,
+    4.19,
+    1
+   ],
+   [
+    "verlaufen",
+    "teilten beide Seiten lediglich mit, die Begegnung sei sachlich verlaufen",
+    221,
+    229,
+    4.17,
+    1
+   ],
+   [
+    "kanzler",
+    "Sie will den Kanzler am Regierungssitz im Palazzo",
+    437,
+    443,
+    4.15,
+    1
+   ],
+   [
+    "arbeitsplätze",
+    "mutmaßliche Korruption fehlende Arbeitsplätze und ein mangelhaftes Bildungswesen",
+    184,
+    194,
+    4.14,
+    1
+   ],
+   [
+    "studenten",
+    "Die von Studenten angeführten Proteste richten sich gegen",
+    178,
+    185,
+    4.13,
+    1
+   ],
+   [
+    "jährige",
+    "Der 65-Jährige will eine Koalition mit der rechtspopulistischen VOX bilden",
+    108,
+    119,
+    3.05,
+    2
+   ],
+   [
+    "xiv",
+    "Am Vormittag gewährt ihm Papst Leo XIV.",
+    419,
+    425,
+    3.58,
+    1
+   ],
+   [
+    "abgeordnetenhaus",
+    "auf 186 Sitze im Madrider Abgeordnetenhaus",
+    74,
+    81,
+    3.56,
+    1
+   ],
+   [
+    "übertreffen",
+    "Die nötige absolute Mehrheit von 176 Mandaten übertreffen",
+    80,
+    89,
+    3.53,
+    1
+   ],
+   [
+    "nachrichtenagentur",
+    "In einem Interview mit der katholischen Nachrichtenagentur",
+    378,
+    385,
+    3.51,
+    1
+   ],
+   [
+    "spitzenkandidat",
+    "sie damit deutlich PP-Spitzenkandidat Alberto Núñez Feijó dankte",
+    88,
+    98,
+    3.5,
+    1
+   ],
+   [
+    "gast",
+    "Gast in der italienischen Hauptstadt Rom",
+    416,
+    420,
+    2.99,
+    1
+   ],
+   [
+    "mordversuche",
+    "Mordversuche während des War on Drugs in dem südostasiatischen Inselstaat",
+    322,
+    331,
+    2.96,
+    1
+   ],
+   [
+    "rechtspopulistischen",
+    "Der 65-Jährige will eine Koalition mit der rechtspopulistischen VOX bilden",
+    108,
+    119,
+    2.96,
+    1
+   ],
+   [
+    "demonstranten",
+    "Demonstranten bewerfen Sicherheitskräfte mit Steinen, Pyrotechnik und Feuerwerkskörpern",
+    148,
+    159,
+    2.95,
+    1
+   ],
+   [
+    "pyrotechnik",
+    "Demonstranten bewerfen Sicherheitskräfte mit Steinen, Pyrotechnik und Feuerwerkskörpern",
+    148,
+    159,
+    2.94,
+    1
+   ],
+   [
+    "oppositionsführer",
+    "Nach einem zweistündigen Gespräch mit Oppositionsführer Gadi Eisenkott",
+    213,
+    222,
+    2.88,
+    1
+   ]
+  ],
+  "kxv": 2,
+  "voc": 0.23613595706618962,
+  "vocv": 2,
+  "tx": "DW Deutsch lernen mit Nachrichten Montag, 30. November 2026, 9 Uhr in Deutschland Rechtes Lager erzielt bei Parlamentswahl in Spanien Absolute Mehrheit In Spanien gibt es nach den vorgezogenen Parlamentswahlen einen Machtwechsel Ein Rechtsbündnis hat in der viertgrößten EU-Volkswirtschaft klar gewonnen Damit ist der linke Ministerpräsident, Pedro Sánchez, nach achteinhalb Jahren an der Macht abgewählt Nach Auszählung fast aller Stimmen kommen die konservative Volkspartei PP und die Rechtspopulisten von VOX zusammen auf 186 Sitze im Madrider Abgeordnetenhaus Die nötige absolute Mehrheit von 176 Mandaten übertreffen sie damit deutlich PP-Spitzenkandidat Alberto Núñez Feijó dankte den jubelnden Anhängern an der Parteizentrale in Madrid Und sagte, Spanien hat heute gesprochen und zwar deutlich Der 65-Jährige will eine Koalition mit der rechtspopulistischen VOX bilden Die Proteste gegen Albaniens Regierung eskalieren erneut Bei Protesten gegen die Regierung in Albanien ist es in der Hauptstadt Tirana den zweiten Tag in Folge zu gewaltsamen Ausschreitungen gekommen Tausende Menschen forderten am Sonntag den Rücktritt von Ministerpräsident Eddie Rama Demonstranten bewerfen Sicherheitskräfte mit Steinen, Pyrotechnik und Feuerwerkskörpern Die Polizei setzte Tränengas, Wasserwerfer und Gummigeschosse ein Nach Angaben von Behördenvertretern wurden zwölf Menschen verletzt Am Samstag waren es mehr als 60 gewesen Die von Studenten angeführten Proteste richten sich gegen mutmaßliche Korruption fehlende Arbeitsplätze und ein mangelhaftes Bildungswesen Vorerst keine Aussicht auf Einheitsregierung in Israel In Israel hat Ministerpräsident Benjamin Netanyahu mit seinem Vorstoß für eine Einheitsregierung offenbar keinen Erfolg gehabt Nach einem zweistündigen Gespräch mit Oppositionsführer Gadi Eisenkott teilten beide Seiten lediglich mit, die Begegnung sei sachlich verlaufen Israelische Medien berichteten, es seien keine weiteren Treffen geplant Netanyahu hatte Eisenkott am Wochenende angeboten, eine Regierung der nationalen Einheit zu bilden Dabei könne zunächst Eisenkott Ministerpräsident werden und später er selbst Nach der Parlamentswahl Ende Oktober hatte Israels Präsident Jitzrak Herzog den früheren Militärchef Eisenkott mit der Regierungsbildung beauftragt Duterte Prozess am internationalen Strafgerichtshof beginnt In Den Haag in den Niederlanden sitzt ab diesem Montag der frühere philippinische Präsident Rodrigo Duterte auf der Anklagebank Der 81-Jährige muss sich vor dem internationalen Strafgerichtshof ISTGH wegen Verbrechen gegen die Menschlichkeit verantworten Duterte wird eine Mitschuld an der Ermordung von zahlreichen Menschen während seines sogenannten Kriegs gegen den Drogenhandel auf den Philippinen vorgeworfen Konkret geht es um 84 Morde und zwei Mordversuche während des War on Drugs in dem südostasiatischen Inselstaat Der Mammutprozess könnte sich über mehrere Jahre ziehen Zentralratspräsident Schuster im Amt bestätigt Josef Schuster bleibt Präsident des Zentralrats der Juden in Deutschland Nach zwölf Jahren im Amt wurde er von der Ratsversammlung in Frankfurt am Main wiedergewählt Seine neue Amtszeit beträgt weitere vier Jahre Einen Gegenkandidaten gab es nicht Schuster bezeichnete es als eines seiner wichtigsten Ziele Dass Juden in Deutschland angstfrei leben könnten In einem Interview mit der katholischen Nachrichtenagentur An der Wahlkampf der Juden in der EU Als Präsident vertritt Schuster den Zentralrat bei Gesprächen mit Politik, Medien, Verbänden und anderen Religionsgemeinschaften Bundeskanzler Merz besucht Italien Bundeskanzler Friedrich Merz ist an diesem Montag zu Gast in der italienischen Hauptstadt Rom Am Vormittag gewährt ihm Papst Leo XIV. eine Privataudienz im Vatikan Anschließend trifft Merz mit der rechtsgerichteten italienischen Ministerpräsidentin Giorgia Meloni zusammen Sie will den Kanzler am Regierungssitz im Palazzo Chigi mit militärischen Ehren empfangen Beim Gespräch der beiden dürfte es unter anderem um bilaterale Themen Weitere Hilfen für die Ukraine und den EU-Haushalt gehen Nach den Treffen mit dem Papst und Meloni ist jeweils eine Pressekonferenz geplant Soweit die Meldungen vom 30.11.2026",
+  "gist": "w",
+  "status": "ok",
+  "src": "cc"
+ },
+ "kn0TvaEAtzo": {
+  "channel": "News Zentrale",
+  "lang": "de",
+  "checked": "2026-12-01T05:13:30+00:00",
+  "title": "29 November 2026 Tagesschau in 100 Sekunden",
+  "duration": 148,
+  "published": "20261129",
+  "spoken": "de",
+  "spoken_v": 2,
+  "pace": 117.5,
+  "rare": 0.1765,
+  "var": 0.9021,
+  "cl": null,
+  "speech_s": 147.6,
+  "tokens": 289,
+  "kw": [
+   [
+    "folgen",
+    "Er selbst würde im Anschluss folgen.",
+    68,
+    71,
+    5.18,
+    2
+   ],
+   [
+    "partei",
+    "In Umfragen erreichte seine Partei mit der rechtsnationalen",
+    19,
+    24,
+    5.14,
+    2
+   ],
+   [
+    "ukraine",
+    "Mindestens zwei Tote bei erneuten russischen Angriffen auf die Ukraine.",
+    31,
+    37,
+    4.51,
+    2
+   ],
+   [
+    "boys",
+    "Beach Boys Mitbegründer Maigalaf, im Alter von 85 Jahren, gestorben.",
+    107,
+    115,
+    4.18,
+    2
+   ],
+   [
+    "russische",
+    "In Odessa attackierten russische Drohnen nach ukrainischen Angaben",
+    38,
+    43,
+    4.09,
+    2
+   ],
+   [
+    "beach",
+    "Beach Boys Mitbegründer Maigalaf, im Alter von 85 Jahren, gestorben.",
+    107,
+    115,
+    4.07,
+    2
+   ],
+   [
+    "angegriffen",
+    "Auch die Städte Saporizhja und Kharkiv wurden angegriffen.",
+    46,
+    51,
+    3.91,
+    2
+   ],
+   [
+    "netanyahu",
+    "Netanyahu bietet Eisenkot Regierungsrotationen an. Wie der israelische Premierminister auf der Plattform X",
+    55,
+    63,
+    2.79,
+    2
+   ]
+  ],
+  "kx": [
+   [
+    "ersten",
+    "Zum ersten Advent haben die beiden großen Kirchen",
+    81,
+    85,
+    5.76,
+    1
+   ],
+   [
+    "sowie",
+    "Wilson sowie dem gemeinsamen Freund Al Chandon gründete",
+    117,
+    123,
+    5.69,
+    1
+   ],
+   [
+    "uhr",
+    "Noch bis 20 Uhr können die Wählerinnen und",
+    25,
+    29,
+    5.67,
+    1
+   ],
+   [
+    "frauen",
+    "Das katholische Hilfswerk Adviniad sammelt Spenden für Frauen in Lateinamerika.",
+    101,
+    108,
+    5.66,
+    1
+   ],
+   [
+    "städte",
+    "Auch die Städte Saporizhja und Kharkiv wurden angegriffen.",
+    46,
+    51,
+    5.66,
+    1
+   ],
+   [
+    "welt",
+    "Das evangelische Entwicklungswerk Brot für die Welt blickt",
+    88,
+    92,
+    5.66,
+    1
+   ],
+   [
+    "feierte",
+    "Die Band feierte in den 1960er-Jahren mit Hits",
+    125,
+    129,
+    4.76,
+    1
+   ],
+   [
+    "unterstützt",
+    "Unterstützt wird etwa ein Projekt in Zimbabwe, wo",
+    94,
+    98,
+    4.76,
+    1
+   ],
+   [
+    "tote",
+    "Mindestens zwei Tote bei erneuten russischen Angriffen auf die Ukraine.",
+    31,
+    37,
+    4.75,
+    1
+   ],
+   [
+    "anschluss",
+    "Er selbst würde im Anschluss folgen.",
+    68,
+    71,
+    4.74,
+    1
+   ],
+   [
+    "plus",
+    "Minus 1 bis plus 8 Grad.",
+    145,
+    149,
+    4.74,
+    1
+   ],
+   [
+    "mehrheit",
+    "Box-Partei eine absolute Mehrheit. Noch bis 20 Uhr können die Wählerinnen und",
+    23,
+    29,
+    4.73,
+    1
+   ],
+   [
+    "drohnen",
+    "In Odessa attackierten russische Drohnen nach ukrainischen Angaben",
+    38,
+    43,
+    3.66,
+    2
+   ],
+   [
+    "spanischen",
+    "Wähler auf dem spanischen Festland abstimmen.",
+    28,
+    32,
+    4.19,
+    1
+   ],
+   [
+    "dennis",
+    "Zusammen mit seinen Cousins Brian, Dennis und Carl",
+    114,
+    118,
+    4.18,
+    1
+   ],
+   [
+    "blickt",
+    "Das evangelische Entwicklungswerk Brot für die Welt blickt",
+    88,
+    92,
+    4.17,
+    1
+   ],
+   [
+    "globalen",
+    "auf die Folgen der globalen Wasser- und Klimakrise.",
+    91,
+    95,
+    4.17,
+    1
+   ],
+   [
+    "girls",
+    "wie Surfing USA, California Girls oder Good Only Knows Welterfolge.",
+    128,
+    136,
+    4.15,
+    1
+   ],
+   [
+    "evangelische",
+    "Das evangelische Entwicklungswerk Brot für die Welt blickt",
+    88,
+    92,
+    3.57,
+    1
+   ],
+   [
+    "advent",
+    "Zum ersten Advent haben die beiden großen Kirchen",
+    81,
+    85,
+    3.55,
+    1
+   ],
+   [
+    "überwiegend",
+    "Das Wetter am Morgen überwiegend bedeckt oder neblig trüb.",
+    135,
+    140,
+    3.55,
+    1
+   ],
+   [
+    "california",
+    "wie Surfing USA, California Girls oder Good Only Knows Welterfolge.",
+    128,
+    136,
+    3.54,
+    1
+   ],
+   [
+    "sonne",
+    "Gebietsweise auch Sonne bevorzugt im Süden noch etwas",
+    139,
+    143,
+    3.51,
+    1
+   ],
+   [
+    "kreml",
+    "Im Gegenzug schickte die Ukraine laut Kreml hunderte",
+    50,
+    54,
+    3.49,
+    1
+   ],
+   [
+    "abwahl",
+    "Dem linksgerichteten Ministerpräsidenten Sanchez droht nach 8,5 Jahren die Abwahl.",
+    6,
+    13,
+    2.97,
+    1
+   ],
+   [
+    "knows",
+    "wie Surfing USA, California Girls oder Good Only Knows Welterfolge.",
+    128,
+    136,
+    2.95,
+    1
+   ],
+   [
+    "klimakrise",
+    "auf die Folgen der globalen Wasser- und Klimakrise.",
+    91,
+    95,
+    2.83,
+    1
+   ],
+   [
+    "israelische",
+    "Wie der israelische Premierminister auf der Plattform X",
+    59,
+    63,
+    2.79,
+    1
+   ],
+   [
+    "wetter",
+    "Das Wetter am Morgen überwiegend bedeckt oder neblig trüb.",
+    135,
+    140,
+    2.76,
+    1
+   ],
+   [
+    "nachfolgen",
+    "Nachfolgen könnte ihm Alberto Núñez-Felejo von der konservativen",
+    12,
+    17,
+    2.75,
+    1
+   ]
+  ],
+  "kxv": 2,
+  "voc": 0.2673611111111111,
+  "vocv": 2,
+  "tx": "Guten Tag, hier ist die Tagesschau in 100 Sekunden. Vorgezogene Parlamentswahl in Spanien. Dem linksgerichteten Ministerpräsidenten Sanchez droht nach 8,5 Jahren die Abwahl. Nachfolgen könnte ihm Alberto Núñez-Felejo von der konservativen Oppositionspartei Partido Popular. In Umfragen erreichte seine Partei mit der rechtsnationalen Box-Partei eine absolute Mehrheit. Noch bis 20 Uhr können die Wählerinnen und Wähler auf dem spanischen Festland abstimmen. Mindestens zwei Tote bei erneuten russischen Angriffen auf die Ukraine. Viele weitere Menschen wurden verletzt. In Odessa attackierten russische Drohnen nach ukrainischen Angaben ein Wohngebäude, ein Lager für Spielzeug und einen Bauernhof. Auch die Städte Saporizhja und Kharkiv wurden angegriffen. Im Gegenzug schickte die Ukraine laut Kreml hunderte Drohnen in Richtung Russland. Netanyahu bietet Eisenkot Regierungsrotationen an. Wie der israelische Premierminister auf der Plattform X erklärte, könne Eisenkot das Amt des Regierungschefs zuerst übernehmen. Er selbst würde im Anschluss folgen. Eisenkot forderte Netanyahu daraufhin auf, noch heute ernsthafte Verhandlungen aufzunehmen. Eisenkot war von Präsident Herzog mit der Regierungsbildung beauftragt worden. Zum ersten Advent haben die beiden großen Kirchen in Deutschland ihre traditionellen Spendenaktionen begonnen. Das evangelische Entwicklungswerk Brot für die Welt blickt auf die Folgen der globalen Wasser- und Klimakrise. Unterstützt wird etwa ein Projekt in Zimbabwe, wo Wetterextreme zu Wasserknappheit und Ernteausfällen führten. Das katholische Hilfswerk Adviniad sammelt Spenden für Frauen in Lateinamerika. Beach Boys Mitbegründer Maigalaf, im Alter von 85 Jahren, gestorben. Zusammen mit seinen Cousins Brian, Dennis und Carl Wilson sowie dem gemeinsamen Freund Al Chandon gründete Maigalaf 1961 die Beach Boys. Die Band feierte in den 1960er-Jahren mit Hits wie Surfing USA, California Girls oder Good Only Knows Welterfolge. Das Wetter am Morgen überwiegend bedeckt oder neblig trüb. Gebietsweise auch Sonne bevorzugt im Süden noch etwas Schnee oder Regen. Zum Teil mit Glättegefahr. Minus 1 bis plus 8 Grad.",
+  "gist": "w",
+  "status": "ok",
+  "src": "cc"
  }
 }

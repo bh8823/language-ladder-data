@@ -218605,7 +218605,7 @@
  "GTP8m2xYNY0": {
   "channel": "StoryTalks French",
   "lang": "fr",
-  "checked": "2026-11-24T22:26:43+00:00",
+  "checked": "2026-12-01T05:14:50+00:00",
   "title": "Spring is Here!  | Amusing French Conversations for Beginners (A1–A2)",
   "duration": 1214,
   "published": "20260403",
@@ -218627,14 +218627,6 @@
     97
    ],
    [
-    "aime",
-    "Moi, j'aime aussi les fleurs. Les fleurs sont magnifiques en ce moment.",
-    49,
-    59,
-    5.52,
-    17
-   ],
-   [
     "beaucoup",
     "Oui, beaucoup. Et tu aimes Pâques?",
     155,
@@ -218643,12 +218635,28 @@
     16
    ],
    [
-    "bonne",
+    "allons",
+    "Oui, allons-y! Super, c'est parti!",
+    118,
+    129,
+    5.61,
+    12
+   ],
+   [
+    "idée",
     "Oui, bonne idée. On va au parc?",
     93,
     99,
-    5.67,
+    5.38,
     11
+   ],
+   [
+    "aime",
+    "Moi, j'aime aussi les fleurs. Les fleurs sont magnifiques en ce moment.",
+    49,
+    59,
+    4.65,
+    28
    ],
    [
     "printemps",
@@ -218663,32 +218671,32 @@
     "Moi, j'aime aussi les fleurs. Les fleurs sont magnifiques en ce moment.",
     49,
     59,
-    4.67,
+    4.34,
     14
-   ],
-   [
-    "aimes",
-    "Tu aimes le soleil? Oui, j'adore ça.",
-    43,
-    50,
-    4.63,
-    9
    ],
    [
     "oiseaux",
     "Et des oiseaux aussi. J'aime écouter leur chant.",
     106,
     113,
-    4.43,
-    9
+    4.31,
+    10
    ],
    [
-    "roses",
-    "Regarde, il y a des roses.",
-    300,
-    304,
-    4.17,
-    4
+    "adore",
+    "J’adore le printemps. Moi aussi, c’est ma saison préférée.",
+    28,
+    37,
+    3.67,
+    11
+   ],
+   [
+    "amusant",
+    "C'est amusant. Oui, surtout avec les enfants.",
+    201,
+    208,
+    4.05,
+    3
    ],
    [
     "zoo",
@@ -218699,43 +218707,27 @@
     3
    ],
    [
+    "préfère",
+    "Moi, je préfère largement le soleil.",
+    82,
+    88,
+    3.8,
+    3
+   ],
+   [
     "fraises",
     "Regardez, il y a des fraises.",
     910,
     915,
-    3.63,
+    3.52,
     3
    ],
    [
-    "chérie",
-    "Bonjour ma chérie. Bonjour.",
-    511,
-    518,
-    4.17,
-    2
-   ],
-   [
-    "mignons",
-    "Ils sont petits et mignons. Oui, et très actifs.",
-    453,
-    461,
-    3.48,
-    4
-   ],
-   [
-    "mangez",
-    "Vous mangez ensemble? Oui, on fait un grand repas.",
-    207,
-    214,
-    3.59,
-    2
-   ],
-   [
-    "achètes",
-    "Ah, tu achètes des fleurs? Oui, j'adore les fleurs.",
-    283,
-    292,
-    3.43,
+    "carottes",
+    "Et des carottes. J'aime les carottes.",
+    945,
+    951,
+    3.58,
     2
    ],
    [
@@ -218757,20 +218749,60 @@
   ],
   "kx": [
    [
-    "fais",
-    "Tu fais Pâques avec ta famille?",
-    188,
-    192,
-    5.63,
-    11
+    "beau",
+    "Le beau temps de printemps Bonjour !",
+    1,
+    12,
+    5.26,
+    10
    ],
    [
-    "idée",
-    "Oui, bonne idée. On va au parc?",
-    93,
-    99,
-    5.38,
-    11
+    "prends",
+    "Alors, prends des tulipes. Oui, je vais faire ça.",
+    346,
+    353,
+    5.62,
+    9
+   ],
+   [
+    "regarde",
+    "Regarde, les arbres deviennent verts. Oui, c'est vraiment joli.",
+    58,
+    67,
+    5.03,
+    9
+   ],
+   [
+    "merci",
+    "Merci. On paie ensemble.",
+    358,
+    364,
+    5.62,
+    6
+   ],
+   [
+    "souvent",
+    "Oui, ils sortent plus souvent. Et les chiens aussi?",
+    431,
+    439,
+    5.49,
+    5
+   ],
+   [
+    "super",
+    "Il fait super beau aujourd’hui. Oui, il y a du soleil.",
+    21,
+    29,
+    5.27,
+    5
+   ],
+   [
+    "animaux",
+    "Les animaux au printemps Bonjour !",
+    382,
+    392,
+    4.61,
+    5
    ],
    [
     "chocolat",
@@ -218781,42 +218813,90 @@
     5
    ],
    [
-    "allons",
-    "Oui, allons-y! Super, c'est parti!",
-    118,
-    129,
+    "roses",
+    "Regarde, il y a des roses.",
+    300,
+    304,
     4.72,
     4
+   ],
+   [
+    "ménage",
+    "Le ménage de printemps. Bonjour.",
+    1090,
+    1099,
+    4.4,
+    4
+   ],
+   [
+    "plante",
+    "On plante des fleurs. Oui, bonne idée.",
+    534,
+    542,
+    4.4,
+    4
+   ],
+   [
+    "mignons",
+    "Ils sont petits et mignons. Oui, et très actifs.",
+    453,
+    461,
+    4.3,
+    4
+   ],
+   [
+    "nettoie",
+    "Je nettoie la table. Et moi, je passe l'aspirateur.",
+    1137,
+    1145,
+    4.11,
+    2
+   ],
+   [
+    "chérie",
+    "Bonjour ma chérie. Bonjour.",
+    511,
+    518,
+    4.06,
+    2
    ],
    [
     "œufs",
     "Tu manges des œufs en chocolat?",
     173,
     178,
-    4.17,
+    3.94,
     2
    ],
    [
-    "magnifiques",
-    "Les fleurs sont magnifiques en ce moment.",
-    53,
-    59,
-    4.08,
+    "balcon",
+    "Planter des fleurs sur le balcon",
+    503,
+    509,
+    3.85,
     2
+   ],
+   [
+    "tomates",
+    "Il y a des tomates. Et des carottes.",
+    942,
+    948,
+    3.75,
+    2
+   ],
+   [
+    "miel",
+    "Elles font du miel. Oui, c'est intéressant.",
+    479,
+    486,
+    4.15,
+    1
    ],
    [
     "coloré",
     "Il est coloré. Oui, magnifique.",
     853,
     861,
-    3.59,
-    1
-   ],
-   [
-    "fraîches",
-    "Elles sont fraîches. Oui, et pas chères.",
-    930,
-    937,
     3.59,
     1
    ],
@@ -218829,11 +218909,35 @@
     1
    ],
    [
-    "amusants",
-    "Oui, ils sont amusants. Ils sautent beaucoup.",
-    793,
-    800,
-    2.92,
+    "jogging",
+    "Je fais du jogging. Ah, tu aimes courir?",
+    1027,
+    1034,
+    3.48,
+    1
+   ],
+   [
+    "pandas",
+    "Moi, j'aime les pandas. Ils sont trop mignons.",
+    836,
+    842,
+    3.48,
+    1
+   ],
+   [
+    "miam",
+    "Miam! Et toi, que fais-tu à Pâques?",
+    220,
+    227,
+    3.43,
+    1
+   ],
+   [
+    "pleut",
+    "Est-ce qu'il pleut aujourd'hui? Non, pas du tout.",
+    66,
+    74,
+    3.43,
     1
    ],
    [
@@ -218845,27 +218949,29 @@
     1
    ],
    [
-    "girafes",
-    "Et les girafes? Elles sont très grandes.",
-    811,
-    817,
-    2.79,
-    1
-   ],
-   [
     "géraniums",
     "Des géraniums et des tulipes. C'est joli.",
     550,
     557,
-    2.36,
+    2.51,
+    1
+   ],
+   [
+    "ouvres",
+    "Tu ouvres la fenêtre? Oui, pour l'air frais.",
+    1146,
+    1154,
+    2.13,
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.04931714719271624,
+  "vocv": 2,
   "tx": "Le beau temps de printemps Bonjour ! Ça va ? Oui, ça va bien. Et toi ? Ça va très bien. Il fait super beau aujourd’hui. Oui, il y a du soleil. J’adore le printemps. Moi aussi, c’est ma saison préférée. Il fait plus chaud maintenant. Oui, l'hiver est enfin fini. Tu aimes le soleil? Oui, j'adore ça. Moi, j'aime aussi les fleurs. Les fleurs sont magnifiques en ce moment. Regarde, les arbres deviennent verts. Oui, c'est vraiment joli. Est-ce qu'il pleut aujourd'hui? Non, pas du tout. Tant mieux. Tu n'aimes pas la pluie? Un peu, mais pas trop. Moi, je préfère largement le soleil. Moi aussi. Ça te … aussi. J'aime écouter leur chant. Moi aussi, c'est relaxant. On y va maintenant? Oui, allons-y! Super, c'est parti! Pâques au printemps Bonjour Salut Ça va? Oui, ça va bien. Et toi? Ça va très bien. Tu aimes le printemps? Oui, beaucoup. Et tu aimes Pâques? Oui, j'adore Pâques. Pourquoi? Parce que j'aime le chocolat. Moi aussi. Tu manges des œufs en chocolat? Oui, bien sûr. Et des lapins en chocolat? Oui, ils sont délicieux. Tu fais Pâques avec ta famille? Oui, toujours. Qu'est-ce que vous faites? On cherche des œufs dans le jardin. C'est amusant. Oui, surtout avec les enfants. Vous … Je vais chez ma grand-mère. C'est sympa. Oui, on passe du temps ensemble. Tu reçois du chocolat? Oui, beaucoup. Quelle chance! J'adore cette fête. Moi aussi, c'est très joyeux. Achetez des fleurs. Bonjour. Salut. Ça va? Oui, ça va bien. Et toi? Ça va très bien. Tu vas où? Je vais chez le fleuriste. Ah, tu achètes des fleurs? Oui, j'adore les fleurs. Moi aussi. Tu achètes quelles fleurs? Je ne sais pas encore. Regarde, il y a des roses. Oui, elles sont très belles. J'aime les roses rouges. Moi, je préfère les roses blanches. Et ces tulipes? Elles sont jolies aussi. Oui, j'aime beaucoup … Elle aime les fleurs? Oui, beaucoup. Alors, prends des tulipes. Oui, je vais faire ça. Et moi, je prends des roses. Très bon choix. Merci. On paie ensemble. Oui, allons-y. C'est prêt. Super, merci. À bientôt. Les animaux au printemps Bonjour ! Salut ! Ça va ? Oui, ça va bien. Et toi ? Ça va très bien. Tu aimes le printemps ? Oui, beaucoup. Moi aussi. Il y a beaucoup d'animaux au printemps. Oui, c'est vrai. J'entends des oiseaux le matin. Moi aussi. Ils chantent beaucoup. Oui, j'aime leur chant. Tu vois des chats dehors ? Oui, ils sortent plus souvent. Et les chiens aussi? Oui, ils … et très actifs. Tu vois des papillons? Oui, ils sont très beaux. J'aime leur couleur. Moi aussi. Et les abeilles? Oui, elles travaillent beaucoup. Elles font du miel. Oui, c'est intéressant. Le printemps est plein de vie. Oui, j'adore cette saison. Moi aussi. Planter des fleurs sur le balcon Bonjour ma chérie. Bonjour. Ça va? Oui, ça va bien. Et toi? Ça va très bien. Il fait beau aujourd'hui. Oui, c'est parfait pour jardiner. On plante des fleurs. Oui, bonne idée. J'aime les fleurs. Moi aussi. Quelles fleurs on plante? Des géraniums et des tulipes. C'est joli. Prends le pot, s'il te plaît. … plante ici. Voilà. Très bien. On arrose? Oui, un peu d'eau. J'aime jardiner avec toi. Moi aussi, ma chérie. Le balcon est très beau. Oui, grâce à nous. Les fleurs sont magnifiques. Oui, elles poussent bien. J'adore le printemps. Moi aussi. Nourrir les oiseaux. Bonjour. Salut. Ça va? Oui, ça va bien. Et toi? Ça va très bien. Tu vas où? Je vais au parc. Pourquoi? Je veux nourrir les oiseaux. Bonne idée. Tu aimes les oiseaux? Oui, beaucoup. Moi aussi. Regarde, il y a des pigeons. Oui, et des petits oiseaux aussi. Tu as du pain? Oui, j'ai du pain. Donne un peu ici. D'accord. Les oiseaux viennent. … essayer? Oui, bien sûr. Tiens, prends du pain. Merci. Les oiseaux mangent vite. Oui, ils aiment ça. C'est amusant. Oui, j'aime beaucoup. On revient demain? Oui, bonne idée. À demain. Au zoo au printemps Bonjour. Salut. Ça va? Oui, ça va bien. Et toi? Ça va très bien. Tu veux aller au zoo? Oui, bonne idée. J'aime les animaux. Moi aussi. Regarde, il y a des singes. Oui, ils sont amusants. Ils sautent beaucoup. Oui, c'est drôle. Tu aimes les lions? Oui, mais ils font peur. Un peu, oui. Et les girafes? Elles sont très grandes. Oui, et très belles. Regarde les éléphants. Ils sont énormes. Oui, … On prend des photos? Oui, bien sûr. Regarde cet oiseau. Il est coloré. Oui, magnifique. Le zoo est très grand. Oui, on marche beaucoup. C'est une belle journée. Oui, j'aime le printemps. Moi aussi. Au marché Bonjour ! Ça va ? Oui, ça va bien. Et vous ? Ça va très bien. Vous allez au marché ? Oui, je veux acheter des fruits. Moi aussi. Regardez, il y a des fraises. Oui, elles sont rouges et belles. J'adore les fraises. Moi aussi. Vous aimez les pommes? Oui, beaucoup. Elles sont fraîches. Oui, et pas chères. On prend des légumes aussi? Oui, bonne idée. Il y a des tomates. Et des carottes. … paie ici? Oui, allons-y. Merci beaucoup. Merci. Bonne journée. À bientôt. Le sport au printemps. Bonjour. Salut. Ça va? Oui, ça va bien. Et toi? Ça va très bien. Il fait beau aujourd'hui. Oui, parfait pour le sport. Tu fais du sport? Oui, un peu. Moi aussi. Qu'est-ce que tu fais? Je fais du jogging. Ah, tu aimes courir? Oui, beaucoup. Moi, je préfère marcher. C'est bien aussi. Tu fais du vélo? Oui, parfois. Moi aussi. On va au parc? Oui, bonne idée. On peut courir ensemble. D'accord. Tu cours vite? Non, pas trop. Moi non plus. C'est juste pour le plaisir. Oui, et pour la santé. On commence? … Qu'est-ce que tu fais? Je fais le ménage. Ah, le ménage de printemps? Oui, exactement. C'est important. Oui, la chambre est en désordre. Moi aussi, je dois nettoyer. Tu fais quoi? Je range mes affaires. Bonne idée. Je nettoie la table. Et moi, je passe l'aspirateur. C'est bien. Tu ouvres la fenêtre? Oui, pour l'air frais. Parfait. Tu fais souvent le ménage? Pas souvent. Moi non plus. Mais au printemps, oui. Oui, c'est nécessaire. La chambre est propre maintenant. Oui, c'est mieux. On est content. Oui, bon travail. On se repose? Oui, bonne idée. On regarde un film? Oui, super idée. Parfait.",
   "gist": "s",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.04395604395604396
+  "src": "cc"
  },
  "hMnnYHx18Yc": {
   "channel": "Frenchy Tales",
@@ -219135,7 +219241,7 @@
  "5fR61MY4YXA": {
   "channel": "Français avec Pierre",
   "lang": "fr",
-  "checked": "2026-11-25T00:58:06+00:00",
+  "checked": "2026-12-01T05:21:30+00:00",
   "title": "Ces 10 Erreurs peuvent ruiner ton français ! ⚠️",
   "duration": 1098,
   "published": "20260710",
@@ -219154,7 +219260,23 @@
     72,
     78,
     4.91,
-    29
+    35
+   ],
+   [
+    "allez",
+    "Allez, et même moi aussi, par moments.",
+    279,
+    284,
+    5.61,
+    20
+   ],
+   [
+    "utilise",
+    "Et le futur est un temps qu'on utilise beaucoup, donc cette erreur se voit",
+    106,
+    111,
+    5.04,
+    19
    ],
    [
     "français",
@@ -219165,22 +219287,6 @@
     17
    ],
    [
-    "accord",
-    "D'accord ? Sans S. Alors, c'est déroutant pour deux raisons principales.",
-    138,
-    145,
-    5.41,
-    16
-   ],
-   [
-    "exemple",
-    "par exemple, ce n'est pas très bon.",
-    117,
-    120,
-    5.4,
-    14
-   ],
-   [
     "plage",
     "On va écrire, par exemple: J'irai à la plage demain.",
     133,
@@ -219189,36 +219295,28 @@
     10
    ],
    [
-    "reviens",
-    "comme la France: Je reviens de la France.",
-    610,
-    615,
-    4.41,
-    10
-   ],
-   [
-    "utilise",
-    "Et le futur est un temps qu'on utilise beaucoup, donc cette erreur se voit",
-    106,
-    111,
-    4.79,
-    9
-   ],
-   [
-    "erreurs",
-    "Aujourd'hui, nous allons voir et corriger 10 erreurs extrêmement fréquentes",
-    2,
-    10,
-    4.59,
-    6
-   ],
-   [
     "francophones",
     "étrangère, c'est-à-dire les non francophones quand ils apprennent",
     15,
     20,
-    4.17,
+    4.26,
     10
+   ],
+   [
+    "examen",
+    "Je vous rappelle aussi que si vous passez un examen de français comme le DELF,",
+    472,
+    477,
+    4.69,
+    8
+   ],
+   [
+    "rappelle",
+    "Je vous le rappelle, c'est gratuit.",
+    470,
+    473,
+    4.71,
+    6
    ],
    [
     "verbe",
@@ -219226,6 +219324,14 @@
     373,
     377,
     4.06,
+    8
+   ],
+   [
+    "commettent",
+    "en français que commettent non seulement les apprenants de français langue",
+    9,
+    16,
+    3.99,
     7
    ],
    [
@@ -219237,11 +219343,11 @@
     6
    ],
    [
-    "irais",
-    "S'il faisait beau, j'irais à la plage.",
-    170,
-    175,
-    3.96,
+    "fréquentes",
+    "Aujourd'hui, nous allons voir et corriger 10 erreurs extrêmement fréquentes",
+    2,
+    10,
+    3.64,
     5
    ],
    [
@@ -219261,11 +219367,11 @@
     6
    ],
    [
-    "commettent",
-    "en français que commettent non seulement les apprenants de français langue",
-    9,
-    16,
-    3.26,
+    "pronom",
+    "donc EN et un autre pronom, on se demande à la fin: Qu'est-ce qu'il faut mettre ?",
+    682,
+    688,
+    3.27,
     5
    ],
    [
@@ -219300,22 +219406,70 @@
     197,
     201,
     5.55,
+    16
+   ],
+   [
+    "accord",
+    "D'accord ? Sans S. Alors, c'est déroutant pour deux raisons principales.",
+    138,
+    145,
+    5.41,
+    16
+   ],
+   [
+    "exemple",
+    "par exemple, ce n'est pas très bon.",
+    117,
+    120,
+    5.4,
+    16
+   ],
+   [
+    "peut",
+    "dans de nombreuses phrases, on peut mettre l'un ou l'autre,",
+    200,
+    204,
+    5.5,
+    15
+   ],
+   [
+    "crois",
+    "C'est: je crois, tu crois, il croit, nous croyons, vous croyez, ils croient.",
+    381,
+    386,
+    5.15,
+    15
+   ],
+   [
+    "doit",
+    "Parce que normalement, après \"après que\", on doit mettre l'indicatif.",
+    290,
+    297,
+    4.99,
     13
    ],
    [
-    "parce",
-    "surtout les propres francophones, parce que dans une lettre de motivation,",
-    114,
-    118,
-    5.73,
-    10
+    "réussi",
+    "Par exemple: Bien qu'il soit sérieux, il n'a pas réussi son examen.",
+    511,
+    517,
+    4.51,
+    6
    ],
    [
-    "suivante",
-    "Bien! On peut passer à l'erreur suivante ?",
-    436,
-    440,
-    4.64,
+    "agit",
+    "Mais dans tous les cas, il s'agit d'erreurs extrêmement fréquentes.",
+    37,
+    43,
+    4.67,
+    5
+   ],
+   [
+    "profitez",
+    "Donc, profitez-en si vous ne les avez pas encore fait.",
+    467,
+    471,
+    4.66,
     5
    ],
    [
@@ -219327,36 +219481,116 @@
     5
    ],
    [
-    "examens",
-    "gratuitement 30 sujets pour ces examens, des sujets typiques sur lesquels vous",
-    480,
-    488,
-    4.12,
+    "normalement",
+    "Normalement, on devrait dire au futur : J'irai à la plage demain.",
+    159,
+    165,
+    4.52,
+    5
+   ],
+   [
+    "davantage",
+    "Et vous voyez que le conditionnel est davantage ouvert.",
+    174,
+    179,
+    4.74,
     4
    ],
    [
-    "irai",
-    "On va écrire, par exemple: J'irai à la plage demain.",
-    133,
-    139,
+    "typique",
+    "le français, une autre erreur typique dans le même style, c'est de dire: vous disez.",
+    415,
+    422,
     4.07,
     4
    ],
    [
-    "révisé",
-    "Il n'a pas révisé et il a quand même réussi ses examens.",
-    811,
-    816,
-    3.46,
+    "corriger",
+    "Aujourd'hui, nous allons voir et corriger 10 erreurs extrêmement fréquentes",
+    2,
+    10,
+    4.09,
     3
    ],
    [
-    "pronom",
-    "donc EN et un autre pronom, on se demande à la fin: Qu'est-ce qu'il faut mettre ?",
-    682,
-    688,
-    3.27,
+    "confond",
+    "c'est vrai qu'on confond. Un autre problème, c'est que parfois, on se demande s'il faut",
+    191,
+    198,
+    4.06,
     3
+   ],
+   [
+    "oral",
+    "La première, c'est qu'à l'oral, on ne fait plus vraiment aujourd'hui",
+    144,
+    151,
+    3.92,
+    3
+   ],
+   [
+    "hésitez",
+    "n'hésitez pas à vous abonner à cette chaîne puisque la majorité des personnes",
+    55,
+    61,
+    3.85,
+    3
+   ],
+   [
+    "singulier",
+    "personne du singulier, donc JE. C'est la personne qui est largement la plus utilisée en français.",
+    99,
+    107,
+    3.76,
+    3
+   ],
+   [
+    "nominal",
+    "Parce qu'on utilise \"malgré\" suivi d'un groupe nominal,",
+    526,
+    532,
+    3.15,
+    3
+   ],
+   [
+    "déroutant",
+    "Alors, je sais, c'est déroutant. On va écrire, par exemple: J'irai à la plage demain.",
+    131,
+    139,
+    3.04,
+    3
+   ],
+   [
+    "abonner",
+    "n'hésitez pas à vous abonner à cette chaîne puisque la majorité des personnes",
+    55,
+    61,
+    3.48,
+    2
+   ],
+   [
+    "voyelle",
+    "Là, oui, on va mettre le S parce qu'après, ça commence par une voyelle, le EN.",
+    715,
+    721,
+    3.32,
+    2
+   ],
+   [
+    "regrettable",
+    "regrettable pour nous. Et n'oubliez pas de nous encourager en mettant un pouce vers le haut",
+    65,
+    71,
+    3.51,
+    1
+   ],
+   [
+    "importe",
+    "On peut remplacer par: peu importe ce qu'il dit.",
+    857,
+    862,
+    3.5,
+    1
    ],
    [
     "bronzer",
@@ -219375,11 +219609,19 @@
     1
    ],
    [
-    "fassions",
-    "Quoique nous fassions tout pour lui plaire, il n'est jamais content.",
-    893,
-    898,
-    2.84,
+    "prépositions",
+    "Je sais que les prépositions pour les transports,",
+    1012,
+    1016,
+    2.85,
+    1
+   ],
+   [
+    "circonflexe",
+    "Et \"vous dites\", mes chers compatriotes, ne prend pas d'accent circonflexe.",
+    426,
+    433,
+    2.74,
     1
    ],
    [
@@ -219387,15 +219629,25 @@
     "Je sais qu'au Canada, nous avons beaucoup de suiveurs",
     657,
     660,
-    2.81,
+    2.63,
+    1
+   ],
+   [
+    "delf",
+    "Je vous rappelle aussi que si vous passez un examen de français comme le DELF,",
+    472,
+    477,
+    2.41,
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.0504973221117062,
+  "vocv": 2,
   "tx": "Bonjour les amis. Aujourd'hui, nous allons voir et corriger 10 erreurs extrêmement fréquentes en français que commettent non seulement les apprenants de français langue étrangère, c'est-à-dire les non francophones quand ils apprennent le français, mais aussi très souvent les propres Français ou francophones. Donc ça pourra servir pour un peu tout le monde. Il y a des erreurs de niveau plutôt intermédiaire, voire niveau élevé. Mais dans tous les cas, il s'agit d'erreurs extrêmement fréquentes. Donc, je pense que cette vidéo vous sera à toutes et à tous très utile. En tout cas, je l'espère. Et … Ni dans un mail de travail. Donc, quand on utilise le futur à la première personne du singulier, à l'écrit, on ne met pas de S à la fin. Alors, je sais, c'est déroutant. On va écrire, par exemple: J'irai à la plage demain. D'accord ? Sans S. Alors, c'est déroutant pour deux raisons principales. La première, c'est qu'à l'oral, on ne fait plus vraiment aujourd'hui la différence entre ce futur et le conditionnel qui lui prend un S. Donc, regardez. Normalement, on devrait dire au futur : J'irai à la plage demain. Et c'est assez fermé. Et au conditionnel, par exemple: S'il faisait beau, … à la plage. S'il faisait beau, j'irais à la plage. Et je vous souhaite évidemment d'aller à la plage vous aussi, de bronzer et de vous reposer. On est partis pour notre deuxième erreur extrêmement fréquente. Voici l'erreur à travers un exemple. Après qu'il soit arrivé... Mais quel est donc le problème ? Je vous avoue que beaucoup de Français commettent cette erreur à l'oral. Allez, et même moi aussi, par moments. Donc, ne vous inquiétez pas, n'ayez pas de complexe. Mais c'est important de savoir que c'est une erreur. Parce que normalement, après \"après que\", on doit mettre l'indicatif. Oui, … ne prend pas de V. Ce V sort de nulle part. C'est: je crois, tu crois, il croit, nous croyons, vous croyez, ils croient. D'accord ? Pourquoi on a tendance à mettre un V ? Parce qu'on confond un petit peu avec le verbe \"devoir\". Là, effectivement, c'est: ils doivent. Vous voyez bien que dans le verbe \"devoir\", on a la lettre V dans la racine, dans l'infinitif. D'accord ? Mais pas dans \"croire\". Rappelez-vous : je crois, tu crois, il croit, nous croyons, vous croyez, ils croient. Donc: Ils croient que tu peux le faire. D'ailleurs, pour les étrangers qui apprennent le français, une … sujets typiques sur lesquels vous allez pouvoir vous entraîner. Donc là aussi, profitez-en. Je vous laisse absolument tous les liens dans la description de cette vidéo. Et nous, on continue avec nos erreurs fréquentes. Alors, l'erreur suivante, c'est quoi ? Malgré que... Oui, je suis sûr que certains de mes compatriotes se sentent visés. Alors, on utilise \"bien que\", d'accord ? Par exemple: Bien qu'il soit sérieux, il n'a pas réussi son examen. Et donc, on utilise le subjonctif. Mais \"malgré que\"... Normalement, on ne peut pas l'utiliser. Pourquoi ? Parce qu'on utilise \"malgré\" suivi d'un … généralement, les francophones ne commettent pas cette erreur. C'est de dire, par exemple, quand on revient d'un pays comme la France: Je reviens de la France. Et de mettre l'article. Non, mes chers amis, on doit dire: Je reviens de France (directement). D'accord ? Pour tous les pays comme ça, féminin: Je reviens d'Italie, je reviens d'Angleterre, etc. S'il s'agit d'un pays masculin, par exemple le Japon, on va dire: Je reviens du Japon. Et s'il s'agit d'un pays pluriel, on va mettre DES, c'est-à-dire: Je reviens des États-Unis, par exemple. D'accord ? Donc, je reviens d'Espagne, je … voyelle, le EN. Et donc, pour la prononciation, c'est mieux de faire: donnes-en. Mais si le mot suivant ne commence pas par une voyelle, comme ici, donne-m'en, c'est un M, on ne met pas de S. D'accord ? Et si on dit tout simplement: parle, donne, mange, il n'y a pas de S dans ce cas-là. Attention, c'est comme l'histoire du futur. Après, qu'est-ce qu'on doit faire ? On doit mettre le pronom ME avant et après le EN. Le pronom EN va toujours à la fin, d'accord ? En et Y. Donc, c'est logique. Mais c'est vrai que ce ME va faire l'apostrophe. Donc: donne-m'en. D'accord ? Et on n'oublie pas le … pas. Erreur un peu similaire et cette fois-ci, les Français, oui, font cette erreur. Et bon, ça se comprend, c'est un peu délicat. C'est confondre \"quoique\" en un seul mot et \"quoi que\" en deux mots. Évidemment, ça se prononce pareil, donc on a tendance à commettre cette erreur. Voyons d'abord des exemples avec \"quoi que\" en deux mots. Quoi qu'il dise, ils ne sont pas d'accord avec lui. On peut remplacer par: peu importe ce qu'il dit. C'est suivi du subjonctif. Quoi qu'il arrive, on y arrivera. Quoi que tu fasses, les autres ne sont pas d'accord. Quoi que vous pensiez, on va quand même … de: poser une question. Donc, en français, on ne dit pas: faire une question. D'accord ? On peut dire: commettre une erreur, faire une erreur. Ce n'est pas un problème, mais on ne peut pas dire: faire une question. Donc, on doit poser une question en français. Pourriez-vous poser votre question ? Je peux poser une question? Posez donc votre question. Et d'ailleurs, si vous avez des questions, n'hésitez pas à les mettre dans les commentaires de cette vidéo. Et sachez que vous pouvez nous contacter aussi sur notre formulaire de contact, c'est sur notre site internet: francaiseavecpierre. … cette leçon. Vous trouverez aussi un exercice, donc profitez-en, c'est totalement gratuit. Et d'ailleurs, je vous le rappelle, si vous ne le saviez pas, pour toutes nos vidéos, vous trouvez une fiche PDF avec un résumé très bien fait, des exercices, etc. Donc, profitez-en, que ce soit pour les étudiants ou bien pour les professeurs. Je vous le redis aussi, n'hésitez pas à vous abonner à cette chaîne. C'est une façon de nous soutenir et de mettre un bon pouce vers le haut. Je vous embrasse très fort. Prenez bien soin de vous et on se retrouve, j'espère, dans une prochaine vidéo. À très bientôt",
   "gist": "s",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.04549590536851683
+  "src": "cc"
  },
  "S42mZUfAYXY": {
   "channel": "Le Monde",
