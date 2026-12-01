@@ -42204,7 +42204,7 @@
  "4yp3vYfDQKY": {
   "channel": "German Stories for Beginners",
   "lang": "de",
-  "checked": "2026-11-24T22:58:20+00:00",
+  "checked": "2026-12-01T20:47:16+00:00",
   "title": "Explore Munich and Learn German (Easy A1 Story)",
   "duration": 646,
   "published": "20260920",
@@ -42218,11 +42218,19 @@
   "tokens": 483,
   "kw": [
    [
+    "geht",
+    "Zuerst geht sie zum Marienplatz. First, she goes to Marienplatz.",
+    37,
+    51,
+    5.65,
+    14
+   ],
+   [
     "sieht",
     "Dort sieht sie das neue Rathaus.",
     50,
     59,
-    5.57,
+    5.69,
     13
    ],
    [
@@ -42234,19 +42242,11 @@
     8
    ],
    [
-    "münchen",
-    "München. Anna ist in München.",
-    16,
-    25,
-    5.32,
-    7
-   ],
-   [
-    "danach",
-    "Danach besucht Anna ein Museum. After that, Anna visits a museum.",
-    106,
-    120,
-    5.3,
+    "schön",
+    "Das Rathaus ist sehr schön. The town hall is very beautiful.",
+    62,
+    74,
+    5.52,
     7
    ],
    [
@@ -42262,7 +42262,7 @@
     "Sie besucht die Stadt. She visits the city.",
     28,
     38,
-    4.52,
+    4.67,
     11
    ],
    [
@@ -42282,14 +42282,6 @@
     7
    ],
    [
-    "trinkt",
-    "Sie trinkt einen Kaffee. a coffee.",
-    226,
-    236,
-    4.07,
-    4
-   ],
-   [
     "english",
     "German and English subtitles. Let's start today's German story. Ein Tag in",
     9,
@@ -42304,6 +42296,14 @@
     42,
     3.74,
     4
+   ],
+   [
+    "bäume",
+    "Sie sieht viele Bäume. Danach besucht sie Schloss Nymphenburg.",
+    165,
+    181,
+    4.1,
+    3
    ],
    [
     "spaziergang",
@@ -42346,6 +42346,14 @@
     2
    ],
    [
+    "garten",
+    "Dann geht Anna in den Englischen Garten.",
+    131,
+    137,
+    2.82,
+    6
+   ],
+   [
     "nymphenburg",
     "Danach besucht sie Schloss Nymphenburg. Das Schloss ist sehr alt.",
     175,
@@ -42368,17 +42376,25 @@
     19,
     2.06,
     3
-   ],
-   [
-    "visits",
-    "She visits the city. Sie besucht die Stadt.",
-    31,
-    42,
-    2.48,
-    2
    ]
   ],
   "kx": [
+   [
+    "münchen",
+    "München. Anna ist in München.",
+    16,
+    25,
+    5.32,
+    7
+   ],
+   [
+    "danach",
+    "Danach besucht Anna ein Museum. After that, Anna visits a museum.",
+    106,
+    120,
+    5.3,
+    7
+   ],
    [
     "gross",
     "",
@@ -42388,19 +42404,43 @@
     7
    ],
    [
+    "dort",
+    "Dort sieht sie das neue Rathaus.",
+    50,
+    59,
+    5.78,
+    4
+   ],
+   [
+    "stadt",
+    "Sie besucht die Stadt. She visits the city.",
+    28,
+    38,
+    5.66,
+    4
+   ],
+   [
+    "neue",
+    "Dort sieht sie das neue Rathaus.",
+    50,
+    59,
+    5.36,
+    4
+   ],
+   [
     "schloss",
     "Danach besucht sie Schloss Nymphenburg. Das Schloss ist sehr alt.",
     175,
     195,
-    4.84,
+    4.73,
     6
    ],
    [
-    "garten",
-    "Dann geht Anna in den Englischen Garten.",
-    131,
-    137,
-    4.73,
+    "story",
+    "start today's German story. Ein Tag in",
+    12,
+    19,
+    4.52,
     6
    ],
    [
@@ -42410,6 +42450,38 @@
     120,
     4.71,
     5
+   ],
+   [
+    "trinkt",
+    "Sie trinkt einen Kaffee. a coffee.",
+    226,
+    236,
+    4.76,
+    4
+   ],
+   [
+    "dinge",
+    "Sie sieht viele interessante Dinge. Dann geht Anna in den Englischen Garten.",
+    119,
+    137,
+    4.49,
+    3
+   ],
+   [
+    "café",
+    "Am Abend geht sie in ein Café.",
+    212,
+    218,
+    4.23,
+    3
+   ],
+   [
+    "park",
+    "Der Park ist sehr groß. Anna macht einen Spaziergang.",
+    144,
+    159,
+    3.97,
+    3
    ],
    [
     "there",
@@ -42428,6 +42500,30 @@
     3
    ],
    [
+    "now",
+    "Now you will hear the story only in",
+    246,
+    252,
+    4.04,
+    2
+   ],
+   [
+    "only",
+    "Now you will hear the story only in",
+    246,
+    252,
+    3.94,
+    2
+   ],
+   [
+    "hall",
+    "There she sees the new town hall.",
+    54,
+    63,
+    3.77,
+    2
+   ],
+   [
     "then",
     "Then she goes to Frauenkirche. Dann geht sie zur Frauenkirche.",
     87,
@@ -42444,10 +42540,58 @@
     1
    ],
    [
+    "church",
+    "The church is very large. Die Kirche ist sehr groß.",
+    99,
+    111,
+    3.44,
+    1
+   ],
+   [
+    "coffee",
+    "a coffee. Sie trinkt einen Kaffee.",
+    230,
+    239,
+    3.4,
+    1
+   ],
+   [
+    "slow",
+    "stories, slow voice narration, and clear",
+    6,
+    13,
+    3.36,
+    1
+   ],
+   [
+    "large",
+    "The church is very large. Die Kirche ist sehr groß.",
+    99,
+    111,
+    3.33,
+    1
+   ],
+   [
+    "visits",
+    "She visits the city. Sie besucht die Stadt.",
+    31,
+    42,
+    2.48,
+    2
+   ],
+   [
     "available",
     "German subtitles are available to help",
     342,
     348,
+    2.84,
+    1
+   ],
+   [
+    "beginners",
+    "Welcome to German Stories for Beginners.",
+    0,
+    6,
     2.84,
     1
    ],
@@ -42458,14 +42602,23 @@
     256,
     2.8,
     1
+   ],
+   [
+    "today's",
+    "start today's German story. Ein Tag in",
+    12,
+    19,
+    2.12,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.1375,
+  "vocv": 2,
   "tx": "Welcome to German Stories for Beginners. Here you will learn German with simple stories, slow voice narration, and clear German and English subtitles. Let's start today's German story. Ein Tag in München. Anna ist in München. Anna ist in Munich. Anna ist in München. Sie besucht die Stadt. She visits the city. Sie besucht die Stadt. Zuerst geht sie zum Marienplatz. First, she goes to Marienplatz. Zuerst geht sie zum Marienplatz. Dort sieht sie das neue Rathaus. There she sees the new town hall. Dort sieht sie das neue Rathaus. Das Rathaus ist sehr schön. The town hall is very beautiful. Das Rathaus ist sehr schön. Anna macht ein Foto. Anna takes a photo. Anna macht ein Foto. Dann geht sie zur Frauenkirche. Then she goes to Frauenkirche. Dann geht sie zur Frauenkirche. Die Kirche ist sehr groß. The church is very large. Die Kirche ist sehr groß. Danach besucht Anna ein Museum. After that, Anna visits a museum. Danach besucht Anna ein Museum. Sie sieht viele interessante Dinge. Dann geht Anna in den Englischen Garten. Der Park ist sehr groß. Anna macht einen Spaziergang. Sie sieht viele Bäume. Danach besucht sie Schloss Nymphenburg. Das Schloss ist sehr alt. Anna sieht den schönen Garten. Am Abend geht sie in ein Café. Sie trinkt einen Kaffee. a coffee. Sie trinkt einen Kaffee. Anna ist sehr glücklich. Anna is very happy. Anna ist sehr glücklich. Now you will hear the story only in German. There is no English narration. Use the English subtitles to understand the story. Ein Tag in München. Anna ist in München. Sie besucht die Stadt. Zuerst geht sie zum Marienplatz. Dort sieht sie das neue Rathaus. Das Rathaus ist sehr schön. Anna macht ein Foto. Dann geht sie zur Frauenkirche. Die Kirche ist sehr groß. Danach besucht Anna ein Museum. Sie sieht viele interessante Dinge. Dann geht Anna in den Englischen Garten. Der Park ist sehr groß. Anna macht einen Spaziergang. Sie sieht viele Bäume. Danach besucht sie Schloss Nymphenburg. Das Schloss ist sehr alt. Anna sieht den schönen Garten. Am Abend geht sie in ein Café. Sie trinkt einen Kaffee. Anna ist sehr glücklich. You will now hear the story only in German. There is no English narration. German subtitles are available to help you read along. Ein Tag in München. Anna ist in München. Sie besucht die Stadt. Zuerst geht sie zum Marienplatz. Dort sieht sie das neue Rathaus. Das Rathaus ist sehr schön. Anna macht ein Foto. Dann geht sie zur Frauenkirche. Die Kirche ist sehr groß. Danach besucht Anna ein Museum. Sie sieht viele interessante Dinge. Dann geht Anna in den Englischen Garten. Der Park ist sehr groß. Anna macht einen Spaziergang. Sie sieht viele Bäume. Danach besucht sie Schloss Nymphenburg. Das Schloss ist sehr alt. Anna sieht den schönen Garten. Am Abend geht sie in ein Café. Sie trinkt einen Kaffee. Anna ist sehr glücklich. Oh.",
   "gist": "w",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.1375,
-  "vocv": 2
+  "src": "auto"
  },
  "wO-gFfDRqZM": {
   "channel": "Deutsch für Euch",
@@ -46444,7 +46597,7 @@
  "AIm9cuzdigY": {
   "channel": "Miffy - Deutsch",
   "lang": "de",
-  "checked": "2026-11-24T20:45:22+00:00",
+  "checked": "2026-12-01T20:41:17+00:00",
   "title": "Miffy backt und bastelt | Miffy | Ganze Folge",
   "duration": 1002,
   "published": "20260705",
@@ -46462,40 +46615,32 @@
     "Großvater, sagte Miffy. In der Werkstatt von Miffys Großvater",
     4,
     13,
-    5.48,
-    33
+    5.68,
+    35
    ],
    [
-    "mutter",
-    "fragte sie ihre Mutter. \"Ja\", sagte die Mutter.",
-    276,
-    285,
-    5.26,
+    "sehen",
+    "bleiben, damit ich sehen kann, ob es ihm",
+    376,
+    382,
+    5.69,
+    15
+   ],
+   [
+    "kam",
+    "auszumessen und dann kam die Backform",
+    142,
+    149,
+    5.71,
+    12
+   ],
+   [
+    "muss",
+    "Schachtel für den Kuchen sein muss.",
+    80,
+    86,
+    5.78,
     10
-   ],
-   [
-    "dachte",
-    "Ich dachte, ich könnte dir heute",
-    24,
-    28,
-    5.12,
-    10
-   ],
-   [
-    "konnte",
-    "Dinge, die sie tun konnte, dass Miffy",
-    32,
-    39,
-    5.64,
-    8
-   ],
-   [
-    "ball",
-    "Freundinnen mit dem Ball. ",
-    505,
-    515,
-    4.64,
-    24
    ],
    [
     "kuchen",
@@ -46506,12 +46651,12 @@
     13
    ],
    [
-    "fragte",
-    "Werkzeugen etwas bauen kann, fragte Miffy.",
-    17,
-    25,
-    4.46,
-    6
+    "warf",
+    "Miffy und warf den Ball hoch in die",
+    516,
+    524,
+    4.61,
+    10
    ],
    [
     "doktor",
@@ -46520,6 +46665,14 @@
     273,
     4.21,
     5
+   ],
+   [
+    "guck",
+    "\"Guck mal, Miffy\", sagte der Großvater.",
+    221,
+    228,
+    4.48,
+    4
    ],
    [
     "alice",
@@ -46538,6 +46691,14 @@
     13
    ],
    [
+    "grossvater",
+    "",
+    0,
+    0,
+    4.07,
+    11
+   ],
+   [
     "teddy",
     "Teddy. Ich muss dich zum Doktor",
     267,
@@ -46546,11 +46707,19 @@
     11
    ],
    [
-    "grossvater",
-    "",
-    0,
-    0,
-    4.07,
+    "ball",
+    "Freundinnen mit dem Ball. ",
+    505,
+    515,
+    3.12,
+    24
+   ],
+   [
+    "hause",
+    "mit nach Hause als Geschenk für meine",
+    85,
+    91,
+    3.56,
     10
    ],
    [
@@ -46558,31 +46727,15 @@
     "eine Schachtel aus Holz, in die ich den",
     68,
     74,
-    3.51,
+    3.11,
     7
    ],
    [
-    "oje",
-    "\"Oje, was ist passiert?\" sagte Miffy.",
-    261,
-    268,
-    3.31,
-    2
-   ],
-   [
-    "werkzeugen",
-    "Werkzeugen etwas bauen kann, fragte Miffy.",
-    17,
-    25,
-    3.31,
-    2
-   ],
-   [
-    "lineal",
-    "Sie nahm Großmutters Lineal, um die Form",
-    140,
-    146,
-    3.01,
+    "tisch",
+    "den Tisch und nahm vorsichtig das Tuch ab.",
+    339,
+    349,
+    3.52,
     2
    ],
    [
@@ -46594,20 +46747,20 @@
     10
    ],
    [
+    "teddybär",
+    "sie, dass ihr Teddybär krank war. Sein",
+    255,
+    262,
+    2.8,
+    6
+   ],
+   [
     "schnuffi",
     "Schnuffi.\" Sie ging zu ihrem Schrank und holte",
     873,
     881,
     2.06,
     6
-   ],
-   [
-    "teddybär",
-    "sie, dass ihr Teddybär krank war. Sein",
-    255,
-    262,
-    2.8,
-    5
    ],
    [
     "pig",
@@ -46620,36 +46773,100 @@
   ],
   "kx": [
    [
-    "vater",
-    "Der Vater fuhr Miffy mit dem Auto zu",
-    431,
-    437,
-    5.21,
-    8
-   ],
-   [
-    "hause",
-    "mit nach Hause als Geschenk für meine",
-    85,
-    91,
-    5.17,
-    7
-   ],
-   [
     "schöner",
     "Es war ein schöner Tag. Die Sonne",
     753,
     759,
-    4.63,
-    4
+    5.52,
+    10
    ],
    [
-    "werfen",
-    "Ball am höchsten werfen kann?\", fragte",
-    514,
-    519,
-    4.61,
-    4
+    "mutter",
+    "fragte sie ihre Mutter. \"Ja\", sagte die Mutter.",
+    276,
+    285,
+    5.26,
+    10
+   ],
+   [
+    "dachte",
+    "Ich dachte, ich könnte dir heute",
+    24,
+    28,
+    5.23,
+    10
+   ],
+   [
+    "ging",
+    "Miffy ging mit ihrer Großmutter in die",
+    90,
+    95,
+    5.65,
+    9
+   ],
+   [
+    "hoch",
+    "Miffy und warf den Ball hoch in die",
+    516,
+    524,
+    5.28,
+    9
+   ],
+   [
+    "spielen",
+    "\"Kann Melanie mit mir draußen spielen?\",",
+    853,
+    858,
+    5.42,
+    8
+   ],
+   [
+    "arme",
+    "Arme Miffy, sagte ihre Mutter. Ich werde",
+    406,
+    412,
+    4.74,
+    3
+   ],
+   [
+    "wind",
+    "Wind pustete den Ball wieder aus dem",
+    586,
+    591,
+    4.69,
+    3
+   ],
+   [
+    "flog",
+    "Poppy warf den Ball. Er flog hoch,",
+    557,
+    564,
+    4.66,
+    3
+   ],
+   [
+    "steigen",
+    "Ich lasse meinen Drachen steigen. Miffy holte ihren Drachen mit den",
+    936,
+    947,
+    4.6,
+    3
+   ],
+   [
+    "nah",
+    "ganz nah bei deinem Teddybär. Natürlich kann Miffy kommen,",
+    413,
+    423,
+    4.55,
+    3
+   ],
+   [
+    "dinge",
+    "Dinge, die sie tun konnte, dass Miffy",
+    32,
+    39,
+    4.49,
+    3
    ],
    [
     "melanie",
@@ -46668,6 +46885,78 @@
     6
    ],
    [
+    "backst",
+    "Großmutter. Ob du einen Kuchen backst",
+    54,
+    59,
+    4.06,
+    5
+   ],
+   [
+    "werkzeuge",
+    "Du hast so viele schöne Werkzeuge,",
+    2,
+    8,
+    4.07,
+    4
+   ],
+   [
+    "drachen",
+    "Ich lasse meinen Drachen steigen. Miffy holte ihren Drachen mit den",
+    936,
+    947,
+    3.94,
+    4
+   ],
+   [
+    "ofen",
+    "in den heißen Ofen. Jetzt war es Zeit, die Schachtel für den",
+    145,
+    154,
+    4.12,
+    3
+   ],
+   [
+    "oje",
+    "\"Oje, was ist passiert?\" sagte Miffy.",
+    261,
+    268,
+    3.31,
+    2
+   ],
+   [
+    "säge",
+    "zu, wenn er mit der Säge arbeitete.",
+    180,
+    188,
+    3.21,
+    2
+   ],
+   [
+    "zutaten",
+    "sie wirklich von allen Zutaten die richtige Menge hatte.",
+    121,
+    129,
+    3.15,
+    2
+   ],
+   [
+    "lineal",
+    "Sie nahm Großmutters Lineal, um die Form",
+    140,
+    146,
+    3.01,
+    2
+   ],
+   [
+    "blühten",
+    "blühten bunte Blumen. Miffy dachte: \"Das wird ein besonders",
+    758,
+    766,
+    3.59,
+    1
+   ],
+   [
     "ängstlich",
     "helfen, fragte Miffy ängstlich. Das hoffe ich, sagte Tante Alice.",
     366,
@@ -46676,12 +46965,12 @@
     1
    ],
    [
-    "leckeren",
-    "man einen leckeren Kuchen backte oder",
-    234,
-    240,
-    3.58,
-    1
+    "holz",
+    "eine Schachtel aus Holz, in die ich den",
+    68,
+    74,
+    2.43,
+    3
    ],
    [
     "melanies",
@@ -46692,25 +46981,50 @@
     3
    ],
    [
-    "guckte",
-    "Miffy guckte dem Großvater gerne zu, wenn er mit der Säge arbeitete.",
-    178,
-    188,
-    2.87,
+    "zettel",
+    "dass an der Tür ein Zettel hing.",
+    812,
+    818,
+    2.85,
+    2
+   ],
+   [
+    "spass",
+    "",
+    0,
+    0,
+    2.84,
+    2
+   ],
+   [
+    "zusammenfügen",
+    "immer verschiedene Dinge zusammenfügen. Ich weiß, was ich tue, sagte Miffy. Ich",
+    59,
+    69,
+    2.83,
+    2
+   ],
+   [
+    "fuss",
+    "",
+    0,
+    0,
+    2.63,
     2
    ]
   ],
+  "kxv": 2,
+  "voc": 0.14452473596442467,
+  "vocv": 2,
   "tx": "Du hast so viele schöne Werkzeuge, Großvater, sagte Miffy. In der Werkstatt von Miffys Großvater gab es Hämmer und Sägen und viele andere Werkzeuge. Kannst du mir zeigen, wie man mit den Werkzeugen etwas bauen kann, fragte Miffy. Die Großmutter war erstaunt. Ich dachte, ich könnte dir heute beibringen, wie man einen Kuchen backt, sagte sie. Bei den Großeltern gab es immer so viele Dinge, die sie tun konnte, dass Miffy nicht wusste, womit sie anfangen sollte. Viele kleine Mädchen möchten gerne lernen, wie man näht oder kocht, sagte der Großvater. Aber sie können auch lernen, was man mit … Hause als Geschenk für meine Eltern, sagte Miffy. Miffy ging mit ihrer Großmutter in die Küche und stellte alles zusammen, was sie zum Kuchenbacken brauchen würden. Zuerst müssen wir die richtige Menge Mehl abwiegen und sie durch ein Sieb in die Schüssel geben, sagte die Großmutter. Dann brauchen wir Eier, Milch, Zucker und Kakao. Auch in der richtigen Menge. Das rühren wir dann alles zusammen. Miffy nahm besondere Messbecher, damit sie wirklich von allen Zutaten die richtige Menge hatte. Es stand alles in Großmutters Kochbuch. Als sie alle Zutaten miteinander vermischt hatten, war der … konnte, wenn Großvater es durchsägte. Das machte sie mit so vielen Brettern, wie sie brauchten. Miffy guckte dem Großvater gerne zu, wenn er mit der Säge arbeitete. Hin und her, hin und her, bis das Holz ganz durchgesägt war. Jetzt hatten sie Bretter für den Boden der Schachtel, für den Deckel und für die vier Seiten. Miffy nahm einen Hammer und Nägel und der Großvater half ihr, alle Teile zusammenzunageln. Als die Schachtel gerade fertig war, kam ein köstlicher Duft aus der Küche. \"Der Kuchen ist fertig\", rief Miffys Großmutter. Er war jetzt lange genug im Ofen. Es war ein herrlicher … Sein Arm hing nur noch an einem Faden. \"Oje, was ist passiert?\" sagte Miffy. \"Du siehst gar nicht gut aus, kleiner Teddy. Ich muss dich zum Doktor bringen.\" \"Gibt es einen Doktor für Teddybären?\" fragte sie ihre Mutter. \"Ja\", sagte die Mutter. \"Der beste Teddybär-Doktor ist deine Tante Alice.\" Gleich nach dem Frühstück packte Miffy ihren Teddy vorsichtig in ein Tuch und setzte ihn in den Korb an ihrem Roller, um ihn zu Tante Alice zu bringen. Sie fuhr so schnell sie konnte den Hügel hinauf zu Tante Alice' Haus. \"Kannst du dir bitte meinen Teddy ansehen?\" fragte Miffy. \"Mutter sagt, du bist … meinem Teddybärkrankenhaus bleiben, damit ich sehen kann, ob es ihm wirklich besser geht. Miffy war traurig, dass sie ihren Teddy verlassen sollte, wenn es auch nur für eine Nacht war. Aber es musste sein. Als sie wieder zu Hause war, konnte Miffy vor lauter Traurigkeit fast nichts essen. Ich glaube, ich kann ohne meinen Teddy überhaupt nicht schlafen, sagte sie. Arme Miffy, sagte ihre Mutter. Ich werde Tante Alice anrufen und fragen, ob du bei ihr schlafen kannst. Dann bist du ganz nah bei deinem Teddybär. Natürlich kann Miffy kommen, sagte Tante Alice. Ich habe den Teddy wieder … war sehr glücklich, dass ihr Teddy wieder gesund und munter war. Eines Tages spielten Miffy und ihre Freundinnen mit dem Ball. \"Wollen wir mal sehen, wer von uns den Ball am höchsten werfen kann?\", fragte Miffy und warf den Ball hoch in die Luft. Dann war Melanie dran. Und sie warf den Ball noch höher. Und auch Aggie warf den Ball. Aber nicht ganz so hoch. Da kam Poppy Pig vorbei. \"Hallo, ihr drei\", sagte sie. \"Ich kann sehr gut werfen. Darf ich es mal versuchen?\" \"Bitte\", sagten die Mädchen. \"Aber ich glaube nicht, dass du den Ball höher werfen kannst als wir\", sagte Aggie. Poppy warf den … nein\", sagte Poppy, \"jetzt liegt euer Ball im Wasser und ich kann nicht schwimmen.\" Da sahen sie Miffys Vater kommen. \"Ich helfe euch\", sagte er. \"Ich hole den Ball aus dem Teich und dann können wir ein Spiel machen und sehen, wer den Ball mit dem Fuß am weitesten wegschießen kann.\" Miffys Vater stieg in ein Boot, ruderte zur Mitte des Teiches und holte den Ball aus dem Wasser. \"Aggie, zeig mal, wie weit du den Ball schießen kannst\", sagte der Vater. Dann versuchte es Melanie. \"Sieh mal an\", sagte Miffys Vater, \"das war schon sehr gut und jetzt ist Miffy dran.\" \"Gut, Kinder\", sagte der … \"Wenigstens der Ball ist pünktlich zum Essen gekommen. Jetzt möchte ich gerne sehen, wer von euch als Erster am Tisch ist.\" Es war ein schöner Tag. Die Sonne schien, die Vögel sangen und überall blühten bunte Blumen. Miffy dachte: \"Das wird ein besonders schöner Tag.\" \"Mutter\", sagte sie, \"es ist so schön heute. Darf ich Poppy Pig besuchen?\" \"Ja, Miffy, aber es ist ein weiter Weg und dein Roller ist kaputt. Du musst zu Fuß gehen.\" Es war wirklich ein weiter Weg und Miffy war froh, als sie endlich bei Poppy ankam. Sie wusste, dass Poppy immer ein paar leckere Kekse im Haus hatte. Als sie … fragte Miffy. \"Oh, es tut mir so leid, Miffy\", sagte Melanies Mutter. \"Melanie liegt im Bett. Sie hat eine Erkältung und kann leider heute nicht mit dir draußen spielen.\" \"Ich weiß\", dachte Miffy. \"Ich hole meinen Ball und dann spiele ich mit Schnuffi.\" Sie ging zu ihrem Schrank und holte ihren großen, bunten Ball. \"Schnuffi findet es toll, hinter dem Ball her zu rennen\", dachte sie. Sie lief so schnell sie konnte, um Schnuffi abzuholen. Sie freute sich darauf, mit dem kleinen Hund zu spielen. Aber als sie dort ankam, sah sie, dass Schnuffi tief und fest schlief. Neben ihrem leeren … hielt die Schnur ganz fest und lief über die Wiese. Sie lief immer schneller, aber der Drachen hüpfte nur über den Boden. Es wehte kein Wind. Und ohne Wind kann kein Drachen in die Luft steigen. Miffy hörte auf zu laufen. Das sollte so ein schöner Tag werden, dachte sie. Aber alles geht schief. Ich werde einfach wieder nach Hause gehen. Zu Hause nahm sie ihr Lieblingsbuch aus dem Regal. Das ist etwas worüber man sich immer freuen kann. Ein schönes Buch. Miffy lächelte, als sie die lustige Geschichte las. Das macht auch alleine Spaß, dachte sie. Jetzt ist es doch noch ein schöner Tag geworden.",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.1378299120234604,
-  "vocv": 2
+  "src": "auto"
  },
  "AR1Umc8Wsrc": {
   "channel": "Caillou Deutsch",
   "lang": "de",
-  "checked": "2026-11-24T20:48:20+00:00",
+  "checked": "2026-12-01T20:44:09+00:00",
   "title": "Caillou hilft Opa | Cartoons voor kinderen | Caillou auf Deutsch",
   "duration": 3466,
   "published": "20260719",
@@ -46724,28 +47038,20 @@
   "tokens": 5660,
   "kw": [
    [
-    "hallo",
-    "Hallo Opi. Hallo Paps. Hallo ihr beiden. Seht euch nur mal den",
-    26,
-    35,
-    5.06,
-    29
+    "wollte",
+    "Großeltern zu kommen, denn er wollte mit",
+    8,
+    14,
+    5.71,
+    54
    ],
    [
-    "hast",
-    "Na klar, hier hast du ihn.",
-    123,
-    128,
-    5.75,
-    22
-   ],
-   [
-    "glaube",
-    "glaube, du wirst es bald wissen.",
-    454,
-    460,
-    5.39,
-    21
+    "sehen",
+    "nämlich was sehr spannendes zu sehen.",
+    183,
+    189,
+    5.69,
+    45
    ],
    [
     "spielen",
@@ -46753,39 +47059,47 @@
     284,
     290,
     5.42,
-    20
+    38
+   ],
+   [
+    "muss",
+    "Danke sehr. Ich muss in den Garten und",
+    352,
+    357,
+    5.78,
+    30
+   ],
+   [
+    "mag",
+    "Was ist denn dein Fisch? Ich mag gern",
+    473,
+    481,
+    4.7,
+    34
    ],
    [
     "guck",
     "Papi, komm mal, guck, was ich gemacht",
     135,
     139,
-    4.37,
-    15
+    4.48,
+    16
    ],
    [
-    "karten",
-    "Taddy, weißt du, wo meine Karten sind?",
-    3062,
-    3068,
-    4.74,
-    8
+    "pferd",
+    "Pferd, Papi. Das ist ein Pony. Pferde sind noch sehr",
+    2770,
+    2778,
+    4.43,
+    12
    ],
    [
-    "sieh",
-    "Sieh mal. Ja, prima. Schaufel weiter.",
-    66,
-    73,
-    4.23,
-    8
-   ],
-   [
-    "ball",
-    "Ball. Wo bist du?",
-    2154,
-    2163,
-    4.64,
-    6
+    "danke",
+    "Danke sehr. Ich muss in den Garten und",
+    352,
+    357,
+    4.2,
+    12
    ],
    [
     "mami",
@@ -46796,14 +47110,6 @@
     40
    ],
    [
-    "elefanten",
-    "Und heute sehen wir uns Elefanten im Zoo",
-    1019,
-    1023,
-    3.88,
-    11
-   ],
-   [
     "kaninchen",
     "Mami, Mami, ein Kaninchen. Draußen ist",
     1955,
@@ -46812,12 +47118,20 @@
     10
    ],
    [
-    "lucky",
-    "Lucky. Na komm schon, wir begrüßen es",
-    2842,
-    2849,
-    3.75,
-    6
+    "geräusch",
+    "Jetzt konnte K das quietschende Geräusch",
+    903,
+    908,
+    3.93,
+    8
+   ],
+   [
+    "liste",
+    "Ich schreibe eine Liste von allen",
+    1435,
+    1440,
+    4.09,
+    7
    ],
    [
     "papi",
@@ -46825,7 +47139,7 @@
     3,
     11,
     3.27,
-    44
+    48
    ],
    [
     "rosi",
@@ -46833,6 +47147,14 @@
     331,
     339,
     3.09,
+    15
+   ],
+   [
+    "karotten",
+    "Karotten aus dem Garten holt? Daraus",
+    1864,
+    1869,
+    3.01,
     15
    ],
    [
@@ -46844,14 +47166,6 @@
     14
    ],
    [
-    "bagger",
-    "ein Bagger. Diese mächtigen Bagger faszinierten",
-    227,
-    234,
-    3.46,
-    12
-   ],
-   [
     "rosy",
     "Hey, sieh mal Rosy. K ist ein riesiger",
     294,
@@ -46860,12 +47174,20 @@
     37
    ],
    [
-    "kau",
-    "Schlittschuh laufen? Kau K? Kayu konnte",
-    178,
-    184,
-    2.96,
-    13
+    "spass",
+    "",
+    0,
+    0,
+    2.84,
+    12
+   ],
+   [
+    "bagger",
+    "ein Bagger. Diese mächtigen Bagger faszinierten",
+    227,
+    234,
+    2.57,
+    12
    ],
    [
     "spieldose",
@@ -46874,32 +47196,96 @@
     3295,
     2.07,
     11
-   ],
-   [
-    "hinkel",
-    "Ist das ihr Kaninchen, Mr. Hinkel?",
-    2012,
-    2018,
-    2.52,
-    7
    ]
   ],
   "kx": [
    [
-    "wollte",
-    "Großeltern zu kommen, denn er wollte mit",
-    8,
-    14,
-    5.5,
-    19
+    "komm",
+    "Papi, komm mal, guck, was ich gemacht",
+    135,
+    139,
+    5.71,
+    30
    ],
    [
-    "konnte",
-    "Schnee tragen war. Außerdem konnte man",
-    130,
-    136,
-    5.64,
-    18
+    "hallo",
+    "Hallo Opi. Hallo Paps. Hallo ihr beiden. Seht euch nur mal den",
+    26,
+    35,
+    5.06,
+    29
+   ],
+   [
+    "gehen",
+    "laufen gehen. Wir sind gleich da.",
+    13,
+    20,
+    5.65,
+    27
+   ],
+   [
+    "glaube",
+    "glaube, du wirst es bald wissen.",
+    454,
+    460,
+    5.12,
+    25
+   ],
+   [
+    "fand",
+    "Kaju fand, dass der Blumentopf prima zum",
+    128,
+    133,
+    5.6,
+    21
+   ],
+   [
+    "gross",
+    "",
+    0,
+    0,
+    5.21,
+    20
+   ],
+   [
+    "tiere",
+    "Nein, Eichhörnchen sind wilde Tiere, die",
+    435,
+    440,
+    4.61,
+    10
+   ],
+   [
+    "bitte",
+    "Bitte. Bitte, Mami.",
+    219,
+    225,
+    4.51,
+    9
+   ],
+   [
+    "karten",
+    "Taddy, weißt du, wo meine Karten sind?",
+    3062,
+    3068,
+    4.74,
+    8
+   ],
+   [
+    "tanzen",
+    "Soll ich dir das Tanzen beibringen? Ja,",
+    694,
+    700,
+    4.4,
+    8
+   ],
+   [
+    "passt",
+    "passt. Der Schneepflug.",
+    854,
+    862,
+    4.64,
+    7
    ],
    [
     "milch",
@@ -46910,36 +47296,76 @@
     6
    ],
    [
-    "überraschung",
-    "hatte nämlich noch eine Überraschung vor.",
-    547,
-    554,
-    4.44,
+    "lucky",
+    "Lucky. Na komm schon, wir begrüßen es",
+    2842,
+    2849,
+    3.75,
     6
    ],
    [
-    "meins",
-    "Meins. Oh.",
-    1807,
-    1817,
-    4.0,
+    "riesigen",
+    "unbedingt auch so einen riesigen Bagger",
+    237,
+    242,
+    4.04,
     5
    ],
    [
-    "geräusch",
-    "Jetzt konnte K das quietschende Geräusch",
-    903,
-    908,
-    3.93,
+    "haustier",
+    "Sie hat ein neues Haustier und hat uns",
+    398,
+    402,
+    3.6,
     5
    ],
    [
-    "karotten",
-    "Karotten aus dem Garten holt? Daraus",
-    1864,
-    1869,
-    3.42,
-    12
+    "kai",
+    "ich bin nicht Kai, ich bin ein Bagger.",
+    277,
+    285,
+    4.1,
+    4
+   ],
+   [
+    "schuhe",
+    "seine Schuhe an. Schuhe?",
+    2892,
+    2898,
+    4.06,
+    4
+   ],
+   [
+    "johnny",
+    "weißt du, mein Freund Johnny lebt auf",
+    2645,
+    2650,
+    3.96,
+    4
+   ],
+   [
+    "elefanten",
+    "Und heute sehen wir uns Elefanten im Zoo",
+    1019,
+    1023,
+    3.53,
+    13
+   ],
+   [
+    "kau",
+    "Schlittschuh laufen? Kau K? Kayu konnte",
+    178,
+    184,
+    3.35,
+    13
+   ],
+   [
+    "arbeit",
+    "Das stimmt. Also ran an die Arbeit. Und",
+    39,
+    43,
+    3.16,
+    11
    ],
    [
     "dinosaurier",
@@ -46947,6 +47373,30 @@
     449,
     458,
     3.57,
+    7
+   ],
+   [
+    "cowboy",
+    "Ist er ein Cowboy? Aber klar doch.",
+    2651,
+    2657,
+    3.38,
+    7
+   ],
+   [
+    "omi",
+    "Kayu war sehr enttäuscht. Omi hatte",
+    618,
+    623,
+    3.33,
+    7
+   ],
+   [
+    "hinkel",
+    "Ist das ihr Kaninchen, Mr. Hinkel?",
+    2012,
+    2018,
+    2.52,
     7
    ],
    [
@@ -46964,14 +47414,39 @@
     2083,
     2.08,
     6
+   ],
+   [
+    "bie",
+    "Bie bie ",
+    820,
+    828,
+    2.81,
+    5
+   ],
+   [
+    "clementine",
+    "das war gerade Clementine am Telefon.",
+    396,
+    400,
+    2.79,
+    5
+   ],
+   [
+    "pferdchen",
+    "Ja. H, mein Pferdchen. H. Ah, schneller.",
+    2632,
+    2640,
+    2.66,
+    4
    ]
   ],
+  "kxv": 2,
+  "voc": 0.15141342756183745,
+  "vocv": 2,
   "tx": "Ist es noch weit? Papi? Kaju war ungeduldig, endlich zu seinen Großeltern zu kommen, denn er wollte mit seinem Vater und seinem Opa Schlitt zu laufen gehen. Wir sind gleich da. Warum versuchst du nicht in meinen Fußspuren zu laufen? Hallo Opi. Hallo Paps. Hallo ihr beiden. Seht euch nur mal den vielen Schnee an. Wenn wir mit meinem Wagen zur Schlittschuhn fahren wollen, müssen wir erstmal die Ausfahrt freischaufeln. Das stimmt. Also ran an die Arbeit. Und wie sieht es mit dir aus? Kaju sah, wie hoch der Schnee war. Natürlich wollte er helfen. Gut, je mehr Hilfe wir haben, desto eher werden … gar nicht erwarten, bis es endlich losging. Gute Arbeit, Kayu. Danke. Toll, ihr seid ja schon beiner fertig. K war glücklich. Das war genau die richtige Arbeit für einen Bugger und es gab noch so viel zu tun. Fliegu, das war gerade Clementine am Telefon. Sie hat ein neues Haustier und hat uns eingeladen, es anzusehen. Wollen wir hingehen? Aha. Kaju konnte es gar nicht erwarten mit Clementines Haustier zu spielen. Ich weiß, Clementine hat keine Katze gekriegt. Rat doch mal, was es ist. K hatte einen Kater. Gilbert. Was für Haustiere gab es sonst noch? Ein Hund? Das ist richtig. Ein Hund ist … Preis gewinnen. Dieses Stück war eines unserer Lieblingslieder. Guck mal, Omi, guck mal, ich tanze. Das ist gut. Kaju, hier, komm und nimm meine Hände. Das Wichtigste beim Tanzen ist genau hinhören und im Takt bleiben. Siehst du noch mal? Kaju fand es toll mit seiner Oma zu tanzen. Es machte ihm riesigen Spaß. Pass mal auf, Omi. Hey, du hast dir einen neuen Tanz erfunden. Weil du so ein ausgezeichneter Tänzer bist, gewinnst du hiermit den ersten Preis. Hallo, wir sind im Wohnzimmer, Schatz. Hallo, ihr zwei. Sieht so aus, als ob hier jemand eine Tanzstunde bekommt. Omi hat mir das … dir einen Tipp geben. Es hat Federn. Ein Vogel? Stimmt, ein Papagei. Kaju fand den Papagei sehr schön, aber trotzdem wollte er schnell weiter. Er wollte die Elefanten sehen. Elefanten? Welchen Weg sollen wir gehen? Diesen Weg. Du hast recht. Hier entlang. Da ein Affe. Magst du den? Die Affen waren wirklich sehr lustig, aber Kaju wollte weitergehen, um die großen Elefanten zu sehen. Sieh mal, Mami, was ist denn das? Das ist ein Nilpferd, Ku. Das Nilpferd war sehr beeindruckend. Das war wirklich ein großes Tier. Wow, das ist wirklich groß. Aber die Elefanten sind noch viel größer. Los, gehen … für dich, Kaju. Hier hast du deinen ganz persönlichen Becher. Stell dir einfach vor, es ist Kaffee drin. Danke sehr, Mami. Kaju liebte es genau dasselbe wie sein Papi zu machen. Oh, oh, schon so spät. Jetzt muss ich aber loslegen, Papi. Halt, lass mich noch mal kurz einen Blick auf die Liste werfen. Hm, dies herrichten und das. Ah, da muss ich noch etwas ergänzen. Mittagessen machen. So, jetzt kannst du die Liste Papi geben. Kau ja gut. Wiedersehen. Wiedersehen, mein Hase. Wir sind bald wieder da. Alles klar. Nicht Gilbert. Gib das sofort wieder her. Hier. Schau mal, Gilbert. Ist alles in … wusste, dass die hier schon reif war. Ja, die hier. Jetzt war Rosy an der Reihe, sich ihre Häschenkarotte zu holen. Ganz doll ziehen. Nicht Rosi. Mami muss sie doch zuerst waschen. Weil heute so ein schöner Tag war, hatte Mami beschlossen, draußen im Garten zum Mittag zu essen. Hey, ihr zwei müsst euch erst die Hände waschen, bevor gegessen wird. Ab mit euch. Kaju konnte die häschenkarotten nirgendwo finden. Er grübelte, was wohl mit ihnen geschehen war. Weg! Sie sind auf einmal weg! Das finde ich sehr merkwürdig. Das ist gerade zu geheimnisvoll. Der Fall der verschwundenen Karotten. Ich … Dach auf die Hütte tun und dann werden wir es alle suchen. Da ist es ja. So, fertig. Hoffentlich mögen sie ihre Hütte. Komm her, Mimi. Kommt her, meine Babys. Gefällt sie dir? Das ist ja ein tolles Haus. Ich finde es prima. Ich glaube, sie mögen es auch. Mr. Hinkel, die wollen jetzt alle schlafen und ich glaube, dich mögen sie auch. Wir schauen heute bei Papis Baseballspiel zu. Mami, Papi, ich bin fertig. Ist ja gut, ist ja gut. Wir sind auch fertig. Rosi auch fertig. Du hast ja auf deinem Hemd einen Tiger. Ja, natürlich, weil sich meine Mannschaft die Tiger nennt. Auf zum Spiel. Kayu war … sieht ja wieder wie neu aus. Und hier habe ich einen ganz besonderen Preis für meine beiden Super Bowlingpieler und du bekommst ihn auch noch dafür, dass du deiner kleinen Schwester gezeigt hast, wie man es spielt. K war sehr stolz auf seinen Preis. Oh, vielen Dank, Omi. Hallo. Hallo, Mami. Wir haben Bowling gespielt. Mami, schau Bowling. Wer hat euch denn gezeigt, wie das geht? Bi hat es mir gezeigt und ich habe es dann Rosi gezeigt. Ja. H, mein Pferdchen. H. Ah, schneller. Kau wo bist du hier? Papi, weißt du, mein Freund Johnny lebt auf einer Ranch mit sehr vielen Pferden. Möchtest du ihn … der Kutscherpi. Und jetzt siehst du wie ein richtiger Cowboy aus. Jippi! Hoffentlich hat's dir gefallen. Hier hast du noch ein Andenken. Toll. Danke sehr. Tschüss Partner. Tschüss, Partner. Tschüss, Lucky. Mein Pferdchen. Hier, jetzt bekommst du eine Karotte. Ja. Ja, nur ein Zebra. Taddy, weißt du, wo meine Karten sind? Auf Wiederhören. Papi, wo sind meine Karten? Vielleicht spielt Rosy gerade damit. Da ist eine. Der Löwe. Lass mich die Schachtel zumachen. K war enttäuscht. Er wollte doch so gern mit seinen Karten spielen. Hey, suchst du vielleicht deine Karten? Ich glaube, ich weiß, wo … damit? Kte aber keine Lust mit Rosy abzuwechseln. Er wollte mit der Spieldose und den Bären spielen. Wen haben wir denn hier? Oh, Piraten. Habt ihr einen Schatz gefunden? Ja, hier die Spieldose. Und der Piratenbär bewacht sie. Na schön. Cou und Rosy hatten sich geeinigt, gemeinsam Piraten zu spielen. Papi, mein Papi zeigt mir oft, wie man tolle Sachen machen kann und ich laufe jetzt gern mit ihm. Schlu, am Anfang fand ich das irre schwer. Manchmal albert Papi rum wie ein Clown. Er kümmert sich immer ganz toll um uns alle. Wenn ich groß bin, will ich ganz genauso sein wie mein Pappi.",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.1355275895450145,
-  "vocv": 2
+  "src": "auto"
  },
  "VkjLbttjfvs": {
   "channel": "German Stories for Beginners",
@@ -53265,7 +53740,7 @@
  "vzOxaTkd3Vs": {
   "channel": "Deutsch mit Lari",
   "lang": "de",
-  "checked": "2026-11-24T22:58:28+00:00",
+  "checked": "2026-12-01T20:47:22+00:00",
   "title": "German Learning Vlog for Beginners |  Bus Ride, Home Visit & Garden Vocab  (COMPREHENSIBLE INPUT)",
   "duration": 705,
   "published": "20250505",
@@ -53279,27 +53754,19 @@
   "tokens": 842,
   "kw": [
    [
-    "meinen",
-    "Jetzt packe ich meinen Laptop aus und bereite",
-    87,
-    92,
-    5.52,
-    15
+    "deinen",
+    "auch bei deinen Eltern oder bei anderen",
+    241,
+    246,
+    5.46,
+    9
    ],
    [
-    "eltern",
-    "Ich bin jetzt bei meinen Eltern angekommen.",
-    200,
-    205,
-    5.26,
-    7
-   ],
-   [
-    "meiner",
-    "Ich bin im Haus meiner Eltern.",
-    204,
-    208,
-    5.57,
+    "komm",
+    "Komm mit! Das ist der Busbahnhof.",
+    12,
+    18,
+    5.71,
     4
    ],
    [
@@ -53311,11 +53778,19 @@
     4
    ],
    [
-    "baum",
-    "Ich hocke (hocken) hier vor einem Baum.",
-    552,
-    559,
-    4.62,
+    "rot",
+    "Dann sind sie rot und schmecken süß.",
+    588,
+    592,
+    4.93,
+    4
+   ],
+   [
+    "befindet",
+    "Und in der Laptop-Tasche befindet sich",
+    354,
+    359,
+    4.72,
     3
    ],
    [
@@ -53327,19 +53802,19 @@
     3
    ],
    [
+    "packe",
+    "Jetzt packe ich meinen Laptop aus und bereite",
+    87,
+    92,
+    4.23,
+    3
+   ],
+   [
     "rücken",
     "Den Rucksack trage ich am Rücken.",
     380,
     386,
     4.79,
-    2
-   ],
-   [
-    "farbe",
-    "Feuchtigkeitscreme mit Farbe und weitere Kosmetikartikel.",
-    423,
-    432,
-    4.73,
     2
    ],
    [
@@ -53379,15 +53854,15 @@
     "Das sind Kirschen. Das ist ein Kirschbaum.",
     574,
     580,
-    3.34,
+    3.19,
     4
    ],
    [
-    "packe",
-    "Jetzt packe ich meinen Laptop aus und bereite",
-    87,
-    92,
-    3.36,
+    "sonne",
+    "also genieße ich die Sonne noch ein bisschen",
+    668,
+    672,
+    3.51,
     3
    ],
    [
@@ -53399,12 +53874,20 @@
     3
    ],
    [
-    "schlichte",
-    "Ich schlichte die Sachen wieder in den Koffer.",
-    503,
-    508,
-    3.54,
-    2
+    "ahorn",
+    "Das hier ist ein roter Ahorn.",
+    608,
+    612,
+    3.19,
+    3
+   ],
+   [
+    "eltern",
+    "Ich bin jetzt bei meinen Eltern angekommen.",
+    200,
+    205,
+    2.53,
+    7
    ],
    [
     "akkusativ",
@@ -53412,14 +53895,6 @@
     524,
     533,
     2.91,
-    2
-   ],
-   [
-    "gemäht",
-    "Rasenmäher gemäht. Aber guck mal:",
-    649,
-    654,
-    2.88,
     2
    ],
    [
@@ -53441,6 +53916,14 @@
   ],
   "kx": [
    [
+    "sieht",
+    "Wie sieht das bei dir aus?",
+    229,
+    232,
+    5.69,
+    3
+   ],
+   [
     "paar",
     "Für meinen Kurzbesuch habe ich ein paar Dinge dabei.",
     339,
@@ -53449,12 +53932,44 @@
     3
    ],
    [
-    "kannst",
-    "kannst du auf Lingoda Flex sogar 35 % sparen.",
-    162,
-    168,
-    5.54,
+    "weitere",
+    "und weitere Kosmetikartikel. In meinem Koffer habe ich auch",
+    428,
+    438,
+    5.4,
     3
+   ],
+   [
+    "sachen",
+    "Ich schlichte die Sachen wieder in den Koffer.",
+    503,
+    508,
+    5.24,
+    3
+   ],
+   [
+    "dabei",
+    "habe ich meinen Koffer dabei. der Reisekoffer",
+    264,
+    270,
+    5.8,
+    2
+   ],
+   [
+    "muss",
+    "So ich muss gleich los also genieße ich die Sonne noch ein bisschen",
+    664,
+    672,
+    5.78,
+    2
+   ],
+   [
+    "farbe",
+    "Feuchtigkeitscreme mit Farbe und weitere Kosmetikartikel.",
+    423,
+    432,
+    4.73,
+    2
    ],
    [
     "bus",
@@ -53462,6 +53977,22 @@
     17,
     22,
     4.72,
+    2
+   ],
+   [
+    "öffne",
+    "Ich öffne den Koffer. Ich öffne den",
+    326,
+    332,
+    4.63,
+    2
+   ],
+   [
+    "geniesse",
+    "",
+    0,
+    0,
+    4.61,
     2
    ],
    [
@@ -53473,6 +54004,14 @@
     2
    ],
    [
+    "erfolg",
+    "Viel Erfolg und Spaß beim Deutschlernen!",
+    172,
+    175,
+    4.5,
+    2
+   ],
+   [
     "rucksack",
     "In meinem Koffer habe ich auch einen kleinen Rucksack.",
     373,
@@ -53481,11 +54020,51 @@
     3
    ],
    [
+    "spanisch",
+    "mit Lingoda nicht nur Spanisch zu lernen,",
+    147,
+    152,
+    4.19,
+    2
+   ],
+   [
+    "schiebe",
+    "Ich schiebe Ich schiebe den Teppich zur Seite.",
+    306,
+    313,
+    4.13,
+    2
+   ],
+   [
+    "angekommen",
+    "So, ich bin jetzt angekommen. Ich bin jetzt bei meinen Eltern angekommen.",
+    196,
+    205,
+    4.09,
+    2
+   ],
+   [
     "früchte",
     "Kennst du diese Früchte? Das sind Kirschen.",
     568,
     577,
-    4.16,
+    3.84,
+    2
+   ],
+   [
+    "übernachte",
+    "Ich übernachte hier bei meinen Eltern.",
+    225,
+    229,
+    3.74,
+    2
+   ],
+   [
+    "hocke",
+    "Ich hocke (hocken) hier vor einem Baum.",
+    552,
+    559,
+    3.41,
     2
    ],
    [
@@ -53497,11 +54076,35 @@
     2
    ],
    [
-    "schiebe",
-    "Ich schiebe Ich schiebe den Teppich zur Seite.",
-    306,
-    313,
-    3.31,
+    "busbahnhof",
+    "Ich bin am Busbahnhof. Heute fahre ich von München nach Graz.",
+    5,
+    13,
+    3.26,
+    2
+   ],
+   [
+    "rasenmäher",
+    "Rasenmäher gemäht. Aber guck mal:",
+    649,
+    654,
+    3.26,
+    2
+   ],
+   [
+    "gemäht",
+    "Rasenmäher gemäht. Aber guck mal:",
+    649,
+    654,
+    3.23,
+    2
+   ],
+   [
+    "dativ",
+    "Also im Koffer = Dativ Im Koffer befindet sich",
+    515,
+    522,
+    3.22,
     2
    ],
    [
@@ -53519,14 +54122,47 @@
     412,
     2.29,
     2
+   ],
+   [
+    "gähne",
+    "Ich gähne. Gute Nacht!",
+    181,
+    187,
+    2.95,
+    1
+   ],
+   [
+    "spass",
+    "",
+    0,
+    0,
+    2.84,
+    1
+   ],
+   [
+    "garten",
+    "den Garten Ich hocke (hocken) hier vor einem Baum.",
+    551,
+    559,
+    2.82,
+    1
+   ],
+   [
+    "muttersprachler",
+    "auf Muttersprachler-Niveau meine Sprachkenntnisse verbessern.",
+    121,
+    127,
+    2.82,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.13657957244655583,
+  "vocv": 2,
   "tx": "Hallo! Ich bin am Busbahnhof. Heute fahre ich von München nach Graz. Komm mit! Das ist der Busbahnhof. Der Bus steht an der Haltestelle. die Bushaltestelle Einige Fahrgäste stehen vor dem Bus und warten auf die Abfahrt. Ich sitze an einem Vierer-Tisch. Die Busfahrt dauert über 6 Stunden. Mir ist ein bisschen langweilig, also spiele ich mit meinem Handy. Ich lese und esse ein Brötchen. Es ist 23 Uhr 30 also fast Mitternacht. Ich bin noch nicht müde, also schaue ich, ob es ganz spontan eine interessante Spanischstunde auf Lingoda gibt. In 30 Minuten findet eine Konversationsstunde statt. Ich schau mir das Unterrichtsmaterial an und buche meine Lingodastunde. Jetzt packe ich meinen Laptop aus und bereite mich auf meinen Spanischunterricht vor. Ich verbinde meinen Laptop mit dem WLAN. Genau das liebe ich so sehr an Lingoda: die Flexibilität Denn mit Lingoda kann ich wo ich will und wann ich will an Live-Unterricht teilnehmen. Und mit ausgebildeten Lehrern auf Muttersprachler-Niveau meine Sprachkenntnisse verbessern. Meinen Wortschatz die Grammatik das Leseverstehen und natürlich das Sprechen. Heute kommt meine Spanischlehrerin aus Kolumbien. Sie heißt Maria. Sie ist nett und richtig lustig. Ich finde es toll, mit Lingoda nicht nur Spanisch zu lernen, sondern direkt auch die regionalen Varianten der spanischen Sprache kennenzulernen. Und bis zum 02.06 kannst du auf Lingoda Flex sogar 35 % sparen. Nutze dafür meinen Code: LARI35 Viel Erfolg und Spaß beim Deutschlernen! Ich bin jetzt müde und schlafe ein wenig. Ich gähne. Gute Nacht! So, ich bin jetzt angekommen. Ich bin jetzt bei meinen Eltern angekommen. Ich bin im Haus meiner Eltern. Ich bin nur kurz hier in Graz. Nur für einen Tag, weil ich ich hier einen Termin habe. Und immer wenn ich hier bin in meiner Heimatstadt, bin ich bei meinen Eltern. Ich übernachte hier bei meinen Eltern. Wie sieht das bei dir aus? Wohnst du in derselben Stadt wie deine Eltern? .. wie deine Familie? Übernachtest du bei einem Heimatbesuch auch bei deinen Eltern oder bei anderen Familienmitgliedern? Wie bei deinem Bruder, deiner Schwester (=bei deinen Geschwistern) bei deiner Tante deinem Onkel oder vielleicht sogar bei deinen Großeltern? Obwohl ich nur für eine Nacht hier bin, habe ich meinen Koffer dabei. der Reisekoffer der kleine Koffer der Handgepäckskoffer Und den packe ich jetzt erstmal aus. auspacken Ich packe meinen Koffer aus. Doch zuerst ziehe ich meine Jacke aus. ausziehen der Teppich der weiße Teppich Ich schiebe Ich schiebe den Teppich zur Seite. der Koffer der Handgepäckskoffer Ich lege den Koffer auf den Boden. Ich öffne den Koffer. Ich öffne den Reißverschluss. der Reißverschluss Für meinen Kurzbesuch habe ich ein paar Dinge dabei. Im Koffer habe ich meinen Laptop. die Laptop-Tasche Und in der Laptop-Tasche befindet sich mein Laptop mein Federmäppchen ein Kalender und ein Notizbuch. In meinem Koffer habe ich auch einen kleinen Rucksack. Den Rucksack trage ich am Rücken. der Rücken und der Rucksack Im Koffer habe ich auch meine Kosmetiktasche. Und in meiner Kosmetiktasche habe ich Kosmetikartikel wie meinen Kontaktlinsenbehälter, (der Behälter für Kontaktlinsen) Gesichtscreme eine getönte Tagescreme also Feuchtigkeitscreme mit Farbe und weitere Kosmetikartikel. In meinem Koffer habe ich auch ein weiteres Paar Schuhe. In diesem Fach habe ich meinen Pyjama und Unterwäsche und im großen Fach habe ich noch weitere Kleidung. Wie zum Beispiel eine Strickjacke die Strickjacke einen Pullover der Pullover ein schwarzes Kleid und einen langen Stoffmantel. Ich persönlich nehme meistens (fast immer) zu viel Kleidung mit. Besonders bei kurzen Reisen. Wie sieht das bei dir aus? Nimmst du immer zu viel zu wenig oder genau passend Kleidung mit? Ich schlichte die Sachen wieder in den Koffer. Hast du den Unterschied erkannt? Also im Koffer = Dativ Im Koffer befindet sich und Ich schlichte die Sachen in den Koffer = Akkusativ Wo befinden sich die Dinge? = im Koffer Wo? = Dativ und wohin gebe ich die Sachen? Wohin = Akkusativ Und jetzt genieße ich noch ein bisschen meinen Lieblingsbereich des Hauses. Komm mit! den Garten Ich hocke (hocken) hier vor einem Baum. Kannst du erkennen was für ein Baum das ist? Kennst du diese Früchte? Das sind Kirschen. Das ist ein Kirschbaum. Die Kirschen sind jetzt noch grün. In ein paar Wochen werden diese Früchte reif. Dann sind sie rot und schmecken süß. Magst du Kirschen? Ich liebe Kirschen! Und das hier ist kein Baum sondern ein Strauch. Kennst du diesen Strauch? Das hier ist ein roter Ahorn. das Ahornblatt Die Farbe des Ahorns ist rot. Also ein roter Ahorn. Der Kirschbaum hat einen Stamm. der Baumstamm Der Strauch hingegen hat mehrere Stämme die aus dem Erdboden kommen. Und das hier ist die Wiese die Wiese oder der Rasen. Der Rasen wird regelmäßig mit einem Rasenmäher gemäht. Aber guck mal: der Rasen meiner Eltern wird von einem Rasenmäher- Roboter gemäht. Kannst du ihn sehen? So ich muss gleich los also genieße ich die Sonne noch ein bisschen und setze mich auf den Gartenstuhl. der Gartenstuhl Ich sonne mich. In der Sonne wurde es mir ein bisschen zu heiß. Ich gehe also in den Schatten. Genug entspannt. Ich muss los. Ich wünsche dir viel Erfolg beim Deutschlernen. Bis zum nächsten Mal.",
   "gist": "w",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.13657957244655583,
-  "vocv": 2
+  "src": "cc"
  },
  "Sg-axpdYW_k": {
   "channel": "Peppa Pig Deutsch - Offizieller Kanal",
@@ -58310,7 +58946,7 @@
  "-wOeNTlS01Y": {
   "channel": "Chill German",
   "lang": "de",
-  "checked": "2026-11-25T01:07:48+00:00",
+  "checked": "2026-12-01T20:33:36+00:00",
   "title": "Real-life German Comprehensible Input A2 / Deutsch Hörverstehen ohne Untertitel",
   "duration": 771,
   "published": "20260523",
@@ -58329,6 +58965,14 @@
     116,
     131,
     5.02,
+    22
+   ],
+   [
+    "sehen",
+    "sind Palina und ich zu sehen.",
+    119,
+    131,
+    5.69,
     13
    ],
    [
@@ -58337,14 +58981,6 @@
     197,
     206,
     5.78,
-    11
-   ],
-   [
-    "sehen",
-    "sind Palina und ich zu sehen.",
-    119,
-    131,
-    5.69,
     11
    ],
    [
@@ -58364,6 +59000,14 @@
     7
    ],
    [
+    "möchtet",
+    "unterstützen möchtet, dann bekommt ihr dort auch",
+    195,
+    203,
+    4.7,
+    6
+   ],
+   [
     "benutzen",
     "Palina und ich benutzen sehr gerne eine",
     28,
@@ -58380,19 +59024,11 @@
     4
    ],
    [
-    "extra",
-    "Und dann noch einmal ein extra großes",
-    182,
-    190,
-    4.68,
-    3
-   ],
-   [
     "affen",
     "Affen gesehen haben. Diese kleinen Affen",
     379,
     389,
-    4.06,
+    3.71,
     6
    ],
    [
@@ -58404,6 +59040,14 @@
     3
    ],
    [
+    "haare",
+    "frisch gefärbte Haare hatte. Meine Haare waren ganz, ganz pink.",
+    481,
+    493,
+    4.1,
+    3
+   ],
+   [
     "balkon",
     "Und wir haben draußen auf einem Balkon",
     346,
@@ -58412,12 +59056,12 @@
     2
    ],
    [
-    "vermisse",
-    "Ich vermisse die Farbe. Und jetzt gehen wir ein bisschen weiter",
-    495,
-    505,
-    4.09,
-    2
+    "letzten",
+    "Ich habe euch ein paar aus dem letzten",
+    103,
+    111,
+    3.58,
+    5
    ],
    [
     "artur",
@@ -58436,20 +59080,12 @@
     3
    ],
    [
-    "möchtet",
-    "unterstützen möchtet, dann bekommt ihr dort auch",
-    195,
-    203,
-    3.44,
-    2
-   ],
-   [
-    "dragons",
+    "dungeons",
     "Dungeons und Dragons gespielt. Arthur war unser Dungeon Meister.",
     601,
     615,
-    3.3,
-    2
+    3.06,
+    3
    ],
    [
     "palina",
@@ -58476,30 +59112,86 @@
     3
    ],
    [
-    "dungeons",
-    "Dungeons und Dragons gespielt. Arthur war unser Dungeon Meister.",
-    601,
-    615,
-    2.94,
+    "vlog",
+    "dann könnt ihr euch auch den Vlog",
+    472,
+    479,
+    2.64,
     2
    ]
   ],
   "kx": [
    [
-    "fotos",
-    "heute ein paar Fotos mitgebracht. Palina und ich benutzen sehr gerne eine",
-    24,
-    36,
-    4.92,
+    "unsere",
+    "Das war unsere letzte Nacht in Berlin,",
+    125,
+    134,
+    5.43,
     9
    ],
    [
-    "euch",
-    "und ihr lernt schnell. Ich habe euch",
-    21,
-    29,
-    5.71,
+    "tag",
+    "Und wir hatten uns an dem Tag Sorgen",
+    403,
+    411,
+    5.16,
     6
+   ],
+   [
+    "paar",
+    "heute ein paar Fotos mitgebracht. Palina und ich benutzen sehr gerne eine",
+    24,
+    36,
+    5.56,
+    5
+   ],
+   [
+    "gerne",
+    "Palina und ich benutzen sehr gerne eine",
+    28,
+    36,
+    5.49,
+    5
+   ],
+   [
+    "video",
+    "liked, das Video teilt, subscribt oder",
+    177,
+    183,
+    5.13,
+    5
+   ],
+   [
+    "china",
+    "Diese Fotos sind aus China. Palina und ich sind für einen Monat nach",
+    316,
+    330,
+    4.9,
+    5
+   ],
+   [
+    "nächsten",
+    "Besuch kommen. Auf dem nächsten Foto",
+    444,
+    452,
+    4.55,
+    4
+   ],
+   [
+    "bild",
+    "Als Nächstes haben wir ein weiteres Bild",
+    213,
+    222,
+    4.72,
+    3
+   ],
+   [
+    "extra",
+    "Und dann noch einmal ein extra großes",
+    182,
+    190,
+    4.68,
+    3
    ],
    [
     "behalten",
@@ -58510,12 +59202,28 @@
     3
    ],
    [
-    "haare",
-    "frisch gefärbte Haare hatte. Meine Haare waren ganz, ganz pink.",
-    481,
-    493,
-    4.62,
+    "bar",
+    "wir sehr gerne mögen. Die Suspiria Bar.",
+    142,
+    151,
+    4.55,
     3
+   ],
+   [
+    "dinge",
+    "hatten wir ganz viele Dinge, die wir",
+    244,
+    252,
+    4.49,
+    3
+   ],
+   [
+    "vermisse",
+    "Ich vermisse die Farbe. Und jetzt gehen wir ein bisschen weiter",
+    495,
+    505,
+    4.11,
+    2
    ],
    [
     "mitgebracht",
@@ -58523,6 +59231,14 @@
     24,
     36,
     4.02,
+    2
+   ],
+   [
+    "gegrillt",
+    "Sachen für uns gegrillt. Wir haben in Berlin immer zusammen",
+    595,
+    606,
+    3.86,
     2
    ],
    [
@@ -58534,12 +59250,44 @@
     2
    ],
    [
-    "färben",
-    "wieder die Haare färben. Ich vermisse die Farbe.",
-    492,
-    502,
-    3.58,
-    1
+    "verschenken",
+    "zu verschenken Kisten finden. Und das haben wir hier auch gemacht.",
+    264,
+    275,
+    3.76,
+    2
+   ],
+   [
+    "shanghai",
+    "China, Shanghai geflogen, um dort eine",
+    325,
+    334,
+    3.71,
+    2
+   ],
+   [
+    "hause",
+    "bei sich zu Hause eine Grillparty",
+    577,
+    583,
+    3.56,
+    2
+   ],
+   [
+    "dragons",
+    "Dungeons und Dragons gespielt. Arthur war unser Dungeon Meister.",
+    601,
+    615,
+    3.3,
+    2
+   ],
+   [
+    "weggeschmissen",
+    "Danach muss sie weggeschmissen werden. Mit dieser Kamera kann man 39 Fotos",
+    61,
+    76,
+    3.13,
+    2
    ],
    [
     "pascha",
@@ -58550,12 +59298,20 @@
     1
    ],
    [
-    "weggeschmissen",
-    "Danach muss sie weggeschmissen werden. Mit dieser Kamera kann man 39 Fotos",
-    61,
-    76,
-    2.92,
-    2
+    "vorbeigeht",
+    "vorbeigeht, sich das angucken und behalten, was sie haben wollten.",
+    285,
+    297,
+    3.4,
+    1
+   ],
+   [
+    "horrorfilm",
+    "Horrorfilm Suspiria. Ein Film, den Palina und ich auch sehr",
+    150,
+    163,
+    3.32,
+    1
    ],
    [
     "patreon",
@@ -58564,14 +59320,55 @@
     195,
     2.56,
     2
+   ],
+   [
+    "gast",
+    "Und wir waren alle zu Gast dort.",
+    582,
+    591,
+    2.99,
+    1
+   ],
+   [
+    "dms",
+    "die besten DMs der Welt. Ich vermisse diese Menschen sehr.",
+    717,
+    728,
+    2.94,
+    1
+   ],
+   [
+    "spass",
+    "",
+    0,
+    0,
+    2.84,
+    1
+   ],
+   [
+    "transkripte",
+    "Transkripte für jedes Video. Vielen, vielen, vielen Dank.",
+    205,
+    219,
+    2.73,
+    1
+   ],
+   [
+    "bier",
+    "Craft-Bier-Bar gegangen.",
+    336,
+    345,
+    2.72,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.08024691358024691,
+  "vocv": 2,
   "tx": "Hallo und herzlich willkommen zu einer neuen Folge von Mein Name ist Jam. Ich spreche langsam und ihr lernt schnell. Ich habe euch heute ein paar Fotos mitgebracht. Palina und ich benutzen sehr gerne eine Filmkamera. Das ist die Filmkamera, die wir im Moment benutzen. Das ist keine Werbung. Es ist nur zufällig die die wir gerade haben. Das ist eine Einwegkamera. Das bedeutet, man kann sie nur einmal benutzen. Danach muss sie weggeschmissen werden. Mit dieser Kamera kann man 39 Fotos machen und dann ist man fertig. Dann kann man sie nicht mehr benutzen. Palina und ich möchten bald eine … lassen. Dafür bringt man die Kamera in ein Geschäft und sie drucken die Fotos dann aus. Ich habe euch ein paar aus dem letzten Jahr mitgebracht. Diese Fotos sind von 2025. Auf dem ersten Foto sind Palina und ich zu sehen. Das war unsere letzte Nacht in Berlin, bevor wir unsere Reise durch Europa begonnen haben. Wir sind zusammen mit einer Freundin von uns in eine Cocktailbar gegangen, die wir sehr gerne mögen. Die Suspiria Bar. Der Name kommt von dem italienischen Horrorfilm Suspiria. Ein Film, den Palina und ich auch sehr gerne mögen. Dieses Foto ist vom Eingang der Bar. Man muss eine … an alle von euch, die uns hier auf YouTube unterstützen, entweder indem ihr liked, das Video teilt, subscribt oder kommentiert. Und dann noch einmal ein extra großes Dankeschön an alle unsere Patreon Subscriber. Ihr seid extra super. Wenn ihr uns auch auf Patreon unterstützen möchtet, dann bekommt ihr dort auch jeden Monat ein extra Video, alle Videos ohne Untertitel und Transkripte für jedes Video. Vielen, vielen, vielen Dank. Als Nächstes haben wir ein weiteres Bild aus Berlin. Auf diesem Bild ist nur Palina zu sehen. Das ist auch aus den letzten Tagen in Berlin. und wir können hier etwas … sind, hatten wir ganz viele Dinge, die wir nicht behalten konnten, die wir loswerden mussten, aber die auch kein Müll waren. Und in Berlin kann man ganz oft auf der Straße zu verschenken Kisten finden. Und das haben wir hier auch gemacht. Wir haben die Dinge, die wir nicht behalten konnten, in eine Box gelegt. Wir haben \"Zu verschenken\" darauf geschrieben. Und dann konnte jede Person, die vorbeigeht, sich das angucken und behalten, was sie haben wollten. So konnten die Dinge ein bisschen weiterleben, ohne weggeschmissen zu werden. Das nächste Bild ist eigentlich ein Teil von zwei Bildern. … sind aus China. Palina und ich sind für einen Monat nach China, Shanghai geflogen, um dort eine Freundin zu besuchen. Und dort sind wir an einem Abend nachts in eine Craft-Bier-Bar gegangen. Wir waren die einzigen Besucherinnen dort. Und wir haben draußen auf einem Balkon gesessen und gezeichnet und ein paar Texte geschrieben. Wir haben in China auch ein paar Vlogs gefilmt, die ihr euch gerne auch anschauen könnt. Etwas anderes Besonderes, das vor allem Palina sehr, sehr gefreut hat, ist, dass wir dort in China in einem Nationalpark Affen gesehen haben. Diese kleinen Affen waren überall … Affen zu sehen. Sie mag Affen sehr, sehr gerne. Und wir hatten uns an dem Tag Sorgen gemacht, dass vielleicht keine Affen dort sein werden. Mit wilden Tieren gibt es niemals eine Garantie, aber wir hatten sehr, sehr viel Glück und es waren ganz viele Affen dort und sie waren auch sehr zutraulich. Sie sind sehr nahe an uns herangekommen und hatten wenig Angst vor uns. Wahrscheinlich sind sie es schon gewöhnt, dass ganz viele Leute dort zu Besuch kommen. Auf dem nächsten Foto sind wir in einem Zug. Wir haben an einem der Tage in China einen Ausflug in eine andere Stadt gemacht. Und dafür sind … diesem Tag sehen möchtet, dann könnt ihr euch auch den Vlog ansehen, den wir dort gefilmt haben. Hier kann man sehen, dass ich noch frisch gefärbte Haare hatte. Meine Haare waren ganz, ganz pink. Ich glaube, ich muss mir bald endlich wieder die Haare färben. Ich vermisse die Farbe. Und jetzt gehen wir ein bisschen weiter zurück in die Vergangenheit. Die letzten drei Fotos sind aus Berlin, als wir dort noch gelebt haben. Das sind Fotos von unserem Freundeskreis in Berlin. Hier auf dem ersten Foto sind zwei unserer Freunde zu sehen. Dimi und Arthur. Should I say Arthur or Artur? Ich bin mir … miteinander und deswegen sagen wir Arthur. Aber auf Deutsch sagt man Artur. Und auf Russisch Artur. Arthur, Artur und Artur. Was sag ich denn? Genau. Damit. Es ist ein sehr niedliches Foto. Die beiden sehen sehr süß zusammen aus. Dieses Foto war aus dem Sommer in Berlin. An diesem Tag hat Dimi hier bei sich zu Hause eine Grillparty veranstaltet. Und wir waren alle zu Gast dort. Dimi hat zu Hause einen sehr großen Grill auf dem Balkon. Und deswegen hat er ganz ganz viele Sachen für uns gegrillt. Wir haben in Berlin immer zusammen Dungeons und Dragons gespielt. Arthur war unser Dungeon … meinem letzten Geburtstag, als ich 28 Jahre alt geworden bin. Wir haben uns in der Wohnung von einer unserer Freundinnen getroffen. Hasti. Sie ist auch hier auf dem Foto unten rechts. Auf dem Foto ist die gleiche Gruppe zu sehen. Der einzige Unterschied ist die Person in der Mitte. Auf dem einen Foto bin ich in der Mitte und Palina steht hinter der Kamera. Und auf dem anderen Foto ist Palina in der Mitte und ich stehe hinter der Kamera. Von links nach rechts sind auf diesem Foto Pascha, Arthur, Dimi, Jam, Claudia und Hasti zu sehen. Wir haben mit all diesen Freunden D&D gespielt. Außer … und Dragons. Aber bisher haben wir noch keine Gelegenheit bekommen. Hasti ist auch ein DM für uns. Arthur und Hasti leiten also beide D&D Spiele für uns. Sie sind beide die besten DMs der Welt. Ich vermisse diese Menschen sehr. Wir sind jetzt schon seit ungefähr 5 Monaten auf Reisen und wir haben sie schon sehr lange nicht mehr gesehen. Aber nächsten Monat fliegen wir endlich für ein paar Tage zurück nach Berlin und dann können wir sie wiedersehen. Vielen Dank fürs Zuschauen. Ich hoffe, dass es euch ein bisschen Spaß gemacht hat. Wir sehen uns im nächsten Video und bis dahin. Jam out.",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.07729941291585127,
-  "vocv": 2
+  "src": "auto"
  },
  "i0JQXu2MZHI": {
   "channel": "Deutsch verstehen",
@@ -63655,7 +64452,7 @@
  "09tVL27ufRA": {
   "channel": "Daily Deutsch",
   "lang": "de",
-  "checked": "2026-11-25T03:02:25+00:00",
+  "checked": "2026-12-01T20:45:30+00:00",
   "title": "Learn German A1: German A1 listening practice | Library Vocabulary & Sentences",
   "duration": 844,
   "published": "20260803",
@@ -63669,19 +64466,19 @@
   "tokens": 538,
   "kw": [
    [
-    "buch",
-    "Ich finde ein Buch über Deutschland.",
-    126,
-    132,
-    5.22,
-    15
+    "lese",
+    "Ich lese mein Buch. Nach einer Weile trinke ich Wasser.",
+    149,
+    163,
+    5.23,
+    13
    ],
    [
     "gehe",
     "Am Nachmittag gehe ich in die",
     49,
     55,
-    4.95,
+    5.65,
     12
    ],
    [
@@ -63697,7 +64494,7 @@
     "Viele Menschen lesen Bücher. Many people are reading books.",
     77,
     90,
-    4.83,
+    5.22,
     8
    ],
    [
@@ -63717,14 +64514,6 @@
     11
    ],
    [
-    "lese",
-    "Ich lese mein Buch. Nach einer Weile trinke ich Wasser.",
-    149,
-    163,
-    4.45,
-    8
-   ],
-   [
     "ruhig",
     "Die Bibliothek ist groß und ruhig.",
     64,
@@ -63733,52 +64522,60 @@
     7
    ],
    [
-    "trinke",
-    "Nach einer Weile trinke ich Wasser.",
-    158,
-    163,
-    4.03,
-    4
+    "tee",
+    "Zu Hause mache ich Tee. Ich lese noch ein bisschen.",
+    230,
+    247,
+    4.45,
+    5
    ],
    [
-    "setze",
-    "Ich setze mich an einen Tisch.",
-    138,
-    144,
-    4.15,
-    3
+    "buch",
+    "Ich finde ein Buch über Deutschland.",
+    126,
+    132,
+    4.07,
+    15
    ],
    [
-    "student",
-    "Der Student. Der Student lernt in der Bibliothek.",
-    469,
-    477,
+    "studenten",
+    "Einige Studenten lernen zusammen. Some students are studying together.",
+    89,
+    103,
     4.13,
-    2
-   ],
-   [
-    "interessantes",
-    "Ich lese ein interessantes Buch. Der Student.",
-    458,
-    477,
-    4.06,
-    2
+    7
    ],
    [
     "regale",
     "Ich gehe langsam durch die Regale.",
     102,
     110,
-    3.47,
-    4
+    3.88,
+    6
    ],
    [
     "leihe",
     "Später leihe ich das Buch aus.",
     208,
     214,
-    3.23,
+    3.75,
     4
+   ],
+   [
+    "hause",
+    "Dann gehe ich nach Hause. Zu Hause mache ich Tee.",
+    221,
+    235,
+    3.56,
+    6
+   ],
+   [
+    "tisch",
+    "Ich setze mich an einen Tisch.",
+    138,
+    144,
+    3.52,
+    5
    ],
    [
     "hear",
@@ -63789,11 +64586,19 @@
     4
    ],
    [
-    "library",
-    "An afternoon at the library. Ein Nachmittag in der Bibliothek.",
-    30,
-    39,
-    3.44,
+    "sonne",
+    "Die Sonne scheint. Die Straße ist ruhig.",
+    181,
+    195,
+    3.51,
+    3
+   ],
+   [
+    "weile",
+    "Nach einer Weile trinke ich Wasser.",
+    158,
+    163,
+    2.89,
     3
    ],
    [
@@ -63823,44 +64628,100 @@
   ],
   "kx": [
    [
-    "hause",
-    "Dann gehe ich nach Hause. Zu Hause mache ich Tee.",
-    221,
-    235,
-    5.17,
-    6
-   ],
-   [
     "lernen",
     "Einige Studenten lernen zusammen. Some students are studying together.",
     89,
     103,
     5.14,
+    7
+   ],
+   [
+    "interessante",
+    "Ich sehe viele interessante Bücher. I see many interesting",
+    114,
+    122,
+    4.8,
     6
    ],
    [
-    "tee",
-    "Zu Hause mache ich Tee. Ich lese noch ein bisschen.",
-    230,
-    247,
-    4.45,
+    "finde",
+    "Ich finde ein Buch über Deutschland.",
+    126,
+    132,
+    5.6,
     5
    ],
    [
-    "studenten",
+    "zusammen",
     "Einige Studenten lernen zusammen. Some students are studying together.",
     89,
     103,
-    4.65,
+    5.55,
+    5
+   ],
+   [
+    "sehe",
+    "Ich sehe viele interessante Bücher. I see many interesting",
+    114,
+    122,
+    5.69,
     4
    ],
    [
-    "regal",
-    "Das Regal. Das Buch steht im Regal.",
-    441,
-    449,
-    3.88,
-    2
+    "einige",
+    "Einige Studenten lernen zusammen. Some students are studying together.",
+    89,
+    103,
+    5.54,
+    4
+   ],
+   [
+    "trinke",
+    "Nach einer Weile trinke ich Wasser.",
+    158,
+    163,
+    4.76,
+    4
+   ],
+   [
+    "with",
+    "hear the story with English translation.",
+    8,
+    13,
+    4.58,
+    4
+   ],
+   [
+    "story",
+    "This is a simple, slow German story that",
+    0,
+    6,
+    4.52,
+    4
+   ],
+   [
+    "scheint",
+    "Die Sonne scheint. Die Straße ist ruhig.",
+    181,
+    195,
+    4.55,
+    3
+   ],
+   [
+    "german",
+    "This is a simple, slow German story that",
+    0,
+    6,
+    4.49,
+    3
+   ],
+   [
+    "your",
+    "will help you practice your absolute",
+    3,
+    9,
+    4.38,
+    3
    ],
    [
     "how",
@@ -63869,6 +64730,62 @@
     844,
     4.19,
     1
+   ],
+   [
+    "have",
+    "I have the day off today.",
+    41,
+    46,
+    4.14,
+    1
+   ],
+   [
+    "english",
+    "hear the story with English translation.",
+    8,
+    13,
+    4.01,
+    1
+   ],
+   [
+    "people",
+    "Many people are reading books. Viele Menschen lesen Bücher.",
+    81,
+    95,
+    4.0,
+    1
+   ],
+   [
+    "only",
+    "story again with only German subtitles.",
+    14,
+    21,
+    3.94,
+    1
+   ],
+   [
+    "after",
+    "subtitles. After that, you'll hear the",
+    12,
+    19,
+    3.91,
+    1
+   ],
+   [
+    "library",
+    "An afternoon at the library. Ein Nachmittag in der Bibliothek.",
+    30,
+    39,
+    3.44,
+    3
+   ],
+   [
+    "strasse",
+    "",
+    0,
+    0,
+    3.15,
+    3
    ],
    [
     "many",
@@ -63887,11 +64804,19 @@
     1
    ],
    [
-    "students",
-    "Some students are studying together. Einige Studenten lernen zusammen.",
-    94,
-    107,
-    2.89,
+    "today",
+    "I have the day off today.",
+    41,
+    46,
+    3.56,
+    1
+   ],
+   [
+    "skills",
+    "beginner German skills. First, you'll hear the story with English translation.",
+    5,
+    13,
+    3.53,
     1
    ],
    [
@@ -63909,14 +64834,47 @@
     13,
     2.84,
     1
+   ],
+   [
+    "finally",
+    "Finally, we'll conclude with vocabulary and questions to test your",
+    18,
+    25,
+    2.76,
+    1
+   ],
+   [
+    "quiet",
+    "The library is big and quiet.",
+    68,
+    78,
+    2.76,
+    1
+   ],
+   [
+    "interesting",
+    "I see many interesting Ich sehe viele interessante Bücher.",
+    118,
+    132,
+    2.67,
+    1
+   ],
+   [
+    "we'll",
+    "Finally, we'll conclude with vocabulary and questions to test your",
+    18,
+    25,
+    2.63,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.09695817490494296,
+  "vocv": 2,
   "tx": "This is a simple, slow German story that will help you practice your absolute beginner German skills. First, you'll hear the story with English translation. Then, you'll hear the story with subtitles. After that, you'll hear the story again with only German subtitles. Finally, we'll conclude with vocabulary and questions to test your understanding. Ein Nachmittag in der Bibliothek. An afternoon at the library. Ein Nachmittag in der Bibliothek. Ich habe heute frei. I have the day off today. Ich habe heute frei. Am Nachmittag gehe ich in die Bibliothek. In the afternoon, I go to the library. Am Nachmittag gehe ich in die Bibliothek. Die Bibliothek ist groß und ruhig. The library is big and quiet. Die Bibliothek ist groß und ruhig. Viele Menschen lesen Bücher. Many people are reading books. Viele Menschen lesen Bücher. Einige Studenten lernen zusammen. Some students are studying together. Einige Studenten lernen zusammen. Ich gehe langsam durch die Regale. I walk slowly through the shelves. Ich gehe langsam durch die Regale. Ich sehe viele interessante Bücher. I see many interesting Ich sehe viele interessante Bücher. Ich finde ein Buch über Deutschland. Ich setze mich an einen Tisch. Ich lese mein Buch. Nach einer Weile trinke ich Wasser. Ich schaue aus dem Fenster. Die Sonne scheint. Die Straße ist ruhig. Ich bin glücklich. Später leihe ich das Buch aus. Dann gehe ich nach Hause. Zu Hause mache ich Tee. Ich lese noch ein bisschen. Es ist ein schöner Nachmittag. Ein Nachmittag in der Bibliothek. Ich habe heute frei. Am Nachmittag gehe ich in die Bibliothek. Die Bibliothek ist groß und ruhig. Viele Menschen lesen Bücher. Einige Studenten lernen zusammen. Ich gehe langsam durch die Regale. Ich sehe viele interessante Bücher. Ich finde ein Buch über Deutschland. Ich setze mich an einen Tisch. Ich lese mein Buch. Nach einer Weile trinke ich Wasser. Ich schaue aus dem Fenster. Die Sonne scheint. Die Straße ist ruhig. Ich bin glücklich. Später leihe ich das Buch aus. Dann gehe ich nach Hause. Zu Hause mache ich Tee. Ich lese noch ein bisschen. Es ist ein schöner Nachmittag. Ein Nachmittag in der Bibliothek. Ich habe heute frei. Am Nachmittag gehe ich in die Bibliothek. Die Bibliothek ist groß und ruhig. Viele Menschen lesen Bücher. Einige Studenten lernen zusammen. Ich gehe langsam durch die Regale. Ich sehe viele interessante Bücher. Ich finde ein Buch über Deutschland. Ich setze mich an einen Tisch. Ich lese mein Buch. Nach einer Weile trinke ich Wasser. Ich schaue aus dem Fenster. Die Sonne scheint. Die Straße ist ruhig. Ich bin glücklich. Später leihe ich das Buch aus. Dann gehe ich nach Hause. Zu Hause mache ich Tee. Ich lese noch ein bisschen. Es ist ein schöner Nachmittag. Die Bibliothek. Ich gehe heute in die Bibliothek. Das Regal. Das Buch steht im Regal. Das Buch. Ich lese ein interessantes Buch. Der Student. Der Student lernt in der Bibliothek. Der Tisch. Ich sitze an einem Tisch. Ausleihen. Ich leihe ein Buch aus. Der Tee. Am Abend trinke ich Tee. Lesen. Ich lese jeden Abend ein Buch. Finden. Ich finde ein interessantes Buch. Lernen. Wir lernen zusammen in der Bibliothek. How did you score? Share your results in the comments. We'd love to hear from you.",
   "gist": "w",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.09695817490494296,
-  "vocv": 2
+  "src": "auto"
  },
  "LQiywNW1m7I": {
   "channel": "Daily Deutsch",
@@ -64709,7 +65667,7 @@
  "KDs-4nH64fc": {
   "channel": "Easy German",
   "lang": "de",
-  "checked": "2026-11-25T04:16:43+00:00",
+  "checked": "2026-12-01T20:26:44+00:00",
   "title": "The Secret of German Friendship",
   "duration": 1947,
   "published": "20260719",
@@ -64731,6 +65689,14 @@
     26
    ],
    [
+    "unsere",
+    "unsere Freundschaft schnell besiegelt. Und dann irgendwann, als du in dieser",
+    190,
+    198,
+    5.43,
+    20
+   ],
+   [
     "gerade",
     "Der Abend gerade nicht so gut für mich.",
     145,
@@ -64743,16 +65709,8 @@
     "Also, wir kennen uns jetzt schon, glaube",
     115,
     121,
-    5.39,
-    13
-   ],
-   [
-    "hast",
-    "Packung mit Aufbackbrezeln und hast in",
-    169,
-    175,
-    5.75,
-    12
+    5.12,
+    15
    ],
    [
     "freundschaft",
@@ -64760,31 +65718,31 @@
     43,
     50,
     4.44,
-    13
+    25
+   ],
+   [
+    "freunde",
+    "Freunde, die mich durchs Leben begleiten. Heute bin ich Ende 30 und mir",
+    5,
+    13,
+    4.71,
+    17
+   ],
+   [
+    "kennengelernt",
+    "kennengelernt, zu Studienzeiten und mittlerweile leben wir alle in",
+    69,
+    79,
+    4.23,
+    16
    ],
    [
     "erinnere",
     "fast niemanden dort und erinnere mich",
     99,
     105,
-    4.37,
-    9
-   ],
-   [
-    "gezogen",
-    "Deutschland, gezogen. Ich kannte damals fast niemanden dort und erinnere mich",
-    97,
-    105,
-    4.69,
-    6
-   ],
-   [
-    "freunden",
-    "meinen Freunden zu verbringen. Viel Spaß.",
-    29,
-    40,
-    4.71,
-    5
+    4.75,
+    13
    ],
    [
     "ähm",
@@ -64795,28 +65753,28 @@
     14
    ],
    [
-    "kennengelernt",
-    "kennengelernt, zu Studienzeiten und mittlerweile leben wir alle in",
-    69,
-    79,
-    4.18,
-    13
-   ],
-   [
-    "freundschaften",
-    "vorgenommen, meine Freundschaften dieses Jahr zu pflegen, wieder mehr Zeit mit",
-    24,
-    34,
-    3.71,
-    12
-   ],
-   [
     "nora",
     "Nora und Eva habe ich in Kiel",
     67,
     73,
     3.67,
     8
+   ],
+   [
+    "manuel",
+    "Marit und Manuel in Kombination und sind",
+    157,
+    163,
+    4.16,
+    5
+   ],
+   [
+    "riesigen",
+    "einen riesigen Rabatt und mehrere extra",
+    786,
+    794,
+    4.04,
+    3
    ],
    [
     "mhm",
@@ -64835,19 +65793,19 @@
     5
    ],
    [
-    "tobi",
-    "Mit Tobi und einigen anderen engen",
-    816,
-    821,
-    3.31,
-    3
+    "strasse",
+    "",
+    0,
+    0,
+    3.15,
+    4
    ],
    [
-    "durchlebt",
-    "meine Pubertät durchlebt. Wir fühlten uns damals frei und wild, waren immer",
-    820,
-    829,
-    3.13,
+    "haus",
+    "Haus gekauft und haben neben dem",
+    536,
+    541,
+    3.56,
     3
    ],
    [
@@ -64867,23 +65825,47 @@
     3
    ],
    [
+    "bock",
+    "Na ja, links gemäht und dann keinen Bock",
+    521,
+    525,
+    2.07,
+    3
+   ],
+   [
     "killing",
     "Killing in the Name of gespielt, du",
     924,
     929,
     2.99,
     2
-   ],
-   [
-    "gemäht",
-    "Seite gemäht, die andere Seite nicht.",
-    512,
-    517,
-    2.88,
-    2
    ]
   ],
   "kx": [
+   [
+    "gekommen",
+    "die Treppe hoch gekommen und ich kannte",
+    160,
+    165,
+    5.71,
+    14
+   ],
+   [
+    "sehen",
+    "Schön euch zu sehen. Ja, schön euch, äh, dich zu sehen.",
+    88,
+    96,
+    5.69,
+    14
+   ],
+   [
+    "schön",
+    "Schön euch zu sehen. Ja, schön euch, äh, dich zu sehen.",
+    88,
+    96,
+    5.52,
+    13
+   ],
    [
     "vielleicht",
     "sind, vielleicht auch, ne? Ja.",
@@ -64893,20 +65875,52 @@
     12
    ],
    [
-    "freunde",
-    "Freunde, die mich durchs Leben begleiten. Heute bin ich Ende 30 und mir",
-    5,
-    13,
-    5.18,
-    12
+    "jeden",
+    "auf jeden Fall so eine Zeit zusammen, wo",
+    230,
+    235,
+    5.62,
+    11
    ],
    [
-    "gelebt",
-    "gelebt hat. Und ich bin auf eine WG-Party abends",
-    125,
-    132,
-    4.27,
-    5
+    "geht",
+    "die 16 Jahre Freundschaft. Es geht nicht",
+    323,
+    327,
+    5.65,
+    10
+   ],
+   [
+    "gewohnt",
+    "gewohnt, ihr habt auf so einem Berg",
+    210,
+    215,
+    4.73,
+    10
+   ],
+   [
+    "möchte",
+    "Ich möchte diese Woche einige meiner",
+    37,
+    42,
+    4.7,
+    7
+   ],
+   [
+    "reise",
+    "Gute Reise. Danke.",
+    366,
+    370,
+    4.68,
+    7
+   ],
+   [
+    "erzählen",
+    "Also, wir erzählen uns Geschichten, die",
+    1368,
+    1375,
+    4.71,
+    6
    ],
    [
     "erlebt",
@@ -64914,46 +65928,126 @@
     836,
     842,
     4.65,
-    4
-   ],
-   [
-    "manuel",
-    "Marit und Manuel in Kombination und sind",
-    157,
-    163,
-    4.16,
-    5
+    6
    ],
    [
     "merke",
     "beinhaltet das und gleichzeitig merke ich so, dass Freundschaften entstehen.",
     1061,
     1070,
-    4.04,
-    4
-   ],
-   [
-    "passwörter",
-    "ganzen Passwörter. Ich weiß, ich habe",
-    300,
-    305,
-    3.5,
-    2
-   ],
-   [
-    "geschrien",
-    "die ganze Runde geschrien: \"So, und wer",
-    171,
-    176,
-    3.44,
-    2
+    4.42,
+    6
    ],
    [
     "geteiltes",
     "äh geteiltes Leben ist gute Freundschaft, auf jeden Fall.",
     1896,
     1904,
-    2.83,
+    4.19,
+    2
+   ],
+   [
+    "treppe",
+    "die Treppe hoch gekommen und ich kannte",
+    160,
+    165,
+    4.19,
+    2
+   ],
+   [
+    "erwachsen",
+    "wir glaube ich alle erwachsen geworden",
+    257,
+    260,
+    4.11,
+    2
+   ],
+   [
+    "podcast",
+    "Podcast hört, könnt ihr ihre Stimme",
+    1118,
+    1123,
+    4.07,
+    2
+   ],
+   [
+    "passwörter",
+    "ganzen Passwörter. Ich weiß, ich habe",
+    300,
+    305,
+    4.04,
+    2
+   ],
+   [
+    "aktivitäten",
+    "eher so immer mit Aktivitäten, immer mit",
+    251,
+    256,
+    4.03,
+    2
+   ],
+   [
+    "tobi",
+    "Mit Tobi und einigen anderen engen",
+    816,
+    821,
+    3.31,
+    3
+   ],
+   [
+    "durchlebt",
+    "meine Pubertät durchlebt. Wir fühlten uns damals frei und wild, waren immer",
+    820,
+    829,
+    3.13,
+    3
+   ],
+   [
+    "spannend",
+    "Ähm, ja, spannend, ne? Also das ist ja",
+    308,
+    312,
+    3.45,
+    2
+   ],
+   [
+    "jugendliche",
+    "Als Jugendliche waren Robin und ich",
+    624,
+    630,
+    3.43,
+    2
+   ],
+   [
+    "jungle",
+    "dieses typische Jungle Speed auf dem",
+    237,
+    242,
+    3.37,
+    2
+   ],
+   [
+    "tomaten",
+    "Tomaten. Tomaten?",
+    1197,
+    1202,
+    3.36,
+    2
+   ],
+   [
+    "spass",
+    "",
+    0,
+    0,
+    2.84,
+    2
+   ],
+   [
+    "garten",
+    "Aber der Garten sieht gut aus.",
+    508,
+    512,
+    2.82,
     2
    ],
    [
@@ -64963,14 +66057,39 @@
     1676,
     2.58,
     2
+   ],
+   [
+    "kudamm",
+    "Wir haben am Kudamm gearbeitet bei Apple",
+    1756,
+    1759,
+    2.51,
+    2
+   ],
+   [
+    "obstbaum",
+    "Obstbaum Obstbaumwiese. Genau.",
+    1691,
+    1696,
+    2.13,
+    2
+   ],
+   [
+    "glück",
+    "Glück das ist. Von euch, unserer Easy",
+    12,
+    19,
+    2.11,
+    2
    ]
   ],
+  "kxv": 2,
+  "voc": 0.0732019452265165,
+  "vocv": 2,
   "tx": "Solange ich mich erinnern kann, habe ich Freunde, die mich durchs Leben begleiten. Heute bin ich Ende 30 und mir wird klar, was für ein unglaubliches Glück das ist. Von euch, unserer Easy German Community, weiß ich, dass es nicht immer leicht ist, Freunde in Deutschland zu finden. Anfang dieses Jahres habe ich mir vorgenommen, meine Freundschaften dieses Jahr zu pflegen, wieder mehr Zeit mit meinen Freunden zu verbringen. Viel Spaß. Ich möchte diese Woche einige meiner besten Freunde besuchen und euch mitnehmen, damit wir herausfinden können, wie funktioniert Freundschaft in Deutschland. … Nora und ich dann herausgefunden, dass ich gerade eben in die gleiche Straße gezogen war, in der auch sie wohnte. Und so war unsere Freundschaft schnell besiegelt. Und dann irgendwann, als du in dieser neuen Wohnung warst, Mhm. in der Straße, wo ihr beide dann Nachbarn wart, meintest du, oh, ich habe da jemanden kennengelernt, den musst du unbedingt kennenlernen, der ist richtig cool. Und dann Mhm. sind wir irgendwann mal spontan im Schlafanzug runter gelaufen, weil es war ihr habt nicht nur in einer Straße gewohnt, ihr habt auf so einem Berg quasi gewohnt. Und Nora, da hast du mich dann … ich, ne, und aber ich habe das ja auch irgendwie immer das Gefühl gehabt, so du gehst sehr gewissenhaft mit den um so und ähm Hm. Ja. Also jetzt haben wir die Antwort für die 16 Jahre Freundschaft. Es geht nicht ohne, wir haben Wir kennen unsere Passwörter nicht mehr. Das muss jetzt noch ein paar Jahrzehnte weitergehen, sonst wären wir voll aufgeschmissen, Manuel. Ja, zum Glück. Ich glaube, dass man die Freundschaft zwischen Eva, Nora und mir in gewisser Weise schon irgendwie typisch deutsch nennen könnte. Mit Anfang 20 haben wir uns kennengelernt und haben einige formative Jahre zusammen … äh kennengelernt. Äh und nachdem die sich angefreundet haben, haben die uns zusammengebracht und deswegen kenne ich dich seit meiner Geburt. Ähm, für mich ist das so ein bisschen wie äh den Bruder, den ich nie hatte. Vielleicht sogar. Was was verbindet uns denn, uns die Musik schon nicht verbindet? Ja, die unsere unsere Mütter, ne? Ja gut, aber das nein, also du wir haben früher haben wir auch die gleiche Musik gehört, das hat sich vielleicht dann bisschen weiterentwickelt beim bei uns beiden in eine andere Richtung. Wir haben aber früher, wie gesagt, die LAN-Partys, … z.B. auf Inhalte zugreifen möchte, die nur in bestimmten Ländern verfügbar sind, aber es stärkt eben auch die Sicherheit meiner persönlichen Daten. NordVPN beinhaltet jetzt auch einen Antivirus der neuesten Generation, der warnt mich vor Phishing oder Betrugsseiten, blockiert Tracker und überprüft Dateien beim Herunterladen auf Malware. Und ihr könnt das einfach mal 30 Tage lang ausprobieren, denn es gibt eine 30 Tage Geld-zurück-Garantie. Ihr geht also kein Risiko ein und wenn ihr euch mit unserem Code easygerman anmeldet, bekommt ihr einen riesigen Rabatt und mehrere extra Monate auf … haben halt Vollgas gegeben, aber ich glaube, es war jetzt nicht gerade sauber. Sehr sehr Sehr selbstbewusst. Es war sehr selbstbewusst, vielleicht ein bisschen zu, aber dann auch für den Moment vielleicht genau richtig. Wir haben viel gejammt früher. viel gejammt. Immer wieder höre ich, dass es sehr schwierig sein kann, im Erwachsenenalter noch neue Freundschaften zu schließen. Gerade in Deutschland. Tobi ist in dieser Hinsicht ein inspirierendes Gegenbeispiel. Er erzählt mir oft von Menschen, die gerade neu in sein Leben gekommen sind. Wann in deinem Leben war es für dich am einfachsten … das hab ich schon länger angebracht. Wenn du hier mal um die Ecke guckst, das sind Tomaten. Tomaten? Lass dich drücken. Hallo, mein Lieber. Lang ist's her. Schön dich zu sehen. Jetzt auch was buddeln. Los geht's. Hast du deinen Schaufel? Ja, vorhin. Dann Marit erzählt mir, dass sie aufs Land gezogen ist, weil es ihrem Nervensystem hier einfach viel besser geht als in der Stadt. Und auch ich merke schon kurz nach meiner Ankunft, wie gut mir die Ruhe hier gerade tut. Erstmal Schluck Wasser. Achso, da. Da kommt noch Glas musste leer werden. Hast du Tee? Sehr gerne, danke. Marit und ich haben … an einen Ort, den ich sehr spannend finde, an ein Theater, das hier im Nachbarort ist, einfach eine Mail geschrieben und gesagt: \"Hallo, ich bin Marit, ich wohn jetzt im Nachbarort. Ich bin auch Schauspielerin, ich mach auch Theatersachen. Wollen wir uns mal kennenlernen?\" Also, da bin ich, glaube ich, sehr in die aktive äh Form gegangen und hab einfach meinen Mut zusammengenommen und denen geschrieben. Sieht man eigentlich Alf von da oben? Nicht? Ist meine Angst. Ist deine was? Ist meine Angst. Das ist deine Angst? Mhm. Alfi. Die ist sichtbar und darf von jedem gesehen werden, dass sie … Hängematten-Spot. Da hängt auch eine Hängematte. Die ist unsichtbar. hängt. Ach so, wenn sie hängt. Die die können wir später mal aufhängen. Einen Teich gegraben von Lennart. Hier würde ich mein Haus hinbauen, wenn das okay ist. Ja. Ja, Tiny House. Was wie ist die Pacht? Tiny, das ist ja riesig hier. Ja, aber muss ich ja auch noch bewirtschaften. Aki habe ich bei meinem ersten richtigen Job nach dem Studium kennengelernt. Ich war Mitte 20 und gerade frisch nach Berlin gezogen. So. Los geht's. Also, ich erinnere mich, ich manchmal gucke ich Fotos auf meinem iPhone an. So, ne, alte Fotos oder … einfach was Universelles ist. Und das ähm ja, die davon lebt, dass man natürlich füreinander da ist, irgendwie, wenn man sich braucht. Ähm, dass man zusammen irgendwie coole Zeiten hat. Du hast ja so Rituale, dass wir einmal im Jahr irgendwie uns in der Gruppe ein bisschen sehen oder keine Ahnung, wenn ich in Berlin bin, dann ist das irgendwie Pflicht, dass wir uns auch sehen. Und ähm ja, ich glaube äh geteiltes Leben ist gute Freundschaft, auf jeden Fall. Geteiltes Leben ist gute Freundschaft. Da fährt er hinfort. Nora hat einfach überhaupt keinen Bock mehr. Es ist genug mit diesem Projekt.",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.09081632653061225,
-  "vocv": 2
+  "src": "auto"
  },
  "fByAvhEMqdw": {
   "channel": "Deutsch mit Marija",
@@ -66912,7 +68031,7 @@
  "8qmo0Z3G91I": {
   "channel": "comprehensible GERMANi",
   "lang": "de",
-  "checked": "2026-11-25T02:48:38+00:00",
+  "checked": "2026-12-01T20:32:25+00:00",
   "title": "Learn with a GERMAN B1 STORY | easy and comprehensible German",
   "duration": 441,
   "published": "20251130",
@@ -66934,6 +68053,14 @@
     29
    ],
    [
+    "laufen",
+    "Junge laufen? Der Vater ist faul. Warum läuft der",
+    110,
+    120,
+    5.05,
+    24
+   ],
+   [
     "sohn",
     "Einen Vater, der Vater, einen Sohn, der",
     10,
@@ -66950,35 +68077,27 @@
     11
    ],
    [
-    "laufen",
-    "Junge laufen? Der Vater ist faul. Warum läuft der",
-    110,
-    120,
-    5.05,
-    9
-   ],
-   [
-    "lief",
-    "Der Sohn lief auf der Straße. Er lief",
-    64,
-    74,
-    4.69,
-    7
-   ],
-   [
-    "gelaufen",
-    "erst bist du gelaufen und ich bin",
-    349,
-    357,
-    4.45,
-    3
+    "junge",
+    "warum läuft der Junge? Warum muss der",
+    105,
+    113,
+    4.7,
+    10
    ],
    [
     "arme",
     "arme Junge, der Junge ist so klein.",
     127,
     135,
-    4.71,
+    4.74,
+    3
+   ],
+   [
+    "hoffe",
+    "Ich hoffe, das Video hat dir gefallen.",
+    404,
+    413,
+    4.67,
     2
    ],
    [
@@ -67002,16 +68121,8 @@
     "auf dem Esel und der Vater ritt. Der",
     78,
     92,
-    3.64,
-    6
-   ],
-   [
-    "reiten",
-    "reiten? Der Mann sagte zu dem Jungen: \"Du bist",
-    192,
-    203,
     4.11,
-    5
+    18
    ],
    [
     "faul",
@@ -67022,31 +68133,23 @@
     2
    ],
    [
-    "geritten",
-    "geritten, dann bin ich gelaufen und du",
-    352,
-    359,
-    3.41,
-    3
-   ],
-   [
     "tauschten",
     "tauschten sie. Der Vater und der Sohn",
     135,
     143,
-    3.12,
+    4.08,
     2
+   ],
+   [
+    "strasse",
+    "",
+    0,
+    0,
+    3.15,
+    3
    ]
   ],
   "kx": [
-   [
-    "junge",
-    "warum läuft der Junge? Warum muss der",
-    105,
-    113,
-    5.31,
-    8
-   ],
    [
     "mann",
     "es okay. Aber es kam ein Mann und der",
@@ -67054,6 +68157,54 @@
     106,
     5.73,
     7
+   ],
+   [
+    "sah",
+    "Mann sah die Person und er dachte,",
+    100,
+    111,
+    5.69,
+    7
+   ],
+   [
+    "muss",
+    "warum läuft der Junge? Warum muss der",
+    105,
+    113,
+    5.78,
+    6
+   ],
+   [
+    "kam",
+    "es okay. Aber es kam ein Mann und der",
+    95,
+    106,
+    5.71,
+    6
+   ],
+   [
+    "sagte",
+    "Und er sagte zu dem Vater:",
+    119,
+    128,
+    5.68,
+    5
+   ],
+   [
+    "leute",
+    "die Leute auf dem Esel ritten. Er sah",
+    239,
+    248,
+    5.63,
+    4
+   ],
+   [
+    "stieg",
+    "und der Vater stieg ab. Der Vater lief",
+    142,
+    153,
+    4.6,
+    2
    ],
    [
     "german",
@@ -67064,27 +68215,91 @@
     2
    ],
    [
-    "sass",
-    "",
-    0,
-    0,
-    4.48,
+    "schlimm",
+    "schlimm, der arme Esel, das ist so",
+    250,
+    260,
+    4.78,
+    1
+   ],
+   [
+    "zufrieden",
+    "okay. Alle waren zufrieden. Aber dann kam eine andere Person. Es kam",
+    226,
+    240,
+    4.78,
+    1
+   ],
+   [
+    "erzähle",
+    "Heute erzähle ich die Geschichte vom",
+    40,
+    50,
+    4.71,
+    1
+   ],
+   [
+    "kommentar",
+    "Schreibe mir gerne einen Kommentar und",
+    412,
+    421,
+    4.71,
+    1
+   ],
+   [
+    "kletterte",
+    "und der Sohn kletterte auf den Esel. Der",
+    147,
+    158,
+    3.87,
     2
    ],
    [
-    "reitet",
-    "Vater reitet. Jetzt der Vater läuft und der Sohn reitet und",
-    161,
-    174,
-    3.62,
-    2
+    "school",
+    "Check out my online school where you can",
+    429,
+    436,
+    4.15,
+    1
    ],
    [
-    "setzten",
-    "machen Vater und Sohn? Sie setzten sich",
-    332,
-    343,
-    4.18,
+    "furchtbar",
+    "dem Esel? Das ist furchtbar. Das geht",
+    259,
+    265,
+    4.13,
+    1
+   ],
+   [
+    "tschüss",
+    "Tschüss. If you want to continue learning German.",
+    425,
+    433,
+    3.96,
+    1
+   ],
+   [
+    "pause",
+    "ins Gras. Sie machten eine Pause und der",
+    337,
+    346,
+    3.8,
+    1
+   ],
+   [
+    "check",
+    "Check out my online school where you can",
+    429,
+    436,
+    3.76,
+    1
+   ],
+   [
+    "quatsch",
+    "Quatsch. Sie haben einen Esel. Dann",
+    314,
+    321,
+    3.53,
     1
    ],
    [
@@ -67093,14 +68308,6 @@
     435,
     441,
     3.48,
-    1
-   ],
-   [
-    "kletterte",
-    "und der Sohn kletterte auf den Esel. Der",
-    147,
-    158,
-    3.34,
     1
    ],
    [
@@ -67120,11 +68327,11 @@
     1
    ],
    [
-    "kletterten",
-    "vom Esel ab. Sie kletterten auf den",
-    269,
-    279,
-    2.81,
+    "gras",
+    "ins Gras. Sie machten eine Pause und der",
+    337,
+    346,
+    2.76,
     1
    ],
    [
@@ -67134,22 +68341,15 @@
     433,
     2.61,
     1
-   ],
-   [
-    "reitest",
-    "wie ein König. Warum reitest du? Warum",
-    198,
-    206,
-    2.44,
-    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.07738095238095238,
+  "vocv": 2,
   "tx": "In diesem Video geht es um eine Geschichte. In der Geschichte gibt es drei Personen. Einen Vater, der Vater, einen Sohn, der Sohn und einen Esel. Die Geschichte vom Vater, vom Sohn und vom Esel. Hallo, herzlich willkommen. Ich bin Katrin und wir lernen natürlich Deutsch. Heute erzähle ich die Geschichte vom Esel, vom Vater und vom Sohn. Es war einmal ein Vater und der Vater hatte einen Esel und der Vater hatte einen Sohn. Und sie gingen durch die Straße. Der Sohn lief auf der Straße. Er lief auf der Straße und der Esel lief auch, aber der Vater lief nicht. Der Vater saß auf dem Esel und der Vater ritt. Der Vater saß auf dem Esel und ritt. Für den Vater war es okay und für den Jungen war es okay. Aber es kam ein Mann und der Mann sah die Person und er dachte, warum läuft der Junge? Warum muss der Junge laufen? Der Vater ist faul. Warum läuft der Vater nicht? Und er sagte zu dem Vater: \"Sie sind faul, sie müssen laufen. Der arme Junge, der Junge ist so klein. Warum muss er laufen?\" Also tauschten sie. Der Vater und der Sohn tauschten und der Vater stieg ab. Der Vater lief und der Sohn kletterte auf den Esel. Der Sohn ritt auf dem Esel. Also am Anfang der Sohn läuft und der Vater reitet. Jetzt der Vater läuft und der Sohn reitet und es war okay. Aber dann dann kam ein Mann und er dachte, warum muss der alte Mann laufen? Er ist so alt, er kann nicht laufen. Und der Junge, warum darf der Junge reiten? Der Mann sagte zu dem Jungen: \"Du bist wie ein König. Warum reitest du? Warum muss dein Vater laufen?\" Und der Junge sagte: \"Entschuldigung, Papa, komm auch auf den Esel.\" Und dann musste der Vater nicht mehr laufen. Der Junge ritt auf dem Esel und der Vater ritt auf dem Esel und es war okay. Alle waren zufrieden. Aber dann kam eine andere Person. Es kam wieder ein Mann und der Mann sah, wie die Leute auf dem Esel ritten. Er sah den Vater und er sah den Sohn auf dem Esel reiten und er sagte: \"Das ist schlimm, der arme Esel, das ist so schwer. Warum reiten zwei Personen auf dem Esel? Das ist furchtbar. Das geht nicht. Was macht Vater und Sohn? Sie stiegen vom Esel ab. Sie kletterten auf den Boden und sie liefen weiter. Jetzt lief der Sohn und es lief der Vater. Niemand ritt mehr auf dem Esel und es war in Ordnung. Aber dann kamen Kinder und die Kinder spielten und sie sahen die die den Vater und sie sahen den Sohn und dachten: \"Warum laufen Sie? Sie haben einen Esel. Das ist komisch. Warum haben Sie einen Esel, wenn Sie nicht reiten? Das ist Quatsch. Sie haben einen Esel. Dann sollen sie reiten. Das ist sinnvoll, das ist gut. Aber laufen, wenn ich einen Esel habe, das ist komisch. Also, was machen Vater und Sohn? Sie setzten sich ins Gras. Sie machten eine Pause und der Vater nahm seinen Sohn in den Arm und sagte: \"Sohn, siehst du, erst bist du gelaufen und ich bin geritten, dann bin ich gelaufen und du bist geritten. Dann sind wir beide geritten. Dann sind wir beide gelaufen.\" Und alles war für die Leute ein Problem. Es ist egal, was wir machen. Die Leute finden immer ein Problem. Dann können wir das machen, was wir wollen. Und das ist ein guter Satz. Das ist ein wichtiger Satz. Egal, was du machst, die anderen Leute finden immer ein Problem. Also mache das, was du willst, was du gut findest. Ich hoffe, das Video hat dir gefallen. Ich hoffe, du hast etwas gelernt. Schreibe mir gerne einen Kommentar und teile das Video, wenn es dir gefallen hat. Mach's gut und bis zum nächsten Video. Tschüss. If you want to continue learning German. Check out my online school where you can find all the materials to learn German in this natural",
   "gist": "w",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.07738095238095238,
-  "vocv": 2
+  "src": "auto"
  },
  "by1frrgdSNQ": {
   "channel": "Chill German",
@@ -71029,7 +72229,7 @@
  "iUZVaqFfG2I": {
   "channel": "Deutsch mit Marija",
   "lang": "de",
-  "checked": "2026-11-25T17:07:25+00:00",
+  "checked": "2026-12-01T20:28:44+00:00",
   "title": "Wir korrigieren Fehler - zusammen! [Video aus dem Archiv]",
   "duration": 901,
   "published": "20251102",
@@ -71048,7 +72248,23 @@
     148,
     158,
     5.68,
-    14
+    22
+   ],
+   [
+    "muss",
+    "philosophisches zu lernen man muss es",
+    340,
+    346,
+    5.78,
+    20
+   ],
+   [
+    "gibt",
+    "es gibt hier z.B den ersten Satz morgen",
+    80,
+    87,
+    5.6,
+    15
    ],
    [
     "z.b",
@@ -71059,27 +72275,11 @@
     14
    ],
    [
-    "weiter",
-    "Irak den Iran und so weiter es gibt noch",
-    129,
-    135,
-    5.75,
-    9
-   ],
-   [
     "möchte",
     "möchte ich folgendes mit euch machen wir",
     41,
     47,
-    5.49,
-    9
-   ],
-   [
-    "freue",
-    "hallo meine Lieben ich freue mich dass",
-    0,
-    6,
-    4.61,
+    4.7,
     12
    ],
    [
@@ -71088,6 +72288,14 @@
     136,
     145,
     4.67,
+    8
+   ],
+   [
+    "bitte",
+    "gestern wollte ich dich anrufen bitte",
+    390,
+    398,
+    4.51,
     7
    ],
    [
@@ -71099,12 +72307,12 @@
     7
    ],
    [
-    "fahre",
-    "fahre ich nach Schweiz um Skifahren ich",
-    83,
-    89,
-    4.46,
-    5
+    "entspanne",
+    "konkretes Körperteil entspanne dann kann ich sagen den dann ist es nicht reflexiv",
+    682,
+    692,
+    4.05,
+    12
    ],
    [
     "verb",
@@ -71112,7 +72320,15 @@
     201,
     206,
     3.72,
-    7
+    11
+   ],
+   [
+    "nachbarn",
+    "meinem Nachbarn es ist da und außerdem",
+    862,
+    868,
+    4.13,
+    6
    ],
    [
     "beschweren",
@@ -71121,22 +72337,6 @@
     516,
     4.02,
     5
-   ],
-   [
-    "liebst",
-    "dann wie entspannst du liebst du ins",
-    655,
-    664,
-    3.86,
-    5
-   ],
-   [
-    "entspannen",
-    "entspannen ist sich entspannen wenn wir",
-    663,
-    670,
-    4.05,
-    4
    ],
    [
     "substantiv",
@@ -71163,11 +72363,11 @@
     4
    ],
    [
-    "interessiere",
-    "machen wir weiter ich interessiere mich",
-    295,
-    302,
-    3.48,
+    "beeilen",
+    "gut dann wir muss beeilen der Zug geht",
+    809,
+    818,
+    3.27,
     4
    ],
    [
@@ -71176,15 +72376,7 @@
     217,
     228,
     2.69,
-    5
-   ],
-   [
-    "entspanne",
-    "konkretes Körperteil entspanne dann kann ich sagen den dann ist es nicht reflexiv",
-    682,
-    692,
-    2.5,
-    5
+    6
    ],
    [
     "akkusativ",
@@ -71192,6 +72384,14 @@
     153,
     162,
     2.91,
+    4
+   ],
+   [
+    "mail",
+    "über E-Mail schicken hier gibt es",
+    548,
+    554,
+    2.86,
     4
    ],
    [
@@ -71205,11 +72405,43 @@
   ],
   "kx": [
    [
-    "heisst",
-    "",
+    "freue",
+    "hallo meine Lieben ich freue mich dass",
     0,
-    0,
-    5.48,
+    6,
+    4.92,
+    13
+   ],
+   [
+    "kommt",
+    "ist ein Wort und danach kommt das",
+    194,
+    200,
+    5.71,
+    12
+   ],
+   [
+    "weiter",
+    "Irak den Iran und so weiter es gibt noch",
+    129,
+    135,
+    5.75,
+    9
+   ],
+   [
+    "frage",
+    "ich möchte mich jetzt ist die Frage",
+    494,
+    500,
+    5.47,
+    9
+   ],
+   [
+    "fahre",
+    "fahre ich nach Schweiz um Skifahren ich",
+    83,
+    89,
+    5.2,
     9
    ],
    [
@@ -71219,6 +72451,14 @@
     89,
     5.09,
     9
+   ],
+   [
+    "bedeutet",
+    "bedeutet also ich kann auch sagen ich",
+    231,
+    238,
+    4.52,
+    6
    ],
    [
     "schwimmen",
@@ -71237,6 +72477,46 @@
     5
    ],
    [
+    "minuten",
+    "ab in 7 Minuten wir also ist das nicht",
+    813,
+    822,
+    4.79,
+    4
+   ],
+   [
+    "interessiere",
+    "machen wir weiter ich interessiere mich",
+    295,
+    302,
+    4.45,
+    4
+   ],
+   [
+    "beantworte",
+    "ich beantworte deinen Brief ich beantworte deine",
+    600,
+    609,
+    4.44,
+    4
+   ],
+   [
+    "beschwerde",
+    "Beschwerde okay aber das WB ist nicht",
+    501,
+    510,
+    4.01,
+    5
+   ],
+   [
+    "liste",
+    "eine Liste sie heißt entweder Rektion",
+    310,
+    317,
+    4.09,
+    4
+   ],
+   [
     "besprechen",
     "besprechen und ich hoffe es hilft euch",
     63,
@@ -71245,28 +72525,76 @@
     3
    ],
    [
-    "beschwerde",
-    "Beschwerde okay aber das WB ist nicht",
-    501,
-    510,
-    4.01,
+    "lebenslauf",
+    "man Lebenslauf Lebenslauf ich muss morgen meinen Lebenslauf schreiben also",
+    791,
+    802,
+    4.0,
     3
    ],
    [
-    "verben",
-    "dafür also es gibt viele Verben sie",
-    214,
-    222,
-    3.41,
-    4
+    "schwimmbad",
+    "Schwimmbad wie entspannst du dich entspannen ist sich entspannen wenn wir",
+    660,
+    670,
+    3.83,
+    3
    ],
    [
-    "beeilen",
-    "gut dann wir muss beeilen der Zug geht",
-    809,
-    818,
-    3.27,
-    3
+    "ski",
+    "Schweiz um Ski zu fahren das heißt da",
+    170,
+    179,
+    4.1,
+    2
+   ],
+   [
+    "separat",
+    "müssten wir separat schreiben um she ist",
+    174,
+    183,
+    3.56,
+    2
+   ],
+   [
+    "singular",
+    "Poli z.B auf Deutsch ist Singular meine",
+    634,
+    642,
+    3.29,
+    2
+   ],
+   [
+    "känguru",
+    "Zigarren das Känguru Känguru schreibt sich mit a Umlaut von dann kommt Dativ",
+    854,
+    867,
+    3.26,
+    2
+   ],
+   [
+    "4er",
+    "Fehler ich bin entweder seit 4er Jahren",
+    442,
+    452,
+    3.24,
+    2
+   ],
+   [
+    "zigarre",
+    "Garten kubanische Zigarre das kängeru von meinem Nachbarn oder wir können hier",
+    879,
+    888,
+    3.2,
+    2
+   ],
+   [
+    "feminin",
+    "Zeit ist feminin es ist für viele",
+    404,
+    409,
+    3.01,
+    2
    ],
    [
     "nominativ",
@@ -71277,20 +72605,53 @@
     2
    ],
    [
+    "garten",
+    "Garten kubanische Zigarren das Känguru Känguru schreibt",
+    851,
+    863,
+    2.82,
+    2
+   ],
+   [
     "neutrum",
     "ist es immer Neutrum also es ist immer",
     204,
     210,
     2.69,
     2
+   ],
+   [
+    "denkfehler",
+    "englischer Denkfehler denn auf Englisch würde würden wir sagen my",
+    613,
+    625,
+    2.8,
+    1
+   ],
+   [
+    "poli",
+    "Poli z.B auf Deutsch ist Singular meine",
+    634,
+    642,
+    2.79,
+    1
+   ],
+   [
+    "infinitiv",
+    "zweite Wort kommt in Infinitiv ich muss",
+    801,
+    808,
+    2.74,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.08222103577148959,
+  "vocv": 2,
   "tx": "hallo meine Lieben ich freue mich dass ich endlich wieder da bin es war heute technisch nicht ganz einfach da ich wie ich hier geschrieben hatte erstens einen neuen Computer bekommen habe der zwar viel schneller und viel toller ist als der alte aber es hat natürlich sehr lange gedauert bis ich ihn eingerichtet habe bis ich die notwendige Software drauf hatte bis meine Kamera mein Mikrofon meine Lautsprecher mein alles funktioniert hat also es war wirklich ein Kampf zum Teil aber ich habe in diesem Kampf gewonnen so heute ohne lange Vorworte möchte ich folgendes mit euch machen wir nehmen … Satz morgen fahre ich nach Schweiz um Skifahren ich freue mich dafür das ist ein wunderbarer Satz da sind viele schöne Fehler drin erstens Schweiz ist eines der Länder die einen Artikel haben vielleicht könnt ihr überlegen welche Länder kennt ihr noch also die Schweiz die Ukraine die Sowjetunion z.B gibt es zwar nicht mehr als Land aber man spricht immer wieder darüber oder es gibt auch Länder die z.B Plural sind und deswegen einen Artikel haben also die USA offensichtlich die also weil United States of America ist ja Plural also die USA dann gibt es noch die Niederlande also Holland … müssten wir separat schreiben um she ist ein Substantiv dann zu und fahren das sind drei Wörter Ski zu fahren okay und äh oder wir könnten sagen ich fahre in die Schweiz zum Skifahren und dann zum ist ein Wort und danach kommt das Substantiv Skifahren das Skifahren ihr kennt ja dieses Prinzip wenn wir aus einem Verb ein Substantiv machen dann ist es immer Neutrum also es ist immer das das heißt das Skifahren das Essen das lesen und so weiter okay hier ich freue mich dafür also es gibt viele Verben sie brauchen eine bestimmte Präposition und die ist hier für aber wenn wir recht überlegen … Thema hier werden wir auf jeden Fall Fall noch separat besprechen es ist ein Thema das nicht so schwierig ist vorausgesetzt du hast das Verb mit der Präposition gelernt wenn nicht kann es schwierig sein aber es ist ein Thema das immer immer bei B2 Prüfungen vorkommt und C ein eigentlich auch und deswegen sollte man damit wirklich sich ernsthaft beschäftigen okay dann machen wir weiter ich interessiere mich an dieses Thema das ist genau das dasselbe Problem ich interessiere mich für dieses Thema und wenn ihr euch fragt warum ist das für und nicht an es gibt eine Liste sie heißt entweder … auch Fragen und ich werde etwas für euch suchen ansonsten in der B vom schubertverlag ist auch eine gute übersichtliche Liste okay dann geht's weiter gestern möchte ich dich anrufen aber ich hatte kein Zeit okay schauen wir mal hier ist das Problem bei möchte nämlich möchte funktioniert in der Gegenwart ich möchte dich anrufen aber es funktioniert nicht in der Vergangenheit also das das Wort hat keine Vergangenheit also müssten wir sagen gestern wollte ich dich anrufen bitte wollte mit O und nicht Ö also keine Umlaute gestern wollte ich dich anrufen aber ich hatte und die Zeit also die Zeit … weil seit bedeutet so und so lange bin ich schon ich könnte auch sagen ich bin seit 2005 in Deutschland also ich lebe seit 2005 in Deutschland okay oder ich sage ich bin vor vier Jahren nach Deutschland gekommen vor vier Jahren bedeutet einen bestimmten Zeitpunkt der vier Jahre zurückliegt das seid ist ähnlich wie das englische sins das heißt ich bin seit 4 Jahren in Deutschland bedeutet ich bin vor 4er Jahren gekommen und ich bin immer noch hier so weiter geht's ich möchte mich auf ihren Service Beschwerden oh das ist ein schöner Satz ich möchte mich jetzt ist die Frage erstens ist … es gibt nämlich keine so meine beschwerdung werde ich über E-Mail schicken hier gibt es mehrere Möglichkeiten erstens meine Beschwerde nicht beschwerdung beschwerdung gibt's nicht meine Beschwerde werde ich per E-Mail schicken also P oder via E-Mail schicken per E-Mail würde ich normalerweise re so könntest du bitte meine Frage antworten h wir wissen dass wir hier ein Akkusativ haben könntest du bitte auf meine Frage antworten Antworten auf etwas oder könntest du bitte meine Frage beantworten wenn wir keine Präposition benutzen wollen dann benutzen wir das Wort beantwort ich beantworte … bestimmten Artikel aus der Ukraine okay dann wie entspannst du liebst du ins Schwimmbad wie entspannst du dich entspannen ist sich entspannen wenn wir uns komplett entspannen wollen also der Unterschied ist z.B wenn wir bei einem bei einer Massage sind dann könnte sein dass die Masseurin sagt bitte entspannen Sie Ihre Schultern also wenn ich ein ein konkretes Körperteil entspanne dann kann ich sagen den dann ist es nicht reflexiv ich entspanne z.B nach dem Yoga wenn ihr Yoga macht dann da kommt immer so eine entspannungssession und dann sagt man entspanne deinen Kopf entspanne deinen Hals … magst du schwimmen schwimmen ist dann ein Substantiv also das Schwimmen hier würde ich fragen wenn wir ein Verb haben das ist gehen gehst du gern ins Schwimmbad gehst du gern ins Schwimmbad so dann oder z.B liest du gerne Bücher schreibst du gerne Geschichten und so weiter ich muss morgen mein CV geschrieben aha also geschrieben müsste ja eigentlich eine Vergangenheit sein also perfekt aber hier steht morgen morgen ist ja also der nächste Tag das heißt ich muss morgen dann CV benutzt man auf Deutsch nicht auf Deutsch sagt man Lebenslauf Lebenslauf ich muss morgen meinen Lebenslauf … raucht im Garten kubanische Zigarren das Känguru Känguru schreibt sich mit a Umlaut von dann kommt Dativ meinem Nachbarn es ist da und außerdem ist das eklination von meinem nach also die Endung ist em Sowi Emilia und Maria und Nachbarn bekommt ein N hinten dran raucht im Garten kubanische Zigarre das kängeru von meinem Nachbarn oder wir können hier ein Genitiv benutzen statt von mein Nachbar können wir sagen meines Nachbaren das ist etwas was die mutterprachler sehr selten machen würden aber in der Prüfung kann das gut ankommen jetzt kommt erstmal ein Cut bitte nicht erschrecken das zwe",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.08514851485148515,
-  "vocv": 2
+  "src": "auto"
  },
  "uH025-lk7J4": {
   "channel": "Chill German",
@@ -133134,7 +134495,7 @@
  "F-256fUWpLY": {
   "channel": "Deutsch Lernen Haus",
   "lang": "de",
-  "checked": "2026-11-24T18:46:31+00:00",
+  "checked": "2026-12-01T20:54:06+00:00",
   "title": "👉 Business German Meeting: Flexible Arbeitszeiten im Beruf | Dialog C1",
   "duration": 2608,
   "published": "20250826",
@@ -133147,6 +134508,14 @@
   "speech_s": 2606.6,
   "tokens": 4751,
   "kw": [
+   [
+    "unsere",
+    "Unternehmen unsere Attraktivität als Arbeitgeber nachhaltig steigern und auf",
+    12,
+    21,
+    5.43,
+    36
+   ],
    [
     "bedeutung",
     "Bedeutung. Es geht darum, die Zeit im",
@@ -133161,15 +134530,7 @@
     129,
     137,
     5.78,
-    21
-   ],
-   [
-    "unsere",
-    "Unternehmen unsere Attraktivität als Arbeitgeber nachhaltig steigern und auf",
-    12,
-    21,
-    5.63,
-    17
+    31
    ],
    [
     "team",
@@ -133177,7 +134538,7 @@
     281,
     287,
     5.23,
-    15
+    27
    ],
    [
     "ausdruck",
@@ -133193,7 +134554,7 @@
     245,
     251,
     4.71,
-    14
+    24
    ],
    [
     "büro",
@@ -133204,12 +134565,12 @@
     13
    ],
    [
-    "teams",
-    "Umsetzung in heterogenen Teams. In meiner Abteilung gibt es Tätigkeiten,",
-    232,
-    240,
-    4.61,
-    12
+    "punkt",
+    "Genau diesen Punkt der Ergebniskultur möchte ich unterstreichen.",
+    181,
+    189,
+    4.64,
+    13
    ],
    [
     "lehmann",
@@ -133228,20 +134589,20 @@
     8
    ],
    [
-    "nachhaltig",
-    "Arbeitgeber nachhaltig steigern und auf die veränderten Bedürfnisse unserer",
-    15,
-    24,
-    4.11,
-    6
+    "flexible",
+    "wird, können flexible Modelle ihr volles",
+    590,
+    597,
+    3.78,
+    8
    ],
    [
-    "einhaltung",
-    "Wie stellen wir die Einhaltung des",
-    484,
-    488,
-    3.91,
-    6
+    "etablieren",
+    "zu etablieren, die auf Vertrauen, Eigenverantwortung und einer",
+    33,
+    41,
+    3.89,
+    7
    ],
    [
     "belegschaft",
@@ -133252,28 +134613,28 @@
     11
    ],
    [
-    "implementierung",
-    "Implementierung. Bezüglich der Zeiterfassung gibt es",
-    301,
-    309,
-    3.46,
-    7
+    "führungskräfte",
+    "müssen unsere Führungskräfte schulen, wie man auf Distanz führt, Vertrauen",
+    370,
+    378,
+    3.29,
+    9
    ],
    [
-    "erreichbarkeit",
-    "Erreichbarkeit für unsere Kunden und die",
-    108,
-    113,
-    3.25,
-    7
+    "pilotprojekten",
+    "verschiedenen Pilotprojekten starten. In ihrer Abteilung könnte ein Team ein",
+    278,
+    287,
+    3.18,
+    8
    ],
    [
-    "attraktivität",
-    "Unternehmen unsere Attraktivität als Arbeitgeber nachhaltig steigern und auf",
-    12,
-    21,
-    3.59,
-    5
+    "arbeit",
+    "Wenn die Grenzen zwischen Arbeit und",
+    490,
+    495,
+    3.16,
+    8
    ],
    [
     "mitarbeitenden",
@@ -133281,7 +134642,7 @@
     155,
     164,
     2.84,
-    11
+    15
    ],
    [
     "arbeitskultur",
@@ -133310,6 +134671,22 @@
   ],
   "kx": [
    [
+    "wichtig",
+    "Kit im Team so wichtig ist, verloren",
+    615,
+    621,
+    5.29,
+    15
+   ],
+   [
+    "unternehmen",
+    "Unternehmen unsere Attraktivität als Arbeitgeber nachhaltig steigern und auf",
+    12,
+    21,
+    5.38,
+    14
+   ],
+   [
     "herr",
     "Guten Tag, Frau Müller, Herr Lehmann.",
     2,
@@ -133318,20 +134695,28 @@
     14
    ],
    [
-    "unternehmen",
-    "Unternehmen unsere Attraktivität als Arbeitgeber nachhaltig steigern und auf",
-    12,
-    21,
-    5.38,
+    "klar",
+    "halte ich bei klar definierten Kommunikationsregeln für beherrschbar.",
+    218,
+    225,
+    5.56,
     13
    ],
    [
-    "sozialen",
-    "der Kaffeeküche, der für den sozialen",
-    613,
-    618,
-    4.79,
-    10
+    "uhr",
+    "9 bis 17 Uhr Struktur entspricht in",
+    60,
+    66,
+    5.67,
+    12
+   ],
+   [
+    "neue",
+    "unserer Abteilung für neue Talente signifikant erhöhen.",
+    348,
+    355,
+    5.36,
+    12
    ],
    [
     "abteilung",
@@ -133339,7 +134724,87 @@
     105,
     111,
     4.56,
+    12
+   ],
+   [
+    "sozialen",
+    "der Kaffeeküche, der für den sozialen",
+    613,
+    618,
+    4.34,
+    12
+   ],
+   [
+    "konzept",
+    "müssen ein tragfähiges Konzept vorlegen, dass die operative Exzellenz nicht",
+    129,
+    137,
+    4.74,
     10
+   ],
+   [
+    "vertrauen",
+    "zu etablieren, die auf Vertrauen, Eigenverantwortung und einer",
+    33,
+    41,
+    4.79,
+    8
+   ],
+   [
+    "vorschlag",
+    "einen Vorschlag zur schrittweisen Einführung flexibler Arbeitszeitmodelle",
+    23,
+    31,
+    4.57,
+    8
+   ],
+   [
+    "kommunikation",
+    "erlauben eine nahtlose Kommunikation, sei es über Chatsysteme oder kurzfristig",
+    208,
+    217,
+    4.55,
+    7
+   ],
+   [
+    "erfordert",
+    "erfordert gänzlich neue Kompetenzen. Wir müssen unsere Führungskräfte schulen,",
+    367,
+    375,
+    3.81,
+    7
+   ],
+   [
+    "einzelnen",
+    "von den einzelnen Abteilungen spezifisch ausgefüllt wird. Wir könnten mit",
+    274,
+    282,
+    4.19,
+    6
+   ],
+   [
+    "nachhaltig",
+    "Arbeitgeber nachhaltig steigern und auf die veränderten Bedürfnisse unserer",
+    15,
+    24,
+    4.11,
+    6
+   ],
+   [
+    "einhaltung",
+    "Wie stellen wir die Einhaltung des",
+    484,
+    488,
+    3.91,
+    6
+   ],
+   [
+    "hybrides",
+    "hybrides Modell sehr gut vorstellen. Drei Tage im Büro für den kreativen",
+    327,
+    336,
+    3.71,
+    6
    ],
    [
     "kurzfristig",
@@ -133350,11 +134815,43 @@
     5
    ],
    [
-    "erfordert",
-    "erfordert gänzlich neue Kompetenzen. Wir müssen unsere Führungskräfte schulen,",
-    367,
-    375,
-    4.17,
+    "implementierung",
+    "Implementierung. Bezüglich der Zeiterfassung gibt es",
+    301,
+    309,
+    3.46,
+    7
+   ],
+   [
+    "erreichbarkeit",
+    "Erreichbarkeit für unsere Kunden und die",
+    108,
+    113,
+    3.25,
+    7
+   ],
+   [
+    "operative",
+    "dass die operative Exzellenz nicht gefährdet. Das sind absolut berechtigte",
+    131,
+    140,
+    3.24,
+    6
+   ],
+   [
+    "attraktivität",
+    "Unternehmen unsere Attraktivität als Arbeitgeber nachhaltig steigern und auf",
+    12,
+    21,
+    3.59,
+    5
+   ],
+   [
+    "anspruchsvolles",
+    "Das ist ein anspruchsvolles Unterfangen, aber unter diesen Prämissen bin ich",
+    761,
+    768,
+    3.5,
     5
    ],
    [
@@ -133366,41 +134863,66 @@
     5
    ],
    [
-    "unterfangen",
-    "Das ist ein anspruchsvolles Unterfangen, aber unter diesen Prämissen bin ich",
-    761,
-    768,
-    3.43,
+    "wegweisende",
+    "für dieses wegweisende Thema genommen haben. Wie Sie wissen, möchten wir als",
+    7,
+    16,
+    2.92,
     5
    ],
    [
-    "anspruchsvolles",
-    "Das ist ein anspruchsvolles Unterfangen, aber unter diesen Prämissen bin ich",
-    761,
-    768,
+    "berechtigte",
+    "gefährdet. Das sind absolut berechtigte und zentrale Einwände, Herr Lehmann. Es",
+    133,
+    142,
+    2.87,
+    5
+   ],
+   [
+    "erfordernisse",
+    "private Erfordernisse anzupassen, sei es für die Kinderbetreuung, die Pflege von",
+    69,
+    78,
     2.85,
     5
    ],
    [
-    "beherrschbar",
-    "Kommunikationsregeln für beherrschbar. Die Idee der Kernarbeitszeit ist ein",
-    220,
-    228,
-    2.57,
+    "evaluieren",
+    "Ausdruck 16: Etwas evaluieren. Bedeutung: Etwas sach und fachgerecht",
+    1296,
+    1308,
+    2.75,
+    5
+   ],
+   [
+    "tragfähiges",
+    "müssen ein tragfähiges Konzept vorlegen, dass die operative Exzellenz nicht",
+    129,
+    137,
+    2.74,
+    5
+   ],
+   [
+    "videokonferenzen",
+    "anberaumte Videokonferenzen. Die Sorge vor Informationsverlusten",
+    214,
+    221,
+    2.7,
     5
    ]
   ],
+  "kxv": 2,
+  "voc": 0.2180593559250684,
+  "vocv": 2,
   "tx": "Deutschler Lernenhaus präsentiert. Guten Tag, Frau Müller, Herr Lehmann. Ich danke Ihnen, dass Sie sich die Zeit für dieses wegweisende Thema genommen haben. Wie Sie wissen, möchten wir als Unternehmen unsere Attraktivität als Arbeitgeber nachhaltig steigern und auf die veränderten Bedürfnisse unserer Belegschaft eingehen. Deshalb habe ich einen Vorschlag zur schrittweisen Einführung flexibler Arbeitszeitmodelle erarbeitet. Ziel ist es, eine moderne Arbeitskultur zu etablieren, die auf Vertrauen, Eigenverantwortung und einer verbesserten Worklife Balance fußt. Ich bin überzeugt, dass wir … das es zu lösen versucht. Ihre Differenzierung ist absolut korrekt, Herr Lehmann. Ein Einheitsmodell für das gesamte Unternehmen wäre nicht zielführend. Mein Vorschlag sieht einen Rahmen vor, der von den einzelnen Abteilungen spezifisch ausgefüllt wird. Wir könnten mit verschiedenen Pilotprojekten starten. In ihrer Abteilung könnte ein Team ein Modell mit Kernarbeitszeiten und Gleitzeit testen, während eine andere Abteilung vielleicht die Eignung einer vier Tage Woche bei voller Stundenzahl evaluiert. Die Erfahrungen aus diesen Pilotphasen wären von unschätzbarem Wert für eine … initiiert. Moderne Zeiterfassungssysteme können so konfiguriert werden, dass sie die Einhaltung der gesetzlichen Pausen und Ruhezeiten automatisch überwachen und bei drohenden Verstößen Warnmeldungen ausgeben. Zudem setzen wir auf die Sensibilisierung der Mitarbeitenden. Eigenverantwortung bedeutet auch auf die eigene Gesundheit und die Einhaltung dieser wichtigen Schutzvorschriften zu achten. Wir werden klare Richtlinien kommunizieren und in den Betriebsvereinbarungen verankern. Die rechtliche Absicherung hat für uns oberste Priorität. Da sind wir vollkommen auf einer Linie. Aus … wertvoller Input aus der Perspektive der Mitarbeitenden hat verdeutlicht, wo die Bedürfnisse liegen. Mein Vorschlag wäre nun, eine kleine Arbeitsgruppe zu bilden, bestehend aus Vertretern der Personalabteilung. des Betriebsrats, einer Führungskraft und einem Mitarbeitenden, um diese Punkte in ein detailliertes Konzept zu gießen. An einer solchen Arbeitsgruppe würde ich mich sehr gerne beteiligen. Ich finde es wichtig, dass die Perspektive derer, die die Modelle am Ende leben sollen, von Anfang an in die Konzeption einfließt. So können wir sicherstellen, dass wir eine Lösung entwickeln, … Idee, die gut durchdacht. stabil und in der Praxis umsetzbar ist. Beispielsätze: Wir müssen ein tragfähiges Konzept vorlegen, dass die operative Exzellenz nicht gefährdet. Bevor wir investieren, benötigen wir ein tragfähiges Geschäftskonzept. Ausdruck 9: Der berechtigte Einwand. Bedeutung: Ein begründeter, gerechtfertigter und nachvollziehbarer Widerspruch oder Kritikpunkt. Beispielsätze. Das sind absolut berechtigte Einwende, die wir berücksichtigen müssen. Der Controller hatte einige berechtigte Einwände gegen die hohe Investition. Ausdruck 10: Die Präsenzkultur. Bedeutung: Eine … von seinem Mentor begleitet. Ausdruck 22: Unerlässlich. Bedeutung: Zwingend erforderlich. Absolut notwendig. Beispielsätze: Eine offene Kommunikation von Seiten der Vorgesetzten ist unerlässlich. Für den Erfolg des Projekts ist eine genaue Planung unerlässlich. Ausdruck 23 sekundär Bedeutung zweitrangig von geringerer Bedeutung oder Wichtigkeit. Beispielsätze. Wenn die Ergebnisse stimmen, ist der Arbeitsort sekundär. Die Farbe des Firmenwagens ist sekundär, solange die Technik zuverlässig ist. Ausdruck 24: Die Flankierung. Bedeutung: unterstützende Maßnahmen, die ein zentrales … und die positive Absicht dahinter, Herr Schmidt. Die Theorie klingt stets verlockend. In der Praxis sehe ich jedoch erhebliche organisatorische Herausforderungen auf meine Abteilung zukommen. Die Gewährleistung der ständigen Erreichbarkeit für unsere Kunden und die Sicherstellung reibungsloser interner Abstimmungsprozesse sind für unseren Erfolg unabdingbar. Wie stellen wir sicher, dass bei einer entzerrten Anwesenheit die Teamkohession nicht leidet und wichtige Informationen nicht verloren gehen? Spontane Absprachen, die oft entscheidend sind, würden dadurch massiv erschwert. Wir müssen … von den Teams selbst mitgestaltet wird, klingt schon deutlich praktikabler. Meine größte Sorge bleibt die Führung. Die Leitung von Teams, deren Mitglieder zu unterschiedlichen Zeiten und von unterschiedlichen Orten aus arbeiten, erfordert gänzlich neue Kompetenzen. Wir müssen unsere Führungskräfte schulen, wie man auf Distanz führt, Vertrauen aufbaut, den Teamgeist erhält und die Leistung objektiv beurteilt. Ohne eine begleitende Qualifizierung der Führungsebene sehe ich die Gefahr, dass die Modelle zwar eingeführt werden, in der Praxis aber an der mangelnden Umsetzungskompetenz scheitern. … Kit im Team so wichtig ist, verloren geht. Wie kompensieren wir diesen Mangel an spontanen sozialen Interaktionen, wenn ein Teil des Teams permanent oder häufig im mobilen Arbeiten ist? Virtuelle Kaffeepausen sind aus meiner Sicht nur ein schwacher Ersatz. Die Gefahr der Vereinsamung einzelner Mitarbeitender und einer schleichenden Erosion der Unternehmenskultur ist real. Das dürfen wir bei aller Euphorie für Flexibilität nicht außer Acht lassen. Ein valider Punkt, der die menschliche Komponente betrifft. Wir müssen bewusst Formate schaffen, die den sozialen Austausch fördern. … Sie uns das Projekt mit dem gebotenen Realismus vorantreiben. Ausgezeichnet. Dann betrachte ich das als beschlossen. Ich danke Ihnen beiden für dieses überaus konstruktive und aufschlußreiche Gespräch. Wir haben heute einen entscheidenden Grundstein gelegt. Ich werde die Einrichtung der Arbeitsgruppe umgehend in die Wege leiten und auf sie zukommen, um einen ersten Termin zu koordinieren. Ich bin sehr optimistisch, dass wir auf diesem Weg unsere Arbeitskultur nachhaltig modernisieren und uns als Vorreiter in unserer Branche positionieren können. Vielen Dank und einen erfolgreichen Tag noch.",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.21778350515463918,
-  "vocv": 2
+  "src": "auto"
  },
  "ccpUQ_98pP8": {
   "channel": "Deutsch Lernen Haus",
   "lang": "de",
-  "checked": "2026-11-24T18:46:35+00:00",
+  "checked": "2026-12-01T20:54:10+00:00",
   "title": "Deutsch lernen mit spannenden Geschichten | Die Sterne und die Stille | Deutsch hören & verstehen",
   "duration": 2439,
   "published": "20250824",
@@ -133414,36 +134936,36 @@
   "tokens": 4510,
   "kw": [
    [
-    "sagte",
-    "\"Das ist ungewöhnlich\", sagte Lena nachdenklich.",
-    132,
-    141,
-    5.48,
-    26
-   ],
-   [
-    "bedeutung",
-    "Kosmos. Sie verstand die Bedeutung von",
-    668,
-    674,
-    4.98,
-    19
-   ],
-   [
     "sah",
     "Panoramafenster sah man die Sterne, die",
     80,
     87,
-    5.07,
-    18
+    5.69,
+    29
    ],
    [
-    "konnte",
-    "Stein, jeder Staubpartikel konnte eine Geschichte erzählen, die Millionen von",
-    45,
-    54,
-    5.64,
-    16
+    "sagte",
+    "\"Das ist ungewöhnlich\", sagte Lena nachdenklich.",
+    132,
+    141,
+    5.68,
+    29
+   ],
+   [
+    "neue",
+    "Lena liebte ihre Arbeit. Jeder neue",
+    42,
+    49,
+    5.36,
+    23
+   ],
+   [
+    "muss",
+    "ihn. Er muss es freisetzen. Er wird eine",
+    772,
+    779,
+    5.78,
+    22
    ],
    [
     "ben",
@@ -133454,12 +134976,20 @@
     50
    ],
    [
-    "fragte",
-    "Was gibt es Neues?\", fragte Lena und",
-    101,
-    108,
-    4.46,
-    16
+    "sterne",
+    "Die Sterne und die Stille. Kapitel 1:",
+    0,
+    9,
+    4.5,
+    18
+   ],
+   [
+    "signal",
+    "\"Wir haben ein seltsames Signal empfangen. Es kommt aus dem",
+    110,
+    118,
+    4.3,
+    17
    ],
    [
     "ausdruck",
@@ -133470,28 +135000,206 @@
     15
    ],
    [
-    "sterne",
-    "Die Sterne und die Stille. Kapitel 1:",
-    0,
-    9,
-    4.44,
-    14
-   ],
-   [
     "lena",
     "Dr. Lena Vogel, eine erfahrene Astrobiologin, saß in ihrem Labor. Sie",
     31,
     41,
     4.1,
-    63
+    69
    ],
    [
-    "antwortete",
-    "\"Ich komme sofort, Ben\", antwortete Lena. Sie schaltete das Mikroskop aus",
-    67,
-    76,
-    3.96,
+    "leuchten",
+    "Leuchten des Kristalls intensiver. Die Symbole an den Wänden begannen sich zu",
+    541,
+    548,
+    3.92,
+    12
+   ],
+   [
+    "universums",
+    "Universums. Dr. Lena Vogel, eine erfahrene",
+    30,
+    39,
+    4.13,
     10
+   ],
+   [
+    "menschlich",
+    "menschlich, es ist anders.\" \"Wie anders?\", fragte Ben. Es wiederholt",
+    147,
+    159,
+    3.94,
+    9
+   ],
+   [
+    "kristall",
+    "Kristall, so groß wie ein Mensch, der in",
+    419,
+    426,
+    3.54,
+    35
+   ],
+   [
+    "odyssee",
+    "Odyssee schwebte wie ein Juwel im tiefen",
+    8,
+    14,
+    3.37,
+    19
+   ],
+   [
+    "inneren",
+    "Inneren.\" Ben traf eine Entscheidung. Wir schicken",
+    301,
+    309,
+    3.55,
+    8
+   ],
+   [
+    "befahl",
+    "Kurs setzen Kaito, befahl Ben. Wir sehen",
+    233,
+    241,
+    3.49,
+    8
+   ],
+   [
+    "kaito",
+    "Kaito Tanaka, der Pilot und Techniker",
+    90,
+    95,
+    2.02,
+    66
+   ],
+   [
+    "asteroiden",
+    "Es scheint von einem kleinen Asteroiden",
+    200,
+    205,
+    2.95,
+    14
+   ],
+   [
+    "artefakt",
+    "Mikrofon. \"Das Artefakt wird instabil\", meldete Kaito. Der Kristall überlät",
+    687,
+    696,
+    2.95,
+    12
+   ],
+   [
+    "libelle",
+    "Libelle nannten, wurde aus der Odyssee",
+    314,
+    320,
+    2.84,
+    10
+   ]
+  ],
+  "kx": [
+   [
+    "wissen",
+    "eine Sonde. Wir müssen wissen, was da",
+    305,
+    313,
+    5.55,
+    21
+   ],
+   [
+    "bedeutung",
+    "Kosmos. Sie verstand die Bedeutung von",
+    668,
+    674,
+    4.98,
+    19
+   ],
+   [
+    "fragte",
+    "Was gibt es Neues?\", fragte Lena und",
+    101,
+    108,
+    5.47,
+    17
+   ],
+   [
+    "stimme",
+    "sie die Stimme von Commander Ben Schmidt",
+    56,
+    61,
+    4.96,
+    16
+   ],
+   [
+    "kommt",
+    "empfangen. Es kommt aus dem Asteroidengürtel.\"",
+    112,
+    120,
+    5.71,
+    14
+   ],
+   [
+    "sondern",
+    "sondern ein Gedanke, eine Idee. Bilder",
+    556,
+    563,
+    5.77,
+    12
+   ],
+   [
+    "brücke",
+    "Lena, kommst du auf die Brücke?\", hörte",
+    53,
+    58,
+    4.61,
+    12
+   ],
+   [
+    "symbole",
+    "Symbolen bedeckt waren. Die Symbole leuchteten schwach, als die Lichter der",
+    333,
+    343,
+    4.3,
+    12
+   ],
+   [
+    "kapitel",
+    "Die Sterne und die Stille. Kapitel 1:",
+    0,
+    9,
+    4.44,
+    10
+   ],
+   [
+    "heller",
+    "leuchteten heller. \"Es ist wunderschön\", sagte Lena. \"aber",
+    445,
+    456,
+    4.3,
+    10
+   ],
+   [
+    "begann",
+    "In diesem Moment begann der Kristall",
+    636,
+    642,
+    4.69,
+    8
+   ],
+   [
+    "form",
+    "neue Form annehmen, erklärte Lena. Aber",
+    775,
+    782,
+    4.56,
+    7
+   ],
+   [
+    "schwebte",
+    "Odyssee schwebte wie ein Juwel im tiefen",
+    8,
+    14,
+    3.61,
+    9
    ],
    [
     "bildschirm",
@@ -133510,112 +135218,6 @@
     8
    ],
    [
-    "kristall",
-    "Kristall, so groß wie ein Mensch, der in",
-    419,
-    426,
-    3.54,
-    33
-   ],
-   [
-    "odyssee",
-    "Odyssee schwebte wie ein Juwel im tiefen",
-    8,
-    14,
-    3.37,
-    19
-   ],
-   [
-    "asteroiden",
-    "Es scheint von einem kleinen Asteroiden",
-    200,
-    205,
-    3.22,
-    12
-   ],
-   [
-    "schwebte",
-    "Odyssee schwebte wie ein Juwel im tiefen",
-    8,
-    14,
-    3.15,
-    8
-   ],
-   [
-    "kaito",
-    "Kaito Tanaka, der Pilot und Techniker",
-    90,
-    95,
-    2.02,
-    66
-   ],
-   [
-    "libelle",
-    "Libelle nannten, wurde aus der Odyssee",
-    314,
-    320,
-    2.84,
-    10
-   ],
-   [
-    "artefakt",
-    "Mikrofon. \"Das Artefakt wird instabil\", meldete Kaito. Der Kristall überlät",
-    687,
-    696,
-    2.95,
-    8
-   ],
-   [
-    "nebels",
-    "Richtung des Nebels. Er verstärkte es",
-    950,
-    957,
-    2.77,
-    6
-   ]
-  ],
-  "kx": [
-   [
-    "stimme",
-    "sie die Stimme von Commander Ben Schmidt",
-    56,
-    61,
-    5.02,
-    16
-   ],
-   [
-    "wissen",
-    "eine Sonde. Wir müssen wissen, was da",
-    305,
-    313,
-    5.55,
-    14
-   ],
-   [
-    "signal",
-    "\"Wir haben ein seltsames Signal empfangen. Es kommt aus dem",
-    110,
-    118,
-    4.3,
-    13
-   ],
-   [
-    "brücke",
-    "Lena, kommst du auf die Brücke?\", hörte",
-    53,
-    58,
-    4.61,
-    12
-   ],
-   [
-    "symbole",
-    "Symbolen bedeckt waren. Die Symbole leuchteten schwach, als die Lichter der",
-    333,
-    343,
-    3.93,
-    8
-   ],
-   [
     "drohne",
     "Drohne darauf fielen. Es waren keine",
     339,
@@ -133624,11 +135226,35 @@
     8
    ],
    [
-    "universums",
-    "Universums. Dr. Lena Vogel, eine erfahrene",
-    30,
-    39,
-    3.57,
+    "commander",
+    "sie die Stimme von Commander Ben Schmidt",
+    56,
+    61,
+    3.62,
+    8
+   ],
+   [
+    "shuttle",
+    "Odyssee in einem kleinen Shuttle. Sie",
+    497,
+    502,
+    3.62,
+    8
+   ],
+   [
+    "bedeckt",
+    "von Weltraumstaub und Gestein bedeckt war.",
+    292,
+    299,
+    3.38,
+    6
+   ],
+   [
+    "wänden",
+    "Wänden hingen seltsame Geräte, deren Funktion sie nicht erraten konnten.",
+    394,
+    404,
+    3.33,
     6
    ],
    [
@@ -133640,11 +135266,35 @@
     6
    ],
    [
-    "lenas",
-    "Kaito. In diesem Moment hörten sie Lenas",
-    751,
-    758,
-    2.48,
+    "riese",
+    "Kapitel 2: Der schlafende Riese. Die Odysseée näherte sich langsam dem",
+    240,
+    250,
+    3.57,
+    4
+   ],
+   [
+    "gestein",
+    "die tief im Gestein verborgen waren. Es",
+    282,
+    289,
+    3.52,
+    4
+   ],
+   [
+    "sensoren",
+    "Sensoren zeigten eine schwache Energiequelle an, die tief im Zentrum",
+    380,
+    389,
+    3.5,
+    4
+   ],
+   [
+    "kosmischem",
+    "kosmischem Staub bedeckt. Es war wie ein Museum einer vergessenen",
+    403,
+    412,
+    2.1,
     6
    ],
    [
@@ -133654,14 +135304,47 @@
     78,
     2.85,
     5
+   ],
+   [
+    "überreste",
+    "sah aus wie die Überreste eines riesigen",
+    285,
+    293,
+    2.45,
+    5
+   ],
+   [
+    "pulsieren",
+    "jedem Pulsieren veränderten sich die Farben und die Symbole an den Wänden",
+    440,
+    449,
+    2.42,
+    4
+   ],
+   [
+    "nebel",
+    "farbenprächtiger Nebel entstanden, in dessen Zentrum neue junge Sterne",
+    891,
+    899,
+    2.13,
+    4
+   ],
+   [
+    "tanaka",
+    "Kaito Tanaka, der Pilot und Techniker",
+    90,
+    95,
+    2.97,
+    2
    ]
   ],
+  "kxv": 2,
+  "voc": 0.1835920177383592,
+  "vocv": 2,
   "tx": "Die Sterne und die Stille. Kapitel 1: Ein ganz normaler Tag. Die Raumstation Odyssee schwebte wie ein Juwel im tiefen Schwarz des Weltraums. Weit entfernt von der Erde war sie ein Symbol für den menschlichen Entdeckergeist. An Bord lebte und arbeitete eine kleine internationale Crew. Ihr Alltag war eine Mischung aus Routine, wissenschaftlicher Forschung und der unendlichen Weite des Universums. Dr. Lena Vogel, eine erfahrene Astrobiologin, saß in ihrem Labor. Sie beobachtete Probe von Marsgestein unter dem Mikroskop. Lena liebte ihre Arbeit. Jeder neue Stein, jeder Staubpartikel konnte eine … war nicht nur aus Fels und Eis. An einigen Stellen schimmerte Metall. \"Das ist kein normaler Asteroid\", flüsterte Lena und starrte auf den Bildschirm. \"Das ist künstlich.\" Kaito zoomte das Bild heran. Man konnte klare Linien und Strukturen erkennen, die tief im Gestein verborgen waren. Es sah aus wie die Überreste eines riesigen Schiffes oder einer alten Station, die von Weltraumstaub und Gestein bedeckt war. \"Das Signal wird stärker\", meldete Kaito. \"Es kommt direkt aus dem Inneren.\" Ben traf eine Entscheidung. Wir schicken eine Sonde. Wir müssen wissen, was da drin ist, bevor wir selbst … als ob dieser Ort atmet, sagte Lena leise. Sie folgten dem Weg der Drohne und erreichten schließlich den zentralen Raum mit dem Kristall. Als sie den Raum betraten, wurde das Leuchten des Kristalls intensiver. Die Symbole an den Wänden begannen sich zu bewegen. \"Was passiert hier?\", fragte Kaito nervös. Plötzlich spürte Lena etwas in ihrem Kopf. Es war kein Geräusch, sondern ein Gedanke, eine Idee. Bilder erschienen vor ihrem inneren Auge. Sie sah Galaxien, Sterne, die geboren wurden und starben. Sie sah Zivilisationen, die aufstiegen und fielen. \"Len!\" \"Alles in Ordnung?\", fragte Kaito … dir? fragte Kaito. Ich muss hier bleiben sagte Lena. Ich bin jetzt ein Teil davon. Ich kann die Verbindung nicht trennen. Die Visionen in Lenas Kopf wurden klarer. Sie sah, was passieren würde. Der Kristall würde explodieren, aber es wäre keine zerstörerische Explosion. Es wäre eine Explosion des Lebens, der Informationen. Neue Sterne würden aus der Energie geboren werden. Ben, du musst mir vertrauen sagte Lena. Bring die Odyssee weg. Weit weg. Ben zögerte. Seinen Freund und seine Kollegin zurückzulassen, war das Schlimmste, was er sich vorstellen konnte. Aber er war auch der Commander. Er … Entdeckerin. Ausdruck 1: Der Entdeckergeist. Bedeutung: Der starke Wunsch, neue Dinge oder Orte zu entdecken und zu erforschen. Beispielsätze: Columbus war von einem großen Entdeckergeist erfüllt. Ohne den menschlichen Entdeckergeist wären wir nie zum Mond geflogen. Ausdruck 2, Die Schwerelosigkeit. Bedeutung: Der Zustand, in dem man kein Gewicht spürt, z.B. im Weltraum. Beispielsätze. Die Astronauten schwebten in der Schwerelosigkeit durch die Raumstation. Es muss ein komisches Gefühl sein in der Schwerelosigkeit zu essen. Ausdruck 3: Ein Signal empfangen. Bedeutung: Nachricht oder … er zögerte. Zögern Sie nicht, mich anzurufen, wenn Sie Hilfe brauchen. Ausdruck 14 sich verwandeln. Bedeutung: Die eigene Form oder das Aussehen komplett verändern. Beispielsätze: Die Raupe wird sich in einen wunderschönen Schmetterling verwandeln. Im Märchen kann sich der Prinz in einen Frosch verwandeln. Ausdruck 15 loslassen. Bedeutung aufhören etwas festzuhalten. Auch emotional eine Sache oder Person gehen lassen. Beispielsätze: Du musst den Griff loslassen, sonst fällt das Glas nicht. Manchmal ist es schwer, die Vergangenheit loszulassen und nach vorne zu schauen. Die Sterne und die … dieser Größe ungewöhnlich.\" \"Genau das habe ich auch gedacht\", sagte Kaito. \"Es ist als ob er dort absichtlich platziert wurde.\" Die Aufregung auf der Brücke wuchs. Dies war keine Routine mehr. Dies war der Beginn von etwas Neuem, etwas Unbekanntem. Kurs setzen Kaito, befahl Ben. Wir sehen uns diesen Asteroiden genauer an. Kapitel 2: Der schlafende Riese. Die Odysseée näherte sich langsam dem Asteroiden. Er war dunkel und unregelmäßig geformt, wie ein riesiger schlafender Riese im All. Doch als sie näher kamen, bemerkten sie etwas Seltsames. Die Oberfläche des Asteroiden war nicht nur aus … auf der Brücke, um die Mission zu überwachen. \"Seid vorsichtig\", sagte er über Funk. \"Wir wissen nicht, was uns dort erwartet.\" Verstanden, Commander\", antwortete Kaito. Lena und Kaito verließen die Odyssee in einem kleinen Shuttle. Sie landeten sanft in der Nähe des Risses in der Hülle. Die Schwerkraft war hier sehr gering und sie bewegten sich mit langsamen schwebenden Schritten. Das Innere des Artefakts war noch beeindruckender als auf den Bildern der Drohne. Die Stille war absolut. Nur das Geräusch ihrer eigenen Atemzüge in den Helmen war zu hören. \"Es fühlt sich an, als ob dieser … um zu entscheiden. Kaito, du musst das Shuttle nehmen und allein zurückkommen. Das ist ein Befehl, sagte Ben mit schwerer Stimme. \"Nein, ich lasse Sie nicht hier\", protestierte Kaito. In diesem Moment hörten sie Lenas Stimme über Funk. Sie war ruhig und klar. Ben Kaito, hört mir zu. Der Kristall stirbt nicht. Er wird wiedergeboren. Was meinst du, Lena? Fragte Ben verwirrt. Das Wissen ist zu viel für ihn. Er muss es freisetzen. Er wird eine neue Form annehmen, erklärte Lena. Aber der Prozess ist gefährlich. Ihr müsst die Odysseée in Sicherheit bringen. \"Und was ist mit dir?\", fragte Kaito. … gelernt. Das Universum war größer und geheimnisvoller, als sie es sich je hätten vorstellen können. Manchmal bedeutet Entdeckung nicht etwas zu finden und es mitzunehmen, sondern etwas zu finden und es loszulassen, damit es wachsen und sich verändern kann. Sie hatten eine Freundin verloren, aber sie hatten ein ganzes Universum an neuem Verständnis gewonnen, und sie wussten, dass Lena in den funkelnden Sternen des neuen Nebels immer bei ihnen sein würde. Die Stille des Weltraums war nicht mehr leer, sondern erfüllt von der leisen Musik der Sterne und dem Echo einer unsterblichen Entdeckerin.",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.1726775956284153,
-  "vocv": 2
+  "src": "auto"
  },
  "dt_czJ7TVT8": {
   "channel": "Deutsch Lernen Haus",
@@ -194523,5 +196206,819 @@
   "gist": "s",
   "status": "ok",
   "src": "cc"
+ },
+ "4S5jE06AKNg": {
+  "channel": "tagesschau",
+  "lang": "de",
+  "checked": "2026-12-01T20:17:46+00:00",
+  "title": "Wie drei Generationen Frauen einen Handwerksbetrieb führen | tagesthemen mittendrin",
+  "duration": 252,
+  "published": "20261130",
+  "spoken": "de",
+  "spoken_v": 2,
+  "pace": 159.7,
+  "rare": 0.0668,
+  "var": 0.8221,
+  "cl": null,
+  "speech_s": 253.3,
+  "tokens": 674,
+  "kw": [
+   [
+    "frauen",
+    "Drei Generationen, drei Frauen, sie sind",
+    6,
+    11,
+    5.66,
+    5
+   ],
+   [
+    "muss",
+    "Man muss immer wieder neu überlegen,",
+    42,
+    47,
+    5.78,
+    3
+   ],
+   [
+    "geht",
+    "gefräst. Es geht eine Dreiviertelautostunde nach Chemnitz zu",
+    165,
+    172,
+    5.65,
+    3
+   ],
+   [
+    "leute",
+    "hat mich immer verwirrt, wie so Leute",
+    155,
+    160,
+    5.63,
+    3
+   ],
+   [
+    "vergangenheit",
+    "Zukunft, Gegenwart, Vergangenheit an einem Tisch.",
+    0,
+    7,
+    4.79,
+    2
+   ],
+   [
+    "miteinander",
+    "Miteinander auf dem Baustellen, das Menschliche auch.",
+    46,
+    52,
+    4.78,
+    2
+   ],
+   [
+    "normal",
+    "redet man ganz normal miteinander, kriegt man nicht direkt so viel",
+    78,
+    84,
+    4.77,
+    2
+   ],
+   [
+    "jung",
+    "sind, die waren mit mir damals jung. Wir",
+    199,
+    203,
+    4.7,
+    2
+   ],
+   [
+    "baustelle",
+    "Bauingenieurin, jede Baustelle, jeder Auftrag sei anders.",
+    38,
+    45,
+    4.04,
+    4
+   ],
+   [
+    "weibliche",
+    "Weibliche Führungskräfte. ",
+    12,
+    18,
+    3.96,
+    3
+   ],
+   [
+    "menschliche",
+    "Menschliche auch. Das ist das Menschliche aber auch in der",
+    48,
+    52,
+    3.94,
+    3
+   ],
+   [
+    "stefanie",
+    "Stefanie Wentig auf dem Weg in die",
+    22,
+    25,
+    3.66,
+    2
+   ],
+   [
+    "autoritär",
+    "Die Mutti ist mehr autoritär, bin ich",
+    132,
+    137,
+    3.01,
+    3
+   ],
+   [
+    "tisch",
+    "einem Tisch. Da sind wir reingewachsen.",
+    3,
+    9,
+    3.52,
+    2
+   ],
+   [
+    "führungskräfte",
+    "Führungskräfte wie nennt sich das?",
+    8,
+    15,
+    3.29,
+    2
+   ],
+   [
+    "bauleiter",
+    "Bauleiter, stelle mich vor, ja da guckt drin und wo kann der Bauleiter.",
+    119,
+    127,
+    3.15,
+    2
+   ],
+   [
+    "monteure",
+    "Stephanie Wentzigs Monteure gerade arbeiten. Eine Bank baut hier an.",
+    171,
+    177,
+    2.82,
+    3
+   ]
+  ],
+  "kx": [
+   [
+    "drei",
+    "Drei Generationen, drei Frauen, sie sind",
+    6,
+    11,
+    5.72,
+    2
+   ],
+   [
+    "vielleicht",
+    "weil genau, vielleicht liegt es auch am",
+    54,
+    58,
+    5.72,
+    2
+   ],
+   [
+    "genau",
+    "drüben, genau. Die 54-Jährige leitet ein",
+    30,
+    36,
+    5.65,
+    2
+   ],
+   [
+    "jede",
+    "Bauingenieurin, jede Baustelle, jeder Auftrag sei anders.",
+    38,
+    45,
+    5.62,
+    2
+   ],
+   [
+    "gab",
+    "Hier in der DDR gab es viele",
+    101,
+    106,
+    5.6,
+    2
+   ],
+   [
+    "fragt",
+    "übergibt, dann fragt keiner und was mit",
+    228,
+    232,
+    5.47,
+    2
+   ],
+   [
+    "generationen",
+    "Drei Generationen, drei Frauen, sie sind",
+    6,
+    11,
+    4.67,
+    2
+   ],
+   [
+    "gegenwart",
+    "Zukunft, Gegenwart, Vergangenheit an einem Tisch.",
+    0,
+    7,
+    4.43,
+    2
+   ],
+   [
+    "cool",
+    "Ey, das ist doch voll cool, dass wir",
+    17,
+    21,
+    4.79,
+    1
+   ],
+   [
+    "schwester",
+    "deiner Schwester und das dass da einfach",
+    229,
+    233,
+    4.77,
+    1
+   ],
+   [
+    "entstanden",
+    "entstanden. Es wurde auch wenig hinterfragt.",
+    105,
+    112,
+    4.76,
+    1
+   ],
+   [
+    "ruhiger",
+    "hier ist das äh viel ruhiger geklärt, da",
+    76,
+    82,
+    4.76,
+    1
+   ],
+   [
+    "enorm",
+    "Und für mich wäre es auch enorm vom",
+    206,
+    211,
+    4.19,
+    1
+   ],
+   [
+    "übergang",
+    "Der Übergang von Mutter zu Tochter sei",
+    126,
+    131,
+    4.18,
+    1
+   ],
+   [
+    "leitet",
+    "Die 54-Jährige leitet ein Trockenbauunternehmen in Schneeberg im",
+    31,
+    38,
+    4.17,
+    1
+   ],
+   [
+    "angestellten",
+    "Auch bei den 20 Angestellten. Oskar",
+    66,
+    72,
+    4.16,
+    1
+   ],
+   [
+    "anlegen",
+    "So ist besser zum Anlegen vom Profil.",
+    178,
+    182,
+    4.13,
+    1
+   ],
+   [
+    "dirk",
+    "Dirk Bachmann ist seit 33 Jahren im",
+    181,
+    187,
+    4.11,
+    1
+   ],
+   [
+    "dynastie",
+    "Dynastie gibt und das ist was, was wir jetzt zeigen, dass es ja",
+    235,
+    242,
+    3.59,
+    1
+   ],
+   [
+    "enkelin",
+    "der 24-jährigen Enkelin schon bereit. Es war für mich einfach normal, dass",
+    150,
+    156,
+    3.55,
+    1
+   ],
+   [
+    "erzgebirge",
+    "sächsischen Erzgebirge. Sie ist Bauingenieurin, jede Baustelle, jeder",
+    35,
+    43,
+    3.55,
+    1
+   ],
+   [
+    "gudrun",
+    "Gudrun Wentig hat sich 1991 selbstständig gemacht. Eine Frau in der",
+    93,
+    100,
+    3.49,
+    1
+   ],
+   [
+    "hinterfragt",
+    "Es wurde auch wenig hinterfragt. Zumindest im Osten.",
+    107,
+    114,
+    3.49,
+    1
+   ],
+   [
+    "harmonisch",
+    "harmonisch gewesen, trotz unterschiedlicher Ansätze.",
+    128,
+    135,
+    3.48,
+    1
+   ],
+   [
+    "schneeberg",
+    "Trockenbauunternehmen in Schneeberg im sächsischen Erzgebirge. Sie ist",
+    33,
+    41,
+    2.97,
+    1
+   ],
+   [
+    "leu",
+    "Fiebig und Niklas Leu lernen hier im",
+    69,
+    74,
+    2.95,
+    1
+   ],
+   [
+    "nullpunkt",
+    "Und der Nullpunkt ist jetzt wieder hier",
+    28,
+    32,
+    2.92,
+    1
+   ],
+   [
+    "charakterlich",
+    "Vorteil, weil sie wieder charakterlich doch etwas anders ist als ich. Sie ist",
+    209,
+    215,
+    2.86,
+    1
+   ],
+   [
+    "baubranche",
+    "Baubranche, das war sie damals nicht",
+    98,
+    102,
+    2.84,
+    1
+   ],
+   [
+    "ingenieurinnen",
+    "Ingenieurinnen, die dann hier entstanden.",
+    103,
+    110,
+    2.74,
+    1
+   ]
+  ],
+  "kxv": 2,
+  "voc": 0.10682492581602374,
+  "vocv": 2,
+  "tx": "Zukunft, Gegenwart, Vergangenheit an einem Tisch. Da sind wir reingewachsen. Drei Generationen, drei Frauen, sie sind Führungskräfte wie nennt sich das? Weibliche Führungskräfte. In einer Männerdomäne auf dem Bau. Ey, das ist doch voll cool, dass wir hier als Frauen äh so das Zepter in der Hand haben. Stefanie Wentig auf dem Weg in die Werkstatt. So, ich habe wieder was. Ihre Azubis sollen ein Teil fräsen. Und der Nullpunkt ist jetzt wieder hier drüben, genau. Die 54-Jährige leitet ein Trockenbauunternehmen in Schneeberg im sächsischen Erzgebirge. Sie ist Bauingenieurin, jede Baustelle, jeder Auftrag sei anders. Man muss immer wieder neu überlegen, neue Lösungen suchen und auch das Miteinander auf dem Baustellen, das Menschliche auch. Das ist das Menschliche aber auch in der Branche, ne? Ja, das Menschliche. Aber ich sehe das immer gar nicht so, weil genau, vielleicht liegt es auch am Alter, wo ich jünger war, hat man schon ein bisschen mehr geschaut und musste sich durchsetzen, aber mittlerweile mit meinem Wissen und mit dem, was ich tue, denke ich, habe ich mir schon eine Achtung erarbeitet. Auch bei den 20 Angestellten. Oskar Fiebig und Niklas Leu lernen hier im Betrieb Trockenbau Monteur. Auf der Baustelle ist der Ton meistens etwas rauer und hier ist das äh viel ruhiger geklärt, da redet man ganz normal miteinander, kriegt man nicht direkt so viel Anschluss. Stefanie Wentig ist hier schon die zweite Geschäftsführerin. Gegründet hat das Unternehmen ihre Mutter. Und die ganze Außenwand verkleidest du ja auch, ne? Gudrun Wentig hat sich 1991 selbstständig gemacht. Eine Frau in der Baubranche, das war sie damals nicht ungewöhnlich. Hier in der DDR gab es viele Ingenieurinnen, die dann hier entstanden. Es wurde auch wenig hinterfragt. Zumindest im Osten. Ich erinnere mich, in Augsburg kam ich hatte ich die Bauberatung, ich gehe zu diesem Bauleiter, stelle mich vor, ja da guckt drin und wo kann der Bauleiter. Der Übergang von Mutter zu Tochter sei harmonisch gewesen, trotz unterschiedlicher Ansätze. Die Mutti ist mehr autoritär, bin ich jetzt ganz ehrlich. Autoritär und ich bin mehr so die empathische. Ich hätte da mal mehr auf den Tisch geklopft, so wird es gemacht. Und du du hast das mal dann überzeugt und ne? Und die nächste Nachfolgerin steht mit der 24-jährigen Enkelin schon bereit. Es war für mich einfach normal, dass Frauen Bauingenieurinnen sind und dann hat mich immer verwirrt, wie so Leute mich überrascht angeguckt haben, so als Frau Bauingenieurin und da sind seit die haben massive Vorbilder. Inzwischen sind die Teile fertig gefräst. Es geht eine Dreiviertelautostunde nach Chemnitz zu einer aktuellen Baustelle, auf der Stephanie Wentzigs Monteure gerade arbeiten. Eine Bank baut hier an. Bitte jetzt hier auch noch einen halben Zentimeter reinrücken, ne? ja. So ist besser zum Anlegen vom Profil. Okay. Dirk Bachmann ist seit 33 Jahren im Unternehmen, kennt zwei Generationen Chefin. Überstunden waren früher an der Tagesordnung. Auch viel Samstags mussten wir am in den ersten Jahre arbeiten. Das ist jetzt hier komplett nicht mehr. Die, die jetzt hier die alten Monteure sind, die waren mit mir damals jung. Wir haben alle zusammen angefangen und sind gemeinsam reingewachsen und da hoffe ich auch für sie, dass das so klappt. Und für mich wäre es auch enorm vom Vorteil, weil sie wieder charakterlich doch etwas anders ist als ich. Sie ist nicht autoritär, aber sie ist schon ein bisschen strenger als ich. Wie die Oma. Als dann so klar war, dass ich das vielleicht übernehmen werde, waren haben die Leute auch manchmal so gefragt so, ah ja und was ist mit deinem Bruder? Und wenn ein Mann seinem Sohn das Firmen äh übergibt, dann fragt keiner und was mit deiner Schwester und das dass da einfach nachgefragt und das zeigt ja auch, dass es für die Leute auch unvorstellbar ist, dass es einfach so eine weibliche Dynastie gibt und das ist was, was wir jetzt zeigen, dass es ja doch geht. Denn nach Vergangenheit und Gegenwart wird auch die Zukunft hier weiblich. Du hast das Video bis zu Ende geschaut? Dann kannst du auch ein Abo da lassen.",
+  "gist": "w",
+  "status": "ok",
+  "src": "auto"
+ },
+ "laIjoFzhYtw": {
+  "channel": "tagesschau",
+  "lang": "de",
+  "checked": "2026-12-01T20:21:59+00:00",
+  "title": "Kanzler Merz in Rom: Audienz bei Papst Leo und Treffen mit Meloni",
+  "duration": 442,
+  "published": "20261130",
+  "spoken": "de",
+  "spoken_v": 2,
+  "pace": 159.0,
+  "rare": 0.0609,
+  "var": 0.8431,
+  "cl": null,
+  "speech_s": 433.5,
+  "tokens": 1149,
+  "kw": [
+   [
+    "beiden",
+    "die beiden haben sich bereits unterhalten und ich glaube, du liegst",
+    84,
+    90,
+    5.38,
+    8
+   ],
+   [
+    "grosse",
+    "",
+    0,
+    0,
+    5.21,
+    7
+   ],
+   [
+    "andere",
+    "für andere äh CDU-Politiker oft ein Thema ist und war, die sich auch",
+    44,
+    53,
+    5.0,
+    7
+   ],
+   [
+    "italien",
+    "Giorgia Meloni. Deutschland und Italien sind ja beim zukünftigen EU-Haushalt",
+    166,
+    173,
+    4.83,
+    7
+   ],
+   [
+    "papst",
+    "Jahren vom Papst zu einer Privataudienz",
+    4,
+    9,
+    4.47,
+    11
+   ],
+   [
+    "politische",
+    "politische Bedeutung hat denn diese Privataudienz für ihn?",
+    8,
+    15,
+    4.61,
+    5
+   ],
+   [
+    "leo",
+    "dieser Moment heute bei Papst Leo schon",
+    58,
+    65,
+    4.27,
+    5
+   ],
+   [
+    "intelligenz",
+    "Folgen künstlicher Intelligenz, spricht aber auch immer wieder die Kriege der",
+    67,
+    73,
+    4.23,
+    5
+   ],
+   [
+    "merz",
+    "Friedrich Merz wird ja als erster",
+    0,
+    5,
+    3.66,
+    12
+   ],
+   [
+    "ähm",
+    "ähm Verhalten positiv bewertet, sondern natürlich vor allem vor den Risiken",
+    102,
+    109,
+    4.12,
+    6
+   ],
+   [
+    "künstliche",
+    "Künstliche Intelligenz, da gab es ja",
+    89,
+    94,
+    3.92,
+    5
+   ],
+   [
+    "konservativen",
+    "Sieg der der spanischen Konservativen. Sie hat ja sehr enge Beziehungen",
+    368,
+    377,
+    3.69,
+    4
+   ],
+   [
+    "sozialdemokraten",
+    "einem Sozialisten oder Sozialdemokraten regiert wird eine ganz andere",
+    401,
+    410,
+    3.31,
+    3
+   ],
+   [
+    "sanchez",
+    "Ministerpräsidenten Sanchez und sie dürfte und sie wird sich sehr freuen",
+    363,
+    369,
+    3.27,
+    2
+   ],
+   [
+    "audienz",
+    "erste Audienz, die erste Privataudienz gewesen, die Friedrich Merz bekommen hat",
+    29,
+    36,
+    3.18,
+    2
+   ],
+   [
+    "bilaterale",
+    "kommen, wie kann man dann das bilaterale",
+    236,
+    243,
+    3.07,
+    2
+   ],
+   [
+    "privataudienz",
+    "Jahren vom Papst zu einer Privataudienz",
+    4,
+    9,
+    2.26,
+    3
+   ],
+   [
+    "enzyklika",
+    "Enzyklika zur künstlichen Intelligenz, in der Papst Leo eben nicht nur die",
+    93,
+    103,
+    2.64,
+    2
+   ]
+  ],
+  "kx": [
+   [
+    "friedrich",
+    "Friedrich Merz wird ja als erster",
+    0,
+    5,
+    4.8,
+    7
+   ],
+   [
+    "gesagt",
+    "in einem Beitrag gesagt hat, der Vatikan",
+    157,
+    162,
+    5.68,
+    6
+   ],
+   [
+    "thema",
+    "riesiges politisches Thema, so wie das",
+    42,
+    48,
+    5.36,
+    6
+   ],
+   [
+    "dürfte",
+    "katholischen Glauben und deshalb dürfte dieser Moment heute bei Papst Leo schon",
+    56,
+    65,
+    5.22,
+    6
+   ],
+   [
+    "kommen",
+    "in Kontakt zu kommen und so ist es nun",
+    25,
+    30,
+    5.71,
+    5
+   ],
+   [
+    "gibt",
+    "Also es gibt wohl keinen Politiker, den",
+    356,
+    362,
+    5.6,
+    5
+   ],
+   [
+    "verhältnis",
+    "Verhältnis im Moment beschreiben? Das bilaterale Verhältnis zwischen",
+    239,
+    248,
+    4.66,
+    4
+   ],
+   [
+    "krieg",
+    "ist sicherlich äh Krieg und Frieden, die",
+    124,
+    130,
+    4.64,
+    4
+   ],
+   [
+    "ukraine",
+    "Solidarität mit der Ukraine, mit der",
+    134,
+    139,
+    4.51,
+    4
+   ],
+   [
+    "brüssel",
+    "vergangene Woche in Brüssel hat man den",
+    180,
+    184,
+    4.31,
+    4
+   ],
+   [
+    "rom",
+    "dieses Treffen heute in Rom dient genau",
+    222,
+    227,
+    4.69,
+    3
+   ],
+   [
+    "unterschiedlichen",
+    "ja beide aus unterschiedlichen Lagern kommen, wie kann man dann das bilaterale",
+    235,
+    243,
+    4.43,
+    3
+   ],
+   [
+    "spanischen",
+    "Rivalen empfunden hat als den spanischen",
+    361,
+    366,
+    4.19,
+    2
+   ],
+   [
+    "blick",
+    "brauche einen realistischeren Blick auf die Weltlage.",
+    158,
+    165,
+    4.17,
+    2
+   ],
+   [
+    "vorgänger",
+    "Vorgänger äh Papst Franziskus seine Solidarität mit der Ukraine, mit der",
+    131,
+    139,
+    4.17,
+    2
+   ],
+   [
+    "kanzler",
+    "Kanzler Friedrich Merz zu seinem katholischen Glauben und deshalb dürfte",
+    54,
+    61,
+    4.15,
+    2
+   ],
+   [
+    "solidarität",
+    "Solidarität mit der Ukraine, mit der",
+    134,
+    139,
+    4.13,
+    2
+   ],
+   [
+    "ausgeben",
+    "aufnehmen darf, nicht mehr Geld ausgeben",
+    193,
+    199,
+    4.07,
+    2
+   ],
+   [
+    "gremien",
+    "in kirchlichen Gremien engagieren, aber gleichzeitig steht eben",
+    49,
+    57,
+    3.58,
+    1
+   ],
+   [
+    "verständigung",
+    "Brücke, eine Verständigung finden. Und wenn wir darauf schauen, dass",
+    226,
+    234,
+    3.54,
+    1
+   ],
+   [
+    "vox",
+    "zu Vox. Von daher ist das tatsächlich",
+    376,
+    381,
+    3.49,
+    1
+   ],
+   [
+    "regelwerk",
+    "und da ein Regelwerk, ein internationales fordert und Kanzler Merz",
+    110,
+    117,
+    3.41,
+    1
+   ],
+   [
+    "europäischen",
+    "überrascht in der Europäischen Union, dass Giorgia Meloni unverbrüchlich zur",
+    297,
+    305,
+    3.38,
+    1
+   ],
+   [
+    "abgesprochen",
+    "abgesprochen gewesen, die er dann auch",
+    326,
+    331,
+    3.37,
+    1
+   ],
+   [
+    "annähern",
+    "beide annähern? Also nach dem gescheiterten EU-Gipfel",
+    174,
+    183,
+    2.99,
+    1
+   ],
+   [
+    "aussenpolitischen",
+    "",
+    0,
+    0,
+    2.98,
+    1
+   ],
+   [
+    "gesprächsthema",
+    "Gesprächsthema gewesen sein. Das andere ist sicherlich äh Krieg und Frieden, die",
+    122,
+    130,
+    2.96,
+    1
+   ],
+   [
+    "rivalen",
+    "Rivalen empfunden hat als den spanischen",
+    361,
+    366,
+    2.95,
+    1
+   ],
+   [
+    "wogen",
+    "hat äh tatsächlich auch hier die Wogen",
+    330,
+    335,
+    2.78,
+    1
+   ],
+   [
+    "dissens",
+    "Dissens zur Bundesregierung, äh sogar so",
+    149,
+    155,
+    2.76,
+    1
+   ]
+  ],
+  "kxv": 2,
+  "voc": 0.11401218450826806,
+  "vocv": 2,
+  "tx": "Friedrich Merz wird ja als erster katholischer Bundeskanzler seit fast 30 Jahren vom Papst zu einer Privataudienz empfangen. Welche persönliche, aber auch politische Bedeutung hat denn diese Privataudienz für ihn? Ja, es ist ja immer wieder erstaunlich. Der Papst verfügt ja an sich nicht über eine große politische Macht, aber gleichzeitig suchen alle Mächtigen dieser Welt irgendwie auch mit dem Papst in Kontakt zu kommen und so ist es nun eben heute die erste General äh die erste Audienz, die erste Privataudienz gewesen, die Friedrich Merz bekommen hat und natürlich ist es für ihn ein … so wie das für andere äh CDU-Politiker oft ein Thema ist und war, die sich auch in kirchlichen Gremien engagieren, aber gleichzeitig steht eben Kanzler Friedrich Merz zu seinem katholischen Glauben und deshalb dürfte dieser Moment heute bei Papst Leo schon auch ein besonderer Moment für ihn sein. Und Papst Leo beschäftigt sich ja intensiv mit den gesellschaftlichen Folgen künstlicher Intelligenz, spricht aber auch immer wieder die Kriege der Welt an und die damit verbundene gesellschaftliche Verantwortung. Welche Themen dürften heute dann im Mittelpunkt stehen? Ja, also die Audienz, … Intelligenz, da gab es ja dieses Lehrschreiben des Papstes, diese Enzyklika zur künstlichen Intelligenz, in der Papst Leo eben nicht nur die Chancen äh der künstlichen Intelligenz ähm Verhalten positiv bewertet, sondern natürlich vor allem vor den Risiken warnt, dass der Mensch unter die Räder kommt durch die künstliche Intelligenz und da ein Regelwerk, ein internationales fordert und Kanzler Merz hat vor seinem Sommerurlaub angekündigt, dass er sich diese Enzyklika, diesen Text von Papst Leo als mitnehmen will. Das könnte ein Gesprächsthema gewesen sein. Das andere ist sicherlich äh Krieg … der angegriffenen Ukraine immer wieder zum Ausdruck gebracht, sagt aber gleichzeitig auch immer wieder etwas gegen äh die Aufrüstungsspirale, gegen Milliarden, die für Waffen ausgegeben werden. Und da liegt er ja in einem gewissen Dissens zur Bundesregierung, äh sogar so weit, dass ähm der Botschafter der Bundesrepublik am Heiligen Stuhl neulich in einem Beitrag gesagt hat, der Vatikan brauche einen realistischeren Blick auf die Weltlage. Tja, und nach dem Papst trifft Merz ja die italienische Ministerpräsidentin Giorgia Meloni. Deutschland und Italien sind ja beim zukünftigen EU-Haushalt … man den Eindruck, größer könnten die Unterschiede kaum sein zwischen diesen beiden Ländern. Deutschland ist ja mit sechs anderen EU-Mitgliedstaaten der Meinung, dass die EU im künftigen Haushalt eben nicht neue Schulden aufnehmen darf, nicht mehr Geld ausgeben darf. Und Italien sieht das, wie viele andere Staaten, anders. Italien ist ja ein Nettozahler und Giorgia Meloni hat ähm gesagt, also sie sieht es überhaupt nicht ein, dass sie künftig mehr zahlen soll und weniger Leistungen aus Brüssel bekommen soll. Und sie sagt auch, also das braucht noch Lichtjahre, bis wir da zu einer … dieses Treffen heute in Rom dient genau dazu, dass die beiden da irgendwie eine Brücke, eine Verständigung finden. Und wenn wir darauf schauen, dass Giorgia Meloni ja für Merz auch eine wichtige Partnerin in Europa ist, obwohl ja beide aus unterschiedlichen Lagern kommen, wie kann man dann das bilaterale Verhältnis im Moment beschreiben? Das bilaterale Verhältnis zwischen Deutschland und Italien zurzeit ist sehr sehr gut, weil das persönliche Verhältnis zwischen Giorgia Meloni und Friedrich Merz sehr gut ist, deutlich besser als das von Giorgia Meloni mit Bundeskanzler Scholz, also dem … aus unterschiedlichen Parteien Familien und trotzdem sind sie aber in ihrem politischen Ansichten und Absichten doch ziemlich oft einer Meinung, wenn man mal vom Geld absieht und dem EU-Haushalt, aber da hört ja bekanntlich jede Freundschaft auf. Und beim Ukraine-Krieg wiederum ist ja das Verhältnis zwischen Meloni und den ukrainischen Präsidenten Selenskyj mindestens angespannt. Wie würdest du das aktuell beschreiben? Na ja, man hat sich ja immer äh gewundert und dann war man auch positiv überrascht in der Europäischen Union, dass Giorgia Meloni unverbrüchlich zur Solidarität mit der … praktisch ähm vor Italien, sieht das etwas anders aus und Giorgia Meloni und ihr Außenminister haben ja sehr deutlich Selenskyj zu verstehen gegeben, dass sie das überhaupt nicht gut finden und seine Erklärung, das sei mit den EU-Partnern abgesprochen gewesen, die er dann auch im Nachhinein zurückgenommen hat, die hat äh tatsächlich auch hier die Wogen nicht glätten können. Von daher dürfte das tatsächlich bei den nächsten Verhandlungen zu diesem Thema durchaus auch zur Sprache kommen. Dann noch ein kurzer Blick auf Spanien Thema. Nach dem Wahlsieg des rechten Lagers dort verändern sich ja … wohl keinen Politiker, den äh Giorgia Meloni in Europa als größeren Rivalen empfunden hat als den spanischen Ministerpräsidenten Sanchez und sie dürfte und sie wird sich sehr freuen über den Sieg der der spanischen Konservativen. Sie hat ja sehr enge Beziehungen gepflegt auch zur extremen Rechten, also zu Vox. Von daher ist das tatsächlich für Meloni ein ein Sieg auf ganzer Linie auch in ihrer außenpolitischen Agenda. Trennten sie und Sanchez Welten beispielsweise, wenn man die Flüchtlingspolitik ansieht. Ob das bei Friedrich Merz ähnlich tief zerklüftet war, das glaube ich nicht und … Gemengelage vorfinden. Auch in Brüssel, ob die unbedingt zum Vorteil für die konservativen Parteien in Europa ist, weiß man nicht, denn bisher gibt es ja eben diese große Koalition in Brüssel mit den Sozialdemokraten, mit der Volkspartei und es gibt nicht wenige Sozialdemokraten in Spanien und auch in Italien, die sagen, diese große Koalition müssen wir jetzt aufkündigen, um uns klarer von den Konservativen abzugrenzen und das könnte durchaus auch ungemütlich werden, auch für das konservative Lager in Europa. Du hast das Video bis zum Ende geschaut, dann kannst du auch ein Abo da lassen.",
+  "gist": "s",
+  "status": "ok",
+  "src": "auto"
  }
 }
