@@ -35467,7 +35467,7 @@
  "Tk6yTqHzdh0": {
   "channel": "Learn Norwegian Now! (Lær Norsk Nå)",
   "lang": "no",
-  "checked": "2026-11-25T17:53:54+00:00",
+  "checked": "2026-12-02T01:07:04+00:00",
   "title": "Why isn't Norway in the EU? | Norwegian Practice",
   "duration": 1295,
   "published": "20241028",
@@ -35481,20 +35481,28 @@
   "tokens": 2716,
   "kw": [
    [
-    "viktig",
-    "For eksempel ser man dette med Maastrichtavtalen som er en veldig viktig avtale.",
-    279,
-    287,
-    5.67,
-    18
-   ],
-   [
     "land",
     "Så vi har altså tre land som er veldig like Norge, som har et veldig likt politisk klima,",
     41,
     50,
     5.55,
-    17
+    25
+   ],
+   [
+    "viktig",
+    "For eksempel ser man dette med Maastrichtavtalen som er en veldig viktig avtale.",
+    279,
+    287,
+    5.67,
+    21
+   ],
+   [
+    "stor",
+    "Det var en veldig stor andel av de som kunne stemme, de over 18 år som kunne stemme som stemte.",
+    416,
+    423,
+    5.76,
+    14
    ],
    [
     "altså",
@@ -35505,20 +35513,12 @@
     14
    ],
    [
-    "økonomisk",
-    "en økonomisk situasjon, og spesielt kulturelle bånd, som gjør at vi er like spesielt Sverige og Danmark.",
-    50,
-    62,
-    4.94,
-    9
-   ],
-   [
     "europeiske",
     "hvorfor er ikke Norge med i EU? Hvorfor er ikke Norge med i Den europeiske union.",
     7,
     15,
-    4.72,
-    25
+    4.32,
+    32
    ],
    [
     "flertall",
@@ -35526,7 +35526,7 @@
     510,
     517,
     4.69,
-    12
+    15
    ],
    [
     "fiske",
@@ -35534,14 +35534,14 @@
     736,
     745,
     4.41,
-    11
+    12
    ],
    [
-    "avtalen",
-    "Vi hadde EØS-avtalen, som jeg skal snakke litt mer om helt til slutt.",
-    595,
-    601,
-    4.79,
+    "politikerne",
+    "Men valget i 1972 gikk ikke som vel som kasnkje politikerne ønsket, 53,5 % stemte imot.",
+    185,
+    195,
+    4.62,
     8
    ],
    [
@@ -35550,7 +35550,15 @@
     7,
     15,
     4.04,
-    22
+    28
+   ],
+   [
+    "næring",
+    "Fiske er en veldig viktig næring. Det er en viktig næring for mange kystsamfunn,",
+    760,
+    766,
+    4.17,
+    6
    ],
    [
     "jordbruk",
@@ -35561,20 +35569,20 @@
     6
    ],
    [
-    "unionen",
-    "Norske politikere vil jeg tro ønsket å påvirke hvor denne her unionen skulle gå.",
-    370,
-    379,
-    3.72,
-    6
+    "selvstendighet",
+    "Så \"nei-sida\" argumenterte nei til EU på grunn av at vi da ville miste deler av vår selvstendighet, autonomi,",
+    650,
+    661,
+    3.69,
+    5
    ],
    [
-    "næring",
-    "Fiske er en veldig viktig næring. Det er en viktig næring for mange kystsamfunn,",
-    760,
-    766,
-    4.17,
-    5
+    "splitta",
+    "Og dette spørsmålet: skal Norge gå inn i EU, ja eller nei? splitta det norske samfunnet.",
+    453,
+    460,
+    3.41,
+    4
    ],
    [
     "efta",
@@ -35585,27 +35593,19 @@
     4
    ],
    [
+    "fremst",
+    "Og var først og fremst en økonomisk samarbeid.",
+    135,
+    140,
+    3.35,
+    4
+   ],
+   [
     "optimisme",
     "Jeg tror også det var optimisme rundt europeisk integrering,",
     308,
     315,
     3.49,
-    2
-   ],
-   [
-    "splitta",
-    "Og dette spørsmålet: skal Norge gå inn i EU, ja eller nei? splitta det norske samfunnet.",
-    453,
-    460,
-    2.45,
-    3
-   ],
-   [
-    "euroen",
-    "Og euroen. Man får en valuta som er felles for de europeiske landene i EU.",
-    286,
-    296,
-    2.96,
     2
    ],
    [
@@ -35619,27 +35619,51 @@
   ],
   "kx": [
    [
-    "like",
-    "Så vi har altså tre land som er veldig like Norge, som har et veldig likt politisk klima,",
-    41,
-    50,
-    5.77,
-    7
-   ],
-   [
     "valg",
     "Norge har hatt to valg om å bli med i EU.",
     78,
     84,
     5.32,
-    7
+    12
    ],
    [
-    "landene",
-    "Som gjorde at vi også tenkte at det kunne være riktig å gå inn i EF sammen med disse to landene",
-    164,
-    174,
-    4.63,
+    "stemme",
+    "Det var en veldig stor andel av de som kunne stemme, de over 18 år som kunne stemme som stemte.",
+    416,
+    423,
+    4.98,
+    12
+   ],
+   [
+    "avtalen",
+    "Vi hadde EØS-avtalen, som jeg skal snakke litt mer om helt til slutt.",
+    595,
+    601,
+    4.88,
+    12
+   ],
+   [
+    "andre",
+    "Den andre gangen var i 1994.",
+    95,
+    99,
+    5.6,
+    11
+   ],
+   [
+    "økonomisk",
+    "en økonomisk situasjon, og spesielt kulturelle bånd, som gjør at vi er like spesielt Sverige og Danmark.",
+    50,
+    62,
+    4.94,
+    11
+   ],
+   [
+    "politisk",
+    "Så vi har altså tre land som er veldig like Norge, som har et veldig likt politisk klima,",
+    41,
+    50,
+    5.16,
     8
    ],
    [
@@ -35651,20 +35675,92 @@
     7
    ],
    [
-    "selvstendighet",
-    "Så \"nei-sida\" argumenterte nei til EU på grunn av at vi da ville miste deler av vår selvstendighet, autonomi,",
-    650,
-    661,
-    3.69,
+    "argumenter",
+    "Hvilke argumenter hadde \"ja\" og \"nei\" siden?",
+    552,
+    557,
+    4.21,
+    7
+   ],
+   [
+    "spesielt",
+    "en økonomisk situasjon, og spesielt kulturelle bånd, som gjør at vi er like spesielt Sverige og Danmark.",
+    50,
+    62,
+    4.72,
     5
    ],
    [
-    "fornøyde",
-    "Vi er fornøyde med EØS-avtalen. Det er 60-70 % som sier at de er fornøyde.",
-    1109,
-    1117,
-    4.09,
+    "helt",
+    "Vi hadde EØS-avtalen, som jeg skal snakke litt mer om helt til slutt.",
+    595,
+    601,
+    4.78,
     4
+   ],
+   [
+    "handle",
+    "Det er veldig viktig at vi kan handle fritt med europeiske land.",
+    365,
+    371,
+    4.76,
+    4
+   ],
+   [
+    "positive",
+    "det var mange som var kjempe positive til EU, som syntes dette var kjempeviktig.",
+    956,
+    962,
+    4.7,
+    4
+   ],
+   [
+    "skeptiske",
+    "Og da var man veldig skeptiske til EUs regler",
+    745,
+    752,
+    4.18,
+    4
+   ],
+   [
+    "framtid",
+    "Jeg tror ikke Norge kommer til å gå inn i EU i nærmeste framtid.",
+    1225,
+    1231,
+    4.04,
+    3
+   ],
+   [
+    "kulturelle",
+    "som vi også har veldig nære kulturelle og politiske og økonomiske bånd.",
+    31,
+    39,
+    3.94,
+    3
+   ],
+   [
+    "folkeavstemning",
+    "90-tallet. Vi har en ny folkeavstemning i 1994.",
+    216,
+    223,
+    3.87,
+    3
+   ],
+   [
+    "euroen",
+    "Og euroen. Man får en valuta som er felles for de europeiske landene i EU.",
+    286,
+    296,
+    4.14,
+    2
+   ],
+   [
+    "fiskere",
+    "tyske og nederlandske fiskere. Man ville at fisket skulle være norsk.",
+    786,
+    792,
+    4.11,
+    2
    ],
    [
     "integrasjon",
@@ -35675,11 +35771,43 @@
     1
    ],
    [
-    "argumenterte",
+    "nederlandske",
+    "tyske og nederlandske fiskere. Man ville at fisket skulle være norsk.",
+    786,
+    792,
+    3.5,
+    1
+   ],
+   [
+    "interesserte",
+    "De var veldig interesserte i dette.",
+    449,
+    454,
+    3.49,
+    1
+   ],
+   [
+    "fortsettelse",
+    "som, liksom, en fortsettelse av først den danske union,",
+    723,
+    728,
+    3.34,
+    1
+   ],
+   [
+    "majoriteten",
+    "majoriteten av norske politikere ønsket å gå inn i EU.",
+    346,
+    351,
+    3.34,
+    1
+   ],
+   [
+    "autonomi",
     "Så \"nei-sida\" argumenterte nei til EU på grunn av at vi da ville miste deler av vår selvstendighet, autonomi,",
     650,
     661,
-    3.56,
+    3.19,
     1
    ],
    [
@@ -35687,30 +35815,6 @@
     "\"Vi må ta vare på hvem vi er. Vi er nordmenn. Vi er ikke europeere.\"",
     968,
     975,
-    3.56,
-    1
-   ],
-   [
-    "folkeavstemningen",
-    "Politikerne, atlså de politikerne som ville inn i EU, tapte folkeavstemningen, folket.",
-    941,
-    948,
-    3.5,
-    1
-   ],
-   [
-    "fiskebåter",
-    "Man ville ikke ha europeiske fiskebåter i Nord-Norge for eksempel.",
-    755,
-    761,
-    2.94,
-    1
-   ],
-   [
-    "deltakelsen",
-    "Det er faktisk den høyeste deltakelsen i et valg i norsk historie etter 1945, etter 2. verdenskrig.",
-    431,
-    439,
     2.93,
     1
    ],
@@ -35721,18 +35825,52 @@
     969,
     2.77,
     1
+   ],
+   [
+    "kjempeviktig",
+    "det var mange som var kjempe positive til EU, som syntes dette var kjempeviktig.",
+    956,
+    962,
+    2.73,
+    1
+   ],
+   [
+    "høyresiden",
+    "Det var flertall i Høyre, partiet Høyret som er det største partiet på høyresiden,",
+    510,
+    517,
+    2.6,
+    1
+   ],
+   [
+    "gan",
+    "Det har gått 20 år siden sist gang, så det har gått ganske lenge siden sist gan. Men det er også veldig viktige ting som skjer i EF og EU.",
+    238,
+    251,
+    2.48,
+    1
+   ],
+   [
+    "senterpartiet",
+    "Det var Sp. Senterpartiet var sterkt uenig.",
+    539,
+    545,
+    2.4,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.03917050691244239,
+  "vocv": 2,
   "tx": "Hei alle sammen, velkommen til en ny episode. I denne episoden så tenkte jeg at vi skulle snakke om hvorfor er ikke Norge med i EU? Hvorfor er ikke Norge med i Den europeiske union. Alle våre naboland er med ... vel utenom Russland, i Den europeiske union. Det vil si Finland er med i Den europeisisk union. Sverige er med i EU. Og, vel, for så vidt ikke vårt naboland, men Danmark, som vi også har veldig nære kulturelle og politiske og økonomiske bånd. Danmark er også med i EU. Så vi har altså tre land som er veldig like Norge, som har et veldig likt politisk klima, en økonomisk situasjon, og … 1972, var først og fremst Storbritannia som ville inn og som kom inn i EF i 1973, altså året etterpå. Og Danmark som også gikk inn i dette. Storbritannia og Danmark er to viktige land for Norge. Som gjorde at vi også tenkte at det kunne være riktig å gå inn i EF sammen med disse to landene som vi har nære forbindelser med, som vi samarbeider med mye med. Og som vi har mange handelsforbindelser med. Og kulturelle bånd, selvfølgelig. Men valget i 1972 gikk ikke som vel som kasnkje politikerne ønsket, 53,5 % stemte imot. Bare for å ta det sånn: EF besto av veldig få land. Det var først og … viktig avtale. Og euroen. Man får en valuta som er felles for de europeiske landene i EU. Nå er det ikke alle landene i EU som har tatt euroen. Men på denne tiden tenkte man at det var viktig å bli med i dette prosjektet, det europeiske prosjektet. Jeg tror også det var optimisme rundt europeisk integrering, altså integrering av de europeiske landene i en sånn union. Det er et veldig ideelt og fint prosjekt, selv om det også har store problemer. Men det kan vi snakke om senere. Det som også var viktig på 90-tallet, var at Sverige, Finland gikk inn i EU på akkurat denne tida. Det ble viktig … deltakelsen i et valg i norsk historie etter 1945, etter 2. verdenskrig. Dette var et valg der alle omtrent i det norske samfunnet var involverte. De var veldig interesserte i dette. Og dette spørsmålet: skal Norge gå inn i EU, ja eller nei? splitta det norske samfunnet. Det skapte sterke krefter, ja mot nei. Det splitta samfunn, det splitta familier, det var familier som ikke kunne snakke med hverandre i denne her perioden. Det var sterke følelser på ja og nei-siden. Det var ikke bare familier eller samfunnet, det var også politiske partier. For eksempel, det største partiet på denne … visste at det var viktig for Norge å kunne handle, å kunne selge fisk, olje og gass til Europa. Og importere varer som vi trenger fra Europa. Dette er veldig viktig for Norge. De norske politikerne ville ikke at Norge skulle miste dette. Men vi hadde allerede dette på dette tidspunktet. Vi hadde EØS-avtalen, som jeg skal snakke litt mer om helt til slutt. Men det sikra Norge en plass i det indre europeiske markedet. At Norge kunne handle med andre europeiske land uten å betale toll. Det er veldig viktig. Det økonomiske argumentet til ja-siden var ikke så veldig godt på grunn av at vi … ord. Fordi det var veldig lett å ta dette her \"union\" ordet og knytte det til norsk historie. og den historien vi har med å ikke ha vært et fritt land, med å ikke ha hatt selvstendighet. Og nå skulle ta Norge tilbake til en ny union, en europeisk union, som, liksom, en fortsettelse av først den danske union, så den svenske union, og nå skal vi plutselig ha en europeisk union. Det ble ikke sett på som så veldig positivt i Norge. Det andre var de viktige næringene i Norge, fiske og jordbruk, altså å plante ting og å fiske. Og da var man veldig skeptiske til EUs regler og samarbeid med … kjempe med Frankrike om å selge jordbruksprodukter. Det var også mange bønder som var enormt skeptiske til EU. ja, så var det altså nei-sida som vant, men det var store forskjeller i Norge. Det var ikke alle steder i Norge som hadde flertall for nei. For eksempel i Oslo, spesielt Oslo og andre store byer i Norge, var det flertall for ja til å ta Norge inn i EU. Det kan nok ha med at i byene var det flere som jobbet internasjonalt. Det var sikkert flere som var litt liberale. Hadde slike liberale ideer om et europeisk samarbeid. Det hørtes fint ut. Og kanskje selvstendighetsargumentet ikke … vil rokke ved norsk selvstendighet.\" \"Vi må ta vare på hvem vi er. Vi er nordmenn. Vi er ikke europeere.\" sant vel, store splittelser i det norske samfunnet. Og helt til slutt tenkte jeg å bare tenke litt rundt: Kommer Norge til å gå inn i EU i framtida? Kommer Norge til å bli en del av Den europeiske union? La oss først ta litt av hva vi har nå. Nå har vi EØS-avtalen, der en avtale mellom EU og EFTA-landene, som Norge er et EFTA-land, Liechtenstein er et EFTA-land og Island er et EFTA-land. Vi har en avtale mellom EU og Island, Norge og Liechtenstein. Denne avtalen gir Norge adgang til det … si. Vi har ikke noe imot EU, men vi vil ikke at Norge skal være en del av EU. Vi er fornøyde med EØS-avtalen. Det er 60-70 % som sier at de er fornøyde. Eller greit fornøyde med EØS-avtalen. Vi er for å samarbeide med EU. Men det er et klart flertall. Og et sterkere flertall enn det var i 1994, mot å gå inn i EU. Dette har sikkert blitt noe helt annet igjen enn i 1994. Så i 1994 var det først og fremst en union mellom vest-europeiske land. Nå har det blitt noe helt annet. Nå har mange, mange land fra Sentral- og Øst-Europa gått inn i EU. I tillegg til at man diskuterer muligheten for … i EU, eller i hvert fall ta debatten på ny. Det kan være hvis EU bryter EØS-avtalen. Vi vil ikke ha EØS-avtalen lenger. Da må vi i Norge sannsynligvis ta en ny EU-debatt om vi skal gå inn i EU eller ikke. Men sånn det ser ut nå, så tror jeg de aller fleste er fornøyde med EØS-avtalen og vil ikke ha et nytt valg om EU. og flertallet av den norske befolkningen akkurat nå er imot å gå inn i EU. At Norge skal gå inn i EU. Så det er litt statusen om hvorfor Norge ikke er med i EU. Og altså at jeg ikke tror at Norge blir en del av EU i nærmeste framtid. Det var alt for denne videoen. Ha det bra.",
   "gist": "s",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.0391425908667288
+  "src": "cc"
  },
  "hRQTmtBiTYw": {
   "channel": "To Understand Norwegian",
   "lang": "no",
-  "checked": "2026-11-25T23:06:06+00:00",
+  "checked": "2026-12-02T01:08:27+00:00",
   "title": "Count Hours With The Language, Not Years - Intermediate Norwegian",
   "duration": 310,
   "published": "20250713",
@@ -35750,40 +35888,40 @@
     "tenke Hvor mange timer har jeg brukt på",
     52,
     59,
-    5.36,
+    5.11,
     10
-   ],
-   [
-    "lært",
-    "man har lært et språk fordi mange personer sier at de har lært",
-    26,
-    43,
-    4.83,
-    5
-   ],
-   [
-    "ett",
-    "år eller ett år på å lære et språk sier",
-    63,
-    72,
-    5.53,
-    4
-   ],
-   [
-    "brukt",
-    "tenke Hvor mange timer har jeg brukt på",
-    52,
-    59,
-    5.51,
-    4
    ],
    [
     "språket",
     "språket det å si at man har brukt mange",
     58,
     70,
-    4.58,
-    6
+    5.0,
+    10
+   ],
+   [
+    "brukt",
+    "tenke Hvor mange timer har jeg brukt på",
+    52,
+    59,
+    5.68,
+    9
+   ],
+   [
+    "lært",
+    "man har lært et språk fordi mange personer sier at de har lært",
+    26,
+    43,
+    5.28,
+    8
+   ],
+   [
+    "læringen",
+    "på norsk læringen deres timer dere",
+    225,
+    233,
+    4.45,
+    2
    ],
    [
     "skriv",
@@ -35794,45 +35932,61 @@
     2
    ],
    [
-    "videoer",
-    "på podcaster på å se på mine videoer",
-    232,
-    242,
-    4.37,
-    2
-   ],
-   [
     "telle",
     "telle timer er ikke noe alle kommer på",
     166,
     178,
     4.14,
-    4
-   ],
-   [
-    "læringen",
-    "på norsk læringen deres timer dere",
-    225,
-    233,
-    2.68,
-    2
+    5
    ]
   ],
   "kx": [
    [
-    "språk",
-    "man har lært et språk fordi mange personer sier at de har lært",
-    26,
-    43,
-    5.0,
+    "andre",
+    "kan de mye mer enn den andre personen",
+    142,
+    151,
+    5.6,
     4
    ],
    [
-    "bruker",
-    "gang begynne å telle timer dere bruker",
-    220,
-    229,
-    5.65,
+    "snakke",
+    "Norwegian I dag skal vi snakke litt om",
+    15,
+    27,
+    5.46,
+    4
+   ],
+   [
+    "ett",
+    "år eller ett år på å lære et språk sier",
+    63,
+    72,
+    5.38,
+    4
+   ],
+   [
+    "høre",
+    "bruker på å se Netflix serier på å høre",
+    228,
+    237,
+    5.42,
+    3
+   ],
+   [
+    "person",
+    "du kan mye norsk mens en annen person",
+    125,
+    134,
+    5.3,
+    3
+   ],
+   [
+    "videoer",
+    "på podcaster på å se på mine videoer",
+    232,
+    242,
+    4.87,
     3
    ],
    [
@@ -35844,11 +35998,11 @@
     1
    ],
    [
-    "personen",
-    "kan de mye mer enn den andre personen",
-    142,
-    151,
-    4.77,
+    "programmer",
+    "tv-programmer man snakker ikke med venner og kollegaer på norsk og man ikke",
+    104,
+    119,
+    4.76,
     1
    ],
    [
@@ -35860,19 +36014,27 @@
     1
    ],
    [
-    "kollegaer",
-    "venner og kollegaer på norsk og man ikke",
-    108,
-    119,
-    3.87,
+    "serier",
+    "bruker på å se Netflix serier på å høre",
+    228,
+    237,
+    4.73,
     1
    ],
    [
-    "notater",
-    "bok eller på notater på mobilen og skriv",
-    241,
-    251,
-    3.86,
+    "enklere",
+    "med en gang det er enklere å huske Hm",
+    171,
+    182,
+    4.71,
+    1
+   ],
+   [
+    "visst",
+    "visst antall timer som vil si mye mer om",
+    278,
+    286,
+    4.67,
     1
    ],
    [
@@ -35880,7 +36042,23 @@
     "registrerer så vil du ende opp med et",
     275,
     283,
-    3.83,
+    4.08,
+    1
+   ],
+   [
+    "oppfordrer",
+    "jeg oppfordrer dere i dag til å med en",
+    215,
+    226,
+    3.98,
+    1
+   ],
+   [
+    "notater",
+    "bok eller på notater på mobilen og skriv",
+    241,
+    251,
+    3.67,
     1
    ],
    [
@@ -35900,11 +36078,13 @@
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.016666666666666666,
+  "vocv": 2,
   "tx": "Hei og velkommen til en ny video her på to understand Norwegian I dag skal vi snakke litt om språklæring om hvor lenge man kan si at man har lært et språk fordi mange personer sier at de har lært et språk i så så mange år for eksempel Jeg har lært norsk nå i tre år men i virkeligheten burde man heller tenke Hvor mange timer har jeg brukt på å lære dette språket det å si at man har brukt mange år eller ett år på å lære et språk sier egentlig ingenting fordi Hvor mye tid har du brukt med språket det året det er det som har noe å si man kan bruke veldig lite tid på et språk i løpet av et år for eksempel hvis man flytter til Norge men man ikke hører på norsk man ser ikke på norske tv-programmer man snakker ikke med venner og kollegaer på norsk og man ikke gjør mye med norsk språket så kan ett år med å bo i Norge ikke nødvendigvis bety at du kan mye norsk mens en annen person som sier at de har holdt på med norsk i ett år de kan kanskje har brukt to timer til dagen på å lære seg norsk og dermed kan de mye mer enn den andre personen som ikke gjør noe på norsk derfor er eh det å si at jeg har lært meg norsk i ett år ganske feil Det kan være en dårlig måte å si det på det å telle timer er ikke noe alle kommer på med en gang det er enklere å huske Hm Jeg begynte med norsk når jeg jeg var 15 år i 2020 men det er mye mer nøyaktig å telle timer enn å telle år du har vært i språket du teller timer der du har hørt på norsk sett på norsk lest på norsk og snakket med andre på norsk Det vil gi dere en mye bedre ID om hvor mye norsk dere har lært så jeg oppfordrer dere i dag til å med en gang begynne å telle timer dere bruker på norsk læringen deres timer dere bruker på å se Netflix serier på å høre på podcaster på å se på mine videoer eller andre videoer Skriv det ned i en bok eller på notater på mobilen og skriv ned Hvor mange timer du har med språket sett gjerne et mål om at du skal bruke en til to timer til dagen så skal dere se at læringen av norsk går fort så tid du bruker aktiv på å sette deg inn i språket skriver du ned og registrerer så vil du ende opp med et visst antall timer som vil si mye mer om hvor langt du har kommet i språklæringen enn når man bare sier så så mange år eller så så mange måneder OK fantastisk Vi snakkes i",
   "gist": "w",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.016666666666666666
+  "src": "auto"
  },
  "qmfchoq57pA": {
   "channel": "Simple Norwegian",
@@ -36193,7 +36373,7 @@
  "gP4S-itDuU0": {
   "channel": "Simply Norsk",
   "lang": "no",
-  "checked": "2026-11-25T17:59:36+00:00",
+  "checked": "2026-12-02T01:12:27+00:00",
   "title": "Easy Norsk Vlog | Learn Norwegian Naturally | Norwegian for Beginners",
   "duration": 1146,
   "published": "20250123",
@@ -36207,12 +36387,20 @@
   "tokens": 2286,
   "kw": [
    [
+    "kommer",
+    "kommer fra isbreen og er gjerne veldig",
+    108,
+    116,
+    5.74,
+    18
+   ],
+   [
     "veien",
     "plen den ene veien starter i Mein og går",
     10,
     20,
-    5.38,
-    11
+    5.53,
+    14
    ],
    [
     "ganske",
@@ -36223,36 +36411,36 @@
     9
    ],
    [
-    "tilbake",
-    "tilbake til Geneva akkurat som sist",
-    302,
-    314,
-    5.78,
-    7
+    "timer",
+    "timer dette skulle de hatt på Gardemoen",
+    476,
+    481,
+    5.11,
+    9
    ],
    [
-    "ligger",
-    "skylaget som konstant ligger over byen så er det en",
-    166,
-    176,
-    5.56,
-    7
-   ],
-   [
-    "toget",
-    "lapl og så skal jeg ta toget derifra",
-    299,
-    306,
-    4.61,
+    "fjell",
+    "så har du Europas høyeste fjell som",
+    643,
+    650,
+    4.62,
     6
    ],
    [
-    "elven",
-    "junction via rå elven og den veien heter",
-    27,
-    37,
-    4.21,
-    6
+    "helt",
+    "Himmelen er helt blå om en liten times",
+    245,
+    251,
+    4.78,
+    5
+   ],
+   [
+    "normalt",
+    "uker og det var forretninger som normalt",
+    324,
+    334,
+    4.57,
+    5
    ],
    [
     "katt",
@@ -36263,12 +36451,20 @@
     5
    ],
    [
-    "fjell",
-    "så har du Europas høyeste fjell som",
-    643,
-    650,
-    4.62,
-    4
+    "elven",
+    "junction via rå elven og den veien heter",
+    27,
+    37,
+    3.86,
+    9
+   ],
+   [
+    "heter",
+    "via en sti som heter riv drat den har",
+    15,
+    24,
+    4.02,
+    7
    ],
    [
     "landsby",
@@ -36276,23 +36472,7 @@
     498,
     506,
     3.79,
-    5
-   ],
-   [
-    "renner",
-    "Sveits og så renner den gjennom både",
-    194,
-    201,
-    4.18,
-    3
-   ],
-   [
-    "bro",
-    "bro på norsk så kaller vi det her for",
-    265,
-    272,
-    4.11,
-    3
+    7
    ],
    [
     "jakke",
@@ -36300,7 +36480,7 @@
     384,
     391,
     3.88,
-    3
+    4
    ],
    [
     "sveitsisk",
@@ -36311,11 +36491,19 @@
     5
    ],
    [
-    "landsbygda",
-    "kontrast komme ut på landsbygda utenfor",
-    598,
-    604,
-    3.52,
+    "renner",
+    "Sveits og så renner den gjennom både",
+    194,
+    201,
+    3.49,
+    3
+   ],
+   [
+    "sola",
+    "der se på det det er sola som er i ferd",
+    219,
+    227,
+    3.49,
     3
    ],
    [
@@ -36327,12 +36515,28 @@
     3
    ],
    [
+    "fredfull",
+    "eril vill er en veldig fredfull og rolig",
+    575,
+    584,
+    2.46,
+    4
+   ],
+   [
     "gondolen",
     "tok gondolen opp på agil umidi som ligger på",
     661,
     674,
-    2.33,
+    2.31,
     4
+   ],
+   [
+    "landsbygda",
+    "kontrast komme ut på landsbygda utenfor",
+    598,
+    604,
+    2.13,
+    3
    ],
    [
     "hengebro",
@@ -36341,31 +36545,39 @@
     278,
     2.08,
     3
-   ],
-   [
-    "jordskred",
-    "jordskred For noen uker siden så var det",
-    70,
-    78,
-    2.54,
-    2
-   ],
-   [
-    "fredfullt",
-    "kanten Det er et utrolig fredfullt sted",
-    152,
-    159,
-    2.5,
-    2
    ]
   ],
   "kx": [
    [
-    "heter",
-    "via en sti som heter riv drat den har",
-    15,
-    24,
-    5.17,
+    "tilbake",
+    "tilbake til Geneva akkurat som sist",
+    302,
+    314,
+    5.78,
+    7
+   ],
+   [
+    "liten",
+    "Middelhavet her skal jeg ta en liten",
+    203,
+    208,
+    5.54,
+    7
+   ],
+   [
+    "fin",
+    "tenkte jeg at i dag er en fin dag å",
+    48,
+    54,
+    5.21,
+    7
+   ],
+   [
+    "ligger",
+    "skylaget som konstant ligger over byen så er det en",
+    166,
+    176,
+    4.86,
     7
    ],
    [
@@ -36375,6 +36587,30 @@
     65,
     5.79,
     6
+   ],
+   [
+    "faktisk",
+    "himmel så da tipper jeg faktisk at",
+    242,
+    248,
+    5.64,
+    6
+   ],
+   [
+    "minutter",
+    "minutter igjen til vi er i",
+    508,
+    516,
+    4.58,
+    4
+   ],
+   [
+    "restaurant",
+    "en restaurant som jeg har på listen over",
+    522,
+    529,
+    4.35,
+    4
    ],
    [
     "dit",
@@ -36393,6 +36629,46 @@
     3
    ],
    [
+    "fransk",
+    "sånn man uttaler det på fransk men det",
+    36,
+    42,
+    4.54,
+    3
+   ],
+   [
+    "vill",
+    "vill og det er cirka 1 time og 30",
+    505,
+    513,
+    4.52,
+    3
+   ],
+   [
+    "videre",
+    "rundt slik at jeg kan fortsette videre",
+    87,
+    95,
+    3.81,
+    4
+   ],
+   [
+    "bro",
+    "bro på norsk så kaller vi det her for",
+    265,
+    272,
+    4.11,
+    3
+   ],
+   [
+    "troll",
+    "også eh i Norge så finnes det jo troll i",
+    408,
+    414,
+    4.09,
+    3
+   ],
+   [
     "nam",
     "nam nam nam sveitsisk vann med kalk",
     541,
@@ -36401,12 +36677,20 @@
     3
    ],
    [
-    "landsbyen",
-    "landsbyen her Det ser veldig sveitsisk",
-    548,
-    555,
-    4.14,
-    2
+    "tåker",
+    "med å bryte igjennom den tjukke tåker",
+    224,
+    231,
+    3.83,
+    3
+   ],
+   [
+    "stien",
+    "gjør stien leder nå litt bort IFA rån",
+    487,
+    496,
+    3.74,
+    3
    ],
    [
     "gjensyn",
@@ -36425,6 +36709,14 @@
     1
    ],
    [
+    "forsinkelser",
+    "ingen forsinkelser ingen ingen dramatikk på gardem en flyplass der la",
+    358,
+    370,
+    3.57,
+    1
+   ],
+   [
     "tønne",
     "sto vi som sild i tønne veldig trangt",
     700,
@@ -36433,27 +36725,77 @@
     1
    ],
    [
-    "fredfull",
-    "eril vill er en veldig fredfull og rolig",
-    575,
-    584,
-    2.46,
+    "biten",
+    "siste biten før jeg kommer til LA plen",
+    1011,
+    1019,
+    3.54,
+    1
+   ],
+   [
+    "bader",
+    "Jeg ser mange folk som bader i elven på",
+    120,
+    128,
+    3.51,
+    1
+   ],
+   [
+    "jordskred",
+    "jordskred For noen uker siden så var det",
+    70,
+    78,
+    2.54,
     2
    ],
    [
-    "tåka",
-    "skiltet så selv om tåka legger seg så",
-    792,
-    798,
-    2.96,
+    "buskene",
+    "buskene her skal produsere noe mer",
+    755,
+    761,
+    2.13,
+    2
+   ],
+   [
+    "lokalhistorie",
+    "lokalhistorie igjen Det er et utrolig",
+    970,
+    979,
+    2.8,
+    1
+   ],
+   [
+    "bondegården",
+    "bondegården og her går det an å kjøpe",
+    848,
+    855,
+    2.79,
+    1
+   ],
+   [
+    "finansbransjen",
+    "mye bankvirksomhet og finansbransjen er sterk Så du ser mye folk i dress som har",
+    586,
+    599,
+    2.76,
+    1
+   ],
+   [
+    "junction",
+    "junction via rå elven og den veien heter",
+    27,
+    37,
+    2.76,
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.08012675418741512,
+  "vocv": 2,
   "tx": "Det sies at alle veier leder til Roma men her i Geneva så finnes det minst to veier som leder til La plen den ene veien starter i Mein og går via en sti som heter riv drat den har jeg allerede gått og vist i en annen video mens den andre veien den går i fra et sted som heter junction via rå elven og den veien heter santier du Ron det er selvfølgelig ikke sånn man uttaler det på fransk men det er slik en norsk turist ville uttalt et veldig fransk navn og siden jeg allerede har prøvd den andre veien fra Mein så tenkte jeg at i dag er en fin dag å prøve denne veien fra junon så kan jeg se om det … fra isbreen og er gjerne veldig kaldt Ron Elen er sjeldent veldig kald den er vel heller ganske komfortabel Jeg ser mange folk som bader i elven på sommeren men man må være veldig forsiktig for det er dessverre en del folk som også har druknet i elva her så her skal man virkelig vite hva man holder på med her er til og med et varselskilt for å advare mot faren ved å bade i elven og ved å være for nær elv V kanten Det er et utrolig fredfullt sted Det her jeg må si Geneve er ganske vakkert på høsten til tross for det her grå skylaget som konstant ligger over byen så er det en ganske en … Det hender at den gjør det at den er sterk nok midt på dagen til at den klarer å fjerne tåker og da får vi da får vi litt blå himmel så da tipper jeg faktisk at Himmelen er helt blå om en liten times tid når sola har fått varmet opp bakken nok til å skubbe vekk skyene og tok som ligger så det betyr at jeg valgte en veldig bra dag å gå på tur til La plen via Santi duon på Her har vi en litt stilig bro på norsk så kaller vi det her for hengebro Jeg tror det heter hengebro fordi det er en bro som henger i luften Av og til så har vi nordmenn en tendens til å kalle ting akkurat hva det er så … opp til Norge gikk kjempefint alle flyene gikk når de skulle Det var ingen forsinkelser ingen ingen dramatikk på gardem en flyplass der la jeg meg til å sove som normalt og våknet grytidlig av turister som skulle ut og reise som normalt men det var en ting jeg så som var ganske kult og det var at et merke som heter hols veiler et norsk klesmerke de hadde en gigantisk jakke på utstillingen sin så jeg tolker de bare som en ting og det er at dersom du er på Gardemoen Du er kald og du er en gigantisk mann så har du Flaks for da er du på den ene plassen i Norge hvor du får kjøpt jakke i din … jeg måtte ta fly fra sdal til Oslo deretter måtte jeg ta fly fra Oslo til Munchen videre tok jeg fly fra Munchen til Geneva på flyplassen i Munchen så hadde de noe som gjorde at jeg ble litt misunnelig noen veldig små container som inneholder en liten seng som går an å leie for bare et par timer dette skulle de hatt på Gardemoen også da hadde jeg sluppet å sove på en hard benk på en kafe sånn som jeg vanligvis gjør stien leder nå litt bort IFA rån Elen og nå skal vi snart passere gjennom en veldig koselig sveitsisk landsby Nå har vi kommet til en landsby som heter erl vill og det er cirka … veldig mye store selskap Det er veldig mye bankvirksomhet og finansbransjen er sterk Så du ser mye folk i dress som har dårlig tid det er det veldig stor kontrast komme ut på landsbygda utenfor Geneva Dette er nok så åpen himmel som det blir i dag Nå er solen bak træne der så den er nok i ferd med å trekke seg tilbake og det betyr også at TK og skyene kommer til å legge seg over Geneva igjen om et par timer jeg og min Sambo vi var i choni i helgen jeg tror det er det kuleste stedet i hele verden i choni så er du midt i en dal hvor det renner en elv gjennom Dalen og så har du Europas høyeste … på ild duum medi inne i gondolen så sto vi som sild i tønne veldig trangt Det tok litt tid fra vi gikk inn på stasjonen nede til vi var på toppen oppe og så hadde vi en fantastisk utsikt over Mont Blanc og over choni når vi kom på toppen der når vi kom ned igjen så tok vi en øl på mellomstasjonen og så spiste vi rakett til middag på en restaurant r Klett en fantastisk god sveitsisk matrett og så hoppet vi på bussen tilbake til Geneva og var hjemme igjen en og en halv time senere Det her er noe vin busker men Jeg er ganske sikker på at sesongen er over for i år Jeg tviler på at de buskene … Geneva Det er ganske rart å tenke på hvor nærme byen vi faktisk er denne gangen så stiller jeg mer forberedt enn sist gang jeg har tatt med en ikke en pann sjokolade Men en croissant med sjokolade Det er nesten like godt og Nå kjenner jeg at jeg trenger litt påfyll av kalorier og energi så da passer det bra med en Kang med sjokolade på vei til La plan så passerte jeg også denne bondegården og her går det an å kjøpe produkter direkte fra gården her inne kan man kjøpe melk kjøtt og ost og så ble jeg avbrutt av en katt som ville hilse på en katt som var veldig oppmerksom som ø syk Egentlig så … der nede ligger togstasjonen i lapl og rett på andre siden der så har vi den franske Grensen og Her har vi litt turistinformasjon her stod det et gammelt fort som var bygd av Julius Caesar den gang da kjempelenge siden alltid gøy med litt lokalhistorie igjen Det er et utrolig fint landskap her på landsbygda utenfor Geneva Jeg elsker at det er så mange fine turmuligheter i byen her som er så tilgjengelig fra nesten hvor som helst Geneva er jo en så kompakt by at det å gå ut og så gå den veien her det Det er så enkelt Det er så tilgjengelig Jeg har nå begynt på den siste biten før jeg kommer … står og venter på meg også denne gang Jeg har ikke sjekket togtabell på forhånd Jeg har bare startet å gå og så har jeg tenkt at når jeg kommer til LA planen så tar jeg bare det neste toget som går om det er 10 minutt eller en time eller to timer Det får vi bry oss om når vi kommer dit så man kan vel trygt si at jeg har hatt veldig flaks begge gangene jeg har gått til La planen Da er jeg på toget på vei tilbake til Geneva toget går om 3 minutter så da tenker jeg at det er fornuftig å runde av dagens video nå Så som alltid Tusen takk for at du ville være med på tur og på gjensyn Ha det bra og",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.08166666666666667
+  "src": "auto"
  },
  "4jDCIwBgBUI": {
   "channel": "To Understand Norwegian",
@@ -37030,7 +37372,7 @@
  "J65EMPyzNfA": {
   "channel": "Norsk med Aria",
   "lang": "no",
-  "checked": "2026-11-25T21:21:31+00:00",
+  "checked": "2026-12-02T01:09:53+00:00",
   "title": "Learn 5 must-know Norwegian phrases",
   "duration": 363,
   "published": "20240621",
@@ -37044,20 +37386,28 @@
   "tokens": 808,
   "kw": [
    [
-    "betyr",
-    "Det betyr å vente og se.",
-    34,
-    39,
-    5.54,
-    11
-   ],
-   [
     "borte",
     "som er: “Borte vekk”. Borte vekk.",
     287,
     294,
     5.11,
     11
+   ],
+   [
+    "vær",
+    "Men vi vet ikke ennå om det blir fint vær, eller om det blir regn.",
+    68,
+    73,
+    5.28,
+    9
+   ],
+   [
+    "eksempel",
+    "For eksempel: “Jeg har ikke bestemt meg enda.",
+    38,
+    42,
+    5.46,
+    8
    ],
    [
     "død",
@@ -37068,12 +37418,28 @@
     7
    ],
    [
-    "liv",
-    "Neste frase er “på død og liv”.",
-    183,
-    188,
-    5.48,
-    7
+    "betyr",
+    "Det betyr å vente og se.",
+    34,
+    39,
+    4.54,
+    11
+   ],
+   [
+    "akseptere",
+    "Det er en litt mer uformell måte å si “akseptere” på,",
+    105,
+    111,
+    4.38,
+    5
+   ],
+   [
+    "håper",
+    "For eksempel: “Jeg håper hun går med på tilbudet mitt”.",
+    115,
+    122,
+    4.68,
+    3
    ],
    [
     "sko",
@@ -37084,59 +37450,35 @@
     3
    ],
    [
-    "tog",
-    "“De skal på død og liv reise med tog”.",
-    233,
-    238,
-    4.57,
-    3
-   ],
-   [
-    "videoen",
-    "Gjennom resten av videoen kommer jeg til å snakke norsk.",
-    12,
-    17,
-    4.57,
-    3
-   ],
-   [
     "overraskende",
     "Men det er kanskje noe som er borte, som er litt overraskende.",
     294,
     299,
-    4.55,
+    3.94,
     3
    ],
    [
-    "dress",
-    "Og dere, husk at “dress” på norsk, det er ikke kjole.",
-    208,
-    213,
+    "dressen",
+    "“Han skal på død og liv ha på seg hvite sko til dressen sin”.",
+    193,
+    200,
     3.93,
     3
-   ],
-   [
-    "oversikten",
-    "Og den oversikten kan du få hvis du klikker på lenken under denne filmen.",
-    169,
-    175,
-    4.06,
-    2
    ],
    [
     "lenken",
     "Og den oversikten kan du få hvis du klikker på lenken under denne filmen.",
     169,
     175,
-    3.92,
+    4.19,
     2
    ],
    [
-    "fraser",
-    "I dag skal vi gjennomgå fem svært vanlige norske fraser.",
-    0,
-    5,
-    3.43,
+    "videre",
+    "Vi går videre til neste frase,",
+    95,
+    98,
+    3.81,
     2
    ],
    [
@@ -37145,7 +37487,7 @@
     105,
     111,
     3.24,
-    2
+    3
    ],
    [
     "steden",
@@ -37156,53 +37498,69 @@
     2
    ],
    [
-    "frasen",
-    "Så denne frasen MÅ dere lære dere.",
-    90,
-    94,
-    3.0,
-    2
-   ],
-   [
     "frase",
     "Da begynner vi med dagens første frase.",
     23,
     28,
     2.84,
-    4
-   ],
-   [
-    "dressen",
-    "“Han skal på død og liv ha på seg hvite sko til dressen sin”.",
-    193,
-    200,
-    2.97,
-    3
+    9
    ]
   ],
   "kx": [
    [
-    "eksempel",
-    "For eksempel: “Jeg har ikke bestemt meg enda.",
-    38,
-    42,
-    5.46,
+    "liv",
+    "Neste frase er “på død og liv”.",
+    183,
+    188,
+    5.48,
     7
    ],
    [
-    "vær",
-    "Men vi vet ikke ennå om det blir fint vær, eller om det blir regn.",
-    68,
-    73,
-    5.28,
+    "vekk",
+    "som er: “Borte vekk”. Borte vekk.",
+    287,
+    294,
+    5.06,
     6
    ],
    [
-    "tilbudet",
-    "For eksempel: “Jeg håper hun går med på tilbudet mitt”.",
-    115,
-    122,
-    4.43,
+    "måte",
+    "Det er en litt mer uformell måte å si “akseptere” på,",
+    105,
+    111,
+    5.48,
+    5
+   ],
+   [
+    "skjer",
+    "Jeg skal se an hva som skjer, først\".",
+    42,
+    46,
+    5.16,
+    5
+   ],
+   [
+    "reise",
+    "“De skal på død og liv reise med tog”.",
+    233,
+    238,
+    5.1,
+    4
+   ],
+   [
+    "bestemt",
+    "For eksempel: “Jeg har ikke bestemt meg enda.",
+    38,
+    42,
+    4.9,
+    4
+   ],
+   [
+    "tog",
+    "“De skal på død og liv reise med tog”.",
+    233,
+    238,
+    4.57,
     3
    ],
    [
@@ -37214,18 +37572,50 @@
     3
    ],
    [
-    "lagd",
-    "som jeg har lagd, med 30 forskjellige",
-    163,
-    167,
-    4.15,
-    1
+    "sammenhenger",
+    "og det kan du si i både formelle og uformelle sammenhenger.",
+    273,
+    279,
+    4.79,
+    2
+   ],
+   [
+    "hele",
+    "Det betyr at de var borte og at hele situasjonen egentlig var litt overraskende.",
+    327,
+    334,
+    4.78,
+    2
+   ],
+   [
+    "bestemmer",
+    "Man skal se litt hva som skjer, før man bestemmer seg.",
+    53,
+    58,
+    4.64,
+    2
+   ],
+   [
+    "rart",
+    "og man synes kanskje at det er litt rart at han vil det.",
+    205,
+    209,
+    4.32,
+    2
    ],
    [
     "fortid",
     "Han “gikk med på” istedenfor “går med på”, fordi “gikk med” er fortid.",
     136,
     143,
+    4.13,
+    1
+   ],
+   [
+    "sliter",
+    "Hvis du sliter med å forstå hva jeg sier,",
+    16,
+    19,
     4.13,
     1
    ],
@@ -37238,19 +37628,51 @@
     1
    ],
    [
+    "innbrudd",
+    "Hvis det har vært tyver et sted og kanskje begått et innbrudd, så",
+    316,
+    321,
+    4.06,
+    1
+   ],
+   [
+    "begått",
+    "Hvis det har vært tyver et sted og kanskje begått et innbrudd, så",
+    316,
+    321,
+    3.99,
+    1
+   ],
+   [
+    "formelle",
+    "og det kan du si i både formelle og uformelle sammenhenger.",
+    273,
+    279,
+    3.97,
+    1
+   ],
+   [
+    "svært",
+    "I dag skal vi gjennomgå fem svært vanlige norske fraser.",
+    0,
+    5,
+    3.43,
+    1
+   ],
+   [
     "tyver",
     "Hvis det har vært tyver et sted og kanskje begått et innbrudd, så",
     316,
     321,
-    3.49,
+    3.2,
     1
    ],
    [
-    "uformelle",
-    "og det kan du si i både formelle og uformelle sammenhenger.",
-    273,
-    279,
-    3.26,
+    "essensielle",
+    "30 essensielle norske idiomer. Gjennom resten av videoen kommer jeg til å snakke norsk.",
+    8,
+    17,
+    3.11,
     1
    ],
    [
@@ -37258,15 +37680,7 @@
     "må du gjerne skru på undertekster i YouTube-spilleren.",
     18,
     24,
-    2.82,
-    1
-   ],
-   [
-    "håndplukket",
-    "Jeg har faktisk håndplukket disse fra min egen oversikt over",
-    4,
-    9,
-    2.77,
+    2.66,
     1
    ],
    [
@@ -37286,16 +37700,18 @@
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.041044776119402986,
+  "vocv": 2,
   "tx": "I dag skal vi gjennomgå fem svært vanlige norske fraser. Jeg har faktisk håndplukket disse fra min egen oversikt over 30 essensielle norske idiomer. Gjennom resten av videoen kommer jeg til å snakke norsk. Hvis du sliter med å forstå hva jeg sier, må du gjerne skru på undertekster i YouTube-spilleren. Da begynner vi med dagens første frase. Og det er: “Se an”. Å “se an noe”. Det betyr å vente og se. For eksempel: “Jeg har ikke bestemt meg enda. Jeg skal se an hva som skjer, først\". Jeg skal se an hva som skjer først. Det betyr at man skal tenke litt. Man skal se litt hva som skjer, før man bestemmer seg. Eller så kan vi for eksempel si: “OK, vi ser an været”. For eksempel, da, hvis vi skal ut. Men vi vet ikke ennå om det blir fint vær, eller om det blir regn. Vi vil vente og se. Da kan vi si “ok, vi ser an været”. Vi ser an været... ....og SÅ bestemmer vi oss. Å “se an” er noe som ALLE nordmenn bruker. Så denne frasen MÅ dere lære dere. Å “se an noe”. Vi går videre til neste frase, som er: “Går med på”. Går med på. Det betyr “aksepterer”. Det er en litt mer uformell måte å si “akseptere” på, så i steden for “akseptere” så kan du si “gå med på”. For eksempel: “Jeg håper hun går med på tilbudet mitt”. Jeg håper hun går med på tilbudet mitt. Det betyr at man håper at hun aksepterer tilbudet. Eller så kan vi si, for eksempel: “Han gikk med på å låne bort bilen sin”. Han “gikk med på” istedenfor “går med på”, fordi “gikk med” er fortid. Det har skjedd. Vi kan si “gikk med” hvis noe har skjedd. Så han “gikk med på å låne bort bilen sin”. Det er en litt mer uformell måte å si “han aksepterte å låne bort bilen sin” på. Den er også veldig vanlig. Og disse frasene har jeg hentet fra en oversikt som jeg har lagd, med 30 forskjellige norske fraser, eller “idiomer”. Og den oversikten kan du få hvis du klikker på lenken under denne filmen. Klikk på den lenken, og så skal jeg sende deg oversikten helt gratis. Vi går videre. Neste frase er “på død og liv”. På død og liv. Det betyr “absolutt”. “Han skal på død og liv ha på seg hvite sko til dressen sin”. Det betyr at han har bestemt seg for at han vil ha på seg hvite sko til dressen sin, og man synes kanskje at det er litt rart at han vil det. Og dere, husk at “dress” på norsk, det er ikke kjole. Men dress, det er en “suit”, altså en blazer og kanskje et slips. DET er “dress” på norsk. Så han skal på død og liv ha på seg hvite sko til dressen sin. Det er et eksempel på hvordan vi bruker “på død og liv”. Eller så kan vi også si: “De skal på død og liv reise med tog”. Det betyr at de har bestemt seg for å reise med tog, og man synes kanskje at det er litt rart at de har bestemt seg for å reise med tog. Kanskje mener man egentlig at de heller bør reise med fly. Så på “død og liv” betyr altså “absolutt”. Den neste frasen er noe du kan si i steden for “sett deg ned”. Du kan si “slå deg ned”. “Vær så god, bare slå deg ned”. Det er en veldig vennlig måte å be noen om å sette seg på, og det kan du si i både formelle og uformelle sammenhenger. Den er veldig vanlig å bruke. Vær så god, slå deg ned. Og så dere, da har vi kommet til dagens siste frase, som er: “Borte vekk”. Borte vekk. Det betyr bare “borte”. Men det er kanskje noe som er borte, som er litt overraskende. For eksempel. “Nøklene mine var plutselig borte vekk”. “Vekk” betyr også “borte”, så vi sier egentlig “borte” to ganger for å på en måte understreke at noe er borte på en litt overraskende måte. Hvis det har vært tyver et sted og kanskje begått et innbrudd, så kan vi si: “Diamantene var borte vekk”. Diamantene var borte vekk. Det betyr at de var borte og at hele situasjonen egentlig var litt overraskende. Det var alt for i dag. Tusen takk for at du så denne videoen. Hvis du lurer på hva du skal svare når noen sier “tusen takk”, da kan du se denne videoen. For her gir deg mange gode eksempler på andre ting du kan si enn “vær så god”, for faktisk er det sånn at “vær så god”, det fungerer ikke alltid, og i mange sammenhenger må du faktisk si noe annet enn “vær så god”.",
   "gist": "w",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.041044776119402986
+  "src": "cc"
  },
  "lPO1g2tBobE": {
   "channel": "Norsklærer Karense",
   "lang": "no",
-  "checked": "2026-11-25T23:08:34+00:00",
+  "checked": "2026-12-02T01:10:57+00:00",
   "title": "Video 1199 Hva er papp- og papiremballasje?",
   "duration": 131,
   "published": "20250218",
@@ -37317,11 +37733,11 @@
     5
    ],
    [
-    "ditt",
-    "skriver du på navnet ditt og",
-    47,
-    53,
-    5.57,
+    "kaste",
+    "pose og så skal jeg gå ut og kaste det i",
+    105,
+    115,
+    4.84,
     3
    ],
    [
@@ -37329,15 +37745,7 @@
     "skriver du på navnet ditt og",
     47,
     53,
-    5.3,
-    2
-   ],
-   [
-    "kroner",
-    "10000 kroner eller 100 000 kroner i",
-    58,
-    65,
-    5.26,
+    5.25,
     2
    ],
    [
@@ -37349,12 +37757,36 @@
     8
    ],
    [
+    "produktene",
+    "disse her produktene putter opp i en",
+    99,
+    104,
+    4.49,
+    2
+   ],
+   [
     "papp",
     "sortering av papir papp og kartong Eh",
     0,
     12,
     3.71,
     10
+   ],
+   [
+    "beholderen",
+    "og papir beholderen Og så er det noe som",
+    35,
+    42,
+    4.18,
+    4
+   ],
+   [
+    "kroner",
+    "10000 kroner eller 100 000 kroner i",
+    58,
+    65,
+    4.17,
+    2
    ],
    [
     "kartong",
@@ -37365,22 +37797,30 @@
     6
    ],
    [
-    "beholderen",
-    "og papir beholderen Og så er det noe som",
-    35,
-    42,
-    3.13,
-    4
+    "mobilnummer",
+    "mobilnummer og så kan du faktisk vinne",
+    54,
+    62,
+    2.67,
+    2
    ]
   ],
   "kx": [
    [
-    "kaste",
-    "pose og så skal jeg gå ut og kaste det i",
-    105,
-    115,
-    4.84,
-    2
+    "kommer",
+    "kommer fra rett og slett papir og papp",
+    92,
+    100,
+    5.74,
+    1
+   ],
+   [
+    "nytt",
+    "ehm og så kan det da bli til eh nytt",
+    77,
+    86,
+    5.69,
+    1
    ],
    [
     "viktig",
@@ -37391,35 +37831,35 @@
     1
    ],
    [
-    "produkter",
-    "mat produkter ehm og så kan det da bli til eh nytt",
-    75,
-    86,
-    4.67,
+    "faktisk",
+    "mobilnummer og så kan du faktisk vinne",
+    54,
+    62,
+    5.64,
     1
    ],
    [
-    "posten",
-    "eller reklame du får i posten eller ark",
-    14,
-    23,
-    4.65,
-    1
-   ],
-   [
-    "aviser",
+    "eksempel",
     "at alt som er papir for eksempel aviser",
     11,
     19,
-    4.64,
+    5.46,
     1
    ],
    [
-    "løst",
-    "det kastes løst så jeg gjør sånn som",
-    120,
-    125,
-    4.54,
+    "navnet",
+    "skriver du på navnet ditt og",
+    47,
+    53,
+    5.42,
+    1
+   ],
+   [
+    "beholder",
+    "beholder for en tannbørste dette her",
+    90,
+    96,
+    4.7,
     1
    ],
    [
@@ -37431,11 +37871,27 @@
     1
    ],
    [
-    "beholder",
-    "beholder for en tannbørste dette her",
-    90,
-    96,
-    4.18,
+    "aviser",
+    "at alt som er papir for eksempel aviser",
+    11,
+    19,
+    4.49,
+    1
+   ],
+   [
+    "melk",
+    "kartong melk kartong det sorteres i papp",
+    32,
+    39,
+    4.44,
+    1
+   ],
+   [
+    "reklame",
+    "eller reklame du får i posten eller ark",
+    14,
+    23,
+    4.4,
     1
    ],
    [
@@ -37447,19 +37903,19 @@
     1
    ],
    [
-    "bønner",
-    "Dette er til bønner og kikkerter du har",
-    26,
-    33,
-    4.01,
+    "tørket",
+    "hvis du har tørket noe mat produkter",
+    72,
+    82,
+    4.13,
     1
    ],
    [
-    "produktene",
-    "disse her produktene putter opp i en",
-    99,
-    104,
-    4.0,
+    "ark",
+    "eller reklame du får i posten eller ark",
+    14,
+    23,
+    3.92,
     1
    ],
    [
@@ -37467,15 +37923,31 @@
     "disse her produktene putter opp i en",
     99,
     104,
-    3.96,
+    3.9,
     1
    ],
    [
-    "resirkulert",
-    "resirkulert papp som har blitt til en ny",
-    85,
-    91,
-    3.34,
+    "tullen",
+    "sånn tullen nummer her Men du skriver",
+    52,
+    55,
+    3.78,
+    1
+   ],
+   [
+    "gjenvunnet",
+    "som har blitt gjenvunnet Nå tar jeg alle",
+    95,
+    104,
+    3.59,
+    1
+   ],
+   [
+    "sorteres",
+    "kartong melk kartong det sorteres i papp",
+    32,
+    39,
+    3.55,
     1
    ],
    [
@@ -37495,11 +37967,11 @@
     1
    ],
    [
-    "gjenvunnet",
-    "som har blitt gjenvunnet Nå tar jeg alle",
-    95,
-    104,
-    2.98,
+    "kikkerter",
+    "Dette er til bønner og kikkerter du har",
+    26,
+    33,
+    3.11,
     1
    ],
    [
@@ -37519,19 +37991,19 @@
     1
    ],
    [
-    "sorteres",
-    "kartong melk kartong det sorteres i papp",
-    32,
-    39,
-    2.94,
+    "bønner",
+    "Dette er til bønner og kikkerter du har",
+    26,
+    33,
+    2.77,
     1
    ],
    [
-    "mobilnummer",
-    "mobilnummer og så kan du faktisk vinne",
-    54,
-    62,
-    2.67,
+    "resirkulert",
+    "resirkulert papp som har blitt til en ny",
+    85,
+    91,
+    2.77,
     1
    ],
    [
@@ -37541,13 +38013,23 @@
     76,
     2.62,
     1
+   ],
+   [
+    "tørkepapir",
+    "beholderen og det er tørkepapir det skal",
+    66,
+    73,
+    2.41,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.15789473684210525,
+  "vocv": 2,
   "tx": "sortering av papir papp og kartong Eh det gjør du også hjemme da er det sånn at alt som er papir for eksempel aviser eller reklame du får i posten eller ark og papp er jo da sånn som dette her kalles for papp og så har vi kartong eh Dette er til bønner og kikkerter du har også kartong til drikkekartong juus kartong melk kartong det sorteres i papp og papir beholderen Og så er det noe som er veldig fint og det er returkartonglotteriet da kan du ta en sånn kartong som den er drikkekartong så skriver du på navnet ditt og mobilnummeret ditt nå har jeg bare et sånn tullen nummer her Men du skriver ditt mobilnummer og så kan du faktisk vinne 10000 kroner eller 100 000 kroner i returkartonglotteriet og så er det en ting som ikke skal i papir og papp beholderen og det er tørkepapir det skal Enten i restavfall eller i matavfall hvis du har tørket noe mat produkter ehm og så kan det da bli til eh nytt papir og ny papp Og her ser du er er resirkulert papp som har blitt til en ny eh beholder for en tannbørste dette her kommer fra rett og slett papir og papp som har blitt gjenvunnet Nå tar jeg alle disse her produktene putter opp i en pose og så skal jeg gå ut og kaste det i papir og papp beholderen og nå skal jeg kaste papir og papp og det kaster jeg i denne beholderen og da er det viktig at det kastes løst så jeg gjør sånn som dette her",
   "gist": "w",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.15789473684210525
+  "src": "auto"
  },
  "CgVks4gc4C0": {
   "channel": "NRK Super",
@@ -87696,7 +88178,7 @@
  "GK6BQKR4480": {
   "channel": "Ola Norwegian",
   "lang": "no",
-  "checked": "2026-11-25T18:04:20+00:00",
+  "checked": "2026-12-02T01:26:39+00:00",
   "title": "Analyse av muntlig norsk i reklamefilm. Preview 10/10",
   "duration": 632,
   "published": "20240112",
@@ -87710,11 +88192,43 @@
   "tokens": 1549,
   "kw": [
    [
+    "snakke",
+    "det Du får snakke med h",
+    446,
+    454,
+    5.46,
+    16
+   ],
+   [
+    "eksempel",
+    "av V sier vi for eksempel om Ah dette",
+    66,
+    71,
+    5.46,
+    9
+   ],
+   [
+    "høre",
+    "sammen vi skal se på da eksempler høre",
+    11,
+    17,
+    5.42,
+    8
+   ],
+   [
+    "alltid",
+    "videre ja trafikk er alltid den av byen",
+    162,
+    171,
+    5.78,
+    7
+   ],
+   [
     "sant",
     "delen av temaet ikke sant så først skal",
     20,
     27,
-    5.17,
+    4.27,
     11
    ],
    [
@@ -87722,24 +88236,8 @@
     "greit Han sa det var greit Han sa det",
     408,
     414,
-    5.55,
-    9
-   ],
-   [
-    "snakke",
-    "det Du får snakke med h",
-    446,
-    454,
-    5.46,
-    9
-   ],
-   [
-    "kroner",
-    "kroner Det blir 94 kroner Hvor mye må",
-    217,
-    226,
-    5.26,
-    8
+    4.7,
+    10
    ],
    [
     "trafikk",
@@ -87754,24 +88252,24 @@
     "subjekt Ja ja må du slappe av du da Ja",
     94,
     102,
-    4.35,
+    4.64,
     7
    ],
    [
-    "typisk",
-    "typisk istedenfor må du mor du det er",
-    147,
-    153,
-    4.76,
-    5
+    "kroner",
+    "kroner Det blir 94 kroner Hvor mye må",
+    217,
+    226,
+    4.17,
+    8
    ],
    [
-    "that",
-    "Hva betyr det jo det betyr that guy in",
-    276,
-    282,
-    4.51,
-    3
+    "kameraten",
+    "Hæ kameraten sa var greit kamerat din sa",
+    416,
+    424,
+    3.95,
+    6
    ],
    [
     "prinsipp",
@@ -87782,36 +88280,12 @@
     3
    ],
    [
-    "reklamen",
-    "denne reklamen husker jeg veldig godt",
-    28,
-    33,
-    3.92,
-    3
-   ],
-   [
     "guy",
     "Hva betyr det jo det betyr that guy in",
     276,
     282,
     3.9,
     3
-   ],
-   [
-    "slekt",
-    "slekt Oslo øst der vil du ofte høre det",
-    152,
-    158,
-    4.16,
-    2
-   ],
-   [
-    "kameraten",
-    "Hæ kameraten sa var greit kamerat din sa",
-    416,
-    424,
-    3.29,
-    5
    ],
    [
     "subjekt",
@@ -87830,11 +88304,19 @@
     3
    ],
    [
-    "verbet",
-    "verbet fordi vi starter egentlig ikke",
-    133,
-    138,
-    3.47,
+    "veksla",
+    "Du skal ikke jeg ha noe veksla Skal ikke",
+    360,
+    366,
+    3.42,
+    3
+   ],
+   [
+    "penger",
+    "noe no skal ikke ha noe veksel penger",
+    392,
+    399,
+    3.44,
     2
    ],
    [
@@ -87862,23 +88344,15 @@
     3
    ],
    [
-    "ehm",
-    "ehm litt samme prinsipp som med dobbel",
-    87,
-    92,
-    2.95,
+    "modulen",
+    "modulen hvor vi skal se på noen videoer",
+    8,
+    14,
+    2.99,
     2
    ]
   ],
   "kx": [
-   [
-    "alltid",
-    "videre ja trafikk er alltid den av byen",
-    162,
-    171,
-    5.78,
-    7
-   ],
    [
     "sånn",
     "fordi den vant noen priser og sånn så",
@@ -87888,12 +88362,84 @@
     7
    ],
    [
-    "priser",
-    "fordi den vant noen priser og sånn så",
-    30,
-    36,
-    4.79,
-    2
+    "tror",
+    "eller når den nå er fra så jeg tror de",
+    35,
+    42,
+    5.51,
+    7
+   ],
+   [
+    "byen",
+    "videre ja trafikk er alltid den av byen",
+    162,
+    171,
+    5.2,
+    7
+   ],
+   [
+    "altså",
+    "tuter så hun snakker altså til en annen",
+    111,
+    117,
+    5.52,
+    6
+   ],
+   [
+    "bak",
+    "kroner han bak der betaler Hva sier han her",
+    263,
+    274,
+    5.46,
+    6
+   ],
+   [
+    "film",
+    "fotballkamp du eller litt av en film du",
+    73,
+    78,
+    5.13,
+    6
+   ],
+   [
+    "typisk",
+    "typisk istedenfor må du mor du det er",
+    147,
+    153,
+    4.76,
+    5
+   ],
+   [
+    "reklamen",
+    "denne reklamen husker jeg veldig godt",
+    28,
+    33,
+    4.4,
+    5
+   ],
+   [
+    "hele",
+    "den sammen Vi skal ikke se hele nå Vi",
+    43,
+    48,
+    4.78,
+    4
+   ],
+   [
+    "betyr",
+    "prinsipp æ betyr æ det og det er veldig",
+    185,
+    191,
+    4.54,
+    4
+   ],
+   [
+    "kjenner",
+    "kommuniserer jeg at jeg ikke kjenner han",
+    302,
+    307,
+    4.76,
+    3
    ],
    [
     "morsom",
@@ -87901,14 +88447,22 @@
     572,
     577,
     4.63,
+    3
+   ],
+   [
+    "slekt",
+    "slekt Oslo øst der vil du ofte høre det",
+    152,
+    158,
+    4.16,
     2
    ],
    [
-    "leken",
-    "Lekende Hva betyr det leken er kanskje",
-    549,
-    557,
-    3.97,
+    "kommuniserer",
+    "kommuniserer vi at det er en litt sånn",
+    284,
+    291,
+    4.08,
     2
    ],
    [
@@ -87918,6 +88472,30 @@
     390,
     3.89,
     2
+   ],
+   [
+    "tiltale",
+    "igjen for å tiltale henne få ikke får",
+    461,
+    471,
+    3.84,
+    2
+   ],
+   [
+    "uhøflig",
+    "Det synes du kanskje virker litt uhøflig",
+    368,
+    373,
+    3.65,
+    2
+   ],
+   [
+    "godteri",
+    "godteri som er veldig kjent i Norge eh",
+    26,
+    31,
+    4.11,
+    1
    ],
    [
     "bilist",
@@ -87936,6 +88514,46 @@
     2
    ],
    [
+    "pay",
+    "the back will pay That Guy når vi bruker",
+    278,
+    285,
+    3.48,
+    1
+   ],
+   [
+    "him",
+    "him Jeg tror han er litt opptatt nå",
+    514,
+    520,
+    3.29,
+    1
+   ],
+   [
+    "transaksjonen",
+    "betalings situasjonen transaksjonen ikke sant",
+    576,
+    585,
+    3.24,
+    1
+   ],
+   [
+    "uformelle",
+    "veldig uformelle i språket eh så han",
+    501,
+    509,
+    3.24,
+    1
+   ],
+   [
+    "ehm",
+    "ehm litt samme prinsipp som med dobbel",
+    87,
+    92,
+    2.95,
+    2
+   ],
+   [
     "perifer",
     "perifer person hvis jeg møter Martin på",
     286,
@@ -87950,13 +88568,39 @@
     342,
     2.53,
     2
+   ],
+   [
+    "tute",
+    "bilist og tute det er å i bilen Hun",
+    113,
+    120,
+    2.35,
+    2
+   ],
+   [
+    "verbet",
+    "verbet fordi vi starter egentlig ikke",
+    133,
+    138,
+    2.26,
+    2
+   ],
+   [
+    "weather",
+    "som et some weather outs her ha så litt",
+    62,
+    69,
+    2.88,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.06108897742363878,
+  "vocv": 2,
   "tx": "Da har vi kommet til den delen av modulen hvor vi skal se på noen videoer sammen vi skal se på da eksempler høre etter eksempler på ting som vi har gått gjennom og snakket om i dette eh i denne delen av temaet ikke sant så først skal vi se en reklame for Laban Simon et type godteri som er veldig kjent i Norge eh denne reklamen husker jeg veldig godt fordi den vant noen priser og sånn så den var veldig populær på 90-tallet eller når den nå er fra så jeg tror de fleste husker den som kommer fra Norge og som levde på 90-tallet Så la oss se den sammen Vi skal ikke se hele nå Vi skal bare eh gå … du først sier hun Litt av et Vera du Litt av et Hva er du det er da det samme som et some weather outs her ha så litt av V sier vi for eksempel om Ah dette var litt av en fotballkamp hvis det var en fotballkamp som hadde veldig mange mål mye dramatikk å litt av en fotballkamp du eller litt av en film du hvis du har sett på film og det var en veldig bra film det var litt av en film og så har vi en type et type dobbels subjekt her da på en måte Litt av et Ver du ehm litt samme prinsipp som med dobbel subjekt Ja ja må du slappe av du da Ja ja må du slappe av du da sier hun ja ja må du slappe … til en annen bilist og tute det er å i bilen Hun snakker til en annen bilist i trafikk ikke sant en annen sjåfør Og så sier hun ja ja må du slappe av du da og når vi sier må du når vi starter en setning med må du så forstår vi automatisk at du mener nå Det er derfor vi starter med verbet fordi vi starter egentlig ikke med verbet Det er et implisitt ord nå må du slappe av du da Og så har vi dobbelt subjekt Nå må du slappe av du da Og da til slutt så vi har også må du Dette er typisk istedenfor må du mor du det er typisk sånn arbeiderklasse språk lav slekt Oslo øst der vil du ofte høre … trafikk er alltid denne byen trafikk er det alltid denne byen trafikk er det trafikk er det er det her sier Duun egentlig er det D veldig ofte blir æ det til æ og det er samme prinsipp som her samme fonetiske prinsipp æ betyr æ det og det er veldig vanlig å høre på Oslo øst for eksempel lav selekt igjen hun er jo taxisjåfør så hun snakker litt bredt som vi sier hun snakker ikke så pent Den er ikke en del av aristokratiet trafikk er det alltid i denne byen Denne er også et typisk ord sånn arbeiderklasse ord for denne det vil også høre mye på Oslo øst trafikk er det alltid i denne byen det … som vi har i Norge hvor vi sier 94 82 74 51 21 22 33 44 dette brukes fortsatt aktivt av nesten hele befolkningen men spesielt kanskje blant de som ikke er så eh akademiske Men av hele befolkningen så vi bruker faktisk aktivt begge tallsystem i Norge 94 kroner er 94 kroner han bak der betaler Hva sier han her han bak der betaler Ja han bak der betaler han bak der betaler han bak der Hva betyr det jo det betyr that guy in the back will pay That Guy når vi bruker han som et pronomen på denne måten så kommuniserer vi at det er en litt sånn perifer person hvis jeg møter Martin på din fest og så … han Han står ikke meg nær Men han er litt perifer for meg så han er nærmere deg Så da er det naturlig for meg at jeg sier han Martin og her gjør han litt det samme at han sier that guy in the back han som sitter der som han kanskje ikke kjenner helt men ja det er det er en fyr han så han er litt Det er litt morsomt at han sier han ikke sant for Hvem er det som sitter bak der det er han der og her ser du også at han legger igjen en hundrings Hvor mye er dette og dette er 100 kroner 100 kroner legger han igjen en hundrings hvis du husker det fra Slang Slang videoen skal ikke Jeg skal ikke … ofte på norsk eh Det synes du kanskje virker litt uhøflig men på i Norge så kan vi veldig ofte gjøre det du du du Kom hit du eh Hei For eksempel det er ikke så veldig uhøflig å gjøre det i Norge vi er ikke så veldig høflig Kanskje jeg vet ikke eh Du skal ikke jeg ha noe veksle skal ikke sammen rekning med ikke Skal ikke skal ikke ha noe no skal ikke ha noe veksel penger tilbake Ah skal ikke ha noe penger tilbake da så Ah i steden skal ikke skal ikke ha noe veksel han sa det var greit Han sa det var greit Han sa det var greit Hæ Hæ kameraten sa var greit kamerat din sa det var greit Han sa … Jeg skal i butikken Jeg spiser bannan veldig typisk arbeiderklasse språk på Østlandet kameraten din sa det var greit sa Han det sa han det Du får snakke med h du får snakke med H du får snakke med H Hva sier han her du får snakke med en du får snakke med en her Har han altså du igjen for å tiltale henne få ikke får men få som imperativ du få snakke med en og med er da med han ikke sant Men det er ikke man hvis det er meg den så er det med æ og man ikke sant Men dette er men så da er det med preposisjonen få snakke med en er en annen måte å si la meg snakke med han Det er en Det er en … og til så er det greit og i denne konteksten så er det jo veldig de er veldig uformelle i språket eh så han sier få snakke med den eh Let me talk to him Jeg tror han er litt opptatt nå Jeg Jeg tror han er litt opptatt nå Jeg Jeg tror han er litt opptatt nå jeg Her hører vi at hun sier Jeg tror han er litt opptatt nå Jeg Jeg tror han er litt opptatt nå Jeg Jeg tror han er litt opptatt nå jeg igjen dobbel subjekt og det har vi jo sett noen eksempler på i denne modulen ikke sant og så til slutt kan vi kommentere denne teksten som du ser godt for den Lekende Hva betyr det leken er kanskje et … Den Lekende the Playful den Lekende typen person ikke sant så disse to menneskene er da Litt Lekende ikke sant fordi de lager en sånn morsom greie ut av betalings situasjonen transaksjonen ikke sant så de forstår hverandre der Ok Ok reklamen eh Da har du altså sett mange eksempler på ting som vi sier eh på norsk eh altså som sies i denne reklamen og det er vel en litt morsom reklame ikke sant som jeg sa den vant noen priser og sånn og i neste video så blir det ikke så muntert for da skal vi se på en litt mer depressiv film eller et klipp fra en mer depressiv film som heter Oslo 31 august van",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.05704971475142624
+  "src": "auto"
  },
  "XNK0fSNA6Vs": {
   "channel": "Ola Norwegian",

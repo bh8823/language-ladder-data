@@ -48708,7 +48708,7 @@
  "I5GBtWjYMt8": {
   "channel": "Mascha und der Bär",
   "lang": "de",
-  "checked": "2026-11-24T23:03:41+00:00",
+  "checked": "2026-12-02T01:32:02+00:00",
   "title": "💥 NEUE FOLGE 💥 Schnell-Kurs 🐻🏋️‍♂️💪 Episodensammlung 🎬 Mascha und der Bär",
   "duration": 2782,
   "published": "20261002",
@@ -48722,28 +48722,20 @@
   "tokens": 1148,
   "kw": [
    [
-    "hey",
-    "Hey Bär, kannst du das auch machen?",
-    87,
-    92,
-    4.93,
-    7
-   ],
-   [
-    "nein",
-    "Hula, ich gehe schwimmen. Nein. Ah!",
-    519,
-    584,
-    5.52,
-    6
-   ],
-   [
-    "hallo",
-    "Hallo Sportsfreund. W komm schon. Hast du etwa deine Ski",
-    11,
+    "deine",
+    "W komm schon. Hast du etwa deine Ski",
+    15,
     21,
-    5.06,
-    6
+    5.46,
+    9
+   ],
+   [
+    "spielen",
+    "was spielen. Spielen wir Papa und Kind",
+    1138,
+    1146,
+    5.42,
+    8
    ],
    [
     "toll",
@@ -48751,38 +48743,46 @@
     303,
     323,
     5.04,
-    6
+    8
    ],
    [
     "warte",
     "Hey, Bär, Bär. Warte auf mich",
     482,
     491,
-    4.62,
+    5.01,
     7
    ],
    [
-    "wär",
-    "Gutes Timing wär. Lass uns jetzt endlich",
-    399,
-    408,
-    4.67,
+    "fängst",
+    "Du fängst mich nicht. Du fängst mich",
+    168,
+    174,
+    4.26,
+    7
+   ],
+   [
+    "noten",
+    "ist wie die Noten von A bis G.",
+    1950,
+    1961,
+    4.3,
     4
    ],
    [
-    "publikum",
-    "Was? Ihr habt nie vor Publikum gespielt?",
-    1671,
-    1677,
-    4.61,
+    "freunde",
+    "wenn nicht, dann sind wir keine Freunde",
+    915,
+    921,
+    4.71,
     3
    ],
    [
-    "springen",
-    "den Ball springen. ",
-    213,
-    221,
-    4.26,
+    "mag",
+    "Nein, ich mag rot. ",
+    895,
+    902,
+    4.7,
     3
    ],
    [
@@ -48810,20 +48810,12 @@
     5
    ],
    [
-    "noten",
-    "ist wie die Noten von A bis G.",
-    1950,
-    1961,
-    4.18,
-    4
-   ],
-   [
-    "fängst",
-    "Du fängst mich nicht. Du fängst mich",
-    168,
-    174,
-    3.25,
-    4
+    "streiche",
+    "sonnenklar. Ich streiche schnell. Ich k",
+    856,
+    862,
+    4.14,
+    3
    ],
    [
     "ninja",
@@ -48834,19 +48826,27 @@
     2
    ],
    [
-    "triffst",
-    "Nährend zu und sicherlich triffst du die",
-    1965,
-    1975,
-    3.51,
+    "ausgezeichnet",
+    "Ausgezeichnet. Großartig. Fantastisch.",
+    1041,
+    1050,
+    3.41,
     2
    ],
    [
-    "lauft",
-    "Lauft weiter, meine Bären. Lauft weiter.",
-    414,
-    420,
-    3.26,
+    "athlet",
+    "Du bist ein strahlender Athlet. Warte, warte, warte. Der Athlet strahlt",
+    1062,
+    1074,
+    3.23,
+    2
+   ],
+   [
+    "streichquartett",
+    "Streichquartett. Habe ich ihm vielleicht eine peinliche",
+    1658,
+    1669,
+    3.05,
     2
    ],
    [
@@ -48876,20 +48876,84 @@
   ],
   "kx": [
    [
-    "zurück",
-    "Gib's zurück. Gib's zurück. Gib's zurück.",
-    907,
-    913,
-    5.57,
+    "hey",
+    "Hey Bär, kannst du das auch machen?",
+    87,
+    92,
+    4.93,
+    7
+   ],
+   [
+    "nein",
+    "Hula, ich gehe schwimmen. Nein. Ah!",
+    519,
+    584,
+    5.52,
+    6
+   ],
+   [
+    "hallo",
+    "Hallo Sportsfreund. W komm schon. Hast du etwa deine Ski",
+    11,
+    21,
+    5.06,
+    6
+   ],
+   [
+    "will",
+    "Ich will auch. Nimm mich mit.",
+    23,
+    28,
+    5.71,
     5
    ],
    [
-    "deine",
-    "W komm schon. Hast du etwa deine Ski",
-    15,
-    21,
-    5.56,
+    "sehen",
+    "Ich finde, die Blumen sehen so hübsch",
+    395,
+    400,
+    5.69,
     5
+   ],
+   [
+    "geht",
+    "Nein, das geht wirklich zu weit.",
+    1404,
+    1410,
+    5.65,
+    5
+   ],
+   [
+    "euer",
+    "Juhu! Und ich bin euer begeistertes",
+    1704,
+    1711,
+    4.65,
+    3
+   ],
+   [
+    "publikum",
+    "Was? Ihr habt nie vor Publikum gespielt?",
+    1671,
+    1677,
+    4.61,
+    3
+   ],
+   [
+    "bitte",
+    "bitte. Hallo, Bär, wo sind denn alle",
+    487,
+    502,
+    4.51,
+    3
+   ],
+   [
+    "springen",
+    "den Ball springen. ",
+    213,
+    221,
+    4.26,
+    3
    ],
    [
     "aha",
@@ -48900,11 +48964,11 @@
     3
    ],
    [
-    "vorne",
-    "Hey Bär, können wir noch mal von vorne",
-    1167,
-    1174,
-    4.73,
+    "weisst",
+    "",
+    0,
+    0,
+    4.76,
     2
    ],
    [
@@ -48924,20 +48988,84 @@
     2
    ],
    [
-    "streiche",
-    "sonnenklar. Ich streiche schnell. Ich k",
-    856,
-    862,
-    3.25,
+    "bravo",
+    "Bravo, bravo. Genial. Hallo, ich freue mich so dich",
+    1620,
+    1630,
+    3.95,
     2
    ],
    [
-    "athlet",
-    "Du bist ein strahlender Athlet. Warte, warte, warte. Der Athlet strahlt",
-    1062,
-    1074,
-    3.23,
+    "blumen",
+    "Ich finde, die Blumen sehen so hübsch",
+    395,
+    400,
+    3.94,
     2
+   ],
+   [
+    "klassische",
+    "Oliber Bär, das ist klassische Musik.",
+    1768,
+    1774,
+    3.93,
+    2
+   ],
+   [
+    "strahlt",
+    "Warte, warte, warte. Der Athlet strahlt",
+    1069,
+    1074,
+    3.9,
+    2
+   ],
+   [
+    "geschmolzen",
+    "Schnee und Eis sind fast geschmolzen.",
+    2695,
+    2704,
+    3.59,
+    1
+   ],
+   [
+    "ängstlich",
+    "Ängstlich fliegen die Vögel davon. Die Musik ist so grausam und laut.",
+    1921,
+    1934,
+    3.59,
+    1
+   ],
+   [
+    "hause",
+    "Auch keiner zu Hause. Ich frag mich, wo alle hin sind.",
+    465,
+    480,
+    3.56,
+    1
+   ],
+   [
+    "trommelt",
+    "trommelt leise uns ein kleines Frühlingslied.",
+    2703,
+    2713,
+    3.56,
+    1
+   ],
+   [
+    "sonnenlicht",
+    "Das Sonnenlicht von grauen Wolken geraubt.",
+    1916,
+    1927,
+    3.55,
+    1
+   ],
+   [
+    "timing",
+    "Gutes Timing wär. Lass uns jetzt endlich",
+    399,
+    408,
+    3.55,
+    1
    ],
    [
     "gebrüll",
@@ -48945,6 +49073,14 @@
     229,
     260,
     2.99,
+    1
+   ],
+   [
+    "spass",
+    "",
+    0,
+    0,
+    2.84,
     1
    ],
    [
@@ -48956,20 +49092,37 @@
     1
    ],
    [
+    "garten",
+    "kein Garten ohne Blumen, ohne Wald, kein Tannenuft.",
+    2728,
+    2735,
+    2.82,
+    1
+   ],
+   [
     "rettungsschwimmer",
     "Wer ist jetzt unser Rettungsschwimmer? Hier.",
     760,
     774,
     2.81,
     1
+   ],
+   [
+    "stimmt's",
+    "ganz toll geholfen. Stimmt's? Bär. Hey, warum zerstörst du was ich gerade",
+    874,
+    887,
+    2.8,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.10627177700348432,
+  "vocv": 2,
   "tx": "schnell kurz. Hallo Sportsfreund. W komm schon. Hast du etwa deine Ski vergessen? Was ist das? Irgendeine Sportart. Ich will auch. Nimm mich mit. 1 2 3 und 4. 1 2 1 Z 1 2 1 2 Oh oh oh 1 2 1 2 Wow. Hey Bär, kannst du das auch machen? П. Пхопа. อึ Du fängst mich nicht. Du fängst mich nicht. Ja, ich glaube, wir müssten jetzt noch viel mehr trainieren. Gönn dir 5 Minuten Pause. 3 2 und die Pause ist rum. Und jetzt trainieren wir, indem wir auf den Ball springen. Nur keine Panik, wir werden auch an deinem Gebrüll arbeiten. Was für ein toller Spagat. Warum magst du dann keinen springen? Ha! Okay, … toll. Gut gebrt, du Dummerchen. nicht aufhören. Versuch jetzt so das Gleichgewicht zu halten. Hop, hop, hop, hop. Und jetzt die letzte Übung. Springen von einem Baum. Das war sehr knapp, aber du hast es verfehlt. Ich finde, die Blumen sehen so hübsch aus. Gutes Timing wär. Lass uns jetzt endlich mit der Gruppenübung beginnen. Lauft weiter, meine Bären. Lauft weiter. Strandtag. Ich fange gleich an zu kochen. Hä? Aha. Hallo. Wo sind denn alle abgeblieben? Niemand da. Auch keiner zu Hause. Ich frag mich, wo alle hin sind. Hey, Bär, Bär. Warte auf mich bitte. Hallo, Bär, wo sind denn alle … anziehe? Was ist denn jetzt schon wieder? H Ui, jemand muss mir helfen. Der Rettungsschimmer ist am ertrinken. Oh, da bist du ja wieder. Nein, leider noch nicht ganz. Wer ist jetzt unser Rettungsschwimmer? Hier. Ja. Nun. Wen rette ich als erstes? H entfreundet. Hallo Bär, streichst du etwa den Zaun? Das ist genau das, was ich jetzt machen wollte. Ein roter Zaun ist wunderbar. Ganz sonnenklar. Ich streiche schnell. Ich k den wär ganz toll. Ich streiche schnell ein K den wär ganz toll. Geschafft alles fertig. Oh, ich habe ganz toll geholfen. Stimmt's? Bär. Hey, warum zerstörst du was ich … Gib's zurück. Gib's zurück. Gib's zurück. Gib's zurück. Wenn nicht, wenn nicht, wenn nicht, dann sind wir keine Freunde mehr. So bist du also ja. Wenn du dich so verhältst, wird niemand mehr dein Freund sein wollen. Hä? Das macht mir nichts, weißt du? Ich suche mir auch einen neuen Freund. Oh, da ist ja mein neuer Freund. Hallo, du Sportskanone. Wow, deine Hantel ist ja riesig. Du bist so unglaublich stark. Warte, warte. Ein Foto für deine Fans, bitte. Ausgezeichnet. Großartig. Fantastisch. Perfekt. Du bist ein strahlender Athlet. Warte, warte, warte. Der Athlet strahlt schon. Aber deine … poliert. Du siehst toll aus. Hä? Alle sind fertig. Warte, bleib bitte mal stehen. Lasst uns was spielen. Spielen wir Papa und Kind und verstecken. Hurra! 1 2 3 4 5 Bereit nicht, ich komme. Hey Bär, können wir noch mal von vorne anfangen? H schau, komm schon. Komm schon. Mach weiter, Bär. Du fängst mich nicht. Du fängst mich nicht. Niemals. Ziehzi, du. Nein, du hast mich nicht erwischt. Du hast mich nicht erwischt. Babysitterin für zwei Engelskinder gesucht. Verlangt, was ihr wollt. Dzi. Ah. Oh je. Oh je. Nein, das geht wirklich zu weit. Nin ninja. Und wer ist das? Ah, man kann sie nicht … не Hey, du solltest wiederkommen. Das hat Spaß gemacht. Ja, da. Bravo, bravo. Genial. Hallo, ich freue mich so dich kennenzulernen. Vielen lieben Dank für deinen wundervollen tollen Sohn. Wie war er denn, als er klein war? Oh, was für ein süßes kleines Pelzkneul. Er konnte Geige spielen in dem Alter. Das ist toll. Ihr habt zusammen Gitarre gespielt. Nein, ihr wart sogar ein Streichquartett. Habe ich ihm vielleicht eine peinliche Frage gestellt? Was? Ihr habt nie vor Publikum gespielt? Wenn ihr schon alle hier versammelt seid, könnt ihr doch zusammen musizieren als Quartett. Juhu! Und ich … Streichquartett. Ah. Oliber Bär, das ist klassische Musik. Spielt einfach einen anderen Stil, dann wird es wunderbar harmonisch. Yeah. Oh, ihr müsst zurück zu euren Wurzeln. Die gute alte Volksmusik. 야. Aha. Fangen wir noch mal von vorne an. Sie her, folgt einfach meinen musikalischen Anweisungen. Das Sonnenlicht von grauen Wolken geraubt. Ängstlich fliegen die Vögel davon. Die Musik ist so grausam und laut. Was die Freunde spielen, ist alles nur kein Song. Jeder Musiker halt sich für den Besten. Das Ergebnis jedach tut weh. Doch eine Band nur aus Brüdern und Schwestern ist wie die Noten … du die Noten von A bis G. Drum sei kein Egoist. Hör anderen zu und sicherlich triffst du die Noten von Ais G. Ja. ึ Oh je, jetzt wird er ganz traurig werden. Ich habe es gewusst. Er ist traurig. Ist ja auch kein Wunder. Dieses Ding ist uralt. Tja, ein cooles Instrument ist das nun wirklich nicht. Und er tut alles, um so gar nicht gut auszusehen. Na ja, wenn das so weitergeht, wird er nie Erfolg bei der Bären haben. Na, das wär es doch. Ich baue seine Gitarre einfach um. Und los geht's. Aha. Oh yeah, voll krass. Das haut jeden um. Bär. So geht das richtig ab. Yeah. Oh. Yeah. Yeah. เ เ H … Neues beibringen. Echt schade. เฮ He. He. Er liebt mich. Er liebt mich nicht. Wo geht er hin? Mit Schokolade und ganz allein. Hm. Guten Morgen, lieber Bär. Was ist das da an deiner Tatze? Ich schätze, das ist für mich, oder? Schmeckt gut, aber nicht genug für mich. Mehr, mehr haben. Hop. Dieses Schokolade gehört mir. Oh ja. Wer ist das denn? Bär, Bär, wer ist denn die da neben dir? Bär. Bär, ich möchte gern mit dir spielen. Der Bär hat sich verliebt. Du darfst nicht so böse schauen. Schnee und Eis sind fast geschmolzen. Neue Kraft das Land durch sie trommelt leise uns ein kleines … jetzt genießen und ein bisschen kein Meer ohne Wasser, kein Himmel ohne Luft, kein Garten ohne Blumen, ohne Wald, kein Tannenuft. Ein schöner Regenbogen braucht Farbenwicht an dich und deine große Freundschaft braucht dich und sie braucht mich. Eine wirklich große Freundschaft braucht dich und sie braucht mich. So so so. Warum sind denn alle meine Videos verschwunden? H, dann beginnen wir mal mit der Suche. 1 2 3 4 5 und 6. Vielleicht finde ich sie ja hier oben rechts. Das Mikrofon klicke ich jetzt an und sage Mas und der Bär ist dran. Das war einfach. Und jetzt probiert ihr es mal. Amen.",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.10355029585798817,
-  "vocv": 2
+  "src": "auto"
  },
  "HvuyMhOcPV4": {
   "channel": "Get Germanized",
@@ -65917,7 +66070,7 @@
  "C-DqUy3aVEY": {
   "channel": "Deutsch mit Lari",
   "lang": "de",
-  "checked": "2026-11-25T17:16:44+00:00",
+  "checked": "2026-12-02T01:27:29+00:00",
   "title": "Easy German Learning Vlog | Skiing Clothes Shopping at @DecathlonDeutschland",
   "duration": 710,
   "published": "20250306",
@@ -65930,6 +66083,168 @@
   "speech_s": 607.1,
   "tokens": 792,
   "kw": [
+   [
+    "brauche",
+    "ich brauche also eine Ausrüstung Skihose",
+    18,
+    24,
+    5.16,
+    11
+   ],
+   [
+    "gibt",
+    "hier gibt es skianzüge der Skianzug",
+    172,
+    179,
+    5.6,
+    10
+   ],
+   [
+    "gehen",
+    "Skijacke und deshalb gehen wir heute zu Decathlon",
+    23,
+    30,
+    5.65,
+    7
+   ],
+   [
+    "finde",
+    "mal gucken OB ich etwas in meiner Größe finde",
+    126,
+    133,
+    5.6,
+    7
+   ],
+   [
+    "jacke",
+    "jetzt brauche ich noch eine Jacke",
+    231,
+    237,
+    4.24,
+    8
+   ],
+   [
+    "guck",
+    "guck mal hier oben Wintersport",
+    88,
+    93,
+    4.48,
+    4
+   ],
+   [
+    "hose",
+    "ist 1 Zweiteiler man braucht eine Hose und eine Jacke",
+    333,
+    341,
+    4.44,
+    4
+   ],
+   [
+    "passt",
+    "ich glaube das passt ich gebe die Ski Unterwäsche in den Einkaufskorb",
+    157,
+    168,
+    4.64,
+    3
+   ],
+   [
+    "ski",
+    "nächstes Wochenende gehe ich Ski fahren",
+    13,
+    19,
+    4.1,
+    13
+   ],
+   [
+    "unterwäsche",
+    "die Ski Unterwäsche man trägt die Ski Unterwäsche unter dem Skianzug",
+    110,
+    122,
+    3.75,
+    5
+   ],
+   [
+    "small",
+    "s für small das Material das Material ist sehr weich",
+    139,
+    146,
+    3.67,
+    4
+   ],
+   [
+    "einkauf",
+    "wir bezahlen unseren Einkauf und dann holen wir uns etwas zu essen",
+    636,
+    642,
+    4.0,
+    3
+   ],
+   [
+    "handschuhe",
+    "jetzt brauchen wir nur noch Handschuhe skihandschuhe",
+    546,
+    553,
+    3.24,
+    7
+   ],
+   [
+    "oberteil",
+    "ich suche 1 Oberteil 1 langärmliges Oberteil mit Rollkragen der Rollkragen",
+    145,
+    157,
+    3.37,
+    3
+   ],
+   [
+    "kapuze",
+    "Kapuze die Kapuze und diese Kapuze hat einen Pelzkragen",
+    248,
+    258,
+    3.34,
+    3
+   ],
+   [
+    "träger",
+    "die Ski Latzhose der Latz und die Träger",
+    399,
+    407,
+    3.34,
+    3
+   ],
+   [
+    "stirnband",
+    "die Stirn und das Band das Stirnband",
+    589,
+    595,
+    2.63,
+    6
+   ],
+   [
+    "einkaufskorb",
+    "ich brauche einen Korb der Einkaufskorb",
+    97,
+    106,
+    2.52,
+    4
+   ],
+   [
+    "latzhose",
+    "es gibt auch eine Ski Latzhose",
+    216,
+    221,
+    2.45,
+    3
+   ],
+   [
+    "umkleidekabine",
+    "ich gehe zurück in die Umkleidekabine",
+    481,
+    486,
+    2.86,
+    2
+   ]
+  ],
+  "kx": [
    [
     "grösse",
     "",
@@ -65955,35 +66270,27 @@
     3
    ],
    [
-    "gehen",
-    "Skijacke und deshalb gehen wir heute zu Decathlon",
-    23,
-    30,
-    5.65,
+    "zurück",
+    "ich gehe zurück in die Umkleidekabine",
+    481,
+    486,
+    5.57,
     3
    ],
    [
-    "brauche",
-    "ich brauche also eine Ausrüstung Skihose",
-    18,
-    24,
-    4.76,
-    6
+    "bisschen",
+    "1 bisschen auseinander weiter geht's die Ski Latzhose der Latz und die Träger",
+    392,
+    407,
+    5.23,
+    3
    ],
    [
-    "jacke",
-    "jetzt brauche ich noch eine Jacke",
-    231,
-    237,
-    4.24,
-    6
-   ],
-   [
-    "hose",
-    "ist 1 Zweiteiler man braucht eine Hose und eine Jacke",
-    333,
-    341,
-    4.44,
+    "kleiner",
+    "OB es diese Hose vielleicht eine Nummer kleiner gibt",
+    430,
+    437,
+    4.94,
     3
    ],
    [
@@ -65991,55 +66298,103 @@
     "diese Jacke ist jetzt reduziert sie kostet also weniger",
     260,
     268,
-    4.41,
+    4.22,
     3
    ],
    [
-    "ski",
-    "nächstes Wochenende gehe ich Ski fahren",
-    13,
-    19,
-    4.1,
-    12
+    "bezahle",
+    "jetzt bezahle ich den Einkauf ich packe den Einkauf in die Tüte",
+    693,
+    703,
+    4.76,
+    2
    ],
    [
-    "handschuhe",
-    "jetzt brauchen wir nur noch Handschuhe skihandschuhe",
-    546,
-    553,
-    3.76,
-    7
-   ],
-   [
-    "unterwäsche",
-    "die Ski Unterwäsche man trägt die Ski Unterwäsche unter dem Skianzug",
-    110,
-    122,
-    3.75,
-    5
-   ],
-   [
-    "small",
+    "material",
     "s für small das Material das Material ist sehr weich",
     139,
     146,
-    3.67,
-    4
+    4.7,
+    2
    ],
    [
-    "oberteil",
-    "ich suche 1 Oberteil 1 langärmliges Oberteil mit Rollkragen der Rollkragen",
-    145,
-    157,
-    3.37,
+    "geschäft",
+    "wir fahren auf der Rolltreppe in das Geschäft",
+    75,
+    81,
+    4.69,
+    2
+   ],
+   [
+    "öffne",
+    "und der Reißverschluss ich öffne den Reißverschluss",
+    363,
+    371,
+    4.63,
+    2
+   ],
+   [
+    "tolle",
+    "denn hier gibt es so viele tolle Jacken",
+    303,
+    309,
+    4.45,
+    2
+   ],
+   [
+    "mütze",
+    "und die Mütze die Lila Mütze na wie findest du Mein Outfit Skihose",
+    603,
+    614,
+    3.86,
     3
    ],
    [
-    "kapuze",
-    "Kapuze die Kapuze und diese Kapuze hat einen Pelzkragen",
-    248,
-    258,
-    3.34,
+    "mantel",
+    "der Mantel ist eine Lange Jacke",
+    243,
+    249,
+    4.04,
+    2
+   ],
+   [
+    "tschüss",
+    "und tschüss und der Reißverschluss ich öffne den Reißverschluss",
+    360,
+    371,
+    3.96,
+    2
+   ],
+   [
+    "erdgeschoss",
+    "Erdgeschoss 1. Stock 2. Stock 3. Stock wir müssen ins Untergeschoss -1",
+    42,
+    52,
+    3.95,
+    2
+   ],
+   [
+    "outfit",
+    "und weiter geht's und das ist das Ski Outfit",
+    522,
+    529,
+    3.91,
+    2
+   ],
+   [
+    "preisen",
+    "zu tollen Preisen und jetzt geht es ab zu den Umkleidekabinen",
+    350,
+    358,
+    4.19,
+    1
+   ],
+   [
+    "stock",
+    "Erdgeschoss 1. Stock 2. Stock 3. Stock wir müssen ins Untergeschoss -1",
+    42,
+    52,
+    3.33,
     3
    ],
    [
@@ -66051,93 +66406,11 @@
     3
    ],
    [
-    "jacken",
-    "hier gibt es viele Jacken es gibt auch Mäntel",
-    236,
-    244,
-    3.46,
-    2
-   ],
-   [
-    "stirnband",
-    "die Stirn und das Band das Stirnband",
-    589,
-    595,
-    2.63,
-    4
-   ],
-   [
-    "einkaufskorb",
-    "ich brauche einen Korb der Einkaufskorb",
-    97,
-    106,
-    2.52,
-    4
-   ],
-   [
-    "latzhose",
-    "es gibt auch eine Ski Latzhose",
-    216,
-    221,
-    2.45,
-    3
-   ],
-   [
-    "hosenbein",
-    "die Skihose und das Hosenbein das Hosenbein ist unten etwas ausgestellt",
-    381,
-    390,
-    2.46,
-    2
-   ]
-  ],
-  "kx": [
-   [
-    "zurück",
-    "ich gehe zurück in die Umkleidekabine",
-    481,
-    486,
-    5.57,
-    3
-   ],
-   [
-    "finde",
-    "mal gucken OB ich etwas in meiner Größe finde",
-    126,
-    133,
-    5.3,
-    3
-   ],
-   [
-    "stock",
-    "Erdgeschoss 1. Stock 2. Stock 3. Stock wir müssen ins Untergeschoss -1",
-    42,
-    52,
-    4.34,
-    3
-   ],
-   [
-    "träger",
-    "die Ski Latzhose der Latz und die Träger",
-    399,
-    407,
-    4.34,
-    3
-   ],
-   [
-    "einkauf",
-    "wir bezahlen unseren Einkauf und dann holen wir uns etwas zu essen",
-    636,
-    642,
-    4.0,
-    3
-   ],
-   [
-    "kürzer",
-    "sie sind kürzer oder verlängern und sie werden länger",
-    510,
-    517,
-    4.01,
+    "scanne",
+    "ich stelle den Einkaufskorb AB und scanne die Artikel",
+    647,
+    655,
+    3.41,
     2
    ],
    [
@@ -66157,6 +66430,22 @@
     2
    ],
    [
+    "wintersport",
+    "Wintersport wir brauchen Bekleidung für den Wintersport",
+    90,
+    98,
+    3.18,
+    2
+   ],
+   [
+    "hosenbein",
+    "die Skihose und das Hosenbein das Hosenbein ist unten etwas ausgestellt",
+    381,
+    390,
+    2.46,
+    2
+   ],
+   [
     "rollkragen",
     "1 langärmliges Oberteil mit Rollkragen der Rollkragen",
     149,
@@ -66165,20 +66454,45 @@
     2
    ],
    [
-    "scanne",
-    "ich stelle den Einkaufskorb AB und scanne die Artikel",
-    647,
-    655,
-    2.06,
-    2
+    "barcode",
+    "der Barcode ja haben wir es gibt's in 38 und in 36",
+    450,
+    459,
+    2.93,
+    1
+   ],
+   [
+    "stylisch",
+    "ich finde diese Skihose ja richtig stylisch",
+    407,
+    413,
+    2.8,
+    1
+   ],
+   [
+    "zweiteiler",
+    "ist 1 Zweiteiler man braucht eine Hose und eine Jacke",
+    333,
+    341,
+    2.7,
+    1
+   ],
+   [
+    "verstellbar",
+    "das tolle an den Trägern ist dass sie verstellbar sind",
+    501,
+    507,
+    2.56,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.1856060606060606,
+  "vocv": 2,
   "tx": "hallo was macht ihr denn hier nächstes Wochenende gehe ich Ski fahren ich brauche also eine Ausrüstung Skihose Skijacke und deshalb gehen wir heute zu Decathlon komm mit ich rufe den Aufzug die Türen öffnen sich Erdgeschoss 1. Stock 2. Stock 3. Stock wir müssen ins Untergeschoss -1 Sport und Freizeit falsche Stockwerk wir schauen ins Erdgeschoss die Rolltreppe die rollende Treppe hallo die Rolltreppe wir fahren auf der Rolltreppe in das Geschäft wir sind in der Abteilung für skibekleidung guck mal hier oben Wintersport wir brauchen Bekleidung für den Wintersport ich brauche einen Korb der Einkaufskorb die Ski Unterwäsche man trägt die Ski Unterwäsche unter dem Skianzug ich brauche Ski Unterwäsche mal gucken OB ich etwas in meiner Größe finde ich brauche eine Ski Unterhose in Größe S s für small das Material das Material ist sehr weich ich suche 1 Oberteil 1 langärmliges Oberteil mit Rollkragen der Rollkragen ich glaube das passt ich gebe die Ski Unterwäsche in den Einkaufskorb und weiter geht's hier gibt es skianzüge der Skianzug die Skijacke die Skijacke und die Skihose die Skihose ich brauche eine Skijacke und eine Skihose das ist die letzte Skihose in meiner Größe ich probiere diese Skihose an aber ich habe noch etwas gesehen komm mit es gibt auch eine Ski Latzhose ich gebe beide Hosen in den Einkaufskorb jetzt brauche ich noch eine Jacke hier gibt es viele Jacken es gibt auch Mäntel der Mantel ist eine Lange Jacke Kapuze die Kapuze und diese Kapuze hat einen Pelzkragen der Kunstpelz diese Jacke ist jetzt reduziert sie kostet also weniger diese Jacke ist um 42 Prozent reduziert sie kostet jetzt also 7999 aufgerundet also 80 Euro ich suche meine Größe M steht für Medium, XL für X-Large, L für Large wie schade ich konnte meine Größe nicht finden aber das macht nichts denn hier gibt es so viele tolle Jacken ich habe schon eine andere gefunden und diese war auch reduziert die Kinderabteilung und guck mal der Einteiler dieser Skianzug besteht Aus einem einzigen Teil das hier ist 1 Zweiteiler man braucht eine Hose und eine Jacke der Skianzug besteht aus 2 Teilen hier gibt es auch Skier und Ski Schuhe zu kaufen zu tollen Preisen und jetzt geht es ab zu den Umkleidekabinen und tschüss und der Reißverschluss ich öffne den Reißverschluss die Skijacke ist grün olivgrün oder kakigrün hm und die Skihose die Skihose und das Hosenbein das Hosenbein ist unten etwas ausgestellt die Hose geht unten 1 bisschen auseinander weiter geht's die Ski Latzhose der Latz und die Träger ich finde diese Skihose ja richtig stylisch ich finde die sieht richtig cool aus aber leider ist mir small ein bisschen zu groß die Skihose ist zu groß ich werde eine Mitarbeiterin hier fragen OB es diese Hose vielleicht eine Nummer kleiner gibt mal gucken vielleicht hab ich Glück haben sie die Skihose auch ne Nummer kleiner es is small in x-small der Barcode ja haben wir es gibt's in 38 und in 36 gut ich glaub ich bräuchte dann in 36 der freundliche Verkäufer hilft uns und findet die Skihose in der passenden Größe klasse! danke schön ich gehe zurück in die Umkleidekabine hoffen wir dass sie passt sie passt diese Skihose ist um eine Größe kleiner Hund sie steht besser das tolle an den Trägern ist dass sie verstellbar sind ich kann die Träger also verkürzen sie sind kürzer oder verlängern und sie werden länger ich muss die Träger ein bisschen kürzer machen und weiter geht's und das ist das Ski Outfit ich habe ich habe mich für die weiße oder cremefarbige Skihose für die Ski-Latzhose entschieden und diese megacoole fast schon neongelbe Skijacke jetzt brauchen wir nur noch Handschuhe skihandschuhe diese Handschuhe sind mega toll denn es sind 2 in 1 Handschuhe normale Handschuhe und Fäustlinge Fäustlinge und Handschuhe natürlich brauchen wir auch eine Kopfbedeckung es gibt hier Mützen und Stirnbänder die Stirn und das Band das Stirnband ich mag Stirnbänder ich hänge das Stirnband zurück an den Haken und die Mütze die Lila Mütze na wie findest du Mein Outfit Skihose Skijacke Stirnband Handschuhe jetzt fehlen nur noch die Skisocken und 2 paar Skisocken es ist richtig warm richtig heiß in diesen Klamotten wir gehen jetzt zurück ziehen uns um und gehen jetzt zur Kasse wir bezahlen unseren Einkauf und dann holen wir uns etwas zu essen denn ich habe Hunger bekommen ich stelle den Einkaufskorb AB und scanne die Artikel die Skihose das Stirnband die Skijacke die Skisocken und die Handschuhe ich ziehe wieder mein Gilet an und setze meine Sonnenbrille auf entferne das Produkt ja wir nehmen diese Jacke nicht ich scanne die Ski Unterwäsche die Skiunterhose und das Oberteil und eine Einkaufstüte jetzt bezahle ich den Einkauf ich packe den Einkauf in die Tüte und verlasse das Geschäft guten Appetit und tschüss bis zum nächsten mal",
   "gist": "w",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.1856060606060606,
-  "vocv": 2
+  "src": "cc"
  },
  "sJ7g91CP2B4": {
   "channel": "Bluey - Deutsch Offizieller Kanal",
@@ -67127,7 +67441,7 @@
  "ERHUpp091Kw": {
   "channel": "Easy German",
   "lang": "de",
-  "checked": "2026-11-25T21:20:30+00:00",
+  "checked": "2026-12-02T01:09:02+00:00",
   "title": "Can You Live Well on This Salary in Germany?",
   "duration": 870,
   "published": "20260628",
@@ -67146,7 +67460,7 @@
     89,
     93,
     5.68,
-    18
+    33
    ],
    [
     "euro",
@@ -67165,12 +67479,20 @@
     12
    ],
    [
-    "verdient",
-    "verdient? Ja, sag ich mal so, zweieinhalb, 3000.",
-    33,
-    39,
-    4.9,
-    10
+    "arbeite",
+    "Ja, also als Flugbegleiterin arbeite ich",
+    174,
+    179,
+    5.4,
+    11
+   ],
+   [
+    "verdienen",
+    "Wie viel Geld verdienen Sie? Genug.",
+    15,
+    20,
+    4.69,
+    30
    ],
    [
     "gehalt",
@@ -67181,28 +67503,20 @@
     15
    ],
    [
-    "verdienen",
-    "Wie viel Geld verdienen Sie? Genug.",
-    15,
-    20,
-    4.69,
-    11
-   ],
-   [
     "beruf",
     "Und in welchem Beruf? Krankenschwester.",
     39,
     45,
-    4.66,
-    9
+    4.35,
+    11
    ],
    [
-    "welchem",
-    "Und in welchem Beruf? Krankenschwester.",
-    39,
-    45,
-    4.68,
-    7
+    "miete",
+    "Ich würde sagen, also mit Miete.",
+    494,
+    499,
+    4.25,
+    6
    ],
    [
     "netto",
@@ -67211,14 +67525,6 @@
     41,
     3.92,
     12
-   ],
-   [
-    "verdiene",
-    "Ich verdiene gar nichts, bin ich von den",
-    28,
-    33,
-    3.72,
-    6
    ],
    [
     "brutto",
@@ -67237,11 +67543,35 @@
     4
    ],
    [
+    "minimum",
+    "also Minimum. Minimum, sagen wir mal 600 Miete.",
+    503,
+    513,
+    3.84,
+    4
+   ],
+   [
+    "arbeit",
+    "Ihre Arbeit, die Sie geleistet haben?",
+    337,
+    342,
+    3.16,
+    3
+   ],
+   [
     "schwankt",
     "schwankt. Dementsprechend ist immer",
     92,
     98,
-    3.54,
+    3.48,
+    2
+   ],
+   [
+    "anstrengt",
+    "anstrengt. Anstrengt, ja.",
+    557,
+    561,
+    3.42,
     2
    ],
    [
@@ -67253,27 +67583,11 @@
     2
    ],
    [
-    "lebenshaltungskosten",
-    "Lebenshaltungskosten um hier gut so 1500 würde ich mal schätzen, 1500",
-    520,
-    528,
-    3.0,
-    2
-   ],
-   [
     "tabuthema",
     "Gehalt ist ja oft auch so ein Tabuthema,",
     698,
     703,
     2.78,
-    2
-   ],
-   [
-    "anstrengt",
-    "anstrengt. Anstrengt, ja.",
-    557,
-    561,
-    2.61,
     2
    ],
    [
@@ -67299,8 +67613,8 @@
     "habe nur 32 Stunden und ich denke, es",
     301,
     307,
-    5.25,
-    9
+    5.23,
+    11
    ],
    [
     "monat",
@@ -67311,12 +67625,36 @@
     9
    ],
    [
-    "miete",
-    "Ich würde sagen, also mit Miete.",
-    494,
-    499,
-    4.35,
-    6
+    "okay",
+    "Okay, wie viel haben Sie früher",
+    32,
+    35,
+    4.97,
+    9
+   ],
+   [
+    "frage",
+    "Es gibt eine Tabu-Frage, die wir",
+    0,
+    5,
+    5.47,
+    8
+   ],
+   [
+    "glaube",
+    "Später geht das, glaube ich, in den",
+    169,
+    175,
+    5.12,
+    8
+   ],
+   [
+    "welchem",
+    "Und in welchem Beruf? Krankenschwester.",
+    39,
+    45,
+    5.03,
+    8
    ],
    [
     "ungefähr",
@@ -67327,27 +67665,123 @@
     5
    ],
    [
-    "minimum",
-    "also Minimum. Minimum, sagen wir mal 600 Miete.",
-    503,
-    513,
-    3.84,
+    "möchte",
+    "Wenn man gut verdienen möchte, dann",
+    393,
+    399,
+    4.7,
     4
    ],
    [
-    "angemessen",
-    "Ah, okay. Und ist das Gehalt angemessen",
-    295,
-    300,
+    "teuer",
+    "Wie teuer Wie teuer Teuer.",
+    637,
+    643,
+    4.57,
+    4
+   ],
+   [
+    "verraten",
+    "Verraten Sie mir, wie viel Geld Sie",
+    19,
+    22,
+    4.31,
+    4
+   ],
+   [
+    "eure",
+    "ihr 5 Euro Rabatt auf eure erste Stunde",
+    457,
+    464,
+    4.65,
+    3
+   ],
+   [
+    "kriege",
+    "Ich bin, ich kriege kein Gehalt mehr,",
+    208,
+    213,
+    4.64,
+    3
+   ],
+   [
+    "student",
+    "Student. Also ich werde ein bisschen, ja, bekomme",
+    139,
+    145,
     4.13,
     3
    ],
    [
-    "korrekturen",
-    "Korrekturen und alles, was da außerhalb",
-    380,
-    385,
-    3.55,
+    "tabu",
+    "Es gibt eine Tabu-Frage, die wir",
+    0,
+    5,
+    3.76,
+    3
+   ],
+   [
+    "ehrenamtlich",
+    "ehrenamtlich. Nur noch ehrenamtlich?",
+    245,
+    249,
+    3.74,
+    3
+   ],
+   [
+    "irgendeinem",
+    "noch irgendeinem Hobby frönen, vielleicht mal ausgehen oder sowas, dann",
+    665,
+    672,
+    4.17,
+    2
+   ],
+   [
+    "oberen",
+    "Ich würde sagen, im oberen Feld.",
+    639,
+    644,
+    4.11,
+    2
+   ],
+   [
+    "pflege",
+    "Pflegepersonal, die Pflege generell schlecht bezahlt, ne? Sag ich jetzt mal,",
+    343,
+    350,
+    4.1,
+    2
+   ],
+   [
+    "lebenshaltungskosten",
+    "Lebenshaltungskosten um hier gut so 1500 würde ich mal schätzen, 1500",
+    520,
+    528,
+    3.0,
+    2
+   ],
+   [
+    "kracht",
+    "kracht, dann kann der Auftrag auch mal",
+    189,
+    195,
+    3.57,
+    1
+   ],
+   [
+    "forschst",
+    "Du forschst über Felder. Es geht um Maissorten.",
+    290,
+    299,
+    3.56,
+    1
+   ],
+   [
+    "hause",
+    "Euro nach Hause. ",
+    178,
+    182,
+    3.56,
     1
    ],
    [
@@ -67375,20 +67809,53 @@
     1
    ],
    [
-    "anfällt",
-    "anfällt. Genau.",
-    383,
-    389,
+    "privatsache",
+    "Weil das eine Privatsache ist, die geht",
+    24,
+    28,
     2.98,
+    1
+   ],
+   [
+    "abschätzung",
+    "ganz sinnvoll mal eine Abschätzung zu",
+    794,
+    800,
+    2.97,
+    1
+   ],
+   [
+    "gleichsetzen",
+    "gleichsetzen würde mit der Stadt, in der",
+    563,
+    568,
+    2.92,
+    1
+   ],
+   [
+    "weile",
+    "das ist ja auch schon Weile her. Also,",
+    347,
+    351,
+    2.89,
+    1
+   ],
+   [
+    "frönen",
+    "noch irgendeinem Hobby frönen, vielleicht mal ausgehen oder sowas, dann",
+    665,
+    672,
+    2.78,
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.07472632079961923,
+  "vocv": 2,
   "tx": "Es gibt eine Tabu-Frage, die wir trotzdem schon in vielen deutschen Städten gestellt haben und heute sind wir in Köln und fragen die Menschen: Wie viel verdienst du? Los geht's. Wie viel Geld verdienen Sie? Genug. Verraten Sie mir, wie viel Geld Sie verdienen? Nein. Warum nicht? Weil das eine Privatsache ist, die geht keinen was an. Wie viel verdienen Sie? Ich verdiene gar nichts, bin ich von den Rente. Okay, wie viel haben Sie früher verdient? Ja, sag ich mal so, zweieinhalb, 3000. Brutto oder Netto? Äh, Netto. Und in welchem Beruf? Krankenschwester. Äh, ich verdiene, jetzt muss ich … vielleicht nennen? Ja, so Jetzt? zwischen zwei und 3000 Netto. Schwankt, wie gesagt, mit der Steuer im Jahr ist es ganz schwer zu sagen. Ich verdiene 540, ich bin Masterstudent hier an der Uni Köln Und zusätzlich werde ich noch von Mama unterstützt. Und verrätst du mir, wie viel Geld du verdienst? Ja, auch nicht so viel, knapp über 1000 Euro. Netto im Monat? Ja. Und das damit kommst du aber hin? Ja, dadurch, dass ich verheiratet bin. Und in welchem Beruf? Ich bin Physiotherapeutin. Also aktuell nicht viel, ich bin noch Student. Also ich werde ein bisschen, ja, bekomme ein bisschen Geld von … auch mal schwer sein, dann kommen direkt 60.000 Euro raus, aber im Zweifel kommt der Auftrag auch nur einmal. Also, genau, es Was machen Sie denn freiberuflich? Ich arbeite als Sprecherin. Also, Sprecherin von Hörbüchern, Werbung, genau, in dem Bereich. Ja. Ich bin, ich kriege kein Gehalt mehr, weil ich kein Gehalt mehr habe, weil ich nicht mehr arbeite. Wir sind verrentet. Was haben Sie denn gearbeitet? Ich habe als Ingenieur gearbeitet beim Fernsehen. Und was haben Sie da verdient? Da habe ich verdient, Brutto oder Netto? Netto im Monat? 5000. Und Sie? Ich habe weniger verdient. Ich Ich … In welchem Beruf? Als Agrarwissenschaftlerin. Du forschst über Felder. Es geht um Maissorten. Ah, okay. Und ist das Gehalt angemessen für das, was du machst? Ja, ich habe keine volle Stelle, ich habe nur 32 Stunden und ich denke, es ist okay. Könnte bald mehr werden. Ich bin aber auch noch Berufseinsteigerin. Ich verdiene also ungefähr 3000 brutto. Das heißt netto 2300 oder so im Monat? Ja. In welchem Beruf? Ich bin Sachbearbeiter bei einer Sparkasse. Und ist das angemessen das Gehalt für das, was Sie arbeiten? Ja, mehr könnte es immer sein, ne? Ja, aber eigentlich schon nicht schlecht. … und nicht passiert, da nicht gesehen wird. Ich glaube, wenn man die Stunden hochrechnen würde, müsste es mehr sein, aber grundsätzlich bin ich mit dem Gehalt sehr zufrieden. Ja, besonders auch die ganzen Korrekturen und alles, was da außerhalb anfällt. Genau. Wenn man gut verdienen möchte, dann hilft es, wenn man mehrere Sprachen spricht. Und dafür können wir euch unseren Sponsor italki empfehlen. italki ist eine Plattform, auf der ihr Tutorinnen aus der ganzen Welt finden könnt und dort ganz nach eurem Budget, egal wo ihr gerade seid, Einzelunterricht buchen könnt. Pauline, welche … alles 2000 Euro. Ja, würde ich auch sagen, um die 2000. Wie viel Geld braucht man, um in Köln leben zu können? Ich würde sagen, also mit Miete. Ja. Äh, 1000 Euro wahrscheinlich schon im Monat. Vielleicht so 1300, also Minimum. Minimum, sagen wir mal 600 Miete. Dann so 3 bis 400 Essen, Minimum. Und dann halt noch so bisschen was zum Leben. Jetzt was man Miete zahlt oder? Naja, so was man ungefähr, also mit allem ne, zusammen, was sie sagen, schon Miete 500 Euro und dann noch Lebenshaltungskosten um hier gut so 1500 würde ich mal schätzen, 1500 Euro. Wenn man jetzt sage ich jetzt mal, man muss … kommen. Ja, ich würde schon sagen, also selbst wenn man in einem WG-Zimmer wohnt, braucht man mindestens 1000 Euro im Monat. Ja. Also auf einer Studie-Ebene, ne? Also, wenn man jetzt richtig im Beruf ist und einen gewissen Lebensstandard auch wirklich haben möchte und halten möchte, mit Sicherheit eher das Doppelte. Ich denke 2000 Euro Minimum. Und also dann mit allem drin, ne? Also, ja. Mit äh Genau. Lebenserhaltungskosten. Je nachdem, wo man wohnt, also relativ innenstadtnah ist ungefähr zu rechnen mit 20 Euro warm der Quadratmeter. Daraus ergibt sich dann schon einiges, je nachdem, … du bereit bist, in einer WG zu leben, eher mehr. Äh, und ne, wenn du sagst, okay, du willst dann noch irgendeinem Hobby frönen, vielleicht mal ausgehen oder sowas, dann geht's natürlich nach oben. Also, und wenn du sagst, na ja, du willst weiter außerhalb leben, dann kann's ein bisschen runtergehen, aber an sich kostet schon. Das Gehalt-Thema, besonders auch darüber zu sprechen, ist ja schon tabu. Ja, in Deutschland mehr als in anderen Ländern, würde ich sagen. Ja. Wie finden Sie das? Also, ist ja auch schwierige Frage. Typisch deutsch. Super Antwort. Gehalt ist ja oft auch so ein Tabuthema, … da nicht drüber sprechen. Soll ich mal, ich mag dieses finnische Beispiel, dass da wird halt die Steuererklärung in der Zeitung veröffentlicht. Ne? Das hat mir mal, ja, ne, das hat mir mal ein Finne erzählt, das fand ich super. Ja, das könnte hier niemals funktionieren. Also, von daher. Das würde mir auch gefallen. Und ist das eine Tabufrage, die Frage nach dem Gehalt? Ähm. Ich denke, also, ich denke, sollte es nicht sein. Ich weiß nicht, ob ob es für Leute noch was ist, aber ich denke, offen über ein übers Gehalt zu reden ist äh nur im Interesse der Arbeiter. Also, von daher. Ich … glaube, es ist wichtig, darüber zu sprechen. Warum? Weil man auch so vergleichen kann, ob man in der gleichen Position das Gleiche verdient oder ähnlich verdient oder ob es mehr sein könnte. Und ja, wenn man nicht drüber redet, dann weiß man gar nicht, woran man ist. Jetzt wollen wir von euch wissen, ist die Gehaltsfrage ein Tabuthema oder nicht? Schreibt es uns unten in die Kommentare. Und wir verdienen überhaupt nur deshalb Geld, weil viele von euch uns als Mitglied unterstützen. Das geht auf easygerman.org/membership. Vielen Dank für euren Support und fürs Zuschauen. Bis zum nächsten Mal.",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.06572295247724974,
-  "vocv": 2
+  "src": "auto"
  },
  "43cvuUFNdmQ": {
   "channel": "Deutsch mit Rieke",
@@ -68618,7 +69085,7 @@
  "d2HKrA1eaRs": {
   "channel": "Learn German with Anja",
   "lang": "de",
-  "checked": "2026-11-25T17:54:12+00:00",
+  "checked": "2026-12-02T01:07:22+00:00",
   "title": "German Garden Words You Should Know 🌿🇩🇪",
   "duration": 288,
   "published": "20250828",
@@ -68636,7 +69103,7 @@
     "",
     0,
     0,
-    5.48,
+    4.83,
     7
    ],
    [
@@ -68656,28 +69123,12 @@
     4
    ],
    [
-    "weiter",
-    "gehen mal weiter. Das Spinnennetz. Hier ist eine Spinne.",
-    38,
-    47,
-    5.75,
-    2
-   ],
-   [
-    "garten",
-    "Vokabel im Garten. Vocabulary in the",
-    7,
-    15,
-    4.73,
-    6
-   ],
-   [
-    "bäume",
-    "Plural? Wo ist der Plural? Die Bäume.",
-    20,
-    27,
-    4.41,
-    3
+    "kleine",
+    "Moos. Und da sind ganz kleine Bäumchen.",
+    175,
+    182,
+    4.94,
+    4
    ],
    [
     "hinten",
@@ -68688,11 +69139,27 @@
     2
    ],
    [
-    "baum",
-    "ein Baum. Der Baum. Und was ist der",
-    17,
-    24,
-    4.62,
+    "that",
+    "da oben? What is that called? Das ist",
+    108,
+    114,
+    4.56,
+    2
+   ],
+   [
+    "your",
+    "things that you have in your garden. Sag",
+    250,
+    256,
+    4.38,
+    2
+   ],
+   [
+    "typisch",
+    "Bonsai Bäume. Die sind nicht so typisch",
+    168,
+    174,
+    4.36,
     2
    ],
    [
@@ -68700,7 +69167,7 @@
     "Garden. Erstmal haben wir der Garten.",
     11,
     17,
-    3.65,
+    3.72,
     6
    ],
    [
@@ -68720,19 +69187,19 @@
     4
    ],
    [
-    "zaun",
-    "hier ist ein Zaun. Der Zaun. Und das",
-    93,
-    101,
-    4.05,
-    3
+    "grill",
+    "das? Das ist ein Grill. Der Grill zum",
+    235,
+    243,
+    3.86,
+    4
    ],
    [
-    "rutsche",
-    "Und das das ist eine Rutsche. Und das",
-    0,
-    8,
-    3.31,
+    "strauch",
+    "Strauch. und Plural Streäucher. Die Sträucher. Hier haben",
+    26,
+    36,
+    3.34,
     4
    ],
    [
@@ -68756,8 +69223,16 @@
     "die Hecke. Die Hecke. Und da haben wir auch noch etwas. Was",
     82,
     94,
-    3.36,
+    3.37,
     3
+   ],
+   [
+    "garten",
+    "Vokabel im Garten. Vocabulary in the",
+    7,
+    15,
+    2.82,
+    6
    ],
    [
     "sonnenschirm",
@@ -68778,6 +69253,38 @@
   ],
   "kx": [
    [
+    "gesagt",
+    "gesagt. Das ist ein Gartensstuhl. Und hier haben wir noch etwas. Was ist",
+    143,
+    153,
+    5.68,
+    3
+   ],
+   [
+    "gibt",
+    "hier ist ein Holzzaun. Es gibt auch",
+    97,
+    104,
+    5.6,
+    3
+   ],
+   [
+    "liege",
+    "haben wir noch eine Liege. Die Liege,",
+    209,
+    216,
+    5.2,
+    3
+   ],
+   [
+    "weiter",
+    "gehen mal weiter. Das Spinnennetz. Hier ist eine Spinne.",
+    38,
+    47,
+    5.75,
+    2
+   ],
+   [
     "wirklich",
     "hier hinten. Das ist wirklich ein",
     165,
@@ -68786,28 +69293,92 @@
     2
    ],
    [
-    "schön",
-    "sieht ganz schön aus. Das hier ist Moos.",
-    173,
-    179,
-    5.52,
+    "gehen",
+    "gehen mal weiter. Das Spinnennetz. Hier ist eine Spinne.",
+    38,
+    47,
+    5.65,
     2
    ],
    [
-    "that",
-    "da oben? What is that called? Das ist",
-    108,
-    114,
-    4.56,
+    "decke",
+    "Tischdecke. Eine Decke ist auch so",
+    128,
+    135,
+    4.27,
     2
    ],
    [
-    "your",
-    "things that you have in your garden. Sag",
-    250,
-    256,
-    4.38,
+    "can",
+    "möglichen Werkzeuge lagern. Ja, you can",
+    55,
+    61,
+    4.22,
     2
+   ],
+   [
+    "gärten",
+    "ist das? Das ist ganz oft in Gärten. Das",
+    91,
+    98,
+    4.73,
+    1
+   ],
+   [
+    "nett",
+    "Nett. Was ist das da hinten? Das ist ein",
+    46,
+    53,
+    4.7,
+    1
+   ],
+   [
+    "regen",
+    "Es gibt auch einen Regenschirm für Regen",
+    155,
+    162,
+    4.63,
+    1
+   ],
+   [
+    "beschreibung",
+    "kleine Beschreibung, a little description with the words you just",
+    276,
+    283,
+    4.6,
+    1
+   ],
+   [
+    "rutsche",
+    "Und das das ist eine Rutsche. Und das",
+    0,
+    8,
+    3.63,
+    4
+   ],
+   [
+    "bäume",
+    "Plural? Wo ist der Plural? Die Bäume.",
+    20,
+    27,
+    4.1,
+    3
+   ],
+   [
+    "zaun",
+    "hier ist ein Zaun. Der Zaun. Und das",
+    93,
+    101,
+    4.05,
+    3
+   ],
+   [
+    "dusche",
+    "Und zwar ist hier eine Dusche. Da ist",
+    222,
+    228,
+    4.04,
+    3
    ],
    [
     "know",
@@ -68818,11 +69389,11 @@
     2
    ],
    [
-    "about",
-    "sentences about your garden or if you",
-    270,
-    275,
-    4.0,
+    "werkzeug",
+    "Werkzeug ist to. Und wie heißt das? Das",
+    60,
+    70,
+    4.07,
     2
    ],
    [
@@ -68840,6 +69411,38 @@
     179,
     3.58,
     2
+   ],
+   [
+    "tisch",
+    "eine Tischdecke, da sie den Tisch",
+    136,
+    142,
+    3.52,
+    2
+   ],
+   [
+    "things",
+    "five things. If you have a garden, five",
+    248,
+    253,
+    3.48,
+    2
+   ],
+   [
+    "unüblich",
+    "Ja, das ist unüblich ankommen. Unüblich.",
+    218,
+    226,
+    3.23,
+    2
+   ],
+   [
+    "haus",
+    "Ein Haus für Vögel. Und das hier, wie",
+    113,
+    120,
+    3.56,
+    1
    ],
    [
     "bäumchen",
@@ -68872,14 +69475,31 @@
     140,
     2.93,
     1
+   ],
+   [
+    "lichterkette",
+    "Lichterkette. Lichter. Ja, das ist ein Licht und eine",
+    119,
+    126,
+    2.91,
+    1
+   ],
+   [
+    "vokabel",
+    "Vokabel im Garten. Vocabulary in the",
+    7,
+    15,
+    2.83,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.15668202764976957,
+  "vocv": 2,
   "tx": "Und das das ist eine Rutsche. Und das Verb ist ich rutsche. Vokabel im Garten. Vocabulary in the Garden. Erstmal haben wir der Garten. Und was ist das? Wie heißt das? Das ist ein Baum. Der Baum. Und was ist der Plural? Wo ist der Plural? Die Bäume. Und das hier, wie heißt das? Das ist ein Strauch. und Plural Streäucher. Die Sträucher. Hier haben wir noch mal Wiederholung Repetition der Strauch oder die Sträucher. Und wir gehen mal weiter. Das Spinnennetz. Hier ist eine Spinne. Die Spinne und da ist das Netz. Der Nett. Was ist das da hinten? Das ist ein Gartenhaus. Das Gartenhaus. Darin kann man alle möglichen Werkzeuge lagern. Ja, you can store all kinds of tools. Da, das Werkzeug ist to. Und wie heißt das? Das ist der Rasen. Der Rasen. Und dann kommt der und ermäht den Rasen. Das ist der Rasenmeer. Der Rasenmeer mit den Rasen. Und was ist das? Das ist die Hecke. Die Hecke. Und da haben wir auch noch etwas. Was ist das? Das ist ganz oft in Gärten. Das hier ist ein Zaun. Der Zaun. Und das hier ist ein Holzzaun. Es gibt auch andere Zäune. Und hier haben wir einen Stuhl, einen Gartenstuhl und einen kleinen Gartentisch. Und wie heißt das da oben? What is that called? Das ist ein Vogelhaus. Ein Haus für Vögel. Und das hier, wie nennt man das? Das ist eine Lichterkette. Lichter. Ja, das ist ein Licht und eine Kette ist like a chain. Was haben wir hier? Was ist das? Das ist eine Tischdecke. Eine Decke ist auch so blanket od Exampel die Decke ist auch so ceiling actually. Aber hier haben wir eine Tischdecke, da sie den Tisch bedeckt. Und da haben wir einen Tisch. Und wie heißt das noch mal? Habe ich dir gesagt. Das ist ein Gartensstuhl. Und hier haben wir noch etwas. Was ist das? Das ist ein Oh, wie geht der auf? Keine Ahnung. Das ist ein Sonnenschirm. Es gibt auch einen Regenschirm für Regen und das ist aber ein Sonnenschirm. Sauer. Und hier haben wir noch ganz viel hier hinten. Das ist wirklich ein wunderschöner Garten. Das sind erstmal Bonsai Bäume. Die sind nicht so typisch in Deutschland, aber schaut mal, das sieht ganz schön aus. Das hier ist Moos. Moos. Und da sind ganz kleine Bäumchen. Und das ist noch ein kleiner Spielplatz für die Kinder. Der Spielplatz. Und da haben wir z.B. wie heißt das? Das ist eine eine Schaukel. Ich Schaukel und das ist eine Schaukel und das ist eine kennst du das Wort, eine Rutsche. Und das Verb ist ich rutsche. Okay. Und hier ist noch ein Gartenhaus. Das ist für Partys und so weiter. Hier haben wir noch eine Liege. Die Liege, weil da kann man drauf liegen und das ist verrückt. Ja, das ist crazy. Normally we don't have this in gardens. Ja, das ist unüblich ankommen. Unüblich. Und zwar ist hier eine Dusche. Da ist das Fass mit Wasser und hier ist die Dusche und da kann man sich duschen. Lalala. Und noch etwas, was wirklich typisch für Deutschland ist, wie heißt das? Das ist ein Grill. Der Grill zum Grillen. Die Deutschen lieben es zu grillen im Sommer. They love grilling in the summer. So, die Hausaufgabe, der Homework. Let me know in the comments five things. If you have a garden, five things that you have in your garden. Sag mir fünf Dinge, die du in deinem Garten hast. Du kannst z.B. sagen: \"In meinem Garten sind viele Bäume. Ich habe einen Rasen mehr. Ich habe eine Schaukel. In meinem Garten gibt es keinen Zaun und keine Hecke. You can let me know a few sentences about your garden or if you have a friend or family member who has a garden write about garden. Okay, eine kleine Beschreibung, a little description with the words you just learn. Danke schön und tschüss.",
   "gist": "w",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.15668202764976957,
-  "vocv": 2
+  "src": "auto"
  },
  "PUg-020Isng": {
   "channel": "MrWissen2go",
@@ -80206,7 +80826,7 @@
  "DQPUXs71Bz0": {
   "channel": "Kathrin Shechtman (Story Listening)",
   "lang": "de",
-  "checked": "2026-11-25T18:01:33+00:00",
+  "checked": "2026-12-02T01:20:30+00:00",
   "title": "Tag 50 (Geschichte 55) Das Mäuschen, das Vögelchen und die Bratwurst",
   "duration": 1585,
   "published": "20200126",
@@ -80220,20 +80840,12 @@
   "tokens": 1410,
   "kw": [
    [
-    "tisch",
-    "hier ist endlich ein tisch und das ist",
-    417,
-    427,
-    4.83,
+    "holen",
+    "sagten du bist so gut im holz holen",
+    992,
+    1007,
+    4.81,
     14
-   ],
-   [
-    "tag",
-    "jeden tag montag dienstag mittwoch donnerstag samstag sonntag jeden tag",
-    267,
-    300,
-    5.69,
-    12
    ],
    [
     "wasser",
@@ -80244,76 +80856,84 @@
     12
    ],
    [
-    "haus",
-    "ural 23 liebsten in einem kleinen haus",
-    199,
-    211,
-    5.41,
-    11
-   ],
-   [
-    "holz",
-    "holger hasse es musste holz aus dem wald",
-    302,
-    314,
-    4.64,
-    18
-   ],
-   [
-    "maus",
-    "achtung das häuschen ist eine maus auf",
-    10,
-    23,
-    4.22,
+    "tag",
+    "jeden tag montag dienstag mittwoch donnerstag samstag sonntag jeden tag",
+    267,
+    300,
+    5.16,
     12
    ],
    [
-    "feuer",
-    "mäuschen machte auch feuer ist das macht",
-    397,
-    407,
-    4.76,
-    11
-   ],
-   [
-    "holte",
-    "holzhaus das für münchen holte holz und",
-    328,
-    337,
-    4.25,
-    5
+    "essen",
+    "essen ja und alle drei waren sehr sehr",
+    493,
+    505,
+    5.33,
+    10
    ],
    [
     "flog",
     "ja das vögelchen flog in den wald und",
     313,
     328,
-    3.97,
-    6
-   ],
-   [
-    "topf",
-    "die steht am kopf hier ist der topf und",
-    675,
-    694,
-    4.06,
-    5
+    4.66,
+    7
    ],
    [
     "deckt",
     "der tisch und es deckt den tisch",
     423,
     436,
-    3.97,
+    4.27,
+    7
+   ],
+   [
+    "koch",
+    "die bratwurst bratwurst war der koch und",
+    454,
+    465,
+    4.52,
+    6
+   ],
+   [
+    "schwimmt",
+    "schwimmt schwimmt vier mal vier mal im",
+    755,
+    761,
+    4.38,
     5
    ],
    [
-    "wartete",
-    "die maus wartete wartete im hauptgang",
-    1108,
-    1119,
-    3.95,
-    5
+    "bett",
+    "maus ins bett und schläft den ganzen tag",
+    843,
+    852,
+    4.0,
+    4
+   ],
+   [
+    "kreis",
+    "kreis sie schwimmt jetzt mal im kreis weil",
+    760,
+    772,
+    4.16,
+    3
+   ],
+   [
+    "brunnen",
+    "brunnen die fakten richtig dass das heute wasser",
+    354,
+    377,
+    4.11,
+    3
+   ],
+   [
+    "rührt",
+    "die branche steht am topf und rührt ein",
+    721,
+    731,
+    3.79,
+    3
    ],
    [
     "bratwurst",
@@ -80332,20 +80952,36 @@
     22
    ],
    [
-    "mäuschen",
-    "gastgeber china keine mäuschen stellt es",
-    17,
-    28,
-    3.01,
-    12
+    "haus",
+    "ural 23 liebsten in einem kleinen haus",
+    199,
+    211,
+    3.56,
+    15
    ],
    [
-    "schwimmt",
-    "schwimmt schwimmt vier mal vier mal im",
-    755,
-    761,
-    3.58,
-    4
+    "tisch",
+    "hier ist endlich ein tisch und das ist",
+    417,
+    427,
+    3.52,
+    14
+   ],
+   [
+    "holz",
+    "holger hasse es musste holz aus dem wald",
+    302,
+    314,
+    2.43,
+    18
+   ],
+   [
+    "topf",
+    "die steht am kopf hier ist der topf und",
+    675,
+    694,
+    2.51,
+    5
    ],
    [
     "fraglos",
@@ -80362,25 +80998,9 @@
     303,
     2.8,
     2
-   ],
-   [
-    "bratwürstchen",
-    "das bratwürstchen wasser und das mäuschen machte auch feuer ist das macht",
-    389,
-    407,
-    2.01,
-    2
    ]
   ],
   "kx": [
-   [
-    "essen",
-    "essen ja und alle drei waren sehr sehr",
-    493,
-    505,
-    5.33,
-    10
-   ],
    [
     "wald",
     "holger hasse es musste holz aus dem wald",
@@ -80390,52 +81010,196 @@
     10
    ],
    [
-    "holt",
-    "holt wasser und machtvoll und deckt den",
-    598,
-    614,
-    4.54,
+    "musste",
+    "ja das vögelchen das vögelchen musste",
+    259,
+    271,
+    5.78,
+    9
+   ],
+   [
+    "sagte",
+    "anderes vögelein das vögelchen sagte erzählt es ist erzählt eine geschichte",
+    537,
+    562,
+    5.68,
+    9
+   ],
+   [
+    "jeden",
+    "jeden tag montag dienstag mittwoch donnerstag samstag sonntag jeden tag",
+    267,
+    300,
+    5.62,
+    7
+   ],
+   [
+    "bisschen",
+    "und jetzt wird es ein bisschen seltsam",
+    90,
+    111,
+    5.23,
+    7
+   ],
+   [
+    "drei",
+    "lebten zusammen in dem haus alle drei in",
+    210,
+    227,
+    5.72,
+    6
+   ],
+   [
+    "passiert",
+    "so was ist passiert sie machten sich sorgen was sorgen",
+    1144,
+    1161,
+    4.78,
     4
    ],
    [
-    "koch",
-    "die bratwurst bratwurst war der koch und",
-    454,
-    465,
+    "erzählt",
+    "erzählt es ist erzählt eine geschichte",
+    552,
+    562,
+    4.71,
+    4
+   ],
+   [
+    "nah",
+    "und das würde hatte das holz ganz nah an",
+    1512,
+    1525,
+    4.55,
+    4
+   ],
+   [
+    "vogel",
+    "wald flug und einen anderen vogel sah",
+    515,
+    527,
     4.45,
     4
    ],
    [
-    "fing",
-    "holz und das holz fing feuer",
-    1538,
-    1548,
+    "springt",
+    "springt die fraglos in den topf",
+    744,
+    752,
+    4.26,
+    4
+   ],
+   [
+    "freunde",
+    "alle waren freunde sie sind a3 moody's sind sie freunde sie",
+    182,
+    200,
+    4.71,
+    3
+   ],
+   [
+    "häuschen",
+    "achtung das häuschen ist eine maus auf",
+    10,
+    23,
+    3.68,
+    3
+   ],
+   [
+    "schmeckt",
+    "bratwurst im essen schmeckt wird das",
+    781,
+    795,
+    4.17,
+    2
+   ],
+   [
+    "mars",
+    "viel arbeit und die maus okay die mars",
+    813,
+    823,
+    4.08,
+    2
+   ],
+   [
+    "fantastisch",
+    "sehr glücklich ihr leben war fantastisch",
+    499,
+    508,
+    3.93,
+    2
+   ],
+   [
+    "bahn",
+    "vögelchen bahn draußen das feld holte",
+    1470,
+    1481,
     4.16,
-    3
-   ],
-   [
-    "brunnen",
-    "brunnen die fakten richtig dass das heute wasser",
-    354,
-    377,
-    4.11,
-    3
-   ],
-   [
-    "fragten",
-    "das fragten was das für mich und flog",
-    1345,
-    1354,
-    3.58,
     1
    ],
    [
-    "erstellte",
-    "erstellte teller auf den tisch und",
-    426,
-    436,
-    3.53,
+    "angelegt",
+    "in haft was ist angelegt was sorgen",
+    1156,
+    1162,
+    4.13,
     1
+   ],
+   [
+    "mäuschen",
+    "gastgeber china keine mäuschen stellt es",
+    17,
+    28,
+    3.01,
+    12
+   ],
+   [
+    "feuer",
+    "mäuschen machte auch feuer ist das macht",
+    397,
+    407,
+    3.47,
+    11
+   ],
+   [
+    "arbeit",
+    "eine arbeit alle treiben und ein",
+    246,
+    253,
+    3.16,
+    9
+   ],
+   [
+    "mixed",
+    "bisschen ja was ist das rührt mixed ja",
+    725,
+    739,
+    3.48,
+    1
+   ],
+   [
+    "chaotisch",
+    "chaotisch nicht decken also deckte das",
+    1402,
+    1416,
+    3.42,
+    1
+   ],
+   [
+    "arrangements",
+    "und im essen schwimmen arrangements das",
+    1442,
+    1465,
+    3.39,
+    1
+   ],
+   [
+    "bratwürstchen",
+    "das bratwürstchen wasser und das mäuschen machte auch feuer ist das macht",
+    389,
+    407,
+    2.01,
+    2
    ],
    [
     "filmchen",
@@ -80454,20 +81218,37 @@
     1
    ],
    [
-    "filmische",
-    "das filmische entdeckte den tisch und",
-    1104,
-    1116,
-    2.93,
+    "schock",
+    "meint war ein schock das völlig schaute",
+    1277,
+    1294,
+    2.91,
+    1
+   ],
+   [
+    "löffel",
+    "großen löffel die brand muss kocht das",
+    488,
+    500,
+    2.88,
+    1
+   ],
+   [
+    "hauptgang",
+    "die maus wartete wartete im hauptgang",
+    1108,
+    1119,
+    2.81,
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.10709219858156029,
+  "vocv": 2,
   "tx": "achtung das häuschen ist eine maus auf gastgeber china keine mäuschen stellt es immer klein eine kleine maus ist okay erst morgen also eine kleine maus merkel aber etwas groß welche weg legen erklärte dagegen mit mädchen leicht dass ich mit ihm auf dass das nicht gut für mich ins rennen wissel weltmarkt wenn dahin wo es hätte welt mittels ist wieder klar dass ein folge das macht er gleich hier sehr wohl und jetzt wird es ein bisschen seltsam ok und sie ist ein fraglos eine praktische politik erfährt also heute erst sorgte die erst nach einer bratwurst und fertig es waren einmal ein mäuschen … in einem kleinen haus sie hatten ein kleines haus und sie lebten zusammen in dem haus alle drei in dem aus sie lebten zusammen will sein haus würden alle drei hatten denn eine geschichte alle drei hatten eine arbeit alle treiben und ein alle drei hatten eine arbeit im haus zu tun ja das vögelchen das vögelchen musste jeden tag montag dienstag mittwoch donnerstag samstag sonntag jeden tag es musste jeden tag holzholen holzhaus wohlgemuth in ein neues haus es musste holger hasse es musste holz aus dem wald in das haus bringen ja das vögelchen flog in den wald und holz auf den rücken und … dass das heute wasser das meister holte wasser aus dem brunnen es wollte was soll ist der brunnen und hier ist ein mann und jeden tag holte das mäuschen wasser im eimer das bratwürstchen wasser und das mäuschen machte auch feuer ist das macht heuer mit dem holdings mir machte das mäuschen feier es machte feuer das x 10.6 identisch hier ist endlich ein tisch und das ist der tisch und es deckt den tisch erstellte teller auf den tisch und ästhetisch stecken ist setting entdeckte den tisch dann auf den tisch dallas auf dem tisch nein denn die wurst die bratwurst bratwurst war der koch und … glücklich ihr leben war fantastisch es war super ja bis eines tages das vergleich in den wald flug und einen anderen vogel sah das höhenflug in den wald und seinen anderen vorbei ist und wir so ein anderes vögelein das vögelchen sagte erzählt es ist erzählt eine geschichte erzählen das vögelchen erfährt anderen vogel wo mein leben ist super ich liebe zusammen mit ein bisschen und einer bratwurst in einem haus und unser leben ist fantastisch die bratwurst das musizieren holt wasser und machtvoll und deckt den tisch liege jeder tag in den wald und holz das vögelchen war sehr glücklich dass … die bratwurst die steht am kopf hier ist der topf und unter dem topf ist und unten auf dem holz ist teuer und die bratwurst steaks hier am tag die brachte es ihr heute nicht aufgesetzt die branche steht am topf und rührt ein bisschen ja was ist das rührt mixed ja sie rührt ein bisschen und dann danach wird ein bisschen und dann am ende springt die fraglos in den topf es sei als ein bus die beratung das nicht tot die bresche springt in den top und schwimmt schwimmt vier mal vier mal im kreis sie schwimmt jetzt mal im kreis weil eine bratwurst ist salzig trotz am 20 das ist noch so viel … an kreis und das war alles die bratwurst das ist die ganze arbeit der arbeiter vorbild sagt dass sie nicht viel arbeit und die maus okay die mars pult wasser und und macht feuer ok macht feuer dass es nicht schwer das ist ein bisschen arbeit holt wasser ok und deckt den tisch ein bisschen aber die maus wenn die maus fertig ist wenn die arbeit zu ende ist dann geht die maus ins bett und schläft den ganzen tag ja viel wasser sie macht euer tech den tisch und geht ins bett weil sie liege deshalb bekommen die ersten zusammen ja aber bis sie es in die kinos und fett die marburgerin holt wasser … so glücklich ich arbeite so viel und morgen nach hause und die maus das vögelchen und die bratwurst rasen und nach dem essen nach dem essen nachdem es handeln nach dem essen sagte das vögelchen genug arbeite ich arbeite ich arbeite so wie ich kein holz und sie muss und die bratwurst sagten du bist so gut im holz holen du bist ein star gemacht aber es half nichts deshalb macht wohl den tourismus särgen und entwickelt und diese direkt ins wanken es half nichts und warum bekam alle drei eine neue arbeit musste die bratwurst holz holen und das mögliche 3 0 das vergleichen sollte wasser holen … holen wasser uns die maus ist der kopf am nächsten tag gegen die bratwurst in den wald diepholz wollte holz holen das filmische entdeckte den tisch und die maus wartete wartete im hauptgang sie warteten auf die bratwurst sie wartete und wartete wartete und die bratwurst kam nicht zurück die wahl muss kam nichts zurück und das vögelchen und das mäuschen machen sich so was ist passiert sie machten sich sorgen was sorgen in haft was ist angelegt was sorgen machen sie macht sich sorgen was ist passiert die nacht das sagte das sagte das vögelchen ich fliege in den wald ich schaue was passiert … mag wurde hatte die bratwurst gegessen und der vogel das vögelchen meint war ein schock das völlig schaute und sahen das volk von der bratwurst und nahm das holz und weite und flog nach hause das bratwürstchen das fragten was das für mich und flog nach hause und erzählte dem häuschen was passiert war und das ist immer traurig traurig traurig aber sie das leben das leben geht weiter ja was ist darf das leben geht weiter jetzt das leben geht weiter und so wechseln da wird indisch nicht erfolgten nicht die bratwurst die bratwurst chaotisch nicht decken also deckte das vögelchen den tisch das … heiß und die macht kam nicht aus dem topf aus dass das vögelchen bahn draußen das feld holte pass haben und hals das vögelchen in das haus kam das suchte das vögelchen das häuschen bei der mann zurück aber das mäuschen war tot und das vögelchen sah das mäuschen nicht das filmchen lebst du das holz auf den boden legte das holz auf dem boden und zu verbreiten und das würde hatte das holz ganz nah an das feuer gelegt es war ganz nah am feuer das ist ganz nah wie nie und das feuer sprang auf das holz und das holz fing feuer was ist das fing feuer das fing feuer und das holz und das ganze haus",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.10230414746543778,
-  "vocv": 2
+  "src": "auto"
  },
  "HMXrn3KsTuw": {
   "channel": "Authentic German Learning",
@@ -137876,7 +138657,7 @@
  "y7z2kpBfts4": {
   "channel": "Deutsch Lernen Haus",
   "lang": "de",
-  "checked": "2026-11-25T04:43:30+00:00",
+  "checked": "2026-12-02T01:32:49+00:00",
   "title": "Das Pareto-Prinzip einfach erklärt | Deutsch B1 | German B1 | Deutsch lernen durch Zuschauen",
   "duration": 1845,
   "published": "20250329",
@@ -137890,36 +138671,44 @@
   "tokens": 3695,
   "kw": [
    [
-    "euch",
-    "Habt ihr euch jemals gefragt, warum",
-    0,
-    5,
-    5.71,
-    66
+    "wichtig",
+    "warum ist es so wichtig, das Pareto",
+    235,
+    241,
+    5.29,
+    42
    ],
    [
-    "eure",
-    "euch schon einmal gefragt, wie ihr eure",
-    18,
-    24,
-    4.99,
-    56
+    "unsere",
+    "unsere Effizienz und Produktivität enorm steigern. Indem wir uns auf die 20%",
+    246,
+    254,
+    5.43,
+    38
    ],
    [
     "welche",
     "wisst, welche 20% eurer Aktivitäten in",
     271,
     280,
-    5.55,
+    5.03,
     24
    ],
    [
-    "manchmal",
-    "und Analyse. Manchmal ist es offensichtlich, manchmal müsst ihr",
-    399,
-    406,
-    5.19,
-    20
+    "ergebnisse",
+    "Ergebnisse zu sehen. Vielleicht habt ihr",
+    16,
+    22,
+    4.99,
+    22
+   ],
+   [
+    "eure",
+    "euch schon einmal gefragt, wie ihr eure",
+    18,
+    24,
+    4.65,
+    104
    ],
    [
     "prinzip",
@@ -137934,40 +138723,32 @@
     "Aufgaben, die kaum zum gewünschten Ergebnis beitragen. Stellt euch vor, ihr",
     266,
     276,
-    4.79,
+    4.26,
     37
-   ],
-   [
-    "aktivitäten",
-    "wisst, welche 20% eurer Aktivitäten in",
-    271,
-    280,
-    4.45,
-    30
    ],
    [
     "beziehungen",
     "in unseren Beziehungen kann das Pareto",
     163,
     169,
-    4.59,
-    18
+    4.79,
+    20
    ],
    [
-    "konzentriert",
-    "Punkt 3: Konzentriert euch auf die 20%",
-    424,
-    432,
-    4.15,
-    14
+    "aktivitäten",
+    "wisst, welche 20% eurer Aktivitäten in",
+    271,
+    280,
+    4.03,
+    30
    ],
    [
-    "identifiziert",
-    "ihr diese 20% identifiziert und eure",
-    292,
-    299,
-    4.1,
-    12
+    "effektiver",
+    "dabei helfen wird, euer Leben effektiver",
+    35,
+    43,
+    4.05,
+    22
    ],
    [
     "anwenden",
@@ -137975,39 +138756,31 @@
     243,
     250,
     4.0,
-    12
+    18
    ],
    [
-    "effektiver",
-    "dabei helfen wird, euer Leben effektiver",
-    35,
-    43,
-    3.66,
-    12
-   ],
-   [
-    "eures",
-    "manchen Bereichen eures Lebens mühelos Fortschritte macht, während ihr euch in",
-    9,
-    17,
-    3.54,
+    "identifiziert",
+    "ihr diese 20% identifiziert und eure",
+    292,
+    299,
+    4.14,
     14
    ],
    [
-    "bewusster",
-    "Werkzeug, um unser Leben bewusster und",
-    312,
-    319,
-    3.33,
+    "ressourcen",
+    "verschwenden keine Ressourcen für Aufgaben, die kaum zum gewünschten",
+    264,
+    272,
+    3.41,
     6
    ],
    [
-    "optimiert",
-    "und optimiert sie. Sobald ihr die 20%",
-    428,
-    434,
-    3.54,
-    4
+    "schritt",
+    "Schritt für Schritt erkunden und herausfinden, wie ihr es nutzen könnt,",
+    50,
+    58,
+    3.25,
+    6
    ],
    [
     "vernachlässigen",
@@ -138015,6 +138788,14 @@
     785,
     793,
     3.51,
+    4
+   ],
+   [
+    "weiterentwickeln",
+    "weiterentwickeln? Könnt ihr eure Prozesse verbessern? Könnt ihr",
+    452,
+    459,
+    3.42,
     4
    ],
    [
@@ -138034,29 +138815,29 @@
     6
    ],
    [
+    "garten",
+    "Beobachtung in seinem Garten. Er stellte",
+    190,
+    197,
+    2.82,
+    6
+   ],
+   [
     "delegieren",
     "vielleicht sogar Aufgaben delegieren oder automatisieren, um noch mehr Zeit",
     456,
     463,
     2.85,
     4
-   ],
-   [
-    "aufwands",
-    "oft nur durch 20% des Aufwands erzielt",
-    77,
-    84,
-    2.72,
-    4
    ]
   ],
   "kx": [
    [
-    "ergebnisse",
-    "Ergebnisse zu sehen. Vielleicht habt ihr",
-    16,
-    22,
-    4.9,
+    "manchmal",
+    "und Analyse. Manchmal ist es offensichtlich, manchmal müsst ihr",
+    399,
+    406,
+    5.19,
     20
    ],
    [
@@ -138068,51 +138849,187 @@
     16
    ],
    [
-    "eurer",
-    "wisst, welche 20% eurer Aktivitäten in",
-    271,
-    280,
-    4.32,
+    "vielleicht",
+    "Ergebnisse zu sehen. Vielleicht habt ihr",
+    16,
+    22,
+    5.72,
     16
    ],
    [
-    "wichtigen",
-    "für die wichtigen Dinge freizuschaufeln? Punkt 4: Reduziert oder",
-    460,
-    471,
-    4.62,
+    "bringen",
+    "Unterstützung und Freude bringen. Aber woher kommt dieses interessante Prinzip",
+    172,
+    182,
+    5.3,
+    16
+   ],
+   [
+    "energie",
+    "Zeit und Energie optimal einsetzen könnt, um eure Ziele zu erreichen und",
+    21,
+    29,
+    4.81,
+    16
+   ],
+   [
+    "weniger",
+    "eliminiert die 80% der weniger wichtigen",
+    466,
+    473,
+    5.49,
+    14
+   ],
+   [
+    "konzentriert",
+    "Punkt 3: Konzentriert euch auf die 20%",
+    424,
+    432,
+    4.31,
+    16
+   ],
+   [
+    "punkt",
+    "könnt. Punkt 1: Analysiert eure Aufgaben",
+    342,
+    349,
+    4.64,
     12
    ],
    [
-    "eurem",
-    "eurem Job die größten Erfolge bringen",
-    275,
-    283,
-    4.16,
+    "reduzieren",
+    "Stress zu reduzieren und eure persönlichen Ziele zu erreichen. Das",
+    57,
+    67,
+    4.22,
+    12
+   ],
+   [
+    "einzusetzen",
+    "einzusetzen, wo sie den größten Einfluss",
+    327,
+    334,
+    4.38,
+    10
+   ],
+   [
+    "gestalten",
+    "zu gestalten. Das Pareto Prinzip. Vielleicht habt ihr diesen Begriff schon",
+    37,
+    46,
+    4.56,
     8
+   ],
+   [
+    "überlegt",
+    "Aufgaben auf und überlegt euch, welche",
+    361,
+    366,
+    4.54,
+    8
+   ],
+   [
+    "ziele",
+    "könnt, um eure Ziele zu erreichen und",
+    23,
+    29,
+    4.09,
+    14
    ],
    [
     "analysiert",
     "könnt. Punkt 1: Analysiert eure Aufgaben",
     342,
     349,
-    3.99,
+    3.89,
     8
    ],
    [
-    "weiterentwickeln",
-    "weiterentwickeln? Könnt ihr eure Prozesse verbessern? Könnt ihr",
-    452,
-    459,
-    3.42,
-    4
+    "steigern",
+    "um eure Produktivität zu steigern, Stress zu reduzieren und eure",
+    55,
+    63,
+    4.14,
+    6
    ],
    [
-    "mächtiges",
+    "beobachtung",
+    "Beobachtung in seinem Garten. Er stellte",
+    190,
+    197,
+    4.08,
+    6
+   ],
+   [
+    "werkzeug",
     "bekannt, ist ein mächtiges Werkzeug, das",
     66,
     72,
-    3.03,
+    4.07,
+    6
+   ],
+   [
+    "produktivität",
+    "um eure Produktivität zu steigern, Stress zu reduzieren und eure",
+    55,
+    63,
+    3.74,
+    6
+   ],
+   [
+    "hinschauen",
+    "genauer hinschauen. Denkt an eure bisherigen Erfahrungen zurück. Welche",
+    403,
+    411,
+    3.32,
+    4
+   ],
+   [
+    "fokussiert",
+    "wertschöpfenden Tätigkeiten fokussiert, werdet ihr eure berufliche Effektivität",
+    592,
+    601,
+    3.58,
+    2
+   ],
+   [
+    "distanzieren",
+    "zu distanzieren, die uns nicht gut tun,",
+    689,
+    694,
+    3.56,
+    2
+   ],
+   [
+    "inspirierend",
+    "hilfreich und inspirierend. Ich ermutige euch, das Pareto Prinzip in eurem",
+    876,
+    887,
+    3.56,
+    2
+   ],
+   [
+    "mathematische",
+    "exakte mathematische Formel. Die Verteilung ist nicht immer genau",
+    750,
+    760,
+    3.56,
+    2
+   ],
+   [
+    "produktiv",
+    "manche Tage unglaublich produktiv sind, während an anderen Tagen scheinbar",
+    2,
+    10,
+    3.55,
+    2
+   ],
+   [
+    "bemühungen",
+    "Bemühungen in eurer Beziehung die größte",
+    287,
+    293,
+    2.83,
     4
    ],
    [
@@ -138120,29 +139037,54 @@
     "Sprechens mit Muttersprachlern, das Ansehen deutscher Filme oder das Lesen",
     122,
     131,
-    2.65,
+    2.82,
     4
    ],
    [
-    "lernmethoden",
-    "oder welche 20% eurer Lernmethoden euch",
-    279,
-    285,
-    2.55,
+    "lebensbereiche",
+    "Lebensbereiche anwenden, um zu sehen, wie es uns konkret helfen kann. Im",
+    548,
+    556,
+    2.63,
+    4
+   ],
+   [
+    "stresslevel",
+    "während euer Stresslevel sinkt. Das Pareto Prinzip ist also nicht nur eine",
+    302,
+    310,
+    2.34,
+    4
+   ],
+   [
+    "unzählige",
+    "es unzählige Möglichkeiten. Bücher lesen, Kurse besuchen, Seminare",
+    702,
+    711,
+    2.26,
+    4
+   ],
+   [
+    "sprachenlernen",
+    "nicht auf das Sprachenlernen beschränkt. Es begegnet uns in fast allen",
+    143,
+    150,
+    2.24,
     4
    ]
   ],
+  "kxv": 2,
+  "voc": 0.12178619756427606,
+  "vocv": 2,
   "tx": "Habt ihr euch jemals gefragt, warum manche Tage unglaublich produktiv sind, während an anderen Tagen scheinbar nichts gelingt? oder warum ihr in manchen Bereichen eures Lebens mühelos Fortschritte macht, während ihr euch in anderen abmüht, ohne nennenswerte Ergebnisse zu sehen. Vielleicht habt ihr euch schon einmal gefragt, wie ihr eure Zeit und Energie optimal einsetzen könnt, um eure Ziele zu erreichen und ein erfüllteres Leben zu führen. Heute tauchen wir in ein faszinierendes Konzept ein, das genau diese Fragen beantworten kann und euch dabei helfen wird, euer Leben effektiver zu … bei der Vermögensverteilung in Italien. Er fand heraus, dass etwa 20% der Bevölkerung 80% des Vermögens besaßen. Diese Beobachtung, die zunächst auf den Garten und die Wirtschaft beschränkt war, erwies sich als erstaunlich universell. Das Pareto Prinzip wurde in den unterschiedlichsten Bereichen entdeckt und angewendet, von der Softwareentwicklung bis zum Zeitmanagement, von der Qualitätskontrolle bis zum Sport. Aber warum ist es so wichtig, das Pareto Prinzip zu verstehen? Nun, die Antwort ist ganz einfach. Wenn wir dieses Prinzip kennen und anwenden, können wir unsere Effizienz und … der Vergangenheit die besten Ergebnisse gebracht? Welche Aufgaben haben euch am meisten Freude bereit und gleichzeitig zum Erfolg geführt? Sprecht vielleicht auch mit Kollegen, Freunden oder Mentoren, um eine andere Perspektive zu bekommen. Punkt 3: Konzentriert euch auf die 20% und optimiert sie. Sobald ihr die 20% der wichtigsten Aktivitäten identifiziert habt, ist es an der Zeit, eure Energie und Aufmerksamkeit auf diese Bereiche zu fokussieren. Versucht diese Aufgaben so effizient und effektiv wie möglich zu erledigen. Überlegt, wie ihr diese 20% optimieren könnt. Könnt ihr eure … Pareto Prinzip auch beim Sprachenlernen. Analysiert eure Lernmethoden. Welche Methoden bringen euch am meisten Fortschritte? Ist es das Sprechen mit Muttersprachlern, das Ansehen deutscher Filme, das Lesen deutscher Bücher oder vielleicht das Üben mit einer bestimmten App? Konzentriert euch auf diese effektiven Methoden und reduziert die Zeit für weniger effektive Aktivitäten, wie z.B. das sture Auswendig lernen von Vokabellisten ohne Kontext oder das endlose Wiederholen von Grammatikregeln, die ihr bereits beherrscht. Indem ihr eure Lernstrategie optimiert und euch auf die 20% konzentriert, … Das Pareto Prinzip soll uns helfen, Prioritäten zu setzen und unsere Ressourcen bewusster einzusetzen, aber es sollte uns nicht dazu verleiten, wichtige Aspekte unseres Lebens zu vernachlässigen. Ein weiterer wichtiger Punkt ist, dass die 20% der wichtigsten Aktivitäten nicht immer sofort offensichtlich sind. Manchmal braucht es Zeit und Experimentierfreude, um herauszufinden, welche Aktivitäten wirklich den größten Einfluss haben. Seid geduldig mit euch selbst und habt den Mut, neue Dinge auszuprobieren. Manchmal entdecken wir die effektivsten Methoden erst durch ausprobieren und … Ergebnisse oft nur durch 20% des Aufwands erzielt werden. Umgekehrt bedeutet das auch, dass 80% unseres Aufwands oft nur für 20% der Ergebnisse verantwortlich sind. Lasst uns das anhand eines einfachen Beispiels veranschaulichen. Stellt euch vor, ihr lernt Deutsch. Ihr investiert viel Zeit und Mühe, um Vokabeln zu lernen, Grammatikregeln zu pauken und Übungen zu machen. Wenn ihr aber genauer hinschaut, werdet ihr vielleicht feststellen, dass ein relativ kleiner Teil eures Lernaufwands, sagen wir 20%, euch die meisten Fortschritte bringt, also etwa 80% eures Lernerfolks ausmacht. Diese 20% … in eurer Beziehung die größte Freude und Zufriedenheit bringen. Wenn ihr diese 20% identifiziert und eure Energie hauptsächlich in diese Bereiche investiert, werdet ihr feststellen, wie eure Ergebnisse in die Höhe schnellen, während euer Stresslevel sinkt. Das Pareto Prinzip ist also nicht nur eine interessante statistische Beobachtung, sondern ein unglaublich praktisches Werkzeug, um unser Leben bewusster und effektiver zu gestalten. Es geht darum, smart zu arbeiten, nicht nur hart. Es geht darum, die Hebelwirkung zu verstehen und unsere Ressourcen dort einzusetzen, wo sie den größten … versucht diese Aufgaben zu reduzieren oder sogar komplett zu eliminieren. Das mag anfangs schwierig sein, besonders wenn ihr es gewohnt seid, alles selbst zu machen. Aber denkt daran, es geht darum, eure Zeit und Energie optimal einzusetzen. Manchmal ist es befreiend, Aufgaben loszulassen, die uns unnötig belasten und uns von den wirklich wichtigen Dingen abhalten. Punkt 5 überprüft. und justiert regelmäßig. Das Paretrinzip ist keine einmalige Sache, sondern ein kontinuierlicher Prozess. Nehmt euch regelmäßig Zeit, um eure Aufgaben und Ergebnisse zu überprüfen. Hat sich etwas verändert? … die euch mehr Energie rauben als geben. Es ist nicht immer einfach, aber manchmal ist es notwendig, sich von Beziehungen zu distanzieren, die uns nicht gut tun, um mehr Raum und Energie für die Beziehungen zu schaffen, die uns wirklich wichtig sind. In der persönlichen Weiterentwicklung. Wenn ihr euch persönlich weiterentwickeln wollt, gibt es unzählige Möglichkeiten. Bücher lesen, Kurse besuchen, Seminare besuchen, Coachings in Anspruch nehmen und so weiter. Auch hier gilt das Pareto Prinzip. Identifiziert die 20% der Aktivitäten, die euch in eurer persönlichen Entwicklung am meisten … Ich ermutige euch, das Pareto Prinzip in eurem eigenen Leben anzuwenden und zu experimentieren. Analysiert eure Aufgaben, identifiziert die 20%, konzentriert euch darauf und beobachtet, wie sich eure Ergebnisse verbessern und euer Stresslevel sinkt. Lasst uns gemeinsam daran arbeiten, unser Leben bewusster und effektiver zu gestalten. Teilt eure Gedanken und Anregungen gerne in den Kommentaren mit uns und wenn euch dieses Video gefallen hat, gebt uns einen Daumen hoch und abonniert unseren Kanal, um keine weiteren Videos zu verpassen. Vielen Dank fürs Zuschauen und bis zum nächsten Mal.",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.12351543942992874,
-  "vocv": 2
+  "src": "auto"
  },
  "B-lKWVLum8k": {
   "channel": "Deutsch Lernen Haus",
   "lang": "de",
-  "checked": "2026-11-25T04:43:34+00:00",
+  "checked": "2026-12-02T01:32:52+00:00",
   "title": "Träume verstehen: Ein Blick in unser Unterbewusstsein | Deutsch B2 | German B2",
   "duration": 1236,
   "published": "20250326",
@@ -138160,15 +139102,169 @@
     "willkommen zu unserem heutigen Video indem wir uns mit einem faszinierenden",
     14,
     24,
-    4.99,
+    5.43,
+    49
+   ],
+   [
+    "deine",
+    "kommunizieren wenn du deine Träume deuten möchtest kann es hilfreich sein",
+    649,
+    658,
+    5.46,
+    18
+   ],
+   [
+    "gibt",
+    "gibt viele faszinierende Theorien die versuchen dieses Rätsel zu lösen eine",
+    153,
+    160,
+    5.6,
+    17
+   ],
+   [
+    "persönlichen",
+    "individuell und hängt vom persönlichen Kontext den Lebenserfahrungen und den",
+    573,
+    582,
+    4.82,
+    15
+   ],
+   [
+    "träume",
+    "Welt der Träume eintauchen eine Welt die",
+    4,
+    10,
+    4.27,
+    75
+   ],
+   [
+    "traum",
+    "zwischen dem manifesten Traum dem was",
+    181,
+    187,
+    4.72,
+    20
+   ],
+   [
+    "theorie",
+    "andere wichtige Theorie ist die der",
+    202,
+    208,
+    4.61,
+    10
+   ],
+   [
+    "bewusst",
+    "wird uns bewusst dass wir träumen",
+    359,
+    366,
+    4.78,
+    8
+   ],
+   [
+    "faszinierende",
+    "gibt viele faszinierende Theorien die versuchen dieses Rätsel zu lösen eine",
+    153,
+    160,
+    3.86,
+    8
+   ],
+   [
+    "wertvolle",
+    "bietet uns jedoch wertvolle Einblicke in",
+    324,
+    328,
+    3.96,
+    7
+   ],
+   [
+    "weiterentwicklung",
+    "und persönlichen Weiterentwicklung sein wenn sie mit Offenheit Neugierde und",
+    752,
+    760,
+    4.0,
+    6
+   ],
+   [
+    "auseinandersetzen",
+    "auseinandersetzen können wir wertvolle Einsichten gewinnen und möglicherweise",
+    466,
+    475,
+    3.74,
+    6
+   ],
+   [
+    "emotionen",
+    "sein voller Bilder Emotionen Geräusche und sogar Gerüche während wir schlafen",
+    50,
+    60,
+    3.46,
     11
    ],
    [
-    "unsere",
+    "unterbewusstsein",
+    "Unterbewusstsein es ist wichtig zu verstehen dass Träume keine bloßen",
+    114,
+    122,
+    3.31,
+    10
+   ],
+   [
+    "inneren",
+    "zu unserem Inneren das uns Einblicke in",
+    129,
+    136,
+    3.55,
+    6
+   ],
+   [
+    "ängste",
     "spiegeln unsere Gedanken Gefühle Ängste und Wünsche wieder sie sind ein Fenster",
     123,
     133,
-    5.63,
+    3.38,
+    6
+   ],
+   [
+    "klarträume",
+    "Traumtypen genauer betrachten Klarträume auch luzide Träume genannt sind",
+    350,
+    360,
+    2.16,
+    18
+   ],
+   [
+    "traumdeutung",
+    "dem Traum die Traumdeutung nach Freud",
+    192,
+    198,
+    2.42,
+    8
+   ],
+   [
+    "ungelöste",
+    "können uns auf ungelöste Konflikte Ängste oder Bedürfnisse aufmerksam",
+    429,
+    437,
+    2.82,
+    5
+   ],
+   [
+    "nächtliche",
+    "kontrollierbarer als nächtliche Träume Tagträume können uns helfen uns von der",
+    487,
+    496,
+    2.29,
+    5
+   ]
+  ],
+  "kx": [
+   [
+    "wichtig",
+    "Unterbewusstsein es ist wichtig zu verstehen dass Träume keine bloßen",
+    114,
+    122,
+    5.29,
     10
    ],
    [
@@ -138180,166 +139276,60 @@
     9
    ],
    [
-    "unser",
-    "ist unser Gehirn alles andere als un",
-    57,
-    63,
-    5.43,
-    9
-   ],
-   [
-    "träume",
+    "welt",
     "Welt der Träume eintauchen eine Welt die",
     4,
     10,
-    4.36,
-    50
-   ],
-   [
-    "träumen",
-    "2 warum träumen wir die Theorien hinter",
-    135,
-    143,
-    4.27,
-    19
-   ],
-   [
-    "traum",
-    "zwischen dem manifesten Traum dem was",
-    181,
-    187,
-    4.72,
-    18
-   ],
-   [
-    "persönlichen",
-    "individuell und hängt vom persönlichen Kontext den Lebenserfahrungen und den",
-    573,
-    582,
-    4.58,
+    5.66,
     7
    ],
    [
-    "emotionen",
-    "sein voller Bilder Emotionen Geräusche und sogar Gerüche während wir schlafen",
-    50,
-    60,
-    4.15,
-    11
+    "beispielsweise",
+    "beispielsweise zur Bewältigung von Albträumen oder zur Förderung von",
+    393,
+    402,
+    4.99,
+    7
    ],
    [
-    "weiterentwicklung",
-    "und persönlichen Weiterentwicklung sein wenn sie mit Offenheit Neugierde und",
-    752,
-    760,
-    4.0,
+    "schlaf",
+    "Rapid eye movement Schlaf sogar noch",
+    65,
+    73,
+    4.82,
+    7
+   ],
+   [
+    "frage",
+    "große Frage warum träumen wir überhaupt",
+    144,
+    151,
+    5.47,
     6
+   ],
+   [
+    "erleben",
+    "wir tatsächlich im Traum erleben und",
+    184,
+    190,
+    4.65,
+    8
+   ],
+   [
+    "bestimmte",
+    "dennoch gibt es bestimmte Traumsymbole die in vielen Kulturen und bei vielen",
+    581,
+    589,
+    4.38,
+    7
    ],
    [
     "erlebnisse",
     "Erlebnisse die wir während des Schlafs",
     46,
     51,
-    3.95,
-    6
-   ],
-   [
-    "theorien",
-    "2 warum träumen wir die Theorien hinter",
-    135,
-    143,
-    4.0,
-    5
-   ],
-   [
-    "unterbewusstsein",
-    "Unterbewusstsein es ist wichtig zu verstehen dass Träume keine bloßen",
-    114,
-    122,
-    3.31,
+    4.2,
     7
-   ],
-   [
-    "faszinierende",
-    "gibt viele faszinierende Theorien die versuchen dieses Rätsel zu lösen eine",
-    153,
-    160,
-    3.41,
-    5
-   ],
-   [
-    "unbewussten",
-    "der Königsweg zum Unbewussten sind seiner Ansicht nach sind Träume",
-    165,
-    174,
-    3.09,
-    5
-   ],
-   [
-    "entschlüsseln",
-    "Reisen zu entschlüsseln bleib dran es",
-    30,
-    39,
-    3.19,
-    4
-   ],
-   [
-    "traumdeutung",
-    "dem Traum die Traumdeutung nach Freud",
-    192,
-    198,
-    2.42,
-    8
-   ],
-   [
-    "klartraum",
-    "besonders spannend in einem Klartraum wird uns bewusst dass wir träumen",
-    356,
-    366,
-    2.16,
-    6
-   ],
-   [
-    "ungelöste",
-    "können uns auf ungelöste Konflikte Ängste oder Bedürfnisse aufmerksam",
-    429,
-    437,
-    2.82,
-    5
-   ],
-   [
-    "wachzustand",
-    "aktiver als im Wachzustand der remschlaf",
-    68,
-    75,
-    2.21,
-    5
-   ]
-  ],
-  "kx": [
-   [
-    "deine",
-    "kommunizieren wenn du deine Träume deuten möchtest kann es hilfreich sein",
-    649,
-    658,
-    5.56,
-    8
-   ],
-   [
-    "unseren",
-    "Möglichkeiten wir können in unseren Träumen aktiv eingreifen sie steuern und",
-    368,
-    379,
-    5.08,
-    8
-   ],
-   [
-    "bewusst",
-    "wird uns bewusst dass wir träumen",
-    359,
-    366,
-    4.78,
-    6
    ],
    [
     "erinnern",
@@ -138350,35 +139340,147 @@
     6
    ],
    [
-    "ängste",
-    "spiegeln unsere Gedanken Gefühle Ängste und Wünsche wieder sie sind ein Fenster",
-    123,
-    133,
-    3.96,
-    5
+    "punkt",
+    "wird spannend Punkt 1 was sind Träume",
+    33,
+    41,
+    4.64,
+    6
    ],
    [
-    "konflikte",
-    "Wünsche Ängste und verdrängten Konflikte zum Ausdruck bringen Freud Unterschied",
-    175,
-    185,
-    4.15,
-    4
+    "gehirn",
+    "ist unser Gehirn alles andere als un",
+    57,
+    63,
+    4.43,
+    6
+   ],
+   [
+    "unbewussten",
+    "der Königsweg zum Unbewussten sind seiner Ansicht nach sind Träume",
+    165,
+    174,
+    3.61,
+    6
+   ],
+   [
+    "verschiedenen",
+    "mit verschiedenen Szenarien experimentieren Emotionen verarbeiten",
+    219,
+    228,
+    4.03,
+    5
    ],
    [
     "albträume",
     "Albträume sind das Gegenteil von angenehmen Träumen sie sind beängstigend",
     401,
     410,
-    3.17,
+    3.65,
+    5
+   ],
+   [
+    "einblicke",
+    "zu unserem Inneren das uns Einblicke in",
+    129,
+    136,
+    4.14,
     4
    ],
    [
-    "auseinanderzusetzen",
-    "auseinanderzusetzen beispielsweise durch Bücher über Traumdeutung oder onlin",
-    710,
-    720,
-    3.48,
+    "freud",
+    "Sigmund Freud dem Begründer der Psychoanalyse Freud glaubte dass Träume",
+    159,
+    169,
+    3.74,
+    4
+   ],
+   [
+    "hinweisen",
+    "Dynamiken in der Beziehung Hinweisen es",
+    623,
+    629,
+    4.18,
+    3
+   ],
+   [
+    "entschlüsseln",
+    "Reisen zu entschlüsseln bleib dran es",
+    30,
+    39,
+    3.19,
+    4
+   ],
+   [
+    "aufgeschrieben",
+    "wenn du deinen Traum aufgeschrieben hast",
+    677,
+    682,
+    3.38,
+    3
+   ],
+   [
+    "deutung",
+    "interessieren sich für die Deutung ihrer",
+    545,
+    551,
+    3.58,
+    2
+   ],
+   [
+    "symbolik",
+    "sich mit der allgemeinen Symbolik von",
+    707,
+    711,
+    3.55,
+    2
+   ],
+   [
+    "inneres",
+    "Vorstellungskraft und unser inneres Leben",
+    504,
+    510,
+    3.5,
+    2
+   ],
+   [
+    "assoziationen",
+    "Menschen ähnliche Assoziationen hervorrufen können beispielsweise wird",
+    586,
+    595,
+    3.45,
+    2
+   ],
+   [
+    "wachzustand",
+    "aktiver als im Wachzustand der remschlaf",
+    68,
+    75,
+    2.21,
+    5
+   ],
+   [
+    "wiederkehrende",
+    "damit auffordern wiederkehrende Träume sind Träume die sich in regelmäßigen",
+    436,
+    446,
+    2.6,
+    4
+   ],
+   [
+    "stress",
+    "Stress Angst und traumatischen Erlebnissen umzugehen die",
+    230,
+    237,
+    2.95,
+    3
+   ],
+   [
+    "traumatische",
+    "Stress traumatische Erlebnisse Angststörungen oder auch körperliche",
+    416,
+    425,
+    2.63,
     3
    ],
    [
@@ -138386,24 +139488,25 @@
     "Tagträume unterscheiden sich grundlegend von den Träumen die wir im Schlaf",
     474,
     482,
-    2.46,
+    2.34,
     3
    ],
    [
-    "unterbewusstseins",
-    "Tiefen unseres Unterbewusstseins reisen um die Geheimnisse unserer nächtlichen",
-    26,
-    34,
-    2.38,
-    3
+    "faszinierend",
+    "faszinierend sondern können auch therapeutisch genutzt werden",
+    389,
+    396,
+    2.98,
+    2
    ]
   ],
+  "kxv": 2,
+  "voc": 0.18760262725779966,
+  "vocv": 2,
   "tx": "hast du dich jemals gefragt was passiert wenn wir die Augen schließen und in die Welt der Träume eintauchen eine Welt die oft so real erscheint und uns manchmal verwirrt ängstigt oder inspiriert willkommen zu unserem heutigen Video indem wir uns mit einem faszinierenden Thema beschäftigen die Psychologie des Träumens zusammen werden wir in die Tiefen unseres Unterbewusstseins reisen um die Geheimnisse unserer nächtlichen Reisen zu entschlüsseln bleib dran es wird spannend Punkt 1 was sind Träume überhaupt beginnen wir mit den Grundlagen was sind Träume eigentlich einfach ausgedrückt sind … Theorien hinter dem Träumen nachdem wir geklärt haben was Träume sind stellt sich die nächste große Frage warum träumen wir überhaupt diese Frage beschäft Wissenschaftler und Psychologen seit Jahrhunderten und es gibt viele faszinierende Theorien die versuchen dieses Rätsel zu lösen eine der bekanntesten Theorien stammt von Sigmund Freud dem Begründer der Psychoanalyse Freud glaubte dass Träume der Königsweg zum Unbewussten sind seiner Ansicht nach sind Träume verschlüsselte Botschaften unseres Unterbewusstseins die unsere tiefsten Wünsche Ängste und verdrängten Konflikte zum Ausdruck … bietet eine neurobiologische Erklärung für das Träumen nach dieser Theorie sind Träume das Ergebnis zufälliger neuronaler Aktivität im Gehirn während des remschlafs das Gehirn versucht dann diesen zufälligen Signalen einen Sinn zu geben und eine kohärente Geschichte daraus zu konstruieren den Traum den wir erleben diese Theorie betont den zufälligen und weniger bedeutungsvollen Charakter von Träumen im Vergleich zu den psychoanalytischen ansetzen es ist wichtig zu betonen dass keine dieser Theorien die alleinige richtige Antwort auf die Frage nach dem Warum des Träumens liefert … sie sind beängstigend bedrohlich und lösen intensive negative Emotionen wie Angst Panik oder Hilflosigkeit aus Albträume können durch Stress traumatische Erlebnisse Angststörungen oder auch körperliche Erkrankungen ausgelöst werden obwohl sie sehr unangenehm sind können Albträume auch eine wichtige Funktion haben sie können uns auf ungelöste Konflikte Ängste oder Bedürfnisse aufmerksam machen und uns so zur Auseinandersetzung damit auffordern wiederkehrende Träume sind Träume die sich in regelmäßigen oder unregelmäßigen Abständen wiederholen oftmals sind sie mit bestimmten … Traumdeutung die verborgene Sprache der Träume entschlüsseln viele Menschen interessieren sich für die Deutung ihrer Träume sie fragen sich ob Träume eine tiefere Bedeutung haben und ob sie uns Botschaften aus unserem Unterbewusstsein übermitteln wollen die Traumdeutung ist ein faszinierendes aber auch komplexes Feld es gibt keine allgemeingültige traumwörterbuch das uns für jedes Traumsymbol eine Übersetzung liefert die Bedeutung von Träumen ist oft sehr individuell und hängt vom persönlichen Kontext den Lebenserfahrungen und den aktuellen Emotionen des Träumers ab dennoch gibt es … des Traums festzuhalten wenn du deinen Traum aufgeschrieben hast kannst du beginnen ihn zu reflektieren welche Emotionen hat der Traum in dir ausgelöst welche Assoziationen hast du zu den einzelnen Traum Symbolen gibt es Verbindungen zu aktuellen Ereignissen Problemen oder Gefühlen in deinem Wachleben manchmal erschließt sich die Bedeutung eines Traums nicht sofort sondern erst im Laufe der Zeit wenn man ihn immer wieder betrachtet und darüber nachdenkt es kann auch hilfreich sein sich mit der allgemeinen Symbolik von Traumsymbolen auseinanderzusetzen beispielsweise durch Bücher … Stift neben dein Bett oder nutze eine notizapp auf deinem Smartphone bereits die Intention sich an seine Träume erinnern zu wollen kann die Traumerinnerung verbessern durch das Aufschreiben zwingst du dein Gehirn sich aktiv mit den Trauminhalten auseinanderzusetzen und verstärkst so die gedächtnisspur eine weitere hilfreiche Technik ist die Realitätsprüfung im Wachzustand dabei führst du mehrmals täglich kleine Checks durch um zu überprüfen ob du gerade wach bist oder träumst du kannst dir beispielsweise folgende Fragen stellen kann ich durch meine Nase atmen während ich sie zuhalte wie … Nahrungsergänzungsmittel die angeblich die Traumerinnerung und Klarträume fördern sollen beispielsweise Vitamin B6 oder Galantamin die wissenschaftliche Evidenz für diese Mittel ist jedoch begrenzt und es ist ratsam vor der Einnahme einen Arzt oder Apotheker zu konsultieren die natürlichen Methoden wie Traumtagebuch realitätsprüfungen und mentale Vorbereitung sind in der Regel ausreichend und Nebenwirkung frei das Erlernen des klarträumens erfordert Übung und Geduld nicht jeder Mensch erlebt Klarträume und auch bei geübten klarträumern treten sie nicht jede Nacht auf aber mit den richtigen … mit verschiedenen Szenarien experimentieren und neue Lösungsansätze entwickeln manchmal präsentieren uns Träume unerwartete Perspektiven oder kreative Ideen auf die wir im Wachzustand nicht gekommen wären wenn wir uns mit den Problemstellungen in unseren Träumen auseinandersetzen können wir neue Einsichten gewinnen und innovative Lösungen für Herausforderungen in unserem Leben finden Träume können uns auch helfen unsere unbewussten Muster und Glaubenssätze aufzudecken wiederkehrende Träume oder bestimmte Traumsymbole können auf tief verwurzelte Überzeugungen oder Verhaltensmuster hinweisen … zu unserem Unterbewusstsein ein Spiegel unserer Emotionen und ein Kompass für unsere persönliche Weiterentwicklung nutze die Kraft deiner Träume um dich selbst besser kennen zu lernen deine innere Welt zu erkunden und dein volles Potenzial zu entfalten wenn dir dieses Video gefallen hat gib uns einen Daumen hoch und abonniere unseren Kanal für weitere spannende Einblicke in die Welt der Psychologie und persönlichen Entwicklung und jetzt sind wir neugierig was sind deine häufigsten oder eindrücklichsten Träume teile sie gerne in den Kommentaren unten bis zum nächsten Mal und süße Träume",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.1825876662636034,
-  "vocv": 2
+  "src": "auto"
  },
  "L2dK90GV6SI": {
   "channel": "Deutsch Lernen Haus",
@@ -138669,7 +139772,10 @@
   "status": "ok",
   "src": "cc",
   "voc": 0.11379310344827587,
-  "vocv": 2
+  "vocv": 2,
+  "kw_tried": 1,
+  "gist_tried": 1,
+  "kx_tried": 2
  },
  "JmffdVAq-bE": {
   "channel": "Deutsch Lernen Haus",
