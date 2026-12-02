@@ -80949,7 +80949,7 @@
  "Dkv5e1aepjk": {
   "channel": "Mascha und der Bär",
   "lang": "de",
-  "checked": "2026-11-25T21:31:07+00:00",
+  "checked": "2026-12-02T06:15:42+00:00",
   "title": "Premiere 📣 Mascha und der Bär 💥 NEUE FOLGE 2026 💥 Die Magie des Teleportierens 🐶🌀✨ (Folge 150)",
   "duration": 1169,
   "published": "20260828",
@@ -80963,19 +80963,11 @@
   "tokens": 660,
   "kw": [
    [
-    "euch",
-    "Sorge, mein Welpe wird euch schon nicht",
-    530,
-    535,
-    5.71,
-    10
-   ],
-   [
     "kinder",
     "Doch wir Kinder sind da anders, sauber",
     1003,
     1009,
-    5.6,
+    5.27,
     6
    ],
    [
@@ -80987,12 +80979,20 @@
     6
    ],
    [
+    "siehst",
+    "Wie du siehst, rette ich mal wieder uns",
+    364,
+    369,
+    5.69,
+    5
+   ],
+   [
     "finden",
     "Finden euch die Eltern süß. Zieht",
     1065,
     1069,
     5.6,
-    4
+    5
    ],
    [
     "baby",
@@ -81003,26 +81003,26 @@
     6
    ],
    [
-    "zähne",
-    "die Schuh aus, putzt die Zähne, kämmt",
-    1025,
-    1031,
-    4.32,
-    5
-   ],
-   [
     "sauber",
     "das sich selbst nicht sauber hält.",
     995,
     1001,
     4.46,
-    4
+    6
    ],
    [
-    "siehst",
-    "Wie du siehst, rette ich mal wieder uns",
-    364,
-    369,
+    "wascht",
+    "wascht euch gut die Hände und den Mund.",
+    1015,
+    1021,
+    4.2,
+    6
+   ],
+   [
+    "eure",
+    "Eure Mama ist wieder da. Lalala, lalala.",
+    821,
+    831,
     4.65,
     3
    ],
@@ -81035,36 +81035,28 @@
     10
    ],
    [
-    "kleider",
-    "Hey, wo sind die schönen neuen Kleider?",
-    1133,
-    1138,
-    4.09,
-    3
-   ],
-   [
-    "schuh",
-    "die Schuh aus, putzt die Zähne, kämmt",
-    1025,
-    1031,
-    4.06,
-    3
-   ],
-   [
-    "füttern",
-    "Ich muss mein Baby füttern, ich muss",
-    936,
-    941,
-    3.75,
-    3
-   ],
-   [
     "putzt",
     "Schmutz auf seinem Pelz, den putzt es,",
     998,
     1004,
-    3.33,
+    3.99,
     6
+   ],
+   [
+    "zähne",
+    "die Schuh aus, putzt die Zähne, kämmt",
+    1025,
+    1031,
+    3.72,
+    5
+   ],
+   [
+    "haar",
+    "das Haar. Macht",
+    1029,
+    1034,
+    4.1,
+    3
    ],
    [
     "shampoo",
@@ -81075,11 +81067,19 @@
     3
    ],
    [
-    "wasch",
-    "ich wasch euch. Finden euch die Eltern süß. Zieht",
-    1063,
-    1069,
-    3.34,
+    "hunger",
+    "großen Hunger. Hm.",
+    839,
+    845,
+    3.45,
+    2
+   ],
+   [
+    "welpe",
+    "Sorge, mein Welpe wird euch schon nicht",
+    530,
+    535,
+    3.13,
     2
    ],
    [
@@ -81091,19 +81091,19 @@
     2
    ],
    [
-    "wascht",
-    "wascht euch gut die Hände und den Mund.",
-    1015,
-    1021,
-    2.34,
-    3
-   ],
-   [
     "kämmt",
     "die Schuh aus, putzt die Zähne, kämmt",
     1025,
     1031,
-    2.12,
+    2.97,
+    3
+   ],
+   [
+    "eltern",
+    "Eltern auch. Zieht die Schuh aus, putzt die Zähne, kämmt",
+    1023,
+    1031,
+    2.53,
     3
    ],
    [
@@ -81125,19 +81125,51 @@
   ],
   "kx": [
    [
-    "eltern",
-    "Eltern auch. Zieht die Schuh aus, putzt die Zähne, kämmt",
-    1023,
-    1031,
-    5.26,
-    3
+    "muss",
+    "muss, die Dinge zu teilen. Bär.",
+    40,
+    57,
+    5.78,
+    4
    ],
    [
     "schau",
     "Schau mal, was ich hier habe.",
     427,
     433,
-    4.95,
+    4.96,
+    4
+   ],
+   [
+    "will",
+    "Hey Bär, er will mir den Ball nicht",
+    35,
+    41,
+    5.71,
+    3
+   ],
+   [
+    "gib",
+    "Gib her. Gib ihn mir.",
+    78,
+    83,
+    5.6,
+    3
+   ],
+   [
+    "schönen",
+    "Hey, wo sind die schönen neuen Kleider?",
+    1133,
+    1138,
+    5.52,
+    3
+   ],
+   [
+    "zieht",
+    "Eltern auch. Zieht die Schuh aus, putzt die Zähne, kämmt",
+    1023,
+    1031,
+    5.05,
     3
    ],
    [
@@ -81149,6 +81181,14 @@
     3
    ],
    [
+    "süss",
+    "",
+    0,
+    0,
+    4.48,
+    3
+   ],
+   [
     "wunderbar",
     "dann ist alles wunderbar. Sauber bleiben ist nicht einfach,",
     1033,
@@ -81157,35 +81197,115 @@
     3
    ],
    [
+    "kleider",
+    "Hey, wo sind die schönen neuen Kleider?",
+    1133,
+    1138,
+    4.3,
+    3
+   ],
+   [
+    "mama",
+    "Eure Mama ist wieder da. Lalala, lalala.",
+    821,
+    831,
+    4.68,
+    2
+   ],
+   [
+    "komisch",
+    "Er benimmt sich echt komisch. Ob er",
+    448,
+    454,
+    4.62,
+    2
+   ],
+   [
+    "schuh",
+    "die Schuh aus, putzt die Zähne, kämmt",
+    1025,
+    1031,
+    4.06,
+    3
+   ],
+   [
+    "füttern",
+    "Ich muss mein Baby füttern, ich muss",
+    936,
+    941,
+    3.75,
+    3
+   ],
+   [
+    "floh",
+    "Floh- und Zeckenshampoo. Oh.",
+    556,
+    563,
+    4.08,
+    2
+   ],
+   [
     "fleck",
     "manchmal gibt es halt einen Fleck. Doch",
     1038,
     1045,
-    3.94,
+    4.05,
     2
    ],
    [
-    "bären",
-    "Wir laufen schnell zum Bären, der hat",
-    851,
-    856,
-    3.9,
-    2
-   ],
-   [
-    "welpen",
-    "meinen Welpen noch ganz schmutzig machen.",
-    483,
-    488,
-    3.59,
+    "schmecken",
+    "bestimmt gut schmecken. Oh.",
+    960,
+    972,
+    4.17,
     1
    ],
    [
-    "pelz",
-    "Schmutz auf seinem Pelz, den putzt es,",
-    998,
-    1004,
-    3.47,
+    "sofa",
+    "Oh, was für ein schönes Sofa.",
+    14,
+    21,
+    4.15,
+    1
+   ],
+   [
+    "schmieren",
+    "schmieren mit Dreck rum, das ist doch",
+    1053,
+    1058,
+    3.3,
+    1
+   ],
+   [
+    "zwecklos",
+    "Hört mal zu, Widerstand ist zwecklos.",
+    686,
+    693,
+    3.26,
+    1
+   ],
+   [
+    "ball",
+    "Hey Bär, er will mir den Ball nicht",
+    35,
+    41,
+    3.12,
+    1
+   ],
+   [
+    "seife",
+    "mit Wasser und mit Seife geht der Fleck",
+    1041,
+    1047,
+    3.12,
+    1
+   ],
+   [
+    "pfützen",
+    "wir uns eben nass. Springen Pfützen oder",
+    1049,
+    1056,
+    3.05,
     1
    ],
    [
@@ -81197,20 +81317,51 @@
     1
    ],
    [
-    "pfützen",
-    "wir uns eben nass. Springen Pfützen oder",
-    1049,
-    1056,
-    2.91,
+    "spass",
+    "",
+    0,
+    0,
+    2.84,
+    1
+   ],
+   [
+    "stimmt's",
+    "Stimmt's, Bär? Oh,",
+    713,
+    729,
+    2.8,
+    1
+   ],
+   [
+    "sonnenklar",
+    "doch jedem sonnenklar. Kinder,",
+    1011,
+    1020,
+    2.67,
+    1
+   ],
+   [
+    "umwerfend",
+    "Du siehst ganz umwerfend aus, Bär. Genau",
+    772,
+    780,
+    2.59,
+    1
+   ],
+   [
+    "pelz",
+    "Schmutz auf seinem Pelz, den putzt es,",
+    998,
+    1004,
+    2.38,
     1
    ]
   ],
+  "kxv": 2,
   "tx": "Die Magie des Teleportierens. Hey, ich werde dich fangen. Oh, was für ein schönes Sofa. Spiel bitte mit mir. Hey Bär, er will mir den Ball nicht zurückgeben. Sag ihm, dass er lernen muss, die Dinge zu teilen. Bär. Ist gut, ist gut. Ich schaff das allein. Gib her. Gib ihn mir. Jetzt mach schon. Also Bär, genau das nennt man Teleportation. Ja, ja. Und ich? Die werden das eh nicht ohne mich schaffen. Guck mal, was ich hier habe. Und holt. Wie du siehst, rette ich mal wieder uns alle. Duschbären? Duschkraft. Also gut, wer will mitspielen? Schau mal, was ich hier habe. Los, hol ihn. Na, mach schon, fang ihn. Er benimmt sich echt komisch. Ob er vielleicht krank ist? Nein, meine liebe Rosi, wir brauchen kein Shampoo. Was wir brauchen ist ein Welpenarzt. Schau, wir werden dir jetzt gleich helfen. Wartet, wartet. Habt ihr Hände gewaschen? Ihr werdet meinen Welpen noch ganz schmutzig machen. Hey Leute, kommt schon raus. Keine Sorge, mein Welpe wird euch schon nicht beißen. Hm. Bär! Schau, er ist immer noch so komisch. Und die Ärzte konnten gar nicht helfen. Floh- und Zeckenshampoo. Oh. Hey Bär, siehst du das? Die haben auch Flöhe. Hey ihr beiden, kommt mit zum Baden hier dazu. Es ist nur zu eurem Besten. Schaut! Jetzt wird's Zeit, dass ihr auch ein Bad nehmt. Ihr sollt ein Bad nehmen und zwar jetzt. Hört mal! Das Wasser wird schon kalt, okay? Lass sie nicht entkommen, Bär. Aha! Hört mal zu, Widerstand ist zwecklos. Seht ihr? So ist es viel besser. Stimmt's, Bär? Oh, das Shampoo ist ganz leer. Ich weiß, da war doch noch jemand mit mehr Shampoo. Gut. Ich hoffe, du hast es genossen, Bär. Du siehst ganz umwerfend aus, Bär. Genau wie meine liebe Rosi. Eure Mama ist wieder da. Lalala, lalala. Oh, mein kleines süßes Baby. Du mein fröhlicher Sonnenschein. Ach, mein Ringelschwänzchen hat sich ja großen Hunger. Hm. Ah! Ja! Wir laufen schnell zum Bären, der hat ganz viel Milch. Wir laufen schnell zum Bären, der hat ganz viel Milch. Ah! Hallo, wir wollen ein bisschen Milch von dir. Oh, oh. Ich muss mein Baby füttern, ich muss mein Baby füttern, ich muss mein Baby füttern. Ja, ja, ja, ja, ja. Mein Baby weint, es hat Hunger. Oh, Maschas Breischale wird meinem Baby bestimmt gut schmecken. Oh. Du wirst nie ein Kätzchen sehen, das sich selbst nicht sauber hält. Schmutz auf seinem Pelz, den putzt es, bis es sich wieder gefällt. Doch wir Kinder sind da anders, sauber macht uns die Mama. Dass wir selbst nicht daran denken, ist doch jedem sonnenklar. Kinder, wascht euch gut die Hände und den Mund. Glaubt mir, ich schwör's euch, freuen sich eure Eltern auch. Zieht die Schuh aus, putzt die Zähne, kämmt das Haar. Macht euch sauber, dann ist alles wunderbar. Sauber bleiben ist nicht einfach, manchmal gibt es halt einen Fleck. Doch mit Wasser und mit Seife geht der Fleck auch wieder weg. Doch bei vielen unserer Spiele machen wir uns eben nass. Springen Pfützen oder schmieren mit Dreck rum, das ist doch der Spaß. Kinder, wascht euch, putzt die Zähne und die Füß. Sonst ich wasch euch. Finden euch die Eltern süß. Zieht die Schuh aus, putzt die Zähne, kämmt das Haar. Saubere Kinder finden alle wunderbar. Kinder, wascht euch, putzt die Zähne und die Füß. Sonst ich wasch euch. Finden euch die Eltern süß. Zieht die Schuh aus, putzt die Zähne, kämmt das Haar. Saubere Kinder finden alle wunderbar. Was soll das bedeuten? Bin ich jetzt etwa keine Mami mehr? Hey, wo sind die schönen neuen Kleider? Wir haben die neuen Kleider vergessen. Meine schönen Kleider! So, so, so, so. Warum sind denn alle meine Videos verschwunden? Hm. Dann beginnen wir mal mit der Suche. 1 2 3 4 5 und 6. Vielleicht finde ich sie ja hier oben rechts. Das Mikrofon klicke ich jetzt an und sage \"Mascha und der Bär ist dran.\" Das war einfach und jetzt probiert ihr es.",
   "gist": "w",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.11212121212121212,
-  "vocv": 2
+  "src": "auto"
  },
  "tef7Q_hhiaI": {
   "channel": "Deutsch für Euch",
@@ -84514,7 +84665,7 @@
  "0A618xfXwMA": {
   "channel": "Caillou Deutsch",
   "lang": "de",
-  "checked": "2026-11-26T00:15:34+00:00",
+  "checked": "2026-12-02T06:13:24+00:00",
   "title": "Eins, zwei, KABUMM! 💥| Cartoons voor kinderen | Caillou auf Deutsch",
   "duration": 1356,
   "published": "20260405",
@@ -84533,39 +84684,39 @@
     157,
     162,
     5.18,
-    15
+    18
    ],
    [
-    "hast",
-    "Du hast recht. Aber jetzt wird es",
-    226,
-    232,
-    5.75,
-    9
+    "komm",
+    "Komm doch und spiel mit mir. Ich lad",
+    9,
+    15,
+    5.71,
+    16
    ],
    [
-    "vater",
-    "Caillou war froh, dass sein Vater auch",
-    140,
-    145,
-    5.21,
-    9
+    "sehen",
+    "viel zu sehen, viel zu entdecken",
+    17,
+    22,
+    5.69,
+    14
    ],
    [
-    "kannst",
-    "okay? Aber du kannst doch stattdessen",
-    732,
-    737,
-    5.54,
-    8
+    "muss",
+    "1 2 3 4 5 6 Boah, der muss aber schon",
+    474,
+    486,
+    5.78,
+    13
    ],
    [
-    "schatz",
-    "Was für einen Schatz suchen wir denn?",
-    262,
-    266,
-    4.37,
-    8
+    "mag",
+    "und was ich mal nicht mag, ist schnell",
+    31,
+    37,
+    4.7,
+    6
    ],
    [
     "oma",
@@ -84573,7 +84724,7 @@
     163,
     171,
     4.49,
-    5
+    6
    ],
    [
     "zählen",
@@ -84581,15 +84732,15 @@
     168,
     173,
     4.63,
-    4
+    5
    ],
    [
-    "fort",
-    "fort. Wirklich?",
-    189,
-    194,
-    4.78,
-    3
+    "bestimmt",
+    "bestimmt wieder besser. Ist gut.",
+    124,
+    129,
+    4.38,
+    5
    ],
    [
     "mami",
@@ -84600,28 +84751,28 @@
     13
    ],
    [
-    "gewitter",
-    "nur ein Gewitter. Der arme Caillou versuchte Gilbert zu",
-    77,
-    83,
-    3.85,
-    8
-   ],
-   [
-    "malen",
-    "gesagt, ich kann schon ganz toll malen.",
-    720,
-    725,
+    "gemalt",
+    "Bild gemalt? Ich habe Rosies Puppenhaus angemalt.",
+    789,
+    796,
     4.11,
-    3
+    7
    ],
    [
-    "vorbereitungen",
-    "Vorbereitungen zum Erntedankfest zu helfen.",
-    949,
-    957,
-    4.02,
-    3
+    "streichen",
+    "zu streichen ist gar nicht so einfach.",
+    726,
+    731,
+    4.14,
+    4
+   ],
+   [
+    "blätter",
+    "schwimmende Blätter haben? Caillou dachte schon, er hätte im Teich",
+    309,
+    315,
+    3.84,
+    4
    ],
    [
     "gilbert",
@@ -84648,12 +84799,20 @@
     11
    ],
    [
-    "schildkröte",
-    "eine Schildkröte. Caillou hatte den besten Schatz von",
-    617,
-    622,
-    3.42,
-    4
+    "haus",
+    "und das ist mein neues Haus.",
+    665,
+    669,
+    3.56,
+    6
+   ],
+   [
+    "gewitter",
+    "nur ein Gewitter. Der arme Caillou versuchte Gilbert zu",
+    77,
+    83,
+    2.94,
+    9
    ],
    [
     "erntedankfest",
@@ -84668,42 +84827,90 @@
     "Haus angemalt. Caiou wollte seinem Vater beweisen, dass",
     770,
     781,
-    2.76,
-    3
-   ],
-   [
-    "festessen",
-    "Festessen mit und dann sitzen wir alle",
-    1133,
-    1137,
     2.71,
-    3
+    4
    ],
    [
-    "puppenhaus",
-    "Rosies Puppenhaus angemalt hatte. Na, Caiou, hast du für Oma ein schönes",
-    784,
-    791,
-    2.58,
+    "spass",
+    "",
+    0,
+    0,
+    2.84,
     3
    ]
   ],
   "kx": [
    [
-    "schön",
-    "Groß ist die Welt und schön. Es gibt so",
-    14,
-    20,
-    5.52,
-    8
+    "fand",
+    "mit dem Zählen spielte, fand er das",
+    197,
+    203,
+    5.6,
+    13
    ],
    [
     "wollte",
     "Cailou wollte wissen woher dieses merkwürdige Klopfen kam.",
     492,
     499,
-    5.5,
-    8
+    5.71,
+    12
+   ],
+   [
+    "spiel",
+    "Komm doch und spiel mit mir. Ich lad",
+    9,
+    15,
+    5.42,
+    12
+   ],
+   [
+    "wusste",
+    "mitgenommen, aber er wusste, am Teich",
+    645,
+    650,
+    5.55,
+    9
+   ],
+   [
+    "schön",
+    "Groß ist die Welt und schön. Es gibt so",
+    14,
+    20,
+    5.52,
+    9
+   ],
+   [
+    "gross",
+    "",
+    0,
+    0,
+    5.21,
+    9
+   ],
+   [
+    "entdecken",
+    "viel zu sehen, viel zu entdecken",
+    17,
+    22,
+    4.32,
+    4
+   ],
+   [
+    "hübsch",
+    "seinem Vater zu zeigen, wie hübsch er",
+    782,
+    788,
+    4.3,
+    4
+   ],
+   [
+    "fort",
+    "fort. Wirklich?",
+    189,
+    194,
+    4.78,
+    3
    ],
    [
     "schlimm",
@@ -84722,11 +84929,19 @@
     3
    ],
    [
-    "gemalt",
-    "Bild gemalt? Ich habe Rosies Puppenhaus angemalt.",
-    789,
-    796,
-    3.95,
+    "bild",
+    "ein Bild für Oma malen. Caiou war sehr enttäuscht. Er wollte",
+    734,
+    741,
+    4.72,
+    3
+   ],
+   [
+    "fürchte",
+    "leid, Caiou, aber ich fürchte, das hier",
+    722,
+    727,
+    4.16,
     3
    ],
    [
@@ -84738,12 +84953,76 @@
     3
    ],
    [
+    "zähne",
+    "Tier so starke Zähne haben könnte?",
+    370,
+    376,
+    3.72,
+    3
+   ],
+   [
+    "schmecken",
+    "Lecker, sind die süß. Die schmecken gut.",
+    568,
+    578,
+    4.17,
+    2
+   ],
+   [
+    "apfel",
+    "Apfel! Gib ihn her, Rosie. Der gehört doch auf",
+    1090,
+    1096,
+    4.03,
+    2
+   ],
+   [
+    "drüben",
+    "Hier drüben bin ich. Ach, Cailou.",
+    508,
+    517,
+    3.94,
+    2
+   ],
+   [
+    "tisch",
+    "den Tisch zu dem anderen Tischschmuck.",
+    936,
+    940,
+    3.52,
+    6
+   ],
+   [
+    "schildkröte",
+    "eine Schildkröte. Caillou hatte den besten Schatz von",
+    617,
+    622,
+    3.42,
+    6
+   ],
+   [
+    "biber",
+    "Ein Biber? Genau. Und das ist der Bau von den",
+    378,
+    386,
+    3.49,
+    4
+   ],
+   [
     "omi",
     "Darf ich Omi anrufen? Ich wähle die Nummer für dich.",
     690,
     697,
     3.33,
     4
+   ],
+   [
+    "gekracht",
+    "Mal hat es schon bei fünf gekracht. Es",
+    220,
+    226,
+    3.57,
+    3
    ],
    [
     "mhm",
@@ -84754,11 +85033,43 @@
     3
    ],
    [
-    "aufzuhängen",
-    "Schild aufzuhängen, um die anderen zu",
-    806,
-    813,
-    2.95,
+    "festessen",
+    "Festessen mit und dann sitzen wir alle",
+    1133,
+    1137,
+    2.71,
+    3
+   ],
+   [
+    "puppenhaus",
+    "Rosies Puppenhaus angemalt hatte. Na, Caiou, hast du für Oma ein schönes",
+    784,
+    791,
+    2.58,
+    3
+   ],
+   [
+    "donner",
+    "trösten, aber der Blitz und der Donner",
+    80,
+    86,
+    2.94,
+    2
+   ],
+   [
+    "beeren",
+    "Ah, darf ich ein paar Beeren essen?",
+    549,
+    556,
+    2.71,
+    2
+   ],
+   [
+    "brombeere",
+    "Eine Biene, sie will meine Brombeere.",
+    573,
+    578,
+    2.39,
     2
    ],
    [
@@ -84770,12 +85081,11 @@
     2
    ]
   ],
+  "kxv": 2,
   "tx": "Du wirst langsam ein großer Junge. Ich bin schon groß und vier. Komm doch und spiel mit mir. Ich lad dich ein, ich bin Caillou. Groß ist die Welt und schön. Es gibt so viel zu sehen, viel zu entdecken mit Caillou. Was ihr hier seht, ist spannend und neu und Mami und Papi sind immer dabei. Wir spielen jeden Tag und was ich mal nicht mag, ist schnell vergessen bei Caillou, Caillou. Spiel doch mit. Eins, zwei, bumm. Caillou hatte schreckliche Angst. So einen lauten Krach von draußen hatte er noch noch nie gehört. Gilbert? Ach, da bist du. Ist schon gut, Gilbert. Das ist nur ein Gewitter. Der … vor Gewittern. Aber dann hat mir Oma das Zahlenspiel beigebracht. Soll ich dir zeigen, wie das geht? Wenn wir einen Blitz sehen, zählen wir so lange, bis es ganz laut donnert und kracht und dann wird das Gewitter immer schwächer. Willst du es versuchen? Eins, zwei, drei. Pass auf, wenn wir das nächste Mal zählen, kommen wir bestimmt weiter und das bedeutet, das Gewitter zieht von uns fort. Wirklich? Und wenn ich schneller zähle, zieht es dann noch schneller fort? Als Caillou mit seinem Vater das Spiel mit dem Zählen spielte, fand er das Gewitter gar nicht mehr so schlimm. Macht es gleich … von Tieren? Ganz genau, Leo. Das sind Fußabdrücke. Die stammen von einem Vogel, diese von einem Hasen, von einem Reh und der hier von einem Bären. Der ist ja riesig. Caillou war schon sehr gespannt darauf, was er im Wald finden würde. Schaut euch mal die hübschen Seerosen an. Seht ihr, was die für große schwimmende Blätter haben? Caillou dachte schon, er hätte im Teich einen tollen Schatz gefunden, doch der hüpfte einfach davon. Schaut mal die lustigen Fische an. Das sind Kaulquappen. Aus denen werden mal Frösche. Ah, da ist noch ein Frosch. Er hat eine Fliege gegessen. Igitt! Was ist … Caillou fand, der würde sich toll als Weihnachtsbaum machen. Und er war sogar schon etwas geschmückt. Au! Vorsicht! Die Nadeln von einer Pinie können ganz schön pieksen. Ein Pinienzapfen wäre ein toller Schatz, dachte Caillou. Ich hab ihn zuerst gesehen. Nein, Caillou, der gehört mir. Es gibt noch genug andere Schätze im Wald zu finden. Wenn du die Augen offen hältst, siehst du vielleicht noch etwas Besseres. Caillou überlegte, was besser als ein Pinienzapfen sein könnte und fragte sich was er wohl als nächstes entdecken würde. Das Alter eines Baumes kann man an diesen Jahresringen erkennen. … Eine Biene, sie will meine Brombeere. Du musst ganz ruhig stehen bleiben, Caillou. Dann lässt sie dich in Ruhe. Caillou war traurig, denn er war der einzige, der immer noch keinen Schatz gefunden hatte. Okay, Kinder, es wird Zeit zu gehen. Damit könnt ihr euch sauber machen. Du gehst am besten zum Bach, Caillou. Caillou dachte, er hätte einen wunderschönen Stein gefunden. Was hast du da, Caillou? Ich habe einen Stein gefunden. Er ist eine Schildkröte. Caillou hatte den besten Schatz von allen entdeckt. Sie hat sich unter dem Stein versteckt. Das ist ihr Panzer. In dem können sich die … Oh, hallo Caiou. Ich streiche die Veranda, dann sieht sie wieder wie neu aus. Darf ich dir dabei helfen? Omi hat gesagt, ich kann schon ganz toll malen. leid, Caiou, aber ich fürchte, das hier ist ein bisschen was anderes. Ein Haus zu streichen ist gar nicht so einfach. Aber das kann ich schon, Papi. Vielleicht, wenn du etwas größer bist, okay? Aber du kannst doch stattdessen ein Bild für Oma malen. Caiou war sehr enttäuscht. Er wollte seinem Vater helfen und ihm zeigen, dass er schon groß genug für solche Dinge war. Mami! Nur manchmal brauchte Caiou doch noch ein bisschen Hilfe. Ich komme … Caillou eigentlich gemalt hatte. Gilbert! Jetzt wünschte Caillou, er hätte für Gilbert auch so ein Warnschild gehabt. Oh nein, das sieht ja schlimm aus. ein schlechtes Gewissen, weil er so ein Chaos angerichtet hatte. Er wollte seinem Vater doch nur zeigen, wie gut er malen kann. Tut mir leid, Papi. Mit Fingerfarben malt man auf Papier. Die solltest du nie für etwas anderes benutzen, es sei denn, du hast Mami oder mich vorher gefragt. dir beim Haus anmalen helfen. Weißt du, dafür bist du einfach noch zu klein. Aber du kannst mir helfen, sauber zu machen. Na, wie kommt ihr zwei voran? … bei den Vorbereitungen zum Erntedankfest zu helfen. Wieso weinst du denn, Papi? Mami hat gesagt, ich soll Zwiebeln schneiden. Da muss ich immer weinen. Ich mag aber keine Zwiebeln. Hier, Rosie. Willst du auch helfen, Caillou? Ja! Hier, das kannst du für die Füllung in kleine Stücke brechen. Caillou half seinen Eltern gern beim Kochen, aber er wollte lieber wieder rausgehen und mit Gilbert spielen. Brot, Brot mag auch, Caillou. Hier, Rosie. Du musst ganz kleine Stückchen machen, okay? Nein, Rosie. Mami, Rosie isst das ganze Brot auf. Hast du Hunger, Rosie? Ich geb dir gleich was anderes. … in den Korb legen. jetzt keine Lust mehr zu helfen. Aber Caillou, das Erntedankfest ist ein ganz besonderer Tag. Das feiern wir, weil wir dankbar sind, dass wir so gute Sachen zu essen haben. Deshalb helfen alle bei den Vorbereitungen für das Festessen mit und dann sitzen wir alle zusammen und feiern. Es ist auch ein Fest, bei dem man sich daran erinnert, wie schön es ist, eine wundervolle Familie zu haben, mit der man das gute Essen teilen kann. Hier, versuch das mal. Oma und Opa werden auch kommen, um mit uns das Erntedankfest zu feiern. Oh, sieh mal, wie spät es ist. Wenn wir alle … und auf jedes Blatt treten. Caillou freute sich, dass ihm alle folgten und bei seinem Erntedankfestspiel mitspielten. Und er konnte es kaum erwarten, allen seine Tischdekoration zu zeigen. Was für ein wundervoller Einfall. Und jeder hat sein eigenes Blatt. Das ist eine tolle Überraschung, Caillou. Das hast du wirklich schön gemacht. Alle bereit für das Festessen? Ja. Rosie hat kaum was gegessen. Ja, weil sie den ganzen Tag genascht hat. Und Caillou war eine tolle Hilfe. Stimmt's, Caillou? Aha, hab ich dich erwischt. Gilbert liebt deinen Kürbiskuchen, Omi. Na, und ich erst. Und ich erst.",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.12868369351669942,
-  "vocv": 2
+  "src": "auto"
  },
  "uh-jYD2CGoU": {
   "channel": "Daily Deutsch",
@@ -85385,7 +85695,7 @@
  "sSFUwJ8oLRQ": {
   "channel": "Bluey - Deutsch Offizieller Kanal",
   "lang": "de",
-  "checked": "2026-11-25T23:12:49+00:00",
+  "checked": "2026-12-02T06:14:58+00:00",
   "title": "Blueys neues Schlafzimmer! 🛏💙 | 2 Stunden voller gemütlicher Momente | Bluey - Deutsch Offizieller",
   "duration": 4289,
   "published": "20260529",
@@ -85407,6 +85717,14 @@
     108
    ],
    [
+    "muss",
+    "Oh Mann, ich muss schnell auf die",
+    169,
+    174,
+    5.78,
+    75
+   ],
+   [
     "nein",
     "Nein, ist schon gut. Du kannst Lampi",
     67,
@@ -85415,28 +85733,36 @@
     74
    ],
    [
-    "hast",
-    "hast kein Weihnachtsgeschenk von Opa gekriegt,",
-    36,
-    40,
-    5.75,
-    53
+    "will",
+    "will langsam Feierabend machen. Hey, hey, hey. Wo willst du denn hin?",
+    93,
+    99,
+    5.71,
+    54
    ],
    [
-    "spielen",
-    "Spielen wir eine Runde schlafen wach?",
-    70,
-    77,
-    5.42,
-    33
+    "möchte",
+    "Weißt du, ich möchte, dass wir",
+    206,
+    209,
+    4.7,
+    32
    ],
    [
-    "quatsch",
-    "Quatsch, quatsch, quatsch, quatsch, Quatsch, Max, Quatsch, quatsch.",
-    3877,
-    3884,
-    4.32,
-    20
+    "bitte",
+    "Nacht. Oh, sag Bingo bitte, dass sie für",
+    117,
+    122,
+    4.51,
+    29
+   ],
+   [
+    "danke",
+    "Danke, Dad. Hey, Bingo, dein Bett steht jetzt da, wo",
+    2,
+    7,
+    4.2,
+    18
    ],
    [
     "tja",
@@ -85445,22 +85771,6 @@
     161,
     4.55,
     16
-   ],
-   [
-    "warte",
-    "Fertig. Warte, nicht fertig. Mir fehlt",
-    1003,
-    1007,
-    4.62,
-    13
-   ],
-   [
-    "wow",
-    "Oh, wow. Also, entschuldige, dass ich dir nicht",
-    1125,
-    1130,
-    4.71,
-    12
    ],
    [
     "bingo",
@@ -85495,36 +85805,36 @@
     12
    ],
    [
-    "indy",
-    "Hi Indy. Willst du mit zu mir in mein",
-    3161,
-    3165,
-    3.01,
-    7
+    "quatsch",
+    "Quatsch, quatsch, quatsch, quatsch, Quatsch, Max, Quatsch, quatsch.",
+    3877,
+    3884,
+    3.53,
+    20
    ],
    [
-    "rutsch",
-    "stille Post. Rutsch rüber, Riesenaddy. Wir tauschen den Platz. Okay, alle",
-    125,
-    131,
+    "haus",
+    "Schweinchen baute sich ein Haus aus",
+    2118,
+    2124,
+    3.56,
+    14
+   ],
+   [
+    "frühstück",
+    "zum Frühstück kommen? Ganz in echt.",
+    3422,
+    3428,
+    3.57,
+    8
+   ],
+   [
+    "hunger",
+    "habe nämlich schon Hunger. Ja, ich auch. Hast du was zu essen",
+    2628,
+    2634,
     3.45,
-    5
-   ],
-   [
-    "fahrkarte",
-    "Fahrkarte. Oh ja, hier ist sie schon. Kunkung",
-    2123,
-    2129,
-    3.38,
-    5
-   ],
-   [
-    "spatz",
-    "Ja, Spatz. Alles gut. Keine Sorge,",
-    581,
-    588,
-    3.22,
-    5
+    7
    ],
    [
     "muffin",
@@ -85543,12 +85853,12 @@
     7
    ],
    [
-    "kille",
-    "Kille, kille kille, kille kille kille,",
-    4045,
-    4051,
-    2.12,
-    7
+    "pinke",
+    "Ich esse gern pinke Kekse zum",
+    131,
+    135,
+    2.93,
+    4
    ],
    [
     "bandit",
@@ -85561,20 +85871,84 @@
   ],
   "kx": [
    [
-    "bitte",
-    "Nacht. Oh, sag Bingo bitte, dass sie für",
-    117,
-    122,
-    5.7,
-    28
+    "spielen",
+    "Spielen wir eine Runde schlafen wach?",
+    70,
+    77,
+    5.42,
+    46
    ],
    [
-    "los",
-    "Okay, los. M, was habe ich gesagt? Guten",
-    143,
-    150,
-    5.26,
-    28
+    "gesagt",
+    "Und dann hast du gesagt, ist schon gut,",
+    41,
+    47,
+    5.68,
+    45
+   ],
+   [
+    "komm",
+    "Komm schon, Merc, mach doch irgendwas.",
+    15,
+    22,
+    5.71,
+    36
+   ],
+   [
+    "sehen",
+    "Wir sehen uns. Okay, wer ist der nächste?",
+    465,
+    469,
+    5.69,
+    32
+   ],
+   [
+    "schön",
+    "Schlaf schön. Du auch?",
+    100,
+    106,
+    5.52,
+    32
+   ],
+   [
+    "soll",
+    "Und in welchem Zimmer soll sie dann",
+    48,
+    51,
+    5.51,
+    32
+   ],
+   [
+    "lieber",
+    "ich kümmer mich lieber drum. Nein, geht schon. Mach was du zu",
+    808,
+    813,
+    4.47,
+    15
+   ],
+   [
+    "wow",
+    "Oh, wow. Also, entschuldige, dass ich dir nicht",
+    1125,
+    1130,
+    4.71,
+    12
+   ],
+   [
+    "kriegen",
+    "okay. Das Knie kriegen wir ganz schnell",
+    394,
+    398,
+    4.64,
+    12
+   ],
+   [
+    "nächste",
+    "der nächste Patient, bitte. Das bin ich.",
+    381,
+    388,
+    4.55,
+    11
    ],
    [
     "louis",
@@ -85609,6 +85983,78 @@
     10
    ],
    [
+    "malen",
+    "malen? Klar,",
+    777,
+    781,
+    4.11,
+    9
+   ],
+   [
+    "fisch",
+    "fliegender Fisch. Ein Fisch, der fliegen kann?",
+    1191,
+    1197,
+    3.86,
+    9
+   ],
+   [
+    "ähm",
+    "ähm, du kannst sie behalten. Nein, ist schon gut. Du kannst Lampi",
+    65,
+    70,
+    4.12,
+    8
+   ],
+   [
+    "mia",
+    "Mia Mia Mia Mia Mia Mia Mia Mia.",
+    2443,
+    2452,
+    3.98,
+    8
+   ],
+   [
+    "kille",
+    "Kille, kille kille, kille kille kille,",
+    4045,
+    4051,
+    3.07,
+    7
+   ],
+   [
+    "indy",
+    "Hi Indy. Willst du mit zu mir in mein",
+    3161,
+    3165,
+    3.01,
+    7
+   ],
+   [
+    "dringend",
+    "unser Schloss braucht dringend einen neuen Schlüssel.",
+    187,
+    192,
+    3.5,
+    5
+   ],
+   [
+    "fahrkarte",
+    "Fahrkarte. Oh ja, hier ist sie schon. Kunkung",
+    2123,
+    2129,
+    3.38,
+    5
+   ],
+   [
+    "spatz",
+    "Ja, Spatz. Alles gut. Keine Sorge,",
+    581,
+    588,
+    3.22,
+    5
+   ],
+   [
     "schätzchen",
     "Oh, tut mir sehr leid, Schätzchen. Bitte",
     411,
@@ -85617,12 +86063,12 @@
     5
    ],
    [
-    "winnie",
-    "Und Winnie hat einen richtig echten",
-    3332,
-    3337,
-    3.08,
-    5
+    "spass",
+    "",
+    0,
+    0,
+    2.84,
+    4
    ],
    [
     "calypso",
@@ -85633,25 +86079,48 @@
     4
    ],
    [
+    "oktopoden",
+    "Oh, ich lese etwas über Oktopoden.",
+    1108,
+    1114,
+    2.62,
+    4
+   ],
+   [
     "octopus",
     "dir. Nein, ein Octopus tut das nicht.",
     1147,
     1153,
     2.5,
     4
+   ],
+   [
+    "socks",
+    "Muffin und Socks machen? Äh,",
+    741,
+    745,
+    2.24,
+    4
+   ],
+   [
+    "koko",
+    "ich will das nicht. Tut mir leid, Koko,",
+    2556,
+    2560,
+    2.67,
+    3
    ]
   ],
+  "kxv": 2,
   "tx": "Fertig. Danke, Dad. Hey, Bingo, dein Bett steht jetzt da, wo vorher meins war. Ja, ist das okay für dich? Na klar, kein Ding. So können wir immer noch Melkin beobachten. Oh ja, gute Idee. Was macht ihr denn gerade? Nicht viel. Komm schon, Merc, mach doch irgendwas. Oh, er hat uns gehört. Okay, die Kuscheltiere hier gehören mir und die da gehören alle mir. Ja, gut. Und was machen wir mit der kleinen Gloria? Ja, was ist mit der kleinen Gloria? Opa hat sie mir vor ganz vielen Jahren mal zu Weihnachten geschenkt. Aber du hast kein Weihnachtsgeschenk von Opa gekriegt, weil er vergessen hat, dass … an. Vorsichtig, Doktor. Möchten Sie ein Täschen Tee, während Sie warten? Ja, gerne. Hier, bitteschön. Und sie wurden ganz sicher nicht von einer Giraffe oder so angegriffen? Ähm, nein, weil das wäre dann wirklich brenzlich. Weg mit dir. Oh, ich glaube, sie ist fertig. Sie dürfen gehen. Wunderbar, Doktor. Den Verband sollten Sie mindestens 11 Jahre dran lassen. Wen Sie einen Lutscher, bitte. Wir sehen uns. Okay, wer ist der nächste? Das bin ich. Oh ja, das Knie tut weh. Hier entlang, bitte. Hilfe, ich umarme einen Kaktus. Oh nein. Ah, und ein Krokodil ist vom Himmel gefallen und beiß mir … Stimmst du mir dazu? Ja, da stimme ich natürlich zu. Wir sind fast da. Oh, über das Ding da kommen wir nicht rüber. Nur keine Sorge, die Post ist da. Hey, was? Wo ist Mom? Da ist sie. Ja, sie ist bestimmt umgezogen. Oh, wir haben zu lange gebraucht. Jetzt wird sie den Brief nie bekommen. Warum willst du den Brief denn so unbedingt zustellen? Wenn ich es nicht mache, dann werden Mom und Dad für immer Feinde sein. Was? Deswegen wollte ich doch auch nicht Lavaboden spielen. Warum hast du es dann? Weil du immer anfängst zu weinen, wenn ich nicht mit dir spiele. Weil du mir immer versprichst … sehr sehr teuer. Also sei vorsichtig damit Muffin. Können wir damit Pizzaschwestern spielen? Okay. Hurra. Okay, wir sind drei Schwestern, die einen Pizzaladen haben. Ja, gut. H, da ist gar kein Dach, wo wir das Pizzaschild festmachen können. Das ist ja auch ein Cabriolet. Okay, na ja, wir brauchen das Schild ja nicht unbedingt. Hallo, sind da die Kunden? Und dann machst du mit dem Fuß nur so und der Kofferraum geht auf. Oh, cool. Hallo Kunden, das Telefon funktioniert nicht. Ich frag sie einfach. Warte, Maff. Nein, wir müssen das telefonisch klären. Sie wollen eine Supreme? Okay, eine … schon gut. Du gewinnst 5$. Hier, bitte sehr, du. Jeder gewinnt heute $. Wartet, wer kann den 20er wechseln? Ach, wisst ihr, hier nehmt eins von denen. Hey Dad, das sind meine Geschenke. Hol zur Ruck. Du hast so viele. Du kannst ruhig welche abgeben. Oh ja, das war lustig. Findest du nicht auch, Süße? Ja, abgesehen vom Päckchenspiel. Ich finde die Regeln von Lucky Stad nicht gut. Ja, es ist schwierig, wenn man nicht gewinnt. Ja, ist es echt? Vielleicht nächstes Mal. Okay, das ist Kind Nummer 5. M, wo ist mein Raus? Raus. Wieso denn? Ich packe gerade das Päckchen für das Päckchen Spiel morgen. … Assistentin, hilf mir Katzensachen zu finden, die wir verkaufen können. Warte, was? Es dauert nicht lang. Was mögen Katzen denn? Sie mögen die Lilli Pillis hier. Oh ja, das sind unsere Katzen leckerlies. Die sind aber ganz schön rund. Es sind nicht alle rund, manche sind auch eingedetcht. Hast recht. Beeilt euch, Mcenzie. Wieso machst du denn immer so einen Stress? Wir können nicht Laden spielen, wenn wir gar nichts zum Verkaufen haben. Okay, können wir jetzt bitte anfangen? Ja, ja, ja. Louis, fühlst du dich denn jetzt krank? Nein, mir geht es gut. Okay, Mcy, los. Na endlich. Da. Ding. … habe meine Meinung geändert. Oh, okay. Türen schließen. Nächste Halt, bitte Fahrer. Aber das ist die Bibliothek. Ja, ich brauche ein Kochbuch. Okay, Türen öffnen. Viel Freude. Eigentlich kann ich nicht lesen. Passagiere sollen nur den Halteknopf drücken, wenn sie wirklich aussteigen wollen. Ist das klar? Gestehen Sie ihm die Liebe. Nein. Was meinen Sie mit Nein? Ich meine ja. Ist klar. Gut, Türen schließen. Der nächste Halt ist der Motorraden. Oh, gut. Was? Sie wollen sich ein Motorrad kaufen? Ja. Komm zu Mama, kleines Geckoin. Deine Stoppuhr läuft noch. Bingo. Aber ich muss doch Geckoine … Abendessen. Bitte sch, bitte Schaf. Okay, pass auf, mein Spatz. Ist das wieder gut, kleines? Ist es. Aber jetzt muss ich mal fieseln. Echt ganz dringend. Oh, Mann. Okay. Äh, ich bin ein Walro. Entschuldigen Sie bitte, Blue, ich warne dich. Denk nicht mal dran. Wo ist die nächste Toilette? Ah, das ist zu weit weg. Bingo, hältst du es noch bis zu Hause aus? Ich muss das dringen. Okay. Okay, dann müssen wir die Büsche gießen. Dad, ja, Spatz. Besteht denn eigentlich alles auf der ganzen Welt aus Atomen? Äh ja, ich denke schon. Ah, ich kriege ih nicht mehr zugedreht. Chis, ich wollte ihn doch … interessant. Erzähl uns doch etwas über diesen Nachttisch, bitte. Äh, keine weiteren Fragen, euer Ehren. Du kannst jetzt gehen. Komm schon, geh. Ah, Träum davon, ein Flughund zu sein. Es hat nicht funktioniert. Ach, na ja, du hast es versucht. Wo ist denn Dad hin? Er ist noch draußen. Dad. Dad. Meine ich sehe frei zu mir los. Bis ja Mann. Ja Mann. Ja man. Ja. Hey Dad. Hey Blue. Du bist ja ein Flughund. Ja. Und wie ist es? Es ist toll. Denn ich kann die ganze Zeit Obst essen. Ist ja klasse. Hey, hast du meinen Spielzug gesehen? Ja, habe ich. Und wie gut war ich so gut und das werde ich … kleine Emo braucht? Was? Ja, was? Er muss Gassi gehen. Ja, Gassi gehen. Guter Schachzug. Denk dran, Blue, du musst ruhig und ganz bestimmt sein. Ruhig und ganz bestimmt. Alles klar. Oh, halt. Nein, nein. Was hast du nur angerichtet? Das läuft überhaupt nicht gut, Kinder. Ich schlage vor, wir gehen wieder nach Hause. Nein, ich kriege das schon hin. Sean, dieses Verhalten kann ich nicht akzeptieren. Hast du mich verstanden? Er hat zugehört. Braver Junge Shan. So gefällt mir das. Hey Bandit, wie läuft bei dir? Er mag keine Hunde. Ist wieder da. Oh nein, jetzt rennt auch noch dem Vogel hinterher.",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.10086455331412104,
-  "vocv": 2
+  "src": "auto"
  },
  "S7ycFaYEDKc": {
   "channel": "Mascha und der Bär",
   "lang": "de",
-  "checked": "2026-11-25T23:13:39+00:00",
+  "checked": "2026-12-02T06:50:54+00:00",
   "title": "💥 NEUE FOLGE 💥 Verkauf mir keinen Hund 🐕👍🐺 Episodensammlung 🎬 Mascha und der Bär",
   "duration": 3945,
   "published": "20260821",
@@ -85665,6 +86134,22 @@
   "tokens": 2318,
   "kw": [
    [
+    "geht",
+    "geht. Stell dir vor, du hättest kein Hündchen.",
+    248,
+    258,
+    5.65,
+    18
+   ],
+   [
+    "gesehen",
+    "habt auch überhaupt keinen Fern gesehen.",
+    1165,
+    1172,
+    5.69,
+    17
+   ],
+   [
     "hey",
     "Hey be, hier ist für deine",
     60,
@@ -85673,36 +86158,12 @@
     15
    ],
    [
-    "her",
-    "Gib her, gib her, gib her, gib her, gib",
-    3238,
-    3245,
-    5.25,
-    10
-   ],
-   [
     "deine",
     "Hey be, hier ist für deine",
     60,
     66,
-    5.56,
-    9
-   ],
-   [
-    "bist",
-    "Du bist immer so findest niemanden mit dir spielt.",
-    47,
-    55,
-    5.61,
-    8
-   ],
-   [
-    "gib",
-    "Gib her, gib her, gib her, gib her, gib",
-    3238,
-    3245,
-    4.46,
-    10
+    5.46,
+    13
    ],
    [
     "medizin",
@@ -85721,11 +86182,19 @@
     5
    ],
    [
-    "wolf",
-    "Angst macht den Wolf größer. Ja.",
-    386,
-    392,
-    4.57,
+    "minuten",
+    "nur 5 Minuten. Wir besorgen ein Schraubenschlüssel, den",
+    437,
+    449,
+    4.79,
+    4
+   ],
+   [
+    "bitte",
+    "Bitte sagt, dass ihr sie retten könnt.",
+    1806,
+    1810,
+    4.51,
     4
    ],
    [
@@ -85735,6 +86204,14 @@
     438,
     4.0,
     14
+   ],
+   [
+    "gestürzt",
+    "gestürzt und jetzt geht's dir schlecht.",
+    1655,
+    1660,
+    4.06,
+    4
    ],
    [
     "brav",
@@ -85753,20 +86230,20 @@
     4
    ],
    [
-    "atmen",
-    "und atmen Sie ganz ruhig. Oder sie gönnen sich eine Tasse",
-    3637,
-    3644,
-    4.03,
-    3
-   ],
-   [
     "ziege",
     "Geh weiter, kleine Ziege, immer weiter.",
     923,
     928,
     3.52,
-    7
+    8
+   ],
+   [
+    "papagei",
+    "Mein Pap Papa Papa Papagei die Reiberei.",
+    2971,
+    2980,
+    3.09,
+    6
    ],
    [
     "erfrieren",
@@ -85777,19 +86254,19 @@
     5
    ],
    [
-    "papagei",
-    "Mein Pap Papa Papa Papagei die Reiberei.",
-    2971,
-    2980,
-    3.09,
-    4
-   ],
-   [
     "rosi",
     "Hey, hey, Süße. Stop. Rosi, halt doch",
     1602,
     1609,
     3.09,
+    4
+   ],
+   [
+    "wolf",
+    "Angst macht den Wolf größer. Ja.",
+    386,
+    392,
+    2.88,
     4
    ],
    [
@@ -85815,32 +86292,56 @@
     1257,
     2.9,
     2
-   ],
-   [
-    "hej",
-    "Hej hej the",
-    37,
-    44,
-    2.87,
-    2
    ]
   ],
   "kx": [
    [
-    "habt",
-    "begrüßen. Habt ihr euch dann, während",
-    1157,
-    1163,
-    5.09,
-    8
+    "muss",
+    "muss jetzt Freunde werden. Der Regen ist jetzt vorbei.",
+    259,
+    271,
+    5.78,
+    12
    ],
    [
-    "zurück",
+    "gib",
+    "Gib her, gib her, gib her, gib her, gib",
+    3238,
+    3245,
+    5.6,
+    11
+   ],
+   [
+    "her",
+    "Gib her, gib her, gib her, gib her, gib",
+    3238,
+    3245,
+    5.25,
+    10
+   ],
+   [
+    "komm",
     "Keine Sorge, wir sind weg. Komm zurück.",
     373,
     380,
-    5.57,
-    7
+    5.71,
+    9
+   ],
+   [
+    "nehmen",
+    "nehmen. Jetzt wirst du brav deine",
+    3418,
+    3424,
+    5.45,
+    9
+   ],
+   [
+    "unser",
+    "Unser heute. Beitrag handelt von diesen",
+    896,
+    902,
+    5.43,
+    9
    ],
    [
     "ruhig",
@@ -85859,6 +86360,54 @@
     3
    ],
    [
+    "voraus",
+    "Matrose, volle Kraft voraus. Hurra! Ozean entdeckt auf Steuerbord.",
+    1211,
+    1257,
+    4.55,
+    3
+   ],
+   [
+    "fang",
+    "Hey B, fang mich auf. Ein wilder Trip.",
+    769,
+    792,
+    4.26,
+    3
+   ],
+   [
+    "patient",
+    "Hey Patient, anhalten. Ah.",
+    3493,
+    3501,
+    4.21,
+    3
+   ],
+   [
+    "babys",
+    "Meine kleinen Babys, ich bin morgen",
+    788,
+    796,
+    4.71,
+    2
+   ],
+   [
+    "gedacht",
+    "Der Hut war nicht für dich gedacht. Also",
+    1197,
+    1203,
+    4.11,
+    3
+   ],
+   [
+    "schiff",
+    "Und die Kapitän steuert auch das Schiff.",
+    1209,
+    1216,
+    3.81,
+    3
+   ],
+   [
     "hierher",
     "Bringt alle Werkzeuge hierher. Den ganzen Werkzeugkasten. Habe ich recht?",
     500,
@@ -85867,12 +86416,36 @@
     2
    ],
    [
-    "wiesen",
-    "sich diese saftigen Wiesen und Weiden",
-    864,
-    870,
-    4.13,
+    "besorgen",
+    "Er kann Dinge für dich besorgen und ein",
+    177,
+    182,
+    4.08,
     2
+   ],
+   [
+    "war's",
+    "Toll, das war's. Wer? Wär, sieh doch dort.",
+    3023,
+    3043,
+    4.07,
+    2
+   ],
+   [
+    "ups",
+    "Ups. Gib her, gib her, gib her, gib her, gib",
+    3217,
+    3245,
+    4.01,
+    2
+   ],
+   [
+    "haus",
+    "Haus beschützen. Er ist ebenso gut wie",
+    178,
+    185,
+    3.56,
+    3
    ],
    [
     "cha",
@@ -85883,11 +86456,43 @@
     3
    ],
    [
-    "gegnerische",
-    "gegnerische Mannschaft ist mit nur noch",
-    3794,
-    3798,
-    3.41,
+    "atmen",
+    "und atmen Sie ganz ruhig. Oder sie gönnen sich eine Tasse",
+    3637,
+    3644,
+    3.12,
+    3
+   ],
+   [
+    "manieren",
+    "Manieren beibringen. Sag mal, der Bär ist sehr lieb und Masha",
+    2919,
+    2933,
+    3.59,
+    2
+   ],
+   [
+    "flanke",
+    "Kämpfe. Was für eine tolle Flanke.",
+    3590,
+    3595,
+    3.35,
+    2
+   ],
+   [
+    "saftigen",
+    "sich diese saftigen Wiesen und Weiden",
+    864,
+    870,
+    3.2,
+    2
+   ],
+   [
+    "hej",
+    "Hej hej the",
+    37,
+    44,
+    2.87,
     2
    ],
    [
@@ -85905,14 +86510,37 @@
     1948,
     2.8,
     2
+   ],
+   [
+    "fuss",
+    "",
+    0,
+    0,
+    2.63,
+    2
+   ],
+   [
+    "abgeblieben",
+    "Wo sind denn alle abgeblieben? Niemand da.",
+    2414,
+    2425,
+    2.49,
+    2
+   ],
+   [
+    "masha",
+    "Sag mal, der Bär ist sehr lieb und Masha",
+    2925,
+    2933,
+    2.38,
+    2
    ]
   ],
+  "kxv": 2,
   "tx": "Verkauf mir keinen Hund. Hej hej the Du bist immer so findest niemanden mit dir spielt. Hey be, hier ist für deine Du streich fitterst ihn und gehst mit ihm platzieren. Besser, du kannst ihm richtig erziehen. Holy. Du bist so ein feiner W. Du bist ein guter Junge. Geh ein Leckerli. Er kann Dinge für dich besorgen und ein Haus beschützen. Er ist ebenso gut wie Gold. H es ist so kalt da draußen, so nice und so. Adoptiere ein Wel, wenn man im Sommer besser als den Haken. Und dann schlagen geht. Stell dir vor, du hättest kein Hündchen. Wer würde dir deine Haustür bringen? Ich muss jetzt Freunde … Traum. Ich kann schrein und tum. Ich steig auf jeden Baum. Wo ich bin ist um. Ich mache was ich will. Springerum und sitz nicht. Ich lerne mich auch keine Tag de tren. Heute berichten wir von einem der schönsten und idyllischsten Orte in unserer wunderbaren Region. Schauen Sie sich diese saftigen Wiesen und Weiden an. Unser heute. Beitrag handelt von diesen unglaublichen Bergziegen. Schauen Sie, wie mühelos Sie steil empor klettern, wie anmutig sie die Hufe setzen, wie tapfer sie den Gefahren strzen gegen alle Gesetze der Schwerkraft und wie sie nach Freiheit streben. Geh weiter, kleine … Bergziege in freier Wildbahn begegnen, machen Sie keine plötzlichen Bewegungen. Seien Sie extrem vorsichtig. Sie kann sie angreifen, mit ihren Hufen stampfen, auf sie springen und sogar verfolgen. Und sie versteckt sich im Gewüsch. Heute berichten wir von einem der schönsten und idyllischsten Orte in unserer wunderbaren Region. Schauen Sie sich diese saftigen Wiesen und Weiden an. Klares Quellwasser und eine Vielzahl von natürlichen Futtermitteln. Die Voraussetzung für ein glückliches und wohlgenährtes Leben und es steigert die Milchleistung der Kühe enorm. Ach, was für großartige Kinder ihr … nach Backboard. Volle Kraft voraus. Hey, der Schatz ist für uns gedacht. ihnen nach Leute. Feuer einstellen. Feinde. Bootmann, es ist Zeit, die Segel zu hissen. Matrose, macht die Lein für uns los. Kfern wir ihr Schiff. Halt, keine Bewegung. Hände hoch. Karamba. Ah. Na, ihr Landraten, mal einen Schatz gefunden. Könnt ihr auch etwas haben? Erste Hilfe. Hey, hey, Süße. Stop. Rosi, halt doch an. Du könntest stürzen und dich verletzen oder krank werden. Bleib doch stehen. Sei doch schnell. ist mit deiner Mami. Ah, sie ist völlig außer Kontrolle. Was habe ich dir gesagt, Ros? Du bist … Hurra! Die Jungs haben meinem Rosenbaby geholfen. Genau das meine ich. H Medizin wirkt Wunder. Stimmt's? Bär Per, dein Husten gefällt mir gar nicht. Lass mich mal sehen. Wir kommen in Ziegen. Merkwürdig. Das verstehe ich nicht. Wo ist denn meine Ziege hin? Hier, riech und such. aus. Ruhig, lass das, Jungs. Wo ist meine Ziege? Dann lass uns weitersuchen. Habt ihr vielleicht meine Ziege gesehen? Diese Außerirdischen können nichts als Quatsch machen. Besser, sie hätten mal nach der Ziegel gesucht. а Ah. Oh, seht man, wer da gelandet ist. Sei herzlich gegrüßt an das, planetiger Bruder. Hast du … Der Rettungsschimmer ist am Errinken. Oh, da bist du ja wieder. Nein, leider noch nicht ganz. Wer ist jetzt unser Rettungsschwimmer? Hier. Ja. Nun. Wen rette ich als erstes? H kein Stück vom Himmel. Hokus pokus tralala. Ah, jetzt weiß ich, wie es funktioniert. Ich muss nur fokussiert bleiben. Rumba samba. Cha cha cha. Hopla. Hallo ihr hübschen Täubchen. Was für eine tolle Begrüßung. Sagt hallo zu eurem Mitbewohner. Willkommen, neuer Mitbewohner. Seht euch das an. Da spielt sich einer als Boss auf. Zerstörung Katastrophe. Zu Hilfe. Er dritt durch. Angriff. Der Brombär wurde gestürzt. Ein … die Reiberei. Ein Pap Papagei legt nach Schiffen. Ich re Wie bringen wir dir bloß mal Niern bei? Komm zurück, du wirst da draußen erfrieren. Ariider du Nervensäge wir müssen nach den Papageien sehen. Er könnte in der Kälte erfrieren. Also Rio de Janeiro ist das nicht hier. Nicht erfrieren, nicht erfrieren, nicht erfrieren. Toll, das war's. Wer? Wär, sieh doch dort. Also gut ihr Streunerst mal ordentlich ein. Ich bin hungrig wie ein Wolf. Habt ihr was zu knabbern? Freunde, verzeiht mir. Hört auf mit dem Kack und lasst mich bitte los. Gute Jungs, feine Hüttchen. Ganz brav. Hallo Jungs, habt … das Auto zurückschieben. Jetzt wirst du Brat deine Medizin nehmen. Jetzt wirst du brav deine Medizin nehmen. Jetzt wirst du brav deine Medizin nehmen. Jetzt wirst du brav deine Medizin nehmen. Du b dein nehmen. Du b de nehmen. Du bmen. Hab dich nicht so. Du brauchst deine Medizin. Hey Wolf, deine Medizin. Komm bald wieder. Möchtest du vielleicht? Halt still, dann bist du gleich wieder gesund. Nehme Mascha für ein Fass Honigwein zurück. Hey Patient, anhalten. Ah. Tada! Patient! Komm sofort zurück! Beher, wir bringen dir deine Medizin mit und gleich bekommst du eine gründliche Untersuchung. … ganz einfachen Entspannungstechniken, die bereits innerhalb von 10 Minuten eine wohltuende Wirkung zeigen. Setzen Sie sich bequem in einen Sessel oder legen Sie sich auf Ihr Sofa. Schlagen Sie nicht die Beine übereinander und atmen Sie ganz ruhig. Oder sie gönnen sich eine Tasse herrlichen Kräutertee. Während sie ihn genießen, lassen sie alle belastenden Gedanken wie Wolken vorüberziehen. Sie können sich auch ein warmes Bad bereiten und während Sie darin liegen, machen Sie folgende Atemübung. Atmen Sie bei geschlossenem Mund tief durch die Nase ein, tauchen Sie dann die untere … Ein harter Distanzchuh, aber leider leider geht knapp vorbei. Dann muss ich es noch mal versuchen. Er heb die gegnerische Verteidigung aus. Ich bin sicher, der Bär wird gleich ans Telefon gehen. Super Flanke, der Ball fliegt aufs Tor zu. Jetzt müssen wir wegrennen. Hilf die Latte. Ah. Da bist du ja endlich. So, so, so, so. Warum sind denn alle meine Videos verschwunden? H, dann beginnen wir mal mit der Suche. 1 2 3 4 5 und 6. Vielleicht finde ich sie ja hier oben rechts. Das Mikrofon klicke ich jetzt an und sage Mas und der Bär ist dran. Das war einfach. Und jetzt probiert ihr es mal. Amen.",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.159877800407332,
-  "vocv": 2
+  "src": "auto"
  },
  "mtPt1PV_Dfo": {
   "channel": "Learn German with Anja",
@@ -90950,7 +91578,7 @@
  "XQPdPLgHJTQ": {
   "channel": "Miffy - Deutsch",
   "lang": "de",
-  "checked": "2026-11-25T23:11:29+00:00",
+  "checked": "2026-12-02T06:13:16+00:00",
   "title": "Boris auf dem Eis ⛸️ | Miffy | Ganze Folge",
   "duration": 1081,
   "published": "20260308",
@@ -90968,31 +91596,39 @@
     "Komm. ",
     115,
     121,
-    4.91,
-    16
+    5.71,
+    19
    ],
    [
-    "glück",
-    "Leute bei dem Fest Glück. Glückskiste, Glückskiste, komm her und",
-    746,
-    753,
-    5.24,
-    12
+    "sehen",
+    "du gleich sehen. So habe ich gelernt Schlittschuh zu",
+    251,
+    258,
+    5.69,
+    15
+   ],
+   [
+    "will",
+    "Es tut weh. Ich will nach Hause. Komm",
+    474,
+    481,
+    5.71,
+    14
+   ],
+   [
+    "schnell",
+    "Mit deiner Hilfe bin ich ganz schnell",
+    61,
+    65,
+    5.51,
+    13
    ],
    [
     "danke",
     "Danke, Miffy. Ich kann nach dem ganzen",
     241,
     245,
-    5.64,
-    11
-   ],
-   [
-    "okay",
-    "Okay, dann mach's gut, Boris. Wenn du möchtest, könntest du mir mit",
-    53,
-    61,
-    4.97,
+    4.2,
     11
    ],
    [
@@ -91001,7 +91637,7 @@
     35,
     40,
     4.28,
-    6
+    10
    ],
    [
     "wow",
@@ -91012,19 +91648,11 @@
     5
    ],
    [
-    "fahrrad",
-    "Fahrrad. Gehört es dir? Ja, es ist nagelneu.",
-    367,
-    375,
-    4.48,
-    4
-   ],
-   [
-    "barbara",
-    "Ziemlich gut, aber Barbara ist noch",
-    11,
-    15,
-    4.35,
+    "punkt",
+    "habe. Punkt, Punkt, Punkt. ",
+    780,
+    786,
+    4.64,
     4
    ],
    [
@@ -91044,20 +91672,20 @@
     8
    ],
    [
+    "reparieren",
+    "reparieren. Nein, für mich nicht. Stühle zu",
+    218,
+    224,
+    3.87,
+    5
+   ],
+   [
     "stabil",
     "alles muss stabil sein. Gute Arbeit, die",
     83,
     89,
     4.18,
     4
-   ],
-   [
-    "stühle",
-    "ist viel leichter als Stühle zu",
-    216,
-    220,
-    3.79,
-    3
    ],
    [
     "juhu",
@@ -91076,20 +91704,20 @@
     4
    ],
    [
-    "bitteschön",
-    "Bitteschön, Granti. Oh, danke, Melanie.",
-    1000,
-    1008,
-    3.56,
-    2
+    "arbeit",
+    "alles muss stabil sein. Gute Arbeit, die",
+    83,
+    89,
+    3.16,
+    4
    ],
    [
-    "bergauf",
-    "Bergauf zu fahren ist anstrengend. Bergab ist aber leicht. Los, Schnuffi.",
-    448,
-    459,
-    3.51,
-    2
+    "hause",
+    "Es tut weh. Ich will nach Hause. Komm",
+    474,
+    481,
+    3.56,
+    3
    ],
    [
     "schnuffi",
@@ -91098,6 +91726,14 @@
     388,
     2.06,
     19
+   ],
+   [
+    "glück",
+    "Leute bei dem Fest Glück. Glückskiste, Glückskiste, komm her und",
+    746,
+    753,
+    2.11,
+    12
    ],
    [
     "schlittschuhlaufen",
@@ -91113,18 +91749,26 @@
     247,
     254,
     2.65,
-    5
-   ],
-   [
-    "schlittschuhe",
-    "Meine neuen Schlittschuhe. Die sind sehr schön. Bist du gut im",
-    5,
-    12,
-    2.71,
-    4
+    9
    ]
   ],
   "kx": [
+   [
+    "muss",
+    "alles muss stabil sein. Gute Arbeit, die",
+    83,
+    89,
+    5.78,
+    11
+   ],
+   [
+    "okay",
+    "Okay, dann mach's gut, Boris. Wenn du möchtest, könntest du mir mit",
+    53,
+    61,
+    4.97,
+    11
+   ],
    [
     "wirklich",
     "Ich meine, wenn du wirklich willst.",
@@ -91142,6 +91786,46 @@
     9
    ],
    [
+    "tut",
+    "Tut mir leid, Miffy. Barbara ist",
+    46,
+    50,
+    5.58,
+    9
+   ],
+   [
+    "schön",
+    "Die sind sehr schön. Bist du gut im",
+    7,
+    12,
+    5.52,
+    9
+   ],
+   [
+    "bitte",
+    "Bitte. Ich meine, wenn du wirklich willst.",
+    70,
+    80,
+    4.51,
+    4
+   ],
+   [
+    "fahrrad",
+    "Fahrrad. Gehört es dir? Ja, es ist nagelneu.",
+    367,
+    375,
+    4.48,
+    4
+   ],
+   [
+    "barbara",
+    "Ziemlich gut, aber Barbara ist noch",
+    11,
+    15,
+    4.35,
+    4
+   ],
+   [
     "lecker",
     "Lecker. Oh, darf Schnuffi auch ein bisschen",
     705,
@@ -91150,11 +91834,43 @@
     4
    ],
    [
-    "solltest",
-    "Vielleicht solltest du dann versuchen, etwas Langes und Spitzes zu erfühlen.",
-    783,
-    795,
-    4.73,
+    "weh",
+    "Es tut weh. Ich will nach Hause. Komm",
+    474,
+    481,
+    4.53,
+    3
+   ],
+   [
+    "bestimmt",
+    "Sie geht bestimmt gerne an einem anderen",
+    50,
+    53,
+    4.38,
+    3
+   ],
+   [
+    "beigebracht",
+    "Oh, ja. So wie Boris mir beigebracht",
+    176,
+    184,
+    3.75,
+    3
+   ],
+   [
+    "spitz",
+    "Gute Idee. Mal sehen. Lang und spitz.",
+    788,
+    796,
+    3.64,
+    3
+   ],
+   [
+    "schleife",
+    "Uh, das ist aber eine schöne Schleife.",
+    852,
+    858,
+    3.63,
     3
    ],
    [
@@ -91166,11 +91882,59 @@
     2
    ],
    [
-    "fahr",
-    "Fahr einfach mit Schnuffi, Miffy. Komm schon, Schnuffi.",
-    592,
-    605,
-    4.14,
+    "gemalt",
+    "seit ich einen Hund mit Punkten gemalt",
+    778,
+    784,
+    4.11,
+    2
+   ],
+   [
+    "hab's",
+    "Jetzt nicht mehr. Ich hab's ihm",
+    313,
+    316,
+    4.07,
+    2
+   ],
+   [
+    "bitteschön",
+    "Bitteschön, Granti. Oh, danke, Melanie.",
+    1000,
+    1008,
+    3.56,
+    2
+   ],
+   [
+    "bergauf",
+    "Bergauf zu fahren ist anstrengend. Bergab ist aber leicht. Los, Schnuffi.",
+    448,
+    459,
+    3.51,
+    2
+   ],
+   [
+    "hunger",
+    "Aber ich habe keinen Hunger und ich",
+    805,
+    810,
+    3.45,
+    2
+   ],
+   [
+    "stift",
+    "Na ja, das ist ein sehr schöner Stift.",
+    921,
+    927,
+    3.42,
+    2
+   ],
+   [
+    "ball",
+    "Oh, ich habe zu Hause schon einen Ball.",
+    1062,
+    1069,
+    3.12,
     2
    ],
    [
@@ -91182,12 +91946,12 @@
     2
    ],
    [
-    "bergab",
-    "Bergab ist aber leicht. Los, Schnuffi.",
-    451,
-    459,
-    3.58,
-    1
+    "spass",
+    "",
+    0,
+    0,
+    2.84,
+    6
    ],
    [
     "hinfallen",
@@ -91195,6 +91959,14 @@
     243,
     248,
     2.63,
+    4
+   ],
+   [
+    "buntstift",
+    "Einen neuen Buntstift. Meiner ist leer,",
+    776,
+    781,
+    2.2,
     3
    ],
    [
@@ -91204,14 +91976,29 @@
     274,
     2.95,
     2
+   ],
+   [
+    "abstossen",
+    "",
+    0,
+    0,
+    2.9,
+    2
+   ],
+   [
+    "möhre",
+    "Nein, dafür ist die Möhre lecker.",
+    801,
+    807,
+    2.87,
+    2
    ]
   ],
+  "kxv": 2,
   "tx": "Hallo Miffy, was hast du denn da? Meine neuen Schlittschuhe. Die sind sehr schön. Bist du gut im Schlittschuhlaufen? Ziemlich gut, aber Barbara ist noch besser. Sie hat versprochen mit mir Schlittschuhlaufen zu gehen, wenn ich meine neuen Schlittschuhe habe. Hi Boris. Hallo Miffy. Was baust du da? Ich repariere nur den Stuhl. Bin fast fertig. Ist Barbara hier? Sie hat gesagt, wenn ich meine neuen Schlittschuhe habe, zeigt sie mir, wie man Pirouetten dreht. Tut mir leid, Miffy. Barbara ist einkaufen. Oh. Sie geht bestimmt gerne an einem anderen Tag mit dir. Ah. Okay, dann mach's gut, Boris. … den Stuhl repariert, also gehen wir jetzt Schlittschuhlaufen. Super. Komm. Juhu. Schlittschuhlaufen macht so viel Spaß. Juhu. Ich komme. Bin gleich da. Ich prüfe nur noch schnell, ob ich meine Schlittschuhe richtig anhabe. Ich finde alles sieht richtig aus. Komm, Boris, hier lang. Juhu. Okay, los geht's. Boris, was ist passiert? Oh, tut mir leid, Miffy. Ich kann nicht Schlittschuhlaufen. Oh, komm, ich helf dir hoch. Juhu. Miffy, ist das nicht schade, dass Boris so traurig aussieht, während du so viel Spaß hast? Ja, das ist schade, dass Boris nicht Schlittschuhlaufen kann. Na ja, du bist … mir leid, Miffy. Ich glaube, ich werde das nie lernen. ist viel leichter als Stühle zu reparieren. Nein, für mich nicht. Stühle zu reparieren ist für mich leichter. Oh, Stühle. Ich weiß, wie du Schlittschuhlaufen lernen kannst. Also, man muss die Knie beugen, einen Fuß nach vorne setzen und sich dann abstoßen. Ah! Ja, bitte. Danke, Miffy. Ich kann nach dem ganzen Hinfallen wirklich eine Pause gebrauchen. Der ist nicht zum drauf sitzen. Du sollst damit Schlittschuh laufen. Wie meinst du das? du gleich sehen. So habe ich gelernt Schlittschuh zu laufen. Nun, du musst zuallererst bereit sein. … Wow, das ist toll. Ja. Jetzt macht mir Schlittschuh laufen viel Spaß. Danke, Miffy. Und dank dieses Stuhls. Los, Boris. Zeig Barbara mal, was du kannst. Danke, Miffy. Danke, Stuhl. Gern geschehen, Boris. Jetzt, wo du bequem sitzt, kannst du mir ja bei meiner Aufführung zusehen. Ja, sehr gut. Gut gemacht, Miffy. Hallo, Miffy. Was für ein schönes Fahrrad. Gehört es dir? Ja, es ist nagelneu. Ich habe es zum Geburtstag bekommen. Es ist sogar schneller als mein alter Roller. Und es ist auch schneller als Schnuffi. Na sowas. Das würde ich gerne sehen. Ich zeig's dir. Miffy? Ich musste … und habe mich am Ohr verletzt. Du Arme. Lass mich mal sehen. Ich habe mein Fahrrad vergessen. Ich habe es unten am Berg gelassen. Du armes Häschen. Keine Sorge Miffy, ich hole es für dich. Und wir sehen mal, was wir tun können, damit es deinem Ohr besser geht. Komm, komm mit. Gut, dass du deinen Helm aufhattest, sonst hättest du dir wirklich weh getan. Aber ich habe mir weh getan. So. Wie ist das? Viel besser, danke. Ich habe das Fahrrad geholt. Es steht draußen im Garten. Danke Papa, aber ich will nicht mehr darauf fahren. Wirklich Miffy? Warum nicht? Ich will nie wieder Fahrrad … schon, Schnuffi. Ich möchte nicht um die Wette fahren, Schnuffi. Ich will nicht noch einmal hinfallen. Oh, nein! Hört sich an, als bräuchte Schnuffi Hilfe. Dann fahr lieber schnell runter und finde sie. Aber ich will nicht zu schnell fahren und wieder hinfallen. Oh! Immer mit der Ruhe und die Hände auf den Bremsen behalten. Okay. Schnuffi? Oh, Schnuffi! Schon gut, ich kümmere mich darum. Das war ein fieser Stachel. Ich glaube, du brauchst ein Pflaster, Schnuffi. Wir sollten besser so schnell wie möglich nach Hause. Oh, keine Sorge, Schnuffi. Ich gehe mit dir. Brave Schnuffi, genauso. Komm! … Viele Dinge. Heute ist Schulfest und bei meiner Glückskiste dürfen alle Preise erfühlen. ja aufregend. Hoffentlich haben viele Leute bei dem Fest Glück. Glückskiste, Glückskiste, komm her und spiel. Auch ein Preis für dich habe ich sicherlich. Zu gewinnen gibt es viel. Hallo, Miffy. Wow, eine Glückskiste. Darf ich es versuchen? Na klar. Ohne schummeln. Was würdest du denn gerne finden? Einen neuen Buntstift. Meiner ist leer, seit ich einen Hund mit Punkten gemalt habe. Punkt, Punkt, Punkt. Vielleicht solltest du dann versuchen, etwas Langes und Spitzes zu erfühlen. Gute Idee. Mal sehen. Lang … was zu essen finden. Hm. Das ist ein Buch. Hm, das fühlt sich an wie ein Kamm. Beides kann ich nicht essen. Es sei denn, du bist wirklich hungrig. Hm, das fühlt sich schön weich an. Oh. Uh, das ist aber eine schöne Schleife. Ja, schon. Aber ich glaube, die steht mir nicht. Hm, vielleicht solltest du sie anprobieren. Mal sehen. Wie sehe ich aus? Du hattest recht. Sie steht dir wirklich nicht. Nein, ich trage keine Schleifen und essen kann ich sie auch nicht. Aber egal, ich hatte trotzdem Spaß. Oh. Ich suche mal was zu essen. Bis später, Miffy. Bis später, Dan. Oh nein, meine Glückskiste … vielleicht, aber ich habe schon so viele Buntstifte. Ich brauche keine neuen. Hier, leg ihn zurück in die Kiste. Vielleicht zieht ihn beim nächsten Mal jemand, der ihn wirklich haben will. Bis später, Miffy. Bis dann, Melanie. Ah. Wenn doch nur Granti diesen Stift gezogen hätte, das wäre Glück gewesen. Oh, warte mal. Ich hab's. Ich weiß, wie alle Glück haben können. Melanie, warte. Melanie. Hm? Komm mit. Oh. Hm. Komm mit, Den. Hm? Was ist denn los? Da lang. Oh. Granti. Oh. Komm mit, Granti. Oh. Okay. Also, keiner von euch hatte viel Glück bei meiner Glückskiste. Stimmt. Aber ich weiß, wie … Ja, stimmt. Sieh mal an. Dann war es ja wirklich eine Glückskiste. Sie hat nur Glück gebracht, weil Miffy so schlau ist. Ja. Und ich habe Glück Freunde wie euch zu haben. Oh. Bis bald, Miffy. Bis bald, Dave. Bis später. Bis dann, Melanie. Miffy. Bis dann, Granny. Sieht aus, als hättest du jetzt doch noch Glück. Vielleicht solltest du die Glückskiste selbst ausprobieren. Hm, gute Idee. Okay. Hm. Ähm. Oh, ich habe zu Hause schon einen Ball. Vielleicht habe ich doch kein Glück. Ich weiß nicht. Du findest bestimmt jemanden, dem du den Ball geben kannst. Schnuffi. Heute ist dein Glückstag. Ah.",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.11741293532338308,
-  "vocv": 2
+  "src": "auto"
  },
  "cqra9rfMXtQ": {
   "channel": "Daily Deutsch",
@@ -92091,7 +92878,7 @@
  "ElqpN_BVN4Q": {
   "channel": "Easy German",
   "lang": "de",
-  "checked": "2026-11-26T05:26:28+00:00",
+  "checked": "2026-12-02T06:44:39+00:00",
   "title": "Exploring a typical German Shop (A2 | for Advanced Beginners)",
   "duration": 1024,
   "published": "20260506",
@@ -92105,6 +92892,22 @@
   "tokens": 1720,
   "kw": [
    [
+    "gibt",
+    "gibt es solche Geschäfte gar nicht, denn",
+    19,
+    25,
+    5.6,
+    22
+   ],
+   [
+    "kaufe",
+    "was ich mir normalerweise kaufe. Zum Beispiel das hier.",
+    106,
+    117,
+    5.14,
+    9
+   ],
+   [
     "eigentlich",
     "Janosch, was ist das eigentlich für eine",
     77,
@@ -92113,44 +92916,28 @@
     8
    ],
    [
-    "heisst",
-    "",
-    0,
-    0,
-    5.48,
+    "wollen",
+    "Wollen wir einen Einkaufskorb, einen großen Einkaufskorb mit Rollen",
+    59,
+    69,
+    5.71,
     7
    ],
    [
-    "könnt",
-    "ist eine Deutsch Lern App. Könnt ihr",
-    472,
-    478,
-    4.84,
+    "benutze",
+    "Sehr wenig, also ich benutze ein gutes",
+    273,
+    279,
+    4.67,
+    16
+   ],
+   [
+    "guck",
+    "man bekommt weniger. Guck mal, dieses",
+    333,
+    340,
+    4.48,
     7
-   ],
-   [
-    "hast",
-    "etwas, was du nicht erwartet hast, das",
-    46,
-    53,
-    5.75,
-    6
-   ],
-   [
-    "echten",
-    "gerne Deutsch mit echten Menschen in",
-    456,
-    463,
-    4.51,
-    5
-   ],
-   [
-    "medikamente",
-    "Medikamente und hier im Budni gibt es sogar",
-    33,
-    40,
-    4.26,
-    5
    ],
    [
     "app",
@@ -92161,20 +92948,12 @@
     4
    ],
    [
-    "benutzen",
-    "Und das war es, aber die Leute benutzen",
-    278,
-    283,
-    4.67,
+    "eure",
+    "und dadurch eure Aussprache trainieren. Probiert das mal aus. Ladet Seedlang",
+    510,
+    518,
+    4.65,
     4
-   ],
-   [
-    "benutze",
-    "Sehr wenig, also ich benutze ein gutes",
-    273,
-    279,
-    4.01,
-    7
    ],
    [
     "ähm",
@@ -92185,11 +92964,19 @@
     5
    ],
    [
-    "kaufe",
-    "was ich mir normalerweise kaufe. Zum Beispiel das hier.",
-    106,
-    117,
-    4.14,
+    "medikamente",
+    "Medikamente und hier im Budni gibt es sogar",
+    33,
+    40,
+    3.77,
+    5
+   ],
+   [
+    "supermarkt",
+    "Mischung aus Apotheke und Supermarkt. Es",
+    24,
+    31,
+    4.17,
     4
    ],
    [
@@ -92225,11 +93012,11 @@
     4
    ],
    [
-    "schwamm",
-    "Schwamm. Tuchschwamm. Das ist ein Tuchschwamm.",
-    641,
-    647,
-    3.59,
+    "hause",
+    "Hause, aber es ist für alles gut.",
+    676,
+    683,
+    3.56,
     3
    ],
    [
@@ -92246,7 +93033,15 @@
     5,
     13,
     2.72,
-    9
+    11
+   ],
+   [
+    "creme",
+    "und dann damit creme ich mich ein.",
+    241,
+    248,
+    2.25,
+    4
    ],
    [
     "brüchig",
@@ -92255,32 +93050,80 @@
     161,
     2.95,
     2
-   ],
-   [
-    "händewaschen",
-    "Duschen oder zum Händewaschen? Zum Duschen. Zum Händewaschen.",
-    200,
-    211,
-    2.68,
-    2
    ]
   ],
   "kx": [
    [
-    "euch",
-    "und ihr könnt auch euch selbst aufnehmen",
-    506,
-    513,
-    5.71,
-    6
+    "weiss",
+    "",
+    0,
+    0,
+    5.55,
+    7
+   ],
+   [
+    "echten",
+    "gerne Deutsch mit echten Menschen in",
+    456,
+    463,
+    5.34,
+    7
    ],
    [
     "sachen",
     "tausenden von Sachen. In anderen Ländern",
     15,
     23,
-    5.09,
+    5.24,
+    7
+   ],
+   [
+    "heisst",
+    "",
+    0,
+    0,
+    4.83,
+    7
+   ],
+   [
+    "gehen",
+    "Janosch, heute gehen wir in einer meiner",
+    0,
+    6,
+    5.65,
     6
+   ],
+   [
+    "finde",
+    "finde ich das super. Aber natürlich ist",
+    317,
+    324,
+    5.6,
+    6
+   ],
+   [
+    "danke",
+    "Danke. Wir fangen an in der",
+    93,
+    99,
+    4.2,
+    4
+   ],
+   [
+    "reise",
+    "wir die Reise- und Probiergrößen. Das heißt, hier gibt es Shampoos.",
+    302,
+    314,
+    4.68,
+    3
+   ],
+   [
+    "aufgenommen",
+    "und jeder Satz wurden aufgenommen von",
+    485,
+    490,
+    4.51,
+    3
    ],
    [
     "mini",
@@ -92291,19 +93134,27 @@
     3
    ],
    [
-    "guck",
-    "man bekommt weniger. Guck mal, dieses",
-    333,
-    340,
-    4.37,
+    "schwamm",
+    "Schwamm. Tuchschwamm. Das ist ein Tuchschwamm.",
+    641,
+    647,
+    4.38,
     3
    ],
    [
-    "supermarkt",
-    "Mischung aus Apotheke und Supermarkt. Es",
-    24,
-    31,
-    4.17,
+    "eingekauft",
+    "wir haben eingekauft. Unsere Rucksäcke sind voll. Wir fahren",
+    979,
+    990,
+    4.33,
+    3
+   ],
+   [
+    "gepflegt",
+    "Heute wird viel gepflegt, ein schwieriges Wort, aber man kann alles",
+    263,
+    274,
+    4.1,
     3
    ],
    [
@@ -92315,11 +93166,51 @@
     3
    ],
    [
+    "nägel",
+    "Nägel äh,",
+    141,
+    146,
+    3.97,
+    3
+   ],
+   [
+    "regal",
+    "Keine Zeit. Dieses Regal gibt es so",
+    293,
+    300,
+    3.88,
+    3
+   ],
+   [
+    "store",
+    "Store oder im App Store von Apple nach",
+    517,
+    523,
+    4.04,
+    2
+   ],
+   [
+    "binden",
+    "Das sind Slipeinlagen oder Binden. Binden, ja. Was gibt's noch?",
+    425,
+    434,
+    4.02,
+    2
+   ],
+   [
     "besen",
     "Was ist das? Besen. Der Besen.",
     693,
     702,
     3.49,
+    3
+   ],
+   [
+    "shampoo",
+    "Shampoo. Und das war es, aber die Leute benutzen",
+    276,
+    283,
+    3.43,
     3
    ],
    [
@@ -92331,11 +93222,67 @@
     3
    ],
    [
+    "deo",
+    "ein Deo, ein Deo Spray. Spray, ein",
+    230,
+    237,
+    3.49,
+    2
+   ],
+   [
+    "drogerie",
+    "Drogerie? Ähm, das weiß ich nicht. Ich vermute von",
+    811,
+    819,
+    3.26,
+    2
+   ],
+   [
+    "seife",
+    "Ähm, die Seife ist sehr wichtig. Zum",
+    198,
+    204,
+    3.12,
+    2
+   ],
+   [
+    "haarspray",
+    "benutzen oder Haarspray, was machst du?",
+    290,
+    297,
+    2.8,
+    2
+   ],
+   [
+    "händewaschen",
+    "Duschen oder zum Händewaschen? Zum Duschen. Zum Händewaschen.",
+    200,
+    211,
+    2.68,
+    2
+   ],
+   [
     "einkaufskorb",
     "Wollen wir einen Einkaufskorb, einen großen Einkaufskorb mit Rollen",
     59,
     69,
     2.52,
+    2
+   ],
+   [
+    "scherben",
+    "die Scherben besen. will Die Scherben",
+    721,
+    730,
+    2.52,
+    2
+   ],
+   [
+    "spray",
+    "ein Deo, ein Deo Spray. Spray, ein",
+    230,
+    237,
+    2.24,
     2
    ],
    [
@@ -92347,12 +93294,11 @@
     2
    ]
   ],
-  "voc": 0.14057507987220447,
+  "kxv": 2,
   "tx": "Janosch, heute gehen wir in einer meiner Lieblingsgeschäfte. Wir gehen heute in einen Drogeriemarkt. Janosch, was ist ein Drogeriemarkt? Drogeriemarkt ist ein Markt mit tausenden von Sachen. In anderen Ländern gibt es solche Geschäfte gar nicht, denn ein Drogeriemarkt ist ein bisschen eine Mischung aus Apotheke und Supermarkt. Es gibt Hygieneprodukte, es gibt Kosmetik, es gibt leichte Medikamente und hier im Budni gibt es sogar Lebensmittel, Janosch. Ja, toll. Bist du schon aufgeregt? Absolut, weil es gibt auch Überraschungen. Also, du findest immer etwas, was du nicht erwartet hast, das zu … Janosch, gehst du oft in die Kosmetikabteilung? Eigentlich nie. Dann hast du heute die Chance zu sehen, was ich mir normalerweise kaufe. Zum Beispiel das hier. Was ist das? Ähm, irgendeine, keine Ahnung, ein Pinsel wahrscheinlich. Das ist ein Mascara, mein Lieblingsmascara. You. Wenn du mal für mich einkaufen musst, weißt du jetzt Bescheid. Mhm. Mach ich nie. Janosch, wollen wir dir einen Nagellack kaufen? Ja, es gibt einen Nagellack, der eigentlich nur so zum Verstärkung der Nägel äh, ist und den habe ich schon benutzt tatsächlich, weil meine Nägel sind ziemlich brüchig und deshalb … Ja. Mhm. Und das ist aber ganz besonders. Als wir durch Australien und Neuseeland gereist sind, hat es mir total gefehlt. Und zwar das andere ist, also, was hier anders ist, ist, dass das in Flüssigkeit drin ist und das Es ein Deo, ein Deo Spray. Spray, ein siehst du? Lass das doch mal. Und es ist fantastisch und dann damit creme ich mich ein. Janosch ist ein Fan von Creme. Jeden Tag nach dem Duschen cremt er sich überall ein und oft verlässt er noch mit Creme im Gesicht das Haus. Weiter geht's mit der Haarpflege. Heute wird viel gepflegt, ein schwieriges Wort, aber man kann alles … verreise, finde ich das super. Aber natürlich ist das eigentlich nicht gut für die Umwelt, viel zu viel Verpackung. Und es ist auch nicht gut für den Geldbeutel, denn diese Produkte kosten mehr. Also man bekommt weniger. Guck mal, dieses Mini-Shampoo kostet 1,16 Euro. Für 2 Euro kriegst du schon eine große Packung. Ja. Aber ich kaufe jetzt ein für die nächste Reise. Super. Eine sehr populäre Abteilung in deutschen Drogeriemärkten ist die Babyabteilung. Hier gibt es Windeln, Babynahrung und alles, was man für kleine Kinder braucht. Janosch, jetzt möchte ich dich in die Welt der … und dann sammelt das das Blut und dann schüttet man das weg. Ja, du guckst. Frauen und andere Menschen müssen sich mit sowas beschäftigen. Mhm, danke. Wenn ihr unsere Videos guckt, dann lernt ihr wahrscheinlich gerne Deutsch mit echten Menschen in echten Situationen. Es gibt ja mittlerweile immer mehr KI generierten Content, aber wir produzieren noch echte Sachen, Janosch. Und genauso ist es bei unserer Partner App Seedlang. Seedlang ist eine Deutsch Lern App. Könnt ihr einfach auf euer Handy herunterladen und dann ganz interaktiv mit echten Muttersprachlerinnen lernen. Das Besondere bei … Play Store oder im App Store von Apple nach Seedlang suchen und zack, lernt ihr interaktiv auf eurem Handy mit echten Muttersprachlern. Jetzt sind wir in Janoschs Lieblingsabteilung, Schreibwaren. Es gibt eigentlich in Deutschland auch Schreibwarengeschäfte, aber in vielen Supermärkten und auch Drogeriemärkten gibt es so ein kleines Regal. Ja. Hier ein großes. Janosch, was Ja, aber es interessiert mir mich hier eigentlich gar nicht, bis auf zwei Sachen, weil die anderen Sachen gucke ich mir in diesen Geschäften, die du gerade erwähnt hast. Langsam sprechen. Entschuldigung. Aber zwei Sachen … Ja, immer. Janosch, jetzt sind wir bei den Putzmitteln oder wie es hier heißt, Putzhelfer. Du und ich, wir mögen gerne Putzprodukte. Ja. Und jetzt zeigen wir euch das Wichtigste. Janosch, was ist das? Ähm, weiß ich nicht und ich benutze das nicht. Was ist denn das? Ein Schwamm. Tuchschwamm. Das ist ein Tuchschwamm. Ein Schwamm ist das hier. Ein Schwamm. Ja. Wobei ich Dann Oh, ich benutze die. Gibt es ein Schwammtuch. Die hasse ich, die benutze Oder einen Tuchschwamm. Diese Sache schon hasse ich. Ah, das ist super. Guck mal, ein Schwammtuch, ein Tuchschwamm. Ja. Dann gibt es … das nicht kommen. Fusselbürste. Guck mal Janosch, das willst du immer haben. Das ist eine sogenannte Fusselbürste. Geil. Nein. So, einmal sauber gemacht, jetzt kommt die wieder ins Regal. Ich kaufe uns einen neuen Badreiniger. Es gibt ähm auch Essigreiniger. Der ist besonders gut für hartnäckigen Dreck, beseitigt Seifenreste, Kalk und Wasserflecken. Ja. Das ist mein Lieblingsputzmittel, das benutze ich für alles. Ich auch. Der Glasreiniger. Ja. Man kann damit auch Holztische reinigen. Absolut, reinigt alles. Wenn man nicht weiß, welchen Reiniger man braucht, dann nimmt man einfach den … verkauft hat. Es gibt aber einen wichtigen Unterschied zwischen Apotheke und Drogerie. In der Apotheke gibt es verschreibungspflichtige Medikamente und auch apothekenpflichtige Medikamente. Das ist in Deutschland sehr streng geregelt. Ja. Viele Medikamente darf man nur in der Apotheke kaufen, z.B. Schmerzmittel. Ja. Gibt es nicht im Supermarkt in Deutschland. Was gibt es denn in einem Supermarkt oder in einem Drogeriemarkt? Ein paar Beispiele. Hals- und Rachentee benutze ich gerne, wenn ich Halsschmerzen habe. Ja. Dann Melatonin kann man benutzen zum Einschlafen oder z.B. … Kundenkarte von Budni? Nein. Das macht dann 194,97 194 Euro, zapperlot. Einmal mit Karte, bitte. Ja. Jetzt sind Janosch und ich pleite. So, wir haben eingekauft. Unsere Rucksäcke sind voll. Wir fahren jetzt nach Hause und vorher wollen wir noch von euch wissen, habt ihr schon mal in einem deutschen Drogeriemarkt eingekauft? Was gefällt euch dort? Was gefällt euch vielleicht nicht? Eure Fragen und Kommentare könnt ihr wie immer unter die Episode schreiben und wir bedanken uns bei Budni. Danke, dass wir heute bei euch filmen durften. Danke und tschüss, ihr Leute. Tschüss, ihr Leute. Bis bald.",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "vocv": 2
+  "src": "auto"
  },
  "CqYuO7o1ZA4": {
   "channel": "Deutsch mit Rieke",
@@ -94953,7 +95899,7 @@
  "LqvpX1AlX0g": {
   "channel": "Chill German",
   "lang": "de",
-  "checked": "2026-11-26T03:05:32+00:00",
+  "checked": "2026-12-02T06:47:34+00:00",
   "title": "Ein Gespräch auf Deutsch / B1-B2 Intermediate German Comprehensible Input",
   "duration": 766,
   "published": "20260125",
@@ -94972,7 +95918,23 @@
     97,
     106,
     5.2,
-    14
+    17
+   ],
+   [
+    "unsere",
+    "auf unsere Wäsche. Genau, wir warten auf unsere Wäsche.",
+    9,
+    19,
+    5.43,
+    12
+   ],
+   [
+    "video",
+    "anderes Video, ein A1 Video. Hoffentlich mal gucken, wie gut ich",
+    25,
+    35,
+    5.13,
+    11
    ],
    [
     "lange",
@@ -94983,22 +95945,6 @@
     10
    ],
    [
-    "unsere",
-    "auf unsere Wäsche. Genau, wir warten auf unsere Wäsche.",
-    9,
-    19,
-    5.63,
-    9
-   ],
-   [
-    "natürlich",
-    "deswegen natürlich hatte ich auch sehr",
-    190,
-    194,
-    5.62,
-    8
-   ],
-   [
     "gefahren",
     "lange nicht mehr gefahren, dass ich mir das nicht mehr so 100%",
     137,
@@ -95007,28 +95953,36 @@
     9
    ],
    [
-    "angekommen",
-    "angekommen sind? Keine Ahnung.",
-    269,
-    278,
-    4.51,
-    4
-   ],
-   [
-    "fahrt",
-    "Also, mir persönlich hat die Fahrt sehr,",
-    421,
-    428,
-    4.71,
-    3
-   ],
-   [
     "krank",
     "sonst was, aber ich bin krank geworden.",
     324,
     330,
     4.69,
+    4
+   ],
+   [
+    "nächsten",
+    "nächsten Zukunft auch so bleibt, dass",
+    696,
+    703,
+    4.55,
     3
+   ],
+   [
+    "vertrauen",
+    "hatte 100% Vertrauen in Palina. Am 30. Dezember hat das Ganze dann",
+    197,
+    208,
+    4.79,
+    2
+   ],
+   [
+    "angekommen",
+    "angekommen sind? Keine Ahnung.",
+    269,
+    278,
+    4.09,
+    4
    ],
    [
     "wäsche",
@@ -95047,20 +96001,12 @@
     3
    ],
    [
-    "unheimlich",
-    "sich unheimlich toll an, diese Unterstützung von euch zu bekommen. Wir",
-    371,
-    380,
-    4.02,
-    2
-   ],
-   [
-    "süssigkeiten",
-    "",
-    0,
-    0,
-    3.87,
-    2
+    "podcasts",
+    "wären, um äh ein paar Podcasts zu hören.",
+    450,
+    457,
+    4.07,
+    3
    ],
    [
     "picasso",
@@ -95068,15 +96014,7 @@
     519,
     527,
     3.54,
-    3
-   ],
-   [
-    "gestresst",
-    "gestresst. Ich hatte sehr viel Angst, weil meine",
-    164,
-    173,
-    3.37,
-    3
+    4
    ],
    [
     "autofahren",
@@ -95092,6 +96030,14 @@
     238,
     245,
     3.45,
+    2
+   ],
+   [
+    "jam",
+    "Mein Name ist Jam und ich spreche",
+    63,
+    72,
+    3.4,
     2
    ],
    [
@@ -95111,6 +96057,232 @@
     6
    ],
    [
+    "gestresst",
+    "gestresst. Ich hatte sehr viel Angst, weil meine",
+    164,
+    173,
+    2.95,
+    3
+   ],
+   [
+    "spass",
+    "",
+    0,
+    0,
+    2.84,
+    3
+   ]
+  ],
+  "kx": [
+   [
+    "ersten",
+    "und verbringen so unsere unseren ersten",
+    80,
+    88,
+    5.76,
+    9
+   ],
+   [
+    "natürlich",
+    "deswegen natürlich hatte ich auch sehr",
+    190,
+    194,
+    5.62,
+    8
+   ],
+   [
+    "auto",
+    "Distanz zusammen mit dem Auto zu fahren.",
+    97,
+    106,
+    5.3,
+    8
+   ],
+   [
+    "bisschen",
+    "Ich hat ein bisschen österreicher Akzent",
+    15,
+    23,
+    5.23,
+    7
+   ],
+   [
+    "ging",
+    "Aber dann am 30. ging es dann los und",
+    221,
+    228,
+    5.65,
+    6
+   ],
+   [
+    "gehört",
+    "gehört, aber wir haben uns dann schnell",
+    442,
+    447,
+    5.09,
+    6
+   ],
+   [
+    "künstler",
+    "Figuren ging, also bekannte äh Künstler,",
+    471,
+    478,
+    4.78,
+    2
+   ],
+   [
+    "hoffentlich",
+    "Hoffentlich mal gucken, wie gut ich",
+    29,
+    35,
+    4.74,
+    2
+   ],
+   [
+    "kommentare",
+    "unheimlich, wenn ihr Kommentare schreibt, diese Videos liked oder teilt",
+    403,
+    411,
+    4.71,
+    2
+   ],
+   [
+    "möchte",
+    "möchte. Also, ich habe schon Erfahrung",
+    175,
+    180,
+    4.7,
+    2
+   ],
+   [
+    "extra",
+    "Patreon ein zusätzliches extra Video pro",
+    387,
+    394,
+    4.68,
+    2
+   ],
+   [
+    "gereist",
+    "ganz viel gereist. Wir sind durch ganz",
+    576,
+    585,
+    4.68,
+    2
+   ],
+   [
+    "überrascht",
+    "war ich doch sehr überrascht, wie sehr",
+    541,
+    547,
+    4.06,
+    2
+   ],
+   [
+    "unheimlich",
+    "sich unheimlich toll an, diese Unterstützung von euch zu bekommen. Wir",
+    371,
+    380,
+    4.02,
+    2
+   ],
+   [
+    "süssigkeiten",
+    "",
+    0,
+    0,
+    3.87,
+    2
+   ],
+   [
+    "führerschein",
+    "Führerschein gemacht? M ich habe meinen Förschein vor etwas",
+    111,
+    120,
+    4.19,
+    1
+   ],
+   [
+    "theoretisch",
+    "Und ja, äh theoretisch kann ich auch",
+    130,
+    138,
+    4.18,
+    1
+   ],
+   [
+    "unendlich",
+    "Also mein Vater kann auch unendlich viel",
+    653,
+    659,
+    4.17,
+    1
+   ],
+   [
+    "losfahren",
+    "losfahren, sowohl damit wir mehr Zeit haben und",
+    252,
+    261,
+    3.23,
+    2
+   ],
+   [
+    "fahrerin",
+    "Fahrerin und",
+    147,
+    154,
+    3.21,
+    2
+   ],
+   [
+    "durchgehalten",
+    "das durchgehalten hat. äh nicht schlecht.",
+    648,
+    656,
+    3.58,
+    1
+   ],
+   [
+    "sinn",
+    "problemlos gemacht. Das war keinen Sinn,",
+    667,
+    672,
+    3.56,
+    1
+   ],
+   [
+    "kunstgeschichte",
+    "nicht viel Erfahrung mit Kunstgeschichte haben, über kunsthistorische Figuren",
+    509,
+    518,
+    3.55,
+    1
+   ],
+   [
+    "navi",
+    "Unser Navi hat gesagt, dass es ungefähr",
+    274,
+    281,
+    3.55,
+    1
+   ],
+   [
+    "eltern",
+    "Eltern so gestresst waren, dass ich zum",
+    168,
+    176,
+    2.53,
+    3
+   ],
+   [
+    "roadtrip",
+    "Roadtrip. Ich bin mit meiner Familie",
+    620,
+    627,
+    2.78,
+    2
+   ],
+   [
     "patreon",
     "Patreon Subscriberin zu danken. Es fühlt",
     368,
@@ -95125,101 +96297,34 @@
     478,
     2.54,
     2
-   ]
-  ],
-  "kx": [
-   [
-    "auto",
-    "Distanz zusammen mit dem Auto zu fahren.",
-    97,
-    106,
-    5.3,
-    8
    ],
    [
-    "video",
-    "anderes Video, ein A1 Video. Hoffentlich mal gucken, wie gut ich",
-    25,
-    35,
-    5.13,
-    8
-   ],
-   [
-    "vertrauen",
-    "hatte 100% Vertrauen in Palina. Am 30. Dezember hat das Ganze dann",
-    197,
-    208,
-    4.79,
-    2
-   ],
-   [
-    "künstler",
-    "Figuren ging, also bekannte äh Künstler,",
-    471,
-    478,
-    4.78,
-    2
-   ],
-   [
-    "gereist",
-    "ganz viel gereist. Wir sind durch ganz",
-    576,
-    585,
-    3.62,
-    2
-   ],
-   [
-    "führerschein",
-    "Führerschein gemacht? M ich habe meinen Förschein vor etwas",
-    111,
-    120,
-    4.19,
+    "transkripte",
+    "Monat bieten. sowie Transkripte für alle",
+    390,
+    398,
+    2.73,
     1
    ],
    [
-    "podcasts",
-    "wären, um äh ein paar Podcasts zu hören.",
-    450,
-    457,
-    3.41,
-    2
-   ],
-   [
-    "jam",
-    "Mein Name ist Jam und ich spreche",
-    63,
-    72,
-    3.4,
-    2
-   ],
-   [
-    "vollstes",
-    "M aber wie gesagt, ich habe vollstes",
-    706,
-    715,
-    2.97,
-    1
-   ],
-   [
-    "losgefahren",
-    "von Hannover aus losgefahren. Es hat dann letztendlich",
-    283,
-    292,
-    2.95,
+    "beifahrerin",
+    "Fahrerin, aber als Beifahrerin. Ja, eigentlich schon. Als ich kleine",
+    565,
+    574,
+    2.63,
     1
    ]
   ],
-  "voc": 0.06408952187182096,
+  "kxv": 2,
   "tx": "Hallo Palina. Hi. Was machen wir hier gerade? Wir warten auf auf unsere Wäsche. Genau, wir warten auf unsere Wäsche. Ich hat ein bisschen österreicher Akzent da drin. Unsere Wäsche. Ja, eigentlich filmen wir gerade ein anderes Video, ein A1 Video. Hoffentlich mal gucken, wie gut ich simpel sprechen kann, indem wir unsere Wäsche waschen in einem Waschsalon. Aber jetzt müssen wir gerade warten, bis die Waschmaschine endlich fertig ist. Also dachten wir uns, wir setzen uns einfach noch mal hin und machen ein anderes Video, ein Doppelvideo. Hallo und herzlich willkommen zu einer neuen Folge von … damit waren. Zum ersten Mal eine große Distanz zusammen mit dem Auto zu fahren. Das ist jetzt Palenas erste Erfahrung gewesen, so lange hinterm Steuer zu sitzen. Palina, wann hast du deinen Führerschein gemacht? M ich habe meinen Förschein vor etwas weniger als zwei Jahren gemacht, also fast 2 Jahre. Ich bin noch in Probezit. Also besser keine Fehler machen, ne? Und ja, äh theoretisch kann ich auch fahren, aber praktisch bin ich schon so lange nicht mehr gefahren, dass ich mir das nicht mehr so 100% zutraue. Also ist Palina momentan unsere einzige Fahrerin und ja, das war ein … gefahren und oh, meine Eltern hatten so viel Angst. Sie haben so viel mit mir darüber geredet, wie viel Angst sie haben und deswegen natürlich hatte ich auch sehr viel Angst. Finde ich total verständlich. Ich hatte natürlich überhaupt keine Angst. Ich hatte 100% Vertrauen in Palina. Am 30. Dezember hat das Ganze dann begonnen. Wir haben natürlich die Tage vorher damit verbracht, das Auto vorzubereiten, alles einzupacken. Das war ganz schön harte Arbeit. Das hat richtig richtig Zeit gebraucht und Energie gekostet. Aber dann am 30. ging es dann los und wir sind in den Süden von Deutschland … so früh wie möglich losfahren, sowohl damit wir mehr Zeit haben und auch damit hoffentlich die Straßen nicht so voll sind. Palina, wie lange sind wir dann am 30. gefahren, bis wir dann in Münsingen angekommen sind? Keine Ahnung. Unser Navi hat gesagt, dass es ungefähr seinhalb Stunden dauern sollte, bis wir in Münsingen angekommen sind. Wir sind von Hannover aus losgefahren. Es hat dann letztendlich bestimmt mindestens eine Stunde länger gedauert, weil wir unterwegs ein paar mal angehalten haben, eine kurze Pause gemacht haben, etwas gegessen haben und so weiter. Als wir dann in Münsingen … ich war ich war schon ein bisschen krank beim Fahren, aber dann, als wir angekommen sind, dann bin ich wirklich krank geworden. Meinst du, dass das Fahren das schlimmer gemacht hat, dass du noch kränker geworden bist, weil du so lange gefahren bist? Nein, nicht unbedingt, aber ich glaube, ich war einfach ein bisschen gestresst, dass ich fahren muss. Deswegen mein Körper war so bereit zu fahren und dann als ich das nicht mehr machen musste, dann bist du gecrasht, aber nicht im Auto, sondern in deinem Körper. Mm. Wie immer möchte ich eine kleine Unterbrechung einbauen, um unseren Patreon … sowie Transkripte für alle unsere Videos und alles ohne Untertitel noch mal. Wenn ihr uns nicht finanziell unterstützen könnt, dann hilft es uns unheimlich, wenn ihr Kommentare schreibt, diese Videos liked oder teilt oder einfach subscribed. Also, vielen, vielen Dank auch an alle, die das tun. Und wenn ihr beides tut, dann extra vielen, vielen Dank. Und jetzt zurück zum Video. Also, mir persönlich hat die Fahrt sehr, sehr gut gefallen. So als Passenger Princess. äh einfach nur mit dir im Auto zu sein, wie du mich herumkutschierst, ist schon sexy. Wir haben zuerst äh ein bisschen Musik … haben dann letztendlich einen gefunden, äh bei dem es um äh kunsthistorische Figuren ging, also bekannte äh Künstler, wie sie gelebt haben und wer sie so waren und das hat uns relativ gut gefallen. Aber was ist das erste, was uns aufgefallen ist über diese Künstler? Palina, dass sie keine besonders gute Menschen waren, aber das wussten wir schon, aber nicht wie sehr. Der Podcast, den wir dann gefunden haben, hieß Artholes und da ging es dann darum, dass ein oder zwei Personen, die nicht viel Erfahrung mit Kunstgeschichte haben, über kunsthistorische Figuren sprechen. Und in den ersten paar … dich das auch überrascht? Nein. Allgemein bist du es gewohnt, lange Zeit zu fahren? Vielleicht jetzt nicht als Fahrerin, aber als Beifahrerin. Ja, eigentlich schon. Als ich kleine war, sind wir mit meinen Eltern ganz ganz viel Auto gefahren. Wir sind früher ganz viel gereist. Wir sind durch ganz Europa gereist, alles mit dem Auto und ich hatte immer sehr viel Spaß daran als Kind, weil ich musste natürlich nichts machen. Ich konnte einfach schlafen, Süßigkeiten essen und wir haben immer ein ähm ein Hörbuch gehört und das macht dann mir sehr sehr viel Spaß, weil ich habe natürlich gute … noch, dass wir früher, als ich ein Kind war und ein Teenager ganz ganz oft in äh Großbritannien unterwegs waren mit einem Wohnmobil und da sind wir auch immer ganz ganz lange Strecken über ganz ganz viele Stunden hinweg gefahren. Also mein Vater sehr beeindruckend, dass er das durchgehalten hat. äh nicht schlecht. Also mein Vater kann auch unendlich viel fahren. Wir sind z.B. sehr oft von Deutschland nach Österreich nach Innsburg gefahren und da sind ca. 1000 km und mein Vater hat das immer problemlos gemacht. Das war keinen Sinn, keine Frage und ich dachte, ja natürlich kann man 10 Stunden … wir keine Unfälle bauen, dass du deine Probezeit nicht versaust. M aber wie gesagt, ich habe vollstes Vertrauen in Palina. Ich glaube, ich habe irgendwas im Auge. Also, dann hoffe ich, dass euch dieser äh diese kleine Unterhaltung über unsere erste große Fahrt gefallen hat. Wie ist es für euch? Habt ihr Spaß am Autofahren? Geht ihr gerne auf Roadtrips oder lasst ihr lieber andere Personen fahren, damit ihr hinten sitzen könnt, schlafen könnt und Süßigkeiten essen könnt? Schreibt es unten in die Kommentare. Ich freue mich sie alle zu lesen. Wir sehen uns im nächsten Video und bis dahin Jam",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "vocv": 2
+  "src": "auto"
  },
  "61LLiEFa4Fs": {
   "channel": "Deutsch verstehen",
   "lang": "de",
-  "checked": "2026-11-26T03:05:36+00:00",
+  "checked": "2026-12-02T06:12:24+00:00",
   "title": "Mia spielt für Deutschland!",
   "duration": 566,
   "published": "20260626",
@@ -95232,6 +96337,22 @@
   "speech_s": 474.8,
   "tokens": 1346,
   "kw": [
+   [
+    "muss",
+    "Ich muss wissen, welche Taktik das ist!",
+    72,
+    75,
+    5.78,
+    13
+   ],
+   [
+    "geht",
+    "Wohin geht ihr denn? Wir haben jetzt eine Besprechung als Mannschaft wegen morgen!",
+    35,
+    41,
+    5.65,
+    12
+   ],
    [
     "morgen",
     "Wir müssen morgen gewinnen! Ich komme, Jamal!",
@@ -95249,36 +96370,12 @@
     12
    ],
    [
-    "trainer",
-    "Ich komme, Trainer! Das ist Julian Nagelsmann!",
-    26,
-    30,
-    4.81,
-    11
-   ],
-   [
-    "nein",
-    "Äh, nein! Dann komm jetzt mit mir!",
-    59,
-    62,
-    5.52,
-    10
-   ],
-   [
     "are",
     "No, you are unhöflich! Hä? Warum sollte ich unhöflich sein?",
     135,
     141,
     4.29,
     6
-   ],
-   [
-    "verliert",
-    "Was passiert, wenn ihr verliert? Dann fliegen wir aus der WM!",
-    18,
-    23,
-    4.58,
-    5
    ],
    [
     "german",
@@ -95294,6 +96391,14 @@
     81,
     84,
     4.46,
+    5
+   ],
+   [
+    "what",
+    "Äh, what? Was ist mit dem Typen?",
+    103,
+    107,
+    4.21,
     5
    ],
    [
@@ -95313,19 +96418,19 @@
     8
    ],
    [
+    "girl",
+    "This girl says she is in the German team!",
+    245,
+    249,
+    4.15,
+    5
+   ],
+   [
     "mia",
     "Mia! Ich habe jetzt keine Zeit, Papa!",
     80,
     84,
     3.98,
-    5
-   ],
-   [
-    "yes",
-    "Yes? Äh, what?",
-    101,
-    105,
-    3.79,
     5
    ],
    [
@@ -95335,6 +96440,14 @@
     4,
     3.04,
     9
+   ],
+   [
+    "stift",
+    "Hat jemand einen Stift für diese Tafel?",
+    360,
+    363,
+    3.42,
+    4
    ],
    [
     "unhöflich",
@@ -95350,14 +96463,6 @@
     10,
     14,
     3.45,
-    2
-   ],
-   [
-    "enough",
-    "That's enough, girl! Let me go!",
-    281,
-    286,
-    3.1,
     2
    ],
    [
@@ -95395,12 +96500,44 @@
   ],
   "kx": [
    [
+    "trainer",
+    "Ich komme, Trainer! Das ist Julian Nagelsmann!",
+    26,
+    30,
+    4.81,
+    11
+   ],
+   [
+    "nein",
+    "Äh, nein! Dann komm jetzt mit mir!",
+    59,
+    62,
+    5.52,
+    10
+   ],
+   [
     "you",
     "You, äh, Schlaganfall? I want a tip!",
     109,
     113,
     4.84,
     9
+   ],
+   [
+    "komm",
+    "Dann komm jetzt mit mir! Tut mir leid, Mädchen!",
+    59,
+    64,
+    5.71,
+    8
+   ],
+   [
+    "will",
+    "Warte, Mia! Der Mann will einen Tipp von mir!",
+    119,
+    123,
+    5.71,
+    8
    ],
    [
     "the",
@@ -95411,20 +96548,60 @@
     8
    ],
    [
-    "what",
-    "Äh, what? Was ist mit dem Typen?",
-    103,
-    107,
-    4.21,
-    5
-   ],
-   [
     "this",
     "Uh, what is this? 5 Cent",
     153,
     156,
     4.51,
     4
+   ],
+   [
+    "passiert",
+    "Was passiert, wenn ihr verliert? Dann fliegen wir aus der WM!",
+    18,
+    23,
+    4.78,
+    3
+   ],
+   [
+    "dumm",
+    "Bist du dumm, Diego? Wer ist Diego, Alter?",
+    296,
+    300,
+    4.76,
+    3
+   ],
+   [
+    "fliegen",
+    "Dann fliegen wir aus der WM!",
+    20,
+    23,
+    4.66,
+    3
+   ],
+   [
+    "sauer",
+    "Sind Sie sauer, Trainer? Natürlich bin ich sauer!",
+    229,
+    234,
+    4.33,
+    3
+   ],
+   [
+    "julian",
+    "Das ist Julian Nagelsmann! Du bist 5 Minuten zu spät!",
+    27,
+    32,
+    4.23,
+    3
+   ],
+   [
+    "yes",
+    "Yes? Äh, what?",
+    101,
+    105,
+    3.79,
+    5
    ],
    [
     "tip",
@@ -95435,12 +96612,60 @@
     5
    ],
    [
-    "girl",
-    "This girl says she is in the German team!",
-    245,
-    249,
-    4.15,
+    "geheime",
+    "Das ist eine geheime Taktik! Oh, ich bin leise!",
+    47,
+    50,
+    3.91,
     4
+   ],
+   [
+    "tipp",
+    "Ich soll ihm einen Tipp geben!",
+    116,
+    119,
+    3.76,
+    4
+   ],
+   [
+    "besprechung",
+    "Wir haben jetzt eine Besprechung als Mannschaft wegen morgen!",
+    37,
+    41,
+    3.75,
+    4
+   ],
+   [
+    "football",
+    "Are you on the Germam Football Team?",
+    210,
+    213,
+    4.07,
+    3
+   ],
+   [
+    "stink",
+    "Schweiß stink bääh! Ich muss zur Mannschaft!",
+    125,
+    130,
+    3.35,
+    2
+   ],
+   [
+    "ball",
+    "Shoot the ball, bro! Alter!",
+    481,
+    485,
+    3.12,
+    2
+   ],
+   [
+    "enough",
+    "That's enough, girl! Let me go!",
+    281,
+    286,
+    3.1,
+    2
    ],
    [
     "give",
@@ -95459,6 +96684,14 @@
     1
    ],
    [
+    "bro",
+    "Shoot the ball, bro! Alter!",
+    481,
+    485,
+    3.58,
+    1
+   ],
+   [
     "prove",
     "Prove it! Kannst du mich verstehen?",
     214,
@@ -95473,14 +96706,45 @@
     485,
     2.96,
     1
+   ],
+   [
+    "says",
+    "This girl says she is in the German team!",
+    245,
+    249,
+    2.92,
+    1
+   ],
+   [
+    "spielverderber",
+    "Spielverderber, Alter! Möchtest du morgen auf der Bank bleiben?",
+    55,
+    59,
+    2.82,
+    1
+   ],
+   [
+    "excuse",
+    "Excuse me, Mr. Nagelsmann! What is it?",
+    239,
+    242,
+    2.67,
+    1
+   ],
+   [
+    "hochklettern",
+    "Ich kann da hochklettern! Jetzt kann ich zur Mannschaft gehen!",
+    314,
+    319,
+    2.42,
+    1
    ]
   ],
-  "voc": 0.11643835616438356,
+  "kxv": 2,
   "tx": "Das ist Jamal Musiala! Wir müssen morgen gewinnen! Ich komme, Jamal! Die deutsche Mannschaft ist echt in diesem Hotel! Jamal? Bist du ein Fan? Was sollte der Mist gestern gegen Ecuador? Es tut mir leid! Gegen wen spielt ihr morgen? Gegen Curacao, warum? Was passiert, wenn ihr verliert? Dann fliegen wir aus der WM! Das darf nicht passieren! Wir warten auf dich, Jamal! Ich komme, Trainer! Das ist Julian Nagelsmann! Du bist 5 Minuten zu spät! Das Mädchen wollte mit mir reden! Hör auf mit Fans zu reden und folg mir! Wohin geht ihr denn? Wir haben jetzt eine Besprechung als Mannschaft wegen morgen! … . Jetzt halt deinen Mund, Jamal! Spielverderber, Alter! Möchtest du morgen auf der Bank bleiben? Äh, nein! Dann komm jetzt mit mir! Tut mir leid, Mädchen! Warte, was ist das für eine Taktik? Vielleicht kann ich euch helfen! Kimmich und ich werden.. Jamal! Ich komme Trainer! Ich muss wissen, welche Taktik das ist! Deutschland muss morgen gegen Curacao gewinnen! Ich muss irgendwie in dieser Besprechung dabei sein! Mia! Ich habe jetzt keine Zeit, Papa! Ich muss zur deutschen Mannschaft! Lasst die Mannschaft in Ruhe! Aber die Mannschaft braucht meine Hilfe! Nein, sonst fliegen wir zurück … hat er einen Schlaganfall! You, äh, Schlaganfall? I want a tip! Das wird jetzt witzig! Das habe ich verstanden! Ich soll ihm einen Tipp geben! Äh, Papa? Warte, Mia! Der Mann will einen Tipp von mir! You, äh, Deo benutzen, wenn stinken! Schweiß stink bääh! Ich muss zur Mannschaft! So you don't want to give me a tip! Hä? Ich habe dir doch gerade einen Tipp gegeben! Du bist sehr unhöflich! No, you are unhöflich! Hä? Warum sollte ich unhöflich sein? Weißt du, was \"tip\" auf Deutsch heißt? Ja, Tipp! Ist doch klar! \"Tip\" heißt Trinkgeld auf Deutsch, Papa! Achso! You want äh tip? Yes, thank you! … sehr schön! Kann ich jetzt zur Mannschaft gehen? Ich glaube, Papa ist sehr müde! Jetzt kann ich zur Mannschaft gehen! Deutschland braucht mich! Äh, what are you doing? Nothing! Wollte der uns umbringen? Naja, mir egal! Ich glaube, da ist der Besprechungsraum! Verdammt! Da steht eine Security vor der Tür! Ich frage mal, ob ich rein darf! English good No, sehr good! Hello, can I go in? No! Why not? The German Team is in this conference room! But I am German! Are you on the Germam Football Team? Um, yes! Prove it! Kannst du mich verstehen? Prove it! Kannst du micch verstehen? Ja, ich … Natürlich bin ich sauer! Das war so peinlich! Wir besprechen jetzt unsere geheime Taktik für morgen! Excuse me, Mr. Nagelsmann! What is it? We are in an important meeting! Ich kann es nicht glauben! This girl says she is in the German team! Yes, I'm a football player! What? There are no girls on the team! Das ist das Mädchen von eben! Wer bist du, Mädchen? Ich bin hier, um euch zu helfen! Verschwinde von hier! Wir brauchen keine Hilfe von dir! Aber wir haben doch verloren, Trainer! Genau, vielleicht kann das Mädchen uns helfen! Redet keinen Unsinn! Wir besprechen jetzt meine geheime … Stop it, girl! I must help the German team! I have enough! Alter! Aua! Warum kannst du fliegen? Diego hat mich geworfen! Bist du dumm, Diego? Wer ist Diego, Alter? Ein guter Freund von mir! Ich werde in diese Besprechung kommen! Nervst du immer noch die deutsche Mannschaft? Schlaf, Papa! Was? Ich muss zur deutschen Mannschaft! Moment Mal! Da ist ein Lüftungsschacht! Ich kann da hochklettern! Jetzt kann ich zur Mannschaft gehen! Dein Körper ist zu weich! Trainier mal mehr! Pudding! Ich bin gleich wieder zurück! Ich habe es geschafft! Jetzt muss ich den Konferenzraum finden! Was war das? Ich … Hört mir jetzt zu! Hört mir jetzt zu, habe ich gesagt! Wir haben doch zugehört! Achso, okay! So, wir besprechen jetzt die geheime Taktik für morgen! Hat jemand einen Stift für diese Tafel? Nö! Sie sind doch der Trainer! So eine Unverschämtheit Trainer müssen immer Stifte dabei haben! Der Trainer ist echt sauer auf uns! Ja, weil wir so schlecht gespielt haben gestern! Ich zeige euch jetzt die neue Taktik! Äh, ich hole einen Stift! Ich verzeihe dir vielleicht für gestern, Jamal! Jetzt hol den Stift! Äh! Ja, Trainer! Ich finde den Konferenzraum nicht! Und? Wie findet ihr die neue Taktik … umgeben! Ich glaube, ich habe die Taktik verstanden! Gut, dann erklär es den anderen, Manuel! Ich will auch wissen, welche Taktik das ist! Ich gehe jetzt in Schokolade baden! In Schokolade? Ja, davon wird die Haut weich! Ich bin in letzter Zeit so dick geworden! Ich muss weniger Döner essen! Ich gehe jetzt! Ihr übt noch die Taktik! Wir sehen uns morgen beim Spiel! Wenn ihr verliert, mache ich euch fertig! Äh! Das ist das Mädchen von eben! Ich heiße Mia! Where are you, Diego? Ich verstehe gar nichts! Da bist du nicht die Einzige! Ich habe eine viel bessere Taktik, Julian! Die will … Tag Wir sind zu spät! Ach, so spät sind wir nicht! Es ist schon die 23. Minute! Oh, wir sind echt spät! Jetzt komm endlich! Jaja, ist ja gut! Germany! Germany! Oh God! Das ist so peinlich, Alter! Oh nein! Curacao läuft zu unserem Tor! Shoot the ball, bro! Alter! Äh, was ist gerade passiert? Deutschland verliert! Was tut ihr da? Benutzt meine Taktik, ihr Idioten! Los, Leute! Wir machen diese Taktik! Wie geht die Taktik denn? Ich habe keine Ahnung, Alter! Schieß den Ball einfach nach vorne! Gute Idee! Äh, ich habe auch keine Ahnung, wie die Taktik geht! Ich weiß es auch nicht! Ich habe als … mir zu! Deine Taktik ist kacke, Julian! Nein, die Spieler sind einfach zu dumm! Nein, die Taktik ist dumm! Ist mir jetzt egal! Wir werden eh verlieren! Nein! Ich weiß, wie wir gewinnen können! Dann sag mal! Du musst mich einwechseln! Was? Du bist doch gar keine Spielerin! Wechsel mich ein, Trainer! Ist ja gut! Schiri, wir wollen auswechseln! Jamal, du gehst raus! Äh, ja! Sind Sie sicher, Trainer? Nein.. 7 kann reingehen! 7 ist meine Zahl! Geh rein, Mia! Dann last uns dieses Spiel mal gewinnen! Gebt einen Daumen hoch, wenn ihr wissen wollt wie es weitergeht und klickt auf diese Folge von DV!",
   "gist": "s",
   "status": "ok",
-  "src": "cc",
-  "vocv": 2
+  "src": "cc"
  },
  "HYmdkNsaJD0": {
   "channel": "Kathrin Shechtman (Story Listening)",
@@ -95904,7 +97168,7 @@
  "qFmi5NiLH4g": {
   "channel": "Miffy - Deutsch",
   "lang": "de",
-  "checked": "2026-11-26T00:55:43+00:00",
+  "checked": "2026-12-02T06:48:37+00:00",
   "title": "Musizieren mit Miffy 🎵 | Miffy | Ganze Folge",
   "duration": 1001,
   "published": "20260215",
@@ -95922,8 +97186,16 @@
     "\"Du spielst sehr schön, Miffi\", sagte",
     17,
     22,
-    5.48,
+    5.68,
     20
+   ],
+   [
+    "schöne",
+    "Miffi pflückte eine schöne blaue Blume,",
+    551,
+    561,
+    5.52,
+    11
    ],
    [
     "spielen",
@@ -95931,39 +97203,31 @@
     8,
     14,
     5.42,
-    9
+    11
    ],
    [
-    "mutter",
-    "die Mutter. Aber diese Melodie sollte man zu",
-    20,
-    26,
-    5.26,
-    8
+    "kleine",
+    "Kann ich meine kleine nichte Gruny",
+    76,
+    81,
+    4.94,
+    10
    ],
    [
-    "bist",
-    "heißt Schnuffi und bist ein kleines",
-    286,
-    292,
-    5.61,
-    7
-   ],
-   [
-    "garten",
-    "unserem Garten spielen?\" Miffi nahm Schnuffi mit in den Garten.",
-    332,
-    348,
-    4.73,
-    6
-   ],
-   [
-    "fragte",
-    "\"Wie heißt du, kleiner Hund?\", fragte",
-    273,
-    281,
-    4.46,
+    "frische",
+    "Miifi. Ich gebe dir ein paar frische",
+    621,
+    626,
+    4.58,
     5
+   ],
+   [
+    "besuchen",
+    "zu besuchen. Du kannst jederzeit wiederkommen, wann immer du willst.",
+    473,
+    481,
+    4.67,
+    4
    ],
    [
     "küche",
@@ -95974,11 +97238,11 @@
     4
    ],
    [
-    "schönes",
-    "habe ein schönes Spielzeugklavier. ",
-    196,
-    204,
-    4.62,
+    "geschenk",
+    "schönes Geschenk mitbringen\", sagte die Mutter. Miffi überlegte, was für ein",
+    519,
+    527,
+    4.55,
     4
    ],
    [
@@ -96003,14 +97267,22 @@
     778,
     784,
     4.12,
-    5
+    9
    ],
    [
-    "bär",
-    "und Boris Bär hatte auch eine",
-    798,
-    804,
-    4.0,
+    "blumen",
+    "Blumen blühten. \"Darf ich im Garten ein paar Blumen für",
+    534,
+    543,
+    3.94,
+    7
+   ],
+   [
+    "haus",
+    "Miffis Haus geschleppt hatte. Doch endlich hatten sie und Gruny Miffys",
+    136,
+    151,
+    3.56,
     5
    ],
    [
@@ -96018,7 +97290,7 @@
     "Karotten aus meinem Garten. Über die",
     623,
     628,
-    3.42,
+    3.01,
     3
    ],
    [
@@ -96030,19 +97302,11 @@
     2
    ],
    [
-    "kluger",
-    "Was für ein kluger Hund du bist,",
-    414,
-    419,
-    3.41,
-    2
-   ],
-   [
-    "überlegte",
-    "\"Was kann das sein?\", überlegte sie.",
-    258,
-    265,
-    3.31,
+    "kontrabass",
+    "Kontrabass spielen sagte die Mutter. Ich",
+    35,
+    42,
+    3.19,
     2
    ],
    [
@@ -96070,21 +97334,53 @@
     6
    ],
    [
-    "eiscreme",
-    "Bevor es Eiscreme und Kuchen gibt,",
-    865,
-    871,
-    2.91,
-    3
+    "garten",
+    "unserem Garten spielen?\" Miffi nahm Schnuffi mit in den Garten.",
+    332,
+    348,
+    2.82,
+    6
    ]
   ],
   "kx": [
    [
-    "kannst",
-    "Zeig mir was du kannst, sagte Miffi.",
-    351,
-    358,
-    5.54,
+    "mutter",
+    "die Mutter. Aber diese Melodie sollte man zu",
+    20,
+    26,
+    5.26,
+    8
+   ],
+   [
+    "sah",
+    "Sie öffnete die Tür und sah",
+    261,
+    269,
+    5.69,
+    7
+   ],
+   [
+    "gebe",
+    "Ich gebe dir einen Keks. Machte Schnuffi fröhlich.",
+    446,
+    456,
+    5.6,
+    6
+   ],
+   [
+    "fragte",
+    "\"Wie heißt du, kleiner Hund?\", fragte",
+    273,
+    281,
+    5.47,
+    6
+   ],
+   [
+    "bekommt",
+    "bekommt eine schöne Belohnung. Sie sahen einander ganz genau an.",
+    878,
+    891,
+    5.42,
     6
    ],
    [
@@ -96096,28 +97392,60 @@
     6
    ],
    [
-    "geschenk",
-    "schönes Geschenk mitbringen\", sagte die Mutter. Miffi überlegte, was für ein",
-    519,
-    527,
-    4.55,
+    "bestimmt",
+    "Es klingt bestimmt wunderschön, wenn du",
+    211,
+    216,
+    4.38,
     4
    ],
    [
-    "blumen",
-    "Blumen blühten. \"Darf ich im Garten ein paar Blumen für",
-    534,
-    543,
-    4.43,
-    4
+    "rief",
+    "Oh je, rief Poppy erschrocken. Hast du",
+    603,
+    610,
+    4.52,
+    3
    ],
    [
-    "masken",
-    "\"Was haben wir alle für schöne Masken\",",
-    856,
-    863,
-    3.75,
-    4
+    "kuchen",
+    "Bevor es Eiscreme und Kuchen gibt,",
+    865,
+    871,
+    4.48,
+    3
+   ],
+   [
+    "barbara",
+    "und Barbara Bär auch. Sogar Schnuffi war eingeladen.",
+    805,
+    814,
+    4.35,
+    3
+   ],
+   [
+    "wunderschön",
+    "Es klingt bestimmt wunderschön, wenn du",
+    211,
+    216,
+    4.27,
+    3
+   ],
+   [
+    "klang",
+    "Das klang noch viel schöner, aber die",
+    184,
+    190,
+    4.21,
+    3
+   ],
+   [
+    "bär",
+    "und Boris Bär hatte auch eine",
+    798,
+    804,
+    4.0,
+    5
    ],
    [
     "fröhlich",
@@ -96128,12 +97456,60 @@
     3
    ],
    [
-    "kontrabass",
-    "Kontrabass spielen sagte die Mutter. Ich",
-    35,
-    42,
-    3.19,
+    "mitbringen",
+    "mitbringen? Sie ist diese Woche bei mir",
+    77,
+    86,
+    4.04,
+    3
+   ],
+   [
+    "boris",
+    "und Boris Bär hatte auch eine",
+    798,
+    804,
+    4.02,
+    3
+   ],
+   [
+    "eingeladen",
+    "Mi ist herzlich dazu eingeladen\", schrieb Tante Alice und alle Kinder",
+    766,
+    774,
+    3.99,
+    3
+   ],
+   [
+    "kekse",
+    "Und keiner kann ohne frische Kekse",
+    731,
+    737,
+    3.65,
+    3
+   ],
+   [
+    "pflücken",
+    "Tante Alice pflücken?\", fragte Miffi. \"Ja, natürlich\", sagte ihre Mutter.",
+    539,
+    548,
+    3.16,
     2
+   ],
+   [
+    "blühten",
+    "Blumen blühten. \"Darf ich im Garten ein paar Blumen für",
+    534,
+    543,
+    3.59,
+    1
+   ],
+   [
+    "geschleppt",
+    "Miffis Haus geschleppt hatte. Doch endlich hatten sie und Gruny Miffys",
+    136,
+    151,
+    3.59,
+    1
    ],
    [
     "kratzen",
@@ -96144,6 +97520,54 @@
     1
    ],
    [
+    "tröstete",
+    "Poppy tröstete sie. Sei nicht traurig,",
+    618,
+    624,
+    3.54,
+    1
+   ],
+   [
+    "hinsetzen",
+    "Kannst du dich hinsetzen? Schnuffi setzte sich hin.",
+    354,
+    363,
+    3.43,
+    1
+   ],
+   [
+    "eiscreme",
+    "Bevor es Eiscreme und Kuchen gibt,",
+    865,
+    871,
+    2.91,
+    3
+   ],
+   [
+    "klavier",
+    "zu Besuch und sie kann Klavier spielen.",
+    80,
+    86,
+    2.14,
+    3
+   ],
+   [
+    "wedelte",
+    "Der kleine Hund wedelte fröhlich mit dem",
+    268,
+    274,
+    2.92,
+    2
+   ],
+   [
+    "zuzudrehen",
+    "Wasserharn zuzudrehen und das Wasser lief immer noch.",
+    407,
+    414,
+    2.61,
+    2
+   ],
+   [
     "maskieren",
     "müssen sich maskieren. \"Oh, wie schön!\", rief Miffi. \"Aber was",
     770,
@@ -96152,25 +97576,24 @@
     2
    ],
    [
-    "wedelte",
-    "Der kleine Hund wedelte fröhlich mit dem",
-    268,
-    274,
-    2.19,
-    2
+    "luftballon",
+    "einen bunten Luftballon und dann gingen",
+    985,
+    991,
+    2.99,
+    1
    ]
   ],
-  "voc": 0.1590678824721378,
+  "kxv": 2,
   "tx": "Miffi liebte Musik, deshalb lernte sie Flöte spielen. \"Du spielst sehr schön, Miffi\", sagte die Mutter. Aber diese Melodie sollte man zu mehreren spielen. Ja, sagte Miffi. Ich werde meine Freundin Egyen. Sie kann Akkordeon spielen. Ja, und Poppy Pig kann sehr gut Kontrabass spielen sagte die Mutter. Ich werde sie anrufen und fragen, ob sie mitspielen will. Natürlich komme ich, sagte Poppy am Telefon. Ich mache gerne Musik. Kann ich meine kleine nichte Gruny mitbringen? Sie ist diese Woche bei mir zu Besuch und sie kann Klavier spielen. Oh je, sagte die Mutter. Wie schade, wir haben kein … Es dauerte lange, bis Poppy Pig ihren großen Kontrabass den Hügel hinauf zu Miffis Haus geschleppt hatte. Doch endlich hatten sie und Gruny Miffys Haus erreicht. Jetzt konnten Miffi, Aggy und Poppy die Melodie schon mit drei Instrumenten spielen. Das klang noch viel schöner, aber die kleine Grun war ein wenig traurig, denn sie hatte nichts, worauf sie mitspielen konnte. \"Wir haben kein richtiges Klavier, Gruny\", sagte Miffi. \"aber ich habe ein schönes Spielzeugklavier. Es klingt bestimmt wunderschön, wenn du darauf spielst.\" Jetzt konnten sie alle zusammen spielen und es klang wirklich … niedlichen kleinen braunen Hund. Der kleine Hund wedelte fröhlich mit dem Schwanz. \"Wie heißt du, kleiner Hund?\", fragte Miffi. Aber der Hund machte nur Miffi lachte und sagte: \"Ich glaube, du heißt Schnuffi und bist ein kleines Hundemädchen. Soll ich dir ein bisschen Wasser geben? Es ist heute sehr warm. Du musst durstig sein. Miffi ging in die Küche. Sie ließ kaltes Wasser in eine Schüssel laufen. Trank Schnuffi das Wasser. Miffi fragte: \"Möchtest du mit mir in unserem Garten spielen?\" Miffi nahm Schnuffi mit in den Garten. Zeig mir was du kannst, sagte Miffi. Kannst du dich hinsetzen? … Rolle. Was kannst du sonst noch alles? Plötzlich stellte Schnuffi die Ohren auf und fing an ums Haus herumzulaufen. \"Was ist los?\", fragte Miffi. \"Stimmt etwas nicht?\" Schnuffi sprang am Küchenfenster hoch und fing an zu bellen. Miffi lief zum Fenster und sah in die Küche, um zu sehen, was los war. Sie sah, dass sie vergessen hatte, den Wasserharn zuzudrehen und das Wasser lief immer noch. Was für ein kluger Hund du bist, Schnuffi\", sagte Miffi. Als ich in die Küche ging, um Wasser für dich zu holen, habe ich vergessen, den Wasserhan zuzudrehen. Schnell lief Miffi in die Küche und stellte … Schnuffi fröhlich. Sie wedelte vor Freude mit ihrem kleinen Schwanz. Es war wirklich sehr nett von dir, mich zu besuchen. Du kannst jederzeit wiederkommen, wann immer du willst. Schnuffibälte fröhlich, was so viel heißen sollte wie Ja, das tue ich bestimmt. Es war ein wunderschöner Morgen und Miffi dachte, heute wäre ein guter Tag, um meine Tante Alice zu besuchen. Miffi fragte ihre Mutter, ob sie zu Tante Alice gehen dürfe. \"Wenn du Tante Alice besuchst, solltest du ihr ein schönes Geschenk mitbringen\", sagte die Mutter. Miffi überlegte, was für ein Geschenk könnte ich meiner Tante … Alice pflücken?\", fragte Miffi. \"Ja, natürlich\", sagte ihre Mutter. Miffi pflückte eine schöne blaue Blume, dann eine gelbe Blume und eine rote Blume. Diese Blumen sind ein schönes Geschenk, dachte Miifi. Tante Alice wird sich bestimmt sehr darüber freuen. Auf dem Weg zu ihrer Tante Alice kam Miffi am Haus von Poppy Pig vorbei. \"Hallo Miffi\", sagte Poppy. \"woh? Ich bringe meiner Tante Alice einen Blumenstrauß. antwortete Miffi. Oh je, rief Poppy erschrocken. Hast du dir weh getan? Nein, sagte Miffi. Aber meine Blumen sind abgebrochen. Jetzt habe ich kein Geschenk für Tante Alice. Poppy … Oh, das ist sehr nett von dir, Poppi. Du bist meine Freundin, Miffi, sagte Poppy. Und Freundinnen helfen einander. Poppy ging mit Miffi in den Garten und holte viele frische, saftige Karotten. Sie legte sie in einen Korb, damit Miffi sie besser tragen konnte. Miffi bedankte sich bei Poppy Pig. Sie war wirklich eine gute Freundin. Als Miifi bei Tante Alice es ankam, gab sie ihrer Tante die frischen Karotten. Ihre Tante freute sich sehr. Miffi erzählte Tante Alice, wie Poppy ihr geholfen hatte. Miffi sagte Tante Alice, du hast Glück, eine so gute Freundin zu haben. Ohne Freunde kann keiner … kamen gerade frisch aus dem Ofen. Dachte Miffi. Meine Tante ist auch eine gute Freundin. Eines Tages kam ein Brief von Tante Alice. Miffis Mutter öffnete den Brief und las, dass Tante Alice für all ihre kleinen Freunde ein Maskenfest geben wollte. Mi ist herzlich dazu eingeladen\", schrieb Tante Alice und alle Kinder müssen sich maskieren. \"Oh, wie schön!\", rief Miffi. \"Aber was heißt maskieren?\" \"Das heißt, du musst eine Maske tragen, damit du aussiehst wie jemand anderes\", sagte Miffis Mutter. \"Also, was für eine Maske könnte das sein?\" Auch Poppy Pek hatte eine Einladung bekommen und … Endlich war es soweit und es war sehr lustig. Tante Alice konnte nicht erkennen, wer da hereinkam. Miffi hatte eine Poppy Pig Maske vor dem Gesicht. Poppy Pig kam an und trug eine Barbara Bärmaske. Barbara Bär hatte sich als Tante Alice verkleidet und Tante Alice sah aus wie Boris Bär. Boris Bär hatte sich eine Schnuffimke umgebunden und Schnuffi trug eine Miffi Maske. \"Was haben wir alle für schöne Masken\", sagte Tante Alice. Bevor es Eiscreme und Kuchen gibt, müssen wir raten, wer hinter den Masken steckt. Wer alle Namen richtig rät, bekommt eine schöne Belohnung. Sie sahen … es nicht erraten konnten. Dann riefen sie alle auf einmal: \"Wir wissen, wer du bist. Du bist Tante Alice. Wir können dich an deiner weißen Schürze erkennen.\" Und dann nahmen sie alle ihre Masken ab. Tante Alice sagte: \"Ihr habt alle erraten, wer ich bin und jetzt bekommt ihr auch alle Eiscreme und Kuchen und ihr alle bekommt eine schöne Belohnung. Sie ließen sich die Eiscreme und den Kuchen schmecken. Oh. Als das Fest zu Ende war, bekam jeder einen bunten Luftballon und dann gingen sie nach Hause. dachte, das war ein schönes Fest, aber ich bin froh, dass ich ich bin und nicht jemand anderes.",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "vocv": 2
+  "src": "auto"
  },
  "Xt4GE9QQVMg": {
   "channel": "Learn German with Anja",
   "lang": "de",
-  "checked": "2026-11-26T03:48:22+00:00",
+  "checked": "2026-12-02T06:43:15+00:00",
   "title": "This Machine Pays You CASH?! Germany’s Recycling Hack",
   "duration": 211,
   "published": "20250529",
@@ -96208,11 +97631,11 @@
     6
    ],
    [
-    "bitte",
-    "bitte mit dem Flaschenboden zuerst einwerfen. Der Flaschenboden, ich glaube",
-    95,
-    105,
-    5.7,
+    "geht",
+    "reinmachen. Diese geht auch. Diese Colafasche geht auch und diese Flasche",
+    151,
+    160,
+    5.65,
     3
    ],
    [
@@ -96229,7 +97652,15 @@
     24,
     31,
     4.6,
-    5
+    8
+   ],
+   [
+    "flaschen",
+    "return empty bottles, leere Flaschen. Und das hier ist ein Funda Automat. Let",
+    18,
+    28,
+    4.41,
+    7
    ],
    [
     "that",
@@ -96237,22 +97668,6 @@
     12,
     18,
     4.56,
-    5
-   ],
-   [
-    "cent",
-    "Cent. Was ist typisch Deutsch? What is",
-    5,
-    13,
-    4.37,
-    5
-   ],
-   [
-    "flaschen",
-    "return empty bottles, leere Flaschen. Und das hier ist ein Funda Automat. Let",
-    18,
-    28,
-    4.16,
     5
    ],
    [
@@ -96280,6 +97695,14 @@
     3
    ],
    [
+    "because",
+    "this is actually a play of words because",
+    30,
+    37,
+    3.63,
+    3
+   ],
+   [
     "means",
     "Leer means empty and gut is good. But",
     27,
@@ -96296,19 +97719,19 @@
     2
    ],
    [
+    "item",
+    "item or a good. It's a play of words",
+    39,
+    45,
+    3.52,
+    2
+   ],
+   [
     "pfand",
     "auch Pfand. Der Pfand. What is that?",
     12,
     18,
     3.48,
-    2
-   ],
-   [
-    "put",
-    "only put in empty leere der we have it",
-    131,
-    137,
-    3.39,
     2
    ],
    [
@@ -96346,11 +97769,27 @@
   ],
   "kx": [
    [
-    "all",
-    "das leergut means all the empty bottles",
-    32,
-    40,
-    5.2,
+    "sehen",
+    "ist aus Spanien. Ihr werdet sehen, die",
+    156,
+    162,
+    5.69,
+    2
+   ],
+   [
+    "bekomme",
+    "reinlegen. So und jetzt bekomme ich 25",
+    0,
+    9,
+    5.42,
+    2
+   ],
+   [
+    "deutsch",
+    "Cent. Was ist typisch Deutsch? What is",
+    5,
+    13,
+    5.24,
     2
    ],
    [
@@ -96360,6 +97799,30 @@
     55,
     5.16,
     2
+   ],
+   [
+    "system",
+    "deutsche Fund System. This is the German",
+    181,
+    187,
+    5.11,
+    2
+   ],
+   [
+    "z.b",
+    "typically German? Bier, Wurst, aber z.B.",
+    8,
+    16,
+    5.03,
+    2
+   ],
+   [
+    "cent",
+    "Cent. Was ist typisch Deutsch? What is",
+    5,
+    13,
+    4.37,
+    5
    ],
    [
     "can",
@@ -96378,11 +97841,27 @@
     4
    ],
    [
-    "because",
-    "this is actually a play of words because",
-    30,
-    37,
-    3.63,
+    "logo",
+    "Flaschen mit diesem Logo. Einweg plastic",
+    70,
+    77,
+    4.33,
+    4
+   ],
+   [
+    "one",
+    "Logo. And that's why this one I can",
+    79,
+    85,
+    4.65,
+    3
+   ],
+   [
+    "bitte",
+    "bitte mit dem Flaschenboden zuerst einwerfen. Der Flaschenboden, ich glaube",
+    95,
+    105,
+    4.51,
     3
    ],
    [
@@ -96391,6 +97870,54 @@
     61,
     66,
     4.14,
+    2
+   ],
+   [
+    "get",
+    "That is the deposit you get when you",
+    15,
+    22,
+    4.11,
+    2
+   ],
+   [
+    "but",
+    "Leer means empty and gut is good. But",
+    27,
+    33,
+    4.05,
+    2
+   ],
+   [
+    "about",
+    "want to learn more about how to talk in",
+    198,
+    204,
+    4.0,
+    2
+   ],
+   [
+    "entnehmen",
+    "market. Entnehmen Sie das Gebinde andsorgen Sie es anderweitig. Entnehmen",
+    166,
+    175,
+    3.98,
+    2
+   ],
+   [
+    "kisten",
+    "throw in here. And mehrwh Kisten. Ja,",
+    81,
+    88,
+    3.98,
+    2
+   ],
+   [
+    "put",
+    "only put in empty leere der we have it",
+    131,
+    137,
+    3.39,
     2
    ],
    [
@@ -96410,6 +97937,30 @@
     2
    ],
    [
+    "learn",
+    "want to learn more about how to talk in",
+    198,
+    204,
+    3.09,
+    2
+   ],
+   [
+    "give",
+    "you go to Kasse, either give you this",
+    109,
+    116,
+    3.59,
+    1
+   ],
+   [
+    "wegwerfen",
+    "away. Die kannst du einfach wegwerfen.",
+    63,
+    68,
+    3.56,
+    1
+   ],
+   [
     "reinlegen",
     "reinlegen. So und jetzt bekomme ich 25",
     0,
@@ -96424,14 +97975,45 @@
     64,
     2.37,
     2
+   ],
+   [
+    "einweg",
+    "Flaschen mit diesem Logo. Einweg plastic",
+    70,
+    77,
+    2.95,
+    1
+   ],
+   [
+    "ones",
+    "Also explains which ones go in here. So",
+    93,
+    99,
+    2.94,
+    1
+   ],
+   [
+    "actually",
+    "this is actually a play of words because",
+    30,
+    37,
+    2.93,
+    1
+   ],
+   [
+    "told",
+    "the word that I told you before. Leer",
+    140,
+    146,
+    2.93,
+    1
    ]
   ],
-  "voc": 0.22549019607843138,
+  "kxv": 2,
   "tx": "reinlegen. So und jetzt bekomme ich 25 Cent. Was ist typisch Deutsch? What is typically German? Bier, Wurst, aber z.B. auch Pfand. Der Pfand. What is that? That is the deposit you get when you return empty bottles, leere Flaschen. Und das hier ist ein Funda Automat. Let me explain you here. It says leer. Gut. Leer means empty and gut is good. But this is actually a play of words because das leergut means all the empty bottles because gut also means for example an item or a good. It's a play of words because you can also write it together. Das leer gut. Hier haben wir das gehört hier rein. This belongs in hier. Mehrweg Glasflaschen oder ist das mein M bottles? Flaschen, die man noch mal benutzen kann. Ja, that are reusable basically mehr weg. But there also other glass bottles that you have to throw away. Die kannst du einfach wegwerfen. Aber diese kommen hier rein. Die belongen hier. Dann haben wir einwg P Flaschen mit diesem Logo. Einweg plastic bottles symbol. So I will show you this bottle also has this symbol. dieses Logo. And that's why this one I can throw in here. And mehrwh Kisten. Ja, das sind Kisten und Dosen mit diesem Logo. Dosen cans also with this logo. Vielen Dank. And we can throw it in H. Also explains which ones go in here. So bitte mit dem Flaschenboden zuerst einwerfen. Der Flaschenboden, ich glaube das ist hier so reinlegen. So und jetzt bekomme ich 25 Cent. I get 25. So when you go to Kasse, either give you this money or you can deduct it from your purchase. Dann haben wir noch bitte nur unbestätigte Flaschen oder Dosen einwerfen. Please only throw in. Einwerfen means to throw in. Unbeschätigte, bottles and cans. Und dann das letzte, bitte nur leere Flaschen und Dosen einwerfen. Please only put in empty leere der we have it again empty bottles or cans. Now I already got the ticket. Und hier sind, seht ihr, 25 Cent. Und here you also see the word that I told you before. Leer gut. This means empty items basically. Und wir schauen mal, hier haben wir noch mehr. Das ist z.B. eine Flasche, die hat auch dieses Symbol. Ich kann das hier reinmachen. Diese geht auch. Diese Colafasche geht auch und diese Flasche ist aus Spanien. Ihr werdet sehen, die geht nicht. This one won't work. Diese Marke wird vom Markt nicht akzeptiert. This brand won't be accepted by this market. Entnehmen Sie das Gebinde andsorgen Sie es anderweitig. Entnehmen means to take it out and entsorgen means to throw away. So this one I would put here in the bin. Ich werfe das in den Mülleimer und fertig. Das ist das deutsche Fund System. This is the German system of Fund. Jetzt I can say Fund Bong. Und jetzt gibt es mir die Bestätigung hier. Und jetzt habe ich noch mal 75 Cent plus 25 Cent. Insgesamt habe ich vom Leer gut Bong 1 €. If you want to learn more about how to talk in German about all these things, dan also check out my academy. Wie Film Always real life dialoges in my academy for you to learn German. Danke schön und tschüss.",
   "gist": "w",
   "status": "ok",
-  "src": "auto",
-  "vocv": 2
+  "src": "auto"
  },
  "3DDAeUum66Y": {
   "channel": "Deutsch für Euch",
@@ -97033,7 +98615,7 @@
  "ifVmJ0PdyCU": {
   "channel": "Deutsch mit Marija",
   "lang": "de",
-  "checked": "2026-11-26T04:26:09+00:00",
+  "checked": "2026-12-02T06:09:42+00:00",
   "title": "Die wichtigsten Nomen-Verb-Verbindungen B2 C1 C2!",
   "duration": 512,
   "published": "20250904",
@@ -97052,7 +98634,7 @@
     14,
     20,
     5.45,
-    13
+    16
    ],
    [
     "ziehen",
@@ -97060,6 +98642,14 @@
     256,
     268,
     5.05,
+    11
+   ],
+   [
+    "müssen",
+    "Wir müssen die höheren Kosten in Kauf",
+    211,
+    216,
+    5.78,
     8
    ],
    [
@@ -97068,15 +98658,23 @@
     67,
     73,
     5.68,
-    7
+    8
    ],
    [
-    "entscheidung",
-    "Wir können auf die Entscheidung der",
-    72,
-    78,
-    5.03,
-    7
+    "zeuge",
+    "Beachte bitte, Zeuge gehört zur Endeklination.",
+    353,
+    359,
+    4.56,
+    6
+   ],
+   [
+    "bitte",
+    "Beachte bitte, dass man das Abschied",
+    19,
+    26,
+    4.51,
+    6
    ],
    [
     "kontext",
@@ -97087,43 +98685,27 @@
     6
    ],
    [
+    "möchte",
+    "Ich möchte im folgenden auf ihren",
+    201,
+    206,
+    4.7,
+    5
+   ],
+   [
     "konsequenzen",
     "Konsequenzen ziehen würden. Es wäre hilfreich, wenn Sie daraus",
     420,
     429,
-    4.38,
+    4.09,
     5
-   ],
-   [
-    "überlegt",
-    "haben wir es uns anders überlegt.",
-    181,
-    188,
-    4.35,
-    4
    ],
    [
     "angriff",
     "Doktorarbeit in Angriff nehmen. Ich muss nächste Woche endlich mit",
     89,
     98,
-    4.7,
-    3
-   ],
-   [
-    "zeuge",
-    "Beachte bitte, Zeuge gehört zur Endeklination.",
-    353,
-    359,
-    4.15,
-    3
-   ],
-   [
-    "beachte",
-    "Beachte bitte, dass man das Abschied",
-    19,
-    26,
-    3.62,
+    3.91,
     3
    ],
    [
@@ -97135,20 +98717,12 @@
     2
    ],
    [
-    "schreib",
-    "sowas kannst du brauchen? Also schreib",
-    494,
-    500,
-    4.16,
+    "nachbar",
+    "der Nachbar hat Interesse an unserem",
+    454,
+    460,
+    4.13,
     2
-   ],
-   [
-    "doktorarbeit",
-    "Doktorarbeit in Angriff nehmen. Ich muss nächste Woche endlich mit",
-    89,
-    98,
-    3.51,
-    3
    ],
    [
     "formell",
@@ -97156,6 +98730,14 @@
     51,
     60,
     3.46,
+    5
+   ],
+   [
+    "doktorarbeit",
+    "Doktorarbeit in Angriff nehmen. Ich muss nächste Woche endlich mit",
+    89,
+    98,
+    3.51,
     3
    ],
    [
@@ -97167,12 +98749,20 @@
     3
    ],
    [
-    "illusionen",
+    "redewendung",
+    "Hier, wenn ich eine Redewendung benutzen",
+    220,
+    225,
+    3.17,
+    2
+   ],
+   [
+    "abschied",
     "Wir sollten von den Illusionen Abschied",
     11,
     17,
-    3.45,
-    2
+    2.0,
+    3
    ],
    [
     "abstatten",
@@ -97185,28 +98775,52 @@
   ],
   "kx": [
    [
-    "müssen",
-    "Wir müssen die höheren Kosten in Kauf",
-    211,
-    216,
-    5.78,
+    "entscheidung",
+    "Wir können auf die Entscheidung der",
+    72,
+    78,
+    5.03,
+    8
+   ],
+   [
+    "geht",
+    "etwas in Betrieb nehmen geht nur mit",
+    63,
+    70,
+    5.65,
     6
    ],
    [
-    "bitte",
-    "Beachte bitte, dass man das Abschied",
-    19,
-    26,
-    5.7,
+    "getroffen",
+    "Verabredung getroffen. Die Teilnehmer der Versammlung haben",
+    159,
+    168,
+    5.25,
     6
    ],
    [
-    "gezogen",
-    "gezogen, uns aber dann dagegen entschieden.",
-    175,
-    182,
-    4.69,
-    3
+    "andere",
+    "Das andere wäre, dass er unter Druck",
+    367,
+    372,
+    5.0,
+    6
+   ],
+   [
+    "z.b",
+    "die kannst du z.B. im schriftlichen",
+    193,
+    199,
+    5.03,
+    5
+   ],
+   [
+    "sollten",
+    "Wir sollten von den Illusionen Abschied",
+    11,
+    17,
+    5.51,
+    4
    ],
    [
     "benutzen",
@@ -97214,39 +98828,143 @@
     195,
     202,
     4.67,
+    5
+   ],
+   [
+    "überlegt",
+    "haben wir es uns anders überlegt.",
+    181,
+    188,
+    4.54,
+    4
+   ],
+   [
+    "bedeutet",
+    "Kontext bedeutet, zum letzten Mal von",
+    29,
+    36,
+    4.52,
+    4
+   ],
+   [
+    "besuch",
+    "einen Besuch abstatten. Du könntest deinen alten Chef mal wieder",
+    40,
+    49,
+    4.67,
     3
+   ],
+   [
+    "nächste",
+    "Ich muss nächste Woche meine Doktorarbeit in Angriff nehmen.",
+    87,
+    95,
+    4.55,
+    3
+   ],
+   [
+    "option",
+    "Wir haben diese Option in Betracht",
+    173,
+    178,
+    4.37,
+    3
+   ],
+   [
+    "traut",
+    "Keiner traut sich am Sohn des Chefs",
+    470,
+    476,
+    4.12,
+    2
+   ],
+   [
+    "rücksicht",
+    "älteren Kollegen Rücksicht nehmen. Rücksicht ist ein Wort, das äh in",
+    124,
+    133,
+    4.07,
+    2
+   ],
+   [
+    "apfel",
+    "müssen in den sauren Apfel beißen. Das",
+    226,
+    233,
+    4.03,
+    2
+   ],
+   [
+    "formulierung",
+    "umgangssprachliche Formulierung. Also die kannst du z.B. im schriftlichen",
+    191,
+    199,
+    4.02,
+    2
+   ],
+   [
+    "befürchten",
+    "Wir befürchten, dass auf den Zeugen",
+    347,
+    353,
+    4.0,
+    2
    ],
    [
     "bedürfnisse",
     "Sie sollten auf die Bedürfnisse der",
     122,
     128,
-    4.14,
+    3.99,
     2
    ],
    [
-    "nachbar",
-    "der Nachbar hat Interesse an unserem",
-    454,
-    460,
-    4.13,
+    "arbeit",
+    "Arbeit z.B. die Worte von Herrn Meer würde ich nur",
+    329,
+    339,
+    3.16,
     2
    ],
    [
-    "sauren",
-    "müssen in den sauren Apfel beißen. Das",
-    226,
-    233,
-    3.29,
+    "personalabteilung",
+    "Setzen Sie bitte die Personalabteilung in Kenntnis.",
+    271,
+    280,
+    3.12,
     2
    ],
    [
-    "redewendung",
-    "Hier, wenn ich eine Redewendung benutzen",
-    220,
-    225,
-    3.17,
-    2
+    "erwägung",
+    "Karrierewechsel in Erwägung gezogen? Haben Sie schon mal überlegt, den Job zu",
+    247,
+    257,
+    3.59,
+    1
+   ],
+   [
+    "plural",
+    "Deswegen Zeugen hier ist nicht Plural,",
+    356,
+    364,
+    3.59,
+    1
+   ],
+   [
+    "letzten",
+    "Kontext bedeutet, zum letzten Mal von",
+    29,
+    36,
+    3.58,
+    1
+   ],
+   [
+    "ausleihen",
+    "kaufen oder ausleihen oder sowas. Keiner traut sich am Sohn des Chefs",
+    466,
+    476,
+    3.56,
+    1
    ],
    [
     "aufbereiten",
@@ -97255,27 +98973,18 @@
     505,
     2.75,
     1
-   ],
-   [
-    "umgangssprachliche",
-    "umgangssprachliche Formulierung. Also die kannst du z.B. im schriftlichen",
-    191,
-    199,
-    2.52,
-    1
    ]
   ],
-  "voc": 0.0894396551724138,
+  "kxv": 2,
   "tx": "So, wir haben heute 20 Sätze mit Nomen Werbverbindungen für die Niveaus B2 bis C2. Mal schauen, wie weit wir kommen. Wir sollten von den Illusionen Abschied nehmen. Wir sollten uns von den Illusionen verabschieden. Beachte bitte, dass man das Abschied nehmen auch oft benutzt im Kontext, wenn jemand verstorben ist. Also es könnte sein, dass es in einem bestimmten Kontext bedeutet, zum letzten Mal von jemandem Abschied nehmen. Also achte auf den Kontext. Auf jeden Fall du könntest deinem alten Chef mal wieder einen Besuch abstatten. Du könntest deinen alten Chef mal wieder besuchen, jemandem … Es klingt sehr schön und literarisch und formell. Die Fabrik wurde zum in Betrieb genommen. In der Fabrik wird seit dem gearbeitet. etwas in Betrieb nehmen geht nur mit Dingen. Also, du kannst nicht sagen, jemand wurde in Betrieb genommen. Wir können auf die Entscheidung der Geschäftsführung nicht Einfluss nehmen oder keinen Einfluss nehmen. Geht beides. Wir können die Entscheidung der Geschäftsführung nicht beeinflussen. Ich muss nächste Woche meine Doktorarbeit in Angriff nehmen. Ich muss nächste Woche endlich mit meiner Doktorarbeit anfangen. Beachte bitte hier, etwas in Angriff … eine schwierige Sache. Also, ich werde jetzt nicht äh in Angriff nehmen, dass ich zum Bäcker gehe und Brötchen hole. Also, deswegen habe ich die Doktorarbeit als Beispiel genommen, das signalisiert, dass es etwas Wichtiges und etwas Größeres ist. Sie sollten auf die Bedürfnisse der älteren Kollegen Rücksicht nehmen. Rücksicht ist ein Wort, das äh in unserer Gesellschaft mit Toleranz assoziiert wird. Also, sie sollten die Bedürfnisse der älteren Kollegen berücksichtigen oder tolerieren, respektieren so etwas. Der Lockführer brachte den Zug zum Stehen. Der Lockführer hielt den Zug an oder … der Versammlung wurde keine Verabredung getroffen. Die Teilnehmer der Versammlung haben sich auf nichts einigen können oder haben sich auf nichts geeinigt. Wir haben diese Option in Betracht gezogen, uns aber dann dagegen entschieden. Wir wollten das so machen, aber dann haben wir es uns anders überlegt. Wir haben es uns anders überlegt oder ich habe es mir anders überlegt ist eine umgangssprachliche Formulierung. Also die kannst du z.B. im schriftlichen nicht benutzen. Da benutzt du in Betracht gezogen. Ich möchte im folgenden auf ihren Bericht Bezug nehmen. Ich beziehe mich auf ihren … die höheren Kosten in Kauf nehmen. Wir müssen die höheren Kosten akzeptieren. Hier, wenn ich eine Redewendung benutzen würde, würde ich sagen, wir müssen die höheren Kosten in Kauf nehmen. Wir müssen in den sauren Apfel beißen. Das ist eine Redewendung, die bedeutet, na ja, wir müssen uns jetzt mit dem mit der Situation abfinden. Wir können sie nicht ändern. Also müssen wir sie akzeptieren, in den sauren Apfel beißen. Haben Sie schon mal einen Karrierewechsel in Erwägung gezogen? Haben Sie schon mal überlegt, den Job zu wechseln? Etwas in Erwegung ziehen, die Option anschauen? Also, hast … Option angeschaut, ob du das machen möchtest? Setzen Sie bitte die Personalabteilung in Kenntnis. Das ist sehr, sehr formell. Das ist äh Jobcenter, Finanzamtdeutsch. Informieren Sie bitte die Personalabteilung. Also, du kannst jetzt nicht zu einer Freundin sagen, ich möchte dich darüber in Kenntnis setzen, dass ich morgen Abend mit dir ins Kino gehen möchte. Das geht nicht. Wir brauchen irgendeinen sehr formellen Kontext dafür. Wir legen großen Wert auf ihre Flexibilität. Es ist sehr wichtig für uns, dass sie flexibel sind. Ich kann dir sagen, die meisten Prüfer ungefähr ab dem Niveau B1 … das Wort wichtig. Wenn du schaffst, es gar nicht zu benutzen, ist das super. Wir legen großen Wert auf ihre Flexibilität. Ich lege großen Wert auf Respekt bei der Arbeit z.B. die Worte von Herrn Meer würde ich nur ungern in Zweifel ziehen. Das ist auch eine sehr elegante Formulierung. Ich würde ungern daran zweifeln, was Herr Meer gesagt hat. Wir befürchten, dass auf den Zeugen Druck ausgeübt wurde. Beachte bitte, Zeuge gehört zur Endeklination. Deswegen Zeugen hier ist nicht Plural, sondern der Zeuge auf den Zeugen. Wir befürchten, dass der Zeuge bedroht wurde. Das andere wäre, dass er … wurde, aber das ist noch mal eine andere Nomen Verbverbindung. Wir haben die Entscheidung getroffen, das Land zu verlassen. Wir haben beschlossen, ins Ausland zu ziehen. Es ist kein großer Unterschied, aber Entscheidung treffen würde ich bei großen Entscheidungen sagen. Ja, ich würde nicht sagen, ich habe die Entscheidung getroffen, Milch zu kaufen, sondern ich habe die Entscheidung getroffen, z.B. das Land zu verlassen oder zu heiraten oder irgendwas Großes zu machen. Für alles andere kannst du sagen, ich habe beschlossen, ich habe mich entschieden, geht beides, aber Entscheidung getroffen, … Es wäre hilfreich, wenn Sie daraus Konsequenzen ziehen würden. Es wäre hilfreich, wenn Sie daraus Konsequenzen ziehen würden. Konsequenzen ziehen. Also es wäre hilfreich, wenn Sie aus dieser Erfahrung lernen oder lernen würden, Konsequenzen ziehen. Das bedeutet, du siehst, was aus dieser Situation rausgekommen ist. Also was hat diese Situation gebracht. Konsequenzen ziehen. Es klingt nach einem relativ negativen Kontext. Meistens der Nachbar hat Interesse an unserem Rasenmeher bekundet. Es ist entweder formell oder ironisch. Der Nachbar interessiert sich für unseren Rasenmeher, also … oder ausleihen oder sowas. Keiner traut sich am Sohn des Chefs Kritik zu üben. Keiner traut sich den Sohn des Chefs zu kritisieren. So, das waren 20 wichtige Nomen Werbverbindungen. Sorge bitte dafür, dass du sie, wenn du eine Prüfung ablegst, dann für die Prüfung lernst, wenn du in einem formellen Kontext unterwegs bist. Bei der Arbeit z.B. Wie sowas kannst du brauchen? Also schreib mir in die Kommentare, welches Thema ich noch so aufbereiten kann und schreib mir gerne, ob du dieses Format nützlich findest. Also wenig blabla, viel nutzen, kurzes Video und wir sehen uns im nächsten Video.",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "vocv": 2
+  "src": "auto"
  },
  "IAWGZlRouds": {
   "channel": "Deutsch mit Rieke",
   "lang": "de",
-  "checked": "2026-11-26T05:28:18+00:00",
+  "checked": "2026-12-02T06:46:29+00:00",
   "title": "Arbeiten in Deutschland: Wer ist wer? (B2/C1)",
   "duration": 922,
   "published": "20251116",
@@ -97289,20 +98998,12 @@
   "tokens": 1849,
   "kw": [
    [
-    "firma",
-    "dem Verb “jemanden anstellen” verwandt. Wenn eine Firma mir einen Arbeitsvertrag gibt und",
-    25,
-    33,
-    5.0,
-    22
-   ],
-   [
     "arbeiten",
     "mit denen wir auf Deutsch über Menschen sprechen können, die arbeiten. Aber was",
     5,
     11,
     5.4,
-    18
+    33
    ],
    [
     "person",
@@ -97310,15 +99011,31 @@
     78,
     85,
     5.29,
-    16
+    28
    ],
    [
-    "begriff",
-    "“Angestellter” ist ein ganz genereller Begriff. Er beschreibt einfach nur, dass die Person bei einer",
-    78,
-    85,
-    4.88,
-    13
+    "firma",
+    "dem Verb “jemanden anstellen” verwandt. Wenn eine Firma mir einen Arbeitsvertrag gibt und",
+    25,
+    33,
+    5.0,
+    23
+   ],
+   [
+    "sagen",
+    "Firma angestellt. Ich bin eine Angestellte bei dieser Firma. Wir können zum Beispiel sagen:",
+    40,
+    49,
+    5.68,
+    22
+   ],
+   [
+    "benutzt",
+    "sind die Unterschiede zwischen all diesen Wörtern und wie benutzt man sie? Das zeig ich euch heute!",
+    10,
+    19,
+    4.67,
+    12
    ],
    [
     "arbeitnehmer",
@@ -97345,28 +99062,28 @@
     9
    ],
    [
-    "arbeiter",
-    "Was ist ein Arbeiter oder eine Arbeiterin? Dieser Begriff beschreibt meistens Personen,",
-    548,
-    555,
-    4.48,
-    5
-   ],
-   [
-    "angestellte",
-    "Beginnen wir mit dem Substantiv “der Angestellte” oder “die Angestellte”. Dieses Substantiv ist mit",
-    18,
-    26,
-    4.04,
-    9
+    "begriff",
+    "“Angestellter” ist ein ganz genereller Begriff. Er beschreibt einfach nur, dass die Person bei einer",
+    78,
+    85,
+    4.07,
+    14
    ],
    [
     "angestellter",
     "Ein “Angestellter” ist das Gegenteil von einem Selbstständigen. Der Selbstständige",
     63,
     71,
+    4.16,
+    9
+   ],
+   [
+    "angestellte",
+    "Beginnen wir mit dem Substantiv “der Angestellte” oder “die Angestellte”. Dieses Substantiv ist mit",
+    18,
+    26,
     3.68,
-    7
+    9
    ],
    [
     "chefin",
@@ -97377,20 +99094,28 @@
     6
    ],
    [
-    "beschäftigte",
-    "Mitarbeiter, Kollegin, Arbeitnehmer, Beschäftigte … Es gibt viele Wörter,",
-    0,
-    6,
-    4.17,
-    4
-   ],
-   [
     "arbeitsvertrag",
     "dem Verb “jemanden anstellen” verwandt. Wenn eine Firma mir einen Arbeitsvertrag gibt und",
     25,
     33,
     3.39,
     7
+   ],
+   [
+    "arbeit",
+    "die Person arbeitet oder was für eine Arbeit sie genau macht. Hier sind noch zwei Beispielsätze:",
+    91,
+    98,
+    3.16,
+    7
+   ],
+   [
+    "berufstätige",
+    "- “Immer mehr Berufstätige wünschen sich flexible Arbeitszeiten.”",
+    673,
+    680,
+    3.1,
+    6
    ],
    [
     "hierarchie",
@@ -97401,20 +99126,12 @@
     4
    ],
    [
-    "substantiv",
-    "Beginnen wir mit dem Substantiv “der Angestellte” oder “die Angestellte”. Dieses Substantiv ist mit",
-    18,
-    26,
-    3.21,
+    "beamte",
+    "Beamte sind zum Beispiel Polizisten, Personen in der Regierung, Menschen, die bei der Bundeswehr",
+    606,
+    613,
+    2.75,
     4
-   ],
-   [
-    "vorgesetzte",
-    "eine Person, mit der man zusammen in der gleichen Firma oder Organisation arbeitet. Vorgesetzte",
-    281,
-    289,
-    3.3,
-    3
    ],
    [
     "rieke",
@@ -97439,17 +99156,17 @@
     884,
     2.91,
     2
-   ],
-   [
-    "skripte",
-    "die meine Videos schneiden und meine Skripte schreiben, dann wäre ich eine Arbeitgeberin.",
-    152,
-    159,
-    2.87,
-    2
    ]
   ],
   "kx": [
+   [
+    "mitarbeiter",
+    "Mitarbeiter, Kollegin, Arbeitnehmer, Beschäftigte … Es gibt viele Wörter,",
+    0,
+    6,
+    5.07,
+    14
+   ],
    [
     "beispiel",
     "Firma angestellt. Ich bin eine Angestellte bei dieser Firma. Wir können zum Beispiel sagen:",
@@ -97459,20 +99176,36 @@
     12
    ],
    [
-    "personen",
-    "Das bedeutet einfach: In der Firma arbeiten 50 Personen.",
-    115,
-    122,
-    5.23,
-    12
+    "wort",
+    "Jetzt kommen wir zu einem interessanten Wort: “der Mitarbeiter”, “die Mitarbeiterin”.",
+    313,
+    320,
+    5.22,
+    11
    ],
    [
-    "wörter",
-    "Mitarbeiter, Kollegin, Arbeitnehmer, Beschäftigte … Es gibt viele Wörter,",
-    0,
-    6,
-    4.35,
-    5
+    "chef",
+    "ist sein eigener Chef. Er ist unabhängig und hat keinen Arbeitsvertrag mit einer anderen Firma.",
+    70,
+    78,
+    4.92,
+    10
+   ],
+   [
+    "unternehmen",
+    "- “Mein ehemaliger Arbeitgeber war ein Unternehmen in München.”",
+    172,
+    178,
+    5.38,
+    8
+   ],
+   [
+    "menschen",
+    "mit denen wir auf Deutsch über Menschen sprechen können, die arbeiten. Aber was",
+    5,
+    11,
+    5.21,
+    7
    ],
    [
     "beschreiben",
@@ -97480,7 +99213,47 @@
     453,
     461,
     4.33,
+    9
+   ],
+   [
+    "kollegen",
+    "Personen oder den Chef oder die Chefin bezeichnet man nicht als Kollegen. Ich könnte sagen:",
+    288,
+    296,
+    4.31,
+    9
+   ],
+   [
+    "bedeutet",
+    "Das bedeutet einfach: In der Firma arbeiten 50 Personen.",
+    115,
+    122,
+    4.52,
     5
+   ],
+   [
+    "arbeiter",
+    "Was ist ein Arbeiter oder eine Arbeiterin? Dieser Begriff beschreibt meistens Personen,",
+    548,
+    555,
+    4.48,
+    5
+   ],
+   [
+    "beschäftigte",
+    "Mitarbeiter, Kollegin, Arbeitnehmer, Beschäftigte … Es gibt viele Wörter,",
+    0,
+    6,
+    4.4,
+    5
+   ],
+   [
+    "genereller",
+    "“Angestellter” ist ein ganz genereller Begriff. Er beschreibt einfach nur, dass die Person bei einer",
+    78,
+    85,
+    4.48,
+    4
    ],
    [
     "office",
@@ -97499,12 +99272,76 @@
     4
    ],
    [
+    "meeting",
+    "- “Ich habe morgen früh ein Meeting mit meinen Kollegen.”",
+    295,
+    299,
+    3.81,
+    4
+   ],
+   [
+    "beschäftigten",
+    "Man verwendet ihn meistens im Plural: “die Beschäftigten”. Das ist ein sehr allgemeiner",
+    496,
+    503,
+    4.17,
+    3
+   ],
+   [
+    "sparkasse",
+    "- “Was macht deine Frau beruflich?” – “Sie ist Angestellte bei der Sparkasse”.",
+    48,
+    55,
+    4.09,
+    3
+   ],
+   [
+    "selbstständige",
+    "Ein “Angestellter” ist das Gegenteil von einem Selbstständigen. Der Selbstständige",
+    63,
+    71,
+    4.0,
+    3
+   ],
+   [
+    "substantiv",
+    "Beginnen wir mit dem Substantiv “der Angestellte” oder “die Angestellte”. Dieses Substantiv ist mit",
+    18,
+    26,
+    3.21,
+    4
+   ],
+   [
     "vorgesetzter",
     "Chef, Vorgesetzter, Leiter – es gibt verschiedene Worte, mit denen man die Person beschreiben kann,",
     724,
     732,
-    3.26,
+    3.05,
+    4
+   ],
+   [
+    "umgangssprachlich",
+    "Aber wie gesagt: Das ist sehr umgangssprachlich.",
+    866,
+    871,
+    3.41,
     3
+   ],
+   [
+    "vorgesetzte",
+    "eine Person, mit der man zusammen in der gleichen Firma oder Organisation arbeitet. Vorgesetzte",
+    281,
+    289,
+    3.3,
+    3
+   ],
+   [
+    "letzten",
+    "im letzten Jahr um 2 % gesunken.” Hier könnte ich auch “Arbeitnehmer” sagen.",
+    517,
+    524,
+    3.58,
+    2
    ],
    [
     "abteilungsleiter",
@@ -97515,33 +99352,64 @@
     2
    ],
    [
-    "genereller",
-    "“Angestellter” ist ein ganz genereller Begriff. Er beschreibt einfach nur, dass die Person bei einer",
-    78,
-    85,
-    2.72,
+    "mail",
+    "Wörter falsch benutzt. Wenn ich zum Beispiel in einer E-Mail an meine Kollegen schreiben würde,",
+    368,
+    375,
+    2.86,
     2
    ],
    [
-    "berufstätiger",
-    "Ein Berufstätiger ist eine Person, die einen Beruf ausübt. Das heißt: Sie geht regelmäßig arbeiten,",
-    643,
-    653,
-    2.37,
+    "besondere",
+    "Beamte haben besondere Aufgaben, aber auch besondere Rechte.",
+    619,
+    625,
+    2.56,
     2
+   ],
+   [
+    "eltern",
+    "- “Berufstätige Eltern haben oft Probleme damit,",
+    693,
+    698,
+    2.53,
+    2
+   ],
+   [
+    "skripte",
+    "die meine Videos schneiden und meine Skripte schreiben, dann wäre ich eine Arbeitgeberin.",
+    152,
+    159,
+    2.47,
+    2
+   ],
+   [
+    "arbeitgeberin",
+    "Gegensatz dazu “der Arbeitgeber” oder “die Arbeitgeberin” gehört.",
+    127,
+    134,
+    2.28,
+    2
+   ],
+   [
+    "sozialarbeiterin",
+    "Sozialarbeiterin”. Das sind Personen, die Menschen in schwierigen Lebenssituationen helfen.",
+    586,
+    594,
+    2.98,
+    1
    ]
   ],
-  "voc": 0.08654970760233918,
+  "kxv": 2,
   "tx": "Mitarbeiter, Kollegin, Arbeitnehmer, Beschäftigte … Es gibt viele Wörter, mit denen wir auf Deutsch über Menschen sprechen können, die arbeiten. Aber was sind die Unterschiede zwischen all diesen Wörtern und wie benutzt man sie? Das zeig ich euch heute! Beginnen wir mit dem Substantiv “der Angestellte” oder “die Angestellte”. Dieses Substantiv ist mit dem Verb “jemanden anstellen” verwandt. Wenn eine Firma mir einen Arbeitsvertrag gibt und mir monatlich ein festes Gehalt zahlen wird, dann stellt diese Firma mich ein. Ich bin dann bei der Firma angestellt. Ich bin eine Angestellte bei dieser … Bahnhofstraße ausgeraubt. Ein Angestellter wurde dabei verletzt.” Also: Ein Mann, der für die Bank arbeitet, wurde bei dem Raubüberfall verletzt. Oder: - “Die Firma beschäftigt 50 Angestellte.” Das bedeutet einfach: In der Firma arbeiten 50 Personen. Ihr habt vielleicht schon mal die Wörter “der Arbeitnehmer” oder “die Arbeitnehmerin” und im Gegensatz dazu “der Arbeitgeber” oder “die Arbeitgeberin” gehört. “Der Arbeitgeber” ist eine Person oder eine Firma, für die andere Personen mit einem Arbeitsvertrag arbeiten. Eine Firma wie BMW zum Beispiel ist ein Arbeitgeber. Für BMW arbeiten viele … Den Begriff “Arbeitgeber” benutzt man vor allem, wenn man über Verträge spricht oder über Gesetze oder solche Regelungen wie mit dem Home Office. Zum Beispiel: - “Der Arbeitsvertrag wird vom Arbeitgeber und vom Arbeitnehmer unterschrieben.” Hier haben wir das zweite Substantiv: der Arbeitnehmer ist das Gegenteil vom Arbeitgeber. Die Person, die für den Arbeitgeber arbeitet, ist der Arbeitnehmer. Der Arbeitnehmer ist also ein Angestellter. “Arbeitnehmer” ist wie “Arbeitgeber” ein Begriff, der vor allem benutzt wird, wenn man über vertragliche Dinge spricht, über Gesetze oder generelle … hat seine Kollegen und seine Chefin zu seiner Hochzeit eingeladen.” Oft sagt man auch “der Arbeitskollege” oder “die Arbeitskollegin”. Das bedeutet dasselbe. Jetzt kommen wir zu einem interessanten Wort: “der Mitarbeiter”, “die Mitarbeiterin”. Ich habe schon öfter gesehen und gehört, dass Deutschlerner das Wort “Mitarbeiter” falsch benutzen. Viele denken, dass “Mitarbeiter” das gleiche bedeutet wie “Kollege”. Das stimmt aber nicht. Schauen wir uns einen Beispielsatz an: - “Ich habe morgen früh ein Meeting mit meinen Mitarbeitern.” “Mitarbeiter” ist das Wort, das ein Chef benutzt, wenn er … Chefin schreibt eine E-Mail an alle Mitarbeiter und bedankt sich für das erfolgreiche Jahr.“ Und: - “Er führt einmal im Monat Einzelgespräche mit all seinen Mitarbeitern.” --- “Mitarbeiter” und “Mitarbeiterin” werden aber auch in einer etwas generellen Bedeutung benutzt, wenn man ganz allgemein über die Menschen spricht, die für eine Firma arbeiten. “Mitarbeiter” ist dann gleichbedeutend mit “Angestellte”. Ich könnte sagen: - “Das Unternehmen hat 30 Mitarbeiter” oder “Das Unternehmen hat 30 Angestellte”. Die Bedeutung ist gleich: Es arbeiten 30 Menschen für dieses Unternehmen. Oder: - … findet ihr auf deutsch-mit-rieke.de/mitglied. Schauen wir uns als nächstes den Begriff “der Beschäftigte” oder “die Beschäftigte” genauer an. Man verwendet ihn meistens im Plural: “die Beschäftigten”. Das ist ein sehr allgemeiner Begriff, mit dem man Personen beschreibt, die einen Arbeitsvertrag haben. Dieser Begriff kann ein Synonym von “die Arbeitnehmer” und von “die Angestellten” sein. Ich könnte sagen: - “Die Anzahl der Beschäftigten in Deutschland ist im letzten Jahr um 2 % gesunken.” Hier könnte ich auch “Arbeitnehmer” sagen. Oder: - “Alle Beschäftigten der Firma haben an dem Streik … arbeiten. Ein Beispiel dafür ist “der Sozialarbeiter” oder “die Sozialarbeiterin”. Das sind Personen, die Menschen in schwierigen Lebenssituationen helfen. Ein Beamter oder eine Beamtin ist eine Person, die für den Staat arbeitet; für das Land Deutschland oder für ein Bundesland wie zum Beispiel Nordrhein-Westfalen oder Sachsen. Beamte sind zum Beispiel Polizisten, Personen in der Regierung, Menschen, die bei der Bundeswehr arbeiten, Personen beim Finanzamt – aber auch Lehrerinnen und Lehrer können Beamte sein. Beamte haben besondere Aufgaben, aber auch besondere Rechte. Wenn man Beamter … arbeiten, wünschen sich flexible Arbeitszeiten. Das Adjektiv “berufstätig” benutzt man häufiger als das Substantiv. Wir können zum Beispiel sagen: - “Berufstätige Eltern haben oft Probleme damit, Kinderbetreuung und Arbeit unter einen Hut zu bekommen.” Also: Eltern, die arbeiten, haben oft Probleme damit, Kinderbetreuung und Arbeit zu organisieren. Oder: - “Der Anteil der berufstätigen Frauen ist in den letzten Jahrzehnten stark gestiegen.” Also: Der Anteil der Frauen, die arbeiten, ist gestiegen. Chef, Vorgesetzter, Leiter – es gibt verschiedene Worte, mit denen man die Person beschreiben … in Hamburg zu eröffnen.” Oder: - “Wie war dein Bewerbungsgespräch?” – “Gut! Ich habe sogar die Geschäftsführerin kennengelernt!” Hier hatte man wahrscheinlich ein Bewerbungsgespräch bei einem kleineren Unternehmen. In ganz großen Firmen kann es sein, dass man als Angestellter den Geschäftsführer niemals trifft. Den Begriff “der oder die Vorgesetzte” habt ihr vielleicht schon mal gehört. Das ist die Person, die in der Hierarchie direkt über mir steht. Also die Person, die mir sagt, welche Arbeit ich machen soll; die Person, die ich frage, ob ich an einem bestimmten Tag Urlaub nehmen kann … immer darauf an, wie genau die Firma organisiert ist. Wenn eine Firma mehrere Abteilungen hat, dann ist mein Vorgesetzter mein “Abteilungsleiter”. Wenn es Bereiche gibt, ist es der Bereichsleiter. Das bedeutet alles mehr oder weniger dasselbe. Arbeitest du in Deutschland? Hast du schon mal in Deutschland gearbeitet oder möchtest du in Zukunft in Deutschland arbeiten? Erzähl’s gerne in den Kommentaren. Das interessiert mich wirklich sehr, auch um zu entscheiden, ob ich zukünftig noch mehr Inhalte über das Arbeitsleben in Deutschland drehen werde. Vielen Dank fürs Zuschauen! Bis nächste Woche!",
   "gist": "s",
   "status": "ok",
-  "src": "cc",
-  "vocv": 2
+  "src": "cc"
  },
  "25Z9aRsbBtc": {
   "channel": "Chill German",
   "lang": "de",
-  "checked": "2026-11-26T03:52:55+00:00",
+  "checked": "2026-12-02T06:47:37+00:00",
   "title": "BEGINNER German Comprehensible Input / A1 German Listening Practice / Anfänger Deutsch",
   "duration": 688,
   "published": "20260122",
@@ -97560,6 +99428,14 @@
     105,
     117,
     5.2,
+    7
+   ],
+   [
+    "nehme",
+    "wieder auf und ich nehme die Taschen aus",
+    210,
+    222,
+    5.45,
     5
    ],
    [
@@ -97579,14 +99455,6 @@
     3
    ],
    [
-    "euch",
-    "mit euch in einen Waschsalon.",
-    85,
-    97,
-    5.71,
-    3
-   ],
-   [
     "kleidung",
     "In den Taschen ist dreckige Kleidung,",
     46,
@@ -97595,12 +99463,12 @@
     10
    ],
    [
-    "nehme",
-    "wieder auf und ich nehme die Taschen aus",
-    210,
-    222,
-    4.71,
-    5
+    "taschen",
+    "In den Taschen habe ich ganz viel dreckige Wäsche.",
+    35,
+    54,
+    4.52,
+    7
    ],
    [
     "bezahlen",
@@ -97608,15 +99476,15 @@
     420,
     431,
     4.76,
-    3
+    5
    ],
    [
-    "maschine",
-    "in die Maschine ein. Die Maschine ist sehr laut.",
-    442,
-    452,
-    4.54,
-    2
+    "schliesse",
+    "",
+    0,
+    0,
+    4.73,
+    4
    ],
    [
     "wäsche",
@@ -97643,19 +99511,11 @@
     10
    ],
    [
-    "taschen",
-    "In den Taschen habe ich ganz viel dreckige Wäsche.",
-    35,
-    54,
-    4.11,
-    6
-   ],
-   [
-    "dreckige",
-    "habe ich ganz viel dreckige Wäsche.",
-    39,
-    54,
-    3.45,
+    "nasse",
+    "Ich möchte keine nasse Wäsche. Ich",
+    562,
+    571,
+    4.13,
     4
    ],
    [
@@ -97675,11 +99535,19 @@
     4
    ],
    [
+    "hause",
+    "ich habe zu Hause keine Waschmaschine.",
+    64,
+    75,
+    3.56,
+    3
+   ],
+   [
     "trommel",
     "in der Trommel. Das hier",
     483,
     493,
-    3.55,
+    3.56,
     3
    ],
    [
@@ -97701,20 +99569,92 @@
   ],
   "kx": [
    [
-    "unsere",
-    "Ich nehme jetzt unsere Wäsche und ich lege sie in die Waschmaschine.",
-    297,
-    312,
-    5.63,
-    3
-   ],
-   [
     "natürlich",
     "und natürlich brauchen wir",
     345,
     354,
     5.62,
     3
+   ],
+   [
+    "unsere",
+    "Ich nehme jetzt unsere Wäsche und ich lege sie in die Waschmaschine.",
+    297,
+    312,
+    5.43,
+    3
+   ],
+   [
+    "super",
+    "super fahren. Palina kann super Auto fahren.",
+    173,
+    184,
+    5.19,
+    3
+   ],
+   [
+    "legen",
+    "in diese Waschmaschine legen. Jetzt ist die ganze",
+    325,
+    346,
+    4.83,
+    3
+   ],
+   [
+    "stelle",
+    "ich stelle die Taschen",
+    122,
+    132,
+    5.38,
+    2
+   ],
+   [
+    "neue",
+    "Ich hoffe, ihr habt ein paar neue Wörter",
+    640,
+    647,
+    5.36,
+    2
+   ],
+   [
+    "hoffe",
+    "Ich hoffe, dieses Video hat euch gefallen.",
+    633,
+    644,
+    4.67,
+    3
+   ],
+   [
+    "minuten",
+    "für 8 Minuten. Ich habe 1 €",
+    596,
+    606,
+    4.79,
+    2
+   ],
+   [
+    "möchte",
+    "Ich möchte keine nasse Wäsche. Ich",
+    562,
+    571,
+    4.7,
+    2
+   ],
+   [
+    "maschine",
+    "in die Maschine ein. Die Maschine ist sehr laut.",
+    442,
+    452,
+    4.54,
+    2
+   ],
+   [
+    "dreht",
+    "und dreht sich in der Trommel.",
+    480,
+    490,
+    4.53,
+    2
    ],
    [
     "sauber",
@@ -97725,19 +99665,11 @@
     2
    ],
    [
-    "dreht",
-    "und dreht sich in der Trommel.",
-    480,
-    490,
-    4.44,
-    2
-   ],
-   [
-    "schliesse",
-    "",
-    0,
-    0,
-    3.96,
+    "dreckige",
+    "habe ich ganz viel dreckige Wäsche.",
+    39,
+    54,
+    3.7,
     4
    ],
    [
@@ -97749,12 +99681,36 @@
     3
    ],
    [
-    "nasse",
-    "Ich möchte keine nasse Wäsche. Ich",
-    562,
-    571,
-    3.54,
-    3
+    "giesse",
+    "",
+    0,
+    0,
+    4.16,
+    1
+   ],
+   [
+    "wiedersehe",
+    "Video wiedersehe. Bis dahin Jam",
+    650,
+    660,
+    4.11,
+    1
+   ],
+   [
+    "angekommen",
+    "sind angekommen und haben geparkt.",
+    196,
+    206,
+    4.09,
+    1
+   ],
+   [
+    "socken",
+    "Wir haben Socken, wir haben Unterwäsche",
+    267,
+    278,
+    4.06,
+    1
    ],
    [
     "jam",
@@ -97765,11 +99721,51 @@
     2
    ],
    [
+    "chill",
+    "zu einer neuen Folge von Chill German.",
+    5,
+    13,
+    3.29,
+    1
+   ],
+   [
+    "what's",
+    "Ja. What's the difference here? I",
+    461,
+    469,
+    3.27,
+    1
+   ],
+   [
+    "seife",
+    "Das ist die Seife für die Kleidung.",
+    353,
+    364,
+    3.12,
+    1
+   ],
+   [
+    "leggings",
+    "Leggings und so weiter.",
+    288,
+    298,
+    3.04,
+    1
+   ],
+   [
     "difference",
     "Ja. What's the difference here? I",
     461,
     469,
     2.85,
+    1
+   ],
+   [
+    "fuss",
+    "",
+    0,
+    0,
+    2.63,
     1
    ],
    [
@@ -97781,28 +99777,27 @@
     1
    ],
    [
-    "giesse",
-    "",
-    0,
-    0,
-    2.62,
-    1
-   ],
-   [
     "patreon",
     "Vielen Dank an unsere Patreon Subscriber.",
     395,
     404,
     2.56,
     1
+   ],
+   [
+    "subscriber",
+    "Subscriber. Ihr seid super.",
+    398,
+    404,
+    2.52,
+    1
    ]
   ],
-  "voc": 0.14770459081836326,
+  "kxv": 2,
   "tx": "Hallo und herzlich willkommen zu einer neuen Folge von Chill German. Mein Name ist Jam. Ich spreche langsam und ihr lernt schnell. Heute haben wir eine A1 Folge. In den Taschen habe ich ganz viel dreckige Wäsche. In den Taschen ist dreckige Kleidung, dreckige Wäsche. Das ist meine dreckige Kleidung. Aber ich habe zu Hause keine Waschmaschine. Ich kann die Kleidung nicht waschen, nicht zu Hause. Ich bringe die Kleidung mit euch in einen Waschsalon. Der Waschsalon ist ein bisschen weit weg. Wir können nicht zu Fuß gehen. Wir fahren mit dem Auto. Ich öffne den Kofferraum. Der Kofferraum ist auf. Und ich stelle die Taschen in den Kofferraum. Ich stelle die Taschen in den Kofferraum. Jetzt sind die Taschen im Kofferraum und ich schließe den Kofferraum. Palina und ich sitzen jetzt im Auto. Palina fährt und ich fahre mit. Palina, kannst du gut fahren? Ich kann super fahren. Palina kann super Auto fahren. Und los geht's. Wir sind angekommen und haben geparkt. Das Auto steht auf dem Parkplatz. Also mache ich den Kofferraum wieder auf und ich nehme die Taschen aus dem Kofferraum. Ich nehme, ich verliere Wäsche. Ich nehme die Tasche aus dem Kofferraum und ich schließe den Kofferraum. Parlina und ich. Das ist Palina und das bin ich. Wir haben drei verschiedene Arten von Wäsche. Wir haben Socken, wir haben Unterwäsche und alles andere. Alles andere sind Hosen, T-Shirts, Pullover, Leggings und so weiter. Das ist die Waschmaschine. Ich nehme jetzt unsere Wäsche und ich lege sie in die Waschmaschine. Diese Waschmaschine hat ein Maximalgewicht von 8 kg. Wir können also 8 kg Wäsche in diese Waschmaschine legen. Jetzt ist die ganze Kleidung in der Waschmaschine und natürlich brauchen wir Waschmittel. Das ist die Seife für die Kleidung. Mit dem Waschmittel wird die Kleidung sauber. Ich gieße das Waschmittel in die Waschmaschine. Das Waschmittel. ist in der Waschmaschine. Vielen Dank an unsere Patreon Subscriber. Ihr seid super. Ich schließe, ich schließe die Tür von der Waschmaschine. Natürlich müssen wir bezahlen. Wir bezahlen mit Münzen. Vielen Dank für die Münzen, Palina. Ich nehme die Münzen und ich werfe sie in die Maschine ein. Die Maschine ist sehr laut. Temperature Ja. What's the difference here? I unsere Wäsche ist jetzt in der Waschmaschine und dreht sich in der Trommel. Das hier ist die Trommel. Die Trommel dreht sich und wäscht die Wäsche. Die Wäsche ist in der Waschmaschine. Wir haben bezahlt. Die Waschmaschine ist eingeschaltet und jetzt müssen wir warten. เฮ Die Wäsche sauber, aber die Wäsche ist nass. Ich möchte keine nasse Wäsche. Ich möchte keine nasse Kleidung. Wir legen die nasse Kleidung in den Trockner. Der Trockner macht die Kleidung trocken. Natürlich müssen wir auch für den Trockner bezahlen. Der Trockner kostet 1 € für 8 Minuten. Ich habe 1 € und ich bezahle für 8 Minuten und Start. Jetzt ist die Wäsche trocken und wir fahren nach Hause. Ich hoffe, dieses Video hat euch gefallen. Ich hoffe, ihr habt ein paar neue Wörter gelernt und ich hoffe, dass ich euch im nächsten Video wiedersehe. Bis dahin Jam",
   "gist": "w",
   "status": "ok",
-  "src": "auto",
-  "vocv": 2
+  "src": "auto"
  },
  "g2oICJaulTU": {
   "channel": "Authentic German Learning",
@@ -99669,7 +101664,7 @@
  "8wodim3BCUM": {
   "channel": "Daily Deutsch",
   "lang": "de",
-  "checked": "2026-11-26T03:54:13+00:00",
+  "checked": "2026-12-02T06:48:55+00:00",
   "title": "Learn German from a Simple Story | A1 My Houseplant (German for Beginners)",
   "duration": 745,
   "published": "20260630",
@@ -99691,11 +101686,19 @@
     16
    ],
    [
+    "sehe",
+    "Jeden Morgen sehe ich die Pflanze.",
+    106,
+    112,
+    5.69,
+    12
+   ],
+   [
     "jeden",
     "Jeden Morgen sehe ich die Pflanze.",
     106,
     112,
-    5.5,
+    5.62,
     12
    ],
    [
@@ -99707,19 +101710,19 @@
     10
    ],
    [
-    "tag",
-    "Ich freue mich. Ich sehe jeden Tag neue",
-    219,
-    228,
-    5.69,
-    8
+    "pflanze",
+    "Die Pflanze ist klein. The plant is small.",
+    86,
+    97,
+    4.59,
+    38
    ],
    [
     "plant",
     "My house plant. Meine Zimmerpflanze.",
     30,
     40,
-    4.27,
+    4.35,
     12
    ],
    [
@@ -99743,16 +101746,8 @@
     "Die Blätter sind schön. Ein Blatt ist groß.",
     138,
     153,
-    4.24,
+    3.84,
     7
-   ],
-   [
-    "pflanze",
-    "Die Pflanze ist klein. The plant is small.",
-    86,
-    97,
-    4.13,
-    38
    ],
    [
     "luna",
@@ -99763,12 +101758,12 @@
     7
    ],
    [
-    "nenne",
-    "Ich nenne sie Luna. I call it Luna.",
-    46,
-    56,
-    4.14,
-    6
+    "pflege",
+    "Ich pflege meine Pflanze jeden Tag.",
+    247,
+    258,
+    4.1,
+    4
    ],
    [
     "nass",
@@ -99845,12 +101840,28 @@
   ],
   "kx": [
    [
-    "sehe",
-    "Jeden Morgen sehe ich die Pflanze.",
-    106,
-    112,
-    5.18,
+    "gebe",
+    "Ich gebe der Pflanze Wasser. I give the plant water.",
+    118,
+    129,
+    5.6,
+    9
+   ],
+   [
+    "tag",
+    "Ich freue mich. Ich sehe jeden Tag neue",
+    219,
+    228,
+    5.16,
     8
+   ],
+   [
+    "nenne",
+    "Ich nenne sie Luna. I call it Luna.",
+    46,
+    56,
+    4.91,
+    7
    ],
    [
     "wasser",
@@ -99859,6 +101870,22 @@
     129,
     5.32,
     6
+   ],
+   [
+    "fenster",
+    "Ich stelle die Pflanze ans Fenster.",
+    178,
+    187,
+    4.88,
+    6
+   ],
+   [
+    "stelle",
+    "Ich stelle die Pflanze ans Fenster.",
+    178,
+    187,
+    5.38,
+    5
    ],
    [
     "grün",
@@ -99877,6 +101904,46 @@
     6
    ],
    [
+    "gesund",
+    "Meine Zimmerpflanze ist gesund. My house plant is healthy.",
+    236,
+    248,
+    4.56,
+    6
+   ],
+   [
+    "wächst",
+    "Die Pflanze wächst langsam. The plant grows slowly.",
+    167,
+    179,
+    4.46,
+    6
+   ],
+   [
+    "ans",
+    "Ich stelle die Pflanze ans Fenster.",
+    178,
+    187,
+    4.76,
+    5
+   ],
+   [
+    "your",
+    "will help you practice your absolute",
+    3,
+    9,
+    4.38,
+    5
+   ],
+   [
+    "erde",
+    "Die Erde ist nass. Die Blätter sind schön.",
+    128,
+    142,
+    3.95,
+    3
+   ],
+   [
     "again",
     "After that, you hear the story again",
     13,
@@ -99890,6 +101957,30 @@
     276,
     282,
     4.09,
+    2
+   ],
+   [
+    "look",
+    "I look at the plant. Jeden Morgen sehe ich die Pflanze.",
+    111,
+    122,
+    4.06,
+    2
+   ],
+   [
+    "english",
+    "the story with English translation. Then",
+    8,
+    14,
+    4.01,
+    2
+   ],
+   [
+    "only",
+    "with only German subtitles. Finally, we conclude with vocabulary and",
+    15,
+    24,
+    3.94,
     2
    ],
    [
@@ -99909,6 +102000,38 @@
     1
    ],
    [
+    "skills",
+    "beginner German skills. First you hear",
+    5,
+    12,
+    3.53,
+    1
+   ],
+   [
+    "before",
+    "from the story with fun questions before",
+    578,
+    584,
+    3.51,
+    1
+   ],
+   [
+    "then",
+    "the story with English translation. Then",
+    8,
+    14,
+    3.51,
+    1
+   ],
+   [
+    "did",
+    "How did you score? Share your results in",
+    739,
+    745,
+    3.48,
+    1
+   ],
+   [
     "vocabulary",
     "Finally, we conclude with vocabulary and",
     18,
@@ -99923,14 +102046,45 @@
     745,
     2.99,
     1
+   ],
+   [
+    "you'll",
+    "you'll hear the story with subtitles.",
+    11,
+    16,
+    2.89,
+    1
+   ],
+   [
+    "beginner",
+    "beginner German skills. First you hear",
+    5,
+    12,
+    2.84,
+    1
+   ],
+   [
+    "proud",
+    "I am proud of my house plant. Ich bin",
+    267,
+    277,
+    2.79,
+    1
+   ],
+   [
+    "repeat",
+    "Repeat the following simple sentences after the narrator to practice your",
+    438,
+    446,
+    2.77,
+    1
    ]
   ],
-  "voc": 0.12749615975422426,
+  "kxv": 2,
   "tx": "This is a simple slow German story that will help you practice your absolute beginner German skills. First you hear the story with English translation. Then you'll hear the story with subtitles. After that, you hear the story again with only German subtitles. Finally, we conclude with vocabulary and questions to test your understanding. Meine Zimmerpflanze. My house plant. Meine Zimmerpflanze. Ich habe eine Zimmerpflanze. I have a house plant. Ich habe eine Zimmerpflanze. Ich nenne sie Luna. I call it Luna. Ich nenne sie Luna. Sie ist jetzt 3 Monate alt. It is months old now. Sie ist jetzt 3 Monate alt. Sie ist grün. It is green. Sie ist grün. Sie steht im Wohnzimmer. Die Pflanze ist klein. The plant is small. Die Pflanze ist klein. Ich mag meine Pflanze. I like my plant. Ich mag meine Pflanze. Jeden Morgen sehe ich die Pflanze. I look at the plant. Jeden Morgen sehe ich die Pflanze. Ich gebe der Pflanze Wasser. I give the plant water. Ich gebe der Pflanze Wasser. Die Erde ist nass. Die Blätter sind schön. Ein Blatt ist groß. One le big. Ein Blatt ist groß. Ein Blatt ist klein. One le small. Ein Blatt ist klein. Die Pflanze wächst langsam. The plant grows slowly. Die Pflanze wächst langsam. Ich stelle die Pflanze ans Fenster. I put the plant by the window. Ich stelle die Pflanze ans Fenster. Dort gibt es viel Licht. Die Pflanze sieht gut aus. Plant looks good. Die Pflanze sieht gut aus. Ich freue mich. I am happy. Ich freue mich. Ich sehe jeden Tag neue Blätter. I see new leaves every day. Ich sehe jeden Tag neue Blätter. Meine Zimmerpflanze ist gesund. My house plant is healthy. Meine Zimmerpflanze ist gesund. Ich pflege meine Pflanze jeden Tag. I take care of my plant every day. Ich pflege meine Pflanze jeden Tag. Ich bin stolz auf meine Zimmerpflanze. I am proud of my house plant. Ich bin stolz auf meine Zimmerpflanze. Listen to the story again slowly English voice translation. Meine Zimmerpflanze. Ich habe eine Zimmerpflanze. Ich nenne sie Luna. Sie ist jetzt drei Monate alt. Sie ist grün. Sie steht im Wohnzimmer. Die Pflanze ist klein. Ich mag meine Pflanze. Jeden Morgen sehe ich die Pflanze. Ich gebe der Pflanze Wasser. Die Erde ist nass. Die Blätter sind schön. Ein Blatt ist groß. Ein Blatt ist klein. Die Pflanze wächst langsam. Ich stelle die Pflanze ans Fenster. Dort gibt es viel Licht. Die Pflanze sieht gut aus. Ich freue mich. Ich sehe jeden Tag neue Blätter. Meine Zimmerpflanze ist gesund. Ich pflege meine Pflanze jeden Tag. Ich bin stolz auf meine Zimmerpflanze. We will listen to the story again at a normal pace with only German subtitles. Meine Zimmerpflanze. Ich habe eine Zimmerpflanze. Ich nenne sie Luna. Sie ist jetzt drei Monate alt. Sie ist grün. Sie steht im Wohnzimmer. Die Pflanze ist klein. Ich mag meine Pflanze. Jeden Morgen sehe ich die Pflanze. Ich gebe der Pflanze Wasser. Die Erde ist nass. Die Blätter sind schön. Ein Blatt ist groß. Ein Blatt ist klein. Die Pflanze wächst langsam. Ich stelle die Pflanze ans Fenster. Dort gibt es viel Licht. Die Pflanze sieht gut aus. Ich freue mich. Ich sehe jeden Tag neue Blätter. Meine Zimmerpflanze ist gesund. Ich pflege meine Pflanze jeden Tag. Ich bin stolz auf meine Zimmerpflanze. Repeat the following simple sentences after the narrator to practice your pronunciation. Die Zimmerpflanze. Ich habe eine Zimmerpflanze. Ich habe eine Zimmerpflanze nennen. Ich nenne sie Luna. Ich nenne sie Luna. Grün. Die Pflanze ist grün. Das Wohnzimmer. Die Pflanze steht im Wohnzimmer. Klein. Die Pflanze ist klein. Wasser geben. Ich gebe der Pflanze Wasser. Das Blatt. Das Blatt ist groß. Wachsen. Die Pflanze wächst langsam. Das Fenster. Ich stelle die Pflanze ans Fenster. Gesund. Meine Zimmerpflanze ist gesund. Test your understanding of vocabulary from the story with fun questions before the timer runs How did you score? Share your results in the comments.",
   "gist": "w",
   "status": "ok",
-  "src": "auto",
-  "vocv": 2
+  "src": "auto"
  },
  "o3eimoSc7aQ": {
   "channel": "Mascha und der Bär",
@@ -146960,7 +149114,7 @@
  "WbYhid8wmOU": {
   "channel": "Deutsch Lernen Haus",
   "lang": "de",
-  "checked": "2026-11-25T23:14:29+00:00",
+  "checked": "2026-12-02T06:16:05+00:00",
   "title": "Spinoza verstehen: Philosophie, Ethik & Gott – einfach erklärt auf Deutsch! | Deutsch B2 | German B2",
   "duration": 519,
   "published": "20250118",
@@ -146974,20 +149128,12 @@
   "tokens": 1145,
   "kw": [
    [
-    "bedeutet",
-    "wurde. \"Ausschließen\" bedeutet, jemanden aus einer Gruppe oder Gemeinschaft zu entfernen.",
-    72,
-    79,
-    5.09,
-    10
-   ],
-   [
     "unsere",
     "zwar, frei zu handeln, aber in Wirklichkeit sind unsere Handlungen durch die Naturgesetze",
     231,
     237,
-    5.63,
-    6
+    5.43,
+    10
    ],
    [
     "gott",
@@ -146995,15 +149141,31 @@
     29,
     36,
     5.26,
+    7
+   ],
+   [
+    "führen",
+    "also unsere Emotionen, besser kontrollieren und ein tugendhaftes Leben führen. \"Tugendhaft\"",
+    333,
+    340,
+    5.14,
     6
    ],
    [
-    "seinen",
-    "uns heute insbesondere mit seinen Ansichten zu Ethik, Gott und dem Universum befassen.",
-    29,
-    36,
-    5.72,
-    4
+    "ideen",
+    "heute gemeinsam mit Felix über Spinozas Ideen zu sprechen. Spinoza war ein niederländischer",
+    18,
+    24,
+    5.2,
+    5
+   ],
+   [
+    "bedeutet",
+    "wurde. \"Ausschließen\" bedeutet, jemanden aus einer Gruppe oder Gemeinschaft zu entfernen.",
+    72,
+    79,
+    4.52,
+    11
    ],
    [
     "felix",
@@ -147030,20 +149192,20 @@
     5
    ],
    [
-    "erkenntnis",
-    "aber wir können unsere Einstellung dazu ändern. Durch die Erkenntnis der Notwendigkeit können",
-    270,
-    276,
-    4.25,
-    4
-   ],
-   [
     "ethik",
     "uns heute insbesondere mit seinen Ansichten zu Ethik, Gott und dem Universum befassen.",
     29,
     36,
     4.11,
     9
+   ],
+   [
+    "universum",
+    "uns heute insbesondere mit seinen Ansichten zu Ethik, Gott und dem Universum befassen.",
+    29,
+    36,
+    4.13,
+    5
    ],
    [
     "vernunft",
@@ -147062,14 +149224,6 @@
     3
    ],
    [
-    "universum",
-    "uns heute insbesondere mit seinen Ansichten zu Ethik, Gott und dem Universum befassen.",
-    29,
-    36,
-    4.13,
-    3
-   ],
-   [
     "gelassenheit",
     "wir innere Ruhe und Gelassenheit finden. \"Gelassenheit\" beschreibt einen Zustand der",
     275,
@@ -147078,28 +149232,28 @@
     4
    ],
    [
-    "befolgen",
-    "sich an etwas zu halten, es zu befolgen. Wir können unser Schicksal nicht ändern,",
-    265,
-    271,
-    3.59,
-    2
+    "jüdische",
+    "Natürlich, Felix. Baruch Spinoza wurde 1632 in Amsterdam in eine jüdische Familie geboren.",
+    52,
+    60,
+    3.49,
+    3
    ],
    [
-    "universums",
-    "bedeutete Spinozas Gottesvorstellung für sein Verständnis des Universums?",
-    182,
-    187,
-    3.57,
-    2
+    "philosophische",
+    "Ausschluss seine philosophische Entwicklung beeinflusst hat?",
+    84,
+    88,
+    3.42,
+    3
    ],
    [
-    "fundierte",
-    "helfen, einen klaren Kopf zu bewahren und fundierte Entscheidungen zu treffen. \"Fundierte",
-    396,
-    404,
-    3.47,
-    2
+    "zustand",
+    "wir innere Ruhe und Gelassenheit finden. \"Gelassenheit\" beschreibt einen Zustand der",
+    275,
+    282,
+    3.18,
+    3
    ],
    [
     "spinozas",
@@ -147118,19 +149272,19 @@
     12
    ],
    [
+    "naturgesetze",
+    "zwar, frei zu handeln, aber in Wirklichkeit sind unsere Handlungen durch die Naturgesetze",
+    231,
+    237,
+    2.96,
+    3
+   ],
+   [
     "zuhörerinnen",
     "Guten Tag, liebe Zuhörerinnen und Zuhörer! Ich bin Lisa, und ich freue mich,",
     13,
     19,
     2.27,
-    3
-   ],
-   [
-    "pantheismus",
-    "dass Gott und die Natur identisch sind. Das nennt man Pantheismus. \"Pan\" bedeutet",
-    135,
-    141,
-    2.04,
     3
    ]
   ],
@@ -147144,6 +149298,22 @@
     4
    ],
    [
+    "gibt",
+    "das nach unveränderlichen Naturgesetzen funktioniert. Es gibt keine Zufälle, alles",
+    191,
+    197,
+    5.6,
+    4
+   ],
+   [
+    "neuen",
+    "Hallo und herzlich willkommen zu einer neuen Episode unseres Podcasts! Ich bin Felix, und heute",
+    0,
+    7,
+    5.36,
+    4
+   ],
+   [
     "sondern",
     "intellektuell anregend ist, sondern auch viele praktische Anwendungen",
     40,
@@ -147152,19 +149322,83 @@
     3
    ],
    [
-    "zustand",
-    "wir innere Ruhe und Gelassenheit finden. \"Gelassenheit\" beschreibt einen Zustand der",
-    275,
-    282,
-    4.79,
+    "sah",
+    "Trennung von Körper und Geist ab. Daher sah er den freien Willen als eine Illusion an. Wir glauben",
+    225,
+    232,
+    5.69,
     3
    ],
    [
-    "ideen",
-    "heute gemeinsam mit Felix über Spinozas Ideen zu sprechen. Spinoza war ein niederländischer",
-    18,
-    24,
-    4.78,
+    "genau",
+    "Genau, Lisa! Und das Spannende ist, dass Spinozas Philosophie nicht nur",
+    35,
+    41,
+    5.65,
+    3
+   ],
+   [
+    "erkenntnis",
+    "aber wir können unsere Einstellung dazu ändern. Durch die Erkenntnis der Notwendigkeit können",
+    270,
+    276,
+    4.25,
+    4
+   ],
+   [
+    "handeln",
+    "zwar, frei zu handeln, aber in Wirklichkeit sind unsere Handlungen durch die Naturgesetze",
+    231,
+    237,
+    4.74,
+    3
+   ],
+   [
+    "vorstellung",
+    "\"alles\" und \"Theos\" bedeutet \"Gott\" – also die Vorstellung, dass Gott in allem ist,",
+    140,
+    148,
+    4.63,
+    3
+   ],
+   [
+    "verständnis",
+    "bedeutete Spinozas Gottesvorstellung für sein Verständnis des Universums?",
+    182,
+    187,
+    4.61,
+    3
+   ],
+   [
+    "schicksal",
+    "sich an etwas zu halten, es zu befolgen. Wir können unser Schicksal nicht ändern,",
+    265,
+    271,
+    4.5,
+    3
+   ],
+   [
+    "werk",
+    "Genau, Felix. Und natürlich bietet Spinozas Werk auch sprachlich viele Anknüpfungspunkte",
+    420,
+    426,
+    4.27,
+    3
+   ],
+   [
+    "betonen",
+    "Beide betonen die Bedeutung der Vernunft, der Selbstbeherrschung und der Akzeptanz des",
+    360,
+    365,
+    3.98,
+    3
+   ],
+   [
+    "ruhe",
+    "wir innere Ruhe und Gelassenheit finden. \"Gelassenheit\" beschreibt einen Zustand der",
+    275,
+    282,
+    3.92,
     3
    ],
    [
@@ -147180,16 +149414,56 @@
     "Er erhielt eine traditionelle jüdische Erziehung, wandte sich aber später von",
     60,
     66,
-    4.16,
+    4.15,
     2
    ],
    [
-    "faszinierende",
-    "tauchen wir in die faszinierende Welt eines der größten Denker der Geschichte ein: Baruch Spinoza.",
-    6,
-    14,
-    3.41,
+    "episode",
+    "Hallo und herzlich willkommen zu einer neuen Episode unseres Podcasts! Ich bin Felix, und heute",
+    0,
+    7,
+    4.14,
     2
+   ],
+   [
+    "begriffe",
+    "für Deutschlernende. Wir haben heute viele wichtige Begriffe kennengelernt,",
+    425,
+    431,
+    4.07,
+    2
+   ],
+   [
+    "befolgen",
+    "sich an etwas zu halten, es zu befolgen. Wir können unser Schicksal nicht ändern,",
+    265,
+    271,
+    3.59,
+    2
+   ],
+   [
+    "innere",
+    "wir innere Ruhe und Gelassenheit finden. \"Gelassenheit\" beschreibt einen Zustand der",
+    275,
+    282,
+    3.55,
+    2
+   ],
+   [
+    "emotionen",
+    "also unsere Emotionen, besser kontrollieren und ein tugendhaftes Leben führen. \"Tugendhaft\"",
+    333,
+    340,
+    3.46,
+    2
+   ],
+   [
+    "sinn",
+    "Ethik? Wenn alles vorherbestimmt ist, welchen Sinn hat dann moralisches Handeln?",
+    248,
+    255,
+    3.56,
+    1
    ],
    [
     "tugend",
@@ -147200,6 +149474,22 @@
     1
    ],
    [
+    "sprachlich",
+    "Genau, Felix. Und natürlich bietet Spinozas Werk auch sprachlich viele Anknüpfungspunkte",
+    420,
+    426,
+    3.55,
+    1
+   ],
+   [
+    "pantheismus",
+    "dass Gott und die Natur identisch sind. Das nennt man Pantheismus. \"Pan\" bedeutet",
+    135,
+    141,
+    2.04,
+    3
+   ],
+   [
     "selbstbeherrschung",
     "Beide betonen die Bedeutung der Vernunft, der Selbstbeherrschung und der Akzeptanz des",
     360,
@@ -147208,20 +149498,43 @@
     2
    ],
    [
-    "naturgesetze",
-    "zwar, frei zu handeln, aber in Wirklichkeit sind unsere Handlungen durch die Naturgesetze",
-    231,
-    237,
-    2.89,
+    "baruch",
+    "tauchen wir in die faszinierende Welt eines der größten Denker der Geschichte ein: Baruch Spinoza.",
+    6,
+    14,
+    2.6,
+    2
+   ],
+   [
+    "determiniert",
+    "determiniert. \"Determiniert\" bedeutet, dass unsere Handlungen durch äußere Faktoren bestimmt sind.",
+    236,
+    244,
+    2.55,
+    2
+   ],
+   [
+    "geometrischer",
+    "Hauptwerk heißt \"Ethik, nach geometrischer Methode dargestellt.\" \"Die Ethik\" ist die Lehre von Moral",
+    103,
+    110,
+    2.55,
+    2
+   ],
+   [
+    "tugendhaft",
+    "also unsere Emotionen, besser kontrollieren und ein tugendhaftes Leben führen. \"Tugendhaft\"",
+    333,
+    340,
+    2.53,
     2
    ]
   ],
+  "kxv": 2,
   "tx": "Hallo und herzlich willkommen zu einer neuen Episode unseres Podcasts! Ich bin Felix, und heute tauchen wir in die faszinierende Welt eines der größten Denker der Geschichte ein: Baruch Spinoza. Guten Tag, liebe Zuhörerinnen und Zuhörer! Ich bin Lisa, und ich freue mich, heute gemeinsam mit Felix über Spinozas Ideen zu sprechen. Spinoza war ein niederländischer Philosoph des 17. Jahrhunderts, dessen Werke bis heute Einfluss haben. Wir werden uns heute insbesondere mit seinen Ansichten zu Ethik, Gott und dem Universum befassen. Genau, Lisa! Und das Spannende ist, dass Spinozas Philosophie … Felix. Baruch Spinoza wurde 1632 in Amsterdam in eine jüdische Familie geboren. Er erhielt eine traditionelle jüdische Erziehung, wandte sich aber später von orthodoxen Lehren ab. Das führte dazu, dass er 1656 aus der jüdischen Gemeinde ausgeschlossen wurde. \"Ausschließen\" bedeutet, jemanden aus einer Gruppe oder Gemeinschaft zu entfernen. Das klingt nach einer sehr dramatischen Wende in seinem Leben. Kann man sagen, dass dieser Ausschluss seine philosophische Entwicklung beeinflusst hat? Absolut, Felix. Nach dem Ausschluss widmete sich Spinoza ganz der Philosophie. Er führte ein … die Lehre von Moral und Werten. Der Ausdruck \"nach geometrischer Methode dargestellt\" bedeutet, dass er seine Argumente wie in der Mathematik aufgebaut hat, mit Definitionen, Axiomen und Theoremen. Das klingt nach einer sehr strukturierten Herangehensweise an die Philosophie! Was sind denn die Hauptthemen in Spinozas \"Ethik\"? Ein zentrales Thema ist Spinozas Gottesbegriff. Er vertrat die Ansicht, dass Gott und die Natur identisch sind. Das nennt man Pantheismus. \"Pan\" bedeutet \"alles\" und \"Theos\" bedeutet \"Gott\" – also die Vorstellung, dass Gott in allem ist, dass Gott alles ist. Gott ist … sahen darin eine Form des Atheismus, also die Ablehnung der Existenz Gottes. \"Umstritten\" bedeutet, dass viele Menschen unterschiedliche Meinungen darüber hatten und darüber diskutierten. Ich kann mir vorstellen, dass das zu heftigen Diskussionen geführt hat. Was bedeutete Spinozas Gottesvorstellung für sein Verständnis des Universums? Für Spinoza war das Universum ein einheitliches, notwendiges System, das nach unveränderlichen Naturgesetzen funktioniert. Es gibt keine Zufälle, alles geschieht aus Notwendigkeit. \"Unveränderlich\" bedeutet, dass sich etwas nicht ändert, es bleibt immer … Geist und der menschliche Körper zwei Aspekte derselben Substanz sind. Er lehnte die traditionelle Vorstellung einer Trennung von Körper und Geist ab. Daher sah er den freien Willen als eine Illusion an. Wir glauben zwar, frei zu handeln, aber in Wirklichkeit sind unsere Handlungen durch die Naturgesetze determiniert. \"Determiniert\" bedeutet, dass unsere Handlungen durch äußere Faktoren bestimmt sind. Das ist eine ziemlich deterministische Sichtweise. Wie passt das zu Spinozas Ethik? Wenn alles vorherbestimmt ist, welchen Sinn hat dann moralisches Handeln? Spinoza argumentiert, … ändern, aber wir können unsere Einstellung dazu ändern. Durch die Erkenntnis der Notwendigkeit können wir innere Ruhe und Gelassenheit finden. \"Gelassenheit\" beschreibt einen Zustand der inneren Ruhe und Ausgeglichenheit, auch in schwierigen Situationen. Das klingt nach einer sehr stoischen Haltung. Man soll also sein Schicksal akzeptieren und das Beste daraus machen? Genau, Felix. Spinoza nennt diesen Zustand der Gelassenheit \"acquiescentia in se ipso\", was so viel bedeutet wie \"Ruhen in sich selbst\". Es ist ein Zustand der Zufriedenheit, der aus der Einsicht in die Ordnung des Universums … Spinoza betont die Bedeutung der Vernunft und der Erkenntnis. Durch die richtige Einsicht in die Natur der Dinge können wir unsere Affekte, also unsere Emotionen, besser kontrollieren und ein tugendhaftes Leben führen. \"Tugendhaft\" bedeutet, moralisch gut zu handeln, ethische Prinzipien zu befolgen. Das erinnert mich an die antiken Philosophen, die auch die Bedeutung der Tugend betonten. Gibt es da Parallelen zwischen Spinoza und beispielsweise den Stoikern? Auf jeden Fall, Felix. Spinoza war stark von der stoischen Philosophie beeinflusst. Beide betonen die Bedeutung der Vernunft, der … Was würdest du sagen, ist die wichtigste Botschaft, die wir aus Spinozas \"Ethik\" für unser modernes Leben mitnehmen können? Ich denke, Spinozas Betonung der Vernunft und der Erkenntnis ist auch heute noch relevant. In einer Welt voller Unsicherheit und Komplexität kann uns die Suche nach Wissen und Verständnis helfen, einen klaren Kopf zu bewahren und fundierte Entscheidungen zu treffen. \"Fundierte Entscheidungen\" sind Entscheidungen, die auf Wissen und sorgfältiger Überlegung basieren. Das ist ein sehr schöner Gedanke, Lisa. Spinozas Philosophie kann uns also dabei helfen, ein … Begriffe kennengelernt, wie zum Beispiel \"Pantheismus,\" \"Ethik,\" \"Notwendigkeit,\" und \"Gelassenheit.\" Es lohnt sich, diese Begriffe zu wiederholen und in eigenen Sätzen zu verwenden. Da stimme ich dir vollkommen zu, Lisa. Das Eintauchen in philosophische Texte ist eine hervorragende Möglichkeit, seinen Wortschatz zu erweitern und ein tieferes Verständnis für die Sprache zu entwickeln. Man lernt nicht nur neue Wörter, sondern auch, wie man komplexe Ideen ausdrückt. Und vergesst nicht, liebe Zuhörerinnen und Zuhörer, dass ihr euch die \"Ethik\" von Spinoza auch im Original oder in … Spinozas faszinierende Gedankenwelt geführt hast. Sehr gerne, Felix. Es war mir ein Vergnügen, über diesen wichtigen Denker zu sprechen. Und an unsere Zuhörerinnen und Zuhörer: Vielen Dank fürs Zuhören! Wir hoffen, dass euch diese Episode gefallen hat und ihr etwas Neues lernen konntet. Wir sehen uns beim nächsten Mal, wenn wir uns einem neuen, interessanten Thema widmen. Ihr könnt gespannt sein, es wird sicher wieder viele interessante und auch ganz unterschiedliche Vokabeln zu lernen geben und ihr werdet bestimmt wieder euer Deutsch verbessern. Bis dann! Tschüss und bis zum nächsten Mal!",
   "gist": "s",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.15330188679245282,
-  "vocv": 2
+  "src": "cc"
  },
  "uUy4BBACeGU": {
   "channel": "tagesschau",
