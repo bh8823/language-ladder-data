@@ -43695,7 +43695,7 @@
  "4cAi7MCWycY": {
   "channel": "Dr Wasim Zahid",
   "lang": "no",
-  "checked": "2026-11-26T05:29:28+00:00",
+  "checked": "2026-12-02T16:39:11+00:00",
   "title": "Trening eller kosthold, HVA er viktigst for god helse?",
   "duration": 308,
   "published": "20251210",
@@ -43709,11 +43709,27 @@
   "tokens": 690,
   "kw": [
    [
+    "spiste",
+    "både spiste usunt og som ikke var fysisk",
+    64,
+    71,
+    5.2,
+    10
+   ],
+   [
     "både",
     "kombinasjon, altså både sunt kosthold og",
     14,
     19,
     5.76,
+    7
+   ],
+   [
+    "høyere",
+    "høyere risiko for hjerte og karsykdom",
+    241,
+    249,
+    5.37,
     7
    ],
    [
@@ -43725,36 +43741,28 @@
     7
    ],
    [
-    "altså",
-    "kombinasjon, altså både sunt kosthold og",
-    14,
-    19,
-    5.52,
-    5
-   ],
-   [
-    "trening",
-    "trening? Svaret er kanskje ikke det du",
-    4,
-    11,
-    4.89,
-    5
-   ],
-   [
     "sunt",
     "liv? Er det sunt kosthold eller er det",
     2,
     8,
-    4.39,
+    4.33,
     14
    ],
    [
-    "spiste",
-    "både spiste usunt og som ikke var fysisk",
-    64,
-    71,
-    4.51,
-    9
+    "trente",
+    "de som både trente og spiste sunt, de",
+    124,
+    132,
+    4.68,
+    11
+   ],
+   [
+    "kategori",
+    "fire kategorier. Kategori 1, det var de",
+    42,
+    50,
+    4.2,
+    7
    ],
    [
     "hjerte",
@@ -43765,14 +43773,6 @@
     6
    ],
    [
-    "total",
-    "som heter total mortalitet, altså hvor",
-    70,
-    75,
-    4.42,
-    4
-   ],
-   [
     "kosthold",
     "liv? Er det sunt kosthold eller er det",
     2,
@@ -43781,28 +43781,28 @@
     10
    ],
    [
-    "trente",
-    "de som både trente og spiste sunt, de",
-    124,
-    132,
-    3.99,
-    8
+    "spesifikt",
+    "også spesifikt på kardiovaskulær død, det vil si død som skyldtes hjerte og",
+    74,
+    83,
+    4.02,
+    2
+   ],
+   [
+    "inntak",
+    "ble definert som et høyt inntak av",
+    94,
+    100,
+    3.74,
+    2
    ],
    [
     "usunt",
     "hadde et usunt kosthold, men var fysisk",
     57,
     65,
-    3.68,
+    3.43,
     5
-   ],
-   [
-    "viktigst",
-    "Hva er viktigst for et langt og godt",
-    0,
-    5,
-    4.16,
-    3
    ],
    [
     "fedme",
@@ -43810,6 +43810,14 @@
     226,
     235,
     3.5,
+    3
+   ],
+   [
+    "overvektige",
+    "overvektige som enten var trente eller",
+    223,
+    231,
+    3.37,
     3
    ],
    [
@@ -43821,6 +43829,14 @@
     2
    ],
    [
+    "utrente",
+    "grupper. en normalvektige, men utrente, overvektige som enten var trente eller",
+    219,
+    231,
+    2.71,
+    4
+   ],
+   [
     "karsykdom",
     "karsykdom. sunt kosthold. Det ble definert som de som spiste mer frukt og",
     80,
@@ -43829,19 +43845,11 @@
     4
    ],
    [
-    "utrente",
-    "grupper. en normalvektige, men utrente, overvektige som enten var trente eller",
-    219,
-    231,
-    2.47,
-    3
-   ],
-   [
     "veltrente",
     "normalvektige og veltrente med følgende grupper. en normalvektige, men utrente,",
     215,
     227,
-    2.63,
+    2.82,
     2
    ],
    [
@@ -43855,12 +43863,36 @@
   ],
   "kx": [
    [
-    "langt",
+    "viktigst",
     "Hva er viktigst for et langt og godt",
     0,
     5,
-    5.56,
-    4
+    5.67,
+    5
+   ],
+   [
+    "altså",
+    "kombinasjon, altså både sunt kosthold og",
+    14,
+    19,
+    5.52,
+    5
+   ],
+   [
+    "gruppen",
+    "Og den gruppen som det gikk dårligst",
+    104,
+    109,
+    5.02,
+    5
+   ],
+   [
+    "trening",
+    "trening? Svaret er kanskje ikke det du",
+    4,
+    11,
+    4.89,
+    5
    ],
    [
     "liv",
@@ -43871,11 +43903,19 @@
     4
    ],
    [
-    "kategori",
-    "fire kategorier. Kategori 1, det var de",
-    42,
-    50,
-    4.2,
+    "langt",
+    "Hva er viktigst for et langt og godt",
+    0,
+    5,
+    5.39,
+    4
+   ],
+   [
+    "total",
+    "som heter total mortalitet, altså hvor",
+    70,
+    75,
+    4.42,
     4
    ],
    [
@@ -43883,39 +43923,95 @@
     "aktive. Kategori 2, det var de som hadde",
     49,
     55,
-    4.56,
+    4.77,
     3
    ],
    [
-    "overvektige",
-    "overvektige som enten var trente eller",
-    223,
-    231,
-    3.68,
-    3
+    "kjøtt",
+    "prosessert kjøtt, høyt inntak av rødt",
+    96,
+    103,
+    4.73,
+    2
+   ],
+   [
+    "risiko",
+    "høyere risiko for hjerte og karsykdom",
+    241,
+    249,
+    4.64,
+    2
+   ],
+   [
+    "aktivitet",
+    "forskning viser at fysisk aktivitet er",
+    279,
+    284,
+    4.56,
+    2
    ],
    [
     "studien",
     "studien den fulgte 5000 mennesker over",
     32,
     41,
-    4.11,
+    4.48,
     2
    ],
    [
-    "skyldtes",
-    "det vil si død som skyldtes hjerte og",
-    77,
-    83,
-    3.57,
+    "regelmessig",
+    "regelmessig og tren med så høy",
+    298,
+    305,
+    4.19,
     1
    ],
    [
-    "kategoriene",
-    "kategoriene. Når det gjelder total mortalitet, altså hvor mange som døde i",
-    116,
-    125,
-    3.55,
+    "faktorene",
+    "effekten av de to enkelte faktorene. Og",
+    19,
+    26,
+    4.12,
+    1
+   ],
+   [
+    "rammet",
+    "tidlig eller bli rammet av hjerte og",
+    189,
+    195,
+    4.06,
+    1
+   ],
+   [
+    "åpenbare",
+    "Det åpenbare svaret er selvfølgelig en",
+    12,
+    17,
+    4.05,
+    1
+   ],
+   [
+    "realistisk",
+    "mine, det er jo ikke realistisk, fordi",
+    292,
+    296,
+    4.04,
+    1
+   ],
+   [
+    "heter",
+    "som heter total mortalitet, altså hvor",
+    70,
+    75,
+    4.02,
+    1
+   ],
+   [
+    "svært",
+    "ikke, det er svært viktig for et langt",
+    266,
+    273,
+    3.43,
     1
    ],
    [
@@ -43935,11 +44031,19 @@
     1
    ],
    [
-    "meieriprodukter",
-    "grønt. Meieriprodukter med lite fett, helkornsprodukter, nøtter, belgvekster",
-    84,
-    95,
-    2.94,
+    "nøtter",
+    "helkornsprodukter, nøtter, belgvekster og så videre. Mens et usun kosthold, det",
+    87,
+    97,
+    3.07,
+    1
+   ],
+   [
+    "orker",
+    "intensitet som du orker. あ",
+    300,
+    308,
+    3.07,
     1
    ],
    [
@@ -43947,11 +44051,35 @@
     "prosessert kjøtt, høyt inntak av rødt",
     96,
     103,
-    2.84,
+    2.76,
+    1
+   ],
+   [
+    "sukkerholdig",
+    "kjøtt, sukkerholdig drikke og et høyt",
+    99,
+    104,
+    2.28,
+    1
+   ],
+   [
+    "belgvekster",
+    "helkornsprodukter, nøtter, belgvekster og så videre. Mens et usun kosthold, det",
+    87,
+    97,
+    2.23,
+    1
+   ],
+   [
+    "metaanalyse",
+    "oversikt og en metaanalyse publisert i",
+    198,
+    205,
+    2.12,
     1
    ]
   ],
-  "voc": 0.1246376811594203,
+  "kxv": 2,
   "tx": "Hva er viktigst for et langt og godt liv? Er det sunt kosthold eller er det trening? Svaret er kanskje ikke det du tror. Det åpenbare svaret er selvfølgelig en kombinasjon, altså både sunt kosthold og trening, men det er gjort forskningsstudier som har sett på effekten av de to enkelte faktorene. Og vi vet faktisk hva som er viktigst for et langt og godt liv mellom et sunt kosthold og trening. La oss se på et par forskningsstudier her. Den første studien den fulgte 5000 mennesker over en periode på 14 år. Og man tok disse 500 000 menneskene og delte dem inn i fire kategorier. Kategori 1, det var de som hadde et sunt kosthold og var fysisk aktive. Kategori 2, det var de som hadde et sunt kosthold, men var fysisk innaktive. kategori 3. Det var de som hadde et usunt kosthold, men var fysisk aktive. Og kategori 4, det var de som både spiste usunt og som ikke var fysisk aktive. Og det man så på, det var noe som heter total mortalitet, altså hvor mange som dør i hver gruppe. Og man så også spesifikt på kardiovaskulær død, det vil si død som skyldtes hjerte og karsykdom. sunt kosthold. Det ble definert som de som spiste mer frukt og grønt. Meieriprodukter med lite fett, helkornsprodukter, nøtter, belgvekster og så videre. Mens et usun kosthold, det ble definert som et høyt inntak av prosessert kjøtt, høyt inntak av rødt kjøtt, sukkerholdig drikke og et høyt saltinntak. Og den gruppen som det gikk dårligst med, det var jo ikke noe overraskelse. Det var de som både spiste usunt og som var fysisk innaktive. Men det er mer interessant å se på de tre andre kategoriene. Når det gjelder total mortalitet, altså hvor mange som døde i de forskjellige gruppene, så så man at de som både trente og spiste sunt, de hadde en 21% risikoreduksjon. Mens de som trente, men spiste usunt, de gjorde det også ganske bra. De hadde en 16% risikoreduksjon for total mortalitet. Men her kommer kanskje det som var mest overraskende. De som spiste sunt, men ikke trente, de hadde bare en 9% risikoreduksjon. Og hvis man så på hjerte og karmortalitet spesifikt, så var det en slik at de som både trente og spiste sunt, de hadde en 26% risikoreduksjon. Mens de som trente, men spiste usunt, de hadde en 17% risikoreduksjon. Men de som spiste sunt, men ikke trente, de hadde bare en 6% risikoreduksjon for kardiovaskulær mortalitet. Så konklusjonen fra denne studien, det var at det beste er selvfølgelig at du både trener og spiser sunt for å unngå å dø tidlig eller bli rammet av hjerte og kartsykdom, men effekten av trening er den største. Så har vi en annen artikkel her. Eh, dette her er en systematisk oversikt og en metaanalyse publisert i år i 2025. Og den så på effekten av kondisjonsnivået ditt og BMI på hjerte og karsykdom og total mortalitet. Og her sammenlignet man gruppen som var altså normalvektige og veltrente med følgende grupper. en normalvektige, men utrente, overvektige som enten var trente eller utrente og de med fedme som enten var trente eller utrente. Og resultatene de viste at overvektige og de med fedme som også var godt trent, de hadde ikke høyere risiko for hjerte og karsykdom enn normalvektige og veltrente. og alle de som var i kategorien utrent, det vil si både normalvektige, overvektige og de med fedme, hadde høyere risiko for hjerte- og karsykdom og høyere totalmortalitet. Så dette viser igjen at kondisjonsnivået ditt, altså hvorvidt du trener eller ikke, det er svært viktig for et langt og sunt og godt liv. Dermed har vi da konklusjonen. Hva er viktigst for et langt og godt liv? Er det et sunt kosthold eller er det trening? Vel, forskning viser at fysisk aktivitet er det viktigste, men selvsagt kombinasjonen av sunt kosthold og fysisk aktivitet er det beste. Og det er derfor jeg pleier å si at hvis jeg kunne gitt kun ett medisinsk råd til pasientene mine, det er jo ikke realistisk, fordi jeg ville selvfølgelig gitt mer enn ett råd bare, så ville det vært tren regelmessig og tren med så høy intensitet som du orker. あ",
   "gist": "w",
   "status": "ok",
@@ -48116,7 +48244,7 @@
  "ppc3rSJX7jY": {
   "channel": "Learn Norwegian Now! (Lær Norsk Nå)",
   "lang": "no",
-  "checked": "2026-11-26T04:23:13+00:00",
+  "checked": "2026-12-02T14:52:05+00:00",
   "title": "Learn Norwegian Words in the Forest: Mose og maurtue",
   "duration": 205,
   "published": "20241002",
@@ -48138,6 +48266,104 @@
     4
    ],
    [
+    "store",
+    "Det trenger store,store mengder med vann.",
+    42,
+    46,
+    5.76,
+    3
+   ],
+   [
+    "kommer",
+    "Så, hvis dere kommer litt nærmere, så det grønne her, det er mykt og grønt",
+    13,
+    20,
+    5.74,
+    3
+   ],
+   [
+    "hjemmet",
+    "Så maurtue, det er rett og slett hjemmet til maurene.",
+    98,
+    105,
+    5.49,
+    3
+   ],
+   [
+    "grønne",
+    "Jeg tenkte å begynne med det grønne som dere ser bak meg her.",
+    7,
+    14,
+    4.61,
+    6
+   ],
+   [
+    "grønt",
+    "Så, hvis dere kommer litt nærmere, så det grønne her, det er mykt og grønt",
+    13,
+    20,
+    4.41,
+    3
+   ],
+   [
+    "skogen",
+    "Hei der alle sammen. En kjapp video fra skogen igjen. Jeg tenkte å vise dere bare noen få ord fra skogen.",
+    0,
+    8,
+    4.43,
+    2
+   ],
+   [
+    "bakken",
+    "Men den går også veldig, veldig langt under bakken.",
+    159,
+    163,
+    4.27,
+    2
+   ],
+   [
+    "mose",
+    "og kalles for mose på norsk. Så dette her grønne som dere ser rundt meg her. Dette er mose.",
+    20,
+    29,
+    3.66,
+    11
+   ],
+   [
+    "heter",
+    "Så det var to ord for i dag. Husker dere, hva heter det grønne her?",
+    173,
+    182,
+    4.02,
+    2
+   ],
+   [
+    "mykt",
+    "Så, hvis dere kommer litt nærmere, så det grønne her, det er mykt og grønt",
+    13,
+    20,
+    3.89,
+    2
+   ],
+   [
+    "vepsen",
+    "De skal spise den stakkars vepsen",
+    112,
+    116,
+    3.27,
+    5
+   ],
+   [
+    "maurtue",
+    "Dette kaller vi for en maurtue.",
+    85,
+    90,
+    2.28,
+    6
+   ]
+  ],
+  "kx": [
+   [
     "ord",
     "Hei der alle sammen. En kjapp video fra skogen igjen. Jeg tenkte å vise dere bare noen få ord fra skogen.",
     0,
@@ -48154,6 +48380,22 @@
     3
    ],
    [
+    "finne",
+    "Så jeg kan anbefale, hvis dere skal sette opp et telt, finne en plass med litt mose, så kommer dere til å sove",
+    60,
+    67,
+    5.74,
+    2
+   ],
+   [
+    "annen",
+    "Så, la oss gå litt videre, så skal jeg vise dere en annen ting.",
+    71,
+    78,
+    5.6,
+    2
+   ],
+   [
     "bak",
     "Jeg tenkte å begynne med det grønne som dere ser bak meg her.",
     7,
@@ -48162,125 +48404,67 @@
     2
    ],
    [
-    "grønne",
-    "Jeg tenkte å begynne med det grønne som dere ser bak meg her.",
-    7,
-    14,
-    4.68,
-    6
-   ],
-   [
-    "grønt",
-    "Så, hvis dere kommer litt nærmere, så det grønne her, det er mykt og grønt",
-    13,
-    20,
-    4.41,
-    3
-   ],
-   [
-    "hjemmet",
-    "Så maurtue, det er rett og slett hjemmet til maurene.",
-    98,
-    105,
-    4.37,
-    3
-   ],
-   [
-    "bakken",
-    "Men den går også veldig, veldig langt under bakken.",
-    159,
-    163,
-    4.76,
-    2
-   ],
-   [
-    "mose",
-    "og kalles for mose på norsk. Så dette her grønne som dere ser rundt meg her. Dette er mose.",
-    20,
-    29,
-    3.66,
-    11
-   ],
-   [
-    "mykt",
-    "Så, hvis dere kommer litt nærmere, så det grønne her, det er mykt og grønt",
-    13,
-    20,
-    3.61,
-    2
-   ],
-   [
-    "maurene",
-    "Så maurtue, det er rett og slett hjemmet til maurene.",
-    98,
-    105,
-    2.98,
-    8
-   ],
-   [
-    "vepsen",
-    "De skal spise den stakkars vepsen",
-    112,
-    116,
-    2.74,
-    4
-   ],
-   [
-    "maurtue",
-    "Dette kaller vi for en maurtue.",
-    85,
-    90,
-    2.28,
-    4
-   ],
-   [
-    "maurtua",
-    "Ser dere at det er en sånn haug som går opp sånn, sånn ser maurtua ut.",
-    89,
-    99,
-    2.14,
-    2
-   ]
-  ],
-  "kx": [
-   [
-    "husker",
-    "Så det var to ord for i dag. Husker dere, hva heter det grønne her?",
-    173,
-    182,
-    5.24,
-    2
-   ],
-   [
-    "bor",
-    "Maurtue. Det er der maurene bor.",
-    191,
-    197,
-    5.18,
-    2
-   ],
-   [
-    "skogen",
+    "tenkte",
     "Hei der alle sammen. En kjapp video fra skogen igjen. Jeg tenkte å vise dere bare noen få ord fra skogen.",
     0,
     8,
-    4.59,
+    5.41,
     2
    ],
    [
-    "regner",
-    "Og det er vel derfor vi har så mye mose i Norge siden det regner så mye.",
-    45,
-    52,
-    4.76,
+    "haug",
+    "Ser dere at det er en sånn haug som går opp sånn, sånn ser maurtua ut.",
+    89,
+    99,
+    4.26,
+    2
+   ],
+   [
+    "beskytte",
+    "for å beskytte seg mot kulda.",
+    169,
+    173,
+    4.75,
     1
    ],
    [
-    "haugen",
-    "Også husker dere hva den haugen der heter?",
-    186,
-    192,
-    4.17,
+    "drept",
+    "som de har drept her ser dere, vepsen som er svart og gul.",
+    115,
+    120,
+    4.69,
+    1
+   ],
+   [
+    "vinteren",
+    "Så på vinteren, så kommer maurene til å gå ned under bakken",
+    163,
+    169,
+    4.62,
+    1
+   ],
+   [
+    "stakkars",
+    "De skal spise den stakkars vepsen",
+    112,
+    116,
+    4.56,
+    1
+   ],
+   [
+    "anbefale",
+    "Så jeg kan anbefale, hvis dere skal sette opp et telt, finne en plass med litt mose, så kommer dere til å sove",
+    60,
+    67,
+    4.53,
+    1
+   ],
+   [
+    "sliter",
+    "Så her ser vi at de sliter med å frakte den her vepsen som er mange, mange ganger større enn seg selv.",
+    125,
+    136,
+    4.13,
     1
    ],
    [
@@ -48308,23 +48492,23 @@
     1
    ],
    [
-    "kulda",
-    "for å beskytte seg mot kulda.",
-    169,
-    173,
-    3.43,
+    "frakte",
+    "Så her ser vi at de sliter med å frakte den her vepsen som er mange, mange ganger større enn seg selv.",
+    125,
+    136,
+    3.89,
     1
    ],
    [
-    "veps",
-    "Her ser dere maurene som har funnet en veps.",
-    106,
-    113,
-    3.27,
+    "videre",
+    "Så, la oss gå litt videre, så skal jeg vise dere en annen ting.",
+    71,
+    78,
+    3.81,
     1
    ]
   ],
-  "voc": 0.08571428571428572,
+  "kxv": 2,
   "tx": "Hei der alle sammen. En kjapp video fra skogen igjen. Jeg tenkte å vise dere bare noen få ord fra skogen. Jeg tenkte å begynne med det grønne som dere ser bak meg her. Så, hvis dere kommer litt nærmere, så det grønne her, det er mykt og grønt og kalles for mose på norsk. Så dette her grønne som dere ser rundt meg her. Dette er mose. Så jeg kan ta litt mose og vise dere. Dette her, det grønne som dere ser her Det er mose. grønt oppe, også brunt under. Mose, veldig vanlig i Norge. Det trenger store,store mengder med vann. Og det er vel derfor vi har så mye mose i Norge siden det regner så mye. Mose synes jeg er veldig fint. Det gjør at det blir veldig grønt. Og det er veldig deilig å sove på mose. Så jeg kan anbefale, hvis dere skal sette opp et telt, finne en plass med litt mose, så kommer dere til å sove veldig godt. Fordi dette her er veldig, veldig mykt. Så, la oss gå litt videre, så skal jeg vise dere en annen ting. Jeg skal lære dere et annet ord på norsk. Og det ser dere her borte. Dette kaller vi for en maurtue. Ser dere at det er en sånn haug som går opp sånn, sånn ser maurtua ut. Så maurtue, det er rett og slett hjemmet til maurene. Her ser dere maurene som har funnet en veps. De skal spise den stakkars vepsen som de har drept her ser dere, vepsen som er svart og gul. Så tar maurene og tar den inn i maurtua si. Så her ser vi at de sliter med å frakte den her vepsen som er mange, mange ganger større enn seg selv. For maurene er veldig sterke. De er gode å samarbeide. Så her ser vi at de klarer faktisk å dra den her vepsen oppover i mautrua si. I hjemmet sitt. Så dette er altså huset eller hjemmet til maurene. Og den går opp sånn. Men den går også veldig, veldig langt under bakken. Så på vinteren, så kommer maurene til å gå ned under bakken for å beskytte seg mot kulda. Så det var to ord for i dag. Husker dere, hva heter det grønne her? Mose. Så det grønne som vi ser bak her, det er mose. Også husker dere hva den haugen der heter? Maurtue. Det er der maurene bor. Maurene bor i en maurtue. Det var alt for denne videoen. Ha det bra.",
   "gist": "w",
   "status": "ok",
@@ -48333,7 +48517,7 @@
  "apJNVVUwXw0": {
   "channel": "Learn Norwegian Now! (Lær Norsk Nå)",
   "lang": "no",
-  "checked": "2026-11-26T05:51:41+00:00",
+  "checked": "2026-12-02T17:00:16+00:00",
   "title": "Innsjøen Hurdalssjøen - Norwegian Comprehensible Input",
   "duration": 184,
   "published": "20240927",
@@ -48347,19 +48531,19 @@
   "tokens": 385,
   "kw": [
    [
-    "ligger",
-    "Så denne innsjøen ligger rett ved Oslo lufthavn, som ligger på Gardermoen.",
-    51,
-    58,
-    5.56,
-    3
-   ],
-   [
     "sette",
     "Så for eksempel så har vi et lite bord her som man kan sette seg ned.",
     112,
     120,
     5.43,
+    3
+   ],
+   [
+    "lange",
+    "Så kan dere se den lange, lange innsjøen rett før dere lander på Gardemoen.",
+    42,
+    51,
+    5.39,
     3
    ],
    [
@@ -48371,36 +48555,36 @@
     3
    ],
    [
-    "stor",
-    "Det som er spesielt med Hurdalssjøen: En, den er ganske stor.",
-    30,
-    36,
-    5.76,
-    2
+    "videoen",
+    "Okei, det var alt for denne videoen. Jeg håper å se deg i den neste videoen.",
+    171,
+    178,
+    4.87,
+    3
    ],
    [
     "bordet",
     "Og så kan man lage et lite bål, for eksempel her. Så her kan man sette seg ned, selv om akkurat dette bordet er litt ødelagt.",
     120,
     133,
-    4.59,
-    2
+    4.63,
+    3
    ],
    [
-    "videoen",
+    "håper",
     "Okei, det var alt for denne videoen. Jeg håper å se deg i den neste videoen.",
     171,
     178,
-    4.57,
+    4.68,
     2
    ],
    [
-    "innsjøen",
-    "Så kan dere se den lange, lange innsjøen rett før dere lander på Gardemoen.",
-    42,
-    51,
-    3.76,
-    4
+    "vakker",
+    "Hei der alle sammen. Rett bak meg her så har jeg en utrolig vakker innsjø.",
+    0,
+    10,
+    4.53,
+    2
    ],
    [
     "innsjø",
@@ -48408,14 +48592,14 @@
     0,
     10,
     3.65,
-    4
+    10
    ],
    [
     "lander",
     "Og to, dere kan faktisk se den fra flyet om dere lander i Gardermoen.",
     35,
     43,
-    3.88,
+    4.01,
     2
    ],
    [
@@ -48427,15 +48611,31 @@
     2
    ],
    [
-    "innsjøer",
-    "Dette er Hurdalssjøen, som er en av mange, mange innsjøer i Norge.",
-    20,
-    31,
-    3.46,
+    "vannet",
+    "Og mange på sommeren så kommer mange her for å bade og kose seg i vannet og ved vannet.",
+    102,
+    112,
+    3.21,
     2
    ]
   ],
   "kx": [
+   [
+    "ligger",
+    "Så denne innsjøen ligger rett ved Oslo lufthavn, som ligger på Gardermoen.",
+    51,
+    58,
+    4.86,
+    3
+   ],
+   [
+    "stor",
+    "Det som er spesielt med Hurdalssjøen: En, den er ganske stor.",
+    30,
+    36,
+    5.76,
+    2
+   ],
    [
     "ganske",
     "Det som er spesielt med Hurdalssjøen: En, den er ganske stor.",
@@ -48453,27 +48653,27 @@
     2
    ],
    [
-    "vakre",
-    "Men vi kan se litt. Og vi kan se litt av denne her utrolig vakre innsjøen.",
-    89,
-    98,
-    4.64,
-    1
-   ],
-   [
-    "bord",
+    "eksempel",
     "Så for eksempel så har vi et lite bord her som man kan sette seg ned.",
     112,
     120,
-    4.63,
-    1
+    5.46,
+    2
    ],
    [
-    "flyet",
-    "Og to, dere kan faktisk se den fra flyet om dere lander i Gardermoen.",
-    35,
-    43,
-    4.6,
+    "lage",
+    "Og så kan man lage et lite bål, for eksempel her. Så her kan man sette seg ned, selv om akkurat dette bordet er litt ødelagt.",
+    120,
+    133,
+    5.39,
+    2
+   ],
+   [
+    "spesielt",
+    "Det som er spesielt med Hurdalssjøen: En, den er ganske stor.",
+    30,
+    36,
+    4.72,
     1
    ],
    [
@@ -48482,6 +48682,38 @@
     150,
     160,
     4.53,
+    1
+   ],
+   [
+    "nyttige",
+    "Også håper jeg at disse videoene er nyttige for dere. Det var alt for denne gang. Ha det bra.",
+    177,
+    184,
+    4.49,
+    1
+   ],
+   [
+    "våkne",
+    "Sånn som dette her. Dette er veldig idyllisk og veldig fint å våkne opp til.",
+    166,
+    172,
+    4.46,
+    1
+   ],
+   [
+    "skog",
+    "Også har vi mye skog og trær som ligger rundt.",
+    97,
+    103,
+    4.43,
+    1
+   ],
+   [
+    "hav",
+    "Så dette er ikke sjø, dette er ikke et hav. Dette er en innsjø.",
+    15,
+    21,
+    4.33,
     1
    ],
    [
@@ -48501,11 +48733,43 @@
     1
    ],
    [
-    "videoene",
-    "Også håper jeg at disse videoene er nyttige for dere. Det var alt for denne gang. Ha det bra.",
-    177,
-    184,
-    3.51,
+    "vinduet",
+    "Så om dere skal til Oslo, og så ser dere ut av vinduet,",
+    57,
+    63,
+    4.13,
+    1
+   ],
+   [
+    "sannsynlighet",
+    "så er det ganske stor sannsynlighet for at dere ser innsjøen her.",
+    62,
+    70,
+    4.08,
+    1
+   ],
+   [
+    "telt",
+    "Som det går an å utforske. Også som Jeg vil anbefale dere å ta med et telt og sette opp... Og ta med litt ved.",
+    150,
+    160,
+    4.05,
+    1
+   ],
+   [
+    "bade",
+    "Og mange på sommeren så kommer mange her for å bade og kose seg i vannet og ved vannet.",
+    102,
+    112,
+    3.96,
+    1
+   ],
+   [
+    "sola",
+    "Overskya vil si at det er veldig mye skyer, så man kan ikke se himmelen, man kan ikke se sola. Og som dere ser, kan vi heller ikke se så ved",
+    78,
+    90,
+    3.49,
     1
    ],
    [
@@ -48523,9 +48787,25 @@
     172,
     2.88,
     1
+   ],
+   [
+    "skyer",
+    "Overskya vil si at det er veldig mye skyer, så man kan ikke se himmelen, man kan ikke se sola. Og som dere ser, kan vi heller ikke se så ved",
+    78,
+    90,
+    2.78,
+    1
+   ],
+   [
+    "trær",
+    "Også har vi mye skog og trær som ligger rundt.",
+    97,
+    103,
+    2.0,
+    1
    ]
   ],
-  "voc": 0.064,
+  "kxv": 2,
   "tx": "Hei der alle sammen. Rett bak meg her så har jeg en utrolig vakker innsjø. Så en innsjø er et sted med mye vann, ferskvann. Så dette er ikke sjø, dette er ikke et hav. Dette er en innsjø. Dette er Hurdalssjøen, som er en av mange, mange innsjøer i Norge. Det som er spesielt med Hurdalssjøen: En, den er ganske stor. Og to, dere kan faktisk se den fra flyet om dere lander i Gardermoen. Så kan dere se den lange, lange innsjøen rett før dere lander på Gardemoen. Så denne innsjøen ligger rett ved Oslo lufthavn, som ligger på Gardermoen. Så om dere skal til Oslo, og så ser dere ut av vinduet, så er det ganske stor sannsynlighet for at dere ser innsjøen her. Og Jeg tenkte jeg kunne vise dere litt her utover. Det er litt overskya i dag. Overskya vil si at det er veldig mye skyer, så man kan ikke se himmelen, man kan ikke se sola. Og som dere ser, kan vi heller ikke se så vedlig langt. Men vi kan se litt. Og vi kan se litt av denne her utrolig vakre innsjøen. Også har vi mye skog og trær som ligger rundt. Og mange på sommeren så kommer mange her for å bade og kose seg i vannet og ved vannet. Så for eksempel så har vi et lite bord her som man kan sette seg ned. Og så kan man lage et lite bål, for eksempel her. Så her kan man sette seg ned, selv om akkurat dette bordet er litt ødelagt. Det mangler litt her, og som dere ser så Dette bordet har sett bedre dager. Og det jeg også vil si, er at i Norge så har vi utrolig mange fine innsjøer. Som det går an å utforske. Også som Jeg vil anbefale dere å ta med et telt og sette opp... Og ta med litt ved. Så dere kan lage et bål og rett og slett sove ute rett ved en innsjø. Sånn som dette her. Dette er veldig idyllisk og veldig fint å våkne opp til. Okei, det var alt for denne videoen. Jeg håper å se deg i den neste videoen. Også håper jeg at disse videoene er nyttige for dere. Det var alt for denne gang. Ha det bra.",
   "gist": "w",
   "status": "ok",
@@ -49395,7 +49675,7 @@
  "a2yhiCwhvpY": {
   "channel": "Learn Norwegian Now! (Lær Norsk Nå)",
   "lang": "no",
-  "checked": "2026-11-26T05:51:44+00:00",
+  "checked": "2026-12-02T17:00:19+00:00",
   "title": "Sopp i skogen - Norwegian Comprehensible Input",
   "duration": 388,
   "published": "20240925",
@@ -49414,46 +49694,46 @@
     95,
     101,
     5.2,
-    5
+    9
    ],
    [
     "små",
     "Den er dødelig i veldig, veldig små doser.",
     117,
     122,
-    5.27,
-    4
+    5.54,
+    6
    ],
    [
-    "september",
-    "Så september, som det er nå når jeg filmer denne her videoen.",
-    43,
-    50,
-    5.02,
-    4
+    "tenker",
+    "som er kanskje det vi tenker på mest når vi tenker på sopp.",
+    87,
+    95,
+    5.41,
+    5
    ],
    [
-    "eksempel",
-    "For eksempel så kan man få sopp inn i huset, og det er et stort problem.",
-    77,
-    84,
-    5.46,
-    3
+    "funnet",
+    "For nå er vi i skogen, som dere kan se. Og nå skal jeg vise dere hva jeg har funnet.",
+    7,
+    20,
+    5.74,
+    4
    ],
    [
     "skogen",
     "For nå er vi i skogen, som dere kan se. Og nå skal jeg vise dere hva jeg har funnet.",
     7,
     20,
-    4.59,
+    4.43,
     5
    ],
    [
-    "spist",
-    "Jeg tror ikke jeg ville spist.",
-    301,
-    306,
-    4.48,
+    "greit",
+    "Greit. Det var en bitte litenn video om sopp. Så kos dere. Vær forsiktig, veldig viktig å være forsiktig.",
+    320,
+    329,
+    4.7,
     3
    ],
    [
@@ -49465,11 +49745,11 @@
     2
    ],
    [
-    "videoen",
-    "Så september, som det er nå når jeg filmer denne her videoen.",
-    43,
-    50,
-    4.57,
+    "jorda",
+    "Det er en tid da mange sopper kommer opp fra jorda.",
+    60,
+    71,
+    4.6,
     2
    ],
    [
@@ -49489,6 +49769,14 @@
     2
    ],
    [
+    "heter",
+    "For eksempel finnes det noe som heter hvit fluesopp.",
+    104,
+    110,
+    4.02,
+    2
+   ],
+   [
     "dødelig",
     "Det kan være dødelig hvis man spiser feil sopp.",
     100,
@@ -49497,78 +49785,94 @@
     2
    ],
    [
-    "rund",
-    "Om den er rund eller oval.Så denne ser rund og går litt nedover.",
-    199,
-    208,
-    3.94,
+    "formen",
+    "Da må man se på hvordan formen er, hvordan den ser ut ovenfra.",
+    192,
+    200,
+    3.54,
     2
-   ],
-   [
-    "soppen",
-    "Så det man må ser etter, er det som er oppå soppen her.",
-    182,
-    189,
-    3.45,
-    7
-   ],
-   [
-    "streker",
-    "Skal vi se. Da kan vi se at det her er riller, som det heter. Det går mange, mange sånne små streker.",
-    239,
-    248,
-    3.33,
-    2
-   ],
-   [
-    "sopper",
-    "Og her har vi litt flere sopper.",
-    28,
-    35,
-    2.91,
-    3
    ],
    [
     "stilken",
     "Og så må man se på stilken, skal vi se...",
     209,
     214,
-    2.77,
+    2.8,
     3
    ],
    [
-    "soppene",
-    "Også har man disse soppene som kommer opp av jorda, som jeg viste dere,",
-    83,
-    88,
-    2.52,
-    3
+    "tilbered",
+    "Og også tilbered soppen godt. Altså Stek den eller kok den.",
+    333,
+    340,
+    2.92,
+    2
+   ],
+   [
+    "fluesopp",
+    "For eksempel finnes det noe som heter hvit fluesopp.",
+    104,
+    110,
+    2.66,
+    2
    ],
    [
     "riller",
     "Skal vi se. Da kan vi se at det her er riller, som det heter. Det går mange, mange sånne små streker.",
     239,
     248,
-    2.85,
+    2.51,
     2
    ]
   ],
   "kx": [
    [
-    "faktisk",
-    "Eller tilberede den godt. For selv om det er en sopp man kanskje kan spise, så kan det også faktisk være farlig",
-    339,
-    349,
-    5.64,
-    2
+    "september",
+    "Så september, som det er nå når jeg filmer denne her videoen.",
+    43,
+    50,
+    5.02,
+    4
    ],
    [
-    "greit",
+    "video",
     "Greit. Det var en bitte litenn video om sopp. Så kos dere. Vær forsiktig, veldig viktig å være forsiktig.",
     320,
     329,
-    5.55,
-    2
+    4.87,
+    4
+   ],
+   [
+    "kommer",
+    "September er en typisk soppmåned. Så i september ser man at det kommer flere og flere sopper.",
+    50,
+    61,
+    5.74,
+    3
+   ],
+   [
+    "eksempel",
+    "For eksempel så kan man få sopp inn i huset, og det er et stort problem.",
+    77,
+    84,
+    5.46,
+    3
+   ],
+   [
+    "vet",
+    "Jeg vet ikke om dere ser...",
+    247,
+    252,
+    5.35,
+    3
+   ],
+   [
+    "farlig",
+    "Sopp kan være veldig farlig å spise.",
+    95,
+    101,
+    4.96,
+    3
    ],
    [
     "nedover",
@@ -49579,18 +49883,66 @@
     2
    ],
    [
-    "formen",
-    "Da må man se på hvordan formen er, hvordan den ser ut ovenfra.",
-    192,
-    200,
-    4.46,
+    "fokusere",
+    "Skal vi se om den klarer å fokusere",
+    257,
+    270,
+    4.35,
     2
    ],
    [
-    "stilen",
-    "Er det en glatt? Denne her stilen ser ganske glatt ut",
-    226,
-    231,
+    "planter",
+    "man har planter og man har sopp. Så sopp er ikke planter, det er sin egen greie. Okei, greit. Det var alt for denne videoen. Ha det bra.",
+    378,
+    388,
+    4.34,
+    2
+   ],
+   [
+    "okei",
+    "Okei, det var en liten video om sopp i skogen. Jeg er veldig glad i sopp.",
+    354,
+    361,
+    4.2,
+    2
+   ],
+   [
+    "typisk",
+    "September er en typisk soppmåned. Så i september ser man at det kommer flere og flere sopper.",
+    50,
+    61,
+    4.76,
+    1
+   ],
+   [
+    "drepe",
+    "Også synes jeg også at det er litt fasinerende at den kan drepe oss faktisk.",
+    366,
+    372,
+    4.69,
+    1
+   ],
+   [
+    "rund",
+    "Om den er rund eller oval.Så denne ser rund og går litt nedover.",
+    199,
+    208,
+    3.94,
+    2
+   ],
+   [
+    "kok",
+    "Og også tilbered soppen godt. Altså Stek den eller kok den.",
+    333,
+    340,
+    3.73,
+    2
+   ],
+   [
+    "filmer",
+    "Så september, som det er nå når jeg filmer denne her videoen.",
+    43,
+    50,
     4.16,
     1
    ],
@@ -49599,23 +49951,23 @@
     "Også kan vi se hvordan soppen er festet her.",
     284,
     291,
-    4.14,
+    4.12,
     1
    ],
    [
-    "farligste",
-    "Så hvit fluesopp er en av de farligste soppene man kan finne i Norge.",
-    109,
-    118,
-    3.57,
+    "oppå",
+    "Så det man må ser etter, er det som er oppå soppen her.",
+    182,
+    189,
+    4.09,
     1
    ],
    [
-    "organismer",
-    "Og sopp er ganske interessante organismer. Det kan være veldig mye forskjellige ting.",
-    70,
-    78,
-    3.54,
+    "steker",
+    "hvis man ikke steker den eller koker den godt nok.",
+    348,
+    355,
+    3.73,
     1
    ],
    [
@@ -49627,31 +49979,31 @@
     1
    ],
    [
-    "steker",
-    "hvis man ikke steker den eller koker den godt nok.",
-    348,
-    355,
-    3.16,
+    "organismer",
+    "Og sopp er ganske interessante organismer. Det kan være veldig mye forskjellige ting.",
+    70,
+    78,
+    3.15,
     1
    ],
    [
-    "fluesopp",
-    "For eksempel finnes det noe som heter hvit fluesopp.",
-    104,
-    110,
-    2.66,
-    2
+    "fasinerende",
+    "Også synes jeg også at det er litt fasinerende at den kan drepe oss faktisk.",
+    366,
+    372,
+    2.59,
+    1
    ],
    [
-    "tilberede",
-    "Eller tilberede den godt. For selv om det er en sopp man kanskje kan spise, så kan det også faktisk være farlig",
-    339,
-    349,
-    2.92,
+    "doser",
+    "Den er dødelig i veldig, veldig små doser.",
+    117,
+    122,
+    2.25,
     1
    ]
   ],
-  "voc": 0.05221932114882506,
+  "kxv": 2,
   "tx": "Hei der alle sammen. I denne episoden så tenkte jeg at vi kunne snakke litt om sopp. For nå er vi i skogen, som dere kan se. Og nå skal jeg vise dere hva jeg har funnet. Så hvis dere ser ned her, så har vi funnet en liten sopp. Og her har vi litt flere sopper. Skal vi se. Her har vi også en sopp. Så september, som det er nå når jeg filmer denne her videoen. September er en typisk soppmåned. Så i september ser man at det kommer flere og flere sopper. Det er en tid da mange sopper kommer opp fra jorda. Og sopp er ganske interessante organismer. Det kan være veldig mye forskjellige ting. For eksempel så kan man få sopp inn i huset, og det er et stort problem. Også har man disse soppene som kommer opp av jorda, som jeg viste dere, som er kanskje det vi tenker på mest når vi tenker på sopp. Sopp kan være veldig farlig å spise. Det kan være dødelig hvis man spiser feil sopp. For eksempel finnes det noe som heter hvit fluesopp. Så hvit fluesopp er en av de farligste soppene man kan finne i Norge. Den er dødelig i veldig, veldig små doser. Men sopp kan også være veldig godt. Og det er mange i Norge som liker å gå ut i skogen, som vi er i nå, på høsten, For eksempel i august, september, oktober, gå rundt og rett og slett lete etter sopp. Så da går man rundt i skogen og ser om man finner noen deilig sopp. Men da må man kunne mye om sopp. Eller man må kunne nok til å skille mellom de man kan spise, og de man ikke kan spise. Så der borte ser jeg en sopp, tror jeg. Skal vi se. Jeg tenkte vi kunne se litt på hva man skal se etter når man skal se om man kan spise en sopp eller ikke. Så, da tar jeg å snur kamera her For her har vi en sopp. Så det man må ser etter, er det som er oppå soppen her. Sopptaket eller sopphodet. Da må man se på hvordan formen er, hvordan den ser ut ovenfra. Om den er rund eller oval.Så denne ser rund og går litt nedover. Så den går litt nedover her. Og så må man se på stilken, skal vi se... Vi kan ta og... bryte denne her, så ser vi litt bedre. Stilken er det som er her. Hvordan ser stilken ut? Har det noen merker på seg? Er det en glatt? Denne her stilen ser ganske glatt ut Og så ser man også det som er under soppen. Under soppen her. Hvordan ser dette ut? Skal vi se. Da kan vi se at det her er riller, som det heter. Det går mange, mange sånne små streker. Jeg vet ikke om dere ser... Jeg vet ikke om dere klarer å se at det er riller her. Skal vi se om den klarer å fokusere Der har vi det. Så her ser dere at det er veldig små, små streker under. Også ser vi også hvordan formen er Og her ser vi at det går oppover, ned og opp sånn. Også kan vi se hvordan soppen er festet her. Så det er altså mange ting... ja, nå må man fokusere her. Det er mange ting å tenke på når man skal plukke sopp. Jeg tror ikke jeg ville spist. Jeg ville ikke spist. Skal vi se. Jeg ville ikke spist soppen der borte. Men det er kanskje fordi jeg ikke kan nok om sopp. Greit. Det var en bitte litenn video om sopp. Så kos dere. Vær forsiktig, veldig viktig å være forsiktig. Sjekk at dere har rett sopp. Sjekk alle soppene veldig, veldig godt. Og også tilbered soppen godt. Altså Stek den eller kok den. Eller tilberede den godt. For selv om det er en sopp man kanskje kan spise, så kan det også faktisk være farlig hvis man ikke steker den eller koker den godt nok. Okei, det var en liten video om sopp i skogen. Jeg er veldig glad i sopp. Jeg syns at soppen gjør skogen magisk. Det er veldig vakkert å se på sopp. Også synes jeg også at det er litt fasinerende at den kan drepe oss faktisk. Og en siste ting om sopp: Visste dere at sopp er et eget rike? Så man har dyr, man har planter og man har sopp. Så sopp er ikke planter, det er sin egen greie. Okei, greit. Det var alt for denne videoen. Ha det bra.",
   "gist": "w",
   "status": "ok",
@@ -49660,7 +50012,7 @@
  "x8_AN1u3x-w": {
   "channel": "To Understand Norwegian",
   "lang": "no",
-  "checked": "2026-11-26T16:51:21+00:00",
+  "checked": "2026-12-02T17:01:41+00:00",
   "title": "Theme Vlog #9 - TikTok (Advanced Norwegian)",
   "duration": 759,
   "published": "20250304",
@@ -49674,12 +50026,28 @@
   "tokens": 1531,
   "kw": [
    [
+    "videoer",
+    "videoer scroller nedover for å se",
+    26,
+    36,
+    4.87,
+    30
+   ],
+   [
     "bruker",
     "noe man bruker på mobil der man ser",
     22,
     31,
-    5.65,
-    13
+    5.68,
+    15
+   ],
+   [
+    "dårlig",
+    "eller er det dårlig tiktok er en app de",
+    13,
+    23,
+    5.49,
+    9
    ],
    [
     "synes",
@@ -49690,28 +50058,12 @@
     8
    ],
    [
-    "liker",
-    "fordi folk liker å legge ut video av",
-    172,
-    182,
-    5.67,
-    7
-   ],
-   [
-    "legger",
-    "legger ut interessant innhold og så ser",
-    128,
-    136,
-    5.32,
-    6
-   ],
-   [
-    "videoer",
-    "videoer scroller nedover for å se",
-    26,
-    36,
-    4.37,
-    20
+    "spansk",
+    "mye Jeg lærer også spansk gjennom tiktok",
+    120,
+    129,
+    4.38,
+    8
    ],
    [
     "innhold",
@@ -49722,43 +50074,51 @@
     7
    ],
    [
-    "spansk",
-    "mye Jeg lærer også spansk gjennom tiktok",
-    120,
-    129,
-    4.38,
+    "app",
+    "eller er det dårlig tiktok er en app de",
+    13,
+    23,
+    4.35,
     6
    ],
    [
-    "korte",
-    "videoer og videoene er ofte ganske korte",
-    30,
-    41,
-    4.58,
+    "kanal",
+    "tiktok kanal som en tyr at jeg håper at folk oppsøker min",
+    595,
+    608,
+    4.27,
     5
    ],
    [
-    "spanske",
-    "Jeg følger spanske kanaler som jeg synes",
-    125,
-    133,
-    4.09,
-    2
+    "nyheter",
+    "god kilde til å få med seg nyheter til å",
+    165,
+    173,
+    4.03,
+    4
    ],
    [
-    "videoene",
-    "videoer og videoene er ofte ganske korte",
-    30,
-    41,
-    3.51,
-    5
+    "videre",
+    "så videre Men det som er med tiktok er",
+    480,
+    487,
+    3.81,
+    3
    ],
    [
-    "meningene",
-    "fordi folk legger ut meningene sine da er det igjen viktig å ikke bare",
-    213,
-    224,
-    3.29,
+    "interessert",
+    "interessert i en type video og så vil",
+    244,
+    251,
+    3.49,
+    4
+   ],
+   [
+    "studier",
+    "studier Det er viktig å faktasjekke at",
+    74,
+    81,
+    3.47,
     2
    ],
    [
@@ -49780,27 +50140,59 @@
   ],
   "kx": [
    [
-    "informasjon",
-    "kritisk til informasjon så lærer man mer",
-    105,
-    113,
-    5.17,
-    6
-   ],
-   [
-    "barn",
-    "kommentere er at det er også mange barn",
-    526,
-    533,
-    5.74,
-    5
+    "legger",
+    "legger ut interessant innhold og så ser",
+    128,
+    136,
+    5.47,
+    8
    ],
    [
     "meninger",
     "sine meninger og å si sine meninger om",
     176,
     185,
-    4.62,
+    4.95,
+    8
+   ],
+   [
+    "liker",
+    "fordi folk liker å legge ut video av",
+    172,
+    182,
+    5.77,
+    7
+   ],
+   [
+    "andre",
+    "fra den andre siden at man får andre",
+    230,
+    238,
+    5.6,
+    7
+   ],
+   [
+    "tror",
+    "videoen si at man for eksempel eh tror",
+    250,
+    259,
+    5.51,
+    6
+   ],
+   [
+    "korte",
+    "videoer og videoene er ofte ganske korte",
+    30,
+    41,
+    5.35,
+    6
+   ],
+   [
+    "jorda",
+    "som beviser at jorda er flat eller som",
+    261,
+    270,
+    4.6,
     4
    ],
    [
@@ -49812,28 +50204,36 @@
     4
    ],
    [
-    "påstår",
-    "Tempo forskere påstår til og med at",
-    323,
-    331,
-    4.18,
-    1
+    "flink",
+    "er veldig flink til å gi deg videoer som",
+    412,
+    421,
+    4.78,
+    3
    ],
    [
-    "flinkere",
-    "flinkere til å plukke ut hva som er god",
-    112,
-    117,
-    4.17,
-    1
+    "kritisk",
+    "kritisk til informasjon så lærer man mer",
+    105,
+    113,
+    4.74,
+    3
    ],
    [
-    "oppmerksomheten",
-    "oppmerksomheten over lengre tid tiktok gjør at hjernen din blir vant til å se",
-    294,
-    307,
-    4.17,
-    1
+    "serie",
+    "nå er jeg ferdig med å se på serie nå",
+    504,
+    511,
+    4.73,
+    3
+   ],
+   [
+    "rask",
+    "eh for å få rask under holdning for å få",
+    446,
+    456,
+    4.62,
+    3
    ],
    [
     "dukke",
@@ -49844,11 +50244,75 @@
     1
    ],
    [
-    "studien",
-    "prøver å søke opp denne studien eller",
-    91,
-    98,
+    "kjekt",
+    "lærer meg spansk Fordi jeg har det kjekt",
+    152,
+    159,
+    4.12,
+    1
+   ],
+   [
+    "påstår",
+    "Tempo forskere påstår til og med at",
+    323,
+    331,
     4.11,
+    1
+   ],
+   [
+    "oppsøker",
+    "tyr at jeg håper at folk oppsøker min",
+    599,
+    608,
+    3.96,
+    1
+   ],
+   [
+    "eksistert",
+    "tiktok har eksistert lenge nok til at vi",
+    360,
+    367,
+    3.93,
+    1
+   ],
+   [
+    "tyr",
+    "tyr at jeg håper at folk oppsøker min",
+    599,
+    608,
+    3.89,
+    1
+   ],
+   [
+    "refererer",
+    "samme mange videoer på tiktok refererer",
+    81,
+    89,
+    3.57,
+    1
+   ],
+   [
+    "langsommere",
+    "i langsommere Tempo forskere påstår til og med at",
+    321,
+    331,
+    3.45,
+    1
+   ],
+   [
+    "motbeviser",
+    "og mindre videoer som motbeviser dette",
+    277,
+    286,
+    3.44,
+    1
+   ],
+   [
+    "fremst",
+    "så først og fremst Hva gjør tiktok bra",
+    35,
+    45,
+    3.35,
     1
    ],
    [
@@ -49865,22 +50329,6 @@
     570,
     577,
     3.3,
-    1
-   ],
-   [
-    "langsommere",
-    "i langsommere Tempo forskere påstår til og med at",
-    321,
-    331,
-    3.21,
-    1
-   ],
-   [
-    "underholdt",
-    "å holde seg underholdt med andre ord er",
-    455,
-    464,
-    3.14,
     1
    ],
    [
@@ -49908,15 +50356,31 @@
     1
    ],
    [
-    "motbeviser",
-    "og mindre videoer som motbeviser dette",
-    277,
-    286,
-    2.47,
+    "slapp",
+    "vi fortsetter der vi slapp kan vi si at",
+    206,
+    214,
+    2.27,
+    1
+   ],
+   [
+    "scroller",
+    "videoer scroller nedover for å se",
+    26,
+    36,
+    2.19,
+    1
+   ],
+   [
+    "faktasjekke",
+    "studier Det er viktig å faktasjekke at",
+    74,
+    81,
+    2.05,
     1
    ]
   ],
-  "voc": 0.06324110671936758,
+  "kxv": 2,
   "tx": "OK la oss snakke om tiktok er det bra eller er det dårlig tiktok er en app de aller fleste har hørt om i dag tiktok er noe man bruker på mobil der man ser videoer scroller nedover for å se videoer og videoene er ofte ganske korte så først og fremst Hva gjør tiktok bra tiktok kan være bra som læringsplattform dersom man er inne på de riktige sidene og de riktige kanalene jeg selv har lært masse fra tiktok men det er viktig at dersom man ser videoer på tiktok er man kritiske til det man ser på det betyr at man stiller spørsmål til om det som blir sagt i videoen faktisk er sant man må gjøre egen … når når jeg senere prøver å søke opp denne studien eller undersøkelsen så ser jeg hvor dårlig hvor dårlige de egentlig er men når man først har lært seg hvordan man skal være kritisk til informasjon så lærer man mer og mer så klarer man til slutt å bli flinkere til å plukke ut hva som er god informasjon og hva som er dårlig informasjon og da kan man lære mye Jeg lærer også spansk gjennom tiktok Jeg følger spanske kanaler som jeg synes legger ut interessant innhold og så ser jeg på deres videoer Jeg kan bruke mange timer på å se på spanske tiktok videoer Det gir meg masse spansk input jeg … uten å følge med Jeg synes også at tiktok er en god kilde til å få med seg nyheter til å få med seg verdens nyheter fordi folk liker å legge ut video av sine meninger og å si sine meninger om store nyheter ofte blir disse videoene ganske populære så ved å scrolle på tiktok så holder man seg relativt oppdatert på verdensnyheten på hva som skjer rundt i verden så ja det er noe av det jeg synes er bra med tiktok La oss gå over til det som ikke er så bra Hvis vi fortsetter der vi slapp kan vi si at Ja man får med seg verdens nyheter eh fordi folk legger ut meningene sine da er det igjen viktig … og andre synspunkter der er tiktok ganske dårlig tiktok Legger merke til at du er interessert i en type video og så vil tiktok gi deg enda flere av den type videoen si at man for eksempel eh tror at jorden er flat eh og tiktok Legger merke til at du er interessert i videoer som beviser at jorda er flat eller som tror de beviser at jorda er flat da vil tiktok dere gi denne personen enda flere videoer som skal vise at jorda er flat og mindre videoer som motbeviser dette tiktok vil bare gi deg en side av saken som den tror at du er interessert i det største problemet med tiktok er kanskje det … spilles dermed er det mange som begynner å merke at de har dårligere oppmerksomhet til lengre videoer som går i langsommere Tempo forskere påstår til og med at dette har noe å si for hvordan elevene gjør det på skolen noen forskere sier at det er vanskeligere for elever å følge med i timene eh på skolen fordi de har dårligere oppmerksomhet over eh stoff over innhold som går over lengre tid og det er fordi de er vant til å se eh korte videoer akkurat dette vet jeg ikke så mye om jeg tror ikke at tiktok har eksistert lenge nok til at vi kan gjøre God forskning på det området enda men mange … YouTube videoer men Nå klarer jeg det ikke lenger en annen ting er at tiktok er veldig avhengighetsskapende tiktok er veldig vanedannende Det betyr at når man først åpner tiktok appen så er det vanskelig å gå ut av appen igjen Det er fordi tiktok som sagt er veldig flink til å gi deg videoer som du liker å se på Derfor kan tiktok være slik at man Sløser bort mange timer av dagen bare på Å scrolle jeg sa tidligere at det finnes mye nyttig på tiktok mye nyttig man kan se og at man til og med kan bruke det til språklæring dessverre Er det slik at de fleste ikke bruker tiktok til dette De … tiktok det er bare tomt tomt innhold og det å se på tomt innhold er ikke noe nytt for mennesker det har vi jo gjort siden vi fikk Radio og TV og og så videre Men det som er med tiktok er at det er såpass vanskelig å legge det fra seg at man tenker ikke over at man bruker tiden at man bruker tiden på det for eksempel er det for eksempel kan man se eh serier på Netflix på tv men man blir lei man man kjenner på kroppen at nå er jeg ferdig med å se på serie nå gidder jeg ikke se mer på serie den følelsen kommer sjeldent ved å scrolle på tiktok tiktok er såpass flink til å gi deg interessant … lager brukere eller låner brukere og skroller på tiktok og tiktok er ikke en app for barn på tiktok Kan du dukke opp innhold av alle typer jeg har selv sett innhold som viser eh krig viser Vold viser eh nakenhet og porno rett og slett viser dyremishandling personer med ekstreme holdninger og så videre og dette er ikke noe barn skal se tiktok er dårlig til å til å skjerme slike videoer og dette Kan barn bli påvirket av Så det er heller ikke bra Så alt i alt hva synes jeg om tiktok hva er min mening jeg selv bruker tiktok jeg mange av dere vet at jeg selv legger ut videoer på tiktok Jeg … språklæring litt sånn som jeg selv bruker tiktok til Jeg liker tiktok for læring av nye ting hvis man bare stiller seg kritisk til det så Funker det egentlig ganske bra Jeg liker tiktok til å finne ut hva jeg vil gjøre når jeg er på besøk i andre land jeg bruker tiktok til å finne ut Hvilke land Jeg vil reise til Jeg synes tiktok er veldig bra når det kommer til reising og reiseliv for eksempel Sjekk ut dette landet se hva du kan gjøre se hvor mye det koster pass på dette Når du reiser hittil og så videre det jeg ikke liker med tiktok er at jeg tror ganske mange ikke bruker tiktok på en god … noe mer opp så får de falsk informasjon og så sprer de selv falsk informasjon det liker jeg ikke så godt hadde det vært bedre om tiktok forsvant Nei det hadde nok bare blitt laget en ny app med lignende format eh som hadde lignet veldig mye på tiktok og det å ha korte videoer for rask underholdning er nok kommet for å bli så Det var litt tanker Jeg har om tiktok Hva synes dere da Hva tenker dere om tiktok Synes dere det er gode ting ved det eller dårlige ting ved det Fortell meg i kommentarfeltet nedenfor Jeg er veldig interessert i å høre hva deres syn på denne appen er OK vi snakkes det",
   "gist": "s",
   "status": "ok",
