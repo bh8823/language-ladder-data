@@ -48708,7 +48708,7 @@
  "Wd2x0bB-GlI": {
   "channel": "Bluey - Deutsch Offizieller Kanal",
   "lang": "de",
-  "checked": "2026-11-24T23:02:18+00:00",
+  "checked": "2026-12-01T23:53:27+00:00",
   "title": "NEUE LEGO Bluey Kurzgeschichten – Sammlung | Bluey - Deutsch Offizieller Kanal",
   "duration": 623,
   "published": "20260810",
@@ -48722,20 +48722,20 @@
   "tokens": 720,
   "kw": [
    [
+    "gehe",
+    "Ich gehe sehr gern eine weite Strecke",
+    54,
+    60,
+    5.65,
+    7
+   ],
+   [
     "okay",
     "Okay. Aber wie willst du ihr ohne Beine",
     131,
     137,
     4.97,
     7
-   ],
-   [
-    "eure",
-    "Das ist die Königin. Eure Majestät, hier",
-    269,
-    273,
-    4.99,
-    6
    ],
    [
     "weg",
@@ -48762,6 +48762,14 @@
     7
    ],
    [
+    "eure",
+    "Das ist die Königin. Eure Majestät, hier",
+    269,
+    273,
+    4.65,
+    6
+   ],
+   [
     "wow",
     "Wow, guck dir mal die Muschel an. Wow!",
     111,
@@ -48770,20 +48778,12 @@
     4
    ],
    [
-    "beine",
-    "Aber wie willst du ihr ohne Beine",
-    132,
-    137,
-    4.58,
+    "bitte",
+    "Klar, geh nur bitte nicht ins Wasser.",
+    130,
+    133,
+    4.51,
     4
-   ],
-   [
-    "rechnung",
-    "Oh, ja. Wir hätten gern die Rechnung,",
-    380,
-    384,
-    4.61,
-    3
    ],
    [
     "majestät",
@@ -48802,19 +48802,19 @@
     5
    ],
    [
+    "entschuldige",
+    "Entschuldige mal, steh nicht auf diesem königlichen",
+    315,
+    320,
+    4.15,
+    3
+   ],
+   [
     "dad",
     "Dad, kannst du Oh, stimmt ja. Dad ist da hinten.",
     187,
     195,
     3.82,
-    3
-   ],
-   [
-    "mom",
-    "Darf ich sie Mom zeigen? Ja, na klar. Lauf schnell los. Bingo und",
-    114,
-    120,
-    3.78,
     3
    ],
    [
@@ -48826,11 +48826,19 @@
     7
    ],
    [
-    "verlange",
-    "juckt sehr. Ich verlange, dass du es",
-    282,
+    "königliche",
+    "Halt! Butler, das königliche Hinterteil juckt sehr. Ich verlange, dass du es",
+    279,
     287,
-    3.53,
+    3.5,
+    2
+   ],
+   [
+    "stinke",
+    "Ich bin Bluey und ich stinke wie ein",
+    43,
+    47,
+    3.35,
     2
    ],
    [
@@ -48842,26 +48850,10 @@
     2
    ],
    [
-    "neptun",
-    "Oh, ja. Dann bist du König Neptun und",
-    136,
-    141,
-    3.15,
-    2
-   ],
-   [
     "moms",
     "Aber kleine Meerjungfrau, du kannst Moms",
     153,
     157,
-    2.71,
-    2
-   ],
-   [
-    "stinke",
-    "Ich bin Bluey und ich stinke wie ein",
-    43,
-    47,
     2.71,
     2
    ],
@@ -48878,17 +48870,25 @@
     "niedlich und schillernd. Okay.",
     355,
     362,
-    2.41,
+    2.05,
+    2
+   ],
+   [
+    "morgenspaziergang",
+    "Morgenspaziergang. Zeit für meinen Morgenspaziergang.",
+    52,
+    58,
+    2.04,
     2
    ]
   ],
   "kx": [
    [
-    "bitte",
-    "Klar, geh nur bitte nicht ins Wasser.",
-    130,
-    133,
-    5.7,
+    "willst",
+    "Aber wie willst du ihr ohne Beine",
+    132,
+    137,
+    5.71,
     4
    ],
    [
@@ -48900,6 +48900,54 @@
     4
    ],
    [
+    "schnell",
+    "Ja, na klar. Lauf schnell los. Bingo und",
+    115,
+    120,
+    5.51,
+    4
+   ],
+   [
+    "gern",
+    "Ich gehe sehr gern eine weite Strecke",
+    54,
+    60,
+    5.15,
+    4
+   ],
+   [
+    "kleine",
+    "kleine Meerjungfrau. Wow, guck dir mal die Muschel an. Wow!",
+    106,
+    116,
+    4.94,
+    4
+   ],
+   [
+    "sehen",
+    "mache es einfach. Wir sehen uns nachher,",
+    103,
+    110,
+    5.69,
+    3
+   ],
+   [
+    "beine",
+    "Aber wie willst du ihr ohne Beine",
+    132,
+    137,
+    4.32,
+    4
+   ],
+   [
+    "rechnung",
+    "Oh, ja. Wir hätten gern die Rechnung,",
+    380,
+    384,
+    4.61,
+    3
+   ],
+   [
     "hinten",
     "Ist das da hinten Mom mit dem orangen",
     120,
@@ -48908,12 +48956,36 @@
     2
    ],
    [
-    "lauter",
-    "Lauter. Ich bin so",
-    352,
-    356,
-    4.44,
+    "verlange",
+    "juckt sehr. Ich verlange, dass du es",
+    282,
+    287,
+    4.57,
     2
+   ],
+   [
+    "wunderschön",
+    "Ich bin so wunderschön. Ich bin so niedlich.",
+    336,
+    344,
+    4.27,
+    2
+   ],
+   [
+    "wünsche",
+    "Wünsche. Ich bin so aufgeregt.",
+    427,
+    432,
+    4.77,
+    1
+   ],
+   [
+    "mom",
+    "Darf ich sie Mom zeigen? Ja, na klar. Lauf schnell los. Bingo und",
+    114,
+    120,
+    3.78,
+    3
    ],
    [
     "niedlich",
@@ -48932,11 +49004,51 @@
     2
    ],
    [
+    "pommes",
+    "Hey, die letzte Pommes ist weg.",
+    396,
+    401,
+    3.88,
+    2
+   ],
+   [
+    "affe",
+    "alter Affe. Ich bin Bluey und ich stinke wie ein",
+    45,
+    50,
+    3.71,
+    2
+   ],
+   [
+    "butler",
+    "Halt! Butler, das königliche Hinterteil juckt sehr. Ich verlange, dass du es",
+    279,
+    287,
+    3.69,
+    2
+   ],
+   [
+    "neptun",
+    "Oh, ja. Dann bist du König Neptun und",
+    136,
+    141,
+    3.15,
+    2
+   ],
+   [
     "babe",
     "Du hast es noch drauf, Babe.",
     466,
     471,
     3.59,
+    1
+   ],
+   [
+    "kratzt",
+    "kratzt. ",
+    285,
+    290,
+    3.58,
     1
    ],
    [
@@ -48948,28 +49060,77 @@
     1
    ],
    [
-    "morgenspaziergang",
-    "Morgenspaziergang. Zeit für meinen Morgenspaziergang.",
-    52,
-    58,
-    2.04,
-    2
+    "grüss",
+    "",
+    0,
+    0,
+    3.54,
+    1
+   ],
+   [
+    "orangen",
+    "Ist das da hinten Mom mit dem orangen",
+    120,
+    124,
+    3.49,
+    1
    ],
    [
     "krabbe",
     "Wo willst du hin, kleine Krabbe?",
     240,
     246,
-    2.94,
+    2.99,
+    1
+   ],
+   [
+    "gutmachen",
+    "gutmachen, Bingo? Sag es uns, egal",
+    414,
+    418,
+    2.79,
+    1
+   ],
+   [
+    "hinterherlaufen",
+    "hinterherlaufen, Meerjungfrau? Oh, ja. Dann bist du König Neptun und",
+    134,
+    141,
+    2.77,
+    1
+   ],
+   [
+    "spitzensportler",
+    "ein richtiger Spitzensportler. Ah, du. Guten Morgen, Wendy. Wusstest du",
+    59,
+    70,
+    2.62,
+    1
+   ],
+   [
+    "strand",
+    "Ich gehe mal ein bisschen am Strand",
+    95,
+    99,
+    2.57,
+    1
+   ],
+   [
+    "thron",
+    "Thron zu sitzen. Ja, meine Königin.",
+    292,
+    298,
+    2.45,
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.1527777777777778,
+  "vocv": 2,
   "tx": "Bluey! Oh, Mann! Hä? Machst du mich etwa nach? Oh, Mann! Oh, Mann! Diese Folge von Bluey heißt Nachmacherin. Ich bin Bluey und ich stinke wie ein alter Affe. Ich bin Bluey und ich stinke wie ein alter Affe. Schön, endlich sind wir uns darüber mal einig. Zeit für meinen Morgenspaziergang. Zeit für meinen Morgenspaziergang. Ich gehe sehr gern eine weite Strecke und dabei gehe ich dann immer so, wie ein richtiger Spitzensportler. Ah, du. Guten Morgen, Wendy. Wusstest du eigentlich, dass ich mir manchmal gerne selbst auf den Popo haue? Warum hast du nicht mitgemacht? Bluey! Ich gehe mal ein bisschen am Strand entlang spazieren. Warum gehst du eigentlich gerne allein spazieren? Hm. Das weiß ich gar nicht so genau. Ich mache es einfach. Wir sehen uns nachher, kleine Meerjungfrau. Wow, guck dir mal die Muschel an. Wow! Darf ich sie Mom zeigen? Ja, na klar. Lauf schnell los. Bingo und ich warten hier. Echt? Wirklich? Ist das da hinten Mom mit dem orangen Hut? Ja, das ist sie. Und ich darf den ganzen Weg ganz allein gehen? Ja, ich behalte dich im Auge. Ganz in echt jetzt? Klar, geh nur bitte nicht ins Wasser. Okay. Aber wie willst du ihr ohne Beine hinterherlaufen, Meerjungfrau? Oh, ja. Dann bist du König Neptun und gibst mir Beine. Echte Beine! Eigentlich ist der ein bisschen zu weit weg. Aber kleine Meerjungfrau, du kannst Moms Fußspuren folgen. Oh, ja. Danke, König Neptun. Viel Glück! Ich bin eine Meerjungfrau und ich habe Beine. Aber sie bleiben nur für einen Tag, kleine Meerjungfrau. Also genieße es. Okay, das mache ich. Hey Möwen, könnt ihr bitte weggehen? Die Meerjungfrau möchte vorbei. Dad, kannst du Oh, stimmt ja. Dad ist da hinten. Tja. Dann Oh, du gemeine Welle. Du hast einfach Moms Fußspuren weggewaschen. Uh. Eine Klappmuschel. Die Klappmuschel hat Pipi gemacht. Oh, hey, mein Freund. Wo willst du denn so schnell hin? Kribbel, krabbel, ich bin eine Meerjungfrau und ich habe Krabbenbeine. Wo willst du hin, kleine Krabbe? Okay, wir sehen uns. Aufgepasst, die Königin betritt den Saal. Das ist die Königin. Eure Majestät, hier bin ich. Oh, hallo. Oh, ich liebe euch, eure Majestät. Schön weiter. Halt! Butler, das königliche Hinterteil juckt sehr. Ich verlange, dass du es kratzt. Ja, oh ja, genau da. Ja, sehr gut. Nun, ich verlange auf dem Thron zu sitzen. Ja, meine Königin. Ah! Ah, opsi. Oh, ich stell das gerne auf, eure Majestät. Die Königin hat ein paar Schwierigkeiten. Richtig. Jetzt, geh weg. Ja, meine Königin. Komm her. Ja, eure Majestät. Entschuldige mal, steh nicht auf diesem königlichen Regenbogen-Teil. Oh, es tut mir ganz furchtbar leid, eure Majestät. Du frecher Butler. Ist das in Ordnung, eure Majestät? Ja. Wie kann ich euch dienen, meine Königin? Oh, ich werde heute ein Lied singen und du wirst es aufschreiben. Oh, okay. Ich bin so wunderschön. Ich bin so niedlich. Oh, und schön lang. Nun, siehst du es mir vor. Ich bin so wunderschön. Lauter. Ich bin so Lauter. niedlich und schillernd. Okay. Oh, unsere Königin ist wirklich niedlich und so schillernd. Bluey. Entschuldigen Sie bitte. Ja, hier drüben. brauche braun. Ups. Oh, ja. Wir hätten gern die Rechnung, bitte. Oh, wir hätten gern die Rechnung. Bluey, nicht so laut. Oh, wir hätten gern die Rechnung. Will Bingo den Rest noch essen? Äh, nein, ich glaube, sie ist fertig. Schnapp. So. Hey, die letzte Pommes ist weg. Hat Dad gegessen. Was? Ich habe mir die Pommes noch aufgehoben. Und ich habe mich auch schon entschuldigt. Das war mein Fehler. Ich dachte, du wärst fertig. Ich hatte immer noch ganz großen Hunger. Wie könnten wir das denn wieder gutmachen, Bingo? Sag es uns, egal was. Ah, ich weiß. Tanzalarm. Oh, nicht Tanzalarm. Diese Folge von Bluey heißt drei Wünsche. Ich bin so aufgeregt. Ich auch. Alles klar, du darfst dreimal den Tanzalarm auslösen, Bingo, und dann war's das. Okay. Der Hund ist grün, kommt. Oh, Bingo, da ist Musik. Lösen wir bei Mom den Tanzalarm aus? Ähm, ja, okay. Schon dabei. Tanzalarm. Schnell, weg hier, Kinder. Ihr kennt die gar nicht. Los geht's. Wow, lass es krachen, Chili. Grüß dich, Wendy. Oh. Das war so witzig. Du hast es noch drauf, Babe. Bluey! Oh! Ah! Ah, Bluey. Kann ich noch schnell ein Glas Wasser trinken? Na klar, Schätzchen. Wow! Oh Mann.",
   "gist": "w",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.1527777777777778,
-  "vocv": 2
+  "src": "auto"
  },
  "svGY_k6tiIk": {
   "channel": "Mascha und der Bär",
@@ -52772,7 +52933,7 @@
  "48ZT4cvnTeo": {
   "channel": "Caillou Deutsch",
   "lang": "de",
-  "checked": "2026-11-25T03:00:20+00:00",
+  "checked": "2026-12-01T23:47:23+00:00",
   "title": "Sternenglanz und Funkellicht! ⭐✨| Cartoons voor kinderen | Caillou auf Deutsch",
   "duration": 1356,
   "published": "20260628",
@@ -52786,36 +52947,44 @@
   "tokens": 2015,
   "kw": [
    [
-    "nein",
-    "Guck mal, Mama, da! Oh nein, Ameisen.",
-    67,
-    76,
-    5.52,
-    11
-   ],
-   [
     "sehen",
     "gibt so viel zu sehen, viel zu entdecken",
     16,
     22,
     5.69,
-    10
+    24
    ],
    [
-    "arbeit",
-    "Arbeit. Caillou, gehst du schon mal runter und",
-    291,
-    296,
-    5.57,
-    10
+    "will",
+    "Papi, bitte, ich will auch grillen.",
+    53,
+    59,
+    5.71,
+    18
    ],
    [
-    "hast",
-    "nicht gesehen hast. Wollen wir stattdessen den Mond betrachten?",
-    180,
-    189,
-    5.75,
-    9
+    "muss",
+    "Aber später muss ich doch auch zur",
+    434,
+    437,
+    5.78,
+    17
+   ],
+   [
+    "gehen",
+    "Spielgruppe gehen. Caillou!",
+    401,
+    410,
+    5.65,
+    13
+   ],
+   [
+    "möchtest",
+    "Möchtest du gern wie Mami aussehen?",
+    354,
+    359,
+    4.7,
+    8
    ],
    [
     "mond",
@@ -52826,27 +52995,19 @@
     8
    ],
    [
+    "sterne",
+    "Siehst du diese Sterne da? Dieses",
+    196,
+    203,
+    4.5,
+    7
+   ],
+   [
     "mama",
     "Guck mal, Mama, da! Oh nein, Ameisen.",
     67,
     76,
     4.68,
-    5
-   ],
-   [
-    "wettbewerb",
-    "einen Wettbewerb für das beste Weltraumkostüm.",
-    971,
-    978,
-    4.55,
-    5
-   ],
-   [
-    "seht",
-    "Was ihr hier seht, ist spannend und neu",
-    21,
-    28,
-    4.32,
     5
    ],
    [
@@ -52866,19 +53027,19 @@
     3
    ],
    [
+    "zähne",
+    "Zähne putzen. Rosie, warte.",
+    346,
+    358,
+    3.72,
+    3
+   ],
+   [
     "eilig",
     "Ich habe es eilig, also alles brav",
     312,
     316,
     3.69,
-    3
-   ],
-   [
-    "böser",
-    "Gilbert, wo bist du, du böser Kater?",
-    685,
-    694,
-    3.66,
     3
    ],
    [
@@ -52906,12 +53067,12 @@
     12
    ],
    [
-    "autofahren",
-    "Autofahren. Und Gilbert hasst Autofahren.",
-    710,
-    718,
-    3.54,
-    4
+    "arbeit",
+    "Arbeit. Caillou, gehst du schon mal runter und",
+    291,
+    296,
+    3.16,
+    10
    ],
    [
     "sternschnuppe",
@@ -52919,7 +53080,7 @@
     114,
     122,
     2.79,
-    7
+    10
    ],
    [
     "spielgruppe",
@@ -52930,12 +53091,12 @@
     4
    ],
    [
-    "sternschnuppen",
-    "Sternschnuppen. ",
-    45,
-    54,
-    2.84,
-    3
+    "ameisen",
+    "Guck mal, Mama, da! Oh nein, Ameisen.",
+    67,
+    76,
+    2.97,
+    2
    ],
    [
     "briefträger",
@@ -52953,15 +53114,63 @@
     29,
     35,
     5.42,
+    13
+   ],
+   [
+    "komm",
+    "Ich bin schon groß und vier, komm doch",
+    7,
+    12,
+    5.71,
+    11
+   ],
+   [
+    "nein",
+    "Guck mal, Mama, da! Oh nein, Ameisen.",
+    67,
+    76,
+    5.52,
+    11
+   ],
+   [
+    "weiss",
+    "",
+    0,
+    0,
+    5.55,
     7
    ],
    [
-    "gern",
-    "Ja. Ich möchte gern den Mond sehen.",
-    183,
-    189,
-    5.15,
+    "arbeiten",
+    "Lust, immer mit uns zu arbeiten?",
+    527,
+    531,
+    5.4,
     7
+   ],
+   [
+    "bleiben",
+    "Hause bleiben. Aber später muss ich doch auch zur",
+    433,
+    437,
+    5.37,
+    7
+   ],
+   [
+    "fliegen",
+    "Hast du Lust, eine Runde zu fliegen?",
+    279,
+    284,
+    4.66,
+    5
+   ],
+   [
+    "wettbewerb",
+    "einen Wettbewerb für das beste Weltraumkostüm.",
+    971,
+    978,
+    4.55,
+    5
    ],
    [
     "untersuchung",
@@ -52972,11 +53181,27 @@
     4
    ],
    [
-    "möchtest",
-    "Möchtest du gern wie Mami aussehen?",
-    354,
-    359,
-    4.53,
+    "bestimmt",
+    "haben bestimmt was anderes zu tun.",
+    580,
+    584,
+    4.38,
+    4
+   ],
+   [
+    "lecker",
+    "Mhm, lecker! Was für eine wundervolle Nacht.",
+    100,
+    110,
+    4.32,
+    4
+   ],
+   [
+    "einverstanden",
+    "Einverstanden? Einverstanden.",
+    627,
+    634,
+    4.27,
     4
    ],
    [
@@ -52996,6 +53221,46 @@
     3
    ],
    [
+    "eröffnen",
+    "Habt ihr das schon gehört? Die eröffnen",
+    1006,
+    1012,
+    4.12,
+    2
+   ],
+   [
+    "nirgendwo",
+    "Ich kann ihn nirgendwo finden, Mami.",
+    677,
+    683,
+    4.12,
+    2
+   ],
+   [
+    "ähm",
+    "Mal überlegen, das ist ähm eine Galaxie,",
+    1106,
+    1112,
+    4.12,
+    2
+   ],
+   [
+    "riesig",
+    "Ah, der Mond ist aber riesig.",
+    190,
+    196,
+    4.04,
+    2
+   ],
+   [
+    "autofahren",
+    "Autofahren. Und Gilbert hasst Autofahren.",
+    710,
+    718,
+    3.54,
+    4
+   ],
+   [
     "milchstrasse",
     "",
     0,
@@ -53012,6 +53277,46 @@
     3
    ],
    [
+    "hause",
+    "Hause bleiben. Aber später muss ich doch auch zur",
+    433,
+    437,
+    3.56,
+    3
+   ],
+   [
+    "planetarium",
+    "Planetarium eröffnet. Ich glaube, das würde unsere beiden",
+    961,
+    970,
+    3.0,
+    3
+   ],
+   [
+    "streicheln",
+    "streicheln sollte. Das war sehr lieb von dir, aber es ist",
+    788,
+    794,
+    3.56,
+    2
+   ],
+   [
+    "spass",
+    "",
+    0,
+    0,
+    2.84,
+    2
+   ],
+   [
+    "hinkel",
+    "Damit Mr. Hinkel pünktlich seine Post",
+    503,
+    509,
+    2.52,
+    2
+   ],
+   [
     "geheimrezept",
     "Kartoffelsalat nach einem Geheimrezept. Geheimrezept?",
     88,
@@ -53026,14 +53331,31 @@
     206,
     2.99,
     1
+   ],
+   [
+    "muffin",
+    "Ich hab auch so einen leckeren Muffin.",
+    571,
+    576,
+    2.97,
+    1
+   ],
+   [
+    "polizeiauto",
+    "Polizeiauto gesessen. Wirklich? Das hat bestimmt Spaß gemacht.",
+    637,
+    643,
+    2.95,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.13846153846153847,
+  "vocv": 2,
   "tx": "Du wirst langsam ein großer Junge. Ich bin schon groß und vier, komm doch und spiel mit mir. Ich lad dich ein, ich bin Caillou. Groß ist die Welt und schön, es gibt so viel zu sehen, viel zu entdecken mit Caillou. Was ihr hier seht, ist spannend und neu und Mami und Papi sind immer dabei. Wir spielen jeden Tag und was ich mal nicht mag, ist schnell vergessen bei Caillou, Caillou, Caillou, Caillou. Spiel doch mit. Sternschnuppen. Papi, bitte, ich will auch grillen. Tut mir leid, Caillou, aber der Grill ist viel zu heiß. Spiel ein bisschen mit Rosie, bis das Essen fertig ist. Guck mal, Mama, da! … eine Sternschnuppe. Wie schön. Fantastisch. Wo? Da oben, vor einer Sekunde. Opa, da draußen ist eben eine Sternschnuppe geflogen, aber sie ist weg. Ich bin sicher, da gibt's noch mehr. Komm, wir sehen mal nach. Da Caillou, da kommt schon wieder eine. Wo denn? Ich will sie auch sehen. Sei nicht traurig, Sternschnuppen sind sehr schnell und deshalb schwer zu beobachten. Caillou wollte unbedingt eine Sternschnuppe sehen. Deshalb beschloss er, so lange zu warten, bis wieder eine kam. Tut mir leid, dass du die Sternschnuppe nicht gesehen hast. Wollen wir stattdessen den Mond betrachten? Ja. … seine Mutter aufwecken sollte. Gilbert! Guten Morgen, Caillou. Hast du Lust, eine Runde zu fliegen? Papi lässt mich fliegen. Juhu! Oh, nein, der Wecker hat nicht geklingelt. Ich komme zu spät zur Arbeit. Caillou, gehst du schon mal runter und fütterst Gilbert. Ich werde Rosie wecken. Gilbert, warte auf mich. Gilbert, lass das. Guck mal, was du gemacht hast. Caillou! Ich habe es eilig, also alles brav aufessen. Caillou fand es überhaupt nicht lustig, dass es alle heute Morgen so eilig hatten. Papi lustig. Beeil dich mit dem Frühstück, Caillou. Wir haben es eilig. Wir haben alles aufgegessen, … wilde Hetzerei überhaupt nicht vertragen und fühlte sich plötzlich ganz schrecklich. Nein, ich will jetzt nicht mit Mami wegfahren. Ich will lieber mit dir zu Hause bleiben. Aber später muss ich doch auch zur Arbeit. Ich will aber nicht, dass du heute arbeitest. Bleib hier sitzen, ich bin gleich wieder da. Sein Vater ging zum Wagen und sagte zu seiner Mutter, er würde Caillou später selbst zur Spielgruppe bringen. Ja, bleiben wir zu Hause und spielen den ganzen Tag. Nein, Caillou, ich muss heute wirklich zur Arbeit gehen. Aber erst einmal ziehen wir deine Schuhe an. Ich will dir etwas … warten, bis du groß und stark geworden bist. Das ist eine harte Arbeit, die Stadt immer sauber zu halten. Wie wär's denn mit einer kleinen Erfrischung nach dieser furchtbar anstrengenden Arbeit? Ja. Aber vorher müssen wir noch schnell woanders hin. Warum musst du eigentlich arbeiten, Papi? Weil mir das Spaß macht. Und ich verdiene Geld damit. Aber der Automat gibt dir doch Geld. Ja, das tut er. Aber vorher muss ich der Bank Geld geben. Ich hab auch so einen leckeren Muffin. So einen köstlichen Schokoladenmuffin mit Chips wie meiner? Nein, kannst du mal die Lichter da oben anmachen? … habe in einem Polizeiauto gesessen. Wirklich? Das hat bestimmt Spaß gemacht. Ich habe ihm Menschen bei der Arbeit gezeigt. Wir haben auch einen Briefträger und einen Mann von der Stadtreinigung gesehen, nicht wahr, Caillou? Ja, aber die Polizisten, die hatten doch die allertollste Arbeit. Ich glaube, meine Arbeit ist die allerschönste auf der Welt, weil ich jetzt mit dir spielen werde. Also, bis später, Officer Caillou. Gilbert muss zum Arzt. Ich kann ihn nirgendwo finden, Mami. Es war mal wieder soweit. Gilbert sollte zur regelmäßigen Untersuchung zum Tierarzt. Gilbert, wo bist du, du böser … Ich habe alles unter Kontrolle. Hoffentlich. Da, ich sehe seinen Schwanz. Du bist ein böser Kater, Gilbert. Er ist ganz bestimmt kein böser Kater. Er hat nur Angst. Er mag nicht gern Autofahren. Du doofer Gilbert, ich finde Autofahren ganz toll. Gilbert wurde wieder in den Katzenkorb gesetzt und dann fuhren sie weiter. Sag mir mal, Caillou, wie ist Gilbert aus dem Käfig rausgekommen? Ich habe ihn rausgelassen, weil ich ihn streicheln sollte. Das war sehr lieb von dir, aber es ist besser, wenn du ihn jetzt im Käfig lässt. Einverstanden? Einverstanden. Sarah! Hallo, Caillou. Was … wieder. Der Mondspaziergang. Hallo, Leo. Was hast du denn da? Das ist meine neue Rakete. Boah, toll. Na, spielt ihr schön? Wir sind Weltraumfahrer. Das hab ich mir schon gedacht. Wir fliegen gerade zum Mond. Aber versprecht mir, dass ihr zum Mittagessen wieder hier seid. Caillou soll mit Teddy spielen. Das will ich aber nicht. Ab zum Mond. Hoppla, ihr Astronauten, nicht ganz so wild. Rosie wollte zu gern mit Kaiu und Leo spielen. Oh, das ist ja hochinteressant. Morgen wird hier in der Stadt ein Planetarium eröffnet. Ich glaube, das würde unsere beiden Weltraumfahrer interessieren. Mich … Ja, wer hat das beste Weltraumkostüm? Ah. Leo, du siehst ja wie ein Astronaut aus. Und ich bin ein gefährliches Weltraummonster. Caillou, Mami hat mir erzählt, du hast Rosie zum Weinen gebracht. Ich weiß, du hast nicht immer Lust mit ihr zu spielen, aber sie ist deine Schwester und deshalb solltest du immer lieb zu ihr sein. Geht in Ordnung, Papi. Na, mach schon, trink deine Milch aus. Du musst jetzt ins Bett. Du hast ja einen Milchschnurrbart. Warum lachst du denn? Oh, ich hab wohl auch einen. Ihr zwei seht aus, als ob ihr auf der Milchstraße wart. Was ist denn die Milchstraße? Mal … Toll! Ich habe mir ein besonderes Spiel für euch ausgedacht. Seht mal, ich spaziere auf dem Mond. Könnt ihr das auch? Das ist sehr gut. Und genau über uns sehen wir die Milchstraße. Und nun kommen wir zu unserem Höhepunkt. Der Mondspaziergang. Das ist der Mond und hier kommen unsere Mondspaziergänger. Oh nein, wir sind wirklich auf dem Mond. Damit ist die Vorführung zu Ende, aber zum Schluss kommen wir noch zum Wichtigsten, dem Wettbewerb für das beste Weltraumkostüm. Und der Preis geht an Rosie und Rosies Mutter. Jetzt weiß ich, wofür Mami die Küchenhandschuhe gebraucht hat. Ich gratuliere.",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.14300100704934543,
-  "vocv": 2
+  "src": "auto"
  },
  "9nm9X0eZx8M": {
   "channel": "Daily Deutsch",
@@ -53772,46 +54094,46 @@
  "hpfGnR9Har8": {
   "channel": "German Stories for Beginners",
   "lang": "de",
-  "checked": "2026-11-25T04:37:34+00:00",
+  "checked": "2026-12-01T23:49:29+00:00",
   "title": "Understand Spoken German with This Simple Breakfast Story (A1)",
   "duration": 554,
   "published": "20260912",
   "spoken": "de",
   "spoken_v": 2,
-  "pace": 102.9,
-  "rare": 0.1144,
-  "var": 0.6975,
+  "pace": 98.2,
+  "rare": 0.1164,
+  "var": 0.6853,
   "cl": null,
-  "speech_s": 397.7,
-  "tokens": 682,
+  "speech_s": 372.8,
+  "tokens": 610,
   "kw": [
    [
-    "tisch",
-    "Tisch. She puts the cup on the table.",
-    78,
-    87,
-    4.83,
-    16
+    "the",
+    "story about breakfast in the morning.",
+    7,
+    14,
+    5.62,
+    10
    ],
    [
-    "the",
-    "the morning. You hear short sentences, repeat",
-    8,
-    16,
-    5.62,
-    15
+    "gibt",
+    "Sie gibt Milch und Zucker in den Kaffee.",
+    95,
+    101,
+    5.6,
+    8
    ],
    [
     "and",
-    "Hello, and welcome to German Stories for",
+    "Hello and welcome to German stories for",
     0,
-    7,
+    5,
     5.22,
     8
    ],
    [
     "kaffee",
-    "macht sie einen Kaffee. Then she makes a coffee.",
+    "Dann macht sie einen Kaffee. Then she makes a coffee.",
     86,
     96,
     4.84,
@@ -53819,35 +54141,35 @@
    ],
    [
     "anna",
-    "Es ist 7 Uhr. Anna steht auf und geht in",
-    42,
-    50,
+    "Anna steht auf und geht in die Küche.",
+    44,
+    53,
     4.65,
-    20
-   ],
-   [
-    "frühstück",
-    "Frühstück am Morgen. Guten Morgen.",
-    30,
-    38,
-    4.5,
     17
    ],
    [
-    "isst",
-    "Anna isst zwei Scheiben Brot. Anna eats two slices of bread.",
+    "brot",
+    "Anna istst zwei Scheiben Brot. Auf das Brot gibt sie Butter und",
     107,
-    119,
-    4.28,
-    16
+    124,
+    4.5,
+    7
    ],
    [
-    "brot",
-    "Anna isst zwei Scheiben Brot. Anna eats two slices of bread.",
-    107,
-    119,
-    4.5,
-    8
+    "trinkt",
+    "Sie trinkt ein Glas Orangensaft. She drinks aass",
+    178,
+    186,
+    4.76,
+    4
+   ],
+   [
+    "mag",
+    "Sie mag Erdbeermarmelade sehr gern. She likes Strawberry Jam.",
+    130,
+    143,
+    4.7,
+    4
    ],
    [
     "she",
@@ -53859,90 +54181,90 @@
    ],
    [
     "tasse",
-    "einen Teller und eine Tasse. First, she takes a plate and a cup.",
+    "einen Teller und eine Tasse. First",
     64,
-    76,
+    73,
     4.06,
     8
    ],
    [
     "apfel",
-    "dem Tisch liegt auch ein Apfel.",
-    154,
-    162,
+    "Auf dem Tisch liegt auch ein Apfel.",
+    153,
+    159,
     4.03,
-    8
+    7
    ],
    [
-    "butter",
-    "Brot gibt sie Butter und Marmelade.",
-    118,
-    124,
-    4.18,
-    4
+    "joghurt",
+    "Zum Frühstück ist sie auch Joghurt.",
+    188,
+    198,
+    3.69,
+    5
+   ],
+   [
+    "frühstück",
+    "Frühstück am Morgen. Guten Morgen.",
+    30,
+    38,
+    3.57,
+    17
+   ],
+   [
+    "tisch",
+    "Tisch. She puts the cup on the table.",
+    78,
+    87,
+    3.52,
+    15
    ],
    [
     "breakfast",
-    "with a simple story about breakfast in",
-    6,
-    11,
+    "story about breakfast in the morning.",
+    7,
+    14,
     3.14,
     5
    ],
    [
     "marmelade",
-    "Brot gibt sie Butter und Marmelade.",
-    118,
-    124,
+    "Marmelade. Putter and jam on the bread.",
+    120,
+    130,
     3.57,
     4
    ],
    [
-    "table",
-    "She puts the cup on the table.",
-    80,
-    87,
-    3.37,
+    "butter",
+    "Auf das Brot gibt sie Butter und",
+    118,
+    124,
+    2.24,
     4
    ],
    [
-    "orangensaft",
-    "Stücke. Sie trinkt ein Glas Orangensaft.",
-    176,
-    186,
-    3.22,
-    4
-   ],
-   [
-    "gekochtes",
-    "Danach isst sie ein gekochtes Ei.",
-    142,
-    151,
-    2.74,
-    4
-   ],
-   [
-    "erdbeermarmelade",
-    "Marmelade. Sie mag Erdbeermarmelade sehr gern.",
-    129,
-    137,
-    2.35,
+    "zucker",
+    "Sie gibt Milch und Zucker in den Kaffee.",
+    95,
+    101,
+    2.22,
     4
    ],
    [
     "repeat",
     "You hear short sentences, repeat important words, and remember new",
     10,
-    20,
+    19,
     2.77,
     2
    ],
    [
-    "narration",
-    "German. There is no English narration.",
-    247,
-    254,
-    2.38,
+    "erdbeermarmelade",
+    "Sie mag Erdbeermarmelade sehr gern. She likes Strawberry Jam.",
+    130,
+    143,
+    2.35,
     2
    ]
   ],
@@ -53956,51 +54278,155 @@
     7
    ],
    [
-    "tag",
-    "auf, dann beginnt ihr Tag. Then her day begins.",
-    235,
-    246,
-    5.69,
+    "uhr",
+    "Guten Morgen. Es ist 7 Uhr.",
+    37,
+    44,
+    5.67,
     4
    ],
    [
-    "german",
-    "Hello, and welcome to German Stories for",
-    0,
-    7,
-    4.49,
-    7
+    "geht",
+    "Anna steht auf und geht in die Küche.",
+    44,
+    53,
+    5.65,
+    4
+   ],
+   [
+    "steht",
+    "Anna steht auf und geht in die Küche.",
+    44,
+    53,
+    5.5,
+    4
+   ],
+   [
+    "nimmt",
+    "Sie macht Frühstück. Zuerst nimmt sie",
+    61,
+    69,
+    5.45,
+    4
+   ],
+   [
+    "stellt",
+    "Tasse. Sie stellt die Tasse auf den",
+    75,
+    81,
+    5.38,
+    4
+   ],
+   [
+    "beginnt",
+    "Dann beginnt ihr Tag. Then her day begins",
+    236,
+    246,
+    4.69,
+    4
    ],
    [
     "küche",
-    "die Küche. Anna gets up and goes to the kitchen.",
-    46,
-    57,
+    "Anna steht auf und geht in die Küche.",
+    44,
+    53,
     4.67,
     4
    ],
    [
+    "milch",
+    "Sie gibt Milch und Zucker in den Kaffee.",
+    95,
+    101,
+    4.51,
+    4
+   ],
+   [
+    "german",
+    "Hello and welcome to German stories for",
+    0,
+    5,
+    4.49,
+    4
+   ],
+   [
+    "lecker",
+    "Das Frühstück schmeckt lecker. The breakfast tastes delicious.",
+    200,
+    210,
+    4.32,
+    4
+   ],
+   [
+    "räumt",
+    "Nach dem Frühstück räumt sie den Tisch",
+    223,
+    229,
+    4.3,
+    4
+   ],
+   [
+    "schmeckt",
+    "Das Frühstück schmeckt lecker. The breakfast tastes delicious.",
+    200,
+    210,
+    4.17,
+    4
+   ],
+   [
     "teller",
-    "einen Teller und eine Tasse. First, she takes a plate and a cup.",
+    "einen Teller und eine Tasse. First",
     64,
-    76,
+    73,
     4.09,
     4
    ],
    [
-    "trinkt",
-    "Stücke. Sie trinkt ein Glas Orangensaft.",
-    176,
-    186,
-    4.07,
+    "gekochtes",
+    "Danach ist sie ein gekochtes Ei.",
+    142,
+    151,
+    3.96,
     4
    ],
    [
-    "hear",
-    "You hear short sentences, repeat important words, and remember new",
-    10,
-    20,
-    3.09,
+    "stücke",
+    "Stücke. Anna cut the apple into small pieces.",
+    167,
+    177,
+    3.92,
+    4
+   ],
+   [
+    "scheiben",
+    "Anna istst zwei Scheiben Brot. Auf das Brot gibt sie Butter und",
+    107,
+    124,
+    3.92,
+    3
+   ],
+   [
+    "after",
+    "After that, she eats a boiled egg.",
+    147,
+    154,
+    3.91,
+    2
+   ],
+   [
+    "orangensaft",
+    "Sie trinkt ein Glas Orangensaft. She drinks aass",
+    178,
+    186,
+    3.22,
+    4
+   ],
+   [
+    "table",
+    "She puts the cup on the table.",
+    81,
+    87,
+    3.37,
     3
    ],
    [
@@ -54012,28 +54438,85 @@
     2
    ],
    [
-    "puts",
-    "She puts the cup on the table.",
-    80,
-    87,
-    2.3,
+    "morning",
+    "story about breakfast in the morning.",
+    7,
+    14,
+    3.48,
     2
    ],
    [
-    "subtitles",
-    "Use the English subtitles to understand",
-    250,
-    256,
-    2.06,
+    "coffee",
+    "Then she makes a coffee. Dann macht sie einen Kaffee.",
+    90,
+    101,
+    3.4,
     2
+   ],
+   [
+    "jam",
+    "Putter and jam on the bread.",
+    123,
+    130,
+    3.4,
+    2
+   ],
+   [
+    "pieces",
+    "Anna cut the apple into small pieces.",
+    169,
+    177,
+    2.96,
+    1
+   ],
+   [
+    "begins",
+    "Then her day begins dann beginnt ihr Tag.",
+    239,
+    246,
+    2.93,
+    1
+   ],
+   [
+    "bread",
+    "Putter and jam on the bread.",
+    123,
+    130,
+    2.87,
+    1
+   ],
+   [
+    "beginners",
+    "beginners. Today you learn German with a simple",
+    3,
+    11,
+    2.84,
+    1
+   ],
+   [
+    "strawberry",
+    "She likes Strawberry Jam. Sie mag Erdbeermarmelade sehr gern.",
+    135,
+    147,
+    2.62,
+    1
+   ],
+   [
+    "style",
+    "style test to check your German.",
+    21,
+    29,
+    2.57,
+    1
    ]
   ],
-  "tx": "Hello, and welcome to German Stories for Beginners. Today, you'll learn German with a simple story about breakfast in the morning. You hear short sentences, repeat important words, and remember new vocabulary more easily. And at the end, there's a short Goethe-style test to check your German. So, listen carefully, repeat, and enjoy learning German. Frühstück am Morgen. Guten Morgen. Good morning. Guten Morgen. Es ist 7 Uhr. It is 7 o'clock. Es ist 7 Uhr. Anna steht auf und geht in die Küche. Anna gets up and goes to the kitchen. Anna steht auf und geht in die Küche. Sie macht Frühstück. She makes breakfast. Sie macht Frühstück. Zuerst nimmt sie einen Teller und eine Tasse. First, she takes a plate and a cup. Zuerst nimmt sie einen Teller und eine Tasse. Sie stellt die Tasse auf den Tisch. She puts the cup on the table. Sie stellt die Tasse auf den Tisch. Dann macht sie einen Kaffee. Then she makes a coffee. Dann macht sie einen Kaffee. Sie gibt Milch und Zucker in den Kaffee. She puts milk and sugar in the coffee. Sie gibt Milch und Zucker in den Kaffee. Anna isst zwei Scheiben Brot. Anna eats two slices of bread. Anna isst zwei Scheiben Brot. Auf das Brot gibt sie Butter und Marmelade. Auf das Brot gibt sie Butter und Marmelade. Sie mag Erdbeermarmelade sehr gern. Sie mag Erdbeermarmelade sehr gern. Danach isst sie ein gekochtes Ei. After that, she eats a boiled egg. Danach isst sie ein gekochtes Ei. Auf dem Tisch liegt auch ein Apfel. There is also an apple on the table. Auf dem Tisch liegt auch ein Apfel. Anna schneidet den Apfel in kleine Stücke. Anna cuts the apple into small pieces. Anna schneidet den Apfel in kleine Stücke. Sie trinkt ein Glas Orangensaft. She drinks a glass of orange juice. Sie trinkt ein Glas Orangensaft. Zum Frühstück isst sie auch Joghurt. For breakfast, she also eats yogurt. Zum Frühstück isst sie auch Joghurt. Das Frühstück schmeckt lecker. The breakfast tastes delicious. Das Frühstück schmeckt lecker. Anna sitzt am Tisch und isst langsam. Anna sits at the table and eats slowly. Anna sitzt am Tisch und isst langsam. Nach dem Frühstück räumt sie den Tisch auf. After breakfast, she clears the table. Nach dem Frühstück räumt sie den Tisch auf, dann beginnt ihr Tag. Then her day begins. Dann beginnt ihr Tag. Now you will hear the story only in German. There is no English narration. Use the English subtitles to understand the story. Früh am Morgen, guten Morgen, es ist 7 Uhr. Anna steht auf und geht in die Küche. Sie macht Frühstück. Zuerst nimmt sie einen Teller und eine Tasse. Sie stellt die Tasse auf den Tisch, dann macht sie einen Kaffee. Sie gibt Milch und Zucker in den Kaffee. Anna isst zwei Scheiben Brot. Auf das Brot gibt sie Butter und Marmelade. Sie mag Erdbeermarmelade sehr gern. Danach isst sie ein gekochtes Ei. Auf dem Tisch liegt auch ein Apfel. Anna schneidet den Apfel in kleine Stücke. Sie trinkt ein Glas Orangensaft. Zum Frühstück isst sie auch Joghurt. Das Frühstück schmeckt lecker. Anna sitzt am Tisch und isst langsam. Nach dem Frühstück räumt sie den Tisch auf. Dann beginnt ihr Tag. You will now hear the story only in German. There is no English narration. German subtitles are available to help you read along. Früh am Morgen, guten Morgen, es ist 7 Uhr. Anna steht auf und geht in die Küche. Sie macht Frühstück. Zuerst nimmt sie einen Teller und eine Tasse. Sie stellt die Tasse auf den Tisch, dann macht sie einen Kaffee. Sie gibt Milch und Zucker in den Kaffee. Anna isst zwei Scheiben Brot. Auf das Brot gibt sie Butter und Marmelade. Sie mag Erdbeermarmelade sehr gern. Danach isst sie ein gekochtes Ei. Auf dem Tisch liegt auch ein Apfel. Anna schneidet den Apfel in kleine Stücke. Sie trinkt ein Glas Orangensaft. Zum Frühstück isst sie auch Joghurt. Das Frühstück schmeckt lecker. Anna sitzt am Tisch und isst langsam. Nach dem Frühstück räumt sie den Tisch auf. Dann beginnt ihr Tag. Ja.",
+  "kxv": 2,
+  "voc": 0.1837748344370861,
+  "vocv": 2,
+  "tx": "Hello and welcome to German stories for beginners. Today you learn German with a simple story about breakfast in the morning. You hear short sentences, repeat important words, and remember new vocabulary more easily. And at the end there's a short gter style test to check your German. So listen carefully, repeat, and enjoy learning German. Frühstück am Morgen. Guten Morgen. Good morning. Guten Morgen. Es ist 7 Uhr. It is 7. Es ist 7 Uhr. Anna steht auf und geht in die Küche. Anna get up and Erna steht auf und geht in die Küche. Sie macht Frühstück. She makes breakfast. Sie macht Frühstück. Zuerst nimmt sie einen Teller und eine Tasse. First takes a Zuerst nimmt sie einen Teller und eine Tasse. Sie stellt die Tasse auf den Tisch. She puts the cup on the table. Sie stellt die Tasse auf den Tisch. Dann macht sie einen Kaffee. Then she makes a coffee. Dann macht sie einen Kaffee. Sie gibt Milch und Zucker in den Kaffee. She puts milk and Sugar in the coffee. Sie gibt Milch und Zucker in den Kaffee. Anna istst zwei Scheiben Brot. Auf das Brot gibt sie Butter und Marmelade. Putter and jam on the bread. Auf das Brot gibt sie Butter und Marmelade. Sie mag Erdbeermarmelade sehr gern. She likes Strawberry Jam. Sie mag Erdbeermarmelade sehr gern. Danach ist sie ein gekochtes Ei. After that, she eats a boiled egg. Danach ist sie ein gekochtes Ei. Auf dem Tisch liegt auch ein Apfel. Anna schneidet den Apfel in kleine Stücke. Anna cut the apple into small pieces. Anna schneidet den Apfel in kleine Stücke. Sie trinkt ein Glas Orangensaft. She drinks aass orange juice. Sie trinkt ein Glas Orangensaft. Zum Frühstück ist sie auch Joghurt. For breakfast, she also eats Joghurt. Zum Frühstück isst sie auch Joghurt. Das Frühstück schmeckt lecker. The breakfast tastes delicious. Das Frühstück schmeckt lecker. Anna sitzt am Tisch und ist langsam. Anna sits at the table and eats slowly. Anna sitzt am Tisch und ist langsam. Nach dem Frühstück räumt sie den Tisch auf. After breakfast, she clears the table. Nach dem Frühstück räumt sie den Tisch auf. Dann beginnt ihr Tag. Then her day begins dann beginnt ihr Tag. Geritor frück am Morgen. Guten Morgen, es ist 7 Uhr. Anna steht auf und geht in die Küche. Sie macht Frühstück. Zuerst nimmt sie einen Teller und eine Tasse. Sie stellt die Tasse auf den Tisch. Dann macht sie einen Kaffee. Sie gibt Milch und Zucker in den Kaffee. Anna istst zwei Scheiben Brot. Auf das Brot gibt sie Butter und Marmelade. Sie mag Erdbeermelade sehr gern. Danach ist sie ein gekochtes Ei. Auf dem Tisch liegt auch ein Apfel. Anna schneidet den Apfel in kleine Stücke. Sie trinkt ein Glas Orangensaft. Zum Frühstück isst sie auch Joghurt. Das Frühstück schmeckt lecker. Anna sitzt am Tisch und ist langsam. Nach dem Frühstück räumt sie den Tisch auf. Dann beginnt ihr Tag. Früh am Morgen. Guten Morgen, es ist 7 Uhr. Anna steht auf und geht in die Küche. Sie macht Frühstück. Zuerst nimmt sie einen Teller und eine Tasse. Sie stellt die Tasse auf den Tisch. Dann macht sie einen Kaffee. Sie gibt Milch und Zucker in den Kaffee. Anna istst zwei Scheiben Brot. Auf das Brot gibt sie Butter und Marmelade. Sie mag Erdbeermelade sehr gern. Danach ist sie ein gekochtes Ei. Auf dem Tisch liegt auch ein Apfel. Anna schneidet den Apfel in kleine Stücke. Sie trinkt ein Glas Orangensaft. Zum Frühstück isst sie auch Joghurt. Das Frühstück schmeckt lecker. Anna sitzt am Tisch und ist langsam. Nach dem Frühstück räumt sie den Tisch auf. Dann beginnt ihr Tag. Ah.",
   "gist": "w",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.18424962852897475,
-  "vocv": 2
+  "src": "auto"
  },
  "vzOxaTkd3Vs": {
   "channel": "Deutsch mit Lari",
@@ -64637,7 +65120,7 @@
  "x1nthH08-zE": {
   "channel": "Authentic German Learning",
   "lang": "de",
-  "checked": "2026-11-25T02:56:13+00:00",
+  "checked": "2026-12-01T23:43:25+00:00",
   "title": "🔐 Datenschutz in Deutschland: Was steckt dahinter? 🤔 #German",
   "duration": 280,
   "published": "20250128",
@@ -64651,12 +65134,12 @@
   "tokens": 424,
   "kw": [
    [
-    "google",
-    "Schutz dieser Daten wichtiger denn je geworden! Google Street View: Ein gutes Beispiel für",
-    68,
-    78,
-    4.94,
-    6
+    "deutsche",
+    "das deutsche Bedürfnis nach Privatsphäre Du kennst bestimmt Google Street View – diesen",
+    77,
+    86,
+    5.24,
+    7
    ],
    [
     "welt",
@@ -64664,14 +65147,6 @@
     59,
     69,
     5.66,
-    3
-   ],
-   [
-    "deutsche",
-    "das deutsche Bedürfnis nach Privatsphäre Du kennst bestimmt Google Street View – diesen",
-    77,
-    86,
-    5.57,
     3
    ],
    [
@@ -64683,12 +65158,36 @@
     3
    ],
    [
+    "unserer",
+    "starkes Bedürfnis nach Privatsphäre wider. Besonders in unserer digitalen Welt ist der",
+    59,
+    69,
+    5.43,
+    3
+   ],
+   [
     "street",
     "Schutz dieser Daten wichtiger denn je geworden! Google Street View: Ein gutes Beispiel für",
     68,
     78,
     4.38,
     4
+   ],
+   [
+    "informationen",
+    "ihre persönlichen Informationen zu schützen und selbst zu bestimmen, was damit passiert.",
+    31,
+    40,
+    4.63,
+    3
+   ],
+   [
+    "digitalen",
+    "starkes Bedürfnis nach Privatsphäre wider. Besonders in unserer digitalen Welt ist der",
+    59,
+    69,
+    4.28,
+    3
    ],
    [
     "kontrolle",
@@ -64699,28 +65198,12 @@
     2
    ],
    [
-    "strassen",
-    "",
-    0,
-    0,
-    4.74,
-    2
-   ],
-   [
-    "häuser",
-    "Häuser und Straßen für alle Welt sichtbar sind. Diese Proteste führten dazu, dass Google seinen",
-    111,
-    121,
-    4.57,
-    2
-   ],
-   [
     "datenschutz",
     "der in Deutschland besonders geschätzt wird! Denn Datenschutz ist in Deutschland weit mehr",
     15,
     24,
     4.11,
-    6
+    7
    ],
    [
     "privatsphäre",
@@ -64745,15 +65228,31 @@
     78,
     3.67,
     4
+   ],
+   [
+    "google",
+    "Schutz dieser Daten wichtiger denn je geworden! Google Street View: Ein gutes Beispiel für",
+    68,
+    78,
+    3.41,
+    6
+   ],
+   [
+    "strassen",
+    "",
+    0,
+    0,
+    3.15,
+    2
    ]
   ],
   "kx": [
    [
-    "unserer",
-    "starkes Bedürfnis nach Privatsphäre wider. Besonders in unserer digitalen Welt ist der",
-    59,
-    69,
-    5.3,
+    "lernst",
+    "wichtig der respektvolle Umgang miteinander ist. Wenn du also Deutsch lernst, lernst du auch ein",
+    195,
+    204,
+    5.14,
     3
    ],
    [
@@ -64765,11 +65264,67 @@
     3
    ],
    [
+    "kultur",
+    "Datenschutz ist ein Wert, der tief in der deutschen Kultur verwurzelt ist. Das",
+    180,
+    188,
+    5.02,
+    3
+   ],
+   [
+    "tief",
+    "Datenschutz ist ein Wert, der tief in der deutschen Kultur verwurzelt ist. Das",
+    180,
+    188,
+    4.82,
+    3
+   ],
+   [
+    "wollte",
+    "Als Google 2010 Street View in Deutschland einführen wollte, gab es großen Widerstand!",
+    96,
+    107,
+    5.71,
+    2
+   ],
+   [
+    "während",
+    "staatlicher Kontrolle in der Vergangenheit – sei es während des Zweiten Weltkriegs oder",
+    158,
+    166,
+    5.68,
+    2
+   ],
+   [
+    "geschützt",
+    "Daten – also Informationen über die eigene Person – vertraulich behandelt und geschützt werden.",
+    46,
+    55,
+    4.75,
+    2
+   ],
+   [
+    "bedeutet",
+    "Was bedeutet Datenschutz? Im Alltag heißt Datenschutz, dass die eigenen",
+    39,
+    47,
+    4.52,
+    2
+   ],
+   [
     "alltag",
     "Was bedeutet Datenschutz? Im Alltag heißt Datenschutz, dass die eigenen",
     39,
     47,
     4.5,
+    2
+   ],
+   [
+    "bestimmen",
+    "ihre persönlichen Informationen zu schützen und selbst zu bestimmen, was damit passiert.",
+    31,
+    40,
+    4.38,
     2
    ],
    [
@@ -64781,20 +65336,68 @@
     2
    ],
    [
-    "digitalen",
-    "starkes Bedürfnis nach Privatsphäre wider. Besonders in unserer digitalen Welt ist der",
-    59,
-    69,
-    4.18,
+    "vergangenheit",
+    "staatlicher Kontrolle in der Vergangenheit – sei es während des Zweiten Weltkriegs oder",
+    158,
+    166,
+    4.79,
+    1
+   ],
+   [
+    "eigenen",
+    "Was bedeutet Datenschutz? Im Alltag heißt Datenschutz, dass die eigenen",
+    39,
+    47,
+    3.88,
     3
    ],
    [
-    "lernst",
-    "wichtig der respektvolle Umgang miteinander ist. Wenn du also Deutsch lernst, lernst du auch ein",
-    195,
-    204,
-    3.72,
+    "einzigartig",
+    "Themen, die Deutschland einzigartig machen. Melde dich an und lerne Deutsch,",
+    240,
+    248,
+    3.88,
     2
+   ],
+   [
+    "wider",
+    "starkes Bedürfnis nach Privatsphäre wider. Besonders in unserer digitalen Welt ist der",
+    59,
+    69,
+    4.17,
+    1
+   ],
+   [
+    "anblick",
+    "Häuser – ein einzigartiger Anblick und ein Zeichen für das Bedürfnis nach Datenschutz.",
+    136,
+    146,
+    4.11,
+    1
+   ],
+   [
+    "beschwerten",
+    "Zahlreiche Bürger beschwerten sich und wollten nicht, dass ihre",
+    106,
+    112,
+    4.02,
+    1
+   ],
+   [
+    "tauchen",
+    "Hier tauchen wir nicht nur in die Sprache ein, sondern auch in all die spannenden",
+    233,
+    240,
+    3.98,
+    1
+   ],
+   [
+    "inspiriert",
+    "Vielleicht inspiriert dich das, einmal in deinem eigenen digitalen Alltag genauer hinzuschauen und",
+    208,
+    219,
+    3.56,
+    1
    ],
    [
     "vertraulich",
@@ -64802,6 +65405,30 @@
     46,
     55,
     3.53,
+    1
+   ],
+   [
+    "respektvolle",
+    "wichtig der respektvolle Umgang miteinander ist. Wenn du also Deutsch lernst, lernst du auch ein",
+    195,
+    204,
+    3.4,
+    1
+   ],
+   [
+    "europäischer",
+    "Am 28. Januar ist Europäischer Datenschutztag – ein Tag,",
+    7,
+    16,
+    3.38,
+    1
+   ],
+   [
+    "eintauchst",
+    "während du tief in die Kultur eintauchst.",
+    247,
+    254,
+    3.34,
     1
    ],
    [
@@ -64813,43 +65440,11 @@
     1
    ],
    [
-    "verwurzelt",
-    "Datenschutz ist ein Wert, der tief in der deutschen Kultur verwurzelt ist. Das",
-    180,
-    188,
-    3.28,
-    1
-   ],
-   [
-    "virtuell",
-    "Service von Google, bei dem man virtuell durch die Straßen laufen kann, oder?",
-    85,
-    92,
-    3.27,
-    1
-   ],
-   [
-    "einzigartiger",
-    "Häuser – ein einzigartiger Anblick und ein Zeichen für das Bedürfnis nach Datenschutz.",
-    136,
-    146,
-    2.98,
-    1
-   ],
-   [
     "join",
     "Besuche jetzt: AuthenticGermanLearning.com/join Lass uns den Datenschutztag feiern und das",
     254,
     267,
     2.97,
-    1
-   ],
-   [
-    "beschwerten",
-    "Zahlreiche Bürger beschwerten sich und wollten nicht, dass ihre",
-    106,
-    112,
-    2.84,
     1
    ],
    [
@@ -64861,28 +65456,21 @@
     1
    ],
    [
-    "datenschutzes",
-    "Warum ist das so? Die Geschichte des Datenschutzes in Deutschland",
-    145,
-    152,
-    2.73,
-    1
-   ],
-   [
-    "respektvolle",
-    "wichtig der respektvolle Umgang miteinander ist. Wenn du also Deutsch lernst, lernst du auch ein",
-    195,
-    204,
-    2.7,
+    "authentic",
+    "Hallo, liebe Deutschlerner! Ich bin’s, Mark von Authentic German Learning.",
+    0,
+    8,
+    2.1,
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.11347517730496454,
+  "vocv": 2,
   "tx": "Hallo, liebe Deutschlerner! Ich bin’s, Mark von Authentic German Learning. Am 28. Januar ist Europäischer Datenschutztag – ein Tag, der in Deutschland besonders geschätzt wird! Denn Datenschutz ist in Deutschland weit mehr als nur ein Thema – es ist ein echtes Bedürfnis. Die Deutschen legen großen Wert darauf, ihre persönlichen Informationen zu schützen und selbst zu bestimmen, was damit passiert. Was bedeutet Datenschutz? Im Alltag heißt Datenschutz, dass die eigenen Daten – also Informationen über die eigene Person – vertraulich behandelt und geschützt werden. Diese Vorsicht hat in Deutschland tiefe Wurzeln und spiegelt ein starkes Bedürfnis nach Privatsphäre wider. Besonders in unserer digitalen Welt ist der Schutz dieser Daten wichtiger denn je geworden! Google Street View: Ein gutes Beispiel für das deutsche Bedürfnis nach Privatsphäre Du kennst bestimmt Google Street View – diesen Service von Google, bei dem man virtuell durch die Straßen laufen kann, oder? Für viele Deutsche war das allerdings zu viel des Guten. Als Google 2010 Street View in Deutschland einführen wollte, gab es großen Widerstand! Zahlreiche Bürger beschwerten sich und wollten nicht, dass ihre Häuser und Straßen für alle Welt sichtbar sind. Diese Proteste führten dazu, dass Google seinen Dienst in Deutschland nur eingeschränkt anbieten konnte. Irgendwann gab Google dann einfach auf. Tatsächlich sieht man bis heute an vielen Stellen in Street View verpixelte Häuser – ein einzigartiger Anblick und ein Zeichen für das Bedürfnis nach Datenschutz. Warum ist das so? Die Geschichte des Datenschutzes in Deutschland ist eng mit historischen Ereignissen verbunden. Durch die Erfahrungen mit Überwachung und staatlicher Kontrolle in der Vergangenheit – sei es während des Zweiten Weltkriegs oder der DDR-Zeit – haben die Menschen in Deutschland eine besonders hohe Sensibilität für Datenschutz entwickelt. Was bedeutet das für dich als Deutschlerner? Datenschutz ist ein Wert, der tief in der deutschen Kultur verwurzelt ist. Das Bewusstsein für Privatsphäre und die Kontrolle über persönliche Informationen zeigt auch, wie wichtig der respektvolle Umgang miteinander ist. Wenn du also Deutsch lernst, lernst du auch ein bisschen von dieser Wertschätzung für Privatsphäre und Vertrauen. Vielleicht inspiriert dich das, einmal in deinem eigenen digitalen Alltag genauer hinzuschauen und dir bewusst zu werden, welche Daten du preisgibst. Möchtest du mehr über deutsche Werte und Kultur erfahren? Dann werde Teil unserer Deutschlern-Akademie! Hier tauchen wir nicht nur in die Sprache ein, sondern auch in all die spannenden Themen, die Deutschland einzigartig machen. Melde dich an und lerne Deutsch, während du tief in die Kultur eintauchst. Besuche jetzt: AuthenticGermanLearning.com/join Lass uns den Datenschutztag feiern und das Bewusstsein für die Privatsphäre in unserer digitalen Welt stärken! Danke fürs Zuschauen! Bis zum nächsten Mal — tschüss!",
   "gist": "w",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.11347517730496454,
-  "vocv": 2
+  "src": "cc"
  },
  "pqaQ7Bj32vU": {
   "channel": "Caillou Deutsch",
@@ -72443,7 +73031,7 @@
  "t-Iu-KVdxUg": {
   "channel": "Learn German with Anja",
   "lang": "de",
-  "checked": "2026-11-25T17:03:37+00:00",
+  "checked": "2026-12-01T23:33:02+00:00",
   "title": "German Contractions Explained: zum, ins, beim & more",
   "duration": 353,
   "published": "20250911",
@@ -72486,7 +73074,7 @@
     94,
     102,
     5.59,
-    5
+    6
    ],
    [
     "this",
@@ -72505,20 +73093,20 @@
     9
    ],
    [
-    "like",
-    "Einkaufszentrum Einkauf ist like shopping und Zentrum ist center so",
-    170,
-    179,
-    4.26,
-    8
-   ],
-   [
     "german",
     "important contractions in German. So as",
     10,
     15,
     4.49,
     7
+   ],
+   [
+    "link",
+    "link in the description you can go to",
+    23,
+    29,
+    4.75,
+    5
    ],
    [
     "say",
@@ -72553,6 +73141,14 @@
     5
    ],
    [
+    "like",
+    "Einkaufszentrum Einkauf ist like shopping und Zentrum ist center so",
+    170,
+    179,
+    3.0,
+    8
+   ],
+   [
     "means",
     "Wochenende, which means für das for the",
     52,
@@ -72577,14 +73173,6 @@
     4
    ],
    [
-    "description",
-    "link in the description you can go to",
-    23,
-    29,
-    3.1,
-    4
-   ],
-   [
     "actually",
     "noch nichts vor. I think what actually",
     46,
@@ -72601,19 +73189,19 @@
     2
    ],
    [
+    "kontraktionen",
+    "wichtige Kontraktionen im Deutschen. We will talk about",
+    4,
+    13,
+    2.68,
+    2
+   ],
+   [
     "instead",
     "you see hier instead of für das wie",
     12,
     18,
     2.5,
-    2
-   ],
-   [
-    "basically",
-    "doing tomorrow basically? Had auf habe wie offen hab noch means",
-    75,
-    86,
-    2.37,
     2
    ]
   ],
@@ -72627,20 +73215,44 @@
     5
    ],
    [
-    "arbeit",
-    "mit dem Fahrrad zur Arbeit. Hier again",
-    289,
-    296,
-    5.57,
+    "freue",
+    "wie schaut zu aufs? Ich freue mich total",
+    251,
+    258,
+    4.92,
+    5
+   ],
+   [
+    "will",
+    "im Deutschen. We will talk about",
+    7,
+    13,
+    5.71,
     4
    ],
    [
-    "link",
-    "link in the description you can go to",
-    23,
-    29,
-    4.75,
-    5
+    "stehe",
+    "Unterm Tisch. Vor dem vorm. Ich stehe",
+    229,
+    236,
+    5.5,
+    4
+   ],
+   [
+    "fahre",
+    "Supermarkt. And the last two, ich fahre",
+    287,
+    293,
+    5.2,
+    4
+   ],
+   [
+    "okay",
+    "the same. Okay. An dem ist am was machen",
+    116,
+    125,
+    4.97,
+    4
    ],
    [
     "more",
@@ -72649,6 +73261,46 @@
     56,
     4.25,
     5
+   ],
+   [
+    "just",
+    "I would just say right now. Jetzt gerade",
+    129,
+    137,
+    4.22,
+    5
+   ],
+   [
+    "durchs",
+    "durchs wir gehen durchs Einkaufszentrum let's say this one together durchs wir",
+    157,
+    169,
+    4.34,
+    4
+   ],
+   [
+    "vorm",
+    "Unterm Tisch. Vor dem vorm. Ich stehe",
+    229,
+    236,
+    4.21,
+    4
+   ],
+   [
+    "fahrer",
+    "it a lot. Ja, ich fahre mitten Fahrer",
+    298,
+    305,
+    4.68,
+    3
+   ],
+   [
+    "mitten",
+    "ist also mit dem ist schon zu mitten.",
+    292,
+    299,
+    4.67,
+    3
    ],
    [
     "have",
@@ -72664,6 +73316,54 @@
     30,
     35,
     3.96,
+    4
+   ],
+   [
+    "unterm",
+    "mich. Uh, unterdem ist like unterm der",
+    216,
+    224,
+    4.16,
+    3
+   ],
+   [
+    "i'm",
+    "English, I'm just noticing you would say",
+    140,
+    146,
+    4.11,
+    3
+   ],
+   [
+    "same",
+    "it can also mean the same. For Exempel,",
+    107,
+    114,
+    4.05,
+    3
+   ],
+   [
+    "let's",
+    "often sehe fürs let's go through them",
+    14,
+    20,
+    3.92,
+    3
+   ],
+   [
+    "arbeit",
+    "mit dem Fahrrad zur Arbeit. Hier again",
+    289,
+    296,
+    3.16,
+    4
+   ],
+   [
+    "description",
+    "link in the description you can go to",
+    23,
+    29,
+    3.1,
     4
    ],
    [
@@ -72683,11 +73383,27 @@
     2
    ],
    [
-    "kontraktionen",
-    "wichtige Kontraktionen im Deutschen. We will talk about",
-    4,
-    13,
-    2.31,
+    "tisch",
+    "Ball liegt unterm Tisch. Ja. The ball",
+    220,
+    227,
+    3.52,
+    2
+   ],
+   [
+    "through",
+    "often sehe fürs let's go through them",
+    14,
+    20,
+    3.5,
+    2
+   ],
+   [
+    "basically",
+    "doing tomorrow basically? Had auf habe wie offen hab noch means",
+    75,
+    86,
+    2.37,
     2
    ],
    [
@@ -72697,19 +73413,52 @@
     233,
     2.3,
     2
+   ],
+   [
+    "gegens",
+    "das ist gegens Ich bin gegens Rauchen.",
+    324,
+    332,
+    2.17,
+    2
+   ],
+   [
+    "belongs",
+    "the der vor belongs to this. Hab",
+    58,
+    64,
+    2.04,
+    2
+   ],
+   [
+    "rather",
+    "This is rather colloquial but we do say",
+    295,
+    302,
+    2.96,
+    1
+   ],
+   [
+    "ones",
+    "you know which ones? Welche Bedeutungen",
+    101,
+    108,
+    2.94,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.2138364779874214,
+  "vocv": 2,
   "tx": "Halli hallo. Heute sprechen wir über wichtige Kontraktionen im Deutschen. We will talk about important contractions in German. So as you see hier instead of für das wie often sehe fürs let's go through them and also if you have any questions let me know in the comments. Also if you wann to download this PDF I will put the link in the description you can go to the page and you can get the PDF. Al by the way I have a pronunciation challenge where we also talk about things. It's all about pronunciation. How to pronounce the German R, the German U, the German and so check out the Link in the description. Los geht's für das. Wir sagen fürs, ich habe fürs Wochenende noch nichts vor. I think what actually is more confusing for you maybe fürs Wochenende, which means für das for the weekend. It's more noch nichts vor. So the der vor belongs to this. Hab vorhaben belongs together. In German, it means to have a plan. Ja. Or to have plans. So exampel f. Was hast du vor? oder was hast du morgen vor? What are doing tomorrow basically? Had auf habe wie offen hab noch means yet. Ja, nichts ist nothing so anything. Bei dem beim Ich war gestern beim Zahnarzt. Ich war gestern beim Zahnarzt. Zudem wir sagen zum ich gehe gleich zum Bäcker. Gleich can mean two things. Do you know which ones? Welche Bedeutungen hat gleich? Gleich means soon or so. But it can also mean the same. For Exempel, das ist das gleiche Wort. This is the same word. Oder das ist gleich. This ist the same. Okay. An dem ist am was machen wir am Freitag? Okay, in dem ist im er ist gerade im Bad. Gerade means right now. Ja, it's translated with currently. I would just say right now. Jetzt gerade ist er im Bad von dem vom sie kommt gerade vom Sport. Ja, she just in English, I'm just noticing you would say came I think. But in German you can also use the present tense. Ja, she just coming from the sport. It can be the gym. also just went to some sport but offen refer to the gym durch das ist durchs wir gehen durchs Einkaufszentrum let's say this one together durchs wir gehen durchs Einkaufszentrum durch das so through that Einkaufszentrum Einkauf ist like shopping und Zentrum ist center so shopping center basically über das übers ich denke mal übers Wochenende. Nachdenken means nachdenken. Ger more casual master about check out the link in the description put the link there. Okay, so. Hinter dem hinterm der Hund versteckt sich. Hinterm Sofa sich verstecken means to. Ja. Ich verstecke mich. Uh, unterdem ist like unterm der Ball liegt unterm Tisch. Ja. The ball ist under the table. Liegt es like lying. It's lying under the table. Unterm Tisch. Vor dem vorm. Ich stehe schon vorm Kaffee. I'm already in front of the Cafée. Z.B. du telefonierst mit jemanden und du sagst: \"Ah, ich stehe schon vorm Kaffee.\" Also ich stehe vorm Kaffee ist like I am in front of the Cafe. Stehen ist like standing. I am standing in front of the caffe. Auf das wie schaut zu aufs? Ich freue mich total aufs Konzert. So freue mich aufs this belong together. The verb ist actually sich freuen auf to look forward to something z.B. How would you say I look forward to seeing you or to you in German say would say ich freue mich auf dich. Ich freue mich auf dich. Like I'm looking forward to see you ausdem ist außen. Er kommt gerade aus dem Supermarkt. This is a bit most l but we do say it a lot. Er kommt gerade aus dem Supermarkt. And the last two, ich fahre mit dem Fahrrad zur Arbeit. Hier again ist also mit dem ist schon zu mitten. This is rather colloquial but we do say it a lot. Ja, ich fahre mitten Fahrer zur Arbeit. Som will also say mippen. So instead of a te we will use mip. Mit or mitip. So either you can say a t or a P. Ja. So you can say ich fahre mit dem Fahrer zur Arbeit. Like hier oder ich fahre mitten Fahrer zur Arbeit. Wie often use pippen because easier to pronounce than the t. Okay. End gegen das ist gegens Ich bin gegens Rauchen. Let's say this one together. Rauchen. Rauchen. So about words like this, we also talk about this in my pronunciation challenge. If interested, check the link in the description. Anyways, even if not, you can download this PDF for free. And let me know if you know more contractions. Vielleicht kennst du noch mehr Kontraktionen. Maybe you know more of them. Let me know in the comments. Danke schön und tschüss.",
   "gist": "w",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.2138364779874214,
-  "vocv": 2
+  "src": "auto"
  },
  "OKLJZD3zLpk": {
   "channel": "Learn German with Anja",
   "lang": "de",
-  "checked": "2026-11-25T17:03:44+00:00",
+  "checked": "2026-12-01T23:33:10+00:00",
   "title": "How Germans REALLY Talk (and how you’ll sound fluent)",
   "duration": 440,
   "published": "20250904",
@@ -72739,6 +73488,14 @@
     26
    ],
    [
+    "wollen",
+    "Jetzt geht es los. Wollen wir was",
+    192,
+    200,
+    5.71,
+    19
+   ],
+   [
     "and",
     "words, reduced forms. And today we will",
     21,
@@ -72747,12 +73504,12 @@
     12
    ],
    [
-    "wollen",
-    "Jetzt geht es los. Wollen wir was",
-    192,
-    200,
-    5.71,
-    11
+    "form",
+    "the reduced form. Das ist die reduzierte",
+    38,
+    46,
+    4.56,
+    13
    ],
    [
     "one",
@@ -72769,14 +73526,6 @@
     64,
     4.51,
     9
-   ],
-   [
-    "machst",
-    "mitkommen? Other one. Was machst du",
-    144,
-    150,
-    4.77,
-    8
    ],
    [
     "can",
@@ -72823,8 +73572,8 @@
     "Syllables zusammen drei Silben drei Silben jetzt sind es zwei Silben",
     244,
     256,
-    3.22,
-    7
+    3.3,
+    8
    ],
    [
     "something",
@@ -72835,20 +73584,20 @@
     6
    ],
    [
+    "like",
+    "like three syllables become two syllables, two syllables become one",
+    206,
+    213,
+    3.0,
+    6
+   ],
+   [
     "common",
     "common one you might already seen ich",
     85,
     93,
     3.48,
     5
-   ],
-   [
-    "verkürzte",
-    "Form oder die verkürzte Form. in German verkürzte Form kürzen means",
-    41,
-    52,
-    3.36,
-    4
    ],
    [
     "instead",
@@ -72893,12 +73642,44 @@
     11
    ],
    [
-    "form",
-    "the reduced form. Das ist die reduzierte",
-    38,
-    46,
+    "okay",
+    "Formen an. Okay, los geht's. Hier siehst",
+    29,
+    37,
+    4.97,
+    8
+   ],
+   [
+    "musst",
+    "complicated. Ja, wie lange musst du denn",
+    315,
+    322,
+    5.78,
+    6
+   ],
+   [
+    "drei",
+    "Syllables zusammen drei Silben drei Silben jetzt sind es zwei Silben",
+    244,
+    256,
+    5.72,
+    6
+   ],
+   [
+    "fahren",
+    "like this. So instead of saying fahren",
+    372,
+    380,
     5.2,
-    10
+    6
+   ],
+   [
+    "wochenende",
+    "du am Wochenende? Hier again you see",
+    280,
+    286,
+    4.96,
+    6
    ],
    [
     "just",
@@ -72909,12 +73690,44 @@
     7
    ],
    [
-    "like",
-    "like three syllables become two syllables, two syllables become one",
-    206,
-    213,
-    4.26,
+    "german",
+    "German, we kind of do the same. It's",
+    15,
+    22,
+    4.49,
     6
+   ],
+   [
+    "more",
+    "that bit more complicated. Das war nicht",
+    173,
+    179,
+    4.25,
+    5
+   ],
+   [
+    "that",
+    "that bit more complicated. Das war nicht",
+    173,
+    179,
+    4.56,
+    3
+   ],
+   [
+    "these",
+    "Okay, if you w to download these few",
+    412,
+    417,
+    4.24,
+    3
+   ],
+   [
+    "link",
+    "overview you can check the link in the",
+    61,
+    66,
+    4.75,
+    2
    ],
    [
     "again",
@@ -72933,6 +73746,46 @@
     5
    ],
    [
+    "akku",
+    "easy. Bei mir ist der Akku gleich leer.",
+    175,
+    182,
+    4.14,
+    4
+   ],
+   [
+    "same",
+    "German, we kind of do the same. It's",
+    15,
+    22,
+    4.05,
+    4
+   ],
+   [
+    "now",
+    "aufwärmen. Now we starting with things",
+    172,
+    176,
+    4.04,
+    4
+   ],
+   [
+    "way",
+    "englische übersetzung so by the way you",
+    55,
+    62,
+    4.0,
+    4
+   ],
+   [
+    "verkürzte",
+    "Form oder die verkürzte Form. in German verkürzte Form kürzen means",
+    41,
+    52,
+    3.53,
+    4
+   ],
+   [
     "means",
     "in German verkürzte Form kürzen means",
     45,
@@ -72949,6 +73802,30 @@
     4
    ],
    [
+    "would",
+    "understand it. I would recommend you to",
+    154,
+    159,
+    3.5,
+    3
+   ],
+   [
+    "download",
+    "can also download this ja the whole",
+    58,
+    64,
+    3.43,
+    3
+   ],
+   [
+    "official",
+    "normally das was actually the official",
+    226,
+    231,
+    3.4,
+    3
+   ],
+   [
     "often",
     "you know how in English they often say",
     3,
@@ -72963,14 +73840,47 @@
     27,
     2.29,
     4
+   ],
+   [
+    "understand",
+    "understand it. I would recommend you to",
+    154,
+    159,
+    2.8,
+    3
+   ],
+   [
+    "becomes",
+    "zusammen machen? becomes wollen war das",
+    195,
+    204,
+    2.4,
+    3
+   ],
+   [
+    "time",
+    "Zeit. Hast morgen Zeit? Do you have time",
+    309,
+    316,
+    2.15,
+    3
+   ],
+   [
+    "actually",
+    "normally das was actually the official",
+    226,
+    231,
+    2.93,
+    2
    ]
   ],
+  "kxv": 2,
+  "voc": 0.20713577799801783,
+  "vocv": 2,
   "tx": "Hallo alle zusammen. Hello everybody. Do you know how in English they often say instead of I want to, they will just say I wan I wan go to the cinema instead of I want to go to the cinema. Well, in German, we kind of do the same. It's called connected speech or reduced words, reduced forms. And today we will have a look at some of them. Ja, heute schauen wir uns ein paar reduzierte Formen an. Okay, los geht's. Hier siehst du immer den ganzen Satz. Der ganze Satz ist the first sentence. Then you have the reduced form. Das ist die reduzierte Form oder die verkürzte Form. in German verkürzte Form kürzen means shorten something ja so shorten form and the English translation die englische übersetzung englische übersetzung so by the way you can also download this ja the whole overview you can check the link in the description you can download it for free if you take some notes or whatever and also have a pronunciation challenge some of you might already joined it but for those of Gerciation German der so let's go. First of all this is very common one you might already seen ich habe keine Ahnung and schen ich habe keine Ahnung. Do the same with almost every verb. Ja, wir machen das fast mit allen Werben. For example, instead of saying ich mache meine Hausaufgaben. I do my homework. Wie will say ich ma meine Hausaufgaben. Oh, ich gehe einkaufen. I go shopping or grocery shopping. Wie will say ich gehe einkaufen. So often the verbs they just become one syllable without the e. Ja, nur eine Silbe ohne E. Alles klar. This one might be new to you. Instead of saying, \"Kannst du mir helfen?\" We just pull it together. The kannst and the do. Way, kannst du mir helfen? Kannst du mir helfen? Oder kannst du mir bitte helfen? Also very common. Same as true vor for example willst du willst du mitkommen? In say willst du mitkommen? Willst du mitkommen? Other one. Was machst du morgen? Instead again of saying machst du off of wie machst du was machst du morgen? Very common it just for you to understand it. I would recommend you to speak correct German. Ja, spricht das richtige Deutsch Bad, aber du solltest diese verkürzte Form kennen. You should know this shortened or this reduced form. So you can understand German. So this was just warm up. Das war zum aufwärmen. Now we starting with things that bit more complicated. Das war nicht easy. Bei mir ist der Akku gleich leer. So Akku ist vom Handy z.B. Ja, from the Phone. Wie seht der Akku? Bei mir ist der Akku gleich leer. So in general instead of ist wie oft say ist. Okay, that's pretty easy. Now we starting. Jetzt geht es los. Wollen wir was zusammen machen? becomes wollen war das ist der wir wollen war was zusammen zusammen machen. Okay. So you see often like three syllables become two syllables, two syllables become one syllable and so so let's break it down. Wollen is two syllables. Wollen it becomes wollen denn wir ist one syllable but we make it easier to pronounce inad of wir. Maybe it's for ger too long. I don't know say wollen war was so normally das was actually the official form the very official form of saying ist also et was which means something etwas means something but when you say was kind of already shortened at so common that it's how we say something nowadays. Okay? denn zusammen three Syllables zusammen drei Silben drei Silben jetzt sind es zwei Silben zusammen again machen also machen zwei Silben wie sch one syllable machen machen one syllable let me just say the most natural way so he how would say wollen wir was zusammen machen wollen wir was zusammen machen wollen wir was zusammen machen okay like shall we do something together as I told you something Was you can also say in the more official way wollen wir etwas zusammen machen? Another one. Was machst du am Wochenende? Hier again you see what we already talked about. Was machst du am here instead of saying Wochenende vier Silben wie say Wochenende drei Silben wie kein auf Swallow i. Ja, wir verschlucken das E Wochenende. Was machst du am Wochenende? Was machst du am Wochenende? And the last one. Hast du morgen Zeit? We already looked at this. So often. Do becomes the hast morgen Zeit. Hast morgen Zeit? Do you have time tomorrow? And now again, a bit more complicated. Ja, wie lange musst du denn heute arbeiten? Wie lange musst du denn heute arbeiten? So, die shorten Form ist wie langsten Ja, so also der lange lange changes to lang. Wie lang mussten mussten so you see hier wie musst du denn drei Silben wir haben drei Silbern hier haben wir wie langsten mussten heute arbeiten again auf arbeiten wie se arbeiten. Dann haben wir bei ihr ist alles okay. Again the same thing bei ihr ist alles okay. So ist ich könnte immer zu schlafen. Wie sch wie mit the könnt immer zu schlafen instead of schlafen. So, we already talked about this. Ja, immer zu means like all the time. All the time. And the last one I think actually the craziest one. Das ist ein bisschen das verrückteste. But we talk like this. So instead of saying fahren fahren wir mit dem Auto Fildben say fahren war mitpen drei Auto. Ja you see hier fahren rennen. Bec and mit dem it can become mit T and M but it can also be mp of like I guess I would recommend you copying but you should understand it because Germans do speak like that ja deutsche sprechen so fahren wir mit dem Auto fahren wir mit dem Auto. Very common sehr sehr üblich. Okay, if you w to download these few examples, check the link in the description. Also, if interested, check out the pronunciation challenge. We have a special discount right now. And also let me know in the comments if you know more of these shorten forms. Ja, if you know more of these verkürzte Formen, let me know in the comments. I might just do another video because we have many of them. Ja, wir haben viele solche Formen. Danke schön und tschüss.",
   "gist": "w",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.20713577799801783,
-  "vocv": 2
+  "src": "auto"
  },
  "FiVqI70FeGs": {
   "channel": "Deutsch für Euch",
@@ -73760,7 +74670,7 @@
  "uH025-lk7J4": {
   "channel": "Chill German",
   "lang": "de",
-  "checked": "2026-11-25T17:09:56+00:00",
+  "checked": "2026-12-01T23:39:05+00:00",
   "title": "Learn German EFFECTIVELY by LISTENING A2 German beginner to intermediate comprehensible input",
   "duration": 641,
   "published": "20260419",
@@ -73774,12 +74684,20 @@
   "tokens": 667,
   "kw": [
    [
-    "dinge",
-    "habe ein paar Dinge für dich gekauft",
-    60,
-    67,
-    5.22,
-    6
+    "lernen",
+    "Lernen. Ihr solltet euch auch zum Lernen",
+    192,
+    200,
+    5.14,
+    7
+   ],
+   [
+    "muss",
+    "Aber erst muss ich dir das hier zeigen.",
+    208,
+    217,
+    5.78,
+    5
    ],
    [
     "deutsch",
@@ -73798,43 +74716,35 @@
     5
    ],
    [
-    "diesen",
-    "und mit diesen Tropfen bekommst du",
-    243,
-    253,
-    5.71,
+    "dinge",
+    "habe ein paar Dinge für dich gekauft",
+    60,
+    67,
+    4.49,
+    6
+   ],
+   [
+    "magst",
+    "ist und dass du es nicht magst, wenn ich",
+    299,
+    308,
+    4.7,
     4
    ],
    [
-    "bekommst",
-    "Das bekommst du gleich. Aber erst muss ich dir das hier zeigen.",
-    205,
-    217,
-    4.4,
-    4
+    "weisst",
+    "",
+    0,
+    0,
+    4.76,
+    3
    ],
    [
-    "hoffentlich",
-    "hast du hoffentlich bald keine Zecken",
-    169,
-    176,
-    4.74,
-    2
-   ],
-   [
-    "spanien",
-    "Wir sind hier in Spanien und in Spanien",
-    213,
-    223,
-    4.67,
-    2
-   ],
-   [
-    "sitz",
-    "sitz. Warte,",
-    81,
-    88,
-    4.59,
+    "schützen",
+    "Diese vier Dinge schützen dich vor Zecken.",
+    146,
+    158,
+    4.75,
     2
    ],
    [
@@ -73854,19 +74764,19 @@
     4
    ],
    [
-    "riecht",
-    "Das riecht ganz stark, ne? Das hat einen ganz starken Geruch.",
-    176,
-    186,
-    4.13,
-    3
-   ],
-   [
     "nacken",
     "kommen auf deinen Nacken. Na und mit diesen Tropfen bekommst du",
     236,
     253,
     3.97,
+    3
+   ],
+   [
+    "riecht",
+    "Das riecht ganz stark, ne? Das hat einen ganz starken Geruch.",
+    176,
+    186,
+    3.86,
     3
    ],
    [
@@ -73926,15 +74836,23 @@
     2
    ],
    [
-    "plastikverpackung",
-    "Die Plastikverpackung ist ab und die kommt weg. Die",
-    113,
-    122,
-    2.17,
+    "spray",
+    "ist. Das hier ist ein Spray.",
+    427,
+    438,
+    2.24,
     2
    ]
   ],
   "kx": [
+   [
+    "kommt",
+    "ist ab und die kommt weg. Die",
+    115,
+    122,
+    5.71,
+    4
+   ],
    [
     "paar",
     "habe ein paar Dinge für dich gekauft",
@@ -73948,48 +74866,128 @@
     "kommen auf deinen Nacken. Na und mit diesen Tropfen bekommst du",
     236,
     253,
-    5.14,
+    5.46,
     4
+   ],
+   [
+    "bekommst",
+    "Das bekommst du gleich. Aber erst muss ich dir das hier zeigen.",
+    205,
+    217,
+    5.42,
+    4
+   ],
+   [
+    "spricht",
+    "wie man über diese Dinge spricht.",
+    73,
+    81,
+    5.13,
+    4
+   ],
+   [
+    "fertig",
+    "Und fertig. Na ja, nicht ganz fertig.",
+    328,
+    343,
+    5.02,
+    4
+   ],
+   [
+    "hoffentlich",
+    "hast du hoffentlich bald keine Zecken",
+    169,
+    176,
+    4.74,
+    2
+   ],
+   [
+    "benutzen",
+    "benutzen wir das Zeckenshampoo und dann",
+    482,
+    491,
+    4.67,
+    2
+   ],
+   [
+    "spanien",
+    "Wir sind hier in Spanien und in Spanien",
+    213,
+    223,
+    4.67,
+    2
    ],
    [
     "bestellt",
     "wir haben das hier für dich bestellt.",
     87,
     100,
-    4.53,
+    4.43,
     2
    ],
    [
-    "hals",
-    "Hals machen. So.",
-    388,
-    396,
-    4.46,
-    2
-   ],
-   [
-    "bringe",
-    "bringe ich Gesa ein bisschen Deutsch",
-    27,
-    34,
-    4.09,
-    2
-   ],
-   [
-    "schützt",
-    "Das schützt dich und es hilft,",
-    316,
-    327,
-    4.16,
+    "inhalt",
+    "und der gesamte Inhalt kommt jetzt auf",
+    287,
+    296,
+    4.79,
     1
    ],
    [
-    "spray",
-    "ist. Das hier ist ein Spray.",
-    427,
-    438,
-    3.3,
+    "extra",
+    "Wenn ihr auch einmal im Monat ein extra",
+    575,
+    582,
+    4.68,
+    1
+   ],
+   [
+    "dusche",
+    "Und unter der Dusche benutzen wir das Zeckenshampoo",
+    479,
+    489,
+    4.04,
     2
+   ],
+   [
+    "girl",
+    "Gut, girl, gut gemacht. Gute Kisser. Sehr gut. Ja,",
+    623,
+    634,
+    4.15,
+    1
+   ],
+   [
+    "gemütlich",
+    "sein, damit es gemütlich ist. Und schon fertig. Das war's.",
+    400,
+    410,
+    4.12,
+    1
+   ],
+   [
+    "faul",
+    "Sie ist einfach zu faul. Wir versuchen",
+    551,
+    558,
+    4.1,
+    1
+   ],
+   [
+    "notfall",
+    "Notfall. Das ist unsere vierte",
+    456,
+    465,
+    4.08,
+    1
+   ],
+   [
+    "war's",
+    "Und schon fertig. Das war's. Jetzt hast du doppelten Zeckenschutz.",
+    405,
+    418,
+    4.07,
+    1
    ],
    [
     "tube",
@@ -73998,6 +74996,54 @@
     286,
     3.56,
     1
+   ],
+   [
+    "kiss",
+    "Kiss ",
+    610,
+    622,
+    3.54,
+    1
+   ],
+   [
+    "schere",
+    "mit einer Schere. Wir haben insgesamt",
+    262,
+    274,
+    3.48,
+    1
+   ],
+   [
+    "weigert",
+    "Aber sie weigert sich zu lernen,",
+    557,
+    568,
+    3.46,
+    1
+   ],
+   [
+    "belohnen",
+    "belohnen mit ein paar Leckerlies, ein paar",
+    197,
+    206,
+    3.45,
+    1
+   ],
+   [
+    "unbequem",
+    "Ich weiß, dass das ein bisschen unbequem",
+    295,
+    303,
+    3.43,
+    1
+   ],
+   [
+    "plastikverpackung",
+    "Die Plastikverpackung ist ab und die kommt weg. Die",
+    113,
+    122,
+    2.17,
+    2
    ],
    [
     "aufdrehen",
@@ -74014,19 +75060,44 @@
     476,
     2.92,
     1
+   ],
+   [
+    "transkripte",
+    "Video, Transkripte, Kurzgeschichten",
+    578,
+    588,
+    2.73,
+    1
+   ],
+   [
+    "arbeitsblätter",
+    "und Arbeitsblätter haben möchtet, dann schaut auch auf unserem Patreon Account",
+    583,
+    592,
+    2.66,
+    1
+   ],
+   [
+    "subscriber",
+    "Subscriber. Wenn ihr auch einmal im Monat ein extra",
+    573,
+    582,
+    2.52,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.10944527736131934,
+  "vocv": 2,
   "tx": "Hallo und herzlich willkommen zu einer neuen Folge von Chill German. Mein Name ist Jam. Ich spreche langsam und ihr lernt schnell. Heute bringe ich Gesa ein bisschen Deutsch bei. Heute bringe ich Gesa ein bisschen Deutsch bei. Hisa, du wurdest in Deutschland geboren und du hast ganz lange mit uns in Deutschland gelebt, aber du sprichst ganz schlecht Deutsch. Ich habe ein paar Dinge für dich gekauft und heute zeige ich dir diese Dinge und ich erkläre, wie man über diese Dinge spricht. Okay, sitz. Warte, wir haben das hier für dich bestellt. Hier sind vier verschiedene Dinge drin und wir müssen es jetzt zusammen aufmachen. Die Plastikverpackung ist ab und die kommt weg. Die Plastikverpackung kommt in den Müll. Das ist das erste. Diese vier Dinge haben alle den gleichen Zweck. Man benutzt sie für die gleiche Sache. Diese vier Dinge schützen dich vor Zecken. Weißt du, was Zecken sind, Kieser? Ich glaube, du weißt was Zecken sind. Du hattest schon ein paar und hiermit hast du hoffentlich bald keine Zecken mehr. Das riecht ganz stark, ne? Das hat einen ganz starken Geruch. Kesa braucht ein bisschen Motivation zum Lernen. Ihr solltet euch auch zum Lernen belohnen mit ein paar Leckerlies, ein paar Süßigkeiten. Das bekommst du gleich. Aber erst muss ich dir das hier zeigen. Wir sind hier in Spanien und in Spanien gibt es ganz viele Zecken. Wir hatten schon einen kleinen Zwischenfall, ne? Das sind Tropfen. Diese Tropfen kommen auf deinen Nacken. Na und mit diesen Tropfen bekommst du hoffentlich keine Zecken mehr. Okay, wir öffnen die Tropfen mit einer Schere. Wir haben insgesamt zwei kleine Fläschen, aber wir brauchen jetzt nur eine. Diese kleine Tube müssen wir aufdrehen und der gesamte Inhalt kommt jetzt auf deinen Nacken. Ich weiß, dass das ein bisschen unbequem ist und dass du es nicht magst, wenn ich das tue. Und ich weiß auch, dass es stinkt. Es riecht nicht gut, aber es ist gut für dich. Das schützt dich und es hilft, dass du keine Zecken bekommst. Und fertig. Na ja, nicht ganz fertig. Sitz Ja, sehr gut. Wir haben hier auch noch Wir haben hier noch ein Halsband. Dieses Halsband riecht auch sehr stark. Und Zecken mögen diesen Geruch noch weniger. Ich weiß, du magst diesen Geruch nicht, aber Zecken hassen diesen Geruch. Okay, dieses Halsband muss ich jetzt um deinen Hals machen. So. Und wir machen es fest, aber nicht zu fest. Ja, es kann locker sein, damit es gemütlich ist. Und schon fertig. Das war's. Jetzt hast du doppelten Zeckenschutz. Wir sind noch nicht fertig mit dem Deutsch lernen, Kieser. Wir haben noch nicht mal Grammatik gemacht. Ich wette, du weißt gar nicht, was Adjektivdeklination ist. Das hier ist ein Spray. Damit können wir, wenn es funktioniert, dich einsprühen und dann finden Zecken dich ganz ganz eklig. Aber keine Sorge, das machen wir nur im Notfall. Das ist unsere vierte Notlösung. Das ist ein Zecken Shampoo. Wenn du trotzdem Zecken bekommst, dann musst du leider duschen. Und unter der Dusche benutzen wir das Zeckenshampoo und dann werden allcken verschwinden. Gut gemacht. Sehr gut. Das ist alles, was wir für dich bestellt haben. Wir haben also jetzt Tropfen für den Nacken, ein Halsband für den Hals und ein Spray für das Fell und ein Shampoo. für deinen ganzen Körper. Ich hoffe, dass ihr in diesem Video ein bisschen mehr gelernt habt als Kieser. Ich glaube, Kieser spricht immer noch kein Wort Deutsch. Sie ist einfach zu faul. Wir versuchen es immer wieder. Aber sie weigert sich zu lernen, nicht so wie ihr. Ihr lernt total super. Vielen Dank fürs Zuschauen und vielen Dank an alle unsere Patreon Subscriber. Wenn ihr auch einmal im Monat ein extra Video, Transkripte, Kurzgeschichten und Arbeitsblätter haben möchtet, dann schaut auch auf unserem Patreon Account vorbei. Wir sehen uns im nächsten Video und bis dahin Jam out. Wir haben noch ein Stück übrig. Kiss Bunny. Gut, girl, gut gemacht. Gute Kisser. Sehr gut. Ja, okay. Ein Abschiedsgruß. Nein.",
   "gist": "w",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.10944527736131934,
-  "vocv": 2
+  "src": "auto"
  },
  "D5G1mQko2vU": {
   "channel": "Learn German by Listening (DldH)",
   "lang": "de",
-  "checked": "2026-11-25T04:27:51+00:00",
+  "checked": "2026-12-01T23:41:06+00:00",
   "title": "Nachrichten für Deutschlernende vom 30. Januar 2026 | Nachrichten in Einfacher Sprache",
   "duration": 211,
   "published": "20260131",
@@ -74064,11 +75135,11 @@
     3
    ],
    [
-    "euro",
-    "Doppelte seiner eigenen Miete weitergegeben. Er machte jeden Monat rund 500 Euro Gewinn.",
-    70,
-    79,
-    5.42,
+    "muss",
+    "gegeben. Der Mieter muss die Wohnung nun verlassen. Untervermietung ist zwar erlaubt,",
+    84,
+    93,
+    5.78,
     3
    ],
    [
@@ -74112,6 +75183,14 @@
     3
    ],
    [
+    "beworben",
+    "abgelehnt hat. Die Frau hatte sich für eine Wohnung beworben, aber keine Antwort bekommen.",
+    166,
+    176,
+    4.18,
+    2
+   ],
+   [
     "mieter",
     "Bundesgerichtshof entschieden. In einem Fall aus Berlin hatte ein Mieter seine Wohnung für fast das",
     63,
@@ -74128,19 +75207,19 @@
     2
    ],
    [
-    "beworben",
-    "abgelehnt hat. Die Frau hatte sich für eine Wohnung beworben, aber keine Antwort bekommen.",
-    166,
-    176,
-    3.85,
-    2
-   ],
-   [
     "bundesgerichtshof",
     "Bundesgerichtshof entschieden. In einem Fall aus Berlin hatte ein Mieter seine Wohnung für fast das",
     63,
     71,
     3.54,
+    2
+   ],
+   [
+    "urlaub",
+    "Urlaub auf dem Mond Ein junges Unternehmen aus den USA plant ein Hotel auf dem Mond. Ab",
+    104,
+    114,
+    2.72,
     2
    ],
    [
@@ -74154,12 +75233,28 @@
   ],
   "kx": [
    [
-    "ihrer",
-    "Ein Makler aus Hessen muss 3.000 Euro Strafe zahlen, weil er eine Frau wegen ihrer Herkunft",
-    159,
-    167,
-    5.76,
-    2
+    "euro",
+    "Doppelte seiner eigenen Miete weitergegeben. Er machte jeden Monat rund 500 Euro Gewinn.",
+    70,
+    79,
+    5.42,
+    3
+   ],
+   [
+    "höchste",
+    "Höchste Arbeitslosigkeit seit zwölf Jahren Die Zahl der Arbeitslosen in Deutschland ist stark gestiegen. Im Januar waren mehr als drei Milli",
+    10,
+    23,
+    5.28,
+    3
+   ],
+   [
+    "menschen",
+    "Menschen ohne Job. Das ist der höchste Stand seit fast zwölf Jahren. Im Vergleich zum Vormonat sind",
+    22,
+    32,
+    5.21,
+    3
    ],
    [
     "frau",
@@ -74170,27 +75265,107 @@
     2
    ],
    [
-    "höchste",
-    "Höchste Arbeitslosigkeit seit zwölf Jahren Die Zahl der Arbeitslosen in Deutschland ist stark gestiegen. Im Januar waren mehr als drei Milli",
-    10,
-    23,
-    4.55,
+    "fast",
+    "Menschen ohne Job. Das ist der höchste Stand seit fast zwölf Jahren. Im Vergleich zum Vormonat sind",
+    22,
+    32,
+    5.58,
     2
+   ],
+   [
+    "bekommen",
+    "abgelehnt hat. Die Frau hatte sich für eine Wohnung beworben, aber keine Antwort bekommen.",
+    166,
+    176,
+    5.42,
+    2
+   ],
+   [
+    "teuer",
+    "Sie können dort spazieren gehen oder sogar Golf spielen. Der Urlaub ist aber extrem teuer und",
+    128,
+    137,
+    4.57,
+    2
+   ],
+   [
+    "herkunft",
+    "Ein Makler aus Hessen muss 3.000 Euro Strafe zahlen, weil er eine Frau wegen ihrer Herkunft",
+    159,
+    167,
+    4.48,
+    2
+   ],
+   [
+    "millionen",
+    "Die Zahl der Arbeitslosen in Deutschland ist stark gestiegen. Im Januar waren mehr als drei Millionen",
+    14,
+    23,
+    4.43,
+    2
+   ],
+   [
+    "miete",
+    "Doppelte seiner eigenen Miete weitergegeben. Er machte jeden Monat rund 500 Euro Gewinn.",
+    70,
+    79,
+    4.25,
+    2
+   ],
+   [
+    "extrem",
+    "Sie können dort spazieren gehen oder sogar Golf spielen. Der Urlaub ist aber extrem teuer und",
+    128,
+    137,
+    4.75,
+    1
+   ],
+   [
+    "junges",
+    "Ein junges Unternehmen aus den USA plant ein Hotel auf dem Mond. Ab",
+    106,
+    114,
+    4.7,
+    1
    ],
    [
     "strafe",
     "Strafe für Makler wegen Diskriminierung Ein Makler aus Hessen muss 3.000 Euro Strafe zahlen, weil er eine Frau wegen ihrer Herkunft",
     153,
     167,
-    4.51,
+    4.04,
     2
    ],
    [
-    "doppelte",
-    "Doppelte seiner eigenen Miete weitergegeben. Er machte jeden Monat rund 500 Euro Gewinn.",
-    70,
-    79,
-    4.15,
+    "eigene",
+    "wenn man zum Beispiel verreist, aber die Miete darf nicht viel höher sein als der eigene Preis.",
+    92,
+    104,
+    3.88,
+    2
+   ],
+   [
+    "arbeitslos",
+    "über 175.000 Menschen mehr arbeitslos gemeldet. Die Arbeitslosenquote liegt damit aktuell bei",
+    31,
+    41,
+    3.85,
+    2
+   ],
+   [
+    "veröffentlicht",
+    "6,6 Prozent. Die Bundesagentur für Arbeit hat diese Zahlen heute am Freitag veröffentlicht.",
+    40,
+    52,
+    4.17,
+    1
+   ],
+   [
+    "verboten",
+    "dass Makler für solche Benachteiligungen haften müssen. Es ist gesetzlich verboten,",
+    187,
+    195,
+    4.16,
     1
    ],
    [
@@ -74199,6 +75374,14 @@
     187,
     195,
     4.13,
+    1
+   ],
+   [
+    "zelt",
+    "dem Jahr 2032 sollen dort die ersten Gäste schlafen. Das Hotel ist ein besonderes Zelt,",
+    113,
+    122,
+    3.48,
     1
    ],
    [
@@ -74218,6 +75401,14 @@
     1
    ],
    [
+    "benachteiligungen",
+    "dass Makler für solche Benachteiligungen haften müssen. Es ist gesetzlich verboten,",
+    187,
+    195,
+    3.33,
+    1
+   ],
+   [
     "wohnungssuche",
     "Menschen wegen ihrer Herkunft bei der Wohnungssuche schlechter zu behandeln.",
     194,
@@ -74226,11 +75417,11 @@
     1
    ],
    [
-    "aufgeblasen",
-    "das auf dem Mond mit Luft aufgeblasen wird. Bis zu vier Besucher haben dort Platz.",
-    121,
-    129,
-    3.03,
+    "arbeit",
+    "6,6 Prozent. Die Bundesagentur für Arbeit hat diese Zahlen heute am Freitag veröffentlicht.",
+    40,
+    52,
+    3.16,
     1
    ],
    [
@@ -74239,6 +75430,14 @@
     92,
     104,
     2.98,
+    1
+   ],
+   [
+    "golf",
+    "Sie können dort spazieren gehen oder sogar Golf spielen. Der Urlaub ist aber extrem teuer und",
+    128,
+    137,
+    2.88,
     1
    ],
    [
@@ -74258,11 +75457,11 @@
     1
    ],
    [
-    "benachteiligungen",
-    "dass Makler für solche Benachteiligungen haften müssen. Es ist gesetzlich verboten,",
-    187,
-    195,
-    2.76,
+    "schneider",
+    "Als sie sich kurz danach mit deutschen Namen wie Schmidt oder Schneider beworben hat, hat sie",
+    175,
+    181,
+    2.68,
     1
    ],
    [
@@ -74274,12 +75473,13 @@
     1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.08385093167701864,
+  "vocv": 2,
   "tx": "Guten Tag! Hier sind die Nachrichten für Deutschlernende vom 30. Januar 2026. Höchste Arbeitslosigkeit seit zwölf Jahren Die Zahl der Arbeitslosen in Deutschland ist stark gestiegen. Im Januar waren mehr als drei Millionen Menschen ohne Job. Das ist der höchste Stand seit fast zwölf Jahren. Im Vergleich zum Vormonat sind über 175.000 Menschen mehr arbeitslos gemeldet. Die Arbeitslosenquote liegt damit aktuell bei 6,6 Prozent. Die Bundesagentur für Arbeit hat diese Zahlen heute am Freitag veröffentlicht. Kündigung wegen teurer Untervermietung Wer seine Wohnung untervermietet, darf damit keinen Gewinn machen. Das hat der Bundesgerichtshof entschieden. In einem Fall aus Berlin hatte ein Mieter seine Wohnung für fast das Doppelte seiner eigenen Miete weitergegeben. Er machte jeden Monat rund 500 Euro Gewinn. Der Vermieter hat ihm deshalb gekündigt. Die Richter haben dem Vermieter recht gegeben. Der Mieter muss die Wohnung nun verlassen. Untervermietung ist zwar erlaubt, wenn man zum Beispiel verreist, aber die Miete darf nicht viel höher sein als der eigene Preis. Urlaub auf dem Mond Ein junges Unternehmen aus den USA plant ein Hotel auf dem Mond. Ab dem Jahr 2032 sollen dort die ersten Gäste schlafen. Das Hotel ist ein besonderes Zelt, das auf dem Mond mit Luft aufgeblasen wird. Bis zu vier Besucher haben dort Platz. Sie können dort spazieren gehen oder sogar Golf spielen. Der Urlaub ist aber extrem teuer und kostet mehrere Millionen Euro. Wer möchte, kann sich heute schon für eintausend Dollar anmelden. Strafe für Makler wegen Diskriminierung Ein Makler aus Hessen muss 3.000 Euro Strafe zahlen, weil er eine Frau wegen ihrer Herkunft abgelehnt hat. Die Frau hatte sich für eine Wohnung beworben, aber keine Antwort bekommen. Als sie sich kurz danach mit deutschen Namen wie Schmidt oder Schneider beworben hat, hat sie sofort Termine für eine Besichtigung bekommen. Der Bundesgerichtshof hat nun entschieden, dass Makler für solche Benachteiligungen haften müssen. Es ist gesetzlich verboten, Menschen wegen ihrer Herkunft bei der Wohnungssuche schlechter zu behandeln. Das waren die Nachrichten für heute. Danke fürs Zuhören.",
   "gist": "w",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.08385093167701864,
-  "vocv": 2
+  "src": "cc"
  },
  "iEzm33BRz8s": {
   "channel": "Deutsch mit Lari",
@@ -77368,7 +78568,7 @@
  "9bRKncDXDG8": {
   "channel": "Deutsch mit Marija",
   "lang": "de",
-  "checked": "2026-11-25T21:22:05+00:00",
+  "checked": "2026-12-01T23:36:35+00:00",
   "title": "Wenn Deutsche das Gesicht verziehen",
   "duration": 266,
   "published": "20251102",
@@ -77382,6 +78582,30 @@
   "tokens": 642,
   "kw": [
    [
+    "sprechen",
+    "schlecht Deutsch sprechen und so weiter",
+    118,
+    124,
+    5.13,
+    12
+   ],
+   [
+    "sagen",
+    "oder irgendwas zu sagen du möchtest nach",
+    27,
+    32,
+    5.68,
+    7
+   ],
+   [
+    "denkt",
+    "nicht weil die Person jetzt denkt oh",
+    87,
+    92,
+    5.23,
+    7
+   ],
+   [
     "person",
     "also es muss eine unbekannte Person sein",
     21,
@@ -77390,51 +78614,19 @@
     6
    ],
    [
-    "gott",
-    "mein Gott ein Ausländer er spricht kein",
-    89,
-    95,
-    5.26,
-    6
-   ],
-   [
-    "irgendwas",
-    "und du fängst an irgendwas zu erzählen",
-    24,
-    30,
-    4.82,
-    6
-   ],
-   [
-    "deutsch",
-    "besser Deutsch na englisch russisch sonst irgendwas gelernt Spanisch also es",
-    77,
-    85,
-    5.24,
-    5
-   ],
-   [
     "bedeuten",
     "verschiedene Dinge bedeuten er kann bedeuten oh nein das ist ein Ausländer",
     69,
     77,
     4.52,
-    3
+    4
    ],
    [
-    "sprach",
-    "jetzt gezeigt habe und ich sprach schon",
-    234,
-    239,
-    4.77,
-    2
-   ],
-   [
-    "gründe",
-    "1722 verschiedene Gründe sein warum diese Person gerade so einen",
-    173,
-    181,
-    4.73,
+    "passiert",
+    "eigentlich nicht passiert nur in unserem",
+    146,
+    153,
+    4.78,
     2
    ],
    [
@@ -77446,11 +78638,27 @@
     2
    ],
    [
-    "merkst",
-    "merkst du dass dein Gesprächspartner entweder wirklich so macht oder einfach",
-    36,
-    47,
-    3.78,
+    "möchtest",
+    "oder irgendwas zu sagen du möchtest nach",
+    27,
+    32,
+    4.7,
+    2
+   ],
+   [
+    "unangenehm",
+    "es unangenehm für die Person so hier sind wir wieder beim Thema Mimik",
+    57,
+    65,
+    4.11,
+    2
+   ],
+   [
+    "verschiedene",
+    "verschiedene Dinge bedeuten er kann bedeuten oh nein das ist ein Ausländer",
+    69,
+    77,
+    4.03,
     2
    ],
    [
@@ -77504,6 +78712,30 @@
   ],
   "kx": [
    [
+    "gott",
+    "mein Gott ein Ausländer er spricht kein",
+    89,
+    95,
+    5.26,
+    6
+   ],
+   [
+    "irgendwas",
+    "und du fängst an irgendwas zu erzählen",
+    24,
+    30,
+    4.82,
+    6
+   ],
+   [
+    "deutsch",
+    "besser Deutsch na englisch russisch sonst irgendwas gelernt Spanisch also es",
+    77,
+    85,
+    5.24,
+    5
+   ],
+   [
     "warum",
     "warum habe ich in der Schule nicht",
     75,
@@ -77520,20 +78752,60 @@
     4
    ],
    [
-    "möchtest",
-    "oder irgendwas zu sagen du möchtest nach",
-    27,
-    32,
-    4.53,
+    "fragen",
+    "dem Weg Fragen oder du möchtest Fragen",
+    29,
+    34,
+    5.47,
+    4
+   ],
+   [
+    "erleben",
+    "Kopfkino bedeutet wir erleben etwas was",
+    142,
+    150,
+    4.65,
     2
    ],
    [
-    "sagst",
-    "und dann sagst du also befürchtest du",
-    120,
-    127,
-    4.49,
+    "leise",
+    "dazu tendieren sehr undeutlich und leise",
+    192,
+    200,
+    4.45,
     2
+   ],
+   [
+    "merkst",
+    "merkst du dass dein Gesprächspartner entweder wirklich so macht oder einfach",
+    36,
+    47,
+    4.42,
+    2
+   ],
+   [
+    "gedanke",
+    "nicht der Gedanke der Gedanke ist viel",
+    97,
+    102,
+    4.41,
+    2
+   ],
+   [
+    "ausländer",
+    "bedeuten oh nein das ist ein Ausländer",
+    71,
+    77,
+    4.32,
+    2
+   ],
+   [
+    "weisst",
+    "",
+    0,
+    0,
+    4.76,
+    1
    ],
    [
     "spanisch",
@@ -77552,10 +78824,18 @@
     1
    ],
    [
-    "unangenehm",
-    "es unangenehm für die Person so hier sind wir wieder beim Thema Mimik",
-    57,
-    65,
+    "wunder",
+    "Wunder dass dein Gesprächspartner einfach denkt h warum habe ich mein",
+    199,
+    207,
+    4.13,
+    1
+   ],
+   [
+    "gedacht",
+    "bestimmt gedacht wie kann man so",
+    116,
+    121,
     4.11,
     1
    ],
@@ -77576,11 +78856,11 @@
     1
    ],
    [
-    "komisches",
-    "und es ist so ein so ein komisches äh",
-    51,
-    58,
-    3.55,
+    "hause",
+    "Hörgerät heute zu Hause gelassen ich",
+    203,
+    209,
+    3.56,
     1
    ],
    [
@@ -77592,19 +78872,27 @@
     1
    ],
    [
-    "falte",
-    "macht vielleicht kommt hier eine Falte",
-    48,
-    55,
-    2.98,
+    "allermeisten",
+    "den allermeisten Fällen nicht dieser Gesichtsausdruck kann bedeuten oh mein",
+    156,
+    165,
+    3.4,
     1
    ],
    [
-    "zahnschmerzen",
-    "Gott jetzt habe ich Zahnschmerzen ich",
-    162,
-    167,
-    2.92,
+    "gestressten",
+    "leicht gestressten Gesichtsausdruck macht vielleicht kommt hier eine Falte",
+    46,
+    55,
+    3.37,
+    1
+   ],
+   [
+    "tendieren",
+    "dazu tendieren sehr undeutlich und leise",
+    192,
+    200,
+    3.12,
     1
    ],
    [
@@ -77622,14 +78910,23 @@
     256,
     2.83,
     1
+   ],
+   [
+    "hochzeitsgeschenk",
+    "vergessen ein Hochzeitsgeschenk für meine Frau zu kaufen es können",
+    168,
+    177,
+    2.56,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.06542056074766354,
+  "vocv": 2,
   "tx": "so dieses Thema wollte ich schon länger ansprechen es geht um den Gesichtsausdruck den Muttersprachler machen wenn sie euch nicht verstehen zumindest denken das viele Kunden von mir deswegen dachte ich ich spreche das mal an du kennst mit Sicherheit diese Situation du sprichst mit einem Muttersprachler der dich nicht kennt also es muss eine unbekannte Person sein und du fängst an irgendwas zu erzählen oder irgendwas zu sagen du möchtest nach dem Weg Fragen oder du möchtest Fragen weiß ich nicht wo du einen Termin ausmachen kannst und in dem Moment merkst du dass dein Gesprächspartner entweder wirklich so macht oder einfach nur angedeutet so ein so so so ein leicht gestressten Gesichtsausdruck macht vielleicht kommt hier eine Falte und es ist so ein so ein komisches äh Gesicht so also es es sieht aus als wäre es unangenehm für die Person so hier sind wir wieder beim Thema Mimik und Mimik Interpretation dieser Gesichtsausdruck kann so viele verschiedene Dinge bedeuten er kann bedeuten oh nein das ist ein Ausländer warum habe ich in der Schule nicht besser Deutsch na englisch russisch sonst irgendwas gelernt Spanisch also es kann wirklich ein unangenehmes Gefühl sein für die Person nicht weil die Person jetzt denkt oh mein Gott ein Ausländer er spricht kein richtiges Deutsch warum ist er überhaupt hier und so weiter das ist meistens gar nicht der Gedanke der Gedanke ist viel häufiger oh mein Gott hoffentlich verstehe ich was er sagt es ist so peinlich ich war so schlecht in der Schule in Sprachen also du merkst der Akzent ist überhaupt nicht mehr auf dir also der Fokus in dieser Situation wo du denkst oh mein Gott er hat jetzt bestimmt gedacht wie kann man so schlecht Deutsch sprechen und so weiter und dann sagst du also befürchtest du dass dein Gesprächspartner fragt wie lange sind Sie schon in Deutschland und du sagst ich bin schon seit zwei Monaten da und dein Gesprächspartner sagt was seit zwei Monaten und sie sprechen immer noch kein Deutsch und so weiter also das Thema Kopfkino ist ein trauriges Thema Kopfkino bedeutet wir erleben etwas was eigentlich nicht passiert nur in unserem Kopf das heißt wir sprechen mit jemandem und wir denken dass wir wissen dass was diese Person denkt das stimmt aber in den allermeisten Fällen nicht dieser Gesichtsausdruck kann bedeuten oh mein Gott jetzt habe ich Zahnschmerzen ich muss zum Zahnarzt oder oh mein Gott ich habe Migräne oder oh mein Gott ich habe vergessen ein Hochzeitsgeschenk für meine Frau zu kaufen es können 1722 verschiedene Gründe sein warum diese Person gerade so einen Gesichtsausdruck macht und die meisten dieser Gründe haben nichts mit dir zu tun und wenn sie was mit dir zu tun haben dann schau dir noch mal die Lektion an wo ich darüber spreche dass wir wenn wir unsicher sind dazu tendieren sehr undeutlich und leise zu sprechen so und dann ist es kein Wunder dass dein Gesprächspartner einfach denkt h warum habe ich mein Hörgerät heute zu Hause gelassen ich habe da gerade nichts verstanden solche Situationen habe ich sehr häufig selbst erlebt bevor ich angefangen habe mit Stimme und und Ausdruck und so weiter zu arbeiten hatte ich sehr oft die Situation dass ich z.B irgendwo in einem Geschäft oder bei einem Amt äh irgendwas erzählen sollte ich sollte irgendwas sagen irgendwas Fragen irgendwie kommunizieren und die Leute haben genauso auf mich reagiert wie ich das jetzt gezeigt habe und ich sprach schon gut deutsch also ich sprach so wie jetzt das heißt ich mach mir keine Sorgen dass man mich nicht versteht aber gerade in dem Moment passierte es eben dass ich aus Gewohnheit zu lang zu leise zu undeutlich gesprochen habe zu schlecht artikuliert habe und dann kam dieser Gesichtsausdruck und so Entschuldigung was haben sie gesagt ja deswegen du weißt was zu tun ist",
   "gist": "w",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.06542056074766354,
-  "vocv": 2
+  "src": "auto"
  },
  "68FdRUlWwOc": {
   "channel": "Deutsch mit Rieke",
@@ -78432,7 +79729,7 @@
  "9JmVyYJEG_E": {
   "channel": "Kathrin Shechtman (Story Listening)",
   "lang": "de",
-  "checked": "2026-11-25T17:11:29+00:00",
+  "checked": "2026-12-01T23:40:37+00:00",
   "title": "Tag 52 (Geschichte 58): Frau Gorf (1.Kapitel)",
   "duration": 2256,
   "published": "20200203",
@@ -78450,8 +79747,8 @@
     "die kinder in der klasse wenn die kinder",
     218,
     228,
-    5.6,
-    36
+    5.27,
+    38
    ],
    [
     "frau",
@@ -78467,15 +79764,15 @@
     171,
     182,
     5.16,
-    16
+    17
    ],
    [
     "sagte",
     "tot sagte chan hat nichts nichts",
     801,
     835,
-    5.48,
-    10
+    5.68,
+    14
    ],
    [
     "louis",
@@ -78486,11 +79783,19 @@
     8
    ],
    [
-    "pause",
-    "alles die äpfel in der pause in der",
-    1705,
-    1719,
-    4.63,
+    "junge",
+    "ein junge der junkies frauenklasse klasse und show hatte ein problem",
+    397,
+    424,
+    4.7,
+    7
+   ],
+   [
+    "ohr",
+    "wackelt mit dem rechten ohr das ist mit dem ur wacken ich muss mit",
+    646,
+    662,
+    4.35,
     7
    ],
    [
@@ -78502,12 +79807,12 @@
     7
    ],
    [
-    "ohr",
-    "wackelt mit dem rechten ohr das ist mit dem ur wacken ich muss mit",
-    646,
-    662,
-    4.35,
-    6
+    "äpfel",
+    "sie liebte äpfel ein junge der junkies frauenklasse",
+    389,
+    406,
+    4.03,
+    18
    ],
    [
     "schreibtisch",
@@ -78518,51 +79823,35 @@
     14
    ],
    [
-    "äpfel",
-    "sie liebte äpfel ein junge der junkies frauenklasse",
-    389,
-    406,
-    3.86,
-    11
-   ],
-   [
-    "apfel",
-    "vor frau wollte nicht in einen apfel",
-    495,
-    505,
-    4.03,
-    7
-   ],
-   [
-    "bon",
-    "schaber und sie spielen auf rock und bon",
-    2044,
-    2059,
-    3.75,
-    6
-   ],
-   [
     "verwandelte",
     "ja verwandelte aber mit magie verwandte",
     297,
     320,
-    3.59,
-    7
-   ],
-   [
-    "wackelt",
-    "wackelt mit dem rechten ohr das ist mit dem ur wacken ich muss mit",
-    646,
-    662,
-    3.29,
-    4
+    3.98,
+    10
    ],
    [
     "unterrichtete",
     "ganzen schule und unterrichtete ich bin",
     162,
     176,
-    3.26,
+    3.91,
+    7
+   ],
+   [
+    "wackelte",
+    "wackelte sie mit dem leben schaute zu",
+    710,
+    762,
+    3.31,
+    11
+   ],
+   [
+    "hause",
+    "kinder gehen nach hause und erzählte den",
+    1070,
+    1082,
+    3.56,
     4
    ],
    [
@@ -78574,12 +79863,12 @@
     2
    ],
    [
-    "wackelte",
-    "wackelte sie mit dem leben schaute zu",
-    710,
-    762,
-    2.58,
-    7
+    "tisch",
+    "ein junge namens an seinem tisch",
+    1224,
+    1241,
+    3.52,
+    2
    ],
    [
     "mucksmäuschenstill",
@@ -78588,9 +79877,41 @@
     1047,
     2.23,
     3
+   ],
+   [
+    "eltern",
+    "eltern nichts angst aber achtung sie bekommt auch auf den",
+    1077,
+    1091,
+    2.53,
+    2
    ]
   ],
   "kx": [
+   [
+    "will",
+    "wolff sagte ich will eine andere person",
+    859,
+    873,
+    5.71,
+    11
+   ],
+   [
+    "anderer",
+    "aber eben ein anderer junger in der",
+    780,
+    798,
+    5.0,
+    11
+   ],
+   [
+    "ging",
+    "der tag ging weiter und ein monster war",
+    1214,
+    1241,
+    5.65,
+    10
+   ],
    [
     "drei",
     "nahm die äpfel und auf alle drei äpfel",
@@ -78604,8 +79925,24 @@
     "wackelt mit dem rechten ohr das ist mit dem ur wacken ich muss mit",
     646,
     662,
-    4.9,
+    5.61,
     9
+   ],
+   [
+    "schule",
+    "lehrerin in der schule ",
+    147,
+    163,
+    4.8,
+    7
+   ],
+   [
+    "nächsten",
+    "die anspitzen nächsten schritt auf instinkt und eine lange zunge",
+    95,
+    114,
+    4.55,
+    6
    ],
    [
     "apple",
@@ -78616,6 +79953,22 @@
     5
    ],
    [
+    "zählen",
+    "zählen dann treffen und serien deshalb am 12",
+    454,
+    466,
+    4.63,
+    4
+   ],
+   [
+    "rechnen",
+    "rechnen er konnte kein mathe haben nicht rechnen",
+    423,
+    446,
+    4.57,
+    4
+   ],
+   [
     "zunge",
     "hatte eine lange hatte eine lange zunge",
     57,
@@ -78624,12 +79977,28 @@
     4
    ],
    [
-    "schaute",
-    "er schaute immer uns schon als er",
-    546,
-    569,
-    3.88,
-    5
+    "linken",
+    "wackelte mit dem linken ohr marke macht",
+    1425,
+    1436,
+    4.75,
+    3
+   ],
+   [
+    "pause",
+    "alles die äpfel in der pause in der",
+    1705,
+    1719,
+    3.8,
+    7
+   ],
+   [
+    "bon",
+    "schaber und sie spielen auf rock und bon",
+    2044,
+    2059,
+    3.75,
+    6
    ],
    [
     "dutzend",
@@ -78640,19 +80009,75 @@
     4
    ],
    [
-    "erschliesst",
-    "",
-    0,
-    0,
-    3.58,
+    "tafel",
+    "chor ging wieder zur tafel zu tafel und",
+    1525,
+    1537,
+    4.17,
+    3
+   ],
+   [
+    "gemein",
+    "gemein sie war die ganze die allgemeine",
+    140,
+    152,
+    4.15,
+    2
+   ],
+   [
+    "mathe",
+    "er konnte kein mathe haben nicht rechnen",
+    424,
+    446,
+    4.12,
+    2
+   ],
+   [
+    "stift",
+    "auf dem boden mal einen stift auf dem",
+    1532,
+    1544,
+    3.42,
+    2
+   ],
+   [
+    "papier",
+    "papier er schaute immer uns schon als er",
+    545,
+    569,
+    3.39,
+    2
+   ],
+   [
+    "kongo",
+    "o die kinder im kongo ist nicht gemeint",
+    1809,
+    1824,
+    3.57,
     1
    ],
    [
-    "spott",
-    "luis louis war der sportlehrer spott und",
-    1731,
-    1753,
-    3.58,
+    "bedarf",
+    "nicht die geschichte nach bedarf es",
+    0,
+    16,
+    3.56,
+    1
+   ],
+   [
+    "kings",
+    "kings der tafel und auf dem boden war",
+    1543,
+    1552,
+    3.56,
+    1
+   ],
+   [
+    "klassenzimmer",
+    "dem klassenzimmer und am ende der woche",
+    1922,
+    1930,
+    3.54,
     1
    ],
    [
@@ -78661,6 +80086,14 @@
     1482,
     1500,
     2.98,
+    1
+   ],
+   [
+    "informanten",
+    "informanten das wäre zu groß sagte stamm",
+    2108,
+    2126,
+    2.97,
     1
    ],
    [
@@ -78686,14 +80119,23 @@
     2020,
     2.81,
     1
+   ],
+   [
+    "fernrohr",
+    "fernrohr und vor dem attentat zu tun und",
+    826,
+    838,
+    2.75,
+    1
    ]
   ],
+  "kxv": 2,
+  "voc": 0.09020310633213859,
+  "vocv": 2,
   "tx": "nicht die geschichte nach bedarf es kapitel heißt einmal das ist frau doktor ja frau war eine lehrerin der realschule ja sie war eine lehrerin und frau ist etwas seltsam sie ist ein bisschen komisch frau graf hatte eine lange hatte eine lange zunge hatte richtig die hatte spitze ohren schießen auf noch verloren die anspitzen nächsten schritt auf instinkt und eine lange zunge das ist vorbei sie hat eine brille und pater auf sie hat streng geheim ist frau vor diesen wahlrunden frau groß war natürlich mit dem gesicht ja flachmann gemein sie war die ganze die allgemeine lehrerin in der schule sie … wenn sie nicht und machen wenn sie sich nicht benehmen ja benehmt euch wenn ihr auch gut wenn sie sich nichts namen oder eine frage falsch beantwortet denn gesteht eine frage die kinder sagten eine falsche antwort wert sie die 1 die antwort nicht richtig warm gemacht falsch dass in einem gemacht hat dann mit ja verwandelte aber mit magie verwandte die frage ob die kinder in die knie da mochte keine kind dachte kinder geschickt doch so einfach ist eine geschichte frau machte keine kinder sie mochte sie machte keine fehler in die nacht sie liebte äpfel ein junge der junkies frauenklasse … sein da um darum aus dem grund was ist das aus dem grund aus dem grund oder darum darum in mathe immer auf chance dass ein andere jungen der tastatur papier er schaute immer uns schon als er schrieb er schlägt die antworten afrika erschließt die antworten 8 aber frau gore hatte jobs nichts zeigt wie man rechnet sie hatte zum nicht das ziel und beigebracht berichtet ja das ist wirklich ein großes problem von boa hat nichts beigebracht wie man ziehen sie hat nicht gesagt man zählt 123 ja das ist frau box problem sie aber so hatte angst vor hamburg und eines tages auf jones papier und … hay dem papierweg john und sie wackelte mit dem rechten ohr aber eben ein anderer junger in der klasse ein anderer junger der junge ist tot sagte chan hat nichts nichts fernrohr und vor dem attentat zu tun und paul im auto wartete mit dem relativ wackelt mit dem regen pro abstand die land unter pavlov schwarze die klasse an und frau wolff sagte ich will eine andere person wer ein anderer etwas sagen händler in der klasse niemand niemand antwortete keiner sagte ein wort ganz leicht die frau brachte endlich die unsere waffen nahm die äpfel und auf alle drei äpfel und stellte die apple auch … tages alle kinder waren mucksmäuschenstill mucksmäuschenstill sie waren mucksmäuschenstill und die kinder gehen nach hause und erzählte den eltern nichts angst aber achtung sie bekommt auch auf den schreibtisch leben und tod von john cho denen nicht nach hause sie waren auf den schreibtisch in der nacht und die akteure konnten miteinander sprechen sie konnten achtel sprache die eltern wussten nicht wo die kinder sind und keiner wusste oder sagte wo die kinder sind ja am nächsten tag mussten die kinder wieder in die schule und ein mädchen ein mädchen schlief er ein ganz egal kati camara aber … war ein junge namens an seinem tisch schaffen zumal in einen abgrund steht und vor ort verwandelt diese geschichte ja die nicht mal das andere wege dieses kapitel richtig als paul nächste neben paul war ein anderes mädchen nancy erklärt sie als paris sagte die gesundheit sollten sie mit dem rechten und verbänden würden sie auf den einen apfel und stellte den abgelaufenen schreibtisch äpfeln die städte sind sie auf dem schreibtisch marke noch ein mädchen in der klasse 1 anderes milchmarkt wollte und manche tür zu tür um michael ja sie war oft heidelauf hallen auf den halben wert für … nacht bleibt den schreibtisch frau chor ging wieder zur tafel zu tafel und auf dem boden mal einen stift auf dem boden verein stimmt ja genau und frau of kings der tafel und auf dem boden war ein stift unserer uhr huemer bestimmt und drei kinder in der klasse machten die drei kinder gießen hurricane electric 1 derigs lachten und frau wackelte mit dem rechten fuß wackelt mit den linken und verwandelte alle drei einen moment am ende des tages hatte an 1 2 3 4 5 6 7 8 9 10 11 12 12 fällt das ist ein dutzend ein dutzend ein dutzend sie hatte auf dem schreibtisch oder sind am nächsten tag am … nicht in die pause ja und in der pause war ein anderer lieber in der pause war luis louis war der sportlehrer spott und wo sind die kinder ja es sind nicht alle kinder und ging in die 30 c etage zu verkaufen und es schaut irgendwie klang und luis louis wusste dass frau wolff gemeinde ist ja die kinder sagten immer frau wurf ist die gemeinste lehrerin und los geht in die klasse und schaute und lewis sah zweifel auch forbes schreibtisch und louis dachte wow die kinder lieben frau die kinder geben figur o die kinder im kongo ist nicht gemeint sie ist die beste lehrerin in der schule und wieder … kam wieder eine klasse und louis schaute auf den schreibtisch und sein 24 11 50 uhr ist sagte frauke ist die beste lehrerin die kinder lieben louis ging wieder aus dem klassenzimmer und am ende der woche was ist dass der freitag ist das ende der woche schreibt alle gleich am freitag waren alle kinder infobox klasse äpfel gar keine kinder mehr nur 27 123 frau bis vor gut sie hatte keine kinder in der klasse sie hatte viele und keine kinder und sie musste nicht unterrichten keine jünger und fragte ich geh nach hause ich gehe nie wieder in die dreißigste tasche aber bluttat vom … stamm ich verwandle euch wieder in äpfel aber ein kind hatte einen spiegel die einstellung von hayek hat einen spiegel und als figur mit dem rechten ohr wackelte erstreckte wie spiegel und verwandelte sicher nein was machen wir in dem moment kann ruhig gehen die klasse und stoppte und dachte hsv vor er schaffte die kinder an und sah den einen apfel und lewis sagte ich immer so viele äpfel ich kann einen apfel essen und vor und louis der wirklich realität werden wer das wirklich wert sind realisiert er nahm den 48 817 zuschauern machte den apfel sauber team t shirt a und den apfel franken",
   "gist": "s",
   "status": "ok",
-  "src": "auto",
-  "voc": 0.085824493731919,
-  "vocv": 2
+  "src": "auto"
  },
  "SVuPp_GSBsA": {
   "channel": "Authentic German Learning",
@@ -137186,7 +138628,7 @@
  "0Dd0QJXgL4A": {
   "channel": "Deutsch Lernen Haus",
   "lang": "de",
-  "checked": "2026-11-25T03:10:30+00:00",
+  "checked": "2026-12-01T23:55:54+00:00",
   "title": "Netzwerken im Beruf | c1 deutsch lernen | Deutsch C1 | German C1 | Deutsch lernen durch Podcast",
   "duration": 1744,
   "published": "20250416",
@@ -137200,6 +138642,22 @@
   "tokens": 3708,
   "kw": [
    [
+    "wichtig",
+    "sehr auf unser heutiges Thema, das ich persönlich für unglaublich wichtig halte,",
+    35,
+    41,
+    5.29,
+    32
+   ],
+   [
+    "geben",
+    "dass wir da heute einige richtig wertvolle Impulse geben können. Oder was meinst du?",
+    60,
+    66,
+    5.6,
+    31
+   ],
+   [
     "bedeutung",
     "Ausdruck 1: das Netzwerken Bedeutung: Der aktive Aufbau und die Pflege",
     609,
@@ -137208,28 +138666,20 @@
     24
    ],
    [
-    "vielleicht",
-    "knüpfen\". Klingt erstmal vielleicht ein bisschen trocken, aber ich bin überzeugt,",
-    55,
-    61,
-    5.72,
-    19
+    "geht",
+    "bisschen unangenehmes Smalltalk-Gehabe auf irgendwelchen Business-Events. Aber es geht",
+    70,
+    76,
+    5.65,
+    20
    ],
    [
-    "wichtig",
-    "sehr auf unser heutiges Thema, das ich persönlich für unglaublich wichtig halte,",
-    35,
-    41,
-    5.29,
-    19
-   ],
-   [
-    "thema",
-    "sehr auf unser heutiges Thema, das ich persönlich für unglaublich wichtig halte,",
-    35,
-    41,
-    5.36,
-    18
+    "beziehungen",
+    "um so viel mehr als das. Es geht darum, echte Beziehungen aufzubauen und voneinander zu lernen.",
+    75,
+    83,
+    4.79,
+    25
    ],
    [
     "ausdruck",
@@ -137256,20 +138706,12 @@
     22
    ],
    [
-    "kontakte",
-    "würde ich sagen: \"Netzwerken für den beruflichen Erfolg: Berufliche Kontakte",
-    50,
-    56,
-    4.39,
-    21
-   ],
-   [
     "netzwerken",
     "würde ich sagen: \"Netzwerken für den beruflichen Erfolg: Berufliche Kontakte",
     50,
     56,
     3.91,
-    37
+    49
    ],
    [
     "beruflichen",
@@ -137277,14 +138719,14 @@
     40,
     46,
     4.07,
-    17
+    34
    ],
    [
-    "berufliche",
-    "würde ich sagen: \"Netzwerken für den beruflichen Erfolg: Berufliche Kontakte",
-    50,
-    56,
-    4.01,
+    "pflege",
+    "Pflege von beruflichen Beziehungen. Das kann verschiedene Formen annehmen:",
+    104,
+    110,
+    4.1,
     15
    ],
    [
@@ -137293,7 +138735,15 @@
     55,
     61,
     3.62,
-    13
+    15
+   ],
+   [
+    "kontakte",
+    "würde ich sagen: \"Netzwerken für den beruflichen Erfolg: Berufliche Kontakte",
+    50,
+    56,
+    3.5,
+    27
    ],
    [
     "gegenseitigkeit",
@@ -137320,20 +138770,20 @@
     7
    ],
    [
-    "kontakten",
-    "Im beruflichen Kontext meinen wir damit also das Knüpfen und Pflegen eines \"Netzes\" von Kontakten,",
-    158,
-    165,
-    3.5,
-    6
-   ],
-   [
     "zuhörerinnen",
     "um berufliche Kontakte zu knüpfen. Aber vielleicht sollten wir für unsere Zuhörerinnen und Zuhörer,",
     125,
     132,
     2.27,
     8
+   ],
+   [
+    "anglizismus",
+    "Sehr gerne, Felix. \"Netzwerken\" ist im Deutschen ein sogenanntes \"Anglizismus\",",
+    143,
+    149,
+    2.28,
+    6
    ],
    [
     "dauerbrenner",
@@ -137348,19 +138798,51 @@
     "bisschen unangenehmes Smalltalk-Gehabe auf irgendwelchen Business-Events. Aber es geht",
     70,
     76,
-    2.84,
+    2.11,
     5
-   ],
-   [
-    "nachbereitung",
-    "Und was ist mit der Nachbereitung? Wenn man auf einer Veranstaltung war",
-    369,
-    373,
-    2.71,
-    4
    ]
   ],
   "kx": [
+   [
+    "andere",
+    "was andere für mich tun können, sondern auch darum, was ich für andere tun kann. Das Stichwort",
+    248,
+    255,
+    5.0,
+    20
+   ],
+   [
+    "vielleicht",
+    "knüpfen\". Klingt erstmal vielleicht ein bisschen trocken, aber ich bin überzeugt,",
+    55,
+    61,
+    5.72,
+    19
+   ],
+   [
+    "thema",
+    "sehr auf unser heutiges Thema, das ich persönlich für unglaublich wichtig halte,",
+    35,
+    41,
+    5.36,
+    18
+   ],
+   [
+    "genau",
+    "Genau das ist der Punkt! Es geht nicht darum, möglichst viele Visitenkarten zu sammeln,",
+    82,
+    89,
+    5.65,
+    17
+   ],
+   [
+    "nehmen",
+    "ein paar Schlüsselbegriffe genauer unter die Lupe nehmen. Lisa,",
+    133,
+    138,
+    5.45,
+    16
+   ],
    [
     "darum",
     "um so viel mehr als das. Es geht darum, echte Beziehungen aufzubauen und voneinander zu lernen.",
@@ -137370,67 +138852,155 @@
     15
    ],
    [
-    "geben",
-    "dass wir da heute einige richtig wertvolle Impulse geben können. Oder was meinst du?",
-    60,
-    66,
-    5.6,
-    14
-   ],
-   [
-    "beziehungen",
-    "um so viel mehr als das. Es geht darum, echte Beziehungen aufzubauen und voneinander zu lernen.",
-    75,
-    83,
-    4.59,
-    20
-   ],
-   [
-    "netzwerk",
-    "englischen Wort \"network\" ab, was so viel wie \"Netzwerk\" bedeutet.",
-    153,
-    159,
-    4.42,
-    12
-   ],
-   [
-    "wertvolle",
-    "dass wir da heute einige richtig wertvolle Impulse geben können. Oder was meinst du?",
-    60,
-    66,
-    4.07,
+    "veranstaltung",
+    "zum Thema der Veranstaltung stellen, nach der Meinung des Gegenübers fragen oder",
+    347,
+    352,
+    4.65,
     11
+   ],
+   [
+    "erfolg",
+    "gerade im Hinblick auf beruflichen Erfolg und persönliche Weiterentwicklung.",
+    40,
+    46,
+    4.5,
+    10
    ],
    [
     "plattformen",
     "an Branchenveranstaltungen oder auch die Nutzung von Online-Plattformen.",
     114,
     120,
-    3.93,
+    4.41,
+    10
+   ],
+   [
+    "bedeutet",
+    "englischen Wort \"network\" ab, was so viel wie \"Netzwerk\" bedeutet.",
+    153,
+    159,
+    4.52,
+    9
+   ],
+   [
+    "klingt",
+    "knüpfen\". Klingt erstmal vielleicht ein bisschen trocken, aber ich bin überzeugt,",
+    55,
+    61,
+    4.21,
+    9
+   ],
+   [
+    "punkt",
+    "Genau das ist der Punkt! Es geht nicht darum, möglichst viele Visitenkarten zu sammeln,",
+    82,
+    89,
+    4.64,
     8
    ],
    [
-    "wäscht",
-    "ist: \"Eine Hand wäscht die andere.\" Das bedeutet, dass man sich gegenseitig unterstützt und hilft.",
-    286,
-    294,
-    3.43,
-    5
+    "wertvolle",
+    "dass wir da heute einige richtig wertvolle Impulse geben können. Oder was meinst du?",
+    60,
+    66,
+    3.96,
+    14
+   ],
+   [
+    "eigene",
+    "die für die eigene Karriere nützlich sein können. Ein verwandter Begriff ist auch das",
+    164,
+    169,
+    3.88,
+    13
+   ],
+   [
+    "zuhörer",
+    "um berufliche Kontakte zu knüpfen. Aber vielleicht sollten wir für unsere Zuhörerinnen und Zuhörer,",
+    125,
+    132,
+    3.79,
+    9
    ],
    [
     "authentische",
     "sondern darum, authentische Verbindungen zu schaffen. Aber lass uns doch mal ganz",
     88,
     94,
-    3.3,
+    3.74,
+    9
+   ],
+   [
+    "verschiedene",
+    "Pflege von beruflichen Beziehungen. Das kann verschiedene Formen annehmen:",
+    104,
+    110,
+    4.03,
+    8
+   ],
+   [
+    "gezielte",
+    "Smalltalk führen. Oft reicht es schon, ein paar gezielte Gespräche zu führen.",
+    330,
+    336,
+    4.09,
+    7
+   ],
+   [
+    "vernetzt",
+    "an den Menschen, mit denen du dich vernetzt. Netzwerken sollte sich nicht wie eine lästige",
+    533,
+    539,
+    3.21,
+    6
+   ],
+   [
+    "eintauchen",
+    "Ausdruck 7: eintauchen in Bedeutung: intensiv beginnen,",
+    760,
+    767,
+    3.34,
     5
    ],
    [
-    "anglizismus",
-    "Sehr gerne, Felix. \"Netzwerken\" ist im Deutschen ein sogenanntes \"Anglizismus\",",
-    143,
-    149,
-    2.28,
+    "schritt",
+    "wie man den ersten Schritt wagen kann?",
+    308,
+    312,
+    3.25,
+    5
+   ],
+   [
+    "einbahnstrasse",
+    "",
+    0,
+    0,
+    3.23,
+    5
+   ],
+   [
+    "auszahlen",
+    "Vertrauen auf und stärkst deine Beziehungen. Das kann sich später auch für dich auszahlen.",
+    238,
+    245,
+    3.47,
+    4
+   ],
+   [
+    "ratschlag",
+    "einige sehr wertvolle Tipps gegeben. Gibt es vielleicht noch so einen goldenen Ratschlag,",
+    519,
+    525,
+    3.4,
+    4
+   ],
+   [
+    "nachbereitung",
+    "Und was ist mit der Nachbereitung? Wenn man auf einer Veranstaltung war",
+    369,
+    373,
+    2.71,
     4
    ],
    [
@@ -137440,19 +139010,52 @@
     309,
     2.57,
     3
+   ],
+   [
+    "schlüsselbegriffe",
+    "ein paar Schlüsselbegriffe genauer unter die Lupe nehmen. Lisa,",
+    133,
+    138,
+    2.03,
+    3
+   ],
+   [
+    "schlüssel",
+    "Interesse – das sind wirklich die Schlüssel zum erfolgreichen Netzwerken. Und ich finde,",
+    554,
+    560,
+    2.94,
+    2
+   ],
+   [
+    "jobangeboten",
+    "erfährst du oft früher von Jobangeboten, Weiterbildungsveranstaltungen oder neuen",
+    193,
+    199,
+    2.88,
+    2
+   ],
+   [
+    "mail",
+    "beispielsweise per E-Mail oder über eine berufliche Online-Plattform. Man kann",
+    386,
+    392,
+    2.86,
+    2
    ]
   ],
+  "kxv": 2,
+  "voc": 0.11602806260118727,
+  "vocv": 2,
   "tx": "Herzlich willkommen zurück zu unserem Podcast. Ich bin Felix, und wie immer freue ich mich riesig, mit euch in eine neue spannende Episode einzutauchen. Und natürlich ist auch heute wieder meine wunderbare Kollegin Lisa mit dabei. Hallo Lisa! Hallo Felix! Und hallo an alle, die uns zuhören. Ich freue mich ebenfalls sehr auf unser heutiges Thema, das ich persönlich für unglaublich wichtig halte, gerade im Hinblick auf beruflichen Erfolg und persönliche Weiterentwicklung. Absolut, Lisa! Und das Thema, das wir uns heute vorgenommen haben, ist wirklich ein Dauerbrenner, würde ich sagen: … Aspekt ist sicherlich der Zugang zu neuen Informationen und Möglichkeiten. Durch Kontakte in der Branche erfährst du oft früher von Jobangeboten, Weiterbildungsveranstaltungen oder neuen Trends. Außerdem können dir deine Kontakte wertvolle Einblicke und Ratschläge geben, beispielsweise wenn du vor einer beruflichen Entscheidung stehst. Das stimmt. Ich habe selbst schon oft von Kontakten profitiert, sei es durch einen Tipp für einen interessanten Artikel oder die Empfehlung für einen neuen Job. Es ist wirklich Gold wert, wenn man auf ein Netzwerk von erfahrenen Menschen zurückgreifen … Ich glaube, das spüren die Leute auch, wenn man nur oberflächlich Kontakte knüpfen will. Und was ist mit der Nachbereitung? Wenn man auf einer Veranstaltung war und interessante Leute kennengelernt hat, wie geht man dann am besten weiter vor? Die Nachbereitung ist tatsächlich entscheidend, Felix. Es reicht nicht, nur Visitenkarten auszutauschen. Wichtig ist, zeitnah Kontakt aufzunehmen, beispielsweise per E-Mail oder über eine berufliche Online-Plattform. Man kann sich kurz für das nette Gespräch bedanken und vielleicht auf ein gemeinsames Thema Bezug nehmen. So bleibt man im … wichtigster Ratschlag ist: Sei authentisch und zeige echtes Interesse an den Menschen, mit denen du dich vernetzt. Netzwerken sollte sich nicht wie eine lästige Pflicht anfühlen, sondern als eine Bereicherung. Wenn du mit offenen Augen und Ohren durch die Welt gehst und bereit bist, dich mit anderen auszutauschen, werden sich viele Türen öffnen. Das ist ein wunderbares Schlusswort, Lisa! Authentizität und echtes Interesse – das sind wirklich die Schlüssel zum erfolgreichen Netzwerken. Und ich finde, wir haben heute wirklich viele wertvolle Impulse gegeben. Lisa, vielen Dank für deine tollen … Hand wäscht die andere. Ausdruck 6: die Authentizität Bedeutung: Die Echtheit und Glaubwürdigkeit einer Person. Es bedeutet, man selbst zu sein und sich nicht zu verstellen. Beispielsätze: Authentizität ist eine wichtige Eigenschaft für Führungskräfte. Die Zuhörer schätzten seine Authentizität während der Präsentation. Ausdruck 7: eintauchen in Bedeutung: intensiv beginnen, sich mit etwas zu beschäftigen Beispielsätze: Wir werden heute in ein spannendes Thema eintauchen. Nach der Arbeit möchte ich in ein gutes Buch eintauchen. Ausdruck 8: im Hinblick auf Bedeutung: in Bezug auf, mit Blick … Das Wort \"Netzwerken\" leitet sich vom englischen Wort \"network\" ab. Viele deutsche Wörter leiten sich vom Lateinischen ab. Ausdruck 17: Gold wert sein Bedeutung: sehr wertvoll oder nützlich sein Beispielsätze: Ein gutes Netzwerk kann im Berufsleben Gold wert sein. Seine Ratschläge waren für mich Gold wert. Ausdruck 18: auf ein Netzwerk zurückgreifen können Bedeutung: die Unterstützung oder Hilfe eines Netzwerks von Kontakten nutzen können Beispielsätze: Es ist wirklich Gold wert, wenn man auf ein Netzwerk von erfahrenen Menschen zurückgreifen kann. Bei Problemen kann er immer auf sein … Berufliche Kontakte knüpfen\". Klingt erstmal vielleicht ein bisschen trocken, aber ich bin überzeugt, dass wir da heute einige richtig wertvolle Impulse geben können. Oder was meinst du? Das denke ich auch, Felix. Viele verbinden mit \"Netzwerken\" vielleicht erstmal so ein bisschen unangenehmes Smalltalk-Gehabe auf irgendwelchen Business-Events. Aber es geht um so viel mehr als das. Es geht darum, echte Beziehungen aufzubauen und voneinander zu lernen. Genau das ist der Punkt! Es geht nicht darum, möglichst viele Visitenkarten zu sammeln, sondern darum, authentische Verbindungen zu … wichtiger Punkt ist die gegenseitige Unterstützung. Netzwerken ist keine Einbahnstraße. Es geht darum, sowohl zu nehmen als auch zu geben. Indem du anderen hilfst, baust du Vertrauen auf und stärkst deine Beziehungen. Das kann sich später auch für dich auszahlen. Das ist ein sehr wichtiger Aspekt, Lisa. Es geht also nicht nur darum, was andere für mich tun können, sondern auch darum, was ich für andere tun kann. Das Stichwort hier ist wohl \"Gegenseitigkeit\". Könntest du das vielleicht noch ein bisschen genauer erklären? Absolut, Felix. \"Gegenseitigkeit\" bedeutet, dass eine Beziehung auf … weiter ausbauen. Das ist ein toller Tipp! Also nicht nur sammeln, sondern auch pflegen. Und wie sieht es mit Online-Netzwerken aus? Du hast ja schon berufliche Online-Plattformen erwähnt. Ja, berufliche Online-Plattformen sind natürlich sehr wichtig für berufliche Kontakte. Dort kann man sein Profil erstellen, sich mit anderen vernetzen, an Diskussionen teilnehmen und auch nach neuen Jobmöglichkeiten suchen. Aber auch andere soziale Medien können für bestimmte Branchen relevant sein. Wichtig ist, dass man sich überlegt, wo die eigene Zielgruppe unterwegs ist und dort präsent zu sein. Das … gerne, Felix! Es hat mir wie immer viel Spaß gemacht. Und ich hoffe, unsere Zuhörerinnen und Zuhörer konnten einiges mitnehmen. Das hoffe ich auch! Und liebe Zuhörerinnen und Zuhörer, wir sind natürlich wie immer gespannt auf eure Erfahrungen und Meinungen zum Thema Netzwerken. Habt ihr vielleicht noch weitere Tipps oder Anekdoten, die ihr mit uns teilen möchtet? Schreibt uns gerne in die Kommentare! Eure Erfahrungen sind für uns und die gesamte Community sehr wertvoll. Bis zum nächsten Mal, bleibt neugierig und vernetzt euch gut! Tschüss! Tschüss zusammen! Und viel Erfolg beim Netzwerken!",
   "gist": "s",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.11811926605504587,
-  "vocv": 2
+  "src": "cc"
  },
  "k3u-zUGVg0o": {
   "channel": "Deutsch Lernen Haus",
   "lang": "de",
-  "checked": "2026-11-25T03:10:49+00:00",
+  "checked": "2026-12-01T23:56:17+00:00",
   "title": "Was ist kritisches Denken? | Deutsch C1 | German C1 | Deutsch lernen durch Podcast | learn German",
   "duration": 1659,
   "published": "20250402",
@@ -137466,28 +139069,20 @@
   "tokens": 3569,
   "kw": [
    [
+    "unsere",
+    "Hallo Felix! Und hallo an alle unsere Zuhörerinnen und Zuhörer. Ich freue mich sehr,",
+    32,
+    39,
+    5.43,
+    47
+   ],
+   [
     "denken",
     "das uns alle betrifft, egal ob im Beruf oder im Privatleben: „Kritisches Denken: Informationen",
     47,
     54,
     5.23,
-    35
-   ],
-   [
-    "unsere",
-    "Hallo Felix! Und hallo an alle unsere Zuhörerinnen und Zuhörer. Ich freue mich sehr,",
-    32,
-    39,
-    5.63,
-    34
-   ],
-   [
-    "informationen",
-    "das uns alle betrifft, egal ob im Beruf oder im Privatleben: „Kritisches Denken: Informationen",
-    47,
-    54,
-    5.01,
-    26
+    47
    ],
    [
     "wichtig",
@@ -137495,7 +139090,31 @@
     145,
     149,
     5.29,
-    21
+    40
+   ],
+   [
+    "entscheidungen",
+    "analysieren und fundierte Entscheidungen treffen“. Lisa, das klingt ganz schön komplex. Könntest",
+    53,
+    61,
+    5.03,
+    24
+   ],
+   [
+    "kritisches",
+    "das uns alle betrifft, egal ob im Beruf oder im Privatleben: „Kritisches Denken: Informationen",
+    47,
+    54,
+    4.37,
+    42
+   ],
+   [
+    "informationen",
+    "das uns alle betrifft, egal ob im Beruf oder im Privatleben: „Kritisches Denken: Informationen",
+    47,
+    54,
+    4.63,
+    30
    ],
    [
     "felix",
@@ -137514,20 +139133,20 @@
     24
    ],
    [
-    "entscheidungen",
-    "analysieren und fundierte Entscheidungen treffen“. Lisa, das klingt ganz schön komplex. Könntest",
-    53,
-    61,
-    4.6,
-    19
+    "verschiedene",
+    "die Argumente zu prüfen und verschiedene Perspektiven zu berücksichtigen. Für unsere",
+    199,
+    205,
+    4.03,
+    26
    ],
    [
-    "lisa",
-    "Ich bin Felix, und wie immer habe ich heute meine wunderbare Kollegin Lisa dabei. Hallo Lisa!",
-    25,
-    33,
-    4.34,
-    18
+    "eigenen",
+    "für neue Informationen und Argumente sein, auch wenn sie unserer eigenen Meinung widersprechen.",
+    240,
+    247,
+    3.88,
+    22
    ],
    [
     "hinterfragen",
@@ -137546,36 +139165,20 @@
     10
    ],
    [
-    "emotionen",
-    "dass wir uns nicht von Emotionen oder Vorurteilen leiten lassen, sondern versuchen,",
-    85,
-    91,
-    4.15,
-    8
-   ],
-   [
-    "leiten",
-    "dass wir uns nicht von Emotionen oder Vorurteilen leiten lassen, sondern versuchen,",
-    85,
-    91,
-    4.17,
-    7
-   ],
-   [
-    "kritisches",
-    "das uns alle betrifft, egal ob im Beruf oder im Privatleben: „Kritisches Denken: Informationen",
-    47,
-    54,
-    3.29,
-    32
-   ],
-   [
     "unkritisch",
     "aber nicht immer ganz klar ist. Im Grunde geht es darum, Informationen nicht einfach unkritisch zu",
     72,
     79,
     3.01,
     9
+   ],
+   [
+    "emotionen",
+    "dass wir uns nicht von Emotionen oder Vorurteilen leiten lassen, sondern versuchen,",
+    85,
+    91,
+    3.46,
+    8
    ],
    [
     "abwägen",
@@ -137594,19 +139197,27 @@
     7
    ],
    [
+    "fakten",
+    "auf der Grundlage von Fakten und Logik zu urteilen und Entscheidungen zu treffen.",
+    90,
+    97,
+    2.53,
+    12
+   ],
+   [
+    "einleuchtend",
+    "Das klingt einleuchtend. Aber wie können wir denn unser kritisches Denkvermögen",
+    215,
+    221,
+    2.66,
+    5
+   ],
+   [
     "konsultieren",
     "Ja, absolut. Es ist auch hilfreich, verschiedene Quellen zu konsultieren und die Informationen",
     292,
     298,
     2.96,
-    4
-   ],
-   [
-    "einzutauchen",
-    "wieder dabei zu sein und mit euch gemeinsam in ein neues, interessantes Thema einzutauchen.",
-    38,
-    44,
-    2.72,
     4
    ],
    [
@@ -137616,23 +139227,15 @@
     39,
     2.27,
     4
-   ],
-   [
-    "nahelegen",
-    "zu unserem bestehenden Weltbild passen, auch wenn die Fakten vielleicht etwas anderes nahelegen.",
-    318,
-    324,
-    2.93,
-    3
    ]
   ],
   "kx": [
    [
-    "bedeutet",
-    "übernehmen, sondern sie aktiv zu hinterfragen, zu analysieren und zu bewerten. Es bedeutet,",
-    78,
-    86,
-    5.09,
+    "genau",
+    "Genau! Und heute haben wir uns ein wirklich wichtiges Thema vorgenommen,",
+    43,
+    48,
+    5.65,
     20
    ],
    [
@@ -137644,12 +139247,52 @@
     20
    ],
    [
-    "fakten",
-    "auf der Grundlage von Fakten und Logik zu urteilen und Entscheidungen zu treffen.",
-    90,
-    97,
-    4.49,
-    12
+    "vielleicht",
+    "du uns vielleicht erstmal auf Deutsch erklären, was genau wir unter kritischem Denken verstehen?",
+    60,
+    67,
+    5.72,
+    18
+   ],
+   [
+    "gibt",
+    "Natürlich, Felix. Es gibt verschiedene Strategien, die wir anwenden können, um",
+    225,
+    230,
+    5.6,
+    16
+   ],
+   [
+    "lassen",
+    "dass wir uns nicht von Emotionen oder Vorurteilen leiten lassen, sondern versuchen,",
+    85,
+    91,
+    5.76,
+    14
+   ],
+   [
+    "sollten",
+    "dass man nicht alles wissen kann und dass es immer verschiedene Blickwinkel gibt. Wir sollten offen",
+    235,
+    241,
+    5.51,
+    14
+   ],
+   [
+    "bedeutet",
+    "übernehmen, sondern sie aktiv zu hinterfragen, zu analysieren und zu bewerten. Es bedeutet,",
+    78,
+    86,
+    4.52,
+    20
+   ],
+   [
+    "lisa",
+    "Ich bin Felix, und wie immer habe ich heute meine wunderbare Kollegin Lisa dabei. Hallo Lisa!",
+    25,
+    33,
+    4.34,
+    18
    ],
    [
     "prüfen",
@@ -137660,28 +139303,92 @@
     12
    ],
    [
+    "argumente",
+    "die Argumente zu prüfen und verschiedene Perspektiven zu berücksichtigen. Für unsere",
+    199,
+    205,
+    4.25,
+    12
+   ],
+   [
+    "bewusst",
+    "unser kritisches Denken zu schärfen. Ein wichtiger erster Schritt ist es, sich bewusst zu machen,",
+    229,
+    236,
+    4.78,
+    11
+   ],
+   [
+    "punkt",
+    "Genau das ist der Punkt, Felix. Und für unsere Deutschlernenden ist hier",
+    108,
+    113,
+    4.64,
+    10
+   ],
+   [
+    "auseinanderzusetzen",
+    "die ein Argument vorbringt, anstatt uns mit dem Argument selbst auseinanderzusetzen.",
+    403,
+    409,
+    3.74,
+    9
+   ],
+   [
+    "leiten",
+    "dass wir uns nicht von Emotionen oder Vorurteilen leiten lassen, sondern versuchen,",
+    85,
+    91,
+    4.17,
+    7
+   ],
+   [
     "streich",
     "Lisa. Unsere eigenen Überzeugungen können uns da manchmal einen Streich spielen.",
     325,
     331,
-    3.8,
+    4.14,
     7
    ],
    [
-    "annahmen",
-    "Außerdem sollten wir uns bemühen, unsere eigenen Annahmen und Vorurteile zu erkennen",
-    307,
-    313,
-    3.66,
-    7
+    "aspekte",
+    "sich intensiv mit etwas zu beschäftigen und verschiedene Aspekte zu betrachten.",
+    425,
+    431,
+    4.18,
+    6
    ],
    [
-    "fundierte",
+    "komplex",
     "analysieren und fundierte Entscheidungen treffen“. Lisa, das klingt ganz schön komplex. Könntest",
     53,
     61,
-    3.47,
+    4.13,
     6
+   ],
+   [
+    "anwenden",
+    "Natürlich, Felix. Es gibt verschiedene Strategien, die wir anwenden können, um",
+    225,
+    230,
+    4.0,
+    6
+   ],
+   [
+    "tappen",
+    "Ja, Felix. Da gibt es einige Fallen, in die wir leicht tappen können. Ein häufiger Fehler",
+    360,
+    366,
+    3.0,
+    6
+   ],
+   [
+    "blickwinkel",
+    "dass man nicht alles wissen kann und dass es immer verschiedene Blickwinkel gibt. Wir sollten offen",
+    235,
+    241,
+    3.59,
+    5
    ],
    [
     "unerlässlich",
@@ -137690,6 +139397,38 @@
     172,
     3.5,
     5
+   ],
+   [
+    "vorurteile",
+    "Außerdem sollten wir uns bemühen, unsere eigenen Annahmen und Vorurteile zu erkennen",
+    307,
+    313,
+    3.4,
+    5
+   ],
+   [
+    "aufschlussreich",
+    "Das ist wirklich sehr aufschlussreich, Lisa. Kritisches Denken ist also viel",
+    519,
+    525,
+    3.28,
+    5
+   ],
+   [
+    "schärfen",
+    "unser kritisches Denken zu schärfen. Ein wichtiger erster Schritt ist es, sich bewusst zu machen,",
+    229,
+    236,
+    3.2,
+    5
+   ],
+   [
+    "nahelegen",
+    "zu unserem bestehenden Weltbild passen, auch wenn die Fakten vielleicht etwas anderes nahelegen.",
+    318,
+    324,
+    2.93,
+    3
    ],
    [
     "denkfehler",
@@ -137706,14 +139445,39 @@
     221,
     2.59,
     3
+   ],
+   [
+    "reisserischen",
+    "",
+    0,
+    0,
+    2.44,
+    3
+   ],
+   [
+    "schlüssel",
+    "Fragen stellen ist also der Schlüssel. Das",
+    285,
+    288,
+    2.94,
+    2
+   ],
+   [
+    "heranzugehen",
+    "Ah, verstehe. Es geht also darum, ein bisschen detektivmäßig an Informationen heranzugehen,",
+    96,
+    103,
+    2.93,
+    2
    ]
   ],
+  "kxv": 2,
+  "voc": 0.10311011487811712,
+  "vocv": 2,
   "tx": "Hallo und herzlich willkommen zu einer neuen Folge unseres Podcasts, in dem wir uns mit spannenden Themen aus der Psychologie und der persönlichen Entwicklung beschäftigen – natürlich auf Deutsch! Ich bin Felix, und wie immer habe ich heute meine wunderbare Kollegin Lisa dabei. Hallo Lisa! Hallo Felix! Und hallo an alle unsere Zuhörerinnen und Zuhörer. Ich freue mich sehr, wieder dabei zu sein und mit euch gemeinsam in ein neues, interessantes Thema einzutauchen. Genau! Und heute haben wir uns ein wirklich wichtiges Thema vorgenommen, das uns alle betrifft, egal ob im Beruf oder im … den Durchblick zu behalten, oder? Absolut, Felix. Es geht darum, sich nicht von oberflächlichen Eindrücken oder reißerischen Schlagzeilen blenden zu lassen. Wir müssen lernen, tiefer zu graben, die Argumente zu prüfen und verschiedene Perspektiven zu berücksichtigen. Für unsere Zuhörer ist hier vielleicht der Ausdruck „den Durchblick behalten“ interessant. Das bedeutet, eine Situation klar zu verstehen und sich nicht verwirren zu lassen. Das klingt einleuchtend. Aber wie können wir denn unser kritisches Denkvermögen verbessern? Hast du da vielleicht ein paar praktische Tipps für uns, Lisa? … ich denke, es lohnt sich, daran zu arbeiten. Gibt es denn auch so etwas wie typische Fehler, die wir beim kritischen Denken machen? Ja, Felix. Da gibt es einige Fallen, in die wir leicht tappen können. Ein häufiger Fehler ist der sogenannte „Bestätigungsfehler“. Das bedeutet, dass wir dazu neigen, Informationen so auszuwählen und zu interpretieren, dass sie unsere bereits bestehenden Überzeugungen bestätigen, während wir widersprüchliche Informationen ignorieren oder abwerten. Ah, das kenne ich gut. Man liest etwas, das die eigene Meinung bestätigt, und denkt sofort: „Ja, genau!“ Richtig. … einer Entscheidung zu gelangen. Das ist wirklich sehr aufschlussreich, Lisa. Kritisches Denken ist also viel mehr als nur ein Schlagwort. Es ist eine wichtige Fähigkeit, die uns hilft, uns in der komplexen Welt zurechtzufinden und fundierte Entscheidungen zu treffen. Genau das ist es, Felix. Und es ist eine Fähigkeit, die wir ständig weiterentwickeln können. Je mehr wir uns damit beschäftigen und uns bewusst machen, wie wir denken und entscheiden, desto besser werden wir darin. Das stimmt. Und ich denke, es ist auch wichtig, sich mit anderen auszutauschen und verschiedene Perspektiven zu … Dass uns unsere eigenen Gedanken oder Gefühle manchmal in die Irre führen können. Beispielsätze: Meine Erinnerung hat mir einen Streich gespielt, ich habe das ganz anders in Erinnerung. Manchmal spielen uns unsere Emotionen einen Streich. Ausdruck 6: sich auseinandersetzen Bedeutung: Sich intensiv mit etwas zu beschäftigen und verschiedene Aspekte zu betrachten. Beispielsätze: Wir müssen uns kritisch mit diesem Thema auseinandersetzen. Es ist wichtig, sich mit verschiedenen Meinungen auseinanderzusetzen. Ausdruck 7: abwägen Bedeutung: Die verschiedenen Aspekte oder Argumente für und gegen … in Denkfehler tappen, ohne es zu merken. Er tappte in die Falle einer betrügerischen E-Mail. Ausdruck 16: aufschlussreich Bedeutung: informativ und erhellend; etwas erklären oder verständlich machen Beispielsätze: Das Gespräch mit dem Experten war sehr aufschlussreich. Seine Analyse der Situation war äußerst aufschlussreich und half uns weiter. Ausdruck 17: sich von Emotionen leiten lassen Bedeutung: Entscheidungen oder Handlungen aufgrund von Gefühlen und nicht aufgrund von Vernunft treffen Beispielsätze: Wir sollten uns bei wichtigen Entscheidungen nicht von Emotionen leiten lassen. Es … zu hinterfragen, zu analysieren und zu bewerten. Es bedeutet, dass wir uns nicht von Emotionen oder Vorurteilen leiten lassen, sondern versuchen, auf der Grundlage von Fakten und Logik zu urteilen und Entscheidungen zu treffen. Ah, verstehe. Es geht also darum, ein bisschen detektivmäßig an Informationen heranzugehen, oder? Nicht alles glauben, was man hört oder liest, sondern genauer hinschauen. Genau das ist der Punkt, Felix. Und für unsere Deutschlernenden ist hier vielleicht das Wort „unkritisch“ interessant. „Kritisch“ bedeutet, dass man etwas hinterfragt und bewertet. „Unkritisch“ … eigene Meinung zu hinterfragen. Das ist ganz normal, Felix. Aber es ist wichtig, sich dieser Tendenz bewusst zu sein. Ein weiterer Tipp ist, aktiv Fragen zu stellen. Warum ist das so? Welche Beweise gibt es dafür? Wer sagt das und warum? Diese Fragen helfen uns, tiefer in das Thema einzutauchen und die Informationen kritisch zu prüfen. Für unsere Deutschlernenden ist hier vielleicht das Verb „hinterfragen“ wichtig. Das bedeutet, etwas zu prüfen und nach den Gründen oder der Wahrheit dahinter zu suchen. Fragen stellen ist also der Schlüssel. Das leuchtet ein. Gibt es noch andere Methoden, … die Person. Für unsere Deutschlernenden ist hier vielleicht das Wort „sich auseinandersetzen“ wichtig. Das bedeutet, sich intensiv mit etwas zu beschäftigen und verschiedene Aspekte zu betrachten. Das sind sehr wichtige Hinweise, Lisa. Es ist gut zu wissen, auf welche Denkfehler man achten sollte. Aber wie können wir denn kritisches Denken im Alltag anwenden? Es klingt ja erstmal sehr theoretisch. Das stimmt, Felix. Aber kritisches Denken ist eigentlich etwas sehr Praktisches, das wir in vielen Alltagssituationen nutzen können. Zum Beispiel, wenn wir eine Nachricht lesen oder eine Werbung … Lisa, vielen Dank für deine sehr informativen und verständlichen Erklärungen! Sehr gerne, Felix. Es hat mir wieder viel Spaß gemacht. Und ich hoffe, unsere Zuhörer konnten nicht nur etwas über kritisches Denken lernen, sondern auch ihr Deutsch verbessern. Das hoffe ich auch. Und jetzt sind wir natürlich neugierig: Was denkt ihr über kritisches Denken? Welche Erfahrungen habt ihr damit gemacht? Teilt eure Gedanken und Ideen gerne in den Kommentaren unter dieser Folge. Wir freuen uns auf eure Beiträge! Bis zum nächsten Mal! Bis bald! Und denkt daran: Bleibt neugierig und hinterfragt die Dinge!",
   "gist": "s",
   "status": "ok",
-  "src": "cc",
-  "voc": 0.09862385321100918,
-  "vocv": 2
+  "src": "cc"
  },
  "NTGSg1ppHnc": {
   "channel": "Deutsch Lernen Haus",
