@@ -515836,7 +515836,7 @@
  "s0nadmCWeJA": {
   "channel": "Spanish Boost Gaming",
   "lang": "es",
-  "checked": "2026-11-27T02:21:21+00:00",
+  "checked": "2026-12-03T17:27:30+00:00",
   "title": "We Play Russian roulette | Ft. Español Al Vuelo",
   "duration": 1568,
   "published": "20251231",
@@ -515850,12 +515850,28 @@
   "tokens": 2394,
   "kw": [
    [
+    "estoy",
+    "Estoy jugando a la ruleta rusa con",
+    27,
+    39,
+    5.74,
+    48
+   ],
+   [
     "voy",
     "Y le voy a robar, ¿eh? Le voy a robar. ¿Qué le robo? Le",
     290,
     299,
-    5.72,
-    35
+    5.65,
+    43
+   ],
+   [
+    "puedo",
+    "que puedo agarrar la escopeta. Es bastante cómico. So feo. So feo.",
+    136,
+    147,
+    5.68,
+    21
    ],
    [
     "verdad",
@@ -515866,20 +515882,28 @@
     21
    ],
    [
-    "hermano",
-    "que, hermano, con todo respeto, eh, sos",
-    74,
-    83,
-    5.11,
-    20
+    "quiero",
+    "te quiero y te respeto, pero esto va",
+    317,
+    328,
+    4.75,
+    13
    ],
    [
-    "creo",
-    "creo creo que sí. Bueno, no. No,",
-    95,
-    104,
-    5.79,
-    13
+    "acabo",
+    "¿Qué acabo de hacer? Fran, Fran mandó un mandó un WhatsApp.",
+    724,
+    734,
+    4.63,
+    12
+   ],
+   [
+    "falsa",
+    "Por ejemplo, si si estaba la bala falsa,",
+    493,
+    501,
+    4.48,
+    12
    ],
    [
     "abuelo",
@@ -515887,31 +515911,7 @@
     51,
     60,
     4.49,
-    9
-   ],
-   [
-    "acabo",
-    "¿Qué acabo de hacer? Fran, Fran mandó un mandó un WhatsApp.",
-    724,
-    734,
-    4.77,
-    8
-   ],
-   [
-    "turno",
-    "turno. No, creo creo que sí. Bueno,",
-    94,
-    101,
-    4.49,
-    8
-   ],
-   [
-    "rusa",
-    "jugando a la ruleta rusa con",
-    29,
-    39,
-    4.33,
-    8
+    10
    ],
    [
     "bala",
@@ -515919,15 +515919,7 @@
     275,
     285,
     4.11,
-    15
-   ],
-   [
-    "balas",
-    "tenemos una escopeta. cargadas con balas",
-    220,
-    230,
-    4.14,
-    9
+    24
    ],
    [
     "disparar",
@@ -515935,15 +515927,23 @@
     201,
     208,
     4.02,
-    9
+    24
    ],
    [
-    "tenés",
-    "No tenés nada. No tenés nada, Martín.",
-    417,
-    424,
-    4.14,
-    5
+    "gusta",
+    "Fran le gusta mucho la lupa. Le gusta",
+    1096,
+    1102,
+    4.05,
+    4
+   ],
+   [
+    "borracho",
+    "Dispararle a Martín borracho. No.",
+    1344,
+    1351,
+    4.04,
+    4
    ],
    [
     "okay",
@@ -515986,38 +515986,62 @@
     3
    ],
    [
-    "acorralado",
-    "solo una vida, Martín. Estás acorralado.",
-    909,
-    918,
-    2.95,
-    2
-   ],
-   [
-    "agarraste",
-    "Agarraste la plata. Agarraste la plata",
-    966,
-    974,
-    2.88,
-    2
-   ],
-   [
     "input",
     "tengo el poder del input de mi lado,",
     1025,
     1033,
     2.78,
     2
+   ],
+   [
+    "acorralado",
+    "solo una vida, Martín. Estás acorralado.",
+    909,
+    918,
+    2.41,
+    2
    ]
   ],
   "kx": [
    [
-    "tenemos",
-    "tenemos una escopeta. cargadas con balas",
-    220,
-    230,
-    5.55,
-    13
+    "hermano",
+    "que, hermano, con todo respeto, eh, sos",
+    74,
+    83,
+    5.11,
+    20
+   ],
+   [
+    "sabes",
+    "te calentaste, Martín. Vos sabes que yo",
+    314,
+    321,
+    5.49,
+    15
+   ],
+   [
+    "creo",
+    "creo creo que sí. Bueno, no. No,",
+    95,
+    104,
+    5.01,
+    15
+   ],
+   [
+    "decir",
+    "No te quiero decir nada. No te quiero decir nada. Pero",
+    366,
+    373,
+    5.78,
+    12
+   ],
+   [
+    "real",
+    "real con Fran. eh me invitó a las",
+    112,
+    119,
+    5.41,
+    12
    ],
    [
     "tres",
@@ -516028,6 +516052,30 @@
     11
    ],
    [
+    "rusa",
+    "jugando a la ruleta rusa con",
+    29,
+    39,
+    4.54,
+    9
+   ],
+   [
+    "turno",
+    "turno. No, creo creo que sí. Bueno,",
+    94,
+    101,
+    4.49,
+    8
+   ],
+   [
+    "robar",
+    "Y le voy a robar, ¿eh? Le voy a robar. ¿Qué le robo? Le",
+    290,
+    299,
+    4.43,
+    8
+   ],
+   [
     "mentira",
     "de verdad y balas de mentira. Tenemos",
     225,
@@ -516036,35 +516084,91 @@
     7
    ],
    [
-    "falsa",
-    "Por ejemplo, si si estaba la bala falsa,",
-    493,
-    501,
-    4.45,
+    "mandar",
+    "mandar un WhatsApp. Eh eh eh.",
+    779,
+    788,
+    4.44,
     7
    ],
    [
-    "borracho",
-    "Dispararle a Martín borracho. No.",
-    1344,
-    1351,
-    4.04,
+    "whatsapp",
+    "Fran, Fran mandó un mandó un WhatsApp.",
+    728,
+    734,
+    4.27,
+    7
+   ],
+   [
+    "cancelaste",
+    "me cancelaste. Y te voy a y te voy a sacar,",
+    1163,
+    1172,
+    4.0,
     4
    ],
    [
-    "confío",
-    "yo confío. Yo confío. Ahora le voy a le voy a",
-    438,
-    448,
-    3.93,
+    "podés",
+    "bastante feo, la verdad. Vos podés",
+    79,
+    85,
+    3.92,
     4
    ],
    [
-    "dispararle",
-    "o dispararle a la otra persona.",
-    241,
-    248,
-    3.16,
+    "agarraste",
+    "Agarraste la plata. Agarraste la plata",
+    966,
+    974,
+    3.97,
+    3
+   ],
+   [
+    "tweet",
+    "tweet en mi tablet y eso,",
+    1117,
+    1124,
+    3.85,
+    3
+   ],
+   [
+    "tablet",
+    "tablet. Okay, vamos a usar la tablet",
+    625,
+    634,
+    3.69,
+    3
+   ],
+   [
+    "cigarro",
+    "voy a robar un cigarro, hermano, y me lo",
+    296,
+    302,
+    3.66,
+    3
+   ],
+   [
+    "complicado",
+    "Estás complicado. Estás complicado, Martín, porque ahora es el momento de mi",
+    341,
+    352,
+    3.26,
+    5
+   ],
+   [
+    "suicidarte",
+    "Bueno, no pudiste suicidarte, pero básicamente en la ruleta rusa",
+    213,
+    226,
+    3.05,
+    5
+   ],
+   [
+    "duele",
+    "me duele más. Me duele más a mí que lo",
+    938,
+    947,
+    3.59,
     3
    ],
    [
@@ -516076,23 +516180,71 @@
     3
    ],
    [
-    "suicidarte",
-    "Bueno, no pudiste suicidarte, pero básicamente en la ruleta rusa",
-    213,
-    226,
-    2.59,
+    "presentimiento",
+    "Tengo un buen presentimiento, ¿sabes?",
+    828,
+    835,
+    3.33,
     2
    ],
    [
-    "suicidarme",
-    "suicidarme. La verdad fue lo hice tan",
-    1467,
-    1474,
-    2.99,
+    "bonus",
+    "Para más contenido adicional, bonus, premium, épico, podés visitar mi",
+    1544,
+    1558,
+    3.58,
+    1
+   ],
+   [
+    "peleador",
+    "va por hacer a mi peleador tan malo.",
+    388,
+    395,
+    2.91,
+    1
+   ],
+   [
+    "polaridad",
+    "polaridad de la bala. No sé, creo que",
+    472,
+    483,
+    2.91,
+    1
+   ],
+   [
+    "ceos",
+    "todos los los CEOS, ¿no? Exactamente eso es lo que hacemos eh por",
+    121,
+    132,
+    2.63,
+    1
+   ],
+   [
+    "drogado",
+    "borracho, el abuelo está drogado, pero",
+    1360,
+    1369,
+    2.5,
+    1
+   ],
+   [
+    "irl",
+    "la noche, jugar a la ruleta rusa IRL en",
+    126,
+    133,
+    2.43,
+    1
+   ],
+   [
+    "problemón",
+    "problemón. Estamos en un problema muy grande porque",
+    1227,
+    1236,
+    2.17,
     1
    ]
   ],
-  "voc": 0.10126032159930465,
+  "kxv": 2,
   "tx": "Hola. Sí, sí, es la persona. Tráela. Hola a todos amigos de Spanish Boost. Soy Martín. Estoy jugando a la ruleta rusa con ¿Qué es este ítem? Okay. Ah, estoy con un invitado. Invité a una persona a jugar conmigo. Eh, estoy con el famoso español abuelo. ¿Cómo estás, Franco? Cada día más viejo, Martín. Cada día más viejo. Cada día. ¿Qué estamos jugando, Martín? ¿Qué es esto? Estamos jugando el juego favorito de los rusos, la ruleta rusa, que se llama así en honor a Vladimir Putinn. Es un juego que, hermano, con todo respeto, eh, sos bastante feo, la verdad. Vos podés verme. Vos podés verme. Sí. … Hablaste demasiado. Toma. Qué hijo de Bueno, eso pueden ver que Fran tiene bastante experiencia con esto, eh, porque, bueno, lo jugamos bastante. ¿Y cómo se juega la ruleta rusa? Que ni siquiera lo explicamos. Literalmente me disparaste apenas tuviste la apenas tuviste la oportunidad. O sea, eh, fue literalmente tomó la escopeta y me disparó. Ni siquiera explicó por qué me iba a disparar. Eh, básicamente, ¿verdad? La ¿Querés explicar cómo funciona la ruleta rusa mientras yo me autodisparo? Bueno, no pudiste suicidarte, pero básicamente en la ruleta rusa tenemos una escopeta. cargadas con … haga más daño. Y Fran, te calentaste, Martín. Vos sabes que yo te quiero y te respeto, pero esto va por todos los tutores que desaparecieron de Wolsa Cross. No, la madre. No. Uh, no salió, no salió la bala. Disparó en falso. La madre. Estás complicado. Estás complicado, Martín, porque ahora es el momento de mi venganza. Ahora yo puedo usar una lupa. Puedo usar una lupa y ver qué bala tengo. A ver. Uy, Martín. Uy, Martín. No te quiero decir nada. No te quiero decir nada. Pero no voy a voy a peluquear la escopeta. Voy a recortar esa escopeta, gente. Y esto va por el video de la pelea. Esto … Okay. Okay. O sea, que cambia el orden de las balas. Por ejemplo, si si estaba la bala falsa, ahora está la real o exactamente estaba la real y ahora está la falsa. Exactamente, exactamente. Pero estamos los dos con uno de vida, Martín, y no tenemos más cigarros. Podríamos eh darnos la mano y terminar el video como amigos. Podríamos terminar el video como amigos, pero voy a elegir la violencia, Martín. Lo siento. Gracias por todo. No sé qué bala tengo. No sé qué bala tengo, pero este es el final de Spanish Boost. La madre. Gente, creo que toca mejor de tres, ¿no? Eh, ronda dos. Ah, okay. … 33% de probabilidades de que la bala falsa esté aquí y yo creo que no está. No, no. Dios mío. Uh, amigo, el gambling, brother. Dios mío, cuidado, cuidado con el dios del gambling. Okay. Dios mío, qué qué complicado. Qué complicado. A ver, a ver, primero me quiero fumar un cigarro. Tranquilo. Sí. No, esto no tiene relación con el juego, simplemente lo quiere hacer. Tranquemente. Sí, simplemente un puchito para recuperar vida. Tengo tengo un teléfono, Martín. ¿Sabes qué hace el teléfono? Dice, \"Una misteriosa voz te da información del futuro.\" ¿qué hace? No, no tengo idea, Martín. No tengo … Eh, upa, tenemos cuatro. Okay. ¿Sabes qué, Fran? ¿Qué? Tengo un buen presentimiento, ¿sabes? A ver, tengo un Creo que te tenés que disparar, Martín. Yo creo, tengo un buen presentimiento. Siento que en esta escopeta hay una bala falsa. La madre. Toma. Okay, gente, consejo, no le crean a las voces, no escuchen lo que las voces dicen. A ver qué me dice la voz de Reddit. Okay, okay. Yo confío en la voz de Redit. Eh, ¿puedo puedo robarte un ítem? Ay, no. Me pongo como loco y te robo. No, un cuchillo. Y y ¿qué tendré acá? ¿Tendré una buena o una mala? No tengo idea, hermano. Esto puede acabar … la gran final. Y 5050, Martín. Tenemos 50% de probabilidades. La madre. Em, y va Franco, hermano. No, a ver, a ver, tranquilidad, tranquilidad, hermano. ¿Por qué estoy nervioso si no no me voy a morir de verdad, o sí? Esto es así. Esto es así, ¿eh? Tengo tengo el poder del input de mi lado, Martín. Yo sé que me puedo disparar y no me va a pasar nada. Mentira. Tengo tengo el Aura. Martín, te lo dije. Ahora tenés otro round, ¿verdad? Ahora sí. Oh, no. Ahora. Ahora sí se acabó tu mentira. 33% No, hermano. 33% suficiente. La Uy, hermano, ¿y ahora qué? Okay. Estoy en una situación … Cuidado. Correcto. Y me sacaste el turno. Te saqué el turno. Te saqué el turno y te voy me cancelaste. Y te voy a y te voy a sacar, ¿eh? Y te voy a sacar la cerveza también. No, la me la tomo en tu cara. Mira, eso es un disrespect. Es un Me tiró Me tiraste un disrespect. Me sacaste la birra y me la tomé en tu cara. Y ahora voy a mandar un WhatsApp. Hermano, no recuerdo qué significa eso. Ah. Eh, esto es 50y. Ah, okay. Dios mío. ¿Comprendí cómo interpretar el el el teléfono, gente? Estoy complicado. Martín, ¿qué tal? ¿Qué tal si te volvés a disparar? No. Okay. Okay. Gente, ahora … No quiero mirar. Tomá. Me disparaste por la espalda como como un cobarde. Oh, no. Es su turno. La madre. Sí, sí, sí, sí, sí, sí. Entonces, ahora, ¿qué es mejor que dispararle a Martín? Dispararle a Martín borracho. No. Uy. Okay. Okay. Tranquilos, tranquilos, que no cunda el pánico. El abuelo está borracho, el abuelo está drogado, pero el abuelo tiene más trucos. El abuelo está borracho. La bala. Se nota que el abuelo está borracho porque sacó una bala de verdad. Voy a invertir la bala y dispararte. No. What, hermano, qué falso. No. Última vida, Martín. Se acabó la mentira. Okay. En … ir a las oficinas de Wars Cross y hacer esto con todo el resto del equipo, ya que podemos ser cuatro personas? Bueno, eso lo decidirán ustedes. Fran, felicidades por la victoria regalada. Eh, gracias, gracias, Martín, por suicidarte. Falsa. ¿Algo para decir para que todo el pueblo te escuche? Creo que me voy feliz. La victoria está en mis manos y los dioses del input guiaron a mi escopeta. Gente, el verdadero final de Spanish Boost ha llegado. Espero que te haya gustado el video. Para más contenido adicional, bonus, premium, épico, podés visitar mi Patreon. Subimos videos todos los días.",
   "gist": "s",
   "status": "ok",
@@ -516101,7 +516253,7 @@
  "wpZhFdHZInc": {
   "channel": "Spanish Boost Gaming",
   "lang": "es",
-  "checked": "2026-11-27T02:22:59+00:00",
+  "checked": "2026-12-03T17:29:50+00:00",
   "title": "The Perfect Game for Learning Spanish",
   "duration": 680,
   "published": "20251224",
@@ -516119,8 +516271,24 @@
     "y hermano, cocínate algo. Yo no voy a",
     254,
     262,
-    5.72,
-    15
+    5.65,
+    18
+   ],
+   [
+    "está",
+    "chica, okay, está triste porque su gato",
+    115,
+    125,
+    5.74,
+    17
+   ],
+   [
+    "puedo",
+    "crear cosas. Por ejemplo, puedo crear eh",
+    33,
+    41,
+    5.68,
+    14
    ],
    [
     "hermano",
@@ -516131,19 +516299,11 @@
     10
    ],
    [
-    "puedo",
-    "crear cosas. Por ejemplo, puedo crear eh",
-    33,
-    41,
-    5.58,
-    9
-   ],
-   [
-    "crear",
-    "habilidad de Maxwell? Crear objetos, crear cosas. Por ejemplo, puedo crear eh",
-    29,
-    41,
-    5.03,
+    "quiere",
+    "quiere una persona o algo para estar",
+    168,
+    176,
+    4.75,
     9
    ],
    [
@@ -516171,14 +516331,6 @@
     4
    ],
    [
-    "turistas",
-    "Turistas, hola. No podemos ver el paisaje. Hay nubes en",
-    431,
-    444,
-    4.27,
-    4
-   ],
-   [
     "sombrero",
     "un sombrero, sombrero mexicano, específicamente.",
     38,
@@ -516187,20 +516339,12 @@
     7
    ],
    [
-    "podés",
-    "hermano, podés nadar, podés nadar, podés",
-    635,
-    646,
-    3.92,
-    4
-   ],
-   [
-    "reír",
-    "Ayúdame a volver a reír. Okay, voy a",
-    505,
-    515,
-    4.12,
-    3
+    "necesitan",
+    "personas que necesitan ayuda. Por ejemplo, este man.",
+    156,
+    168,
+    4.09,
+    6
    ],
    [
     "transformar",
@@ -516208,7 +516352,15 @@
     54,
     65,
     3.98,
-    3
+    5
+   ],
+   [
+    "podés",
+    "hermano, podés nadar, podés nadar, podés",
+    635,
+    646,
+    3.92,
+    4
    ],
    [
     "okay",
@@ -516231,15 +516383,15 @@
     "me duelen los pies. Mi abuela le duelen los pies.",
     338,
     349,
-    3.45,
-    2
+    3.59,
+    3
    ],
    [
     "charcos",
     "Será mejor que limpie estos charcos.",
     312,
     321,
-    2.99,
+    3.47,
     3
    ],
    [
@@ -516253,6 +516405,14 @@
   ],
   "kx": [
    [
+    "crear",
+    "habilidad de Maxwell? Crear objetos, crear cosas. Por ejemplo, puedo crear eh",
+    29,
+    41,
+    5.03,
+    9
+   ],
+   [
     "ejemplo",
     "crear cosas. Por ejemplo, puedo crear eh",
     33,
@@ -516261,12 +516421,44 @@
     8
    ],
    [
-    "hola",
-    "Hola a todos amigos de Spanish Boost.",
-    0,
-    11,
-    5.28,
+    "personas",
+    "a las personas. Okay. Por ejemplo, esta",
+    109,
+    122,
+    5.56,
+    7
+   ],
+   [
+    "problema",
+    "solucionar este problema con una bomba",
+    215,
+    222,
+    5.5,
+    6
+   ],
+   [
+    "perfecto",
+    "Perfecto. Excelente. Hola, ¿cómo estás?",
+    227,
+    238,
+    4.91,
+    6
+   ],
+   [
+    "hay",
+    "Estamos en la capital. Acá hay muchas",
+    151,
+    161,
+    5.58,
     5
+   ],
+   [
+    "limpiar",
+    "Oh, ¿quieres limpiar estos charcos? ¿Quiere limpiar los charcos de agua? Te",
+    317,
+    330,
+    4.36,
+    3
    ],
    [
     "solucionar",
@@ -516277,12 +516469,52 @@
     3
    ],
    [
-    "crees",
-    "¿crees que sos muy fuerte? ¿Crees que",
-    398,
-    409,
-    4.78,
+    "objetos",
+    "habilidad de Maxwell? Crear objetos, crear cosas. Por ejemplo, puedo crear eh",
+    29,
+    41,
+    4.77,
     2
+   ],
+   [
+    "paciente",
+    "paciente, dinosaurio de",
+    578,
+    585,
+    4.55,
+    2
+   ],
+   [
+    "bomba",
+    "Puedo crear una bomba. Puedo crear un",
+    86,
+    98,
+    4.52,
+    2
+   ],
+   [
+    "funciona",
+    "un método que siempre funciona. Siempre",
+    518,
+    528,
+    4.38,
+    2
+   ],
+   [
+    "turistas",
+    "Turistas, hola. No podemos ver el paisaje. Hay nubes en",
+    431,
+    444,
+    3.78,
+    4
+   ],
+   [
+    "reír",
+    "Ayúdame a volver a reír. Okay, voy a",
+    505,
+    515,
+    4.12,
+    3
    ],
    [
     "nadar",
@@ -516293,20 +516525,36 @@
     3
    ],
    [
-    "nubes",
-    "No podemos ver el paisaje. Hay nubes en",
-    434,
-    444,
-    4.19,
+    "horno",
+    "¿eh? Vamos a darle un horno. Okay,",
+    243,
+    252,
+    4.17,
     2
    ],
    [
-    "ayúdame",
-    "Ayúdame a volver a reír. Okay, voy a",
-    505,
-    515,
-    3.59,
-    1
+    "piano",
+    "Piano, abuela, ahora te duele todo el",
+    344,
+    351,
+    4.17,
+    2
+   ],
+   [
+    "espectacular",
+    "Espectacular. Increíble. Y ahora podemos robar su",
+    140,
+    151,
+    4.16,
+    2
+   ],
+   [
+    "estacionado",
+    "Okay. Este auto está estacionado en el",
+    206,
+    216,
+    3.27,
+    2
    ],
    [
     "esponja",
@@ -516325,39 +516573,39 @@
     1
    ],
    [
+    "interesa",
+    "Okay, a Superman no le interesa",
+    419,
+    425,
+    3.56,
+    1
+   ],
+   [
+    "épico",
+    "premium, épico, podés visitar mi Patreon. Subimos vídeos todos los días.",
+    660,
+    670,
+    3.55,
+    1
+   ],
+   [
+    "navaja",
+    "Eh, navaja. Perfecto. Puedes.",
+    480,
+    488,
+    3.54,
+    1
+   ],
+   [
     "extintor",
     "voy a hacer un extintor y solucionar el",
     383,
     391,
     2.74,
     1
-   ],
-   [
-    "aprendiera",
-    "¿podría ganarme la vida si aprendiera a",
-    263,
-    270,
-    2.67,
-    1
-   ],
-   [
-    "entretenga",
-    "Quiero alguien que me entretenga. Ah,",
-    163,
-    174,
-    2.57,
-    1
-   ],
-   [
-    "transformamos",
-    "y ahora transformamos la presidenta",
-    180,
-    190,
-    2.49,
-    1
    ]
   ],
-  "voc": 0.11826544021024968,
+  "kxv": 2,
   "tx": "Hola a todos amigos de Spanish Boost. Soy Martín y estamos en Scriblenout. Este juego es excelente para aprender español, para practicar español. Okay. Soy Maxwell, este brother. Okay. Maxwell tiene una habilidad. ¿Cuál es la habilidad de Maxwell? Crear objetos, crear cosas. Por ejemplo, puedo crear eh un sombrero, sombrero mexicano, específicamente. Aquí tengo mi sombrero. Okay, ahora tengo un sombrero. Puedo agregar adjetivos. Por ejemplo, puedo transformar este sombrero en un sombrero gigante. Gigante. Y ahora es un sombrero gigante. Okay. Es increíble. Puedo crear una lámpara, por ejemplo. Puedo crear eh un auto, por ejemplo. Puedo crear una pistola, por ejemplo. Puedo crear una bomba. Puedo crear un dinosaurio rosa gigante volador. Y básicamente esto es Scriben. Tenemos que crear objetos para ayudar a las personas. Okay. Por ejemplo, esta chica, okay, está triste porque su gato está arriba de un árbol. Martín, ¿cómo podemos eh ayudar a este gato? Muy simple, motosierra. Motosierra, gato de Baja. Espectacular. Increíble. Y ahora podemos robar su gato. Dame tu gato. Estamos en la capital. Acá hay muchas personas que necesitan ayuda. Por ejemplo, este man. Quiero alguien que me entretenga. Ah, quiere una persona o algo para estar entretenido, por ejemplo, eh, el presidente y ahora transformamos la presidenta en un payaso. Espectacular, gente. Ayudamos a otra persona. Esto es un éxito. Este auto dice, \"Me estacioné en un sitio prohibido.\" Okay. Este auto está estacionado en el hospital y eso está prohibido. Vamos a solucionar este problema con una bomba atómica. Okay. Atención. Perfecto. Excelente. Hola, ¿cómo estás? Qué hambre tengo y la máquina está vacía. Okay, este niño tiene hambre, ¿eh? Vamos a darle un horno. Okay, vamos a darle un horno, pasta y hermano, cocínate algo. Yo no voy a solucionar todos tus problemas. Hola, ¿podría ganarme la vida si aprendiera a hacer algo? Ganarse la vida significa eh trabajar. Este hombre quiere trabajar. Okay, ¿quieres trabajar? Entonces te voy a transformar en gigante. Okay. Te voy a transformar en gigante. Te voy a dar una flauta. Okay. Te voy a dar una flauta. Y se transformó en una mujer millonaria. No estoy seguro cuál es la lógica de eso, pero de nada. Hola. Será mejor que limpie estos charcos. Oh, ¿quieres limpiar estos charcos? ¿Quiere limpiar los charcos de agua? Te voy a dar una esponja. Excelente, gente. Soy el mejor, ¿eh? Ciudadano de la historia. Abuela, me duelen los pies. Mi abuela le duelen los pies. Piano, abuela, ahora te duele todo el cuerpo. Perfecto. Señorita, ¿cómo estás? Okay. Esta señora no necesita nada. Su vida es perfecta. Voy a comprar un lanzamas, ¿okay? Y voy a quemar sus plantas. Okay. Martín, ¿por qué? Porque ahora esta mujer tiene un problema y yo voy a hacer un extintor y solucionar el problema. Hermano, hay un superhéroe. Está Superman. Okay, Superman, ¿crees que sos muy fuerte? ¿Crees que sos muy genial? Eh, te reto a luchar, ¿okay? contra esta cucaracha, pero gigante, fuerte, reptil y agresiva. Okay, a Superman no le interesa montar. Okay, amigos. Eh, Maxwell, ¿qué estás haciendo? Turistas, hola. No podemos ver el paisaje. Hay nubes en el medio. Okay. Estos turistas necesitan ayuda. Eh, necesitan que elimine las nubes. En realidad esto es Barcelona, hermano. Y aquí odiamos a los turistas. Amigos de Spanish Boost, estoy en el hospital. Kenpo, dame algo que me ayude a hacer una operación. Okay. Esta mujer quiere algo para operar a este hombre. Eh, navaja. Perfecto. Puedes. Me encanta ayudar a las personas. Hermano, estoy en el juego. No lo puedo creer. Estoy en el juego. Ayúdame a volver a reír. Okay, voy a hacer reír a Martín Crack. E voy a utilizar un método que siempre funciona. Siempre funciona para que una persona se ría. Colocamos una abuela, un piano. Hermano, ¿le gustó? Hermano, yo soy experto en hacer reír a las personas. ¿Quién necesita ayuda? Hermano está pasando el ataque al corazón. Hay un corazón atacando a esta mujer. No pasa nada. Voy a invocar un dinosaurio. A veces los problemas complicados necesitan soluciones fáciles, simples. No, hermano, no. No te comas al paciente, dinosaurio de Hermano, el dinosaurio literalmente se comió las piernas de este paciente, pero eso no es mi problema, eso es responsabilidad del doctor. Un helicóptero. Adiós, imbéciles. Me voy. Me voy de esta ciudad de Me voy a un lugar mejor. Turistas. Quiero viajar atravesando el mar. Ah, Snorkel. Perfecto. Y ahora ah, hermano, podés nadar, podés nadar, podés nadar hacia todos lados ahora. Ah, ¿quieres un barco? Perfecto. Espero que te haya gustado el video. Para más contenido adicional, bonus, premium, épico, podés visitar mi Patreon. Subimos vídeos todos los días.",
   "gist": "w",
   "status": "ok",
@@ -516654,7 +516902,7 @@
  "tICVZYC5sT8": {
   "channel": "Spanish Boost Gaming",
   "lang": "es",
-  "checked": "2026-11-27T02:27:32+00:00",
+  "checked": "2026-12-03T17:36:40+00:00",
   "title": "I CREATED COVID 21",
   "duration": 1987,
   "published": "20250909",
@@ -516668,36 +516916,36 @@
   "tokens": 1999,
   "kw": [
    [
-    "vamos",
-    "vamos a aumentar la infectividad para que propague más rápido, ¿okay?",
-    239,
-    256,
-    5.49,
-    18
-   ],
-   [
-    "quiero",
-    "Yo quiero eh",
-    375,
-    386,
-    5.79,
-    16
-   ],
-   [
     "estamos",
     "un durry, bro. Estamos en tres",
     641,
     650,
-    5.53,
-    15
+    5.74,
+    39
    ],
    [
-    "necesitamos",
-    "agua. Okay. Primero necesitamos hacer una",
-    393,
-    407,
-    4.8,
-    12
+    "vamos",
+    "vamos a aumentar la infectividad para que propague más rápido, ¿okay?",
+    239,
+    256,
+    5.65,
+    25
+   ],
+   [
+    "países",
+    "planeta tiene países increíbles como Argentina,",
+    24,
+    33,
+    5.78,
+    13
+   ],
+   [
+    "personas",
+    "Para que más personas estén infectadas.",
+    250,
+    263,
+    5.56,
+    13
    ],
    [
     "cura",
@@ -516708,11 +516956,19 @@
     28
    ],
    [
+    "quiero",
+    "Yo quiero eh",
+    375,
+    386,
+    4.75,
+    21
+   ],
+   [
     "miren",
     "templado. Okay, gente, miren, esto es",
     116,
     127,
-    4.35,
+    4.74,
     13
    ],
    [
@@ -516721,15 +516977,15 @@
     226,
     234,
     4.7,
-    10
+    11
    ],
    [
-    "aviones",
-    "aviones, muchos aviones. Entonces, la transmisión por aire es muy probable.",
-    694,
-    707,
-    4.36,
-    9
+    "necesitamos",
+    "agua. Okay. Primero necesitamos hacer una",
+    393,
+    407,
+    4.09,
+    17
    ],
    [
     "síntoma",
@@ -516737,15 +516993,15 @@
     293,
     305,
     3.73,
-    7
+    12
    ],
    [
     "ratas",
     "tengan el virus, que las ratas tengan el",
     162,
     173,
-    4.06,
-    5
+    4.07,
+    6
    ],
    [
     "infección",
@@ -516753,15 +517009,7 @@
     262,
     273,
     4.05,
-    5
-   ],
-   [
-    "adn",
-    "Okay, tenemos puntos de ADN y podemos",
-    255,
-    268,
-    4.19,
-    4
+    6
    ],
    [
     "okay",
@@ -516772,11 +517020,11 @@
     51
    ],
    [
-    "infectado",
-    "Argentina. ha infectado a su primera",
-    92,
-    100,
-    3.35,
+    "encanta",
+    "personas. Me encanta, hermano. Tenemos que infectar a todo el planeta. Okay,",
+    430,
+    445,
+    3.44,
     5
    ],
    [
@@ -516788,12 +517036,12 @@
     5
    ],
    [
-    "pulmonar",
-    "Síntoma edema pulmonar. Pulmonar son tus",
-    1287,
-    1295,
-    3.58,
-    3
+    "vómitos",
+    "Eh, vómitos, vómitos. Boom.",
+    1192,
+    1200,
+    3.26,
+    4
    ],
    [
     "boost",
@@ -516804,20 +517052,20 @@
     34
    ],
    [
+    "infectar",
+    "que infectar a todo el planeta. Okay,",
+    434,
+    445,
+    2.98,
+    30
+   ],
+   [
     "booster",
     "Él es Spanish booster. Spanish booster.",
     1042,
     1051,
     2.61,
     18
-   ],
-   [
-    "infectar",
-    "que infectar a todo el planeta. Okay,",
-    434,
-    445,
-    2.98,
-    16
    ],
    [
     "haters",
@@ -516843,6 +517091,54 @@
     262,
     273,
     5.03,
+    10
+   ],
+   [
+    "podemos",
+    "Spanish Boost. Okay, podemos mejorar aspectos o cosas de Spanish Boost, por",
+    126,
+    139,
+    5.68,
+    9
+   ],
+   [
+    "bueno",
+    "Eh, bueno, países increíbles como Canadá,",
+    34,
+    45,
+    5.7,
+    7
+   ],
+   [
+    "hay",
+    "Hay muchos antivacunas, entonces no funciona. Gente, vamos a",
+    682,
+    695,
+    5.58,
+    7
+   ],
+   [
+    "muertes",
+    "Canadá es Spanish boosters. Más muertes",
+    1395,
+    1406,
+    5.43,
+    7
+   ],
+   [
+    "aviones",
+    "aviones, muchos aviones. Entonces, la transmisión por aire es muy probable.",
+    694,
+    707,
+    4.69,
+    10
+   ],
+   [
+    "aumentar",
+    "vamos a aumentar la infectividad para que propague más rápido, ¿okay?",
+    239,
+    256,
+    4.62,
     9
    ],
    [
@@ -516862,6 +517158,38 @@
     8
    ],
    [
+    "transmisión",
+    "la transmisión. Okay.",
+    138,
+    145,
+    4.47,
+    8
+   ],
+   [
+    "virus",
+    "Soy Martín y voy a crear un virus para",
+    6,
+    17,
+    4.45,
+    7
+   ],
+   [
+    "adn",
+    "Okay, tenemos puntos de ADN y podemos",
+    255,
+    268,
+    4.19,
+    4
+   ],
+   [
+    "ave",
+    "Esto, ave, gente, ave. Esto es",
+    851,
+    862,
+    4.12,
+    4
+   ],
+   [
     "boom",
     "Argentina. Boom. Spanish boost ha brotado, ha nacido en",
     83,
@@ -516878,6 +517206,30 @@
     4
    ],
    [
+    "bro",
+    "un durry, bro. Estamos en tres",
+    641,
+    650,
+    3.81,
+    4
+   ],
+   [
+    "mega",
+    "El combo, el mega comombo. Miren el mega comombo.",
+    1007,
+    1019,
+    4.09,
+    3
+   ],
+   [
+    "pulmonar",
+    "Síntoma edema pulmonar. Pulmonar son tus",
+    1287,
+    1295,
+    3.58,
+    3
+   ],
+   [
     "insomnio",
     "insomnio, náuseas.",
     218,
@@ -516886,11 +517238,59 @@
     3
    ],
    [
+    "mosquitos",
+    "básicamente que los mosquitos tengan el virus, que las ratas tengan el",
+    158,
+    173,
+    3.42,
+    3
+   ],
+   [
+    "mutación",
+    "aumenta la mutación y la capacidad de",
+    150,
+    159,
+    3.4,
+    3
+   ],
+   [
+    "anemia",
+    "es la enfermedad? Anemia, quistes,",
+    212,
+    221,
+    3.38,
+    3
+   ],
+   [
+    "contagioso",
+    "Estados Unidos. Más contagioso que el B.",
+    839,
+    852,
+    3.11,
+    3
+   ],
+   [
+    "basta",
+    "Basta Italia basta de la cura. Más",
+    1599,
+    1608,
+    2.93,
+    4
+   ],
+   [
+    "vacunas",
+    "las vacunas, el agua, el aire.",
+    172,
+    186,
+    2.98,
+    3
+   ],
+   [
     "náuseas",
     "náuseas. Y esto es la habilidad, por ejemplo,",
     220,
     232,
-    3.43,
+    2.72,
     3
    ],
    [
@@ -516908,9 +517308,17 @@
     613,
     2.54,
     3
+   ],
+   [
+    "contagie",
+    "infectividad para que contagie a muchas",
+    406,
+    416,
+    2.96,
+    2
    ]
   ],
-  "voc": 0.21179775280898877,
+  "kxv": 2,
   "tx": "Hola a todos amigos de Spanish Boost. Soy Martín y voy a crear un virus para dominar y destruir el planeta. Okay. El virus se va a llamar Spanish Post. Esto es el planeta, ¿okay? El planeta tiene países increíbles como Argentina, Brasil, España. Eh, bueno, países increíbles como Canadá, bueno, países, países de todo tipo y mi objetivo es que Spanish Boost domine preguntaron Martín, ¿cuál es tu objetivo con Spanish Boost? ¿Qué buscas? ¿Qué cuál es tu meta con Spanish Boost? Mi meta es dominar el mundo. Okay, voy a comenzar en Argentina. Boom. Spanish boost ha brotado, ha nacido en Argentina. … infectividad y gravedad. ¿Cómo de letal? ¿Cómo de grave de mala es la enfermedad? Anemia, quistes, insomnio, náuseas. Y esto es la habilidad, por ejemplo, resistencia al frío, al calor, a medicamentos o resistencia. en general. Okay. Bueno, vamos a aumentar la infectividad para que propague más rápido, ¿okay? Para que más personas estén infectadas. Okay, tenemos puntos de ADN y podemos usarlos para comprar infección, síntomas, habilidad, etcétera. Vamos a comprar, okay, transmisión por ganado, animales de granja, animales rurales, porque Argentina es un país rural, ¿okay? Entonces efectivo … para que contagie a muchas personas. Okay, gente, 300 Spanish boosters. Cuidado, miren, muchos Spanish boosters en Argentina. Cuidado. Okay. Spanish boost ha infectado a miles de personas. Me encanta, hermano. Tenemos que infectar a todo el planeta. Okay, vamos a eh hacer un nuevo síntoma. Tos. La tos. La tos es muy bueno porque la tos hace que más personas se contagien. Buena idea, hermano. Buena idea. Podemos leer las noticias. Por ejemplo, la fiebre de oro se desata en Estambul. Shoutout para Estambul. Okay. Ah, gente, Spanish Boost llegó a otro país, a Bolivia. Spanish boost en … erradicar Spanish Boost. Oh, quieren intentar erradicar español. Pusteo muta el síndrome el síntoma paranoia, o sea, mutó. Spanish Bush tuvo una mutación de paranoia gratis. Interesante, gente. Spanish boost es muy poderoso, la verdad. Muy poderoso. Quiero infectar. Infecté Australia, hermano Mites. Quiero un durry, bro. Estamos en tres continentes diferentes. Estamos en tres continentes diferentes. Quiero infectar Estados Unidos. Quiero Quiero infectar Estados Unidos. Probablemente necesitamos aumentar la transmisión eh en aves, en aire, en vacunas, no, porque en Estados Unidos las … en Inglaterra. Qué frío. Estoy en Japón. Arigato cosa y más. Gente, estoy en Reino Unido. Necesitamos resistencia contra el frío. Necesitamos resistencia al frío porque el Reino Unido es muy frío. Okay. En general esta zona es muy fría. Vamos. A comprar más infección. Francia, París, México, gey. Tacos. Infectamos Estados Unidos, gente. Infectamos Estados Unidos. Más contagioso que el B. Sida. Más contagioso que el sida. Okay. Esto, ave, gente, ave. Esto es importante para infectar Estados Unidos. Quiero infectar Oregón. No me importa. Quiero infectar Oregon. Gente, estamos en Nueva … eh, vamos a mejorar la la infectividad por barco de agua. Okay. ¿Por qué, Martín? ¿Por qué? Porque Groenlandia no es infectado, eh, Noruega no está infectado y estos países tienen barcos, no tienen aviones. Uy, uy, uy, uy, uy, uy. Gente, atención. El combo, el mega comombo. Miren el mega comombo. Avión y barco, gente. La infectividad es masiva, es más contagioso que el common cold, que el resfriado común. Gente, China está completos completamente. Él es Spanish booster. Spanish booster. Spanish booster. Spanish booster. China es Spanish booster. Gente, estamos en Europa, Alemania. Uh, … a eh comprar más síntomas. Náuseas, boom. Eh, vómitos, vómitos. Boom. Diarrea también, literalmente náuseas, vómitos, diarrea. Esto es eh lo que produce ver un video de Spanish Boost, literal. Uh, gente, miren la cura. están haciendo una cura. Okay, necesito eh esto, resistencia a medicamentos para evitar la cura. Genetic hardening, ¿por qué está en inglés? No lo sé. Lo voy a comprar, gente. Combate la cura. Lo sé, lo sé, lo sé. Necesito luchar versus la cura. Eh, la infección en Groenlandia es muy lenta. Necesito probablemente resistencia al frío, ¿okay? Porque Groenlandia, Canadá es muy … Me encanta. Gente, Canadá. Canadá es Spanish boosters. Más muertes que la plaga, la peste negra. Canadá es Spanish booster, gente. El mundo es 98% Spanish booster, 98% Spanish boosters, más muertes que la gripe española, gente. La cura está lista. 50%. ¿Qué gente? 97% Spanish booster. Okay. Necesitamos ahora Spanish Boost puesta bajo vigilancia. El FBI quiere erradicar Spanish Boost. Italia lidera los esfuerzos de cura. Italia quiere una cura. Reventar burbujas azules para ralentizar la cura. Okay, no queda nadie sano en el mundo, gente. Todos son Spanish boosters oficialmente. Todo el … Boost. Las personas de Noruega están sufriendo por Spanish Boost. Basta. Combinación de síntomas. Vómito arrojadizo. Increíble. Impresionante. Necesito más destrucción. También podemos e ralentizar, ¿okay? Las la vacuna, la cura. Vamos a intentar algo loco. Atención, quiero esto. Fallo orgánico total. Catastrófica muerte celular en tejido que provoca la disfunción de los órganos y una muerte rápida. 32 de ADN. tengo y cuesta 37. Voy a involucionar. Okay. Y vamos a comprarla, gente. Okay. Cura lista 95%. ¿Qué es más rápido? la cura o la destrucción de el planeta. La cura funciona, okay, pero … que están curados. Por ejemplo, Canadá, bro, Canadá tiene muchos haters. Hay haters de Canadá que son sanos. Hatters de Canadá, hermano. Hatters de Rusia. Haters de eh Argentina. Argentina tiene haters, probablemente Agustina. Eh, México tiene haters, hermano. Madagascar tiene haters, bro. ¿Quién es mi hater de Madagascar? El rey Julien. Tengo haters de Indonesia, haters de eh sé asiático. No conozco ese país. Tengo haters de Pakistán, hermano. Tengo muchos haters. No puedo creerlo. Derrota. Spanish boost mató a todos sus huéspedes. Algunas personas sanas sobrevivieron. Ganaron los haters.",
   "gist": "s",
   "status": "ok",
@@ -516919,7 +517327,7 @@
  "4X8Q9vtzNFY": {
   "channel": "Spanish Boost Gaming",
   "lang": "es",
-  "checked": "2026-11-27T02:29:03+00:00",
+  "checked": "2026-12-03T17:38:48+00:00",
   "title": "POKÉMON NUZLOCKE?? | Spanish Comprehensible Input",
   "duration": 1852,
   "published": "20250806",
@@ -516933,6 +517341,14 @@
   "tokens": 2191,
   "kw": [
    [
+    "puedo",
+    "puedo capturar el primer Pokémon de cada",
+    116,
+    126,
+    5.68,
+    41
+   ],
+   [
     "hermano",
     "Literalmente hay una Jinx, hermano. Una",
     408,
@@ -516941,28 +517357,28 @@
     39
    ],
    [
-    "puedo",
-    "puedo capturar el primer Pokémon de cada",
-    116,
-    126,
-    5.58,
-    25
+    "está",
+    "ese Pokémon no puedo usarlo más, está",
+    125,
+    135,
+    5.74,
+    28
    ],
    [
     "voy",
     "No sé si voy a hacer una serie. Depende",
     41,
     50,
-    5.72,
-    10
+    5.65,
+    23
    ],
    [
-    "primer",
-    "puedo capturar el primer Pokémon de cada",
-    116,
-    126,
-    5.62,
-    9
+    "quiero",
+    "a jugar esto porque quiero quiero jugar",
+    54,
+    65,
+    4.75,
+    16
    ],
    [
     "básicamente",
@@ -516989,20 +517405,12 @@
     12
    ],
    [
-    "usó",
-    "Eh, burbuja. Martoto usó burbuja. Literalmente nada de daño.",
-    420,
-    436,
-    4.22,
-    5
-   ],
-   [
     "capturar",
     "puedo capturar el primer Pokémon de cada",
     116,
     126,
     3.91,
-    20
+    24
    ],
    [
     "crack",
@@ -517021,12 +517429,12 @@
     7
    ],
    [
-    "pierdo",
-    "baneado y si pierdo termina la serie. Okay, estas son las",
-    129,
-    145,
-    3.88,
-    5
+    "curar",
+    "Okay, ahora puedo curar a Martoto.",
+    1382,
+    1391,
+    3.98,
+    6
    ],
    [
     "okay",
@@ -517061,6 +517469,14 @@
     4
    ],
    [
+    "poción",
+    "herido, conviene que le des esta poción",
+    261,
+    268,
+    2.89,
+    7
+   ],
+   [
     "espinaca",
     "espinaca, hermano. Es un espinaca. Okay, vamos a capturar a Espinaca,",
     1747,
@@ -517069,31 +517485,55 @@
     6
    ],
    [
-    "poción",
-    "herido, conviene que le des esta poción",
-    261,
-    268,
-    2.89,
-    5
+    "sale",
+    "y me sale el dustox, hermano. Todos",
+    1638,
+    1648,
+    2.94,
+    2
    ],
    [
-    "capturarlo",
-    "necesito capturarlo. Es una obligación,",
-    367,
-    377,
-    2.66,
-    3
-   ],
-   [
-    "escapé",
-    "Okay, escapé, gente. Escapé porque me iba a matar,",
-    1348,
-    1362,
-    2.55,
-    3
+    "freestyle",
+    "Freestyle. Freestyle. Nivel 8o. ¿Por qué",
+    1061,
+    1069,
+    2.88,
+    2
    ]
   ],
   "kx": [
+   [
+    "nueva",
+    "¿Estamos preparados para una nueva aventura?",
+    22,
+    31,
+    5.77,
+    11
+   ],
+   [
+    "hay",
+    "Literalmente hay una Jinx, hermano. Una",
+    408,
+    417,
+    5.58,
+    10
+   ],
+   [
+    "decir",
+    "sin decir nada, voy a darte mis",
+    550,
+    559,
+    5.78,
+    9
+   ],
+   [
+    "primer",
+    "puedo capturar el primer Pokémon de cada",
+    116,
+    126,
+    5.41,
+    9
+   ],
    [
     "bueno",
     "está feliz. Bueno, simple. Tenemos que",
@@ -517103,19 +517543,43 @@
     8
    ],
    [
-    "serie",
-    "serie o no. No sé si es un video random.",
-    35,
-    46,
-    5.22,
+    "nivel",
+    "el nivel 33. Bronong evoluciona al nivel 33.",
+    932,
+    944,
+    5.39,
     8
+   ],
+   [
+    "debería",
+    "olvida. Debería darte mi número de",
+    339,
+    345,
+    4.42,
+    7
+   ],
+   [
+    "entrenador",
+    "el entrenador Pokémon. ¿Estamos preparados para una nueva",
+    19,
+    29,
+    4.39,
+    6
    ],
    [
     "reglas",
     "reglas especiales, ¿okay? con reglas diferentes.",
     105,
     117,
-    4.76,
+    4.51,
+    5
+   ],
+   [
+    "correr",
+    "correr tocando las deportivas en la",
+    574,
+    580,
+    4.6,
     4
    ],
    [
@@ -517127,11 +517591,27 @@
     4
    ],
    [
-    "ponerle",
-    "¿Quieres ponerle un mote a Totodil?",
-    212,
-    220,
-    4.17,
+    "huevo",
+    "Elm. Crack ha obtenido huevo mist",
+    792,
+    802,
+    4.5,
+    4
+   ],
+   [
+    "atrapar",
+    "Okay. No puedo atrapar a Brelum,",
+    713,
+    719,
+    3.7,
+    5
+   ],
+   [
+    "necesito",
+    "necesito capturarlo. Es una obligación,",
+    367,
+    377,
+    4.09,
     4
    ],
    [
@@ -517143,12 +517623,52 @@
     4
    ],
    [
+    "globo",
+    "Maril, un globo. Globo, ¿recuerdan a",
+    276,
+    285,
+    4.1,
+    3
+   ],
+   [
+    "team",
+    "ca. Bienvenida espinaca al team. Gente,",
+    1798,
+    1808,
+    4.08,
+    3
+   ],
+   [
+    "patada",
+    "Patada baja. Uno de daño, hermano. Ridículo. Okay.",
+    1251,
+    1265,
+    3.9,
+    3
+   ],
+   [
     "mote",
     "¿Quieres ponerle un mote a Totodil?",
     212,
     220,
     3.18,
     3
+   ],
+   [
+    "preocupes",
+    "te preocupes, yo puedo enseñarte algunas",
+    485,
+    495,
+    3.49,
+    2
+   ],
+   [
+    "encanta",
+    "básicamente porque me encanta Totody Diale. Es mi personaje favorito. Miren,",
+    200,
+    210,
+    3.44,
+    2
    ],
    [
     "psíquico",
@@ -517159,12 +517679,20 @@
     2
    ],
    [
-    "freestyle",
-    "Freestyle. Freestyle. Nivel 8o. ¿Por qué",
-    1061,
-    1069,
-    2.88,
-    2
+    "versus",
+    "Martín versus este random. Prepárate para un desafío a manos de",
+    893,
+    904,
+    3.59,
+    1
+   ],
+   [
+    "insectos",
+    "literalmente la run de los insectos,",
+    1734,
+    1743,
+    3.56,
+    1
    ],
    [
     "meteoro",
@@ -517173,9 +517701,49 @@
     972,
     2.76,
     2
+   ],
+   [
+    "resplandeciente",
+    "Foco resplandeciente. Otra poción en totodile. Básicamente",
+    1013,
+    1027,
+    2.96,
+    1
+   ],
+   [
+    "counter",
+    "counter. Okay, esto es otro objeto random.",
+    723,
+    734,
+    2.95,
+    1
+   ],
+   [
+    "telaraña",
+    "telaraña. Gente, debería continuar o debería",
+    1822,
+    1836,
+    2.95,
+    1
+   ],
+   [
+    "conviene",
+    "herido, conviene que le des esta poción",
+    261,
+    268,
+    2.94,
+    1
+   ],
+   [
+    "botiquín",
+    "bolsillo botiquín. El Pokémon que llevas",
+    251,
+    259,
+    2.88,
+    1
    ]
   ],
-  "voc": 0.15300546448087432,
+  "kxv": 2,
   "tx": "Hola, buen día. Hola, buen día. Bienvenido, Martín King. ¿Podría tomar su ord? Hola a todos. Volví, volví. Bienvenidos a Pokémon. Volví. Volvió crack, gente. Volvió crack el entrenador Pokémon. ¿Estamos preparados para una nueva aventura? No lo sé. depende de ustedes. No sé si esto es una serie o no. No sé si es un video random. No sé si voy a hacer una serie. Depende de ustedes. Si ustedes quieren otra serie de Pokémon, comenten. Okay, yo voy a jugar esto porque quiero quiero jugar Pokémon. Entonces, lo voy a grabar. Pero si ustedes quieren una serie, díganme. Martín, quiero una serie, crack. … Esto es una decisión muy fácil para mí porque básicamente Totodile es mi Pokémon favorito, es literalmente el Pokémon favorito de toda mi vida. Entonces voy a elegir a Total, básicamente porque me encanta Totody Diale. Es mi personaje favorito. Miren, crack ha recibido un Totodile del profesor Elm. ¿Quieres ponerle un mote a Totodil? Obviamente, gente, vamos a ponerle un nombre a Totod y se va a llamar Mar. Martoto. Martoto. Martín Totodile. Martoto. Este es el nombre. Martoto. Ese es el mote que quieres ponerle. Absolutamente. Crack. Quiero que tengas esto por hacernos el recado. Has … Eh, el él no. Okay, casi se me olvida. Debería darte mi número de teléfono. Yo debería darte esto. Toma. Bueno, tenemos que buscar al profesor que básicamente nos va a dar e las pokebolas. Okay. Ahora, por ejemplo, esto es una ruta. El Pokémon que aparece necesito capturarlo. Es una obligación, pero no tengo una pokebola, entonces no puedo. Gente, miren. Martoto, movimientos. Martoto tiene burbuja hidrobomba. Okay. Martoto es legal. Martoto no es randomizado, ¿okay? No está randomizado para nada, pero el resto de Pokémones sí. Literalmente hay una Jinx, hermano. Una Jinx salvaje. … Pokémon. Hay pokebolas para capturar Pokémon salvajes y otras muchas cosas. Okay, la ruta 30 está por aquí. Los entrenadores luchan entre ellos con sus queridos Pokémon. Además, todo recto está en la casa del señor Pokémon. El señor Pokémon, hermano. Wow. Por haberme seguido todo el rato sin rechistar, o sea, por obedecerlo sin decir nada, voy a darte mis deportivas. Me va a dar zapatos. Están calentitas y huelen a pies como mi abuela. No te preocupes, son nuevas. Crack ha recibido unas deportivas. La etiqueta dice lo siguiente: puedes correr tocando las deportivas en la pantalla táctil. … Okay, el man básicamente quería e darme esto. Me quería dar eh una caja bonguri para básicamente guardar eh vallas, ¿no? y me dijo que el señor Pokémon está más adelante. Brelum. Okay. No puedo atrapar a Brelum, lamentablemente. Martoto huir porque creo que él me hace counter. Okay, esto es otro objeto random. Masaball. Poke, tengo una Pokebola, gente. Mas Ball funciona especialmente bien con Pokémon de tipo agua y Qué random, ¿verdad? Okay, por aquí está la casa del señor Pokémon. Okay, Minun, hermano, qué bueno, qué bueno que no tengo una pokebola porque Minun es una Minun es una Minun … desperdicio dárselo a alguien tan enclenque, tan débil como tú. Perdón, ¿qué pasa? ¿No entiendes nada de lo que te estoy diciendo? Bien, no me dejas alternativa. Yo también tengo un buen Pokémon. Hermano, ¿quieres pelear? Martín versus este random. Prepárate para un desafío a manos de transeuntech Brons enemigos también están randomizados. tiene un bronzong. Martín, ¿cuál es el problema con Bronong? Bronong es la evolución de un Pokémon en el nivel 33. Bronong evoluciona al nivel 33. Me explico el entienden el problema. Hidrobomba, por favor. Totalle. Oh, no. Puño meteoro, hermano. No … está el por qué está la policía aquí? Estamos investigando el robo y la norma dice, \"El criminal siempre regresa al lugar de los hechos.\" Entonces, no me digas que tú eres el ladrón. No corras tanto. Él no tiene nada que ver con el robo. Okay. Aparentemente hay un robo. Hubo un robo en el laboratorio. Yo he visto al ladrón. Es un tipo con el pelo rojo. El entrenador que matamos. El entrenador que luchamos literalmente 10 segundos atrás. No sabrás cómo se llama por casualidad su nombre. El nombre del entrenador. ¡Uf! Bien, así que su nombre es Mikel. Sí, gracias por tu colaboración. Con … Si pierdo el Pokémon, lo pierdo por siempre. Forever. Okay. Básicamente, por eso necesito capturarlo, hermano. Es muy importante para mí. Uno, dos, hoja mágica. Es muy eficaz, gente. Último intento. Uno, dos. Patada baja. Uno de daño. Okay, escapé, gente. Escapé porque me iba a matar, hermano. escapé porque literalmente me iba a matar y no quería que me mate, hermano, porque si me mata a Martoto, literalmente Martoto muere por siempre. Pokea, vaya a Slack, una vla de Okay, ahora puedo curar a Martoto. Puedo curar a Martoto y podemos intentar capturar en la próxima ruta. Okay. El problema … para curar a Martoto. Y ahora, Pokébola número cuatro. Hermano, ¿por qué no puedo capturar a Uxi? No puedo capturar a Uxi, hermano. Okay, hermano, voy a escapar. O sea, no puedo capturar a Uxi, es imposible. Mamoine, hermano. Me encanta Mam Swine. No puedo capturar a Mamo Swine. Estoy muy triste. Hopip. Hopip es una Okay, gente, acabo de vencer a estos entrenadores y ahora esto, gente, okay, no es nueva ruta, pero esto sí, esto sí es nueva ruta, hermano. Nueva ruta. Nueva ruta. Nuevo Pokémon. Okay, están preparados, preparadas para el nuevo Pokémon de Spanish Boost, hermano. Puede salir … Es un espinaca. Okay, vamos a capturar a Espinaca, supongo, hermano. No puedo creerlo. O sea, todos los Pokémon del juego. 200 Pokémon, hermano. Más de 200 Pokémon y obtengo una espinaca en el primer try. Hermano, en el primer intento. No puede ser. Ni ni siquiera sé los movimientos que tiene. Es pi na ca. Bienvenida espinaca al team. Gente, este es nuestro team. Martoto, tenemos al imbécil de Martoto, a Mosquito Espinaca, literalmente el Dream Team, hermano. Tiene un ataque tipo normal, telaraña. Gente, debería continuar o debería destruir esta run y nunca jugar otra vez a Pokémon. Ah.",
   "gist": "s",
   "status": "ok",
@@ -517184,7 +517752,7 @@
  "bamhmpAXr54": {
   "channel": "Spanish Boost Gaming",
   "lang": "es",
-  "checked": "2026-11-27T02:29:06+00:00",
+  "checked": "2026-12-03T17:38:52+00:00",
   "title": "Learn Spanish with Five Nights at Freddy's? | Comprehensible Input",
   "duration": 2527,
   "published": "20250710",
@@ -517198,6 +517766,14 @@
   "tokens": 2681,
   "kw": [
    [
+    "está",
+    "¿Dónde está el brother, hermano? Aquí está Bonnie, chica. Fredo,",
+    322,
+    333,
+    5.74,
+    152
+   ],
+   [
     "hermano",
     "hermano? Aquí está Bonnie, chica. Fredo,",
     325,
@@ -517206,36 +517782,20 @@
     37
    ],
    [
-    "estamos",
-    "estamos en problemas. No cerré el juego.",
-    337,
-    349,
-    5.53,
-    17
-   ],
-   [
-    "problema",
-    "problema. Está aquí, Chiquis.",
-    471,
-    481,
-    5.5,
-    15
-   ],
-   [
-    "tenemos",
-    "entonces tenemos que chequearlos porque se van a mover, van a moverse a",
-    120,
-    135,
-    5.55,
-    13
-   ],
-   [
     "escuché",
     "Okay. Escuché algo. Escuchan eso",
     398,
     409,
-    4.2,
-    12
+    4.91,
+    24
+   ],
+   [
+    "hay",
+    "No hay rastro de eh Bonis.",
+    612,
+    620,
+    5.58,
+    19
    ],
    [
     "tranquilo",
@@ -517243,7 +517803,23 @@
     212,
     222,
     4.61,
-    8
+    19
+   ],
+   [
+    "quiere",
+    "Foxis quiere salir. Foxy es un animatrónico",
+    619,
+    635,
+    4.75,
+    18
+   ],
+   [
+    "correr",
+    "entonces si veo a Foxis correr,",
+    643,
+    652,
+    4.6,
+    10
    ],
    [
     "literalmente",
@@ -517254,14 +517830,6 @@
     8
    ],
    [
-    "pasos",
-    "escuchan los pasos. Creo que Boris o Chiquis están por aquí.",
-    404,
-    419,
-    4.65,
-    6
-   ],
-   [
     "mega",
     "Alfredo está mega chill. Alfredo es el hombre chill.",
     732,
@@ -517270,27 +517838,27 @@
     10
    ],
    [
-    "tranquilos",
-    "Chill, gente. Tranquilos, ¿okay? Tranquilidad.",
-    1114,
-    1124,
-    4.01,
-    7
-   ],
-   [
     "atentos",
     "tenemos que estar atentos a Bonis, a",
     821,
     828,
-    3.91,
-    7
+    4.0,
+    9
    ],
    [
-    "bad",
-    "bad, my bad. My bad, my bad, my bad.",
-    441,
-    453,
-    3.88,
+    "gusta",
+    "gusta la idea o no, si te gustaría un",
+    35,
+    46,
+    4.05,
+    6
+   ],
+   [
+    "necesitamos",
+    "Ahora necesitamos prestar atención",
+    707,
+    715,
+    4.09,
     5
    ],
    [
@@ -517310,19 +517878,19 @@
     21
    ],
    [
-    "brother",
-    "de la mañana. Ey, falta mi brother.",
-    316,
-    326,
-    3.48,
-    6
-   ],
-   [
     "chequear",
     "chequear las cámaras y chequear que nada raro pase.",
     85,
     96,
     3.2,
+    12
+   ],
+   [
+    "brother",
+    "de la mañana. Ey, falta mi brother.",
+    316,
+    326,
+    3.48,
     6
    ],
    [
@@ -517334,31 +517902,47 @@
     43
    ],
    [
-    "insulten",
-    "Okay. No insulten, no insulten, no",
-    452,
-    462,
-    2.8,
-    3
-   ],
-   [
-    "asusté",
-    "hermano. Me asusté porque levanté la",
-    2419,
-    2429,
-    2.85,
-    2
-   ],
-   [
-    "atacarme",
-    "atacarme. Okay, escuchamos",
-    1980,
-    1990,
-    2.59,
+    "pardon",
+    "perdón. Pardon, pardon. Excuse me, ¿qué",
+    1940,
+    1948,
+    2.21,
     2
    ]
   ],
   "kx": [
+   [
+    "problema",
+    "problema. Está aquí, Chiquis.",
+    471,
+    481,
+    5.5,
+    19
+   ],
+   [
+    "voy",
+    "pero primero primero voy a hacer un",
+    23,
+    36,
+    5.65,
+    18
+   ],
+   [
+    "pueden",
+    "y pueden aparecer aquí en nuestra oficina.",
+    136,
+    150,
+    5.68,
+    12
+   ],
+   [
+    "juego",
+    "Es un juego muy simple. Okay, trabajamos",
+    46,
+    55,
+    5.38,
+    12
+   ],
    [
     "fácil",
     "Fácil. Noche dos. Okay.",
@@ -517376,11 +517960,35 @@
     12
    ],
    [
-    "correr",
-    "entonces si veo a Foxis correr,",
-    643,
-    652,
-    4.6,
+    "actúa",
+    "cómo actúa Alfredo. Okay. No sé cómo actúa Alfredo",
+    2143,
+    2160,
+    4.62,
+    7
+   ],
+   [
+    "sonidos",
+    "a los sonidos. Okay, los sonidos pueden ser la Foxis.",
+    1380,
+    1394,
+    4.65,
+    6
+   ],
+   [
+    "atacarme",
+    "atacarme. Okay, escuchamos",
+    1980,
+    1990,
+    4.4,
+    6
+   ],
+   [
+    "movió",
+    "Eso, eso significa que Boris se movió.",
+    1123,
+    1134,
+    4.28,
     6
    ],
    [
@@ -517392,20 +518000,60 @@
     5
    ],
    [
-    "repito",
-    "gente. Está Boris en la puerta. Repito,",
-    954,
-    964,
-    4.16,
+    "pesado",
+    "Boris es un pesado, hermano. Boris es un",
+    1283,
+    1292,
+    4.22,
+    5
+   ],
+   [
+    "insulten",
+    "Okay. No insulten, no insulten, no",
+    452,
+    462,
+    3.92,
+    5
+   ],
+   [
+    "bad",
+    "bad, my bad. My bad, my bad, my bad.",
+    441,
+    453,
+    3.88,
+    5
+   ],
+   [
+    "literal",
+    "que escapa y corre, literal corre",
+    626,
+    635,
+    4.08,
     4
    ],
    [
-    "sonidos",
-    "a los sonidos. Okay, los sonidos pueden ser la Foxis.",
-    1380,
-    1394,
-    4.15,
-    4
+    "prestar",
+    "prestar atención porque pueden volver.",
+    709,
+    719,
+    4.14,
+    3
+   ],
+   [
+    "supermercado",
+    "encanta la serie del supermercado. Boris",
+    1529,
+    1538,
+    3.91,
+    3
+   ],
+   [
+    "furioso",
+    "Foxis está furioso, repito, Foxis está",
+    1388,
+    1397,
+    3.83,
+    3
    ],
    [
     "pizzería",
@@ -517424,23 +518072,87 @@
     4
    ],
    [
-    "pardon",
-    "perdón. Pardon, pardon. Excuse me, ¿qué",
-    1940,
-    1948,
-    2.21,
+    "encanta",
+    "encanta, le encanta mis videos. Le",
+    1526,
+    1534,
+    3.44,
+    3
+   ],
+   [
+    "stream",
+    "Mi plan fue jugarlo en stream, ¿okay? en",
+    16,
+    24,
+    3.35,
+    3
+   ],
+   [
+    "asusté",
+    "hermano. Me asusté porque levanté la",
+    2419,
+    2429,
+    3.51,
     2
    ],
    [
-    "evito",
-    "cuando lo evito, ¿no? ¿Cómo actúa Foxy",
-    2159,
-    2168,
-    2.98,
+    "bastardo",
+    "con Boris porque Boris es un bastardo.",
+    599,
+    609,
+    3.32,
+    2
+   ],
+   [
+    "inteligentemente",
+    "inteligentemente. Yo necesito también jugar",
+    1815,
+    1828,
+    2.96,
+    1
+   ],
+   [
+    "counter",
+    "cómo es el counter de Alfredo.",
+    2340,
+    2348,
+    2.95,
+    1
+   ],
+   [
+    "basta",
+    "Okay. Silencio, hermano. Basta de llamarme, hermano. Estoy en estoy en el",
+    1589,
+    1602,
+    2.93,
+    1
+   ],
+   [
+    "excuse",
+    "perdón. Pardon, pardon. Excuse me, ¿qué",
+    1940,
+    1948,
+    2.62,
+    1
+   ],
+   [
+    "booster",
+    "Literal, Boris es un Spanish booster",
+    1542,
+    1551,
+    2.61,
+    1
+   ],
+   [
+    "buah",
+    "buah, estoy no sé cómo explicarlo mejor. No está",
+    1576,
+    1587,
+    2.33,
     1
    ]
   ],
-  "voc": 0.1473903966597077,
+  "kxv": 2,
   "tx": "Hola a todos amigos de Spanish Boost y bienvenidos a CCO noches con Alfredo. Vamos a jugar a Five Nights at Freddy's. Mi plan fue jugarlo en stream, ¿okay? en stream, pero primero primero voy a hacer un video y ustedes tú me vas a decir si te gusta la idea o no, si te gustaría un stream o no. Bueno, vamos a comenzar. Es un juego muy simple. Okay, trabajamos en una pizzería que se llama la pizzería de Alfredo Fasbear y nuestro objetivo es este. Me están llamando un momento. Atención, Goti. Bueno, el objetivo es silencio. Estoy hablando. El objetivo es chequear las cámaras y chequear que nada … lore. Okay. Una persona vio esto y dijo, \"Voy a escribir una Biblia.\" No sé. Existen videos de el lore de Five Night at Freddy que duran horas, literalmente horas. Y existe una película que la vi, por supuesto, vi la película de FNAF, eh, y van a hacer la segunda parte, o sea, tiene mucho lore este juego y existen, no sé, literalmente más de 100 juegos y fan juegos. juegos hechos por fans de Alfredo, o sea, es algo masivo aparentemente. Entonces, bueno, eh por ahora son las 4 de la mañana. Ey, falta mi brother. ¿Dónde está el brother, hermano? Aquí está Bonnie, chica. Fredo, Foxy, Bonnie, … quiero hablar, hermano. Ya. ¿Dónde, brother? Se fue Boris. Se fue Boris. Okay, tenemos a Chiquis, Alfredo, Boris y Foxis. Okay, hermano. Eh, no pensé que esto iba a comenzar tan rápido. La verdad no esperaba que que esto iba a comenzar tan rápido, la verdad. No, no lo esperaba. Pensé que podía pensar un poco más. Honestamente estoy listo. Estoy listo. Gente, atención. Yo soy pro player de F Night at Freddy, ¿okay? Yo tengo la no hit de Five Night al Freddy. Okay, necesito que ustedes confíen en mí. Okay, no está Boris, no está Boris. Boris. Okay, Boris está cerca. Cuidado, cuidado con Boris. … Hay que estar atento al sonido también. Foxis, Foxis está bien. Foxis está bien. Foxis está bien. Foxis está perfectamente bien. No hay problema. Foxis. Foxis está perfecto. Okay, son las 4 de la mañana, gente. Estamos muy cerca de conseguirlo. Foxis está bien. Ahora necesitamos tener cuidado. Alfredo está en su casa, no es un problema. Okay, tenemos que estar atentos a Bonis, a Chiquis. y a Foxis. Creo que Alfredo no es un problema, ¿no? Alfredo está mega chill. Alfredo es la persona más tranquila de este canal. ¿Escucharon esto? Okay. Boris, Boris se mueve. Boris está enojado. … Foxis dijo, \"Hola\" y me mató. Hay hay una hay una cámara que es Boris se fue. Boris, atención, hemos spoteado a Boris. Okay, Boris está aquí. Okay, no lo olviden. Okay, Screamer, no me importa, no me importa, no me importa. Foxis. Okay. Lo importante creo que es spotear a Foxis y chequear las luces de la izquierda y la derecha. Boris está ahí. Chill, gente. Tranquilos, ¿okay? Tranquilidad. Están muy nerviosos. Okay, Foxis. Eso, eso significa que Boris se movió. Boris se movió. Repito, Boris se movió. Boris me está viendo. Boris cree, Boris piensa que es más inteligente que yo y es verdad. … un pesado, hermano. Qué pesado, Boris, hermano. Boris todo el día en mi oficina, hermano. Parece literalmente mi gato. Mi gato es exactamente igual. Todo el día en mi oficina. Okay. Bien. Bien, no hay Boris por ahora. Perfecto. Foxis, Alfredo. Bien, Alfredo está tranquilo. Chiquis está tranquila. Chequeamos rápido. Escuché algo. No escuché nada. Las voces, las voces de mi cabeza. La esquizofrenia está hablando. Martín, no escuches las voces. Alfredo. Alfredo está chill. Alfredo está mega chill. Okay, gente, son las 3 de la mañana. Alfredo está chill, Foxis está chill, están muy tranquilos. … Le encanta, le encanta mis videos. Le encanta la serie del supermercado. Boris es literalmente todas las personas que quieren que yo haga otra serie del supermercado. Literal, Boris es un Spanish booster normal que quiere más episodios del supermercado, literal. Okay, fácil. Noche tres, gente. Estoy estoy mega motivado, ¿okay? Estoy totalmente, buah, estoy no sé cómo explicarlo mejor. No está chiquis, no está chiquis. Okay. Silencio, hermano. Basta de llamarme, hermano. Estoy en estoy en el medio de algo. Okay. Estoy en el medio de buscar a Chiquis. Okay. Esos fueron pasos. No, Martín, ¿qué … la fiesta, hijos de Hermano Foxis, hermano, ¿por qué se fueron todos al mismo tiempo? Okay, no estaba preparado para esta strat. Definitivamente esta estrategia es muy buena, hermano. Es muy buena. Strat. Mm. La verdad están jugando muy inteligentemente. Yo necesito también jugar más inteligente, más consciente, más comprensible. Tal vez esa es la clave. La clave no es ser inteligente, la clave es ser comprensible. Okay, estamos bien. Yo sé, yo sé que parece que estamos mal, pero en realidad estamos bien. Okay. E pasos, pasos chiquis Boris, pasos. Gente, parece que estamos mal, pero … Fuera, fuera de mi oficina. Okay. Se fue, se fue. Estamos bien. El problema es que no estoy seguro, escucho pasos. El problema es, no estoy seguro si Okay, Alfredo me mira. Alfredo me mira. Alfredo, no, no. Okay. Eh, Boris está ahí. El problema no sé. Qué fácil, qué fácil, qué fácil este juego. Qué fácil. Okay, hay dos problemas. Foxis, hay dos problemas. No sé cómo actúa Alfredo. Okay. No sé cómo actúa Alfredo y no sé cómo actúa Foxy cuando lo evito, ¿no? ¿Cómo actúa Foxy cuando consigo ganar? ¿Vuelve a su casa o no? No lo sé. Okay. Las noches creo que en las 12, la 1 a son chill. Okay. … que soy un no hitter de este juego, hermano. Soy indestructible en el Fif Night Alfredos. Literalmente por ahora creo que nunca perdí, hermano. Me asusté porque levanté la tablet sin querer. Literal me asusté porque no quería levantar la tablet. Okay, ahora atentos a Foxis. Foxis quiere correr. Nosotros no podemos permitir que Foxis corra. Tenemos que tener cuidado con Foxis. Alfredo, hermano, no sé cómo actúa Alfredo, honestamente. No sé cómo es el patrón de Alfredos. Martín en gente, no voy a mentir, tengo un poco de miedo ahora porque tengo que estar atento porque Foxis Bijo de Tá.",
   "gist": "s",
   "status": "ok",
@@ -517449,7 +518161,7 @@
  "YaaYXR1kfQo": {
   "channel": "Spanish Boost Gaming",
   "lang": "es",
-  "checked": "2026-11-27T02:30:39+00:00",
+  "checked": "2026-12-03T17:40:57+00:00",
   "title": "Learn Spanish with ARK 🦖 | Dinosaur Vocabulary | Comprehensible Input",
   "duration": 1950,
   "published": "20250519",
@@ -517467,8 +518179,8 @@
     "Evolved comenzar. Vamos a poner nombre a",
     14,
     25,
-    5.49,
-    37
+    5.65,
+    60
    ],
    [
     "hermano",
@@ -517479,20 +518191,36 @@
     37
    ],
    [
-    "voy",
-    "piel. Perfecto. Voy a romper este",
-    160,
-    172,
-    5.72,
-    19
+    "está",
+    "daño. El el árbol me está haciendo",
+    191,
+    200,
+    5.74,
+    30
+   ],
+   [
+    "puedo",
+    "pregunta. ¿Puedo? Ey, me me están",
+    179,
+    186,
+    5.68,
+    26
    ],
    [
     "quiero",
     "aleatorio porque honestamente no quiero pensar. Pum.",
     45,
     56,
-    5.79,
-    18
+    4.75,
+    29
+   ],
+   [
+    "acaba",
+    "Acaba acaba de hacer caca. Ahora es mía. Hermano, quiero ser",
+    690,
+    703,
+    4.63,
+    7
    ],
    [
     "pico",
@@ -517503,28 +518231,12 @@
     7
    ],
    [
-    "árbol",
-    "árbol. Hermano, es increíble como eh la",
-    166,
-    178,
-    4.58,
+    "miren",
+    "objeto miren, pico. Okay, quiero este",
+    254,
+    265,
+    4.74,
     6
-   ],
-   [
-    "literalmente",
-    "literalmente, eh, este es el el cuerpo",
-    526,
-    537,
-    4.32,
-    6
-   ],
-   [
-    "personaje",
-    "nuestro personaje o superviviente. Cuidado, por",
-    20,
-    32,
-    4.79,
-    5
    ],
    [
     "fibra",
@@ -517535,12 +518247,12 @@
     15
    ],
    [
-    "vallas",
-    "consiguiendo muchas vallas narcótica. Valla",
-    955,
-    966,
-    3.61,
-    10
+    "necesito",
+    "es lo que quiero. Unas Jordan. Necesito",
+    338,
+    346,
+    4.09,
+    13
    ],
    [
     "fabricar",
@@ -517575,6 +518287,14 @@
     12
    ],
    [
+    "dinosaurio",
+    "dinosaurio, pero el destino me obligó el destino me",
+    106,
+    118,
+    3.56,
+    11
+   ],
+   [
     "pum",
     "pensar. Pum. ",
     49,
@@ -517583,20 +518303,20 @@
     8
    ],
    [
-    "dinosaurio",
-    "dinosaurio, pero el destino me obligó el destino me",
-    106,
-    118,
-    3.56,
-    7
-   ],
-   [
     "dodo",
     "fáciles. Un dodo y un listrosaurio. Hermano, qué",
     645,
     660,
     2.58,
-    5
+    6
+   ],
+   [
+    "interrogativo",
+    "interrogativo, interrogativo, eh",
+    1429,
+    1438,
+    2.16,
+    4
    ],
    [
     "eat",
@@ -517613,32 +518333,88 @@
     573,
     2.61,
     3
-   ],
-   [
-    "giga",
-    "giga pero eh minúsculo.",
-    62,
-    73,
-    2.57,
-    3
    ]
   ],
   "kx": [
-   [
-    "puedo",
-    "pregunta. ¿Puedo? Ey, me me están",
-    179,
-    186,
-    5.58,
-    18
-   ],
    [
     "comer",
     "comer. No quería comer esta carne.",
     671,
     679,
     5.09,
+    14
+   ],
+   [
+    "matar",
+    "comodo. Te puedo matar con con mucho",
+    398,
+    407,
+    4.8,
+    13
+   ],
+   [
+    "fuego",
+    "fuego? Equipar",
+    1656,
+    1662,
+    5.02,
     12
+   ],
+   [
+    "agua",
+    "eh esto para tener agua y esto para",
+    316,
+    330,
+    5.49,
+    11
+   ],
+   [
+    "juego",
+    "pero bueno, yo confío en este juego.",
+    95,
+    102,
+    5.38,
+    10
+   ],
+   [
+    "cómo",
+    "importante es cómo puedo craftear en",
+    240,
+    247,
+    5.79,
+    9
+   ],
+   [
+    "árbol",
+    "árbol. Hermano, es increíble como eh la",
+    166,
+    178,
+    4.58,
+    6
+   ],
+   [
+    "literalmente",
+    "literalmente, eh, este es el el cuerpo",
+    526,
+    537,
+    4.32,
+    6
+   ],
+   [
+    "personaje",
+    "nuestro personaje o superviviente. Cuidado, por",
+    20,
+    32,
+    4.79,
+    5
+   ],
+   [
+    "romper",
+    "piel. Perfecto. Voy a romper este",
+    160,
+    172,
+    4.57,
+    5
    ],
    [
     "inteligencia",
@@ -517662,6 +518438,14 @@
     199,
     210,
     4.14,
+    6
+   ],
+   [
+    "gusta",
+    "energía, okay, porque me gusta la",
+    205,
+    211,
+    4.05,
     5
    ],
    [
@@ -517671,6 +518455,30 @@
     39,
     3.82,
     5
+   ],
+   [
+    "tremendas",
+    "crear unas tremendas Jordan. Okay, voy a estar desnudo, pero voy a",
+    913,
+    927,
+    4.19,
+    4
+   ],
+   [
+    "relativo",
+    "pronombre relativo, ¿no? O como una",
+    1312,
+    1323,
+    4.04,
+    4
+   ],
+   [
+    "dragón",
+    "Perfecto, hermano. Un un dragón de",
+    393,
+    402,
+    3.99,
+    4
    ],
    [
     "hacha",
@@ -517689,11 +518497,43 @@
     5
    ],
    [
-    "interrogativo",
-    "interrogativo, interrogativo, eh",
-    1429,
-    1438,
-    2.16,
+    "pronombre",
+    "pronombre relativo, ¿no? O como una",
+    1312,
+    1323,
+    3.17,
+    4
+   ],
+   [
+    "equipar",
+    "equipar. Y ahora, ¿dónde está mi",
+    274,
+    285,
+    3.0,
+    4
+   ],
+   [
+    "épico",
+    "Épico. Tribu de tribu de Martín de Tribu",
+    1598,
+    1615,
+    3.55,
+    3
+   ],
+   [
+    "conjunción",
+    "conjunción, ¿okay? Un pronombre",
+    1320,
+    1331,
+    3.35,
+    3
+   ],
+   [
+    "giga",
+    "giga pero eh minúsculo.",
+    62,
+    73,
+    2.57,
     3
    ],
    [
@@ -517703,9 +518543,41 @@
     946,
     2.97,
     2
+   ],
+   [
+    "sustantiva",
+    "subordinada e sustantiva, ¿no? El relativo introduce una oración relativa,",
+    1383,
+    1396,
+    2.62,
+    2
+   ],
+   [
+    "dársela",
+    "Quiero dársela a mi brother. No, pero no te no te comas la carne.",
+    674,
+    685,
+    2.95,
+    1
+   ],
+   [
+    "puntúen",
+    "Gente, del 1 al 10, por favor, puntúen",
+    928,
+    936,
+    2.78,
+    1
+   ],
+   [
+    "adverbio",
+    "adverbio, exclamativo, interrogativo. También, por ejemplo, qué crack que soy,",
+    1434,
+    1447,
+    2.76,
+    1
    ]
   ],
-  "voc": 0.14113836186950485,
+  "kxv": 2,
   "tx": "Hola a todos amigos de Spanish Boost. Soy Martín y hoy estamos en Ark Survival Evolved comenzar. Vamos a poner nombre a nuestro personaje o superviviente. Cuidado, por supuesto, Martín Crack. va a ser el nombre y vamos a eh crear un personaje aleatorio. Okay, vamos a hacerlo aleatorio porque honestamente no quiero pensar. Pum. hermano, me siento muy representado en este momento. Soy un giga pero eh minúsculo. Ah, no puede ser. Qué horror. Esto va a ser el planeta. Ah, bueno, gente, eh, vamos a comenzar. ¿Qué es eso? Eh, yo yo no estoy muy seguro si los dinosaurios hacían esto en el pasado, … energía. Y vamos a hacer un hacha, por supuesto, hermano. Un hacha, una lanza, eh, un una hoguera, un gorro, unas unas Jordan y listo. Tengo todo lo que necesita un hombre. Okay, ahora la pregunta. importante es cómo puedo craftear en este juego, cómo cómo crafteo cosas, cómo puedo fabricar un objeto miren, pico. Okay, quiero este pico. Tengo un pico o no. Gente, ayuda. Ayúdenme, por favor. Pico, eh, equipar. Y ahora, ¿dónde está mi pico, hermano? Okay, momento Minecraft. Vamos a buscar diamantes. Puedo picar un árbol, hermano. Qué realista. No sé por qué mi personaje está mirando su Apple … Me obligaste, hermano. Creo que me va a matar, eh, la tortuga ninja esta, brother. Me mató Donatelo. Okay, aquí estamos de nuevo, una vez más en Ark Survival. ¿Tengo que recuperar mis puntos o los tengo? Ah, los tengo. Okay, okay. No es necesario recuperar las cosas. Comprendo. Okay, roca. Ahora puedo fabricar un pico. Hermano, este juego. ¿Qué es eso, hermano? Hola, buen día. ¿Qué es esto, hermano? un un lápiz, un lápiz gigante. Hay alguien que estuvo escribiendo, \"Hola, salvaje, macho, un teranodón, mi mi Pokémon favorito. Okay, tengo un tremendo pico. Uy, cuidado. ¿Cómo estás? Parece, … No, yo quiero, hermano, transformé a un Spanish booster en una mochila. Qué extraño. Okay, no, no voy a criticar la lógica de este juego, pero acabo de transformarlo en una mochila increíble. Puedo subir de nivel. Voy a subir eh voy a subir la salud. Yo quiero ser un tanque, brother. Yo quiero ser un tanque. Ey, el el cóndor. E acá hay acá hay enemigos fáciles. Un dodo y un listrosaurio. Hermano, qué feo. Coloca comida para domesticar. Hermano, puedo tener un amigo. ¿Has comido alimentos crudos o podridos? Hermano quería comer. No quería comer esta carne. Quiero dársela a mi brother. … ¿qué quieres, dodo de dodo de hermano, estoy intentando salvar a tu amigo, hermano, la inteligencia artificial, brother, lo maté y dijo, \"No vas a capturarme, voy a entrar en una roca. Inteligencia, hermano, inteligencia artificial. Chat GPT. Esto es el futuro. Esto es la IA. La IA. La IA está avanzando, avanzando muy rápido. Okay. Eh, fabricar. No puedo fabricar nada. Necesito fibra. Necesito fibra. ¿Qué? ¿Qué es fibra? ¿Qué es fibra? ¿Qué qué necesito para para tener fibra? Fibra. Fibra. Todo necesita fibra. Gente, ¿alguien puede explicarme qué es la fibra, por favor? Porque no sé … gente, vamos a comer. No estamos en la posguerra. Podemos comer. Bueno, gente, creo que oficialmente eh nadie puede matarme, ¿verdad? Necesito eh equipar esto, ¿okay? Y ponerle agua. De hecho, vamos a subir el nivel de agua al máximo y vamos a eh beber agua. Necesito agua, gente. ¿Cómo puedo? Okay, es automático, ¿verdad? Eh, clic derecho. Okay, es automático. Perfecto. Tenemos agua, hermano. Cine, literalmente cine. Aprendí que en este juego es posible eh hacer una casa. Entonces vamos a buscar un lugar para hacer una casa. Martín, estás golpeando un árbol y te está haciendo daño. Usa … cerca de de un lugar con recursos. Carne podrida yu. Tirar. Hermano, que soy soy un un repartidor de Amazon, brother. Vamos a eh comer vallas, vallas, vallas, vallas, vallas. Voy a comer literalmente todas las vallas que pueda. Vamos a comer literalmente todas las vallas de este juego. Y vamos a fabricar, atención, vamos a fabricar esto, un una cama para dormir, una hoguera y un cartel y una antorcha, ¿por qué no? No. Y y un libro, un libro para escribir un poco de de gramática. Oh, puedo escribir. Escriba su texto. Okay, gente, vamos a a escribir un poco de gramática. Okay, vamos a … e sustantiva, ¿no? El relativo introduce una oración relativa, la conjunción, una oración sustantiva. Martín me dijo que me suscriba a su Patreon, por ejemplo, ¿no? Y eh la palabra que es la que estamos usando, esta es la que usamos como eh pronombre exclamativo, interrogativo, interrogativo, eh adverbio, exclamativo, interrogativo. También, por ejemplo, qué crack que soy, ¿no? Por ejemplo, eh, ¿qué qué quieres de mí? No, eh, ¿qué vas a hacer hoy? Eh, Martín, olvidaste la tilde. Es verdad, pero no puedo colocar la tilde en mayúscula porque el juego no lo comprende. Entonces, queremos saber … Muslims e do Muslims eat Ramadan? Do Muslims do Muslims eat 30 days? Do Muslims damat 30 days Muslims eat Muslims eatl tribu de Martín crack. Épico. Okay. ¿Cómo puedo? Ups, la rompí. ¿Cómo puedo hacer fuego? Equipar fuego. ¿Qué? Quiero quiero hacer fuego, gente. ¿Cómo puedo hacer fuego? Interactuar con esta hoguera. Quiero hacer fuego, por favor, gente. Creo que creo que eh mi juego eh no funciona, la verdad. Vamos a destruir esta hoguera y vamos a crear una nueva. Okay. Y ahora quiero hacer fuego. Por favor, fuego. Gente, creo que creo que el fuego no funciona en este juego. Bueno, vamos a … hambre y vamos a quemar a este dragón, a nuestro enemigo en señal de victoria, de victoria y de disrespect. Okay, gente, me gustaría eh mirar abajo del agua, porque tal vez abajo del agua hay eh otros dinosaurios que no vimos todavía. Gente, no estoy viendo ningún dinosaurio. No estoy viendo ningún dinosaurio. ¿Qué es eso? Eso es un dinosaurio, gente. Eso es un dinosaurio. Pregunta seria. Ustedes, probablemente ustedes no pueden ver nada, pero les juro que estoy viendo un dinosaurio 100%. Morí. ¿Por qué? ¿Por qué morí? Soy alérgico al agua, hermano. Soy un otaku. ¿Qué pasó? Like para más.",
   "gist": "s",
   "status": "ok",
@@ -518460,7 +519332,7 @@
  "xe57uHOLHR8": {
   "channel": "Spanish Boost Gaming",
   "lang": "es",
-  "checked": "2026-11-27T02:33:13+00:00",
+  "checked": "2026-12-03T17:45:06+00:00",
   "title": "Let's explore outer space🚀 | Spanish Comprehensible input",
   "duration": 3735,
   "published": "20250329",
@@ -518474,6 +519346,30 @@
   "tokens": 4431,
   "kw": [
    [
+    "está",
+    "lleno de combustible y está lista para partir para salir eh todos los sistemas preparados",
+    131,
+    144,
+    5.74,
+    76
+   ],
+   [
+    "vamos",
+    "bueno perfecto nuestra cama eh acá no hay nada vamos a Esto es un ascensor necesita los códigos",
+    238,
+    255,
+    5.65,
+    49
+   ],
+   [
+    "hay",
+    "bueno perfecto nuestra cama eh acá no hay nada vamos a Esto es un ascensor necesita los códigos",
+    238,
+    255,
+    5.58,
+    37
+   ],
+   [
     "hermano",
     "bajar con más delicadeza fácil el dios de las naves hermano eres eh el niño o la niña",
     343,
@@ -518482,36 +519378,20 @@
     36
    ],
    [
-    "vamos",
-    "bueno perfecto nuestra cama eh acá no hay nada vamos a Esto es un ascensor necesita los códigos",
-    238,
-    255,
-    5.49,
-    34
+    "planeta",
+    "en negro y un texto que dice despertarse y podemos ver una nave espacial explotando un planeta y un",
+    61,
+    82,
+    4.74,
+    43
    ],
    [
     "quiero",
     "en la prueba y el error quiero decir que nuestros ancestros sobrevivían a base de alimentos de mala",
     507,
     518,
-    5.79,
-    22
-   ],
-   [
-    "sol",
-    "eh un momento un planeta pasó cerca del sol bueno esto parece el sol y hay otros planetas",
-    286,
-    300,
-    5.09,
-    21
-   ],
-   [
-    "planeta",
-    "en negro y un texto que dice despertarse y podemos ver una nave espacial explotando un planeta y un",
-    61,
-    82,
-    4.74,
-    33
+    4.75,
+    30
    ],
    [
     "nave",
@@ -518519,7 +519399,7 @@
     61,
     82,
     4.39,
-    25
+    26
    ],
    [
     "gravedad",
@@ -518528,14 +519408,6 @@
     698,
     4.24,
     17
-   ],
-   [
-    "cero",
-    "que subir caminando hasta encontrar un giro a la derecha en la cueva con gravedad cero okay cascada",
-    684,
-    698,
-    4.6,
-    12
    ],
    [
     "bro",
@@ -518554,19 +519426,19 @@
     13
    ],
    [
+    "necesito",
+    "uy okay necesito práctica okay necesito necesito práctica básicamente subir bajar uy okay necesito",
+    326,
+    344,
+    4.09,
+    12
+   ],
+   [
     "espacial",
     "en negro y un texto que dice despertarse y podemos ver una nave espacial explotando un planeta y un",
     61,
     82,
     4.17,
-    11
-   ],
-   [
-    "cueva",
-    "que subir caminando hasta encontrar un giro a la derecha en la cueva con gravedad cero okay cascada",
-    684,
-    698,
-    4.15,
     11
    ],
    [
@@ -518583,7 +519455,7 @@
     1799,
     1810,
     3.39,
-    11
+    19
    ],
    [
     "explorador",
@@ -518591,7 +519463,7 @@
     1160,
     1183,
     3.52,
-    10
+    11
    ],
    [
     "pum",
@@ -518626,15 +519498,39 @@
     3
    ],
    [
-    "ciao",
-    "déjenmelo en los comentarios soy Martín y espero que tengan un excelente día ciao ciao",
-    3716,
-    3736,
-    2.87,
+    "propulsora",
+    "espacio qué curioso me acuerdo de la primera vez que te pusiste una mochila propulsora tuvimos",
+    804,
+    816,
+    2.95,
     2
    ]
   ],
   "kx": [
+   [
+    "puedo",
+    "más feo o fea que vi en mi vida un saludo okay estamos aquí uh un haer parece un haer ¿puedo",
+    357,
+    374,
+    5.68,
+    33
+   ],
+   [
+    "nuestra",
+    "bueno perfecto nuestra cama eh acá no hay nada vamos a Esto es un ascensor necesita los códigos",
+    238,
+    255,
+    5.7,
+    23
+   ],
+   [
+    "sol",
+    "eh un momento un planeta pasó cerca del sol bueno esto parece el sol y hay otros planetas",
+    286,
+    300,
+    5.09,
+    21
+   ],
    [
     "espacio",
     "es muy lindo si te gusta el espacio esta serie te va a gustar volar okay esto es",
@@ -518648,8 +519544,24 @@
     "miren uh okay creo que este eh este elemento esta arma detecta las frecuencias y sonidos de",
     726,
     746,
-    5.79,
+    5.01,
+    19
+   ],
+   [
+    "aquí",
+    "ayer cuando te uniste al programa espacial y de repente aquí estás a punto de salir en tu primera",
+    108,
+    120,
+    5.75,
     17
+   ],
+   [
+    "cero",
+    "que subir caminando hasta encontrar un giro a la derecha en la cueva con gravedad cero okay cascada",
+    684,
+    698,
+    4.6,
+    12
    ],
    [
     "lanzamiento",
@@ -518660,12 +519572,44 @@
     12
    ],
    [
-    "supongo",
-    "okay supongo que virtuoso es un vino eh virtuoso es más un reto digestivo que un delicioso vino a",
-    472,
-    486,
-    4.78,
+    "miren",
+    "este es el juego de Spanish Boost literalmente porque hay cohetes volar modelo de Gente miren",
+    272,
+    287,
+    4.74,
+    10
+   ],
+   [
+    "lanzar",
+    "lanzaexploradores eh ¿qué lanzar explorador adiós recuperar oh miren lanzamos un explorador como es",
+    1160,
+    1183,
+    4.25,
     9
+   ],
+   [
+    "subir",
+    "uy okay necesito práctica okay necesito necesito práctica básicamente subir bajar uy okay necesito",
+    326,
+    344,
+    4.71,
+    8
+   ],
+   [
+    "laboratorio",
+    "es supongo que una compañía espacial eh descubrió Hay más texto actualización el laboratorio ultra",
+    3034,
+    3050,
+    4.43,
+    8
+   ],
+   [
+    "cueva",
+    "que subir caminando hasta encontrar un giro a la derecha en la cueva con gravedad cero okay cascada",
+    684,
+    698,
+    4.15,
+    11
    ],
    [
     "oxígeno",
@@ -518676,12 +519620,36 @@
     11
    ],
    [
-    "planetas",
-    "eh un momento un planeta pasó cerca del sol bueno esto parece el sol y hay otros planetas",
-    286,
-    300,
-    3.95,
+    "reparar",
+    "necesita reparaciones okay hay un satélite en la cueva que necesito reparar si quieres hacer una",
+    838,
+    852,
+    3.96,
     10
+   ],
+   [
+    "ceniza",
+    "reloj de arena gemelo brasa gemelo ceniza lumbre estás aquí este es",
+    1799,
+    1810,
+    3.66,
+    10
+   ],
+   [
+    "supongo",
+    "okay supongo que virtuoso es un vino eh virtuoso es más un reto digestivo que un delicioso vino a",
+    472,
+    486,
+    4.02,
+    9
+   ],
+   [
+    "estatua",
+    "¿qué nuevas traes ¿vienes a ver la estatua Nomai nueva eh ¿qué es estatua nueva ¿no te enteraste",
+    1504,
+    1518,
+    4.11,
+    7
    ],
    [
     "épico",
@@ -518692,12 +519660,52 @@
     7
    ],
    [
+    "acercar",
+    "distintos los señaloscopios son geniales equipar vamos a escuch acercar oh okay podemos acercar y",
+    1307,
+    1322,
+    3.56,
+    5
+   ],
+   [
+    "astronauta",
+    "del campamento aparentemente hay un astronauta que se llama Feldespato que está desaparecido",
+    601,
+    613,
+    3.38,
+    5
+   ],
+   [
     "cactus",
     "adiós nave nos vemos gente encontré un cactus tenemos un cactus el cactus no habla",
     2677,
     2693,
     3.37,
     5
+   ],
+   [
+    "complicado",
+    "complicado bro es muy complicado eh eh manejar con gravedad cero okay muy complicado vamos a",
+    933,
+    950,
+    3.26,
+    5
+   ],
+   [
+    "brasa",
+    "reloj de arena gemelo brasa gemelo ceniza lumbre estás aquí este es",
+    1799,
+    1810,
+    3.06,
+    5
+   ],
+   [
+    "ciao",
+    "déjenmelo en los comentarios soy Martín y espero que tengan un excelente día ciao ciao",
+    3716,
+    3736,
+    2.87,
+    2
    ],
    [
     "banjo",
@@ -518708,15 +519716,39 @@
     2
    ],
    [
-    "lanzarlo",
-    "lanzarlo eh en los árboles podemos ver el resto de nuestro planeta este explorador",
-    1198,
-    1215,
-    2.78,
+    "cute",
+    "cute de decir por favor cuando queremos pedir algo a alguien e y lo decimos de forma cute decimos",
+    434,
+    450,
+    2.77,
     2
+   ],
+   [
+    "porfi",
+    "Porfi gente pueden dar like y suscribirse al canal porfi me enteré de que te irás en busca",
+    449,
+    462,
+    2.37,
+    2
+   ],
+   [
+    "asar",
+    "vayas a hacer podemos asar un malvabisco gente ¿ustedes saben qué es un malvabisco",
+    199,
+    211,
+    2.94,
+    1
+   ],
+   [
+    "alineando",
+    "es épico vamos a Puedo usar piloto automático alineando trayectoria de vuelo bro épico o sea",
+    2492,
+    2510,
+    2.93,
+    1
    ]
   ],
-  "voc": 0.14419347478895733,
+  "kxv": 2,
   "tx": "hola a todos amigos de Spanish Busk y bienvenidos a Outer Wilds un juego que jugué en la pandemia aproximadamente en el COVID y nunca terminé nunca lo completé Entonces pensé \"Bro es perfecto para jugar en Spanish Boost y tengo mucha mucha motivación muchas ganas de jugarlo y es básicamente un juego de explorar el universo.\" Bueno vemos una pantalla en negro y un texto que dice despertarse y podemos ver una nave espacial explotando un planeta y un insecto horrible aterrador eh feo que se llama Launa qué bueno verte piloto veo que regresaste de tu noche de prelanzamiento bajo las estrellas … hablan español es muy gracioso porque es una forma tierna una forma cute de decir por favor cuando queremos pedir algo a alguien e y lo decimos de forma cute decimos Porfi gente pueden dar like y suscribirse al canal porfi me enteré de que te irás en busca de aventuras entre las estrellas cuando regreses tú Gosan y yo abriremos una botella de virtuoso okay supongo que virtuoso es un vino eh virtuoso es más un reto digestivo que un delicioso vino a base de savia un estómago de acero es lo que destaca a los lumbreanos camarada lumbrianos supongo que es el nombre de esta especie nuestro estilo … hermano le falta un ojo oye pensé en verte antes del gran lanzamiento te están comiendo los nervios eh bromeas tengo un talento innato para esto soy el dios del espacio qué curioso me acuerdo de la primera vez que te pusiste una mochila propulsora tuvimos que rescatarte del cráter cercano al polo sur escucha hay un satélite que definitivamente no es un simple trozo roto de equipamiento minero instalado en la cueva con gravedad cero que necesita reparaciones okay hay un satélite en la cueva que necesito reparar si quieres hacer una práctica de último minuto baja a la cueva okay vamos a … como es es como un un no sé cómo explicarlo un objeto que toma fotos bro qué bonito okay vamos a lanzarlo eh en los árboles podemos ver el resto de nuestro planeta este explorador está navegando nuestro planeta okay creo que murió vámonos ¿eh el observatorio está ahí tenemos que ir ahí eso es un observatorio gente música música chill para relajarse ¿qué estás viendo Morrena hola astronauta tenemos un clima ideal para tu lanzamiento ¿no crees qué suerte ¿qué estás escuchando estoy usando el señaloscopio para captar sonidos de planetas distantes lejos está configurado en la … piel es rara esta es la primera estatua totalmente intacta que jamás se haya encontrado y teniendo en cuenta su antigüedad está en perfecto estado hermano o sea los nomai son una civilización son una civilización alien hola interesante esta estatua notablemente intacta fue tallada por los nomai fue creada por los nomai una especie ancestral que moraba que vivía en nuestro sistema solar hace miles de años oh my God la estatua nos ofrece el aspecto más detallado que hasta ahora hemos conseguido de los nomai quienes al parecer aparentemente tenían una capa de pelo que los protegía es llamativa … que tenemos que ir por estas escaleras de caracol y hablar con el man que está aquí hola Corné ahí estás recién terminé las observaciones previas al vuelo y las condiciones locales son buenas es hora de tu despegue astronauta Nobel y tú inaugurarás nuestra herramienta de traducción nomi debo decir que me muero de ganas de que la pongamos en práctica o sea yo voy a ser la primera persona en usar el Google Translator nunca en nuestra historia contamos con herramientas tan buenas para desentrañar los misterios de los nomai dime ¿qué planeas hacer una vez que estés en el espacio quiero … abrió los ojos y me miró es verdad cueva de gravedad cero pude reparar otro satélite okay básicamente eh tenemos lo la info las cosas que hicimos en cada planeta ponerse el traje nos ponemos nuestro traje de astronauta ¿eh y creo que no hay nada más gente es el momento gente ver mapa okay el intruso ¿qué es eso un planeta especial tiene una órbita diferente esta es la órbita la órbita de los gemelos la órbita de lumbre el intruso tiene una órbita muy diferente cámara de despegue vista de cabina eh uf estoy nervioso ¿por qué estoy nervioso es un juego no voy a ir al espacio de verdad … ascensor hermano es un ascensor pero no hay nada aquí qué qué extraño todo es muy extraño ¿verdad bueno nuestra nave está en el otro 3 minutos de oxígeno okay gente necesitamos eh ir aquí lo siento vamos por la corriente de aire porque necesitamos ir a a nuestra nave ¿okay porque no tenemos oxígeno básicamente okay estamos en el otro planeta estamos en eh gemelo brasa ¿dónde está mi nave ahí astronave mi nave cuidado cuidado cuidado cuidado okay perfecto gente el dios del gaming subimos por aquí recargamos eh oxígeno reparamos la mochila y salimos okay vamos a investigar este planeta este … fuck es esto hermano ¿qué es esto ah puedo lanzar un explorador para tomar fotos miren hay un camino okay gente recuperar explorador vamos a intentar lanzarlo lejos ¿eh bro bro explorador de bro por favor respeta okay ah miren fotos es una es un museo no sé lo que es pero es una estructura y hay un mensaje ahí okay entiendo y aquí hay un texto también bro esto es una casa me encantaría bajar bro ¿cómo puedo bajar creo que no es posible voy a intentar subir un poco para ver si descubro algo pero creo que no hay nada bueno vamos a seguir con nuestra exploración 3 minutos de oxígeno hermano … ultragenético desde la ciudad sin sol encontré un marcasendas de la ciudad sin sol pero el camino está bloqueado solo es posible acceder al laboratorio ultragenético a través de la ciudad sin sol okay esto es todo lo que encontramos por ahora hermano ¿por qué exploté ¿qué fue eso literalmente ¿qué fue eso pregunta seria gemelos hermano algo explotó y no sé qué pero bueno vamos a seguir con nuestra investigación y y explorando más planetas la pregunta es ¿ustedes quieren más episodios de Otter Wilds o no déjenmelo en los comentarios soy Martín y espero que tengan un excelente día ciao ciao",
   "gist": "s",
   "status": "ok",
@@ -519415,7 +520447,7 @@
  "6zirWZqYiao": {
   "channel": "Spanish Boost Gaming",
   "lang": "es",
-  "checked": "2026-11-27T02:36:58+00:00",
+  "checked": "2026-12-03T17:50:48+00:00",
   "title": "Learn Spanish With: Animal Crossing: New Horizons🍃 | Comprehensible Input Spanish Gameplay",
   "duration": 2804,
   "published": "20241004",
@@ -519433,8 +520465,16 @@
     "Para que sepan, porque voy a hacer",
     199,
     204,
-    5.72,
-    31
+    5.65,
+    59
+   ],
+   [
+    "está",
+    "¿Como está? Es como un triángulo.",
+    368,
+    374,
+    5.74,
+    50
    ],
    [
     "isla",
@@ -519442,31 +520482,209 @@
     49,
     58,
     4.97,
+    37
+   ],
+   [
+    "puedo",
+    "No puedo agarrar las peras. ¿Qué es esto?",
+    869,
+    877,
+    5.68,
+    36
+   ],
+   [
+    "quiero",
+    "Pero yo quiero el hemisferio sur porque vivo",
+    516,
+    521,
+    4.75,
     31
    ],
    [
-    "vamos",
-    "Pero primero vamos a presentarnos. Yo soy Tendo, un empleado de NOOK Inc",
-    63,
-    73,
-    5.49,
-    24
+    "ojos",
+    "Voy a elegir este ojos, gente.",
+    318,
+    325,
+    4.79,
+    12
    ],
    [
-    "tenemos",
-    "tenemos muchas opciones. Tenemos infinitas posibilidades.",
-    269,
-    277,
-    5.55,
-    20
+    "ramas",
+    "Creo que con diez ramas bastará.",
+    1237,
+    1241,
+    4.29,
+    12
    ],
    [
     "miren",
     "Miren mi cara. O mi voz, Gente.",
     859,
     864,
-    4.35,
+    4.74,
     10
+   ],
+   [
+    "gusta",
+    "Este me gusta, Este tiene mucho flow.",
+    311,
+    316,
+    4.05,
+    15
+   ],
+   [
+    "necesitamos",
+    "Ok, Necesitamos diez ramas. Vamos a buscar cinco.",
+    1241,
+    1246,
+    4.09,
+    12
+   ],
+   [
+    "millas",
+    "Con el programa de millas no puedes ganar millas",
+    1872,
+    1878,
+    3.64,
+    12
+   ],
+   [
+    "peras",
+    "No puedo agarrar las peras. ¿Qué es esto?",
+    869,
+    877,
+    3.61,
+    11
+   ],
+   [
+    "escarabajo",
+    "Gente, Miren el tamaño de ese escarabajo",
+    1272,
+    1278,
+    3.14,
+    8
+   ],
+   [
+    "mosquito",
+    "Tengo un mosquito de dengue. Hay",
+    1923,
+    1927,
+    3.42,
+    7
+   ],
+   [
+    "épico",
+    "Épico. No puedo agarrar las peras.",
+    866,
+    873,
+    3.55,
+    6
+   ],
+   [
+    "aplaudan",
+    "Aplaudan, gente. Aplausos.",
+    1419,
+    1425,
+    3.48,
+    5
+   ],
+   [
+    "matracas",
+    "matracas. ¿Como?",
+    902,
+    907,
+    2.55,
+    22
+   ],
+   [
+    "chachi",
+    "Cuando apareció la palabra chachi. Todo el mundo empezó a decirme chachi.",
+    1098,
+    1109,
+    2.49,
+    10
+   ],
+   [
+    "zasca",
+    "Gusto en conocerte. ¡Zasca! Oh, my God.",
+    1088,
+    1093,
+    2.7,
+    8
+   ],
+   [
+    "bayas",
+    "me debes la módica suma de 40.800 bayas.",
+    1853,
+    1859,
+    2.9,
+    3
+   ]
+  ],
+  "kx": [
+   [
+    "decir",
+    "¿Nos podrías decir tu nombre y la fecha de tu cumpleaños, por favor?",
+    166,
+    173,
+    5.78,
+    22
+   ],
+   [
+    "hay",
+    "que hay zonas en ambos hemisferios.",
+    491,
+    495,
+    5.58,
+    18
+   ],
+   [
+    "cosas",
+    "que eres una persona que se toma las cosas en serio.",
+    660,
+    666,
+    5.53,
+    15
+   ],
+   [
+    "aquí",
+    "¿Todo bien aquí, Martín? Como siempre para servirles.",
+    5,
+    13,
+    5.75,
+    14
+   ],
+   [
+    "perfecto",
+    "Perfecto. Tomamos la foto.",
+    393,
+    398,
+    4.91,
+    14
+   ],
+   [
+    "parece",
+    "Parece. No sé.",
+    293,
+    297,
+    4.82,
+    14
+   ],
+   [
+    "desierta",
+    "como una isla desierta. Es una isla sin gente, sin personas.",
+    49,
+    58,
+    4.36,
+    9
+   ],
+   [
+    "listo",
+    "¿Listo? Listo. ¿Por qué?",
+    402,
+    407,
+    4.76,
+    7
    ],
    [
     "tienda",
@@ -519493,120 +520711,6 @@
     7
    ],
    [
-    "millas",
-    "Con el programa de millas no puedes ganar millas",
-    1872,
-    1878,
-    4.19,
-    12
-   ],
-   [
-    "ramas",
-    "Creo que con diez ramas bastará.",
-    1237,
-    1241,
-    4.17,
-    8
-   ],
-   [
-    "hemisferio",
-    "en el hemisferio norte y en el hemisferio sur.",
-    446,
-    451,
-    3.75,
-    8
-   ],
-   [
-    "rata",
-    "Uh, hermano. La amiga rata. Ya estamos todos a ver",
-    889,
-    896,
-    4.07,
-    6
-   ],
-   [
-    "peras",
-    "No puedo agarrar las peras. ¿Qué es esto?",
-    869,
-    877,
-    3.29,
-    9
-   ],
-   [
-    "escarabajo",
-    "Gente, Miren el tamaño de ese escarabajo",
-    1272,
-    1278,
-    3.14,
-    8
-   ],
-   [
-    "épico",
-    "Épico. No puedo agarrar las peras.",
-    866,
-    873,
-    3.55,
-    6
-   ],
-   [
-    "mosquito",
-    "Tengo un mosquito de dengue. Hay",
-    1923,
-    1927,
-    3.42,
-    6
-   ],
-   [
-    "chachi",
-    "Cuando apareció la palabra chachi. Todo el mundo empezó a decirme chachi.",
-    1098,
-    1109,
-    2.49,
-    10
-   ],
-   [
-    "zasca",
-    "Gusto en conocerte. ¡Zasca! Oh, my God.",
-    1088,
-    1093,
-    2.7,
-    8
-   ],
-   [
-    "matraca",
-    "Matraca. Un. Y está Martín.",
-    908,
-    915,
-    2.55,
-    5
-   ],
-   [
-    "desiertas",
-    "No. Y de escapada a islas desiertas",
-    44,
-    50,
-    2.8,
-    3
-   ]
-  ],
-  "kx": [
-   [
-    "quiero",
-    "Pero yo quiero el hemisferio sur porque vivo",
-    516,
-    521,
-    5.79,
-    17
-   ],
-   [
-    "aquí",
-    "¿Todo bien aquí, Martín? Como siempre para servirles.",
-    5,
-    13,
-    5.75,
-    14
-   ],
-   [
     "literalmente",
     "Literalmente. Mis mensajes",
     1108,
@@ -519615,20 +520719,28 @@
     7
    ],
    [
+    "hemisferio",
+    "en el hemisferio norte y en el hemisferio sur.",
+    446,
+    451,
+    3.75,
+    9
+   ],
+   [
+    "rata",
+    "Uh, hermano. La amiga rata. Ya estamos todos a ver",
+    889,
+    896,
+    4.07,
+    8
+   ],
+   [
     "suena",
     "por qué matracas Suena tan gracioso.",
     935,
     940,
-    4.78,
+    4.08,
     6
-   ],
-   [
-    "leña",
-    "de recoger leña y algo para comer.",
-    1195,
-    1199,
-    3.86,
-    5
    ],
    [
     "pescar",
@@ -519636,15 +520748,23 @@
     2025,
     2030,
     3.63,
+    6
+   ],
+   [
+    "colocar",
+    "Voy a colocar mi brazo al lado",
+    280,
+    285,
+    4.14,
     5
    ],
    [
-    "desierta",
-    "como una isla desierta. Es una isla sin gente, sin personas.",
-    49,
-    58,
-    3.26,
-    6
+    "significa",
+    "un saco de dormir significa que para ti es muy importante la comodidad",
+    643,
+    652,
+    3.93,
+    5
    ],
    [
     "dengue",
@@ -519655,11 +520775,51 @@
     5
    ],
    [
-    "aplaudan",
-    "Aplaudan, gente. Aplausos.",
-    1419,
-    1425,
-    2.75,
+    "escapada",
+    "No. Y de escapada a islas desiertas",
+    44,
+    50,
+    3.15,
+    5
+   ],
+   [
+    "polilla",
+    "Atrapé una polilla. Pues mira qué maravilla, gente en este juego vamos a aprender a rimar.",
+    2273,
+    2283,
+    3.05,
+    5
+   ],
+   [
+    "encanta",
+    "Me encanta como hablan. Hablar.",
+    228,
+    235,
+    3.44,
+    4
+   ],
+   [
+    "salvavidas",
+    "Tiene una tienda salvavidas. Horno para ahumados.",
+    2069,
+    2076,
+    3.35,
+    4
+   ],
+   [
+    "preocupes",
+    "No te preocupes. Tómate todo el tiempo que necesites.",
+    247,
+    254,
+    3.49,
+    3
+   ],
+   [
+    "drogado",
+    "Estoy totalmente drogado. Leña.",
+    1257,
+    1262,
+    2.5,
     3
    ],
    [
@@ -519669,9 +520829,41 @@
     1792,
     2.89,
     2
+   ],
+   [
+    "catre",
+    "Es un catre de campaña. Supongo que no.",
+    1639,
+    1646,
+    2.74,
+    2
+   ],
+   [
+    "glúteos",
+    "Me salvaste los glúteos, gente.",
+    1136,
+    1142,
+    2.38,
+    2
+   ],
+   [
+    "laicismo",
+    "El otro escarabajo, la almeja, el laicismo,",
+    2476,
+    2481,
+    2.96,
+    1
+   ],
+   [
+    "ponlo",
+    "No es muy agradable dormir en el suelo, así que ponlo en tu tienda. Sí.",
+    1654,
+    1660,
+    2.94,
+    1
    ]
   ],
-  "voc": 0.10965250965250965,
+  "kxv": 2,
   "tx": "Hola a todos amigos de Spanish Boost. ¿Cómo están? ¿Todo bien aquí, Martín? Como siempre para servirles. Y hoy estamos en Animal Crossing. Nuevos Horizontes. Estoy hablando con dos ratas. Ok. Y Tendo me dice Es un honor ser los primeros en felicitarte por tu decisión de embarcarte en esta aventura tan hermosa como. Gracias por considerar el paquete. No. Y de escapada a islas desiertas como una isla desierta. Es una isla sin gente, sin personas. Te esperan muchas sorpresas. Pero primero vamos a presentarnos. Yo soy Tendo, un empleado de NOOK Inc para fundar. Y yo soy Nendo. Ok Tendo y Nendo o … linda. Ojos de anime. Ojos. Ojos de adicto a la metanfetamina. Ok, definitivamente estos son mis ojos. Ojos de adicto a los estupefacientes. Nariz, gente. ¿Cómo es mi nariz? ¿Como está? Es como un triángulo. No tengo nariz triangular. ¿Verdad? Y mi boca está o está o está. Me gusta. Está. No. Y yo no tengo esto. Perfecto. Tomamos la foto. Podrás cambiar tu aspecto más adelante. Ok. ¿Listo? Listo. ¿Por qué? ¿Por qué aplauden así? Qué raro. Ahora añadiremos tu foto al registro. Ya podemos empezar a hablar sobre tu nuevo hogar. Qué emocionante. Estamos muy orgullosos de todo el trabajo que … que para ti es muy importante la comodidad y no quieres renunciar a ella. Una linterna significa que eres una persona que se toma las cosas en serio. Inteligente que piensa en sobrevivir y en lo que sería más útil para sobrevivir. Algo de comida es. Significa que quieres estar seguro. Quieres ir por las cosas seguras. La comida es difícil de conseguir. Entonces significa que eres una persona que quiere siempre jugar seguro y algo para entretenerte. Significa que la parte psicológica es muy importante para ti. Yo voy a elegir comida porque tengo hambre. Qué interesante. Ah, perdona. … y fundador de la empresa No Inc. Si alguien que hoy comienzan una nueva vida en esta maravillosa isla. Felicitaciones. Ok, Una disculpa. No vas a poder instalar la tienda de campaña si no la tienes. Pídele una a Tendo o a Nendo a quien le pido. Le voy a pedir a este porque tiene una red flag como yo. Aquí tienes Martin. Tu propia tienda de campaña. Como. Cuando encuentres un buen lugar, oprime X. Aquí tienes un mapa de la isla. Un poco más. Gracias. Rata. Gente, tenemos que elegir el lugar perfecto para instalar nuestra casa. Gente. ¿Qué tal acá? Acá tenemos un río. Tenemos la playa. … una en el suelo, oprime el cuadrado. Estoy totalmente drogado. Leña. ¿Tenemos que buscar leña o estas ramas? La leña funciona. Sirve para hacer fuego. Gente, Miren el tamaño de ese escarabajo y de esa cosa. ¡Gente, qué miedo! No quiero vivir en esta isla. No. Ok, Necesito una más. Una leña más. ¿Qué estás pensando? Gente, miren, están todos trabajando. Y el estúpido de Tendo está pensando. ¿En qué estás pensando? Para de pensar y trabaja como todos. Miralo a matracas como Barre y Tom. No, no hace nada. Miren, este bastardo no hace nada a Dios. Me voy a drogar. Veo que encontraste todas … creo. No, No aplaudan. Qué reacción tan positiva. Me parece que aplaudieron todos. Sí, sí. Vamos a quedarnos con Chachi. Perfecto. Genial. Está de lujo. Es el más pro espléndido. Entonces, a partir de ahora, esta isla se llamará Chachi. Es la C World. La C palabra. ¿Podrías decir algunas palabras a los vecinos? Es un honor. Algunas palabras. Me esforzaré. Algunas palabras. Cuando literalmente dije. Oh, gente. Momento Daiquiri. Brindemos por Chachi y por la felicidad de sus residentes. Salud. Wow. Épico. Oh, miren, Matracas Está tocando la pandereta. El alegre que no sé. Este ambiente me … te la cobraría, pero como acabas de llegar, me voy a hacer de la vista gorda. O sea que va a ignorar y no, no nos va a cobrar el teléfono. No tenemos que pagarlo. ¡Ay! ¿Qué es esto de los papeles de divorcio de mis padres? Aquí tienes tu factura con los gastos del paquete de escapada. Un boleto de avión, alojamiento, honorarios, impuestos y el núcleo fono. Hijo de puta. En total, me debes la módica suma de 40.800 bayas. Gente, llevo 40 minutos jugando y ya tengo una hipoteca en 40 minutos. Ya le debo dinero a este hombre. Con el programa de millas no puedes ganar millas simplemente … no necesites, incluyendo las cosas que encuentres por like. Se me había olvidado explicarte para qué sirve esa caja de ahí. Es un depósito de reciclaje. Si ves algo que te interesa, puedes recogerlo y llevártelo a casa. Épico. Mío, mío, mío. Perfecto. Porque veo que te has fijado en mi mesa de taller. ¿Sí? Sí, Mi curso de taller. Los participantes fabrican sus propias herramientas y luego se las pueden quedar también les enseño unos cuantos proyectos. ¿Quieres inscribirte? Hombre, Literalmente tiene un ecosistema perfecto. Vamos a fabricar una caña de pescar con materiales que se pueden … mariposa. Ok, voy a chequear. Tengo un regalo de agradecimiento para ti. Te lo daría, pero no tienes ni un mísero espacio en tus bolsillos. No te preocupes. Te mando tu regalo a tu casa. Y ya no te olvides de revisar tu buzón. Gracias. Perdón. Momento. Escarabajo. Gente. ¿Pueden pronunciar la palabra escarabajo? Un escarabajo astado japonés. Lo trataré como a un marqués. Bueno, tenemos que ir, gente. Otro más. Voy a cambiar esto un segundo. Necesitamos dejar cosas. Por ejemplo, dejar aquí, colocar la radio. Colocar. No, no quiero vender algo. ¿Qué te gustaría vender? Quiero vender el … millas. Nuevo sobrenombre. Introvertido. Ese soy yo. Gente, tenemos un correo. No hay ida. Regalo Tomar regalo. Que es para sol Hoja. No. Caja de cartón. Ah, Es literalmente una caja de cartón. Perfecto. Me encanta. Gente salva vidas. Ok, vamos a colocar el salvavidas Perfecto. Con esto vamos a estar protegidos. Bueno, gente, creo que hicimos demasiado por el episodio de hoy. Espero que les haya gustado. No sé si vamos a hacer una serie o no, pero quería jugar a este juego porque muchos me lo pidieron, así que espero que tengan un hermoso día y nos vemos en el siguiente video. ¡Chao, chao!",
   "gist": "s",
   "status": "ok",
@@ -519680,7 +520872,7 @@
  "748mfVh3hlU": {
   "channel": "Spanish Boost Gaming",
   "lang": "es",
-  "checked": "2026-11-27T02:37:02+00:00",
+  "checked": "2026-12-03T17:50:52+00:00",
   "title": "Learn Spanish With: Fall Guys 👑 | Comprehensible Input Spanish Gameplay",
   "duration": 1636,
   "published": "20240928",
@@ -519698,16 +520890,16 @@
     "Hoy vamos a jugar a los frijoles",
     12,
     18,
-    5.49,
-    29
+    5.65,
+    42
    ],
    [
-    "tenemos",
-    "es una carrera donde tenemos que esquivar obstáculos.",
-    270,
-    276,
-    5.55,
-    20
+    "está",
+    "Este todavía está intentando pasar esta parte.",
+    241,
+    248,
+    5.74,
+    26
    ],
    [
     "ganar",
@@ -519715,7 +520907,7 @@
     145,
     151,
     5.09,
-    17
+    25
    ],
    [
     "jugar",
@@ -519723,7 +520915,23 @@
     12,
     18,
     5.05,
-    16
+    21
+   ],
+   [
+    "quería",
+    "No quería hacer eso. Intenté.",
+    390,
+    396,
+    4.75,
+    10
+   ],
+   [
+    "intentar",
+    "Vamos a intentar matar a él.",
+    541,
+    545,
+    4.68,
+    9
    ],
    [
     "gato",
@@ -519734,28 +520942,20 @@
     9
    ],
    [
-    "estrategia",
-    "Ok, vamos a probar otra estrategia.",
-    160,
-    164,
-    4.7,
-    6
+    "correr",
+    "que puede correr, saltar y agarrar.",
+    99,
+    105,
+    4.6,
+    9
    ],
    [
-    "intentar",
-    "Vamos a intentar matar a él.",
-    541,
-    545,
-    4.68,
-    6
-   ],
-   [
-    "víctima",
-    "Vamos a buscar otra víctima. Vamos a intentar matar a él.",
-    538,
-    545,
-    4.64,
-    6
+    "saltamos",
+    "Saltamos épicamente saltamos otra vez. Gente.",
+    199,
+    208,
+    4.07,
+    12
    ],
    [
     "cubo",
@@ -519763,7 +520963,7 @@
     1096,
     1102,
     3.77,
-    9
+    10
    ],
    [
     "hot",
@@ -519774,20 +520974,12 @@
     7
    ],
    [
-    "obstáculos",
-    "Una carrera de obstáculos. Ok, pero hay otros minijuegos.",
-    117,
-    125,
-    4.14,
-    4
-   ],
-   [
-    "videojuego",
-    "Soy experto en este videojuego. Tengo un total de cero partidas.",
-    300,
-    309,
-    3.76,
-    4
+    "agarrar",
+    "Sé que puedes agarrar personas y listo.",
+    75,
+    82,
+    3.97,
+    6
    ],
    [
     "dog",
@@ -519798,12 +520990,12 @@
     9
    ],
    [
-    "subimos",
-    "Ahora subimos estas escaleras a toda velocidad.",
-    938,
-    943,
-    3.55,
-    4
+    "esquivamos",
+    "Una persona va esquivamos. Ok. Me golpea una bola gigante.",
+    194,
+    200,
+    3.39,
+    7
    ],
    [
     "fall",
@@ -519822,12 +521014,12 @@
     3
    ],
    [
-    "saltamos",
-    "Saltamos épicamente saltamos otra vez. Gente.",
-    199,
-    208,
-    2.77,
-    10
+    "rebotamos",
+    "Rebotamos. Gente, a correr.",
+    421,
+    426,
+    2.85,
+    9
    ],
    [
     "minijuego",
@@ -519835,26 +521027,58 @@
     113,
     121,
     2.35,
-    7
+    9
    ],
    [
-    "clasificamos",
-    "Ok, Clasificamos. Uf, qué intenso.",
-    222,
-    232,
-    2.53,
-    4
+    "rodillo",
+    "Subimos el rodillo, subimos el otro rodillo.",
+    967,
+    971,
+    2.95,
+    2
    ],
    [
-    "agarramos",
-    "Agarramos a esta persona. Esa es la estrategia.",
-    695,
-    702,
-    2.99,
+    "drogado",
+    "Este está súper drogado. Este no sabe.",
+    1027,
+    1032,
+    2.5,
     2
    ]
   ],
   "kx": [
+   [
+    "hay",
+    "Ok, pero hay otros minijuegos. Hay un minijuego de recolectar cosas,",
+    120,
+    131,
+    5.58,
+    19
+   ],
+   [
+    "creo",
+    "Creo que es la primera vez",
+    55,
+    59,
+    5.01,
+    19
+   ],
+   [
+    "puedo",
+    "Puedo ver la meta. Una persona va esquivamos.",
+    192,
+    198,
+    5.68,
+    18
+   ],
+   [
+    "matar",
+    "Vamos a intentar matar a él.",
+    541,
+    545,
+    4.8,
+    18
+   ],
    [
     "aquí",
     "¿Todo bien aquí, Martín? Como siempre, para servirles.",
@@ -519872,6 +521096,46 @@
     14
    ],
    [
+    "víctima",
+    "Vamos a buscar otra víctima. Vamos a intentar matar a él.",
+    538,
+    545,
+    4.64,
+    7
+   ],
+   [
+    "estrategia",
+    "Ok, vamos a probar otra estrategia.",
+    160,
+    164,
+    4.7,
+    6
+   ],
+   [
+    "caen",
+    "que caen: el fall guys. ¿Y por qué voy a jugar al Fall Guys?",
+    17,
+    30,
+    4.72,
+    5
+   ],
+   [
+    "subimos",
+    "Ahora subimos estas escaleras a toda velocidad.",
+    938,
+    943,
+    4.71,
+    5
+   ],
+   [
+    "partida",
+    "En mi primer partida. Ok, Hay gente que está clasificada ya.",
+    444,
+    451,
+    4.49,
+    5
+   ],
+   [
     "ronda",
     "Gente, estamos en la ronda final.",
     483,
@@ -519880,11 +521144,43 @@
     5
    ],
    [
-    "malas",
-    "Ok, Tenemos que ser malas personas. ¿Ok?",
-    706,
-    712,
-    4.63,
+    "clasificamos",
+    "Ok, Clasificamos. Uf, qué intenso.",
+    222,
+    232,
+    3.79,
+    6
+   ],
+   [
+    "gustó",
+    "Si me gustó el mapa o no.",
+    232,
+    236,
+    4.05,
+    4
+   ],
+   [
+    "cuadrado",
+    "Otro cuadrado. Lo agarramos.",
+    1094,
+    1097,
+    4.0,
+    4
+   ],
+   [
+    "obstáculos",
+    "Una carrera de obstáculos. Ok, pero hay otros minijuegos.",
+    117,
+    125,
+    3.93,
+    4
+   ],
+   [
+    "videojuego",
+    "Soy experto en este videojuego. Tengo un total de cero partidas.",
+    300,
+    309,
+    3.76,
     4
    ],
    [
@@ -519896,47 +521192,103 @@
     3
    ],
    [
-    "cuadrado",
-    "Otro cuadrado. Lo agarramos.",
-    1094,
-    1097,
-    4.0,
-    3
-   ],
-   [
-    "matamos",
-    "Ok, Matamos a uno perfecto. Vamos a buscar otra víctima.",
-    533,
-    542,
-    3.3,
-    3
-   ],
-   [
-    "corremos",
-    "Corremos. Ok, Ok. No quería hacer eso.",
-    388,
-    394,
-    3.17,
-    3
-   ],
-   [
-    "rodillo",
-    "Subimos el rodillo, subimos el otro rodillo.",
-    967,
-    971,
-    2.95,
+    "chao",
+    "Chao. Chao.",
+    1624,
+    1626,
+    3.55,
     2
    ],
    [
-    "minijuegos",
-    "Y tu objetivo es completar pequeños minijuegos como este.",
-    105,
-    113,
-    2.49,
+    "épico",
+    "Rebotamos. Épico. Ahora subimos estas escaleras a toda velocidad.",
+    936,
+    943,
+    3.55,
     2
+   ],
+   [
+    "aborten",
+    "Gente, aborten. Aborten.",
+    776,
+    781,
+    3.48,
+    2
+   ],
+   [
+    "arrepiento",
+    "Pero no me arrepiento. No me arrepiento de nada.",
+    839,
+    846,
+    3.41,
+    2
+   ],
+   [
+    "let's",
+    "Ok, gente, Let's go. Vamos, Saltamos.",
+    1368,
+    1378,
+    3.28,
+    2
+   ],
+   [
+    "player",
+    "pero creo que soy un pro player.",
+    321,
+    325,
+    3.28,
+    2
+   ],
+   [
+    "slime",
+    "Hay que estar lejos del slime.",
+    1150,
+    1154,
+    2.22,
+    2
+   ],
+   [
+    "frijol",
+    "Eres un frijol con manos",
+    95,
+    100,
+    2.19,
+    2
+   ],
+   [
+    "aerodeslizador",
+    "No te caigas del aerodeslizador y sobrevive hasta el final.",
+    847,
+    854,
+    2.04,
+    2
+   ],
+   [
+    "alardear",
+    "¿Eh? Bueno, no es por alardear.",
+    1352,
+    1358,
+    2.94,
+    1
+   ],
+   [
+    "sorpresivo",
+    "bastante sorpresivo. ¿No? ¿Gente, ustedes creen que puedo ganar",
+    661,
+    672,
+    2.91,
+    1
+   ],
+   [
+    "egocéntrico",
+    "Bueno, por ser egocéntrico. Pero creo que soy bueno en las carreras.",
+    1360,
+    1369,
+    2.88,
+    1
    ]
   ],
-  "voc": 0.11313131313131314,
+  "kxv": 2,
   "tx": "Hola a todos, amigos de Spanish Boost. ¿Cómo están? ¿Todo bien aquí, Martín? Como siempre, para servirles. Hoy vamos a jugar a los frijoles que caen: el fall guys. ¿Y por qué voy a jugar al Fall Guys? Es una historia interesante. Una persona en los comentarios del video de Last of Us dijo Martín. ¿Puedes jugar Fall? Y yo dije Ok, me convenciste. Y aquí estamos jugando al Falcao. Creo que es la primera vez que juego al Fall Gays en mi vida, la verdad. En realidad lo jugué cuando salió el primer día y creo que nunca lo volví a jugar. Sé que puedes agarrar personas y listo. Eso es todo lo que sé. … Como les dije. Ok, Ok, gente. Perfecto. Y ahora les dije que es la primera vez que juego en mucho tiempo. Ok, gente, sigamos con nuestro camino. Puedo ver la meta. Una persona va esquivamos. Ok. Me golpea una bola gigante. Saltamos épicamente saltamos otra vez. Gente. Ok, perfecto. Hay un Sonic. Hay cuatro ojos. La gente ganamos. Ok, Clasificamos. Uf, qué intenso. Ah. ¿Puedo votar? Si me gustó el mapa o no. No me gustó. Fue una mierda. Este todavía está intentando pasar esta parte. Pobre, Lo logró. Oh, que lástima. Claramente, ese no era el más inteligente de su familia. Segundo mapa con mi … y dale dos vueltas al circuito. Dos vueltas, hermano. Qué complicado. Ok, gente. Momento, Trigger. Ok, momento, momento. Pro Player. ¿Están listos? Analizamos la pista, analizamos el mapa. Ok, Saludamos. Saludamos. A. No puedo parar de rebotar gente. Velocidad al máximo. Saltamos. Esquivamos. Nos aplastan. Saltamos otra vez. Corremos. Ok, Ok. No quería hacer eso. Intenté. No estafa. Oh, mira esto. Ok, gente, esquivamos absolutamente todo y seguimos con nuestro camino. Vuelta completada. Perfecto. Esquivamos. Vamos a ir por arriba esta vez saltamos. Rebotamos. Gente, a correr. ¡Por … Ok, hay que evitar caer. Vamos a romper todos los hielos. ¿Ok? Mi plan es romper todos los hielos posibles para que el resto caiga. ¿Ok? Mi objetivo es que las otras personas pierdan. Ok, Matamos a uno perfecto. Vamos a buscar otra víctima. Vamos a intentar matar a él. Gente, eso es jugar sucio. Lo sé, pero nuestra sobrevivencia es más importante. Vamos a intentar matar a este hombre. No quiere. No quiere morir. Sonic, Soy un fan. Ven. ¿Ok? Estás muerto. ¿Ok? No, no está muerto. Nosotros estamos. ¡Sonic Uf! Gente, cuidado gente, no mueran, estén conmigo, No mueran, resistan. Ok. Todo está … al lado nuestro. Gente, confíen en mí. Yo ya soy un profesional. Ya sé absolutamente todo lo que hay que hacer. Esperamos. Agarramos a esta persona. Esa es la estrategia. Tenemos que jugar como unos absolutos bastardos. Ok, Tenemos que ser malas personas. ¿Ok? Tenemos que hacer cosas que no le gustarían a tu madre. Ok, Nuestro objetivo es matar a este hombre. No es capaz. ¡Cobarde! Ven aquí. ¡No, No! Ok, gente, eso. Eso se llama karma. Ok, Eso es el karma. ¿Pero saben qué? Yo no creo en el karma. Voy a esperar gente para matarla. Ok, gente. Nuestro objetivo es matar a. Bueno, él se … Casi pierdo por ser mala persona. Pero no me arrepiento. No me arrepiento de nada. Siguiente minijuego. No te caigas del aerodeslizador y sobrevive hasta el final. Ok. Es un minijuego de sobrevivir. De supervivencia. Ok. Gente, tenemos dos opciones. Intentar ganar o intentar que el resto no gane. Ok, tenemos que aparentemente esquivar y no malditos y correr rápido. Ok, vamos a intentar agarrar gente. Ok. ¡Oh! Oh, no. Gente, nos caímos del aerodeslizador. Somos literalmente muy malos. Bueno, gente. Round tres. Tenemos otra carrera. Somos excelentes en las carreras. Esto va a ser fácil. … que. Creo que estás un poco lejos. Creo que. Creo que deberías dedicarte a jugar a otro juego. La verdad. Tira un emoticono. Este. Esta. Este está súper drogado. Este no sabe. No sabe lo que está pasando. Está más drogado que mi personaje de Skyrim. Gente, poner los huevos en bloques y pelotas de basket en la zona correcta para marcar puntos. Ok, gente. Este es un juego de puntos. Ok. Minijuego de hacer puntos. Vamos a ganar. Ok, gente, agarro un huevo. La pregunta es. ¿Dónde van los huevos? Aquí. No entiendo. Ah, ahora entiendo. Ahora entiendo. Ok, Ok, Ok, Ok. Las. Los cuadrados van aquí. … sé. No entiendo nada. ¿Necesito una demostración de lo que va a pasar o qué? Y literalmente chupan plataformas. Oh, oh, nah. Somos excelentes gente. Somos buenísimos. Ok, ok, Ok, Ok. Estamos en la final. Gente, Tercera ronda, Segunda final. Hay que estar en la plataforma y evitar el slime. Ok. Otro juego de supervivencia. Atención, gente. Momento final. ¿Qué? ¿Qué pasa? Oh, gente. ¿Qué? ¡Oh! ¿What? No sabía que no podía tocar eso, bro. Qué estafa. Este es el peor videojuego de la historia. Estoy muy enojado. ¿Por qué nadie me lo dijo? ¿Por qué nadie me dijo que no podía tocar esa cosa? … Bueno, no es por alardear. No es por creerme. Bueno, por ser egocéntrico. Pero creo que soy bueno en las carreras. Ok, gente, Let's go. Vamos, Saltamos. Vamos a usar este trampolín. No. Eso fue mi culpa. Por confiar gente. Estamos con el malo de los Increíbles. ¿Cómo se llama? Roberto. No me acuerdo su nombre. Ok, gente, traigan. Ok, Impulso. Perfecto. Ok, Ok, Ok, Ok, Ok, Ok. Gente, Gente. Clasificados. Segundos. Creo que no estamos tan mal. Gente, miren a la salchicha. Miren al hot dog. Vamos, Tú puedes. Tú puedes. Hot dog. Ok, gente, esa va a ser nuestra próxima víctima. Vamos a ir … Ok, gente. ¿Moraleja? Moraleja de la historia. No hay que ser malas personas. Ok, esa es la moraleja. ¿No sean malas personas, Ok? O van a perder. Vamos, gato. Tú puedes. Vamos, gato. Gente, estamos todos apoyando al gato. ¡No! Vamos, gato. Hermano, esto es un caos. No gato. Por favor, que no gane el hermano. Que gane cualquier persona menos. Y por qué siempre todo lo que no quiero que pase pasa. Ah, odio este videojuego. La verdad, odio este videojuego. Así que vamos a terminar el episodio aquí, gente, espero que les haya gustado. Soy Martin y nos vemos en el próximo episodio. Chao. Chao.",
   "gist": "s",
   "status": "ok",

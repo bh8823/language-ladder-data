@@ -502977,7 +502977,7 @@
  "OVz12WyIMsI": {
   "channel": "Spanish Boost Gaming",
   "lang": "es",
-  "checked": "2026-11-27T02:34:30+00:00",
+  "checked": "2026-12-03T17:47:06+00:00",
   "title": "The Binding of Isaac😭| Comprehensible Input Spanish Gameplay",
   "duration": 3332,
   "published": "20241117",
@@ -502991,6 +502991,14 @@
   "tokens": 4368,
   "kw": [
    [
+    "vamos",
+    "Vamos a jugar a este juego",
+    15,
+    19,
+    5.65,
+    69
+   ],
+   [
     "bueno",
     "Por si no lo conocen, bueno,",
     46,
@@ -502999,28 +503007,20 @@
     57
    ],
    [
-    "vamos",
-    "Vamos a jugar a este juego",
-    15,
-    19,
-    5.49,
-    42
+    "podemos",
+    "Solo podemos tener un objeto activo.",
+    237,
+    242,
+    5.68,
+    54
    ],
    [
-    "tenemos",
-    "tenemos que ser pros. Ok, básicamente.",
-    320,
-    325,
-    5.55,
-    26
-   ],
-   [
-    "voy",
-    "Y mientras juego, voy a explicar",
-    38,
-    43,
-    5.72,
-    21
+    "hay",
+    "Pero yo no sé que hay adentro.",
+    101,
+    105,
+    5.58,
+    45
    ],
    [
     "objeto",
@@ -503028,15 +503028,15 @@
     105,
     110,
     4.77,
-    74
+    120
    ],
    [
-    "objetos",
-    "Los objetos que vamos a obtener, las recompensas.",
-    87,
-    94,
-    4.58,
-    46
+    "habitación",
+    "Como esta habitación. Esta habitación matando enemigos.",
+    63,
+    70,
+    4.67,
+    38
    ],
    [
     "básicamente",
@@ -503047,12 +503047,12 @@
     30
    ],
    [
-    "habitación",
-    "Como esta habitación. Esta habitación matando enemigos.",
-    63,
-    70,
-    4.67,
-    29
+    "miren",
+    "Miren, no hay nada acá, pero con la llave roja.",
+    182,
+    189,
+    4.74,
+    25
    ],
    [
     "agarrar",
@@ -503060,31 +503060,31 @@
     743,
     748,
     3.97,
+    23
+   ],
+   [
+    "disparamos",
+    "disparamos una, una jeringa, una vacuna de eutanasia",
+    1994,
+    2002,
+    4.02,
+    11
+   ],
+   [
+    "probabilidad",
+    "El pacto con el diablo tiene una probabilidad.",
+    1050,
+    1056,
+    4.12,
     10
-   ],
-   [
-    "habitaciones",
-    "por diferentes habitaciones. Como esta habitación.",
-    60,
-    67,
-    4.15,
-    9
-   ],
-   [
-    "tenés",
-    "únicas que tenés que aprender. A veces es mejor usar un objeto.",
-    457,
-    465,
-    4.14,
-    9
    ],
    [
     "disparos",
     "Ahora nuestros disparos hacen más daño. Ok,",
     365,
     373,
-    4.1,
-    9
+    4.05,
+    10
    ],
    [
     "boss",
@@ -503095,20 +503095,12 @@
     16
    ],
    [
-    "matamos",
-    "Entonces cuando matamos salvos, Vamos a evitar que muera",
-    618,
-    626,
-    3.3,
-    10
-   ],
-   [
     "cofre",
     "Hay un cofre que tiene un objeto.",
     105,
     110,
     3.3,
-    9
+    12
    ],
    [
     "run",
@@ -503119,45 +503111,69 @@
     6
    ],
    [
-    "agarrarlo",
-    "Pero volvemos a agarrarlo. Y este objeto",
-    761,
-    767,
-    2.86,
-    6
-   ],
-   [
-    "soltamos",
-    "básicamente la soltamos. Cuando usamos la activa, soltamos la activa.",
-    532,
-    541,
-    2.63,
+    "random",
+    "En este juego todo es random.",
+    79,
+    84,
+    3.57,
     4
    ],
    [
-    "transformamos",
-    "Nos transformamos en un ratón de biblioteca.",
-    1142,
-    1148,
-    2.49,
-    4
-   ],
-   [
-    "cofres",
-    "que aparecen más cofres, pero aparecen menos llaves.",
-    118,
-    125,
-    2.85,
+    "siameses",
+    "Nos va a dar la transformación de siameses.",
+    2182,
+    2187,
+    2.35,
     3
+   ],
+   [
+    "jeringa",
+    "una jeringa, una vacuna de eutanasia",
+    1997,
+    2002,
+    2.98,
+    2
+   ],
+   [
+    "runa",
+    "Ok, alma de Eden, esta runa",
+    3110,
+    3115,
+    2.89,
+    2
    ]
   ],
   "kx": [
+   [
+    "está",
+    "no está mal. Este objeto lo que hace es reemplazar dos corazones rojos",
+    766,
+    775,
+    5.74,
+    43
+   ],
+   [
+    "corazones",
+    "Ok, corazones. Esto es un trinket.",
+    501,
+    508,
+    5.2,
+    27
+   ],
    [
     "juego",
     "Vamos a jugar a este juego",
     15,
     19,
     5.38,
+    20
+   ],
+   [
+    "matamos",
+    "Entonces cuando matamos salvos, Vamos a evitar que muera",
+    618,
+    626,
+    4.8,
     20
    ],
    [
@@ -503169,43 +503185,115 @@
     19
    ],
    [
-    "miren",
-    "Miren, no hay nada acá, pero con la llave roja.",
-    182,
-    189,
-    4.35,
+    "cambiar",
+    "Este objeto lo que hace es cambiar el objeto",
+    156,
+    163,
+    5.11,
+    19
+   ],
+   [
+    "activo",
+    "mi objeto activo. En Issac existen objetos activos",
+    130,
+    138,
+    4.54,
     25
    ],
    [
-    "corazones",
-    "Ok, corazones. Esto es un trinket.",
-    501,
-    508,
-    4.27,
-    17
+    "pacto",
+    "Esto es un pacto con el diablo. Ok.",
+    716,
+    723,
+    4.39,
+    16
    ],
    [
-    "probabilidad",
-    "El pacto con el diablo tiene una probabilidad.",
-    1050,
-    1056,
-    4.12,
-    8
+    "literalmente",
+    "Literalmente es un objeto activo. ¿Qué pasa?",
+    232,
+    238,
+    4.32,
+    16
    ],
    [
-    "rojos",
-    "Este objeto lo que hace es reemplazar dos corazones rojos",
-    767,
-    775,
-    4.19,
+    "piso",
+    "Hay dos por cada piso. Y para saber",
+    310,
+    317,
+    4.79,
+    14
+   ],
+   [
+    "enemigos",
+    "Esta habitación matando enemigos. Y cuando terminamos la habitación,",
+    66,
+    75,
+    4.67,
+    13
+   ],
+   [
+    "quiero",
+    "Yo quiero el dato. Ok, Este libro es muy interesante",
+    1124,
+    1130,
+    4.75,
+    11
+   ],
+   [
+    "activar",
+    "Por ejemplo, lo voy a activar.",
+    165,
+    169,
+    3.82,
     7
    ],
    [
-    "random",
-    "En este juego todo es random.",
-    79,
-    84,
-    3.57,
+    "gusta",
+    "No me gusta mucho, así que voy a usar",
+    125,
+    131,
+    4.05,
+    6
+   ],
+   [
+    "transformamos",
+    "Nos transformamos en un ratón de biblioteca.",
+    1142,
+    1148,
+    3.98,
+    6
+   ],
+   [
+    "significa",
+    "Significa que vamos a ir por diferentes habitaciones.",
+    56,
+    64,
+    3.93,
+    6
+   ],
+   [
+    "soltamos",
+    "básicamente la soltamos. Cuando usamos la activa, soltamos la activa.",
+    532,
+    541,
+    3.89,
+    5
+   ],
+   [
+    "explota",
+    "que explota a los enemigos. Pero son probabilidades.",
+    2002,
+    2008,
+    4.13,
+    4
+   ],
+   [
+    "interesa",
+    "Pero no me interesa. Ok, tenemos ofertas de Steam ahora.",
+    1309,
+    1317,
+    3.56,
     4
    ],
    [
@@ -503217,23 +503305,87 @@
     4
    ],
    [
-    "siameses",
-    "Nos va a dar la transformación de siameses.",
-    2182,
-    2187,
-    2.47,
+    "lore",
+    "El lore de este juego es que",
+    2049,
+    2053,
+    3.02,
+    4
+   ],
+   [
+    "mod",
+    "Bueno, yo tengo un mod que dice las cosas que hacen los objetos",
+    559,
+    568,
+    3.46,
     3
    ],
    [
-    "agarramos",
-    "Y si lo agarramos tu nos transformamos en siameses.",
-    2201,
-    2208,
-    2.99,
-    2
+    "recargar",
+    "Y podemos recargar el objeto activo.",
+    409,
+    415,
+    3.27,
+    3
+   ],
+   [
+    "complicado",
+    "Es un juego bastante complicado. Porque hay muchos objetos",
+    444,
+    453,
+    3.26,
+    3
+   ],
+   [
+    "sinergias",
+    "Pueden tener sinergias. Tal vez tienes un objeto",
+    471,
+    477,
+    2.89,
+    1
+   ],
+   [
+    "reaparece",
+    "y reaparece al inicio de la siguiente",
+    577,
+    582,
+    2.75,
+    1
+   ],
+   [
+    "apestosos",
+    "Este es el Boss apestosos. Literalmente ustedes.",
+    686,
+    693,
+    2.73,
+    1
+   ],
+   [
+    "errol",
+    "Errol. Vamos a agarrar la droga.",
+    2999,
+    3005,
+    2.64,
+    1
+   ],
+   [
+    "trinquetes",
+    "y este objeto nos da trinquetes.",
+    1866,
+    1870,
+    2.48,
+    1
+   ],
+   [
+    "trim",
+    "el trim no copia el efecto de la carta.",
+    2448,
+    2454,
+    2.43,
+    1
    ]
   ],
-  "voc": 0.07623947614593078,
+  "kxv": 2,
   "tx": "Hola a todos amigos de Spanish Boost. ¿Cómo están? ¿Todo bien? aquí, Martín Como siempre, para servirles. Y bienvenidos a The Binding of Isaac. Vamos a jugar a este juego que es uno de mis favoritos. Ok. Y que la verdad es el juego que más horas jugué en mi vida. De hecho, tengo el platino del Isaac. Y mientras juego, voy a explicar cómo funciona y cómo se juega. Por si no lo conocen, bueno, Isaac es un juego de tipo roguelike. Ok. Significa que vamos a ir por diferentes habitaciones. Como esta habitación. Esta habitación matando enemigos. Y cuando terminamos la habitación, nos van a dar una … abajo, arriba, izquierda y derecha. Ok. Este objeto es muy bueno porque nos da daño. Ahora nuestros disparos hacen más daño. Ok, voy a intentar, Eh. A, Vamos a intentar algo en aquí. Nosotros vamos a ir al siguiente piso. La siguiente fase. Pero en esta puerta hay otro camino. Mmm. A veces, en esta. En esta habitación hay enemigos. Y podemos recargar el objeto activo. Pero bueno, no tuvimos suerte. Así que vamos a la siguiente fase. Ok. Bueno, en Isaac hay muchos objetos. ¿Cuantos objetos? Muchos. ¿Cuánto? ¿Cuánto es? Muchos. Demasiados. Más de 100. Entonces. Por esa razón, Isaac. … en Issac existen pactos con el diablo y pactos con los ángeles. En los pactos con el diablo. Nosotros cambiamos vida por un objeto. Este objeto es increíble. Entonces lo voy a agarrar. Ok. Y vamos a cambiar con nuestro objeto activo. Este. Bueno, soltamos el dado. ¿Por qué usamos el trinket? Pero volvemos a agarrarlo. Y este objeto no está mal. Este objeto lo que hace es reemplazar dos corazones rojos por tres corazones azules. Voy a agarrarlo. ¿Por qué, Martín? Porque en Isaac hay transformaciones. Ok. Algunos objetos. Si agarras tres específicos, puedes transformarte en algo que te … Ahora somos más rápido. Ahora podemos escapar de la policía. Bueno, esto es algo que probablemente ustedes no conocen. Es una librería. En las librerías hay libros. Ok, bueno, por supuesto. Eh, Los libros son bastante buenos, pero no me importa. Yo quiero el dato. Ok, Este libro es muy interesante porque este libro se combina con tu activa. Miren, se combinan y recibimos una transformación. Nos transformamos en un ratón de biblioteca. Cuando tienes tres libros, básicamente te transformas y esta transformación lo que hace es que disparas doble a veces. ¿Miren, ven que a veces disparo … los precios del pacto con el diablo. Pero yo quiero usar. No se murió nuestro pequeño amigo. Yo quiero usar este trinket porque podemos hacer free style, la verdad. Y a mí me gusta hacer free style. Bueno, matamos a este boss. Ok, también los bosses son únicos, tienen habilidades únicas y también si querés jugar a Isaac tenés que aprender los movimientos de los voces. Tenés que aprender todo, hermano, en serio. No, no tengo pacto con 60%, no tengo pacto, odio este videojuego. Bueno, estamos en bastante avanzados. ¿Ok? ¿Cada vez los enemigos son más complicados, eh? Tienen más vida, son … daño entre ellos. Y bueno, nada. Los objetos son todos random. Entonces a veces vas a tener objetos muy buenos como este. Es bastante bueno. Eutanasia C Como pueden ver, Isaac es un juego bíblico y un juego bastante raro, turbio. Entonces hay cosas muy raras. Este objeto está muy bien porque nos da mucha vida, pero ya tengo mucha vida. Lo voy a cambiar. Este objeto no me gusta mucho, pero lo vamos a agarrar. Básicamente este objeto te da una posibilidad de que cuando alguien te dispara o te toca rebote como una gelatina. Ok, acá tenemos. Este objeto hace que la el objeto activo se … Todas la Todos los pisos tienen, eh, dos habitaciones secretas. Nosotros descubrimos una y falta otra. Ok, Cuando vean que un enemigo explota, significa que la eutanasia se activó. Ok, este objeto nos va a dar una transformación. ¿Ok? Nos va a dar la transformación de siameses. La transformación siameses se activa cuando tenemos tres objetos de amigos. Ven que tenemos un amigo, dos amigos y esto es otro amigo. Y si lo agarramos tu nos transformamos en siameses. Ahora disparamos triple. Miren, ahora estamos disparando triple. Ok. Bueno. Bastante bien. ¿Eh, esto que está pasando ahora? … No me acuerdo los nombres. Ok, bueno, eh. El ángel nos dio este objeto que no sirve para nada. En realidad sí sirve, pero ahora no sirve para nada, así que lo cambiamos. Esta espada no me gusta. Vamos a usar el comodín para que repita el el efecto de la activa y nos da este objeto. Este objeto nos va a dar un corazón en la próxima. Eh, En el próximo piso pasamos. ¡Y ahora, pum! Un corazón y nuestro amigo nos dio un objeto. Gracias. Ese objeto nos da velocidad de ataque. ¿Significa que disparamos más rápido, Eh? ¿Qué más tengo que explicar? ¿Qué más tenía que explicar? Lo olvidé. Lo olvidé … hay otra. Hay otra fase más. Otro piso más. El último. El último piso es el cofre. El cofre es el último piso. Tenemos cuatro cofres. El cofre tiene una característica muy interesante y es que todos los cofres dan objetos. Miren objetos, objetos, objetos, objetos. Increíble. Vamos a agarrar cáncer y el resto voy a cambiar. Ok, vamos a agarrar esto porque es divertido. Miren, un rayo láser. Un rayo láser Siempre es divertido. Más caos. Ok, Este objeto es una basura como yo. Momento Rayo láser. Soy literalmente, eh, Superman. Matamos a a los enemigos. El cofre en teoría es la habitación … ahora lanzamos veneno. Ok, No bombo. ¿Qué haces? ¡Hijo de puta! ¡Deja de robarme! La verdad estamos súper, súper rotos. Honestamente, no es lo más roto que yo he estado. Pero estamos. Estamos bien. Ok, Estamos bien. La verdad no es una locura, pero estamos bien. Más amigos a la fiesta. Literalmente tengo toda mi comunión. El último boss. Lo asesinamos. Literalmente no tengo que hacer nada. Muere solo porque estoy tan roto que lo mato. Solo gente. Momento. Lore. Voy a apagar mi cámara para que vean el lore de Isak. Espero que les haya gustado este video y nos vemos en el siguiente episodio.",
   "gist": "s",
   "status": "ok",
@@ -503242,7 +503394,7 @@
  "hpa_4MPJ5Iw": {
   "channel": "Spanish Boost Gaming",
   "lang": "es",
-  "checked": "2026-11-27T02:35:43+00:00",
+  "checked": "2026-12-03T17:48:55+00:00",
   "title": "Learn Spanish With: My Friend Peppa Pig 🐷 | Comprehensible Input Spanish Gameplay",
   "duration": 2173,
   "published": "20241029",
@@ -503256,12 +503408,28 @@
   "tokens": 3290,
   "kw": [
    [
+    "está",
+    "Peppa está emocionada por jugar y explorar todos los divertidos",
+    121,
+    126,
+    5.74,
+    47
+   ],
+   [
     "vamos",
     "¿Así que vamos a jugar a este juego?",
     63,
     68,
-    5.49,
-    25
+    5.65,
+    46
+   ],
+   [
+    "puedo",
+    "Puedo hacerlo. Ok. Oh, la.",
+    371,
+    377,
+    5.68,
+    31
    ],
    [
     "aquí",
@@ -503276,16 +503444,8 @@
     "Yo quiero ser. Quiero ser un ratón.",
     205,
     210,
-    5.79,
-    19
-   ],
-   [
-    "quieres",
-    "¿Quieres jugar conmigo? Sí. Peppa no puede esperar para contarle a todo el mundo las buenas noticias.",
-    85,
-    92,
-    5.3,
-    16
+    4.75,
+    44
    ],
    [
     "abuelo",
@@ -503293,7 +503453,7 @@
     759,
     763,
     4.49,
-    23
+    27
    ],
    [
     "abuela",
@@ -503312,20 +503472,12 @@
     12
    ],
    [
-    "castillo",
-    "Los llevaremos al castillo. Más alto.",
-    1864,
-    1868,
-    4.58,
-    10
-   ],
-   [
     "gallina",
     "Una gallina. Hola, señora Gallina.",
     825,
     830,
     3.94,
-    10
+    18
    ],
    [
     "semilla",
@@ -503333,15 +503485,15 @@
     1081,
     1088,
     3.9,
-    8
+    10
    ],
    [
-    "gallinas",
-    "Y la abuela cuida de las gallinas.",
-    763,
-    767,
-    3.73,
-    8
+    "plantar",
+    "una ayuda a Pepa y al abuelo a plantar en el jardín.",
+    1097,
+    1101,
+    3.68,
+    9
    ],
    [
     "tremendo",
@@ -503357,7 +503509,23 @@
     144,
     150,
     3.56,
-    17
+    18
+   ],
+   [
+    "encanta",
+    "Me encanta que para ir a la playa he usado mi sombrero.",
+    1281,
+    1288,
+    3.44,
+    9
+   ],
+   [
+    "charcos",
+    "Si observan bien, encontrarán charcos entre las rocas.",
+    1248,
+    1253,
+    3.47,
+    8
    ],
    [
     "loro",
@@ -503366,30 +503534,6 @@
     812,
     3.54,
     7
-   ],
-   [
-    "rinoceronte",
-    "Un toro y un rinoceronte. Hola, niños.",
-    1379,
-    1384,
-    3.14,
-    4
-   ],
-   [
-    "sígueme",
-    "Sígueme. El dinosaurio de George.",
-    611,
-    616,
-    3.58,
-    3
-   ],
-   [
-    "charcos",
-    "Si observan bien, encontrarán charcos entre las rocas.",
-    1248,
-    1253,
-    2.99,
-    6
    ],
    [
     "aerostático",
@@ -503408,22 +503552,46 @@
     6
    ],
    [
-    "plantando",
-    "¿Qué es esto que está plantando aquí?",
-    799,
-    804,
-    2.87,
+    "rocosa",
+    "playa rocosa, así que en lugar de arena, hay rocas.",
+    1230,
+    1235,
+    2.86,
+    3
+   ],
+   [
+    "metanfetaminas",
+    "Voy a vender metanfetaminas en Pepa.",
+    252,
+    257,
+    2.68,
     3
    ]
   ],
   "kx": [
+   [
+    "hay",
+    "Hay una valla que bloquea el camino.",
+    340,
+    344,
+    5.58,
+    21
+   ],
+   [
+    "encontré",
+    "Mira, encontré algo muy brillante. Esto no lo encontré.",
+    1296,
+    1302,
+    5.22,
+    18
+   ],
    [
     "juego",
     "¿Así que vamos a jugar a este juego?",
     63,
     68,
     5.38,
-    14
+    16
    ],
    [
     "hola",
@@ -503432,6 +503600,30 @@
     4,
     5.28,
     14
+   ],
+   [
+    "ayudar",
+    "ayudar a esas personas. Ok, les prometo",
+    53,
+    60,
+    5.06,
+    14
+   ],
+   [
+    "sigue",
+    "Sigue caminando y llegarás en un minuto.",
+    399,
+    403,
+    5.34,
+    13
+   ],
+   [
+    "castillo",
+    "Los llevaremos al castillo. Más alto.",
+    1864,
+    1868,
+    4.58,
+    11
    ],
    [
     "nieve",
@@ -503447,7 +503639,31 @@
     114,
     118,
     4.72,
-    8
+    9
+   ],
+   [
+    "adiós",
+    "Adiós. Bien hecho.",
+    402,
+    406,
+    4.43,
+    7
+   ],
+   [
+    "literalmente",
+    "Nah. Este juego es literalmente el juego del año.",
+    1439,
+    1446,
+    4.32,
+    7
+   ],
+   [
+    "elige",
+    "Primero elige qué ropa quieres usar.",
+    161,
+    165,
+    4.77,
+    6
    ],
    [
     "globo",
@@ -503458,20 +503674,52 @@
     6
    ],
    [
-    "elige",
-    "Primero elige qué ropa quieres usar.",
-    161,
-    165,
-    4.19,
+    "necesitas",
+    "Encontrarás todo lo que necesitas en la nieve.",
+    1591,
+    1595,
+    4.09,
     5
    ],
    [
-    "telescopio",
-    "Si miras por un telescopio, todo parece estar más cerca.",
-    1979,
-    1984,
-    3.48,
+    "irte",
+    "Lamentablemente. ¿Quieres irte? ¿Seguro que quieres irte? Sí.",
+    961,
+    969,
+    4.04,
+    4
+   ],
+   [
+    "nevada",
+    "Desde la montaña nevada hasta la playa.",
+    114,
+    118,
+    3.72,
+    4
+   ],
+   [
+    "escaleras",
+    "subir por las escaleras como si fuera mi casa.",
+    516,
+    521,
+    4.14,
     3
+   ],
+   [
+    "esclavitud",
+    "No quiero aportar y ser parte de la esclavitud.",
+    896,
+    901,
+    4.1,
+    3
+   ],
+   [
+    "preocupes",
+    "No te preocupes. Puedes usar el botón para abrir la puerta.",
+    343,
+    348,
+    3.49,
+    5
    ],
    [
     "cangrejo",
@@ -503479,6 +503727,38 @@
     1315,
     1319,
     3.41,
+    5
+   ],
+   [
+    "divertidos",
+    "Peppa está emocionada por jugar y explorar todos los divertidos",
+    121,
+    126,
+    3.15,
+    5
+   ],
+   [
+    "rinoceronte",
+    "Un toro y un rinoceronte. Hola, niños.",
+    1379,
+    1384,
+    3.14,
+    4
+   ],
+   [
+    "acercamos",
+    "Nos acercamos. Oprime un botón para tocarla.",
+    301,
+    305,
+    3.56,
+    3
+   ],
+   [
+    "telescopio",
+    "Si miras por un telescopio, todo parece estar más cerca.",
+    1979,
+    1984,
+    3.48,
     3
    ],
    [
@@ -503490,15 +503770,47 @@
     2
    ],
    [
-    "rocosa",
-    "playa rocosa, así que en lugar de arena, hay rocas.",
-    1230,
-    1235,
-    2.81,
+    "basta",
+    "Basta, señora Liebre. Sigue caminando y llegarás en un minuto.",
+    442,
+    448,
+    2.93,
+    2
+   ],
+   [
+    "emocionada",
+    "Estoy muy emocionada. ¿Por qué Peppa conocería a un nuevo amigo?",
+    97,
+    104,
+    2.77,
+    2
+   ],
+   [
+    "joystick",
+    "o tengo que jugar con joystick?",
+    273,
+    278,
+    2.72,
+    2
+   ],
+   [
+    "cerdito",
+    "Esta es la casa de la abuela y del abuelo Cerdito.",
+    766,
+    770,
+    2.68,
+    2
+   ],
+   [
+    "barrilete",
+    "Barrilete. En México dicen cometa.",
+    733,
+    739,
+    2.62,
     2
    ]
   ],
-  "voc": 0.10891089108910891,
+  "kxv": 2,
   "tx": "Hola a todos amigos de Spanish Boost. ¿Cómo están? ¿Todo bien? aquí Martín Como siempre para servirles. Y hoy estamos en Peppa Pig. ¿Martín por qué estás en Peppa Pig? Primero Bluey y ahora Peppa Pig. ¿Por qué estás jugando juegos de niños? Primero, los juegos no tienen edad. Segundo, muchas personas hacen input viendo Blu-Ray y Peppa Pig. Entonces mi intención es ayudar a esas personas. Ok, les prometo que mis intenciones son buenas. ¿Así que vamos a jugar a este juego? No tengo idea. No tengo ni idea de que es esto, así que vamos a averiguarlo. Howdy. Yo. Hola, soy Peppa Cerdita. ¿Quieres … Cerdita. Te divertirás mucho aquí. Veremos a Pepa en un momento. Pero primero intentaremos caminar. ¿Usa el stick para moverte o tengo que jugar con joystick? Ok, Voy a conectar el joystick porque la voz en off. El relator dijo Usa el stick. Ok, gente. Tutorial de caminar. Ok, Ok. Sólidas mecánicas. Qué bella flor. Intenta acercarte. Nos acercamos. Oprime un botón para tocarla. Recuerda usar este botón cuando aparezca en pantalla. Perfecto. ¿Tocar? ¡Qué fea! Qué feo insecto. Brother. La mariposa se escapa. Sigamos la. ¡Se escapa la mariposa! Ven aquí, gente. ¡Atención! Momento. ¡Salto! … Soy Walter White. Peppa. Oh, bien. Llegaste. Te doy la bienvenida. La vamos a pasar muy bien. Viniste. Viniste. Vamos a tener el mejor día de todas. Peppa, Tenemos que cocinar. ¿Por qué? Por qué Toco la ropa de su familia. Y se ríe. Ok, vamos a subir por las escaleras como si fuera mi casa. Él es mi papá. ¿Te parece si lo saludamos y no quiero comer? Quiero tocar la basura. No tengo tiempo de hablar con tu padre, el borracho. Me voy. ¿Qué hay para comer? ¿Quieres ayudar? No. Excelente. Tengo la tarea ideal para ti. ¿Por qué no te sientas aquí y mezclas esto por mí? No quería hablar … termine ahí? Like. ¿Cómo? ¿Cómo? ¿Cómo? ¿Cómo hizo eso? Sacudir el árbol no ayudará. Vamos por aquí. Ok, Peppa. Hacemos todo lo que Peppa quiere. Yo no puedo. No puedo divertirme. No puedo hacer lo que yo quiero. Voy a hablar con tu madre. Oh, gente. ¡Momento! Barrilete. En México dicen cometa. En Argentina decimos barrilete. Ok, es un mini juego solamente para jugar un segundo en la casa de los abuelos. Ok. Casa de los abuelos. Esta es la casa de mis abuelos. El abuelo siempre está en el jardín. Y la abuela cuida de las gallinas. Esta es la casa de la abuela y del abuelo Cerdito. Pepa … Muestran la perversión y la esclavitud como algo normal. No quiero hacer esto, pero el juego me obliga. Otra gallina. Ok. ¿Qué tengo que hacer con este pobre animal? Pobre animal. Está sufriendo. Por favor, basta. No quiero hacer esto. No quiero. Lamentablemente. ¿Quieres irte? ¿Seguro que quieres irte? Sí. Quiero llevarme esta gallina a un lugar mejor. Le dijimos a la abuela que la ayudaríamos. ¿Seguro que quieres irte? ¿Seguro que quieres irte? Ok. Acá hay más plantas del abuelo. El abuelo drogadicto está acá. Por aquí. Hermano. ¡Abuelo! ¿Qué hiciste aquí? Excelente. Solo quedan dos … Una planta aquí Tardará mucho tiempo, abuelo. Oh, sí. Las plantas crecen muy lento. Debes regresar cada cierto tiempo para ver cuánto ha crecido tu planta. Bien hecho. Plantaste una semilla en el jardín del abuelo. Recuerda volver cada tanto para ver cuánto ha crecido. Ok. Ayudamos a nuestro abuelo a plantar sus plantas de marihuana. ¿Y podemos irnos, verdad? Oh, gente. Puedo manejar el auto del abuelo. Puedo provocar un accidente. Abuelo. Un momento. Bueno. Lo hiciste, abuelo. La playa. ¿Playa? No, abuelo. Esta no es mi casa. Llegamos. Pero, Abuelo. ¡Abuela! ¿Dónde está la arena? Bueno, … señor Toribio. ¿Qué sucede aquí? Un toro y un rinoceronte. Hola, niños. Estábamos en plena reparación de la carretera. ¿Qué pasó con la carretera antigua? Las raíces de los árboles cercanos ocasionaron baches. Así que era peligroso circular. Pero no se preocupen. El señor Rinoceronte y yo nos encargaremos. Los dejaremos que continúen. ¿Hay alguna forma de pasar? Oh, sí. Pueden pasar por la carretera. Con cuidado. Bien. Muchas gracias. Quiero ser amigo del rinoceronte. Adiós, señor Rinoceronte. Gracias por arreglar la carretera. Oh, gente. ¿Les está gustando el juego? Esta es mi opinión. … nieve una vez en toda mi vida. Y fue el mejor momento por aquí de mi vida. La verdad. Recuerdo que con mi hermano hicimos un muñeco de nieve. Un hombre de nieve. ¿Y pensamos Uf, tremendo, eh? Vamos a a hacer un hombre de nieve gigante. Y lo hicimos. Y después, al otro día, estaba totalmente derretido. No había nieve, No había nada. Literalmente nada. Duró un día. Sigue la nieve. Y nunca más volvió a nevar. Esto fue en 2007. Eso fue divertido. ¡Lo hicimos! ¡Hurra! No me caí. Me agarró un ictus. Señora Liebre. Hola. ¿Como está? Creo que estos te quedarán muy bien. Ten cuidado. No bajes la … Los llevaremos al castillo. Más alto. El castillo tiene una torre muy alta. Desde allí podremos ver toda la ciudad. ¡Hurra! Dinosaurio. No, George, Me temo que no hay dinosaurios ahí arriba. Dinosaurio. Pero puede llevar al señor Dinosaurio. ¿Dinosaurio? Bien. ¿Por qué no nos esperan en el auto mientras terminamos de prepararnos? Sí, papá. Ahora vamos. ¿Cómo? Cómo tiene su dinosaurio. ¿Qué pasó? Me perdí. ¿Me perdí de algo? Me encanta que. George. El auto. Papá nos llevará al castillo más alto. Me encanta que George solo sabe decir dinosaurio. Es literalmente yo que solamente sé decir … escuela. Ok, entonces. No, no es Inglaterra o ciudad, Papá. ¿Podemos ir, Mamá, por favor? Claro, pero no ahora. Hoy disfrutaremos del castillo más alto. ¡Mamá! Qué aburrida broma. Que aburrida. ¡Mamá! ¡Papá! ¿Podemos volver pronto al castillo? Más alto. Claro, papá. Me alegra que les haya gustado mirar por el telescopio. Sabía que les encantaría. El castillo más alto Es muy divertido. Con el telescopio se pueden ver muchos lugares. Incluso algunos que están muy lejos. Incluso stalkear gente. Ok, Mi madre no quiere ir a Ciudad. Papá, estoy totalmente furioso. Así que voy a hacer una protesta.",
   "gist": "s",
   "status": "ok",
@@ -503507,7 +503819,7 @@
  "weC_YLAeREk": {
   "channel": "Spanish Boost Gaming",
   "lang": "es",
-  "checked": "2026-11-27T02:39:27+00:00",
+  "checked": "2026-12-03T17:53:59+00:00",
   "title": "Learn Spanish With: League of Legends⚔️ | Comprehensible Input Spanish Gameplay",
   "duration": 1740,
   "published": "20240901",
@@ -503525,8 +503837,16 @@
     "para servirles y hoy vamos a jugar",
     7,
     13,
-    5.49,
-    50
+    5.65,
+    81
+   ],
+   [
+    "está",
+    "y es dónde está dónde está",
+    30,
+    35,
+    5.74,
+    48
    ],
    [
     "bueno",
@@ -503537,20 +503857,12 @@
     39
    ],
    [
-    "voy",
-    "una Ranked voy a banear a un personaje que odio mucho",
-    22,
-    28,
-    5.72,
-    25
-   ],
-   [
-    "aquí",
-    "todo bien aquí Martín como siempre",
-    4,
-    8,
-    5.75,
-    18
+    "matamos",
+    "matamos al sapo y vamos a matar a los lobos",
+    318,
+    325,
+    4.8,
+    28
    ],
    [
     "partida",
@@ -503566,23 +503878,23 @@
     325,
     333,
     4.68,
-    10
+    13
    ],
    [
-    "decimos",
-    "en español decimos el Blue la verdad no",
-    282,
-    287,
-    4.28,
-    10
+    "quiere",
+    "aparentemente el yazo no quiere usar su Ultimate",
+    617,
+    623,
+    4.75,
+    9
    ],
    [
-    "muchachos",
-    "nos descubrieron muchachos él invade salió mal okay fue terrible",
-    231,
-    240,
-    4.34,
-    6
+    "personaje",
+    "una Ranked voy a banear a un personaje que odio mucho",
+    22,
+    28,
+    4.79,
+    7
    ],
    [
     "dragón",
@@ -503601,20 +503913,20 @@
     7
    ],
    [
+    "gustan",
+    "okay compré las botas estas porque me gustan mucho",
+    723,
+    732,
+    4.05,
+    6
+   ],
+   [
     "blue",
     "en español decimos el Blue la verdad no",
     282,
     287,
     4.04,
     6
-   ],
-   [
-    "ganamos",
-    "nuestra primera víctima okay ganamos ganamos la partida",
-    268,
-    277,
-    4.0,
-    5
    ],
    [
     "okay",
@@ -503633,39 +503945,55 @@
     15
    ],
    [
-    "matamos",
-    "matamos al sapo y vamos a matar a los lobos",
-    318,
-    325,
-    3.3,
-    12
-   ],
-   [
     "jungla",
     "no importa si es jungla o si es soporte o top",
     82,
     89,
     3.47,
-    5
-   ],
-   [
-    "helo",
-    "si alguno se pregunta qué helo es",
-    1525,
-    1529,
-    2.34,
     6
    ],
    [
-    "fallé",
-    "entonces creo que fallé creo que fallé la q ja no ustedes no vieron eso okay",
-    294,
-    301,
-    2.95,
+    "sapo",
+    "no decimos el azul y ahora vamos a matar al sapo okay",
+    308,
+    314,
+    3.57,
+    4
+   ],
+   [
+    "basta",
+    "bueno Brand basta basta Brand por favor te lo pido",
+    1134,
+    1138,
+    2.93,
     2
    ]
   ],
   "kx": [
+   [
+    "decimos",
+    "en español decimos el Blue la verdad no",
+    282,
+    287,
+    5.78,
+    19
+   ],
+   [
+    "podemos",
+    "podemos canquear a Annie creo okay esto puede ser un Gang",
+    382,
+    388,
+    5.68,
+    19
+   ],
+   [
+    "aquí",
+    "todo bien aquí Martín como siempre",
+    4,
+    8,
+    5.75,
+    18
+   ],
    [
     "entonces",
     "entonces vamos a banear Milio y qué vamos a jugar",
@@ -503683,12 +504011,12 @@
     14
    ],
    [
-    "personaje",
-    "una Ranked voy a banear a un personaje que odio mucho",
-    22,
-    28,
-    4.79,
-    5
+    "hay",
+    "bueno hay un Nasus top contra un Shone top",
+    175,
+    182,
+    5.58,
+    13
    ],
    [
     "confiar",
@@ -503696,6 +504024,54 @@
     126,
     135,
     4.37,
+    6
+   ],
+   [
+    "muchachos",
+    "nos descubrieron muchachos él invade salió mal okay fue terrible",
+    231,
+    240,
+    4.28,
+    6
+   ],
+   [
+    "robar",
+    "y le vamos a robar sus pájaros",
+    535,
+    539,
+    4.43,
+    5
+   ],
+   [
+    "pelear",
+    "eh bueno no vamos a pelear nada aparentemente",
+    750,
+    756,
+    4.26,
+    5
+   ],
+   [
+    "compañeros",
+    "vamos a rezar y vamos a confiar en nuestros compañeros",
+    126,
+    135,
+    4.72,
+    4
+   ],
+   [
+    "gracias",
+    "gracias a Galio todo el mundo está vivo",
+    1123,
+    1128,
+    4.64,
+    4
+   ],
+   [
+    "necesitamos",
+    "necesitamos chequear esta zona okay okay John está muerto",
+    1095,
+    1102,
+    4.09,
     5
    ],
    [
@@ -503715,12 +504091,28 @@
     4
    ],
    [
-    "sapo",
-    "no decimos el azul y ahora vamos a matar al sapo okay",
-    308,
-    314,
-    3.57,
+    "flash",
+    "por qué tiró flash no entiendo",
+    254,
+    258,
+    4.01,
     4
+   ],
+   [
+    "canon",
+    "nos llevamos el canon no perdí el canon",
+    1238,
+    1242,
+    3.81,
+    4
+   ],
+   [
+    "full",
+    "full a pe creo que vamos a a ir full a pe porque",
+    558,
+    565,
+    4.16,
+    3
    ],
    [
     "okey",
@@ -503731,12 +504123,44 @@
     4
    ],
    [
-    "challenger",
-    "claramente esto no es una partida de challenger okay",
-    1552,
-    1558,
-    2.94,
-    1
+    "botas",
+    "okay compré las botas estas porque me gustan mucho",
+    723,
+    732,
+    3.56,
+    3
+   ],
+   [
+    "cangrejo",
+    "vamos a matar a el cangrejo",
+    629,
+    633,
+    3.41,
+    3
+   ],
+   [
+    "late",
+    "en late game sí también decimos late game",
+    968,
+    973,
+    3.16,
+    3
+   ],
+   [
+    "random",
+    "el campeón que vamos a jugar va a ser totalmente random",
+    58,
+    67,
+    3.57,
+    2
+   ],
+   [
+    "chao",
+    "y nos despedimos chao chao",
+    1726,
+    1731,
+    3.55,
+    2
    ],
    [
     "inhibidor",
@@ -503747,23 +504171,39 @@
     1
    ],
    [
-    "robarme",
-    "bueno lo intenté intenté robarme el canon",
-    1242,
-    1246,
-    2.93,
+    "flasheó",
+    "por qué flasheó por qué tiró flash no entiendo",
+    252,
+    258,
+    2.85,
     1
    ],
    [
-    "meterlos",
-    "ten ten quería meterlos adentro de la r",
-    1610,
-    1614,
-    2.89,
+    "erre",
+    "tengo erre entonces puedo ayudar a alguien si",
+    1313,
+    1319,
+    2.81,
+    1
+   ],
+   [
+    "clasificatoria",
+    "una clasificatoria una Ranked voy a banear a un personaje que odio mucho",
+    20,
+    28,
+    2.74,
+    1
+   ],
+   [
+    "grandísimos",
+    "increíble somos excelentes somos grandísimos jugadores",
+    674,
+    681,
+    2.38,
     1
    ]
   ],
-  "voc": 0.1437994722955145,
+  "kxv": 2,
   "tx": "hola a todos amigos de SpanishBoost gaming cómo están todo bien aquí Martín como siempre para servirles y hoy vamos a jugar a la liga de las leyendas vamos a jugar al League of Legends okay una clasificatoria una Ranked voy a banear a un personaje que odio mucho a un personaje que odio y es dónde está dónde está no lo encuentro aquí está Milio odio a Milio okay odio a Milio odio todo relacionado con Milio la patada su todo todo todo entonces vamos a banear Milio y qué vamos a jugar bueno el campeón que vamos a jugar va a ser totalmente random totalmente aleatorio aquí tengo una página web que … contra Galio Ani contra Yasuo Kaiza contra Miss Fortune y un Brand contra Nautilus vamos a ver esta partida la verdad no soy bueno jugando Galio no recuerdo la última vez que jugué Galio entonces no sé qué va a pasar esta partida okay no tengo idea qué va a pasar esta partida pero bueno aparentemente vamos a invadir okay vamos a invadir y espero que salga bien no bueno nos descubrieron nos descubrieron muchachos él invade salió mal okay fue terrible okay me están haciendo daño está Bran hey esto es una kill esto es una kill muchachos esto es una kill gratis por qué flasheó por qué tiró … me baneen okay para que no baneen mi cuenta okay Nautilus le ponemos la w y nos vamos le dejamos la kill al a d c porque somos buenos junglas okay le dejamos la kill al Ads y seguimos con nuestra ruta podemos canquear a Annie creo okay esto puede ser un Gang Annie no tiene flash perfecto otro gankeo exitoso no tenemos una kill pero le gastamos el flash a Annie para mí eso es un gankeo exitoso no sé qué opinen ustedes por cierto probablemente se dieron cuenta pero no soy el mejor jugador de League of Legends okay de hecho soy muy malo soy terriblemente malo okay pero bueno en este video no … intentar matar al saco perfecto otra kill otra kill para el increíble Galio jungla vamos dos creo que estamos muy feriados amigos y le vamos a robar sus pájaros aquí no hay piedad okey vamos a robarle su jungla perfecto voy a intentar vaquear voy a intentar vaquear aquí y creo que voy a comprar full a pe creo que vamos a a ir full a pe porque básicamente no no tenemos a pe entonces vamos a a ir full a pe okay en español también decimos a pe no decimos p a okay o p h no decimos a p okay recuerden en el mundo gaming en el mundo de los videojuegos usamos mucho vocabulario en inglés porque es … voy a ver que el Chaco no esté aquí okay porque esto es muy importante okay el saco está literalmente aquí okay no me morí me mató el Yaco tenía la e no sabía que tenía la e qué mala suerte y el Shone no quiere ayudar el Shone no quiere ser parte de el equipo okay compré las botas estas porque me gustan mucho la verdad quizás debería comprar las de a p pero me gustan estas botas porque te mueves muy rápido y podés baquear más más fácil entonces me prefiero estas botas la verdad eh bueno no vamos a pelear nada aparentemente respetable vamos a gankear la botline otra vez okey okay el el ay … no no me mató bueno pero hey matamos a dos personas matamos a dos personas y murió una sola persona Galio okay en mi opinión es wartit okay ya en en español también decimos wartit o wartit o warzi o wartit no sé cada persona lo pronuncia diferente depende de qué tanto inglés sepas básicamente okay bueno mi farmeo es bastante malo la verdad estoy estoy farmeando bastante mal pero no tengo tiempo para farmear okay no hay tiempo para farmear necesito matar gente no tengo tiempo para farmear la partida por ahora está bastante bien okay por ahora estamos bien estamos ganando pero ellos tienen … estoy atento porque okay el Nautilus está loco Nautilus está loco y me encanta me encanta esa actitud me gustaría aquí intentar ayudar a Yasuo pero no parece que quieran pelear los enemigos necesitamos chequear esta zona okay okay John está muerto no no está muerto porque estoy yo perfecto ayudamos a todo el mundo todo el mundo está a salvo gracias a Galio todo el mundo está vivo gracias acá bueno bueno Brand basta basta Brand por favor te lo pido quiero estar tranquilo gracias bueno está muy feriado Yasu está muy feriada Miss Fortune entonces creo que estamos bastante bien no creo que … tibiar a caiza Chaco okay morimos todos perfecto todos muertos excelente bueno Kaiza también está muerta ja ja excelente bueno por lo menos tengo una kill eso fue como se dice exacto worth it totalmente worth it bueno vamos a backear que tenemos dragón en unos segundos y necesitamos necesitamos ese dragón la verdad necesitamos todos los objetivos posibles tengo erre entonces puedo ayudar a alguien si eh Annie hace mucho daño o Brand okay hay un Chaco ahí vamos a intentar hacer esto rápido antes de que todos lleguen okay perfecto mi Smith fue bastante malo lo admito okay lo admito mi … tené cuidado cuidado muchachos quieren pelear dos contra 5 están locos okay ahora sí okay esa r fue bastante mala matamos a Chaco aquí excelente okay Brandon tiene flash bastante bien vamos a ser varón porque no está Yaco mirá yazo dice podemos varón entonces vamos a hacer varón okay no tienen nadie para contestarlo y si alguien se acerca Johnny lo mata ayúdenme ayuden a Galio perfecto tenemos varón excelente esta partida está muy fácil si alguno se pregunta qué helo es no tengo idea no sé en qué helo estoy probablemente oro platino eh algo así no estoy seguro pero bueno qué helo es … mucho acabo de quedar en ridículo literalmente quedé en ridículo bueno están peleando mis compañeros vamos a ayudar aquí salto okay doble kill y muchachos creo que ganamos la partida creo que la partida es nuestra vamos a tanquear para que la torre no mate el canon okay y ganamos la partida otra kill para Galio y muchachos ganamos la partida con Galio jugla perfecto este video salió perfecto muchas gracias por haber visto este video espero que les haya gustado que hayan practicado y aprendido soy Martín y nos vemos en el próximo episodio voy a darle honor a Yasuo y nos despedimos chao chao",
   "gist": "s",
   "status": "ok",
