@@ -1,0 +1,55 @@
+name: Deploy Pages
+
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - 'pipeline/cache/**'
+      - 'pipeline/lists.json'
+      - 'pipeline/requested.json'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout published site files only
+        uses: actions/checkout@v5
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /.nojekyll
+            /lib/
+            /kw/
+            /kx/
+            /texts/
+            /audio/
+            /pipeline/suggested.json
+
+      - name: Stage site files
+        run: |
+          mkdir -p _site/pipeline
+          cp -a .nojekyll lib kw kx texts audio _site/
+          [ -f pipeline/suggested.json ] && cp -a pipeline/suggested.json _site/pipeline/ || true
+          du -sh _site
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
