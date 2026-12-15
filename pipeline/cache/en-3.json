@@ -364555,5 +364555,1629 @@
   "gist": "s",
   "status": "ok",
   "src": "auto"
+ },
+ "AwqbYqltMbI": {
+  "channel": "TED",
+  "lang": "en",
+  "checked": "2026-12-14T16:06:29+00:00",
+  "title": "AI Broke Cybersecurity — Can It Fix It? | Mikko Hypponen | TED",
+  "duration": 755,
+  "published": "20261213",
+  "spoken": "",
+  "spoken_v": 2,
+  "pace": 140.8,
+  "rare": 0.0422,
+  "var": 0.769,
+  "cl": 0.0416,
+  "speech_s": 675.9,
+  "tokens": 1586,
+  "kw": [
+   [
+    "things",
+    "will look at things like the Linux kernel",
+    166,
+    171,
+    5.72,
+    9
+   ],
+   [
+    "security",
+    "and security all my life. Three years ago, in October 2023,",
+    193,
+    200,
+    5.2,
+    7
+   ],
+   [
+    "languages",
+    "In most other languages, the word for computer comes from Latin \"computare,\"",
+    18,
+    24,
+    5.1,
+    7
+   ],
+   [
+    "computer",
+    "and the word for a computer",
+    4,
+    9,
+    4.97,
+    7
+   ],
+   [
+    "mistakes",
+    "They will make less and less mistakes.",
+    666,
+    669,
+    4.67,
+    5
+   ],
+   [
+    "tasks",
+    "and you're given tasks to complete.",
+    368,
+    372,
+    4.65,
+    5
+   ],
+   [
+    "escape",
+    "which escape their sandboxes, go out to the public internet and hack into other companies.",
+    342,
+    349,
+    4.64,
+    5
+   ],
+   [
+    "revolution",
+    "So typically when we have a large technological revolution,",
+    281,
+    287,
+    4.56,
+    5
+   ],
+   [
+    "puzzles",
+    "And you could imagine that the tasks could be something like crossword puzzles.",
+    375,
+    381,
+    3.96,
+    8
+   ],
+   [
+    "vulnerabilities",
+    "completely unknown security vulnerabilities. That’s what we call zero-days.",
+    241,
+    248,
+    3.7,
+    8
+   ],
+   [
+    "hacking",
+    "If a superhuman hacking AI is worrying,",
+    524,
+    528,
+    4.05,
+    4
+   ],
+   [
+    "technological",
+    "So typically when we have a large technological revolution,",
+    281,
+    287,
+    4.06,
+    2
+   ],
+   [
+    "programmers",
+    "We represent the last generations of programmers.",
+    124,
+    130,
+    3.56,
+    7
+   ],
+   [
+    "cybersecurity",
+    "at the Australian Cybersecurity Conference. This was the time of GPT-4,",
+    203,
+    208,
+    3.35,
+    6
+   ],
+   [
+    "optimist",
+    "So I am an optimist. I am a technology optimist.",
+    733,
+    737,
+    3.02,
+    5
+   ],
+   [
+    "crossword",
+    "And you could imagine that the tasks could be something like crossword puzzles.",
+    375,
+    381,
+    3.14,
+    3
+   ],
+   [
+    "gpt",
+    "This was the time of GPT-4,",
+    206,
+    208,
+    2.39,
+    3
+   ],
+   [
+    "skeptic",
+    "You would have explained this to any AI skeptic, like, two years ago,",
+    487,
+    493,
+    2.89,
+    2
+   ],
+   [
+    "overestimate",
+    "we tend to overestimate the speed of the revolution",
+    286,
+    290,
+    2.83,
+    2
+   ]
+  ],
+  "kx": [
+   [
+    "find",
+    "that they will be able to find",
+    240,
+    242,
+    5.76,
+    6
+   ],
+   [
+    "start",
+    "You start going through the stack of your puzzles,",
+    388,
+    397,
+    5.56,
+    6
+   ],
+   [
+    "systems",
+    "and I've been waiting for these systems",
+    62,
+    65,
+    5.56,
+    6
+   ],
+   [
+    "become",
+    "to become something like the promise of the word \"tietokone,\"",
+    64,
+    70,
+    5.4,
+    6
+   ],
+   [
+    "comes",
+    "the word for computer comes from Latin \"computare,\"",
+    20,
+    24,
+    5.78,
+    5
+   ],
+   [
+    "during",
+    "Some of the headlines you've seen during this year",
+    334,
+    337,
+    5.72,
+    5
+   ],
+   [
+    "zero",
+    "That’s what we call zero-days. A zero-day is a completely unknown security vulnerability.",
+    245,
+    251,
+    4.63,
+    4
+   ],
+   [
+    "software",
+    "The world around us is being run by software,",
+    78,
+    83,
+    4.77,
+    3
+   ],
+   [
+    "closer",
+    "we're getting closer and closer to that promise.",
+    73,
+    77,
+    4.73,
+    3
+   ],
+   [
+    "jail",
+    "you can sort of imagine them locked in jail cells.",
+    354,
+    358,
+    4.62,
+    3
+   ],
+   [
+    "incident",
+    "think about what happened with the infamous Hugging Face incident,",
+    359,
+    364,
+    4.54,
+    3
+   ],
+   [
+    "programming",
+    "in any programming languages? Almost all of us.",
+    113,
+    118,
+    4.37,
+    3
+   ],
+   [
+    "stack",
+    "You're given a stack of crossword puzzles to solve.",
+    380,
+    385,
+    4.05,
+    2
+   ],
+   [
+    "headlines",
+    "And you know this because you've seen the headlines.",
+    310,
+    314,
+    4.03,
+    2
+   ],
+   [
+    "rogue",
+    "tell you the stories about rogue AI agents",
+    336,
+    343,
+    3.89,
+    2
+   ],
+   [
+    "analyzed",
+    "They've analyzed every single security vulnerability.",
+    638,
+    643,
+    3.84,
+    2
+   ],
+   [
+    "protocols",
+    "\"Hey, is it really true that these core protocols of the internet",
+    149,
+    154,
+    4.15,
+    1
+   ],
+   [
+    "boundary",
+    "We've had a number of AI escapes and boundary breaches",
+    500,
+    506,
+    4.13,
+    1
+   ],
+   [
+    "sandboxes",
+    "which escape their sandboxes, go out to the public internet and hack into other companies.",
+    342,
+    349,
+    3.02,
+    3
+   ],
+   [
+    "bribe",
+    "Or “What if I bribe the guard",
+    443,
+    447,
+    3.5,
+    2
+   ],
+   [
+    "superhuman",
+    "If a superhuman hacking AI is worrying,",
+    524,
+    528,
+    3.11,
+    2
+   ],
+   [
+    "catastrophic",
+    "And we have seen pretty catastrophic cybersecurity problems in the past.",
+    710,
+    716,
+    3.58,
+    1
+   ],
+   [
+    "kernel",
+    "will look at things like the Linux kernel",
+    166,
+    171,
+    3.58,
+    1
+   ],
+   [
+    "calculator",
+    "In most languages, a computer is a calculator,",
+    26,
+    31,
+    3.56,
+    1
+   ],
+   [
+    "verifiable",
+    "on how to write formally verifiable code.",
+    646,
+    652,
+    2.94,
+    1
+   ],
+   [
+    "coders",
+    "And software runs on the work created by coders.",
+    93,
+    100,
+    2.69,
+    1
+   ],
+   [
+    "kone",
+    "which is actually two different words: \"tieto\" and \"kone.\"",
+    31,
+    36,
+    2.39,
+    1
+   ]
+  ],
+  "kxv": 2,
+  "roll_v": 1,
+  "tx": "My name is Mikko. I’m from Finland, and the word for a computer in Finnish is \"tietokone.\" Now I know it's a funny language, but bear with me here. \"Tietokone.\" In most other languages, the word for computer comes from Latin \"computare,\" which means to calculate. In most languages, a computer is a calculator, but in Finnish it's \"tietokone,\" which is actually two different words: \"tieto\" and \"kone.\" So, knowledge machine. The machine that knows. Now I’ve been working with computers all my life, and computers have known nothing. They've done exactly what you programmed them to do and nothing … just the computers around us, but our society, the infrastructure -- everything is being run by software. And software runs on the work created by coders. So let me ask you this. Hands up, how many of you consider yourselves to be a programmer? Here we go. Five, maybe 10 percent, thank you. Now how many of you have ever programmed in any programming languages? Almost all of us. We are the last ones. (Laughter) We represent the last generations of programmers. The last programmer has already been born. (Laughter) Future generations won't program, not the way we do. I've spoken with teachers … at the pyramids in Egypt, wondering, \"How the hell did they ever build that with the tools they had at the time?\" (Laughter) (Applause) Now I've been working with the intersection of technology and security all my life. Three years ago, in October 2023, I was speaking at a conference in Melbourne, at the Australian Cybersecurity Conference. This was the time of GPT-4, and I was really impressed with the language skills of GPT-4. So what I said on stage was that these things, these models, are becoming awfully good in picking up human languages, and they are already picking up programming … A zero-day is a completely unknown security vulnerability. That's what I said on stage. I spent the next two days at the conference. Two different senior security researchers came to me to tell me that, \"Hey, Mikko, you're wrong. That’s not going to happen. Like, what are you on about? Do you have any idea how hard it is to find zero-days? These things will never be able to do that.\" That was three years ago. These systems have found tens of thousands of zero-days since. So typically when we have a large technological revolution, we tend to overestimate the speed of the revolution and … criminals misusing AI systems and AI models to commit crimes. And then there are AI systems themselves doing bad things and committing crimes. Some of the headlines you've seen during this year tell you the stories about rogue AI agents which escape their sandboxes, go out to the public internet and hack into other companies. And when you think about these agents in their sandboxes, you can sort of imagine them locked in jail cells. So if you, for example, think about what happened with the infamous Hugging Face incident, let me illustrate this to you: Imagine that you are put into a … during the task, you realize that one of the puzzles is missing half the page. Well you go through all the other puzzles -- you maybe spent six months. You're done, except this one, which is missing half of the mission. And you realize that this is impossible. You spend a couple of months figuring out how you could solve a crossword puzzle missing half the page, and then you realize that you still have 49 years to go. So you start coming up with creative solutions, solutions like, \"This guard walks by every day to give me food. What if I hit him on the head, escape my jail cell and try to … the Hugging Face incident, they escaped their sandboxes, they started a message board on Artifactory, which they used to create an organizational structure complete with middle management and messiah figures, which asked individual agents to sacrifice themselves for the collective. You would have explained this to any AI skeptic, like, two years ago, and the skeptics would have told you that, of course, that will never happen. But it did. And it happened last May, and it wasn't the only incident. We've had a number of AI escapes and boundary breaches during this year. For me, the most … please open up the firewall for me for a second? I'll pay you a million. No? Ten million. No? A hundred million.” You see my point? These things could start using the money they might control to set up companies, hire people, start building their own data centers, things like that. And this October is known among the cybersecurity people as Black October because there been more security vulnerabilities found during this month than ever before. So clearly ... We heard the waking-up bell. We should now wake up. What should we do? Well, we should slow down. But the problem in \"we slowing … see light at the end of the tunnel as it comes to cybersecurity. You see, these models, they've read through all the code ever written. They've analyzed every single security vulnerability. They've read through all the academic research on how to write formally verifiable code. They're not yet perfect, but they're getting closer. And you could imagine that in five, 10, 15 years, the code written by code will be far superior to human programmers. They will make less and less mistakes. Eventually, they won't make mistakes. And when you think about: Why do we even have security … because there will be tons of discovery of existing vulnerabilities, which we will then fix, making our systems better and better. And we have seen pretty catastrophic cybersecurity problems in the past. And we survived -- we were able to figure them out. I think we will be able to figure this one out as well. And I do see a future where we will have that \"tietokone,\" that knowledge machine. So I am an optimist. I am a technology optimist. I'm a cybersecurity optimist. Most importantly, I choose to be an optimist. And I hope you choose to be an optimist too. Thank you very much. (Applause)",
+  "gist": "s",
+  "status": "ok",
+  "src": "cc"
+ },
+ "Jw0S_FzPZn8": {
+  "channel": "WIRED",
+  "lang": "en",
+  "checked": "2026-12-14T16:12:57+00:00",
+  "title": "Professor Fact Checks Ancient Rome Slop",
+  "duration": 2275,
+  "published": "20261211",
+  "spoken": "en",
+  "spoken_v": 2,
+  "pace": 206.6,
+  "rare": 0.0499,
+  "var": 0.7956,
+  "cl": 0.0587,
+  "speech_s": 2253.9,
+  "tokens": 7762,
+  "kw": [
+   [
+    "things",
+    "Many things would take place on that sand.",
+    129,
+    132,
+    5.72,
+    35
+   ],
+   [
+    "actually",
+    "is not actually next to the Tiber River.",
+    20,
+    24,
+    5.49,
+    35
+   ],
+   [
+    "place",
+    "Many things would take place on that sand.",
+    129,
+    132,
+    5.71,
+    27
+   ],
+   [
+    "lot",
+    "This scene actually gets a lot right.",
+    26,
+    28,
+    5.61,
+    23
+   ],
+   [
+    "ancient",
+    "the first standing stone amphitheater in ancient Rome.",
+    14,
+    18,
+    4.68,
+    26
+   ],
+   [
+    "baths",
+    "So these videos always love to show ancient Roman baths",
+    1146,
+    1151,
+    4.44,
+    17
+   ],
+   [
+    "bread",
+    "We actually have carbonized Roman bread",
+    994,
+    996,
+    4.5,
+    13
+   ],
+   [
+    "accurate",
+    "And this is actually a pretty accurate",
+    467,
+    470,
+    4.57,
+    12
+   ],
+   [
+    "statue",
+    "It was in front of the statue",
+    895,
+    897,
+    4.09,
+    8
+   ],
+   [
+    "olive",
+    "and there's salts and there's other olive oil and wine.",
+    1221,
+    1225,
+    4.09,
+    6
+   ],
+   [
+    "dictator",
+    "from the dictator Sulla. This was the start of what many people call",
+    666,
+    671,
+    3.66,
+    6
+   ],
+   [
+    "elaborate",
+    "because she has this elaborate solid wood washing table",
+    1101,
+    1106,
+    4.06,
+    5
+   ],
+   [
+    "antiquity",
+    "These did not exist in antiquity.",
+    75,
+    78,
+    3.43,
+    11
+   ],
+   [
+    "coliseum",
+    "at the Coliseum, the first standing stone amphitheater in ancient Rome.",
+    13,
+    18,
+    3.17,
+    7
+   ],
+   [
+    "oysters",
+    "So Romans were seafood obsessed. They loved oysters.",
+    1789,
+    1794,
+    3.54,
+    6
+   ],
+   [
+    "dedicated",
+    "dedicated staircases to be able to do this.",
+    98,
+    102,
+    3.51,
+    5
+   ],
+   [
+    "toga",
+    "They're showing him in the toga praetexta,",
+    831,
+    834,
+    2.73,
+    5
+   ],
+   [
+    "embedded",
+    "that has the embedded holes for these ball bearings",
+    2086,
+    2090,
+    2.94,
+    3
+   ],
+   [
+    "terracotta",
+    "but little terracotta or metal pots of ink, totally normal.",
+    647,
+    651,
+    2.83,
+    3
+   ],
+   [
+    "triumphal",
+    "of their triumphal parade. That was the highest honor of sort of sartorial imagery,",
+    856,
+    862,
+    2.65,
+    3
+   ]
+  ],
+  "kx": [
+   [
+    "called",
+    "who has a token that's called a tessera.",
+    82,
+    85,
+    5.51,
+    22
+   ],
+   [
+    "little",
+    "Already we're off to a little bit of a questionable start",
+    17,
+    20,
+    5.75,
+    20
+   ],
+   [
+    "video",
+    "One thing that I have to say drives me nuts in this video",
+    60,
+    64,
+    5.43,
+    18
+   ],
+   [
+    "large",
+    "of all of these large red banners.",
+    64,
+    68,
+    5.39,
+    16
+   ],
+   [
+    "ate",
+    "that almost all Romans ate every day instead of meat.",
+    1079,
+    1083,
+    5.13,
+    15
+   ],
+   [
+    "next",
+    "is not actually next to the Tiber River.",
+    20,
+    24,
+    5.7,
+    14
+   ],
+   [
+    "temple",
+    "And then next to it is this temple that is entirely unclear",
+    1440,
+    1444,
+    4.45,
+    11
+   ],
+   [
+    "wine",
+    "and there's salts and there's other olive oil and wine.",
+    1221,
+    1225,
+    4.74,
+    10
+   ],
+   [
+    "pool",
+    "We see a pool that's there. It looks a little small to me.",
+    1184,
+    1188,
+    4.67,
+    9
+   ],
+   [
+    "extremely",
+    "is extremely hard to read. So let's actually take a closer look",
+    364,
+    368,
+    4.79,
+    8
+   ],
+   [
+    "hiding",
+    "and early 20s, he was actually hiding",
+    664,
+    667,
+    4.54,
+    8
+   ],
+   [
+    "meal",
+    "that we would say the first meal",
+    1694,
+    1696,
+    4.48,
+    8
+   ],
+   [
+    "marble",
+    "There would be marble or gilded stucco.",
+    1158,
+    1161,
+    3.96,
+    4
+   ],
+   [
+    "wax",
+    "It would've had wax coating. The thing that I don't like is that what we know",
+    585,
+    590,
+    3.92,
+    4
+   ],
+   [
+    "snack",
+    "We have a bread seller that's selling a snack to a soldier.",
+    1574,
+    1578,
+    3.9,
+    4
+   ],
+   [
+    "scroll",
+    "You hold a scroll out like this,",
+    653,
+    655,
+    3.86,
+    4
+   ],
+   [
+    "ceiling",
+    "on the ceiling turning around, and it revolved day and night, we're told.",
+    1994,
+    1999,
+    4.18,
+    3
+   ],
+   [
+    "farmer's",
+    "that was just for sale at a farmer's market",
+    989,
+    993,
+    4.15,
+    3
+   ],
+   [
+    "dining",
+    "and around the dining couches. These would be uproarious.",
+    1902,
+    1905,
+    3.49,
+    4
+   ],
+   [
+    "ubiquitous",
+    "is the ubiquitous presence of all of these large red banners.",
+    63,
+    68,
+    3.42,
+    4
+   ],
+   [
+    "gladiator",
+    "Here, someone has drawn an image of a gladiator",
+    413,
+    417,
+    3.19,
+    4
+   ],
+   [
+    "tavern",
+    "meaning a sort of general tavern,",
+    2112,
+    2115,
+    3.55,
+    3
+   ],
+   [
+    "midday",
+    "So this is an image of a midday meal, which traditionally,",
+    1759,
+    1763,
+    3.37,
+    3
+   ],
+   [
+    "stylus",
+    "This is being written as if someone has a stylus",
+    337,
+    341,
+    3.02,
+    3
+   ],
+   [
+    "nero's",
+    "inside the Emperor Nero's Golden Palace,",
+    1966,
+    1970,
+    2.19,
+    3
+   ],
+   [
+    "teeming",
+    "their ancient pools would have been teeming with bacteria.",
+    1276,
+    1280,
+    2.07,
+    3
+   ],
+   [
+    "gleaming",
+    "So it was this gleaming white facade.",
+    41,
+    45,
+    2.97,
+    2
+   ],
+   [
+    "archeological",
+    "The archeological site has mostly just excavated first",
+    173,
+    178,
+    2.93,
+    2
+   ],
+   [
+    "loaves",
+    "is putting loaves in and out,",
+    1028,
+    1031,
+    2.92,
+    2
+   ],
+   [
+    "papyrus",
+    "But also he's holding the papyrus entirely wrong.",
+    650,
+    654,
+    2.9,
+    2
+   ]
+  ],
+  "kxv": 2,
+  "roll_v": 1,
+  "tx": "- I'm Lauren Donovan Ginsberg, Professor of Roman History. Let's fact check some AI slop. Here we are about to go to the inaugural games at the Coliseum, the first standing stone amphitheater in ancient Rome. Already we're off to a little bit of a questionable start because the Coliseum is not actually next to the Tiber River. This scene actually gets a lot right. That's interesting. It's crowded. You can see people of all different class that are heading towards the games. You can see people are selling food on the side, souvenirs. That also would've happened. The vision that you get of the … trapped in their houses when the weight of all of those falling stones became so great that it collapsed roofs, it collapsed upper floors, and at that point, there was no escape. What seems to be happening here in the video with this giant cloud of dust is conflating two things that we know happened. So we're told that the cloud of ash that descended over Pompeii over the many hours after the explosion introduced a kind of darkness that was hard to describe. And we have one eyewitness account by a gentleman named Pliny the Younger. He writes, \"It's like you're in a room \"with all the … \"To Helena, our darling foster daughter, \"deserving of everything.\" So little Helena is being treated as if she's a member of the family. And this shows just in essence the emotional life of the Romans, I think, in much stronger relief than when we just talk about them as warriors and legal scholars. Okay, next. - to take everything. Not my people. - So this is a video about Cleopatra in the moment that the last independent kingdom in the Mediterranean falls to Rome, known as the Battle of Actium. What we know about the Battle of Actium is that it took place on a Gulf in Greece, not a land … Caesar crosses the boundary between Gaul and Italy. It's illegal for him to do so while still at the head of the army. Many negotiations had gone back and forth between Caesar and the Senate trying to stop this moment because the second that he crossed the Rubicon with his army, he was essentially invading his own homeland. This is what started the famous Civil Wars between him and his one-time friend, longtime rival Pompey the Great, that many think led to the end of the republic. So this is interesting. We're clearly trying to show the point in time in which Caesar has won the Civil Wars, … places so that it could be cut. That would be done with ropes as it baked. It was very dense, and that's both because of the coarse ground of grains that was used in antiquity, also the low hydration of their bread, and the fact that they were using things like barley and spelt. This idea of soft, airy bread that you can just take a bite out of is not something that would've existed for Roman bread. So this bread oven is actually pretty accurate in terms of its shape, in terms of the way the baker is putting loaves in and out, in terms of the number of loaves that can be fit in. The … work for me here is the large skylight that we see over the pool, steel beams that are going across, large panels of glass. If this were in Ancient Rome, this would be totally open to the sky. But I also have to take issue with the color of the pool. This is clearly a turquoise that's created by modern pool technology. Even though the Romans were a very hygienic people, their ancient pools would have been teeming with bacteria. This is a very quiet experience that this woman is having, and that's something we tend to value in modern spa experiences, but that would have nothing to do with … the place where they live. So this building, it's called the Basilica Aemilia, and this was a place that was imperially built, beautiful, and it's where a lot of monetary activity and administrative activity took place. So it was teeming with activity, but it wasn't exactly the Saturday morning farmer's market that we're seeing here. It was much more Wall Street than it was this image of people selling fruits and vegetables. We also see in the middle of the Forum inexplicably a famous statue of Marcus Aurelius. This statue exists elsewhere in Rome. It's a real statue. AI videos love to … Because if you were going to drink as much wine over the day as the Romans did, it needed to be highly watered down. So this is an image of a midday meal, which traditionally, would actually have been the biggest meal of the Roman day. So they're inverting this a little bit. What we call dinner should probably be the midday meal, but there would be a mid-morning snack because Romans would get up a lot earlier than we do. They would be up and busy by the time the sun rose. What he's eating on the screen is pretty accurate. Bread, goat cheese, olives, figs, grapes. But if you look at the … it probably isn't that the ceiling moved around because technologically in Ancient Rome, that would've been pretty impossible. It's probably that the floor moved around, if you think of those rotating restaurants of the last century. But if you think of a large imperial space, solid marble floors, the amount of people that it's holding, that would be really hard to be able to move that level of a round room in a circle. But the Romans had an answer to this in a recent technology that they had developed, which we call ball bearings. So on top of the subfloor would be a number of round … particular one is that the creator of this video has actually taken the name of a real bottle shop and put it over this bar, Ad Cucumas, which essentially means at the jugs or at the wine bar. And this is a place where people would go not necessarily to eat food like's being shown here, but they would go to have their pint at the end of the day, their glass of watered down wine. So I think it's always nice when these videos actually include the archeological excavations and the names of places that we've found. Well, that's enough AI slop about Rome for the day. I hope you learned something.",
+  "gist": "s",
+  "status": "ok",
+  "src": "cc"
+ },
+ "_o0R8hMPK24": {
+  "channel": "Matt Risinger",
+  "lang": "en",
+  "checked": "2026-12-14T16:13:22+00:00",
+  "title": "Build Science® 501 | Episode 8: Timber Frame Double Wall",
+  "duration": 1091,
+  "published": "20261214",
+  "spoken": "en",
+  "spoken_v": 2,
+  "pace": 172.7,
+  "rare": 0.0457,
+  "var": 0.7792,
+  "cl": 0.0486,
+  "speech_s": 1079.2,
+  "tokens": 3107,
+  "kw": [
+   [
+    "wall",
+    "Looks to me like we've got a double wall",
+    100,
+    105,
+    5.04,
+    26
+   ],
+   [
+    "yeah",
+    ">> Yeah, it's probably in the R48 range.",
+    165,
+    171,
+    5.37,
+    16
+   ],
+   [
+    "pretty",
+    ">> So double stud wall, it's pretty simple.",
+    135,
+    141,
+    5.38,
+    14
+   ],
+   [
+    "outside",
+    "touches the outside, one wall touches",
+    149,
+    154,
+    5.25,
+    13
+   ],
+   [
+    "panel",
+    "structurally insulated panel. That's some serious business.",
+    161,
+    169,
+    4.55,
+    16
+   ],
+   [
+    "frame",
+    "a timber frame that's exposed to the",
+    126,
+    129,
+    4.58,
+    10
+   ],
+   [
+    "roof",
+    "it looks like a SIPs roof happening as",
+    109,
+    115,
+    4.55,
+    9
+   ],
+   [
+    "dry",
+    "in the wall, right? And again, dry to",
+    771,
+    776,
+    4.74,
+    8
+   ],
+   [
+    "sips",
+    "it looks like a SIPs roof happening as",
+    109,
+    115,
+    3.67,
+    23
+   ],
+   [
+    "timber",
+    "a timber frame that's exposed to the",
+    126,
+    129,
+    4.01,
+    10
+   ],
+   [
+    "insulation",
+    "the inside, and then there's insulation",
+    151,
+    156,
+    3.67,
+    6
+   ],
+   [
+    "membrane",
+    "impermeable membrane >> Yep.",
+    475,
+    481,
+    3.82,
+    5
+   ],
+   [
+    "vapor",
+    ">> So we'll see that in the vapor profile.",
+    336,
+    341,
+    3.56,
+    10
+   ],
+   [
+    "plywood",
+    "straightforward. It was a plywood with a",
+    349,
+    355,
+    3.29,
+    4
+   ],
+   [
+    "adhering",
+    "500 SA, which is self-adhering. >> Okay.",
+    366,
+    371,
+    3.57,
+    3
+   ],
+   [
+    "homeowner",
+    "but the homeowner decided to GC it",
+    255,
+    261,
+    3.2,
+    3
+   ],
+   [
+    "outrigger",
+    "And then where is this outrigger coming",
+    170,
+    175,
+    2.29,
+    5
+   ],
+   [
+    "permeable",
+    "that's vapor permeable. Henry makes one",
+    736,
+    742,
+    2.76,
+    4
+   ],
+   [
+    "framer",
+    ">> And the second framer walked off the",
+    265,
+    270,
+    2.12,
+    3
+   ],
+   [
+    "outboard",
+    "cedar outriggers that is all outboard of",
+    122,
+    129,
+    2.86,
+    2
+   ]
+  ],
+  "kx": [
+   [
+    "put",
+    "you choose to put the windows, if this",
+    416,
+    422,
+    5.66,
+    12
+   ],
+   [
+    "talk",
+    "stuff on this episode to talk about. You",
+    88,
+    93,
+    5.42,
+    12
+   ],
+   [
+    "building",
+    "building paper rain screen system on the outside. So",
+    352,
+    359,
+    5.29,
+    12
+   ],
+   [
+    "kind",
+    "actually kind of a negative moment where",
+    175,
+    182,
+    5.45,
+    11
+   ],
+   [
+    "probably",
+    "right here, which not everybody probably",
+    103,
+    107,
+    5.37,
+    11
+   ],
+   [
+    "double",
+    "Looks to me like we've got a double wall",
+    100,
+    105,
+    5.01,
+    11
+   ],
+   [
+    "joint",
+    "and then you have a joint.",
+    455,
+    459,
+    4.71,
+    8
+   ],
+   [
+    "layer",
+    "starting with the blue control layer,",
+    294,
+    299,
+    4.4,
+    8
+   ],
+   [
+    "assemblies",
+    "flames. It's rated for 1-hour assemblies",
+    28,
+    33,
+    4.61,
+    7
+   ],
+   [
+    "seal",
+    "upper section air seal. The lower",
+    568,
+    575,
+    4.3,
+    6
+   ],
+   [
+    "basically",
+    "there, but it's basically one wall",
+    147,
+    152,
+    4.63,
+    5
+   ],
+   [
+    "zone",
+    "zone is this, Steve? >> This is climate zone five. This is up in",
+    246,
+    250,
+    4.72,
+    4
+   ],
+   [
+    "vented",
+    "there. And this is actually a vented",
+    312,
+    318,
+    3.8,
+    5
+   ],
+   [
+    "straightforward",
+    "straightforward on this. >> Water management's pretty",
+    347,
+    353,
+    3.83,
+    4
+   ],
+   [
+    "foam",
+    "fill foam >> Mhm.",
+    893,
+    897,
+    3.78,
+    4
+   ],
+   [
+    "thermal",
+    "three inches of thermal separation there, but it's basically one wall",
+    144,
+    152,
+    4.04,
+    3
+   ],
+   [
+    "shelf",
+    "we'll just grab this off the shelf,",
+    994,
+    999,
+    4.02,
+    3
+   ],
+   [
+    "thumb",
+    "rule of thumb is we'll call that X1 and",
+    391,
+    399,
+    4.01,
+    3
+   ],
+   [
+    "restrictive",
+    "restrictive >> Mhm.",
+    702,
+    708,
+    3.54,
+    2
+   ],
+   [
+    "siding",
+    "right? So that our siding can dry, but",
+    781,
+    788,
+    3.49,
+    2
+   ],
+   [
+    "sequencing",
+    "You know, this is where sequencing is",
+    608,
+    613,
+    3.38,
+    2
+   ],
+   [
+    "structurally",
+    "structurally insulated panel. That's some serious business.",
+    161,
+    169,
+    3.19,
+    2
+   ],
+   [
+    "aesthetics",
+    "to ones. It depends on the aesthetics.",
+    430,
+    435,
+    3.59,
+    1
+   ],
+   [
+    "spec",
+    "safety. Spec Fire Point on your next",
+    79,
+    84,
+    3.59,
+    1
+   ],
+   [
+    "overhang",
+    "talk about is overhang distance. >> Yeah, let's talk about that. That's a",
+    376,
+    381,
+    2.79,
+    2
+   ],
+   [
+    "interfacing",
+    "we have double wall interfacing with the",
+    220,
+    225,
+    2.54,
+    2
+   ],
+   [
+    "fixes",
+    "fixes, but the fixes is kind of like",
+    669,
+    676,
+    2.2,
+    2
+   ],
+   [
+    "tightness",
+    "air tightness and get those joints",
+    883,
+    889,
+    2.96,
+    1
+   ],
+   [
+    "gypsum",
+    "exterior gypsum. Considering the labor savings, I'd consider it a no-brainer.",
+    55,
+    64,
+    2.93,
+    1
+   ],
+   [
+    "plumb",
+    "It's not a plumb cut. It's a square cut",
+    548,
+    553,
+    2.92,
+    1
+   ]
+  ],
+  "kxv": 2,
+  "roll_v": 1,
+  "tx": "Steve Basic. >> Matt Risinger. >> Build Science. >> 501. >> All right, guys, let's get going. >> Welcome to Build Science 501. This series is presented by Arch Lite and Huber Engineered Woods. >> This episode is brought to you by Arch Lite Fire Point. This is a fire-rated structural sheathing made with patented intumescent technology that slows flames. It's rated for 1-hour assemblies in single-family homes, and in third-party burn testing, it held for well past an hour. In a fire, those extra minutes give families time to get out and first responders time to get in. Fire Point is also easy … cedar outriggers that is all outboard of a timber frame that's exposed to the interior. >> Oh wow, so there's timber So this is the timber frame in there as well. >> frame on the inside right there. >> Wow, that is very cool. >> So double stud wall, it's pretty simple. Two stud walls with some level of separation. I think that you would probably want to do at least two or three inches of thermal separation there, but it's basically one wall touches the outside, one wall touches the inside, and then there's insulation in the cavities of the wall, but more importantly between the walls. >> … somehow we had to bring our air barrier from outside of the double wall sheathing inside to the underside of the zip. >> Yeah, this is cool. This is very cool. Did you tell us already what climate zone is this, Steve? >> This is climate zone five. This is up in New England. >> Okay, so it's pretty cold out there. >> Yeah. I mean, this was a little bit of a you know, it's a pretty complex project, but the homeowner decided to GC it um himself, which is somewhat troublesome. We went through three framers on this project. >> Yikes. >> And the second framer walked off the project with the … on this. >> Water management's pretty straightforward. It was a plywood with a building paper rain screen system on the outside. So >> So plywood with a building paper. That was was that customer driven? Was that driven by you? >> customer driven. Um and it I say building paper, but I think this was a SIGA Majvest 500 SA, which is self-adhering. >> Okay. >> Um, so >> much higher performance than just standard building paper. >> you know, one of the things we haven't talked about that we should probably talk about is overhang distance. >> Yeah, let's talk about that. That's a … cracks and it rots out there because somebody's putting some kind of impermeable membrane >> Yep. >> there. So you really You know, you want to do two things. One, you want to make sure this joint is air tight down here as well as up there. And then whatever we put here, we want to make sure stuff can migrate through it. >> Yes. >> And not so much through the board itself, but through the joint. >> Mhm. >> And then that'll eliminate rot at that location. So we really want to control air movement in the whole building, but really in that SIPS panel because it is one of their top modes of … probably a piece of like 18-in SIGA Majvest. >> Okay. >> Um so and they the SA just simply means self-adhering, but you can also get it so it's not self-adhering. >> And then you can just tape it on the outside. >> and hammer tack it down until uh we put all the the SIPS panels and stuff on top. So there were a couple pieces here. You know, this is where sequencing is probably um played a major role and we never really talked about it and here we are episode eight, but you know, probably one of the toughest uh changes to go through when you're dealing with building science and building … This is the top layer of the zip, which is You know, we talked about this now being the most restrictive >> Mhm. >> from the SIPs outboard and from the SIPs inboard, we have drying. So in most cases here, it's going to be simply drywall on the inside. On the outside, we actually did a vented roof. >> And there's also a peel and stick membrane on top of that. So more than just taping the joints, you also did a full peel and stick membrane. >> to deal with those joints, yeah. And and we want to deal with them in a belt and suspenders. So this is kind of like, you know, if you're looking for … piece, dry to the outside, dry to the inside. >> Yeah, makes sense. Thermal, the last one. >> The last control layer. this is what kind of makes it the passive house and you know, everything about it. You have the closed cell, we have the double wall assembly, we have the SIPs panel on the roof. There's probably close to 7,000 sq ft of conditioned space. >> Oh my gosh. >> And I'm guessing his monthly energy bill is probably 250. And we ended up putting solar array and hot water and all this other stuff on. That's actually what the homeowner does. Um, in the end. So, it's zero … that corner. So, again, when you look at this from this perspective and and this is I think where these breakdown um 3Ds really work well, you can simply see that insulation level just goes up, folds up onto the roof, and then it comes down the other side, and you're done. It's pretty simple. >> Turns into a monopoly looking building. Very straightforward and fun to see a hybrid approach with that double wall and the SIPs on this project. >> We're doing one of these now we have on the boards where we're substituting the double wall with a 2x6 wall and 4 in of timber H P on the outside … assembly that we hadn't seen before, which is a hybrid approach with SIPs and double framing. The last thing I want to mention before we close it out, guys, if you're not already logged in, go over and log in over on buildshownetwork.com. We're getting towards the latter half of our episodes and don't waste your learning by not taking your quizzes. If you're logged in on our website, you can actually take the quizzes at the end of each program and you'll get your printed Build Science 501 certificate. With that being said, this is Build Science. >> 501. >> We'll see you on the next episode.",
+  "gist": "s",
+  "status": "ok",
+  "src": "auto"
+ },
+ "wJzagPa68nM": {
+  "channel": "This Old House",
+  "lang": "en",
+  "checked": "2026-12-14T16:14:52+00:00",
+  "title": "Lead and Oakum Joints | This Old House",
+  "duration": 292,
+  "published": "20261211",
+  "spoken": "en",
+  "spoken_v": 2,
+  "pace": 211.8,
+  "rare": 0.0351,
+  "var": 0.7741,
+  "cl": 0.0428,
+  "speech_s": 258.1,
+  "tokens": 911,
+  "kw": [
+   [
+    "lead",
+    "RICHARD: Right, so now we have to melt out the lead",
+    107,
+    111,
+    5.2,
+    14
+   ],
+   [
+    "old",
+    "down here and this is the last vestige of the old piping,",
+    40,
+    44,
+    5.75,
+    10
+   ],
+   [
+    "we're",
+    "We're underneath the kitchen and there's a new bathroom",
+    18,
+    21,
+    5.4,
+    6
+   ],
+   [
+    "building",
+    "We've worked the drain waste and vent down through the building.",
+    24,
+    28,
+    5.29,
+    6
+   ],
+   [
+    "joint",
+    "What we're going to do is pour a lead and oakum joint.",
+    139,
+    143,
+    4.71,
+    7
+   ],
+   [
+    "pack",
+    "Pack the joint, pack the joint, pack the joint,",
+    164,
+    168,
+    4.66,
+    7
+   ],
+   [
+    "pipe",
+    "Here's where the old pipe leaves the building,",
+    58,
+    61,
+    4.25,
+    6
+   ],
+   [
+    "cast",
+    "the old cast-iron drain line, that's going to go today.",
+    43,
+    47,
+    4.79,
+    5
+   ],
+   [
+    "pour",
+    "What we're going to do is pour a lead and oakum joint.",
+    139,
+    143,
+    4.1,
+    6
+   ],
+   [
+    "fitting",
+    "that's inside that bell fitting. And after enough of it is melted out,",
+    123,
+    130,
+    4.1,
+    4
+   ],
+   [
+    "melt",
+    "RICHARD: Right, so now we have to melt out the lead",
+    107,
+    111,
+    3.96,
+    4
+   ],
+   [
+    "drain",
+    "We've worked the drain waste and vent down through the building.",
+    24,
+    28,
+    4.07,
+    2
+   ],
+   [
+    "pvc",
+    "KEVIN: And we're replacing it with the new PVC here.",
+    46,
+    50,
+    3.21,
+    10
+   ],
+   [
+    "molten",
+    "this is to prevent the molten lead",
+    171,
+    174,
+    3.33,
+    2
+   ],
+   [
+    "stairs",
+    "So let's get the old stairs out of here.",
+    69,
+    73,
+    3.26,
+    2
+   ],
+   [
+    "plumbing",
+    "for all of the new plumbing, which is in your world, Richard.",
+    13,
+    17,
+    2.92,
+    3
+   ]
+  ],
+  "kx": [
+   [
+    "cool",
+    "RICHARD: Cool. So, Richard, why didn't that molten lead",
+    236,
+    241,
+    5.15,
+    4
+   ],
+   [
+    "house",
+    "Far corner of the house. We've worked the drain waste and vent down through the building.",
+    22,
+    28,
+    5.71,
+    3
+   ],
+   [
+    "side",
+    "Basically the opposite side of the house from where it starts.",
+    35,
+    39,
+    5.5,
+    3
+   ],
+   [
+    "run",
+    "And we run the pipes this way and go into that crawl space,",
+    29,
+    32,
+    5.49,
+    3
+   ],
+   [
+    "space",
+    "And we run the pipes this way and go into that crawl space,",
+    29,
+    32,
+    5.23,
+    3
+   ],
+   [
+    "inside",
+    "Inside, the wall was framed up",
+    4,
+    7,
+    5.19,
+    3
+   ],
+   [
+    "iron",
+    "the old cast-iron drain line, that's going to go today.",
+    43,
+    47,
+    4.74,
+    5
+   ],
+   [
+    "connection",
+    "this old connection, and that's not going to be easy.",
+    67,
+    70,
+    4.76,
+    4
+   ],
+   [
+    "solid",
+    "and turn it from a solid to a liquid.",
+    205,
+    208,
+    4.73,
+    3
+   ],
+   [
+    "remove",
+    "that's inside this connection and carefully remove this Y.",
+    110,
+    114,
+    4.71,
+    2
+   ],
+   [
+    "kitchen",
+    "We're underneath the kitchen and there's a new bathroom",
+    18,
+    21,
+    4.65,
+    2
+   ],
+   [
+    "bell",
+    "Now, you can see there's a bell right at the foundation wall,",
+    93,
+    97,
+    4.59,
+    2
+   ],
+   [
+    "runner",
+    "called the joint runner, which we throw up here and clamp on.",
+    187,
+    191,
+    4.18,
+    1
+   ],
+   [
+    "unbelievable",
+    "That is unbelievable. RICHARD: Cool.",
+    225,
+    239,
+    4.08,
+    1
+   ],
+   [
+    "underneath",
+    "We're underneath the kitchen and there's a new bathroom",
+    18,
+    21,
+    4.08,
+    1
+   ],
+   [
+    "medieval",
+    "KEVIN: Sounds medieval and messy. RICHARD: Absolutely.",
+    113,
+    117,
+    4.05,
+    1
+   ],
+   [
+    "subscribe",
+    "click on the subscribe button, to make sure that you get",
+    286,
+    289,
+    4.02,
+    1
+   ],
+   [
+    "beautifully",
+    "See the PVC run beautifully here behind the wall.",
+    49,
+    52,
+    3.92,
+    1
+   ],
+   [
+    "clamp",
+    "called the joint runner, which we throw up here and clamp on.",
+    187,
+    191,
+    3.45,
+    1
+   ],
+   [
+    "hemp",
+    "Oakum is an oiled hemp, and it's going to get packed",
+    142,
+    146,
+    3.42,
+    1
+   ],
+   [
+    "softened",
+    "It certainly softened the PVC. Now, the lead turned back to solid quickly,",
+    242,
+    246,
+    3.36,
+    1
+   ],
+   [
+    "wiggle",
+    "he can actually wiggle that old Y fitting out carefully.",
+    129,
+    133,
+    3.26,
+    1
+   ],
+   [
+    "watertight",
+    "to really make a watertight connection.",
+    259,
+    263,
+    2.79,
+    1
+   ],
+   [
+    "ladle",
+    "Now, it takes about five minutes to heat up that ladle of lead",
+    201,
+    206,
+    2.66,
+    1
+   ],
+   [
+    "adaptor",
+    "and this is the new adaptor to go between cast iron and PVC.",
+    135,
+    140,
+    2.64,
+    1
+   ],
+   [
+    "headroom",
+    "It saves so much space and headroom, that's great.",
+    51,
+    55,
+    2.63,
+    1
+   ],
+   [
+    "irregularities",
+    "and that helps Tommy deal with all these irregularities",
+    8,
+    12,
+    2.57,
+    1
+   ],
+   [
+    "vestige",
+    "down here and this is the last vestige of the old piping,",
+    40,
+    44,
+    2.54,
+    1
+   ]
+  ],
+  "kxv": 2,
+  "roll_v": 1,
+  "tx": "♪♪ Inside, the wall was framed up away from the rubblestone foundation, and that helps Tommy deal with all these irregularities to get insulation in here and to make room for all of the new plumbing, which is in your world, Richard. RICHARD: That's right, we had a good week here. We're underneath the kitchen and there's a new bathroom way up to the end on the second floor. Far corner of the house. We've worked the drain waste and vent down through the building. Right above us is the island kitchen sink. And we run the pipes this way and go into that crawl space, and now we've got to run it, with pitch, towards the front of the building here. Basically the opposite side of the house from where it starts. RICHARD: Remember this? There used to be a maze of pipes down here and this is the last vestige of the old piping, the old cast-iron drain line, that's going to go today. KEVIN: And we're replacing it with the new PVC here. See the PVC run beautifully here behind the wall. It saves so much space and headroom, that's great. That's right, so nice, open space here. But then we come to the front of the building. Here's where the old pipe leaves the building, right up against the foundation. KEVIN: That's a disaster. That can't stay, can it? TOM: We've got to make this go away, and we're gonna break this old connection, and that's not going to be easy. So let's get the old stairs out of here. So now with the stairs removed, you get a sense of what we have to do. Here is the new PVC coming back from the building, and now it's got to work its way over here to the old sewer pipe that exits the building. Now, you can see there's a bell right at the foundation wall, so that's what we're looking at right here. And if there was a piece of straight pipe like this, then we could just use an adapter like this -- simple. KEVIN: To connect PVC to the cast iron, but we don't have this straight piece. RICHARD: Right, so now we have to melt out the lead that's inside this connection and carefully remove this Y. KEVIN: Sounds medieval and messy. RICHARD: Absolutely. Kevin Bilo is doing the plumbing on our project this year, and he's using an acetylene torch to get in there and melt out that old lead that's inside that bell fitting. And after enough of it is melted out, he can actually wiggle that old Y fitting out carefully. So, Kevin, the old fitting is cleaned out, and this is the new adaptor to go between cast iron and PVC. What we're going to do is pour a lead and oakum joint. Oakum is an oiled hemp, and it's going to get packed around the back side. And then we're going to pour hot lead down between the PVC and the cast iron. - Here you go, Kev. - Thank you. KEVIN: So the PVC is a new addition, but originally cast-iron joints were made this way for how long? RICHARD: From the beginning of plumbing up till just after the Second World War, this was the only choice you had. Pack the joint, pack the joint, pack the joint, pour hot lead in, and then pack it afterward. KEVIN: So as he packs this oakum in there, this is to prevent the molten lead from going behind this fitting? RICHARD: Right. It acts as a form to sit in the back side. It won't burn when hot lead goes in there and holds it in place. But it looks like as soon as you pour this, it's going all over the floor. KEVIN B.: That's why we need this tool called the joint runner, which we throw up here and clamp on. Leaves an opening, and it will pour out lead right in the top there. KEVIN: So are we ready for the lead? RICHARD: Let's heat it up. Now, it takes about five minutes to heat up that ladle of lead and turn it from a solid to a liquid. KEVIN: Oh, wow. RICHARD: You're about a third of the way down. KEVIN: It looked solid before you did that. That is unbelievable. RICHARD: Cool. So, Richard, why didn't that molten lead just melt that PVC? It certainly softened the PVC. Now, the lead turned back to solid quickly, but the PVC will take about 30 minutes to cool again before we want to work on it. KEVIN: Wow. And there it is. RICHARD: Nice and shiny. KEVIN: Look at that. RICHARD: So with it cooled, the last thing Kevin's got to do is to pack, or cock, the lead back tight, to really make a watertight connection. KEVIN: Well, thank you, Kevin. That's the first time that I've seen a lead joint poured, that's pretty cool. There was a day that that was the standard connection. I'm glad we don't do it too often these days. I'm glad you showed it to us so thanks for that. ♪♪ Thanks for watching. This Old House has got a video for just about every home improvement project, so be sure to check out the others. And if you like what you see, click on the subscribe button, to make sure that you get our newest videos right in your feed.",
+  "gist": "w",
+  "status": "ok",
+  "src": "cc"
  }
 }
