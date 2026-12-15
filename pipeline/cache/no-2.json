@@ -12336,13 +12336,14 @@
  "bWwOO5RaaMU": {
   "channel": "NRK",
   "lang": "no",
-  "checked": "2026-11-12T00:35:51+00:00",
+  "checked": "2026-12-15T14:58:06+00:00",
   "title": "NRKs VM-låt: «Sammen for Norge» - karaokeversjon",
   "duration": 193,
   "published": "20260604",
   "spoken": "",
   "spoken_v": 2,
-  "status": "nosubs"
+  "status": "thin",
+  "asr": "small"
  },
  "AFiMCKWJyGM": {
   "channel": "Simply Norsk",
@@ -29176,13 +29177,381 @@
  "WuL2Tm1munY": {
   "channel": "Ett Lite Bildeglimt",
   "lang": "no",
-  "checked": "2026-11-12T03:15:32+00:00",
+  "checked": "2026-12-15T15:17:37+00:00",
   "title": "#228: En dyrebutikk (Upper-Beginner Norwegian Listening Practice)",
   "duration": 308,
   "published": "20230710",
   "spoken": "",
   "spoken_v": 2,
-  "status": "nosubs"
+  "status": "ok",
+  "asr": "small",
+  "pace": 129.2,
+  "rare": 0.0897,
+  "var": 0.6339,
+  "cl": 0.0228,
+  "speech_s": 305.5,
+  "tokens": 658,
+  "kw": [
+   [
+    "dyr",
+    "Øy, her var det mange små dyr, dette er veldig rart, så dette er en sav, og så pitteliten, den er kjempeliten, den står i hånda til en mann ",
+    0,
+    30,
+    5.04,
+    8
+   ],
+   [
+    "små",
+    "Øy, her var det mange små dyr, dette er veldig rart, så dette er en sav, og så pitteliten, den er kjempeliten, den står i hånda til en mann ",
+    0,
+    30,
+    5.54,
+    6
+   ],
+   [
+    "vest",
+    "Her har du veldig fine blonder i nederst på ermet, og så litt samme i halsen her, så har han på at det er en vest, en gul vest.",
+    49,
+    63,
+    4.86,
+    5
+   ],
+   [
+    "egentlig",
+    "Og egentlig ikke noe mye skjegg.",
+    86,
+    90,
+    5.62,
+    4
+   ],
+   [
+    "hester",
+    "Vi er hester og selver. Og en kuh kanskje.",
+    101,
+    106,
+    4.39,
+    6
+   ],
+   [
+    "forskjellige",
+    "Og bak så er det mange forskjellige dyr.",
+    93,
+    100,
+    4.68,
+    3
+   ],
+   [
+    "henger",
+    "Nå i stedet for at de er på en går, så er de i disse burene som henger i denne dyreputikken.",
+    158,
+    168,
+    4.64,
+    3
+   ],
+   [
+    "rart",
+    "Øy, her var det mange små dyr, dette er veldig rart, så dette er en sav, og så pitteliten, den er kjempeliten, den står i hånda til en mann ",
+    0,
+    30,
+    4.32,
+    3
+   ],
+   [
+    "jakke",
+    "Man har ofte først en skjorte, og så en vest, og så en jakke, og jakka har ermer.",
+    65,
+    73,
+    3.88,
+    3
+   ],
+   [
+    "esel",
+    "Ja, ja. Eller et esel. Ja.",
+    110,
+    115,
+    3.67,
+    3
+   ],
+   [
+    "eksotiske",
+    "Det øgler og edderkoper og slanger. Ikke så ofte, men du har sånn eksotiske dyreputikker.",
+    280,
+    288,
+    3.58,
+    5
+   ],
+   [
+    "forundra",
+    "Øy, her var det mange små dyr, dette er veldig rart, så dette er en sav, og så pitteliten, den er kjempeliten, den står i hånda til en mann ",
+    0,
+    30,
+    3.08,
+    2
+   ],
+   [
+    "server",
+    "Her er det en kuh, her er det server, og her er det også en hest, tror jeg.",
+    105,
+    111,
+    2.89,
+    5
+   ],
+   [
+    "bur",
+    "De er i bur. Ja.",
+    135,
+    139,
+    2.89,
+    4
+   ],
+   [
+    "øgler",
+    "Øgler. Øgler, det er ikke fullt så vanlig, men det kan ha det.",
+    274,
+    281,
+    2.55,
+    3
+   ],
+   [
+    "ermer",
+    "Så en vest den har ikke ermer?",
+    62,
+    65,
+    2.44,
+    3
+   ]
+  ],
+  "kx": [
+   [
+    "mannen",
+    "Og mannen ser veldig fornøyd ut, dette ser ut som det kanskje er en butikk og kanskje det er mannen som eier butikken.",
+    29,
+    45,
+    5.62,
+    3
+   ],
+   [
+    "sånn",
+    "Det er noen sånn skjeggstubber. Skjeggstubber, ja.",
+    89,
+    94,
+    5.6,
+    3
+   ],
+   [
+    "laget",
+    "Eller så har han laget dem av noe, og så er de ikke levende.",
+    167,
+    175,
+    5.39,
+    3
+   ],
+   [
+    "vet",
+    "Men det som er litt rart, og dette er mest dyr, jeg vet ikke hva det er.",
+    125,
+    131,
+    5.35,
+    3
+   ],
+   [
+    "ofte",
+    "Man har ofte først en skjorte, og så en vest, og så en jakke, og jakka har ermer.",
+    65,
+    73,
+    5.61,
+    2
+   ],
+   [
+    "annen",
+    "En eller annen slags dyrebutikk, men vanligvis i en dyrebutikk så har man kjærledyr.",
+    256,
+    265,
+    5.6,
+    2
+   ],
+   [
+    "butikk",
+    "Og mannen ser veldig fornøyd ut, dette ser ut som det kanskje er en butikk og kanskje det er mannen som eier butikken.",
+    29,
+    45,
+    4.72,
+    2
+   ],
+   [
+    "gul",
+    "Her har du veldig fine blonder i nederst på ermet, og så litt samme i halsen her, så har han på at det er en vest, en gul vest.",
+    49,
+    63,
+    4.34,
+    2
+   ],
+   [
+    "hånda",
+    "Øy, her var det mange små dyr, dette er veldig rart, så dette er en sav, og så pitteliten, den er kjempeliten, den står i hånda til en mann ",
+    0,
+    30,
+    4.79,
+    1
+   ],
+   [
+    "ordentligere",
+    "Men hun ser litt forundra ut, så jeg misstenker at disse må være ordentligere dyr, for ellers hadde ikke hun hatt det uttrykket i ansiktet.",
+    190,
+    200,
+    4.79,
+    1
+   ],
+   [
+    "helt",
+    "De øynbryndene går helt opp, så overrasket.",
+    199,
+    206,
+    4.78,
+    1
+   ],
+   [
+    "uttrykket",
+    "Men hun ser litt forundra ut, så jeg misstenker at disse må være ordentligere dyr, for ellers hadde ikke hun hatt det uttrykket i ansiktet.",
+    190,
+    200,
+    4.77,
+    1
+   ],
+   [
+    "skjorte",
+    "Man har ofte først en skjorte, og så en vest, og så en jakke, og jakka har ermer.",
+    65,
+    73,
+    4.12,
+    1
+   ],
+   [
+    "fiskere",
+    "Fisk, fiskere ja. Øgler.",
+    272,
+    277,
+    4.11,
+    1
+   ],
+   [
+    "overrasket",
+    "De øynbryndene går helt opp, så overrasket.",
+    199,
+    206,
+    3.94,
+    1
+   ],
+   [
+    "gammeldags",
+    "Og han er kledd på en liten gammeldags måte.",
+    44,
+    50,
+    3.93,
+    1
+   ],
+   [
+    "magi",
+    "Og så har han gjort etterlørant magisk, gjort noe magi, og så har de blitt kjempe små.",
+    151,
+    159,
+    3.92,
+    1
+   ],
+   [
+    "burene",
+    "Nå i stedet for at de er på en går, så er de i disse burene som henger i denne dyreputikken.",
+    158,
+    168,
+    3.87,
+    1
+   ],
+   [
+    "treverk",
+    "Og så har han laget, han har brukt litt ull og litt treverk og litt forskjellig, og så lager disse små dyrne.",
+    179,
+    189,
+    3.36,
+    1
+   ],
+   [
+    "trillet",
+    "Så han har trillet disse dyrne små.",
+    142,
+    146,
+    3.34,
+    1
+   ],
+   [
+    "art",
+    "Og hvert bur har bare én type dyr, én dyr og art.",
+    222,
+    229,
+    3.31,
+    1
+   ],
+   [
+    "saven",
+    "Øy, her var det mange små dyr, dette er veldig rart, så dette er en sav, og så pitteliten, den er kjempeliten, den står i hånda til en mann ",
+    0,
+    30,
+    3.18,
+    1
+   ],
+   [
+    "dyrebutikk",
+    "En eller annen slags dyrebutikk, men vanligvis i en dyrebutikk så har man kjærledyr.",
+    256,
+    265,
+    2.51,
+    2
+   ],
+   [
+    "marsvin",
+    "Kjærledyr, så det kan være hamster eller kanin, marsvin, ful, pappa-gøye.",
+    264,
+    273,
+    2.85,
+    1
+   ],
+   [
+    "magiker",
+    "Jeg tror han er en magiker.",
+    138,
+    142,
+    2.84,
+    1
+   ],
+   [
+    "hamster",
+    "Kjærledyr, så det kan være hamster eller kanin, marsvin, ful, pappa-gøye.",
+    264,
+    273,
+    2.75,
+    1
+   ],
+   [
+    "sev",
+    "Så her har vi kanskje en sev, vi vet ikke.",
+    228,
+    232,
+    2.54,
+    1
+   ],
+   [
+    "kledd",
+    "Og han er kledd på en liten gammeldags måte.",
+    44,
+    50,
+    2.51,
+    1
+   ]
+  ],
+  "kxv": 2,
+  "roll_v": 1,
+  "tx": "Øy, her var det mange små dyr, dette er veldig rart, så dette er en sav, og så pitteliten, den er kjempeliten, den står i hånda til en mann og så her er en jente som ser på saven og hun ser litt forundra ut, nesten for skrekka. Og mannen ser veldig fornøyd ut, dette ser ut som det kanskje er en butikk og kanskje det er mannen som eier butikken. Og han er kledd på en liten gammeldags måte. Her har du veldig fine blonder i nederst på ermet, og så litt samme i halsen her, så har han på at det er en vest, en gul vest. Så en vest den har ikke ermer? Nei. Man har ofte først en skjorte, og så en vest, og så en jakke, og jakka har ermer. Så den blå det er jakke, og den gule det er vest. Og så har han på seg hatt. Ja, så han ser litt gammel daks ut. Og så har han en barrt. Ja, her har han barrt. Og egentlig ikke noe mye skjegg. Det er noen sånn skjeggstubber. Skjeggstubber, ja. Og bak så er det mange forskjellige dyr. Eller egentlig ikke så mange forskjellige dyr. Vi er hester og selver. Og en kuh kanskje. Her er det en kuh, her er det server, og her er det også en hest, tror jeg. Ja, ja. Eller et esel. Ja. Og så her, de er hester. De er hester. Ja. Og her har vi også, det må være et esel. Ja. Og så har vi server her. Ja. Men det som er litt rart, og dette er mest dyr, jeg vet ikke hva det er. Kanskje en selv. Ja, kanskje. Det er litt hanskelig å si. De er i bur. Ja. Jeg tror han er en magiker. Kanskje det. Så han har trillet disse dyrne små. Det er egentlig vanlig dyr som man finner på en går. Og så har han gjort etterlørant magisk, gjort noe magi, og så har de blitt kjempe små. Nå i stedet for at de er på en går, så er de i disse burene som henger i denne dyreputikken. Eller så har han laget dem av noe, og så er de ikke levende. Det kan det være. Kanskje dette ikke er en dyreputikk, men en lekebutikk. Og så har han laget, han har brukt litt ull og litt treverk og litt forskjellig, og så lager disse små dyrne. Kanskje det. Men hun ser litt forundra ut, så jeg misstenker at disse må være ordentligere dyr, for ellers hadde ikke hun hatt det uttrykket i ansiktet. De øynbryndene går helt opp, så overrasket. Ja, så mange, mange bur som vi ser, og de henger i tråer, jeg gjerne. Det er tråer som de henger fra taket, kanskje. Her er det masse tråer. Ser at det kommer mange bur. Og hvert bur har bare én type dyr, én dyr og art. Så her har vi kanskje en sev, vi vet ikke. Her har vi bare server, her har vi bare et Esel, her har vi tre hester, her har vi flere server, og her har vi sånn synevis en hest, så vet vi ikke her server kanskje. Og flere bør lenger ned. Så kanskje der er noen jaiter her, men vi ser ingen jaiter. Så dette er veldig rart. En eller annen slags dyrebutikk, men vanligvis i en dyrebutikk så har man kjærledyr. Kjærledyr, så det kan være hamster eller kanin, marsvin, ful, pappa-gøye. Fisk, fiskere ja. Øgler. Øgler, det er ikke fullt så vanlig, men det kan ha det. Det øgler og edderkoper og slanger. Ikke så ofte, men du har sånn eksotiske dyreputikker. Men dette er mer gåsdyr. Ikke sant, så de er ikke eksotiske egentlig, men det at de er så små, det gjør at de er litt eksotiske. Så det er dette her, dette er en eksotisk dyreputik, men eksotisk på en litt annen måte.",
+  "gist": "w",
+  "src": "asr"
  },
  "r4nAVJfVWHE": {
   "channel": "Norwegian with Ilys",
@@ -131189,8 +131558,8 @@
   "lang": "no",
   "status": "error",
   "error": "빈 응답 (YouTube가 영상 정보를 주지 않음)",
-  "checked": "2026-12-14T16:05:13+00:00",
-  "tries": 2
+  "checked": "2026-12-15T05:04:51+00:00",
+  "tries": 3
  },
  "sNoz0kgCgCk": {
   "channel": "Level Up Norge",
@@ -132043,5 +132412,21 @@
   "gist": "s",
   "status": "ok",
   "src": "auto"
+ },
+ "XpSgdk7UNJc": {
+  "channel": "Mikael's Norwegian Lessons",
+  "lang": "no",
+  "status": "error",
+  "error": "빈 응답 (YouTube가 영상 정보를 주지 않음)",
+  "checked": "2026-12-15T05:07:38+00:00",
+  "tries": 1
+ },
+ "xH7WER_-Dwc": {
+  "channel": "Mikael's Norwegian Lessons",
+  "lang": "no",
+  "status": "error",
+  "error": "빈 응답 (YouTube가 영상 정보를 주지 않음)",
+  "checked": "2026-12-15T05:09:14+00:00",
+  "tries": 1
  }
 }
