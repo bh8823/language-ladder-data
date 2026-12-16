@@ -24370,13 +24370,405 @@
  "uHRCottOUIk": {
   "channel": "To Understand Norwegian",
   "lang": "no",
-  "checked": "2026-11-12T05:24:10+00:00",
+  "checked": "2026-12-15T21:47:59+00:00",
   "title": "FROM STAVANGER TO LOFOTEN - Bodø: Saltstraumen, Beach Walk And More (Easy Norwegian)",
   "duration": 815,
   "published": "20251011",
   "spoken": "",
   "spoken_v": 2,
-  "status": "nosubs"
+  "status": "ok",
+  "asr": "small",
+  "pace": 86.0,
+  "rare": 0.1088,
+  "var": 0.7619,
+  "cl": 0.0387,
+  "speech_s": 775.6,
+  "tokens": 1112,
+  "kw": [
+   [
+    "finner",
+    "Rett ved saltstrømen finner du også en jettegryte.",
+    121,
+    128,
+    5.74,
+    9
+   ],
+   [
+    "komme",
+    "Siden saltstrøymen var ganske svak når vi var der, skal vi prøve å komme tilbake klocka 6 for å se om den er sterkere da.",
+    256,
+    271,
+    5.74,
+    7
+   ],
+   [
+    "små",
+    "men mange små tidevannstrøm som spinner hele tiden.",
+    105,
+    112,
+    5.54,
+    7
+   ],
+   [
+    "ganske",
+    "Akkurat nå er saltstrømmen ganske svak, men om noen timer, når klokka blir 6, skal den være enda sterkere.",
+    228,
+    241,
+    5.52,
+    6
+   ],
+   [
+    "bodø",
+    "Nå skal vi videre til Bodø, der vi skal se på Salkstrønnen,",
+    23,
+    31,
+    4.74,
+    5
+   ],
+   [
+    "halv",
+    "Jeg tror vi er støkk, vi har nå gått i en og en halv time, klokket er halv 10 og det ble snart mørkt, og vi har gått oss, vil.",
+    610,
+    632,
+    4.71,
+    3
+   ],
+   [
+    "vakker",
+    "Altså, kjusten her på Bodø er bare så vakker.",
+    571,
+    580,
+    4.53,
+    3
+   ],
+   [
+    "strand",
+    "Men vi er egentlig på utskikk etter en annen strand.",
+    512,
+    520,
+    4.24,
+    3
+   ],
+   [
+    "klokka",
+    "Akkurat nå er saltstrømmen ganske svak, men om noen timer, når klokka blir 6, skal den være enda sterkere.",
+    228,
+    241,
+    3.97,
+    11
+   ],
+   [
+    "heter",
+    "Dette heter skolebolle eller skolebrød. Da har vi funnet to soldeposa.",
+    327,
+    341,
+    4.02,
+    3
+   ],
+   [
+    "broa",
+    "Men vi skal bare stå på land og kanskje på broa der med bote og se hva vi ser.",
+    55,
+    65,
+    4.11,
+    2
+   ],
+   [
+    "dusj",
+    "Så her på færgekajen skal vi se om vi finner do og dusj,",
+    752,
+    759,
+    4.11,
+    2
+   ],
+   [
+    "spinner",
+    "men mange små tidevannstrøm som spinner hele tiden.",
+    105,
+    112,
+    3.29,
+    3
+   ],
+   [
+    "vannet",
+    "Så det som skjer i saltstrømmen er at vannet presses opp.",
+    186,
+    194,
+    3.21,
+    3
+   ],
+   [
+    "malstrøm",
+    "Forhåpentligvis er denne verdens største malstrøm vi borde,",
+    81,
+    87,
+    2.29,
+    5
+   ],
+   [
+    "fullmåne",
+    "Saltsstrømmen er størst når det er fullmåne, og innart er det faktisk fullmåne.",
+    64,
+    75,
+    2.96,
+    2
+   ],
+   [
+    "stranda",
+    "Dette er stranda på mjelle, veldig vakkert, veldig fint.",
+    491,
+    501,
+    2.5,
+    2
+   ]
+  ],
+  "kx": [
+   [
+    "kjøpt",
+    "Og jeg har kjøpt en bolle.",
+    323,
+    328,
+    5.56,
+    5
+   ],
+   [
+    "stor",
+    "Men av og til samles alle disse små malstrømene og blir til én stor.",
+    111,
+    121,
+    5.76,
+    4
+   ],
+   [
+    "faktisk",
+    "Det er veldig kuh. Du kan dykke faktisk bort for å se på den under vann.",
+    48,
+    56,
+    5.64,
+    4
+   ],
+   [
+    "fint",
+    "Dette er stranda på mjelle, veldig vakkert, veldig fint.",
+    491,
+    501,
+    5.21,
+    4
+   ],
+   [
+    "timer",
+    "Akkurat nå er saltstrømmen ganske svak, men om noen timer, når klokka blir 6, skal den være enda sterkere.",
+    228,
+    241,
+    5.11,
+    4
+   ],
+   [
+    "sterkere",
+    "Akkurat nå er saltstrømmen ganske svak, men om noen timer, når klokka blir 6, skal den være enda sterkere.",
+    228,
+    241,
+    5.0,
+    4
+   ],
+   [
+    "hele",
+    "men mange små tidevannstrøm som spinner hele tiden.",
+    105,
+    112,
+    4.78,
+    2
+   ],
+   [
+    "fisk",
+    "Så vannet tar med seg ting fra havbunden som korallar, algar, fisk og andre små dyr.",
+    193,
+    203,
+    4.71,
+    2
+   ],
+   [
+    "båt",
+    "Du kan reise med båt for å se på den eller vannskuter.",
+    43,
+    49,
+    4.7,
+    2
+   ],
+   [
+    "håper",
+    "Så håper vi kommer ned før det blir mørkt.",
+    631,
+    637,
+    4.68,
+    2
+   ],
+   [
+    "aktivitet",
+    "Så forhåpentligvis får vi se mye aktivitet i saltsstrømmen.",
+    74,
+    82,
+    4.56,
+    2
+   ],
+   [
+    "svak",
+    "Akkurat nå er saltstrømmen ganske svak, men om noen timer, når klokka blir 6, skal den være enda sterkere.",
+    228,
+    241,
+    4.46,
+    2
+   ],
+   [
+    "skjær",
+    "Ja, det er liksom det vi går på nå kalles et skjær.",
+    553,
+    560,
+    3.94,
+    2
+   ],
+   [
+    "videre",
+    "Nå skal vi videre til Bodø, der vi skal se på Salkstrønnen,",
+    23,
+    31,
+    3.81,
+    2
+   ],
+   [
+    "bolle",
+    "Men først skal jeg kjøpe en bolle for å gode bak en slik.",
+    307,
+    318,
+    3.74,
+    2
+   ],
+   [
+    "havn",
+    "Men dette er vartfor bodø havn.",
+    769,
+    775,
+    4.18,
+    1
+   ],
+   [
+    "billett",
+    "Men nå kjører vi til Fariekeien, og vi har ikke kjøpt billett for å komme oss fra Ode til.",
+    681,
+    693,
+    4.16,
+    1
+   ],
+   [
+    "human",
+    "Så nå skal vi vente litt i vennen, se litt Detroit becomes human med Jacksepticeye og bare spise litt kveldsmart og vente til klokka blir ci",
+    774,
+    791,
+    4.16,
+    1
+   ],
+   [
+    "krabber",
+    "Vi ville se om vi finner krabber.",
+    435,
+    440,
+    3.59,
+    1
+   ],
+   [
+    "done",
+    "Done og dusjene er stengt. De stengte klokka 8,",
+    763,
+    770,
+    3.52,
+    1
+   ],
+   [
+    "dykke",
+    "Det er veldig kuh. Du kan dykke faktisk bort for å se på den under vann.",
+    48,
+    56,
+    3.37,
+    1
+   ],
+   [
+    "soveposer",
+    "Vi skal innen på dette kjøpesenteret, for vi tror det blir ganske kalt i Lofoten, så vi skal se om vi finner noen gode soveposer å like i me",
+    278,
+    308,
+    3.06,
+    1
+   ],
+   [
+    "steiner",
+    "Dette er en jettigryte, og de lages av at det ligger en stein, eller flere steiner, som graver seg ned i fjellet.",
+    128,
+    142,
+    3.05,
+    1
+   ],
+   [
+    "fryser",
+    "Så fryser vi hvertfall ikke. Nå er klokka 6, og vi er tilbake ved saltstrønnen.",
+    352,
+    364,
+    3.01,
+    1
+   ],
+   [
+    "borde",
+    "Forhåpentligvis er denne verdens største malstrøm vi borde,",
+    81,
+    87,
+    2.9,
+    1
+   ],
+   [
+    "kveldstur",
+    "Det er uansett veldig fint med en kveldstur her.",
+    533,
+    539,
+    2.85,
+    1
+   ],
+   [
+    "majestetiske",
+    "Det er sjekt å se når man kjører opp mot nord, at det er mye elke rundt, og at de er store, fine, majestetiske dyr.",
+    657,
+    682,
+    2.79,
+    1
+   ],
+   [
+    "lekk",
+    "Å, er det litt lekk? Hei, Søv, den søv på veien, hei, denne stranden her heter Lille Bahamas, men det ligner jo ikke sånn, veldig mye på Bah",
+    579,
+    610,
+    2.76,
+    1
+   ],
+   [
+    "snart",
+    "Jeg tror vi er støkk, vi har nå gått i en og en halv time, klokket er halv 10 og det ble snart mørkt, og vi har gått oss, vil.",
+    610,
+    632,
+    2.72,
+    1
+   ],
+   [
+    "avstikker",
+    "Vi fant en liten avstikker. Vi ville se om vi finner krabber.",
+    431,
+    440,
+    2.71,
+    1
+   ]
+  ],
+  "kxv": 2,
+  "roll_v": 1,
+  "tx": "Vi har skjørt fra Stavanger til Lofoten, og dette er alt vi gjorde i løpet av turen. La meg vise dere ting dere kan se og oppleve i Norge. Nå skal vi videre til Bodø, der vi skal se på Salkstrønnen, verdens sterkeste magstrøn eller tidevannstrøn. På saltstrømmen kan du se på ved å stå på land og skikke på den. Du kan reise med båt for å se på den eller vannskuter. Det er veldig kuh. Du kan dykke faktisk bort for å se på den under vann. Men vi skal bare stå på land og kanskje på broa der med bote og se hva vi ser. Saltsstrømmen er størst når det er fullmåne, og innart er det faktisk fullmåne. Så forhåpentligvis får vi se mye aktivitet i saltsstrømmen. Forhåpentligvis er denne verdens største malstrøm vi borde, imponerende å se på. Her ser vi litt av saltsstrømmen. Og saltstrømmen er ikke bare én malstrøm eller tidevannstrøm, men mange små tidevannstrøm som spinner hele tiden. Men av og til samles alle disse små malstrømene og blir til én stor. Rett ved saltstrømen finner du også en jettegryte. Dette er en jettigryte, og de lages av at det ligger en stein, eller flere steiner, som graver seg ned i fjellet. Så en jettigryte er ofte dypare enn den er bred. Selv om den ikke ser så dyrt ut, så vet vi faktisk ikke hvor langt ned jättekryt det går. Og her ser vi at mange små malstrømmer spinner bortover. Her ser vi saltstrømmen, kan du også se i båt, og det er også populært å fiske her ved saltstrømmen. Så det som skjer i saltstrømmen er at vannet presses opp. Så vannet tar med seg ting fra havbunden som korallar, algar, fisk og andre små dyr. og presser dem til overflaten. Derfor er det populært og fisket, men det gjør også at fulene er trives veldig godt. Så saltstrømmen lager et matfat til fuler. Fuler liker å fly og plukke opp maten sin fra saltstrømmen. Akkurat nå er saltstrømmen ganske svak, men om noen timer, når klokka blir 6, skal den være enda sterkere. Og dere kan sjekke hvor sterk saltstrømmen er ved å sjekke ut denne nedsiden. Oi, har han fått fisk? Eller har han truffet bonden? Siden saltstrøymen var ganske svak når vi var der, skal vi prøve å komme tilbake klocka 6 for å se om den er sterkere da. Vi fant en gullbil. Kjekk. Gullfarget. Kult. Vi skal innen på dette kjøpesenteret, for vi tror det blir ganske kalt i Lofoten, så vi skal se om vi finner noen gode soveposer å like i mens vi sover over i Lofoten, slik at vi ikke blir så kalle. Men først skal jeg kjøpe en bolle for å gode bak en slik. Den vil ha en baguette med kjøllingmango. Og jeg har kjøpt en bolle. Dette heter skolebolle eller skolebrød. Da har vi funnet to soldeposa. Jeg har kjøpt en til 5 grader, han har kjøpt en til 10 grader. Vi skal også ha litt mer bull. Så fryser vi hvertfall ikke. Nå er klokka 6, og vi er tilbake ved saltstrønnen. La oss se om det er mer liv her denne gangen. En kviklunch på veien. Det ser ut som det er mer aktiviteter. Denne gangen går vi for broa for å se noe. Litt mer liv i malstrømmen denne gangen. Det er mange små malstrømmer som spinner. Men du har med alt dette lange hært. Hært ser vi saltstrømmen starter og går nedover. Koselige bilder. Vi fant en liten avstikker. Vi ville se om vi finner krabber. Nei, det er ikke ganske slet. Det er jo fra forvegningen. Det er et sjelett til noe fiskeben. Det er i hvert fall et krabbeskal. Det er tomt. Vi var med Saltstrømmen to ganger. Så det er tydeligvis viktig å være opps på hvilke tidspunkt man går der, der som man ønsker å se saltstrømmen med mest bevegelse. Nå er vi ute og ser litt på strandene i Bodø, fordi i Bodø er det faktisk ganske mange vakre strander. Dette er stranda på mjelle, veldig vakkert, veldig fint. Og somar vi litt inn, ser vi lo foten der borte. Man må ta ferie for å komme seg dit. Men vi er egentlig på utskikk etter en annen strand. Men man må gå et godt stykke for å komme til den. Så vi går nå, klokket er 8. Og så får vi se om vi finner den eller ikke. Det er uansett veldig fint med en kveldstur her. Nå har vi kommet til Saltvika, heter denne plassen. Ja, det er liksom det vi går på nå kalles et skjær. Dette er et skjær. Altså, sjekk dette blå vannet. Han prøver å klattre opp. Altså, kjusten her på Bodø er bare så vakker. Å, er det litt lekk? Hei, Søv, den søv på veien, hei, denne stranden her heter Lille Bahamas, men det ligner jo ikke sånn, veldig mye på Bahamas da. Jeg tror vi er støkk, vi har nå gått i en og en halv time, klokket er halv 10 og det ble snart mørkt, og vi har gått oss, vil. Så håper vi kommer ned før det blir mørkt. Vi fant bilen, klokket er nå halv-eleve, og det har endret solen helt gang. Fint. Og vi har vært ute på tur i cirka 2,5 timer, 2 timer og 30 eller 30 minutter. Det er sjekt å se når man kjører opp mot nord, at det er mye elke rundt, og at de er store, fine, majestetiske dyr. Men nå kjører vi til Fariekeien, og vi har ikke kjøpt billett for å komme oss fra Ode til. Så vi møter opp på Farie-Kajen nå, klokka 11, og så håper vi å få plass på en eller anden farie. Kanskje den som går inn natt, kanskje den som går imorgon tidlig. Vi kjører inn på Farie-Kajen. Det er så vort den, ja. Så nå er vi ved Farje-Kajen, og klokka er halvtåndelig iskje. Og Farje i natt går klokka tre, så vi skal vente her til klokka tre. Og så tror jeg vi kommer om bord på nattfarje til Lofoten. Vi ble ganske varme og svette av å gå tur, hva gjør vi? Så her på færgekajen skal vi se om vi finner do og dusj, slik at vi kan få dusje før vi reiser videre. Done og dusjene er stengt. De stengte klokka 8, Men dette er vartfor bodø havn. Så nå skal vi vente litt i vennen, se litt Detroit becomes human med Jacksepticeye og bare spise litt kveldsmart og vente til klokka blir cirka tre. Følg med på kanalen for i neste videoen viser jeg dere lo foten. Vi snakkes.",
+  "gist": "w",
+  "src": "asr"
  },
  "_0Uo6sRA0fc": {
   "channel": "Simple Norwegian",
@@ -117824,13 +118216,421 @@
  "rmOUqRIRyPY": {
   "channel": "Kattekryp",
   "lang": "no",
-  "checked": "2026-12-06T07:08:15+00:00",
+  "checked": "2026-12-15T21:37:43+00:00",
   "title": "Er jeg den STØRSTE svikeren!? - First Class Trouble",
   "duration": 891,
   "published": "20230212",
   "spoken": "",
   "spoken_v": 2,
-  "status": "nosubs"
+  "status": "ok",
+  "asr": "small",
+  "pace": 166.5,
+  "rare": 0.111,
+  "var": 0.7161,
+  "cl": 0.043,
+  "speech_s": 805.4,
+  "tokens": 2235,
+  "kw": [
+   [
+    "kom",
+    "Da kom et spill, som er ganske fett.",
+    42,
+    45,
+    5.74,
+    26
+   ],
+   [
+    "videoen",
+    "Og hvis denne videoen nå er 10.000 visninger på to dager på YouTube,",
+    9,
+    14,
+    4.87,
+    18
+   ],
+   [
+    "sånn",
+    "Jeg har sånn håndingkukke. Håndingkukke? Ok, ser du som... Ja, det må nesten være den her.",
+    170,
+    177,
+    5.6,
+    13
+   ],
+   [
+    "høy",
+    "Høy, høy, høy. Slipp på den. Slipp på den.",
+    674,
+    677,
+    5.37,
+    8
+   ],
+   [
+    "helt",
+    "Vi har en helt vanlig cirkel med prik inni.",
+    160,
+    164,
+    4.78,
+    5
+   ],
+   [
+    "drepe",
+    "To av oss er roboter og skal drepe alle de andre personene.",
+    48,
+    53,
+    4.69,
+    4
+   ],
+   [
+    "youtube",
+    "Og hvis denne videoen nå er 10.000 visninger på to dager på YouTube,",
+    9,
+    14,
+    4.65,
+    4
+   ],
+   [
+    "trykke",
+    "Hvorfor skal jeg trykke G? Jeg kan trykke G.",
+    681,
+    685,
+    4.42,
+    4
+   ],
+   [
+    "robotene",
+    "og innom vi trykker på en knapp i siste rommet, så må vi være kvitt alle robotene.",
+    88,
+    94,
+    3.76,
+    8
+   ],
+   [
+    "slemme",
+    "Jeg er robots. Altså, slemme. Neven! Hallå!",
+    107,
+    116,
+    3.67,
+    4
+   ],
+   [
+    "oksygen",
+    "Og her ser dere at noen har saboteret oksygen, så jeg prøver å få oppmerksomheten bort fra dette.",
+    274,
+    281,
+    3.97,
+    3
+   ],
+   [
+    "visninger",
+    "Og hvis denne videoen nå er 10.000 visninger på to dager på YouTube,",
+    9,
+    14,
+    3.74,
+    3
+   ],
+   [
+    "saboteret",
+    "Og her ser dere at noen har saboteret oksygen, så jeg prøver å få oppmerksomheten bort fra dette.",
+    274,
+    281,
+    3.26,
+    6
+   ],
+   [
+    "fiks",
+    "Hva fikk du? Skal vi fiks denne her, eller?",
+    421,
+    423,
+    3.57,
+    3
+   ],
+   [
+    "streameren",
+    "Twitch-streameren Freddy Spils. Jeg har to barn sett. Jeg har to barn.",
+    60,
+    65,
+    3.15,
+    3
+   ],
+   [
+    "skurken",
+    "På lappen her står det at det kan være Arnsjen som er skurken.",
+    337,
+    342,
+    3.21,
+    2
+   ],
+   [
+    "giveaway",
+    "I tillegg til det blir det også en giveaway.",
+    17,
+    21,
+    2.66,
+    3
+   ],
+   [
+    "slapp",
+    "Nei, åh, du slapp. Og her er det pakirflin i skaper hver runde.",
+    190,
+    195,
+    2.27,
+    2
+   ],
+   [
+    "finnet",
+    "Det er vi har finnet i kortallerede.",
+    230,
+    233,
+    2.05,
+    2
+   ]
+  ],
+  "kx": [
+   [
+    "hei",
+    "Neven, hei, Mixby! Hei, kategorip! Hei, hei!",
+    120,
+    126,
+    5.3,
+    8
+   ],
+   [
+    "andre",
+    "To av oss er roboter og skal drepe alle de andre personene.",
+    48,
+    53,
+    5.6,
+    7
+   ],
+   [
+    "vet",
+    "Men vi vet ikke hvem som er roboter.",
+    52,
+    56,
+    5.35,
+    7
+   ],
+   [
+    "prøvde",
+    "Vi måtte avslutte livet til Fredrik, for når vi skulle fikse gasli, så prøvde han at det hjemme oss.",
+    547,
+    554,
+    5.42,
+    6
+   ],
+   [
+    "står",
+    "Det står, enten er Åsan, Brukstexit, eller Arnsjen, eller mer.",
+    140,
+    147,
+    5.3,
+    6
+   ],
+   [
+    "spill",
+    "Da kom et spill, som er ganske fett.",
+    42,
+    45,
+    5.26,
+    5
+   ],
+   [
+    "kanalen",
+    "Og tusen takk til alle medlemmere i kanalen.",
+    809,
+    812,
+    4.27,
+    4
+   ],
+   [
+    "okei",
+    "Okei. Ja.",
+    215,
+    217,
+    4.2,
+    4
+   ],
+   [
+    "etasje",
+    "For å komme oss gjennom disse etasjerne, så må vi finne tre nøkkeler i hver etasje.",
+    95,
+    100,
+    4.31,
+    3
+   ],
+   [
+    "hit",
+    "Du tenkte, kom hit. Kom hit.",
+    405,
+    409,
+    4.76,
+    2
+   ],
+   [
+    "hjertet",
+    "Og det har også hjertet meg mye, fordi YouTube slander ikke videoen den anden dagen.",
+    35,
+    39,
+    4.74,
+    2
+   ],
+   [
+    "lurt",
+    "Og hvis jeg er noen av dere som lurt på hvem Arnsjen er, så er det Fredi Spils.",
+    154,
+    159,
+    4.69,
+    2
+   ],
+   [
+    "flamme",
+    "Flamme her, tror du. En flamme her med noe.",
+    424,
+    428,
+    3.69,
+    3
+   ],
+   [
+    "heter",
+    "Og en venn av meg som heter Martin.",
+    79,
+    81,
+    4.02,
+    2
+   ],
+   [
+    "nervøs",
+    "Den tilgjør meg nervøs. Vi spidrønner, vi spidrønner.",
+    205,
+    208,
+    4.02,
+    2
+   ],
+   [
+    "slipp",
+    "Høy, høy, høy. Slipp på den. Slipp på den.",
+    674,
+    677,
+    4.0,
+    2
+   ],
+   [
+    "beklager",
+    "Jeg beklager Freddy. Jeg beklager. Det gikk at du skjulte ved likhandsen på sengen.",
+    777,
+    782,
+    3.88,
+    2
+   ],
+   [
+    "lure",
+    "Klaren vår i dag er ta disse prøver å lure, eller lure de andre.",
+    81,
+    86,
+    3.88,
+    2
+   ],
+   [
+    "neven",
+    "Neven! Hallå! Hallå! Hvem er de? Jeg deler rommet.",
+    112,
+    119,
+    3.12,
+    2
+   ],
+   [
+    "level",
+    "Så kommer vi til neste level, så får vi oksygen igjen.",
+    535,
+    538,
+    3.57,
+    1
+   ],
+   [
+    "støter",
+    "Jeg synes at jeg bare støter det åpere her.",
+    347,
+    350,
+    3.56,
+    1
+   ],
+   [
+    "drop",
+    "Drop! Nei!",
+    690,
+    695,
+    3.55,
+    1
+   ],
+   [
+    "gamer",
+    "Det er ikke protexit med etter gamer, og bare prøvd med.",
+    593,
+    597,
+    3.43,
+    1
+   ],
+   [
+    "greta",
+    "Jeg kan ikke greta at jeg sier at proteksypt og fredig alder har spilt det.",
+    255,
+    262,
+    3.43,
+    1
+   ],
+   [
+    "unne",
+    "Vi skal unne i heisen. På lappen her står det at det kan være Arnsjen som er skurken.",
+    330,
+    342,
+    2.94,
+    1
+   ],
+   [
+    "dyttene",
+    "Ja, du kan dyttene ut i flammer. Det går også an.",
+    440,
+    444,
+    2.92,
+    1
+   ],
+   [
+    "lige",
+    "Lige meg du som jeg skal finne et kort.",
+    242,
+    246,
+    2.79,
+    1
+   ],
+   [
+    "solan",
+    "Jeg er jo solan, Gunnusjen. Ouh!",
+    238,
+    242,
+    2.78,
+    1
+   ],
+   [
+    "streamen",
+    "Og sjekker jeg nå et streamen til Charlotte og Doggo,",
+    842,
+    845,
+    2.74,
+    1
+   ],
+   [
+    "kryp",
+    "Er det en katt? Er det et kryp? Nei, det er kattekryp.",
+    0,
+    6,
+    2.73,
+    1
+   ]
+  ],
+  "kxv": 2,
+  "roll_v": 1,
+  "tx": "Er det en katt? Er det et kryp? Nei, det er kattekryp. Halla, kattekryp her! Lønge så jeg siste! Og hvis denne videoen nå er 10.000 visninger på to dager på YouTube, så vil jeg lage en geta-video som neste video. I tillegg til det blir det også en giveaway. Hvis vi nåer 10.000 visninger på to dager. Det blir et giveaway på dette korte. Alt du trenger å gjøre er å dele denne videoen. Jeg har skrivet delt i kommentarfeltet, så må benariden også skrive delt under din kommentar. Så kan du være med og vinter, være med i tegningen av dette gavkortet. Og det har også hjertet meg mye, fordi YouTube … i dag er ta disse prøver å lure, eller lure de andre. Måten vi gjør dette på, vi skal gjennom et par etasjer, og innom vi trykker på en knapp i siste rommet, så må vi være kvitt alle robotene. Hvis ikke, så taper vi spillet. For å komme oss gjennom disse etasjerne, så må vi finne tre nøkkeler i hver etasje. Og målet til robotene er å ødelegge, mens målet til. Alle andre er å faktisk bare komme seg videre. Ok, da starter vi. Jeg er robots. Altså, slemme. Neven! Hallå! Hallå! Hvem er de? Jeg deler rommet. Det er Mixby, da. Neven, hei, Mixby! Hei, kategorip! Hei, hei! De slemme kan prate … kunne åpne døren sammen. Jeg har sånn håndingkukke. Håndingkukke? Ok, ser du som... Ja, det må nesten være den her. Ja! Det er den jeg kaller kukkejar. Ja, men det er mer enn håndingkukke. Åh, jeg liker å krymme deg i skapet. Åh, det er... Du og min Jack og jeg er din Rose. Åh, ja. Hold meg, Jack. Nei, åh, du slapp. Og her er det pakirflin i skaper hver runde. I her og på disken her. Olt i champagnekast. Ja, deilig. Skal vi dere ha møte de andre? Hva så gjør du det? Æh... Hva har vi først ute armonårer i? Skal vi spidrønne hele gøy? Den tilgjør meg nervøs. Vi spidrønner, vi spidrønner. … meg. Jeg tror det er under trappet. Det er her. Proteksypt og fredigbord. Jeg kan ikke greta at jeg sier at proteksypt og fredig alder har spilt det. Noget som proteksypt og fredig. Det var ikke kattegrupp, men proteksypt og fredig. Vi går inn her. Jeg er ikke robot. Vi kommer her, proteksypt. Og her ser dere at noen har saboteret oksygen, så jeg prøver å få oppmerksomheten bort fra dette. Oi! Hei! Det er klart i deg. Det var leilig. Det gjorde det! Mixby, vi må levere nøklene våre. Ok, jeg er ikke helt sikker på hva vi gjør, men jeg tror jeg har alt under kontrol. Ja, du saboterer du rett … i heisen. På lappen her står det at det kan være Arnsjen som er skurken. Det kan være Protektsit som er skurken. Det kan være meg. Og det kan være Åsansjå. Åsansjå? Jeg synes at jeg bare støter det åpere her. Men er det noen som har hørt Martin si et ord? Hører du meg ikke? Det er det som er søst. Det var en ganggrep av beste forsvar, for det var veldig på offensivt megagmangere. Det var noen som saboterte en oksygenstation her. Der var fruplanthets las-håpet-protexit for ord. Jeg vet at det ikke var kattekrupp, for jeg så handade skjøddet. Men jeg var trukket på en sånn box, akkurat når … går vi. Hva fikk du? Skal vi fiks denne her, eller? Vi fiks denne her. En, to, tre. Flamme her, tror du. En flamme her med noe. En, to, tre, fire, fem, to, tre. Ja da. Fles. Hvordan trep du? Du kan dytte noe ut i bassen, for eksempel. Jeg har flere dyrt lillefinger, men så hender jeg. Ja, du kan dyttene ut i flammer. Det går også an. Det har du blått seg. Da blir det litt først åpere. Ja. Ok, jeg går og henter en sprøyte, så jeg kan vere på noen sol og dere på noen. Oi, hva skjer? Denne sprøyte kan bare robotene blåk opp. Å ja, gaslike det må jeg ta. Nei, så vi har ikke tid i sesomt, mix … Så kommer vi til neste level, så får vi oksygen igjen. Ja. Ok. Yes! Vi har kvitt en i hvert fall. Ja. Hvor er jeg? Hvor er vi? Vi måtte avslutte livet til Fredrik, for når vi skulle fikse gasli, så prøvde han at det hjemme oss. Ja. Det var verhaven, ja? Ja. Vi så oss håndet ut til svaret. Ok. Stå, nei. Tusen liten for meg, da. Ok, vi får se på loggen hva der sto. Å, så er det protexit. Jeg er... Et liste ein, då er det protexit, for jeg har gått utom der å finne kor. Hva da? Eilegame. Protexit sa til meg da at han lurt på om Arnzen var prøvstnøyd. Han sa at Arnzen dreier borte ved denne … er han som kan drepe meg neste. Jamen, det vet du ikke. Å, ja. Det er ikke sånn det funkerer. Det var det der klart. Er det en upvalt? Drepen! Det er han! Det er sånn det er han! Det er ikke sånn det er han. Er det en mann? Nå får jeg flashback til barn, skulle du flytte det? Det er en pøkkesplotekst. Jeg har funnet tre pøkkesplotekst. Okei, okei, okei, vi kan løse det vel enkelt. Du tek sin tåsene. Kom til meg. Kom, stå her. Helt hent til meg. Trykk G. Høy, høy, høy. Slipp på den. Slipp på den. Hvordan vet jeg at du trykker A-krappen G? G, G, G. Ja, det er kjøy. Hvorfor skal jeg trykke G? … du kunne være kattengripp ideelt. Det gikk bra. Nei, nei. Jeg sa at jeg ikke skulle stole på deg, og så stolt jeg på deg. Jeg bare fortsetter å brenne meg. Jeg fly for banen. Og du fikk meg til å drepe Freddy for ingen grunn. Freddy var helt du skylde. Jeg beklager Freddy. Jeg beklager. Det gikk at du skjulte ved likhandsen på sengen. Ja, det var til og med jeg som slapp likhandsen på sengen. Jeg mørte den for deg. Å, det var videoen. Vi var folk av. Vi ser riktig videoen. Hvis du vil like, det er en giveaway i videoen. I tillegg til det, så blir det geta. Hvis vi får det videoen her oppi. … har ikke Kattegrupp, og det må jo være veldig glad for. Jeg har også medlem på YouTube-kanalen til Kattegrupp, og jeg støtte Kattegrupp, fordi han er flink til å lage videoer på internet. Og så er det kult. Og sjekker jeg nå et streamen til Charlotte og Doggo, og også hun swimer på Twitch, og hun har støtt av kanalen masse med å bli et Hva er det du driver med dem? Tusen takk skjære. Det betyr masse. Så snakkes vi i neste video. Tusen takk for at dere så på. Ha det bra. Kattekrypp. Men titta, husk, og del videoen, har du ikke delt videoen? Del videoen da? Ok. Ha det. Stakas. Kattekrypp ut.",
+  "gist": "s",
+  "src": "asr"
  },
  "HGE3jz_bD4g": {
   "channel": "Kattekryp",
@@ -120585,15 +121385,15 @@
   "lang": "no",
   "status": "error",
   "error": "빈 응답 (YouTube가 영상 정보를 주지 않음)",
-  "checked": "2026-12-15T19:13:05+00:00",
-  "tries": 3
+  "checked": "2026-12-15T21:17:09+00:00",
+  "tries": 4
  },
  "ufB9AzP-Spw": {
   "channel": "Mikael's Norwegian Lessons",
   "lang": "no",
   "status": "error",
   "error": "빈 응답 (YouTube가 영상 정보를 주지 않음)",
-  "checked": "2026-12-15T19:14:43+00:00",
-  "tries": 3
+  "checked": "2026-12-15T21:18:46+00:00",
+  "tries": 4
  }
 }
