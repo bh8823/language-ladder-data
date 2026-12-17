@@ -132036,13 +132036,261 @@
  "gRT6eStwVWk": {
   "channel": "NRK Skole",
   "lang": "no",
-  "checked": "2026-12-06T06:53:41+00:00",
+  "checked": "2026-12-17T18:09:01+00:00",
   "title": "Flygel/piano: Pedaler",
   "duration": 133,
   "published": "20190913",
   "spoken": "",
   "spoken_v": 2,
-  "status": "nosubs"
+  "status": "ok",
+  "asr": "small",
+  "pace": 133.1,
+  "rare": 0.1277,
+  "var": 0.7715,
+  "cl": 0.078,
+  "speech_s": 127.1,
+  "tokens": 282,
+  "kw": [
+   [
+    "spiller",
+    "Det den gjør er at den får to denne du spiller til å vare lengre.",
+    11,
+    16,
+    5.24,
+    6
+   ],
+   [
+    "hver",
+    "Det som skjer er at på hver eneste streng har du en liten demper som demper strengen.",
+    15,
+    24,
+    5.73,
+    2
+   ],
+   [
+    "lenge",
+    "Og det gjør at hvis du spiller en akord, så kan den henge lenge uten at du trenger å være nær instrumentet.",
+    28,
+    36,
+    5.69,
+    2
+   ],
+   [
+    "andre",
+    "Da blir de tonene hengende, men de andre tonene blir fortsatt korte.",
+    68,
+    75,
+    5.6,
+    2
+   ],
+   [
+    "tonene",
+    "Da blir de tonene hengende, men de andre tonene blir fortsatt korte.",
+    68,
+    75,
+    4.21,
+    4
+   ],
+   [
+    "lyd",
+    "Og da får du en litt avdempelig lyd.",
+    114,
+    117,
+    4.61,
+    3
+   ],
+   [
+    "hele",
+    "Når du tar ned den pedalen her, så kan du se her på hele klaviaturen, at det flyttes litt grannet mot høyre.",
+    96,
+    106,
+    4.78,
+    2
+   ],
+   [
+    "henge",
+    "Og det gjør at hvis du spiller en akord, så kan den henge lenge uten at du trenger å være nær instrumentet.",
+    28,
+    36,
+    4.64,
+    2
+   ],
+   [
+    "strengen",
+    "Det som skjer er at på hver eneste streng har du en liten demper som demper strengen.",
+    15,
+    24,
+    4.14,
+    4
+   ],
+   [
+    "heter",
+    "Den helt til høyre her heter en sustainpedal.",
+    6,
+    12,
+    4.02,
+    3
+   ],
+   [
+    "hammeren",
+    "Og som en enten tidligere så har hver tone tre strenga som blir slott på av hammeren.",
+    89,
+    97,
+    3.92,
+    3
+   ],
+   [
+    "instrumentet",
+    "Og det gjør at hvis du spiller en akord, så kan den henge lenge uten at du trenger å være nær instrumentet.",
+    28,
+    36,
+    3.79,
+    2
+   ],
+   [
+    "demper",
+    "Det som skjer er at på hver eneste streng har du en liten demper som demper strengen.",
+    15,
+    24,
+    3.28,
+    5
+   ],
+   [
+    "pedalen",
+    "Men når du tar ned den pedalen så går den demperen vekk, sånn at strengen får klinger fritt.",
+    23,
+    29,
+    2.78,
+    5
+   ]
+  ],
+  "kx": [
+   [
+    "høyre",
+    "Den helt til høyre her heter en sustainpedal.",
+    6,
+    12,
+    5.44,
+    2
+   ],
+   [
+    "skjer",
+    "Det som skjer er at på hver eneste streng har du en liten demper som demper strengen.",
+    15,
+    24,
+    5.16,
+    2
+   ],
+   [
+    "gjennom",
+    "Jeg skal gå gjennom hva de gjør.",
+    4,
+    7,
+    5.79,
+    1
+   ],
+   [
+    "stor",
+    "Det er ikke en veldig stor forskjell, men du får en litt mer avdempelig lyd i instrumentet.",
+    123,
+    128,
+    5.76,
+    1
+   ],
+   [
+    "fortsatt",
+    "Da blir de tonene hengende, men de andre tonene blir fortsatt korte.",
+    68,
+    75,
+    5.65,
+    1
+   ],
+   [
+    "eneste",
+    "Det som skjer er at på hver eneste streng har du en liten demper som demper strengen.",
+    15,
+    24,
+    5.6,
+    1
+   ],
+   [
+    "påvirker",
+    "Den påvirker også demperne, men på en litt annen måte.",
+    53,
+    59,
+    4.61,
+    2
+   ],
+   [
+    "treffer",
+    "Så i stedet for at hammeren treffer alle tre strengene, så treffer han bare to av de.",
+    107,
+    115,
+    4.6,
+    2
+   ],
+   [
+    "trykke",
+    "Og så tar jeg å trykke ned den rett etterpå.",
+    64,
+    69,
+    4.42,
+    1
+   ],
+   [
+    "trenger",
+    "Og det gjør at hvis du spiller en akord, så kan den henge lenge uten at du trenger å være nær instrumentet.",
+    28,
+    36,
+    4.39,
+    1
+   ],
+   [
+    "foten",
+    "Og med en gang foten går opp, så går demperen ned og stopper lyden.",
+    35,
+    48,
+    4.38,
+    1
+   ],
+   [
+    "strenga",
+    "Og som en enten tidligere så har hver tone tre strenga som blir slott på av hammeren.",
+    89,
+    97,
+    4.24,
+    1
+   ],
+   [
+    "slott",
+    "Og som en enten tidligere så har hver tone tre strenga som blir slott på av hammeren.",
+    89,
+    97,
+    3.79,
+    1
+   ],
+   [
+    "grannet",
+    "Når du tar ned den pedalen her, så kan du se her på hele klaviaturen, at det flyttes litt grannet mot høyre.",
+    96,
+    106,
+    2.94,
+    1
+   ],
+   [
+    "klinger",
+    "Men når du tar ned den pedalen så går den demperen vekk, sånn at strengen får klinger fritt.",
+    23,
+    29,
+    2.61,
+    1
+   ]
+  ],
+  "kxv": 2,
+  "roll_v": 1,
+  "tx": "På et moderne flyggrill har vi tre pedale her nede. Jeg skal gå gjennom hva de gjør. Den helt til høyre her heter en sustainpedal. Det den gjør er at den får to denne du spiller til å vare lengre. Det som skjer er at på hver eneste streng har du en liten demper som demper strengen. Men når du tar ned den pedalen så går den demperen vekk, sånn at strengen får klinger fritt. Og det gjør at hvis du spiller en akord, så kan den henge lenge uten at du trenger å være nær instrumentet. Og med en gang foten går opp, så går demperen ned og stopper lyden. Så i mitten har du en pedal som heter Sostenuto Pedal. Den påvirker også demperne, men på en litt annen måte. Det som skjer her er at hvis jeg spiller en akord her, en C-durakord, Og så tar jeg å trykke ned den rett etterpå. Da blir de tonene hengende, men de andre tonene blir fortsatt korte. Så da er det kun de tonene jeg har spilt som blir påvirket. Den tredje pedalen heter Unakorda. Og som en enten tidligere så har hver tone tre strenga som blir slott på av hammeren. Når du tar ned den pedalen her, så kan du se her på hele klaviaturen, at det flyttes litt grannet mot høyre. Og det samme gjør hammeren inn i. Så i stedet for at hammeren treffer alle tre strengene, så treffer han bare to av de. Og da får du en litt avdempelig lyd. Nå spiller jeg uten, spiller jeg med. Det er ikke en veldig stor forskjell, men du får en litt mer avdempelig lyd i instrumentet.",
+  "gist": "w",
+  "src": "asr"
  },
  "3Jrap-aYy-Q": {
   "channel": "NRK Skole",
@@ -138159,5 +138407,713 @@
   "error": "빈 응답 (YouTube가 영상 정보를 주지 않음)",
   "checked": "2026-12-15T21:19:34+00:00",
   "tries": 4
+ },
+ "9JzKKkyHoJs": {
+  "channel": "Mikael's Norwegian Lessons",
+  "lang": "no",
+  "checked": "2026-12-17T17:54:52+00:00",
+  "title": "Would You Walk Here at Night? | Slow Norwegian",
+  "duration": 263,
+  "published": "20261217",
+  "spoken": "no",
+  "spoken_v": 2,
+  "pace": 125.1,
+  "rare": 0.0208,
+  "var": 0.7538,
+  "cl": 0.0597,
+  "speech_s": 184.7,
+  "tokens": 385,
+  "kw": [
+   [
+    "videoer",
+    "Om jeg kanskje skal lage litt skumle videoer",
+    20,
+    25,
+    4.87,
+    4
+   ],
+   [
+    "synes",
+    "Synes du dette er skummelt? Hadde du likt å se på skrekkvideoer?",
+    196,
+    206,
+    5.54,
+    3
+   ],
+   [
+    "gjerne",
+    "Gjerne fortell meg hva du synes.",
+    213,
+    217,
+    5.57,
+    2
+   ],
+   [
+    "ingenting",
+    "Jeg ser ingenting rundt her. Hvis du ser rundt meg så er det",
+    29,
+    35,
+    5.45,
+    2
+   ],
+   [
+    "kameraet",
+    "Så for at jeg skal se noe må jeg snu kameraet rundt.",
+    39,
+    44,
+    4.37,
+    8
+   ],
+   [
+    "snur",
+    "Så da snur jeg kamera. Her ser vi veldig lite,",
+    53,
+    61,
+    4.63,
+    4
+   ],
+   [
+    "mørkt",
+    "Som du kan se er det veldig mørkt rundt her.",
+    3,
+    9,
+    4.33,
+    3
+   ],
+   [
+    "helt",
+    "helt mørkt. Så for at jeg skal se noe må jeg snu kameraet rundt.",
+    36,
+    44,
+    4.78,
+    2
+   ],
+   [
+    "skummelt",
+    "Det er nesten litt skummelt her,",
+    108,
+    113,
+    3.73,
+    6
+   ],
+   [
+    "filme",
+    "er om jeg kanskje skal filme litt skumle videoer.",
+    149,
+    155,
+    4.16,
+    2
+   ],
+   [
+    "liknende",
+    "Kanskje vi kan se på litt trær og liknende.",
+    49,
+    54,
+    4.16,
+    2
+   ],
+   [
+    "hjemover",
+    "Da kan du hjelpe meg å gå hjemover igjen.",
+    185,
+    190,
+    3.21,
+    2
+   ]
+  ],
+  "kx": [
+   [
+    "høre",
+    "Kan høre skoene mine. Når jeg går.",
+    125,
+    131,
+    5.42,
+    2
+   ],
+   [
+    "tenkt",
+    "Fordi jeg har tenkt litt på...",
+    16,
+    20,
+    5.41,
+    2
+   ],
+   [
+    "lage",
+    "Om jeg kanskje skal lage litt skumle videoer",
+    20,
+    25,
+    5.39,
+    2
+   ],
+   [
+    "vet",
+    "Jeg vet ikke helt hvor bra det kan være.",
+    160,
+    165,
+    5.35,
+    2
+   ],
+   [
+    "fint",
+    "Ser det veldig fint ut. Flott bilde på kameraet.",
+    91,
+    99,
+    5.21,
+    2
+   ],
+   [
+    "lyst",
+    "men jeg har lyst til å se nå hvor bra kameraet kan gjøre det.",
+    83,
+    88,
+    5.21,
+    2
+   ],
+   [
+    "morsomt",
+    "Hadde det vært morsomt å lære med skrekkvideoer?",
+    206,
+    212,
+    4.63,
+    2
+   ],
+   [
+    "mørket",
+    "Det er fordi jeg vil teste det nye kamera i mørket.",
+    9,
+    16,
+    4.57,
+    2
+   ],
+   [
+    "teste",
+    "Det er fordi jeg vil teste det nye kamera i mørket.",
+    9,
+    16,
+    4.44,
+    2
+   ],
+   [
+    "skogen",
+    "Vi er rett borte i skogen ved der jeg bor.",
+    100,
+    105,
+    4.43,
+    2
+   ],
+   [
+    "pleier",
+    "Jeg pleier ikke å gå i mørket vanligvis,",
+    77,
+    83,
+    4.76,
+    1
+   ],
+   [
+    "skoene",
+    "Kan høre skoene mine. Når jeg går.",
+    125,
+    131,
+    4.63,
+    1
+   ],
+   [
+    "vått",
+    "Det er litt vått og skummelt å tråkke her.",
+    120,
+    125,
+    4.0,
+    1
+   ],
+   [
+    "kommentarfeltet",
+    "gjerne fortell meg i kommentarfeltet, så kan jeg prøve å se hva jeg kan lage.",
+    240,
+    247,
+    3.81,
+    1
+   ],
+   [
+    "tråkke",
+    "Det er litt vått og skummelt å tråkke her.",
+    120,
+    125,
+    3.7,
+    1
+   ],
+   [
+    "lyder",
+    "for vi hører masse lyder i bakgrunnen.",
+    113,
+    118,
+    3.55,
+    1
+   ],
+   [
+    "juletider",
+    "familien min nå rundt juletider. Kanskje vi sammen kan gå på en liten tur der.",
+    169,
+    180,
+    2.29,
+    1
+   ],
+   [
+    "busker",
+    "men vi kan i alle fall se masse busker.",
+    62,
+    66,
+    2.13,
+    1
+   ],
+   [
+    "spøkelsesaktige",
+    "Kanskje litt sånn spøkelsesaktige videoer. Jeg vet ikke helt hvor bra det kan være.",
+    154,
+    165,
+    2.09,
+    1
+   ],
+   [
+    "trær",
+    "Kanskje vi kan se på litt trær og liknende.",
+    49,
+    54,
+    2.0,
+    1
+   ]
+  ],
+  "kxv": 2,
+  "roll_v": 1,
+  "tx": "Hallo alle sammen. Som du kan se er det veldig mørkt rundt her. Det er fordi jeg vil teste det nye kamera i mørket. Fordi jeg har tenkt litt på... Om jeg kanskje skal lage litt skumle videoer som dere kan se på. Jeg ser ingenting rundt her. Hvis du ser rundt meg så er det helt mørkt. Så for at jeg skal se noe må jeg snu kameraet rundt. Skal vi se om vi ser ett eller annet? Skal vi teste kameraet sammen? Kanskje vi kan se på litt trær og liknende. Så da snur jeg kamera. Her ser vi veldig lite, men vi kan i alle fall se masse busker. Og liknende. Her ligger det noe rart. Noen har kasta noe søppel ned her. Jeg pleier ikke å gå i mørket vanligvis, men jeg har lyst til å se nå hvor bra kameraet kan gjøre det. Som du ser… Ser det veldig fint ut. Flott bilde på kameraet. Vi er rett borte i skogen ved der jeg bor. Og… Det er nesten litt skummelt her, for vi hører masse lyder i bakgrunnen. Og… Det er litt vått og skummelt å tråkke her. Kan høre skoene mine. Når jeg går. Hvis vi ser rett fram, så er det absolutt ingenting. Og hvis vi snur oss. Så er det like mørkt den veien. Så det jeg har tenkt på er om jeg kanskje skal filme litt skumle videoer. Kanskje litt sånn spøkelsesaktige videoer. Jeg vet ikke helt hvor bra det kan være. Men jeg vet om et sted jeg kan filme ved når jeg skal besøke familien min nå rundt juletider. Kanskje vi sammen kan gå på en liten tur der. Ok, jeg snur kamera tilbake igjen. Da kan du hjelpe meg å gå hjemover igjen. Som du ser… veldig fint lys fra kameraet. Synes du dette er skummelt? Hadde du likt å se på skrekkvideoer? Hadde det vært morsomt å lære med skrekkvideoer? Gjerne fortell meg hva du synes. Så jeg får kanskje bevege meg hjemover igjen. Før det kommer noe skummelt i skogen. Veldig lyst på ansiktet. Så hvis du synes det hadde vært morsomt med litt skrekkvideoer, gjerne fortell meg i kommentarfeltet, så kan jeg prøve å se hva jeg kan lage. Så, da ses vi i neste video. Ha det bra.",
+  "gist": "w",
+  "status": "ok",
+  "src": "cc"
+ },
+ "6eDag0hLe8Y": {
+  "channel": "Erlend - Way 2 Norway",
+  "lang": "no",
+  "checked": "2026-12-17T17:55:18+00:00",
+  "title": "Takk for sist, takk for maten og unnskyld: Høflighet på norsk | B1-B2 Ep. 101",
+  "duration": 1706,
+  "published": "20261216",
+  "spoken": "no",
+  "spoken_v": 2,
+  "pace": 166.3,
+  "rare": 0.0376,
+  "var": 0.7964,
+  "cl": 0.0592,
+  "speech_s": 1707.0,
+  "tokens": 4731,
+  "kw": [
+   [
+    "takk",
+    "kollega kommer bort, smiler og sier takk",
+    6,
+    13,
+    5.71,
+    81
+   ],
+   [
+    "maten",
+    "som takk for sist, takk for maten og",
+    38,
+    46,
+    5.4,
+    29
+   ],
+   [
+    "sist",
+    "for sist. Hun smiler tilbake, men inni",
+    9,
+    17,
+    5.15,
+    24
+   ],
+   [
+    "kommer",
+    "kollega kommer bort, smiler og sier takk",
+    6,
+    13,
+    5.74,
+    22
+   ],
+   [
+    "betyr",
+    "sammen med andre. Uskrevende betyr at",
+    59,
+    65,
+    4.54,
+    29
+   ],
+   [
+    "nordmenn",
+    "nesten alle nordmenn dem helt automatisk",
+    67,
+    73,
+    4.21,
+    23
+   ],
+   [
+    "helt",
+    "nesten alle nordmenn dem helt automatisk",
+    67,
+    73,
+    4.78,
+    22
+   ],
+   [
+    "takker",
+    "for på norsk takker vi for nesten alt.",
+    150,
+    155,
+    4.59,
+    15
+   ],
+   [
+    "unnskyld",
+    "unnskyld, små ord, men stor betydning.",
+    40,
+    48,
+    3.83,
+    21
+   ],
+   [
+    "please",
+    "salt, please? Ved et norsk middagsbord",
+    204,
+    212,
+    3.9,
+    7
+   ],
+   [
+    "høflig",
+    "Ordet gjerne er et lite høflig ord som",
+    313,
+    321,
+    3.89,
+    7
+   ],
+   [
+    "beklager",
+    "unnskyld, beklager og sorry. Det finnes",
+    94,
+    100,
+    3.88,
+    7
+   ],
+   [
+    "høflighet",
+    "Først skal vi se på hvorfor høflighet på",
+    134,
+    139,
+    3.49,
+    12
+   ],
+   [
+    "utlendinger",
+    "slik mange utlendinger synes? Så tenk deg at du sitter ved et",
+    191,
+    199,
+    3.59,
+    4
+   ],
+   [
+    "tipset",
+    "tips. Det første tipset er å lære",
+    1536,
+    1543,
+    3.56,
+    4
+   ],
+   [
+    "beroligende",
+    "si noe beroligende. Beroligende betyr at",
+    1401,
+    1407,
+    3.54,
+    2
+   ],
+   [
+    "frasene",
+    "uttalen. Det er de små frasene. Fraser",
+    34,
+    41,
+    2.84,
+    18
+   ],
+   [
+    "tonefall",
+    "vær litt forsiktig med feil tonefall.",
+    906,
+    912,
+    2.7,
+    3
+   ],
+   [
+    "trygler",
+    "som om du trygler. Og trygle beter å be",
+    268,
+    277,
+    2.17,
+    3
+   ],
+   [
+    "uskrevne",
+    "tilgang. Sosiale koder er de uskrevne",
+    53,
+    60,
+    2.1,
+    3
+   ]
+  ],
+  "kx": [
+   [
+    "ord",
+    "unnskyld, små ord, men stor betydning.",
+    40,
+    48,
+    5.39,
+    20
+   ],
+   [
+    "ofte",
+    "høres det ofte slik ut: Kan du sende",
+    208,
+    218,
+    5.61,
+    18
+   ],
+   [
+    "bruker",
+    "snill. Men det bruker vi ikke på samme",
+    254,
+    261,
+    5.68,
+    17
+   ],
+   [
+    "andre",
+    "sammen med andre. Uskrevende betyr at",
+    59,
+    65,
+    5.6,
+    17
+   ],
+   [
+    "nesten",
+    "nesten alle nordmenn dem helt automatisk",
+    67,
+    73,
+    5.58,
+    15
+   ],
+   [
+    "små",
+    "uttalen. Det er de små frasene. Fraser",
+    34,
+    41,
+    5.54,
+    15
+   ],
+   [
+    "situasjoner",
+    "for meg. Tre helt ulike situasjoner og",
+    792,
+    799,
+    4.77,
+    13
+   ],
+   [
+    "glemmer",
+    "ifra når du glemmer dem. Hvis du ikke",
+    102,
+    108,
+    4.68,
+    13
+   ],
+   [
+    "verten",
+    "verten. Og hvem sier man dette? Du kan",
+    469,
+    477,
+    4.21,
+    11
+   ],
+   [
+    "handler",
+    "Altså de reglene som handler om hva du",
+    154,
+    161,
+    4.76,
+    10
+   ],
+   [
+    "middag",
+    "på middag hjemme hos en venninne. Maten",
+    404,
+    410,
+    4.73,
+    10
+   ],
+   [
+    "kollega",
+    "kollega kommer bort, smiler og sier takk",
+    6,
+    13,
+    4.22,
+    10
+   ],
+   [
+    "uhøflige",
+    "spørsmål. Er nordmenn egentlig uhøflige slik mange utlendinger synes?",
+    188,
+    196,
+    3.65,
+    7
+   ],
+   [
+    "overraskende",
+    "lærer norsk synes er overraskende vanskelig.",
+    28,
+    35,
+    3.94,
+    5
+   ],
+   [
+    "koder",
+    "koder. En kode er et slags hemmelig",
+    47,
+    54,
+    3.91,
+    5
+   ],
+   [
+    "tilgivelse",
+    "Her ber du egentlig ikke om tilgivelse.",
+    1002,
+    1009,
+    3.79,
+    4
+   ],
+   [
+    "hilser",
+    "fremmede mennesker hilser på hverandre med et smil. Men i byen der hilser vi",
+    1294,
+    1302,
+    4.18,
+    3
+   ],
+   [
+    "reparere",
+    "reparere det. Og til slutt får du noen",
+    163,
+    169,
+    4.07,
+    3
+   ],
+   [
+    "kjempegodt",
+    "eksempel, dette var kjempegodt. Og så kommer det store øyeblikket. Når",
+    654,
+    661,
+    3.25,
+    2
+   ],
+   [
+    "uformelt",
+    "men ganske uformelt. Det passer best",
+    1038,
+    1044,
+    3.24,
+    2
+   ],
+   [
+    "påtrengende",
+    "være påtrengende. Påtrengende betyr at man går for nær eller blander seg for",
+    378,
+    386,
+    3.14,
+    2
+   ],
+   [
+    "forvirrende",
+    "mest forvirrende av dem alle. Takk for",
+    398,
+    405,
+    3.03,
+    2
+   ],
+   [
+    "mind",
+    "ut. Sorry, would you mind passing the",
+    202,
+    209,
+    3.58,
+    1
+   ],
+   [
+    "forsinkelsen",
+    "vi beklager forsinkelsen. Beklager kan også være mer alvorlig hvis",
+    1060,
+    1070,
+    3.57,
+    1
+   ],
+   [
+    "ordliste",
+    "ordliste og et arbeidshfte til denne",
+    235,
+    239,
+    2.97,
+    2
+   ],
+   [
+    "ritualer",
+    "måltid er fullt av små ritualer på",
+    608,
+    615,
+    2.89,
+    2
+   ],
+   [
+    "kaffemaskinen",
+    "står ved kaffemaskinen på jobben. En",
+    4,
+    10,
+    2.25,
+    2
+   ],
+   [
+    "småprater",
+    "Vi nordmenn småprater ikke så mye med",
+    1224,
+    1230,
+    2.25,
+    2
+   ],
+   [
+    "søle",
+    "Om vinteren er det mye snø, søle og",
+    1274,
+    1280,
+    2.98,
+    1
+   ],
+   [
+    "ehm",
+    "en ehm politiker eller en bedrift har",
+    1065,
+    1072,
+    2.95,
+    1
+   ]
+  ],
+  "kxv": 2,
+  "roll_v": 1,
+  "tx": "Det er mandag morgen. En ny medarbeider står ved kaffemaskinen på jobben. En kollega kommer bort, smiler og sier takk for sist. Hun smiler tilbake, men inni seg tenker hun: \"Takk for hva? Vi spiste jo bare lunsj sammen en gang for to uker siden.\" Hei alle sammen og hjertelig velkommen til Way to Norway. Jeg heter og jeg jobber som norsk lærer. I dag skal vi snakke om noe som mange som lærer norsk synes er overraskende vanskelig. Det er ikke grammatikken og det er ikke uttalen. Det er de små frasene. Fraser som takk for sist, takk for maten og unnskyld, små ord, men stor betydning. Og dette er … Men før vi går løs på disse frasene må vi stille et viktig spørsmål. Er nordmenn egentlig uhøflige slik mange utlendinger synes? Så tenk deg at du sitter ved et middagsbord i England. Noen vil ha saltet. Da kan det høres omtrent slik ut. Sorry, would you mind passing the salt, please? Ved et norsk middagsbord høres det ofte slik ut: Kan du sende salte og så takk kort og greit, mange som flytter til Norge opplever nordmenn som direkte. Noen synes til og med vi er litt kalde eller uhøflige. Men stemmer det? Eller er det bare slik at høflighet ser annerledes ut på norsk? Før vi ser nærmere på … være høflig på norsk. Men dette betyr ikke at nordmen ikke har høflighetsfraser. Tverttimot. Vi har noen små faste fraser som er utrolig viktige. Og den første er kanskje det mest forvirrende av dem alle. Takk for sist. Så på lørdag for eksempel var du på middag hjemme hos en venninne. Maten var veldig god, praten var kjempehyggelig og kvelden ble ganske lang. På onsdag møter du henne tilfeldig på butikken. Hva sier du? Hvis du vil høres helt norsk ut, kan du si takk for sist. Takk for sist betyr egentlig takk for forrige gang vi var sammen. Dette ordet sist viser altså til det siste … sier takk. Takk for sist handler altså om å se tilbake på noe hyggelig. Men den neste frasen bruker vi midt i situasjonen rett etter at vi har spist. For når nordmenn reiser seg fra bordet er det to ord som nesten alltid kommer. Takk for maten. En helt vanlig tirsdag i en helt vanlig norsk familie. Middagen er spist. 10åringen skyver stolen bakover, reiser seg og sier takk for maten. Mamma svarer vel bekomme. Og så løper han ut for å spille fotball. Det tok to sekunder, men dette lille ritualet sier mye om Norge. Et ritual er noe man gjør på samme måte hver gang, nesten som en tradisjon. Og … Og dette er nok den frasen folk legger mest merke til hvis du glemmer den. Ingen kommer til å si noe, men verten kan tenke at du er litt uoppdragen. Uoppdragen betyr at man ikke har lært god oppførsel, men takk for maten er bare en av mange takkefraser på norsk. For på norsk takker vi for nesten alt. Så det er fredag ettermiddag på et norsk kontor. Klokka nærmer seg 4. En etter en tar kollegaene på seg jakka. Takk for i dag, sier en. Takk for i dag. God helg, svarer en annen. 10 minutter senere avslutter sjefen et videomøte. Da sier vi takk for nå. Og på kvelden når du går hjem fra en … spør en gang til. Nordmenn tar ofte et nei veldig bokstavelig. Så hvis du vil ha mer, si ja takk med en gang. Du merker kanskje at takk er overalt i norsk. Til og med når noen spør hvordan det går, svarer vi gjerne bare bra takk. Men det finnes et annet lite ord som er nesten like viktig som takk og som også kan være overraskende vanskelig å bruke riktig. Nemlig unnskyld. Så du sitter på en full trikk i Oslo. Du skal av på neste stopp, men det står en mann i veien. Hva sier du? Og hvis du tråkker han på foten når du går forbi, hva sier du da? Det er faktisk to ganske ulike situasjoner. … deg på en full trikk, er det ikke sikkert du får et unnskyld. Og dulte betyr å komme borti noen med kroppen. For noen kan dette virke uhøflig, men ofte er det bare et tegn på at nordmenn ikke ser på det som en stor sak, særlig når det er trangt. Og det leder oss videre til et nytt tema. For mye av høfligheten i Norge handler ikke om hva vi sier, men om hva vi gjør eller ikke gjør. Så det er en kald vintermorgen ved busstopp. Fem personer venter på bussen, men de står ikke samlet. De står spredt utover med to til tre meters avstand mellom hver person. Ingen sier noe. Alle ser på mobilen … ringe politiet. En siste ting, køkkultur. Nordmenn står i kø og mange steder trekker man inn kølapp, for eksempel på apoteket. Å snike i køen er noe av det mest uhøflige du kan gjøre. Å snike betyr å gå foran noen som har ventet lenger enn deg. Og alle disse reglene er uskrevne. Ingen lærer dem bort og ingen forklarer dem. Men hva skjer egentlig hvis du bryter dem eller hvis du glemmer en av frasene vi har snakket om? Så tenk deg at du har vært på middag hos en ny kollega. Maten var god og du hadde det hyggelig. Men da du gikk glemte du å si takk for maten og neste dag på jobben sa du bare … du kan sende en melding tusen takk for middagen i går. Det var kjempegodt. Det er aldri for sent å takke. Og et siste tips, spør. Hvis du er usikker på hva man sier i en situasjon, kan du spørre en norsk venn eller kollega, hva hva sier man egentlig her? De fleste synes det er hyggelig at du er interessert, og mange har faktisk aldri tenkt over dette selv. Så hvordan kan du lære deg disse kodene slik at de kommer automatisk? Og det skal vi se på nå helt til slutt. Så tenk helt tilbake til den nye medarbeideren ved kaffemaskinen helt i starten av episoden. Hun ble forvirret da kollegaen … Legg merke til hvordan de reagerer. Jeg tror du vil bli overrasket over hvor mye et lite takk for sist kan bety. Og så vil jeg gjerne at du tenker litt over noen spørsmål. Hvilke høflighetsfraser finnes på ditt eget språk som ikke finnes på norsk? Har du opplevd en situasjon i Norge der du ikke visste hva du skulle si? Og hvilken av fransene i dag tror du blir vanskeligst å huske? Skriv gjerne under i kommentarfeltet. Tusen takk for at du har lyttet. Husk at du finner fullt manus, en grundig ordliste og et komplett arbeidshefte til denne episoden på nettsiden min, waytonorway.com. Vi høres.",
+  "gist": "s",
+  "status": "ok",
+  "src": "auto"
  }
 }
