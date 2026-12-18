@@ -43142,13 +43142,404 @@
  "FbDxUiqc1_A": {
   "channel": "Ett Lite Bildeglimt",
   "lang": "no",
-  "checked": "2026-11-13T02:17:28+00:00",
+  "checked": "2026-12-18T21:11:00+00:00",
   "title": "#219: Til skjøs (Upper-Beginner Norwegian Listening Practice)",
   "duration": 446,
   "published": "20230509",
   "spoken": "",
   "spoken_v": 2,
-  "status": "nosubs"
+  "status": "ok",
+  "asr": "small",
+  "pace": 147.0,
+  "rare": 0.0759,
+  "var": 0.6538,
+  "cl": 0.049,
+  "speech_s": 441.2,
+  "tokens": 1081,
+  "kw": [
+   [
+    "tror",
+    "Er den våt, tror du, eller er den uthør?",
+    47,
+    50,
+    5.51,
+    10
+   ],
+   [
+    "sånn",
+    "Sånn, jeg ville tro at hun skulle fange sommefugler eller noe sånt, men hoven er litt liten for sommefugler, for hun er så lite.",
+    172,
+    185,
+    5.6,
+    7
+   ],
+   [
+    "liten",
+    "Ja, kanskje hun sitter og så er det en liten myk pute med te oppi.",
+    62,
+    68,
+    5.54,
+    7
+   ],
+   [
+    "vet",
+    "Hvordan vet vi at dette er en tekop?",
+    10,
+    14,
+    5.35,
+    7
+   ],
+   [
+    "fange",
+    "– Jeg tror hun skal fange noe. – Ja, hvorfor tror du det?",
+    141,
+    146,
+    4.54,
+    4
+   ],
+   [
+    "helt",
+    "Så vet ikke helt hva hun kunne ha fanget.",
+    192,
+    195,
+    4.78,
+    3
+   ],
+   [
+    "vind",
+    "Men så er kappen, enn så er den litt stiv, eller så er det mye vind.",
+    290,
+    297,
+    4.47,
+    3
+   ],
+   [
+    "vokser",
+    "Men jeg vil også si at ferskvann, de har jo gress og sånn som vokser.",
+    398,
+    405,
+    4.47,
+    3
+   ],
+   [
+    "halsen",
+    "Og hun har noe rundt halsen, det er en kappe,",
+    262,
+    269,
+    3.87,
+    5
+   ],
+   [
+    "tang",
+    "Det ser ut som det er tang eller tare.",
+    76,
+    80,
+    3.74,
+    5
+   ],
+   [
+    "kappa",
+    "Ja, og hoven også, vi ser at den flaggerer litt, og kappa flaggerer litt, så det er kanskje litt vind.",
+    297,
+    307,
+    3.66,
+    4
+   ],
+   [
+    "koppen",
+    "Ja, så det er en tepose inn i koppen, og vi ser hvilken type te det er, for her er den etikett.",
+    26,
+    35,
+    4.04,
+    3
+   ],
+   [
+    "mygg",
+    "Mygg? Ja, kanskje mygg, ja. Sånn, hva er mygg?",
+    194,
+    199,
+    3.51,
+    4
+   ],
+   [
+    "pute",
+    "Det er vanskelig å si. Man tenker jo at den er våta, men siden hun sitter her, kan det hende at hun bare har den inni som en pute for at det",
+    50,
+    62,
+    3.39,
+    4
+   ],
+   [
+    "ferskvann",
+    "Men jeg vil også si at ferskvann, de har jo gress og sånn som vokser.",
+    398,
+    405,
+    3.33,
+    4
+   ],
+   [
+    "saltvann",
+    "Ja, men det kan være en fjord, for langt inn i fjorden, så er det ikke så mye bølger, så er det fortsatt saltvann, så kanskje dette er i Nor",
+    100,
+    112,
+    3.33,
+    4
+   ],
+   [
+    "tare",
+    "Det ser ut som det er tang eller tare.",
+    76,
+    80,
+    2.74,
+    4
+   ]
+  ],
+  "kx": [
+   [
+    "sitter",
+    "Vi ser et dame som sitter i en tekop.",
+    5,
+    10,
+    5.09,
+    7
+   ],
+   [
+    "annet",
+    "Men det ser ut som et eller annet blomst.",
+    254,
+    258,
+    5.6,
+    4
+   ],
+   [
+    "sted",
+    "– Og hun er på vei et sted. – Hun skal et sted.",
+    127,
+    131,
+    5.48,
+    4
+   ],
+   [
+    "bak",
+    "så er det ikke noe bak henne som viser at hun har kommet seg fortagåret.",
+    276,
+    283,
+    5.46,
+    4
+   ],
+   [
+    "faktisk",
+    "Og ja, at dette er ikke faktisk en hatt, men kanskje en blomst.",
+    226,
+    232,
+    5.64,
+    3
+   ],
+   [
+    "vei",
+    "– Og hun er på vei et sted. – Hun skal et sted.",
+    127,
+    131,
+    5.53,
+    3
+   ],
+   [
+    "havet",
+    "Og hun, det er kanskje på havet.",
+    70,
+    74,
+    4.33,
+    3
+   ],
+   [
+    "henger",
+    "Og så er det noe... Jeg vet ikke hva det er som henger av.",
+    238,
+    246,
+    4.64,
+    2
+   ],
+   [
+    "sant",
+    "Det er sant det. Hvis dette er en vanlig teakopp, så er dette alt for smått.",
+    184,
+    193,
+    4.27,
+    2
+   ],
+   [
+    "bladene",
+    "Ja, fordi vi ser jo bladene på toppen.",
+    231,
+    237,
+    4.2,
+    2
+   ],
+   [
+    "hånden",
+    "– Hun holder et hårf i hånden. – Ja.",
+    145,
+    150,
+    4.79,
+    1
+   ],
+   [
+    "typisk",
+    "For disse vekstene er ikke sånn veldig typisk tang.",
+    405,
+    412,
+    4.76,
+    1
+   ],
+   [
+    "blomst",
+    "Og ja, at dette er ikke faktisk en hatt, men kanskje en blomst.",
+    226,
+    232,
+    3.68,
+    3
+   ],
+   [
+    "myk",
+    "Ja, kanskje hun sitter og så er det en liten myk pute med te oppi.",
+    62,
+    68,
+    4.14,
+    2
+   ],
+   [
+    "digger",
+    "Men mindre, dette er en kjempe-digger-tepose med en kjempe-digger-etike.",
+    121,
+    128,
+    4.08,
+    2
+   ],
+   [
+    "lukket",
+    "Og så på toppen så er det en cirkel, og så er det et slags nett, eller tøy, eller kurv, eller noe som er lukket.",
+    155,
+    170,
+    4.06,
+    2
+   ],
+   [
+    "bølger",
+    "Men samtidig så er det ikke noen bølger, så det kunne også være dette vatten.",
+    94,
+    101,
+    3.85,
+    2
+   ],
+   [
+    "fjord",
+    "Ja, men det kan være en fjord, for langt inn i fjorden, så er det ikke så mye bølger, så er det fortsatt saltvann, så kanskje dette er i Nor",
+    100,
+    112,
+    3.61,
+    2
+   ],
+   [
+    "flaggerer",
+    "Ja, og hoven også, vi ser at den flaggerer litt, og kappa flaggerer litt, så det er kanskje litt vind.",
+    297,
+    307,
+    3.24,
+    3
+   ],
+   [
+    "hoven",
+    "Sånn, jeg ville tro at hun skulle fange sommefugler eller noe sånt, men hoven er litt liten for sommefugler, for hun er så lite.",
+    172,
+    185,
+    3.2,
+    3
+   ],
+   [
+    "etiketten",
+    "Så ofte som mellom teposen og etiketten, så er den trå, det ser vi her.",
+    35,
+    40,
+    3.01,
+    3
+   ],
+   [
+    "skum",
+    "Nei, så vi ser ikke, vi ser liksom ikke sånn vitt skum bak henne, så det går nok ikke sånn veldig fort.",
+    282,
+    291,
+    3.28,
+    2
+   ],
+   [
+    "nakken",
+    "Ikke noe skjærf, så her har vi en... Det er veldig åpent i halsen, eller rundt halsen her i nakken.",
+    315,
+    324,
+    3.26,
+    2
+   ],
+   [
+    "vannet",
+    "men det tror jeg ikke, for hvis vi ser på vannet,",
+    272,
+    277,
+    3.21,
+    2
+   ],
+   [
+    "etikett",
+    "Ja, så det er en tepose inn i koppen, og vi ser hvilken type te det er, for her er den etikett.",
+    26,
+    35,
+    2.9,
+    1
+   ],
+   [
+    "pirker",
+    "Ja, så de lander, og så pirker de med munnen eller nese inn gjennom huden, og så suger de ut på, og så klører det etterpå, og så klører det ",
+    206,
+    221,
+    2.87,
+    1
+   ],
+   [
+    "hårdt",
+    "Det er vanskelig å si. Man tenker jo at den er våta, men siden hun sitter her, kan det hende at hun bare har den inni som en pute for at det",
+    50,
+    62,
+    2.26,
+    1
+   ],
+   [
+    "vatten",
+    "Men samtidig så er det ikke noen bølger, så det kunne også være dette vatten.",
+    94,
+    101,
+    2.11,
+    1
+   ],
+   [
+    "summe",
+    "Mygg er de som er fly rundt og har en summe tonet, og så liker de å drikke blåvart.",
+    198,
+    207,
+    2.04,
+    1
+   ]
+  ],
+  "kxv": 2,
+  "roll_v": 1,
+  "tx": "Dette var litt artig bilde. Hvem ser vi her? Vi ser et dame som sitter i en tekop. Hvordan vet vi at dette er en tekop? Vanligvis har den hankt, men vi vet at en tekop er ikke en kaffekop, for det står grei. Ja, så det er en tepose inn i koppen, og vi ser hvilken type te det er, for her er den etikett. Så ofte som mellom teposen og etiketten, så er den trå, det ser vi her. Men vi ser ikke teposen, vi ser bare etiketten. Så hun sitter nok på den? Ja. Er den våt, tror du, eller er den uthør? Det er vanskelig å si. Man tenker jo at den er våta, men siden hun sitter her, kan det hende at hun bare har den inni som en pute for at det ikke skal være for hårdt. Ja, kanskje hun sitter og så er det en liten myk pute med te oppi. Det lukter godt denne pute. Og hun, det er kanskje på havet. Det er kanskje på havet, vi ser. Det ser ut som det er tang eller tare. Så disse plantene, det er planter som man ser i havet, i saltvandt. Så er det noen steiner der også. Store steiner? Hva er dette for noe? Dette er kanskje sand, eller kanskje en stein? Men samtidig så er det ikke noen bølger, så det kunne også være dette vatten. Ja, men det kan være en fjord, for langt inn i fjorden, så er det ikke så mye bølger, så er det fortsatt saltvann, så kanskje dette er i Norge. Ja, og så må den være ganske liten. For å få plass i en tekk opp, så må den være ganske liten. Men mindre, dette er en kjempe-digger-tepose med en kjempe-digger-etike. – Og hun er på vei et sted. – Hun skal et sted. Ja, hun ser veldig målrettet ut. Vi har et mål. Hun vet hvor hun skal. – Og hva hun skal gjøre. – Og hva hun skal gjøre. – Jeg tror hun skal fange noe. – Ja, hvorfor tror du det? – Hun holder et hårf i hånden. – Ja. Så dette er en hårf. Og den har en lang stang. Så det er den hun holder fast i. Og så på toppen så er det en cirkel, og så er det et slags nett, eller tøy, eller kurv, eller noe som er lukket. Ja, så det er lukket i en her. Sånn, jeg ville tro at hun skulle fange sommefugler eller noe sånt, men hoven er litt liten for sommefugler, for hun er så lite. Det er sant det. Hvis dette er en vanlig teakopp, så er dette alt for smått. Så vet ikke helt hva hun kunne ha fanget. Mygg? Ja, kanskje mygg, ja. Sånn, hva er mygg? Mygg er de som er fly rundt og har en summe tonet, og så liker de å drikke blåvart. Ja, så de lander, og så pirker de med munnen eller nese inn gjennom huden, og så suger de ut på, og så klører det etterpå, og så klører det etterpå. Det er veldig baglig. Og så har, det ser nesten ut, som hun har blå klokket på som hatt. Og ja, at dette er ikke faktisk en hatt, men kanskje en blomst. Ja, fordi vi ser jo bladene på toppen. Ja, her er det blader. Og så er det noe... Jeg vet ikke hva det er som henger av. Er det noen frø eller litt... Det kan være frukt av norslag, men da er det veldig, veldig, bittesmå kuler hvertfall. Men det ser ut som et eller annet blomst. Ja, blomst eller plantanslag, som hun har, og bruker den som hatt. Og hun har noe rundt halsen, det er en kappe, og så ser det ut som, enten så fyk rundt fortagåret, men det tror jeg ikke, for hvis vi ser på vannet, så er det ikke noe bak henne som viser at hun har kommet seg fortagåret. Nei, så vi ser ikke, vi ser liksom ikke sånn vitt skum bak henne, så det går nok ikke sånn veldig fort. Men så er kappen, enn så er den litt stiv, eller så er det mye vind. Ja, og hoven også, vi ser at den flaggerer litt, og kappa flaggerer litt, så det er kanskje litt vind. Men det ser ikke ut som det er veldig kalt, for hun har ikke på seg kjempe mye klær. Nei, vi har ikke hansker på oss her, og ikke noe skjærf. Ikke noe skjærf, så her har vi en... Det er veldig åpent i halsen, eller rundt halsen her i nakken. Nakken er bak, og halsen er foran, er det? Helt veien rundt, eller? Nei, halsen er foran. Så det er det. Vi har en veldig liten dame som sitter i en tekkopp. Vi vet at det er en tekap for at vi ser etiketten som henger på tråden, og vi tror nok at det er en tepose i koppen. Og vi tipper at den teposen er tørr. Og så sitter rundt på teposen, for da er det en slags pute, sånn at det er mykt å sitte i koppen. Og så tror vi at dette er på saltvann for at vi ser tang og tare i vannet. Og tang og tare, det har vi bare i saltvann, og ikke i ferskt vann. Og så tror vi at det ikke går så fort, for vi ser ikke noe skum bak henne, men vi tror at det kanskje er vind, fordi det flagger i hoven og i kappa. Og hun er på vei et sted, hun er veldig molretet, hun skal fange ett eller annet. Vi tror kanskje det er myk, men det kan være noe helt annet. Det er sikkert noe annet. Men jeg vil også si at ferskvann, de har jo gress og sånn som vokser. Ja, det er sant det. For disse vekstene er ikke sånn veldig typisk tang. Nå vet jeg ikke forskjellen faktisk på tang og tare. Ikke jeg eller. Men derfor sier jeg begge to hver gang. Men når du er i forskjellige ferskvann, så er det jo ting som vokser der noen steder i verden i Norge. Hvis det er kanskje litt nær isprene, så er det ikke så mye som vokser der. Men det kan være ferskvann. Jeg skal ikke si at det ikke er det heller. Nei, nei. Vi skal ikke påstå at dette må være saltvann. Det kan faktisk være ferskvann.",
+  "gist": "w",
+  "src": "asr",
+  "fdiff": 1.1,
+  "llm": [
+   38,
+   31,
+   36
+  ],
+  "llmv": 2
  },
  "3eG-KnQz4Qc": {
   "channel": "Simply Norsk",
