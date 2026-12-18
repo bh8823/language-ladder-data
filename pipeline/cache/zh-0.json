@@ -41345,7 +41345,7 @@
  "Le0alLCU_Sc": {
   "channel": "Lala Chinese",
   "lang": "zh",
-  "checked": "2026-12-18T21:11:00+00:00",
+  "checked": "2026-12-18T22:20:28+00:00",
   "title": "Essential for Intermediate Chinese | When Do You HAVE to Use \"把\" Sentences?",
   "duration": 853,
   "published": "20250216",
@@ -41674,9 +41674,9 @@
   "src": "asr",
   "fdiff": 31.9,
   "llm": [
-   25,
-   36,
-   30
+   19,
+   27,
+   24
   ],
   "llmv": 2
  },
@@ -90987,7 +90987,7 @@
  "Lotkr88tO10": {
   "channel": "ShuoshuoChinese说说中文",
   "lang": "zh",
-  "checked": "2026-12-18T21:11:00+00:00",
+  "checked": "2026-12-18T22:20:28+00:00",
   "title": "Spend a Saturday with Me 💚 Learn Chinese With Easy Chinese Vlog | (comprehensible input, HSK2-4)",
   "duration": 987,
   "published": "20260807",
@@ -91332,22 +91332,293 @@
   "src": "asr",
   "fdiff": 43.9,
   "llm": [
-   30,
-   27,
-   30
+   35,
+   28,
+   33
   ],
   "llmv": 2
  },
  "judixprmBWM": {
   "channel": "ShuoshuoChinese说说中文",
   "lang": "zh",
-  "checked": "2026-11-05T15:11:48+00:00",
+  "checked": "2026-12-18T22:20:28+00:00",
   "title": "Stop Memorizing 起来/下来/下去/出来 | Think Like a Native Speaker",
   "duration": 757,
   "published": "20260724",
   "spoken": "",
   "spoken_v": 2,
-  "status": "nosubs"
+  "status": "ok",
+  "asr": "small",
+  "pace": 61.0,
+  "rare": 0.0248,
+  "var": 0.5633,
+  "cl": null,
+  "speech_s": 667.1,
+  "tokens": 443,
+  "kw": [
+   [
+    "起来",
+    "笑起来,喝出来,坚持下去,停下来。",
+    8,
+    18,
+    5.73,
+    41
+   ],
+   [
+    "出来",
+    "笑起来,喝出来,坚持下去,停下来。",
+    8,
+    18,
+    5.68,
+    23
+   ],
+   [
+    "下来",
+    "笑起来,喝出来,坚持下去,停下来。",
+    8,
+    18,
+    5.17,
+    13
+   ],
+   [
+    "语言",
+    "中国语言的数字当然",
+    63,
+    66,
+    5.33,
+    4
+   ],
+   [
+    "看起来",
+    "看起来, seem like",
+    36,
+    41,
+    4.77,
+    3
+   ],
+   [
+    "差点",
+    "我听出来了,你不是中国人,我喝不出来这是什么茶,我喝不出来这是什么茶,你瘦了好多,我差点认不出来了。",
+    564,
+    589,
+    4.29,
+    2
+   ],
+   [
+    "骗人",
+    "从没有到有,我看出来他在骗人了。",
+    547,
+    556,
+    4.23,
+    2
+   ],
+   [
+    "停下来",
+    "笑起来,喝出来,坚持下去,停下来。",
+    8,
+    18,
+    3.6,
+    3
+   ],
+   [
+    "豆腐",
+    "臭豆腐,闻起来臭。吃起来香。",
+    279,
+    287,
+    4.03,
+    2
+   ],
+   [
+    "认出",
+    "认出来, recognize",
+    41,
+    45,
+    3.88,
+    2
+   ],
+   [
+    "喇叭",
+    "啊,喇叭喇which one you want to use?",
+    674,
+    680,
+    3.87,
+    2
+   ],
+   [
+    "坚持下去",
+    "笑起来,喝出来,坚持下去,停下来。",
+    8,
+    18,
+    3.45,
+    2
+   ],
+   [
+    "冷静下来",
+    "For example 我要冷静下来",
+    333,
+    339,
+    3.17,
+    2
+   ],
+   [
+    "辆车",
+    "这辆车停下来了这辆车停下来了。",
+    352,
+    359,
+    3.17,
+    2
+   ],
+   [
+    "认不出",
+    "我听出来了,你不是中国人,我喝不出来这是什么茶,我喝不出来这是什么茶,你瘦了好多,我差点认不出来了。",
+    564,
+    589,
+    3.16,
+    2
+   ]
+  ],
+  "kx": [
+   [
+    "然后",
+    "然后你会明白这四句话的简单的选择",
+    56,
+    62,
+    5.55,
+    3
+   ],
+   [
+    "一定",
+    "我一定会学下去。加油,坚持下去。",
+    420,
+    432,
+    5.71,
+    2
+   ],
+   [
+    "当然",
+    "当然开始吧",
+    65,
+    68,
+    5.5,
+    2
+   ],
+   [
+    "坚持",
+    "笑起来,喝出来,坚持下去,停下来。",
+    8,
+    18,
+    5.27,
+    2
+   ],
+   [
+    "明白",
+    "然后你会明白这四句话的简单的选择",
+    56,
+    62,
+    5.24,
+    2
+   ],
+   [
+    "放弃",
+    "我想过要放弃,但是我坚持下来了",
+    379,
+    387,
+    5.07,
+    2
+   ],
+   [
+    "觀看",
+    "謝謝觀看我會再見你 in my next video",
+    747,
+    751,
+    4.72,
+    1
+   ],
+   [
+    "加油",
+    "加油,坚持下去。昨天我们去约会了,",
+    427,
+    442,
+    4.66,
+    1
+   ],
+   [
+    "生日",
+    "我记起来了,她的生日是5月3号。",
+    207,
+    214,
+    4.66,
+    1
+   ],
+   [
+    "有时候",
+    "有时候起来仍然保持",
+    71,
+    74,
+    4.62,
+    1
+   ],
+   [
+    "难过",
+    "虽然我很难过但是我一定会好好的活下去",
+    448,
+    459,
+    4.61,
+    1
+   ],
+   [
+    "外面",
+    "外面安静下来了这辆车停下来了",
+    344,
+    356,
+    4.6,
+    1
+   ],
+   [
+    "訂閱",
+    "給我一個讚好和訂閱我的頻道",
+    744,
+    748,
+    4.03,
+    1
+   ],
+   [
+    "哎呀",
+    "哎呀,他们打起来了。",
+    142,
+    147,
+    3.76,
+    1
+   ],
+   [
+    "活下去",
+    "但是我一定会好好的活下去",
+    451,
+    459,
+    3.76,
+    1
+   ],
+   [
+    "猜猜",
+    "你猜猜,她是谁?嗯,我猜不出来。",
+    594,
+    602,
+    3.56,
+    1
+   ]
+  ],
+  "kxv": 2,
+  "roll_v": 1,
+  "tx": "Hello everyone, welcome back to 说说中文, I'm Shuo. Have you ever been confused by Chinese phrases like this? 笑起来,喝出来,坚持下去,停下来。 There are just so many 起来,下去,下来,出来。 我的脑子要爆炸了。 So, do you have to memorise hundreds of these words one by one? Fortunately, no. Because native speakers don't memorise words one by one like this. 看起来, seem like 认出来, recognize We simply know what 起来,出来,下去,下来, feel like. So, in today's lesson, I'm going to show you how native speakers 其实认识这四句话 然后你会明白 这四句话的简单的选择 你会开始明白 中国语言的数字 当然 开始吧 开始 with 起来 当然 有时候起来 仍然保持 原创的意思 例如 坐起来 站起来 拿起来 but this is not the focus of today today we are focusing on the abstract uses of 起来 which is used more calmly in daily conversation to understand 起来 you can connect this word with the feeling more and more first, the action becomes stronger and stronger. for example,跑起来,突然他站起来了。 然后跑起来了,哭起来。 这个孩子哭起来了,打起来。 哎呀,他们打起来了。 You see, more and more. Second, the feeling becomes more and more obvious. 天气热起来了。 最近我的工作忙起来了。 听到这个好消息,它终于高兴起来了。 Number 3. The memory becomes clearer and clearer. 我想起来了。 The memory builds up in your mind and you suddenly remember it. 我记起来了,她的生日是5月3号。 So whether we're talking about actions, feelings, or memories, the underlying idea is exactly the same. Something gradually becomes stronger and stronger. But then we have another group of 起来。 看起来 听起来 吃起来 尝起来 闻起来 摸起来 做起来 躺起来 什么语言 这些语言有用吗? 对 这些语言有用 Sense plus 起来,followed by your conclusion or impression。 中文看起来不太难。 臭豆腐,闻起来臭。 吃起来香。 臭豆腐,闻起来臭,吃起来香。 这张床躺起来不太舒服 even here the core idea is still building up your senses 看 听 吃 摸 做 etc collect information and your brain builds an impression Now let's talk about 下来 You already know 起来 gives a feeling of more and more and 下来 is the opposite It implies less and less For example 我要冷静下来 OK 我要冷静下来 外面安静下来了 这辆车停下来了 这辆车停下来了。 You see, this is what I mean less and less. Everything is moving toward a stable state. Okay, this is the first group of 下来, and we also have another group of 下来, and to talk about this group, we need to draw a timeline. Here is the past, and from the past all the way to this moment. 我想过要放弃, 但是我坚持下来了 我想过要放弃 但是我坚持下来了 to this moment 有三个人活下来了 the focus is not on the future but it's you made it to the present moment now compare with 下去 we're still gonna use this same timeline opposite from 下来 下去 points towards the future. Imagine you are standing here, and the action keeps going. 我一定会学下去。 加油,坚持下去。 昨天我们去约会了, 然后他就 他就什么 你说下去啊 说下去 虽然我很难过 但是我一定会好好的活下去 So if 下来 Connect the past to the present 下去 Connect the present to the future Ok so before we continue to the last words I will show you a summary of the three words We talk about so far. Last but not least 初来 I would say 初来 gives a feeling of 从没有到有 I will repeat 从没有到有 Sometimes 初来 still keeps its original meaning out 拿出来 走出来 拉出来 something physically comes out, and that's not too difficult, right? and they are 从没有到有 but then we have words like 看出来、听出来、认出来、喝出来、猜出来、想出来 nothing is physically coming out. So, why do we still use 初来? Here's how I think about it. Something hidden becomes visible. 从没有到有,我看出来他在骗人了。 我看出来他在骗人了。 我听出来了,你不是中国人。 我听出来了,你不是中国人,我喝不出来这是什么茶,我喝不出来这是什么茶,你瘦了好多,我差点认不出来了。 哇,你瘦了好多,我差点认不出来了。 你猜猜,她是谁? 嗯,我猜不出来。 So,出来 isn't only about physical movement. You made a conclusion based on the situation. The conclusion is out. A quick quiz. Imagine you just become a new parent. Now you look at your newborn and you're trying to think a perfect name for them. After a while, you came up with the name that is a perfect fit for Gen Z parents. La bu bu. So which one you should use? 我 blank 了一个很好的名字 a 想起来 b 想出来 It's 想出来 You finally come up with the name. The baby didn't have a name before and now they have it. 从没有到有。 But let's see, what if you want to name your baby same as this popular toy? But you forget its name. What's its name? And then you finally remembered. 啊,喇叭喇 which one you want to use? 我,blank,啦 他叫,喇叭喇 a,想起来 b,想出来 it's 想起来 your memory is building up it becomes stronger and stronger now let's review everything 起来,下来,下去,出来。 所以 instead of memorizing hundreds of individual words, try to understand the feeling of the compliments. Once you understand the core idea behind these four little words, you will start recognizing patterns everywhere in Chinese. And that's exactly how native speakers understanding them too. If this video helped you finally understand these confusing grammar patterns, don't forget 給我一個讚好和訂閱我的頻道 謝謝觀看 我會再見你 in my next video 再見",
+  "gist": "w",
+  "src": "asr",
+  "fdiff": 15.0,
+  "llm": [
+   36,
+   38,
+   38
+  ],
+  "llmv": 2
  },
  "LC_9PizbTH0": {
   "channel": "Unconventional Chinese",
@@ -91634,7 +91905,7 @@
  "c2e1768cQaE": {
   "channel": "Jiayun Mandarin",
   "lang": "zh",
-  "checked": "2026-12-18T21:11:00+00:00",
+  "checked": "2026-12-18T22:20:28+00:00",
   "title": "♫ \"魚仔 Fish\" Pinyin/English lyrics video (½ Chinese ½ Taiwanese) by Crowd Lu",
   "duration": 289,
   "published": "20220619",
@@ -91771,22 +92042,213 @@
   "src": "asr",
   "fdiff": 26.4,
   "llm": [
-   58,
-   52,
-   56
+   48,
+   42,
+   46
   ],
   "llmv": 2
  },
  "wwHzgi3ZV8c": {
   "channel": "Jiayun Mandarin",
   "lang": "zh",
-  "checked": "2026-11-05T15:15:14+00:00",
+  "checked": "2026-12-18T22:20:28+00:00",
   "title": "Chinese Lyrics of \"Unpaid Intern\" by boburnham (Pinyin/Eng/字 Sub)",
   "duration": 152,
   "published": "20220612",
   "spoken": "",
   "spoken_v": 2,
-  "status": "nosubs"
+  "status": "ok",
+  "asr": "small",
+  "pace": 128.0,
+  "rare": 0.0,
+  "var": 0.8072,
+  "cl": null,
+  "speech_s": 130.3,
+  "tokens": 173,
+  "kw": [
+   [
+    "所以",
+    "所以你只能非法下載一個A片",
+    84,
+    96,
+    5.78,
+    2
+   ],
+   [
+    "大家",
+    "大家要买的东西写下来",
+    18,
+    24,
+    5.6,
+    2
+   ],
+   [
+    "然后",
+    "然后因为你没办法负担房贷",
+    72,
+    82,
+    5.55,
+    2
+   ],
+   [
+    "一下",
+    "我等一下要去买",
+    10,
+    15,
+    5.46,
+    2
+   ],
+   [
+    "咖啡",
+    "谁需要咖啡因为",
+    5,
+    10,
+    4.66,
+    4
+   ],
+   [
+    "一生",
+    "我是一個無心的實習生,整理文件,跑來跑去,坐在會議室裡,一生不發,幾乎不是人,可是卻是合法的。",
+    29,
+    59,
+    4.75,
+    2
+   ],
+   [
+    "坐在",
+    "我是一個無心的實習生,整理文件,跑來跑去,坐在會議室裡,一生不發,幾乎不是人,可是卻是合法的。",
+    29,
+    59,
+    4.75,
+    2
+   ],
+   [
+    "整理",
+    "我是一個無心的實習生,整理文件,跑來跑去,坐在會議室裡,一生不發,幾乎不是人,可是卻是合法的。",
+    29,
+    59,
+    4.66,
+    2
+   ],
+   [
+    "实习生",
+    "无心的实习生谁需要咖啡",
+    0,
+    9,
+    3.8,
+    5
+   ],
+   [
+    "一整天",
+    "你工作一整天回到你的宿舍",
+    63,
+    73,
+    3.94,
+    2
+   ],
+   [
+    "實習生",
+    "我是一個無心的實習生,整理文件,跑來跑去,坐在會議室裡,一生不發,幾乎不是人,可是卻是合法的。",
+    29,
+    59,
+    3.8,
+    2
+   ],
+   [
+    "房贷",
+    "然后因为你没办法负担房贷",
+    72,
+    82,
+    3.67,
+    2
+   ],
+   [
+    "买不起",
+    "买不起房子所以你只能非法下載一個A片",
+    81,
+    96,
+    3.54,
+    2
+   ]
+  ],
+  "kx": [
+   [
+    "办法",
+    "然后因为你没办法负担房贷",
+    72,
+    82,
+    5.36,
+    2
+   ],
+   [
+    "可是",
+    "我是一個無心的實習生,整理文件,跑來跑去,坐在會議室裡,一生不發,幾乎不是人,可是卻是合法的。",
+    29,
+    59,
+    5.31,
+    2
+   ],
+   [
+    "只能",
+    "所以你只能非法下載一個A片",
+    84,
+    96,
+    5.16,
+    2
+   ],
+   [
+    "回到",
+    "你工作一整天回到你的宿舍",
+    63,
+    73,
+    5.11,
+    2
+   ],
+   [
+    "文件",
+    "我是一個無心的實習生,整理文件,跑來跑去,坐在會議室裡,一生不發,幾乎不是人,可是卻是合法的。",
+    29,
+    59,
+    5.08,
+    2
+   ],
+   [
+    "不用",
+    "不用钱就像我",
+    25,
+    30,
+    5.07,
+    2
+   ],
+   [
+    "负担",
+    "然后因为你没办法负担房贷",
+    72,
+    82,
+    4.59,
+    2
+   ],
+   [
+    "宿舍",
+    "你工作一整天回到你的宿舍",
+    63,
+    73,
+    4.31,
+    2
+   ]
+  ],
+  "kxv": 2,
+  "roll_v": 1,
+  "tx": "无心的实习生 谁需要咖啡 因为 我等一下 要去买 现在 我在把 大家要买的东西 写下来 咖啡 不用钱 就像我 我是一個無心的實習生,整理文件,跑來跑去,坐在會議室裡,一生不發,幾乎不是人,可是卻是合法的。 无心的实习生 你工作一整天回到你的宿舍 然后因为你没办法负担房贷 买不起房子 所以你只能非法下載一個A片 因為你是一個實習生無心的 誰需要咖啡?因為我等一下要去買 現在我再把大家要買的東西寫下來 咖啡不用錢就像我 我是一个无心的实习生 整理文件跑来跑去 坐在会议室里 一生不发 几乎不是人 可是却是合法的 无心的实习生 你工作一整天回到你的宿舍 然后因为你没办法负担房贷 买不起房子 所以你只能非法下载一个A片 因为你是一个实习生 无心的",
+  "gist": "w",
+  "src": "asr",
+  "fdiff": 24.6,
+  "llm": [
+   41,
+   31,
+   39
+  ],
+  "llmv": 2
  },
  "L76AOSO3CW8": {
   "channel": "Little Fox Chinese",
@@ -93912,13 +94374,172 @@
  "04nxdpgGrg4": {
   "channel": "Hit Chinese",
   "lang": "zh",
-  "checked": "2026-11-05T16:10:01+00:00",
+  "checked": "2026-12-18T22:20:28+00:00",
   "title": "Stories in Slow Chinese TPRS - \"My Mom is Very Chinese\" | Comprehensible Input the Natural Approach",
   "duration": 1328,
   "published": "20200523",
   "spoken": "",
   "spoken_v": 2,
-  "status": "nosubs"
+  "status": "ok",
+  "asr": "small",
+  "pace": 71.2,
+  "rare": 0.0522,
+  "var": 0.3864,
+  "cl": null,
+  "speech_s": 1166.2,
+  "tokens": 957,
+  "kw": [
+   [
+    "喜欢",
+    "他 不 喜欢Pizza 有 知 事 知 事",
+    184,
+    198,
+    5.73,
+    40
+   ],
+   [
+    "妈妈",
+    "我的妈妈在美国",
+    90,
+    95,
+    5.24,
+    27
+   ],
+   [
+    "想要",
+    "我还想要想要吃方便面",
+    796,
+    808,
+    5.24,
+    22
+   ],
+   [
+    "明天",
+    "他说明天我还想要",
+    786,
+    802,
+    5.08,
+    19
+   ],
+   [
+    "头发",
+    "Pizza有头发他不喜欢",
+    415,
+    423,
+    4.67,
+    10
+   ],
+   [
+    "味道",
+    "我去买方便面,说是中国的味道。",
+    717,
+    743,
+    4.62,
+    7
+   ],
+   [
+    "披萨",
+    "我们去吃披萨我们去吃...披萨",
+    140,
+    155,
+    3.72,
+    16
+   ],
+   [
+    "动物园",
+    "不是动物园,是美国。我的妈妈",
+    118,
+    125,
+    4.17,
+    5
+   ],
+   [
+    "汉堡",
+    "吃汉堡包汉堡包",
+    237,
+    245,
+    4.15,
+    5
+   ],
+   [
+    "关键词",
+    "关键词在",
+    84,
+    91,
+    3.97,
+    4
+   ],
+   [
+    "直视",
+    "直视汉堡包有直视",
+    257,
+    262,
+    3.45,
+    2
+   ]
+  ],
+  "kx": [
+   [
+    "还是",
+    "对,还是不对请问",
+    425,
+    432,
+    5.76,
+    11
+   ],
+   [
+    "知识",
+    "知识他不喜欢",
+    212,
+    219,
+    5.18,
+    11
+   ],
+   [
+    "非常",
+    "我的妈妈吃了方便面,非常喜欢。",
+    576,
+    589,
+    5.59,
+    8
+   ],
+   [
+    "眼睛",
+    "请问pizza有眼睛",
+    459,
+    465,
+    4.95,
+    7
+   ],
+   [
+    "所以",
+    "所以他不喜欢披萨。对吗?",
+    1103,
+    1112,
+    5.78,
+    2
+   ],
+   [
+    "怎么办",
+    "买, 吃, 喜欢, 喜欢, 怎么办?",
+    647,
+    659,
+    5.03,
+    2
+   ]
+  ],
+  "kxv": 2,
+  "roll_v": 1,
+  "tx": "嗨, do you ever find yourself craving food from home while abroad? do you ever miss a certain taste so bad that you grew up with? Well, that's what happened to my mom, who is very Chinese. In this video, we are going to learn Mandarin Chinese by listening and reading about how I got my mom's craving fixed during her visit to the United States. Now let's start. 饿了 他 饿了 他饿了 他 饿了 关键词 在 我的妈妈 在美国 他饿了 请问 我的妈妈在 对吗? 不,不对,不对。 我的妈妈在 美国。 不是动物园,是 美国。我的妈妈 在美国。我们 我们去 吃。我们去 我们去吃...什么? 我们去吃披萨 我们去吃...披萨 我们...我们去吃...披...萨 披萨 Pizza 有 知 事 知 事 他 不 喜欢 Pizza 有 知 事 知 事 Pizza 有 知 事 她 嗯 不 喜欢 披萨 有 知识 他不喜欢 披萨有知识 他不喜欢 我们 去吃 汉宝包 我们去吃 汉宝包 吃汉堡包 汉堡包 我们去吃 汉堡包 有 直视 汉堡包有直视 它不喜欢 汉 堡 包 有 知 事 他 不 喜欢 汉宝包 有 知 事 嗯 他不喜欢 他不喜欢 我们 去 吃 我们去吃 中 国 菜 我们去吃中国菜 中国菜 我们去吃中国菜 中国菜 我们去吃中国菜 中国菜 嗯,不地道 中国菜不地道 他不喜欢 中国菜 不 地道 不地道 他不喜欢 不喜欢 中国菜 不地道 他 不喜欢 关键词 去 有 喜欢 我们去吃 披萨 披萨有 知识 他不喜欢 我们去吃 汉堡包 有知识 他不喜欢 我们去吃中国菜 中国菜不递到 他不喜欢 请问 Pizza有头发 他不喜欢 对吗? 对,还是不对 请问 Pizza有头发 头发 他不喜欢 对吗?还是不对? 不对不是头发 pizza没有头发 pizza有知识 pizza有知识他不喜欢 请问pizza有眼睛 请问 Pizza有 眼睛 她不喜欢 对吗? 对,还是不对 不对 不是头发 不是眼睛 Pizza有 知识 她不喜欢 Pizza没有头发 Pizza没有眼睛 Pizza有 有 知 事 怎么 办 嗯 怎么 办 于 事 我 去 买 方 变 麵於是我買方便麵。 方便麵。 我去買方便麵於是 我去買方便麵。 我的妈妈吃了方便面。 我的妈妈吃了方便面,非常喜欢。 我的妈妈吃了方便面,非常非常喜欢。 非常喜欢 我的妈妈 吃了方便面 吃了means hat or hat eaten 我的妈妈 吃了方便面 非常喜欢 关键词 去 买 买, 吃, 喜欢, 喜欢, 怎么办? 于是,我去买方便面。 我去买中国的方便面。 我的妈妈吃了方便面, 非常喜欢。 我的妈妈吃了方便面非常喜欢,请问,请问于是我去吃方便面,对吗? 请问我去吃方便面,对吗? 对吗?对还是不对?不对,我去买方便面,不是吃,是买。 我去买方便面,说是中国的味道。 这才是中国的味道 他说 这才是 中国的 这才是中国的 味道 才 他说 这才是 中国的 中国的味道 他说这才是中国的味道 他说明天 我还想要 想要吃方便面 方便面 她 她说 明天 明天我 还 想要 想要吃 方便面 她说明天 我还想要吃方便面 她说 明天 我还想要吃方便面 他说我明天还想要吃方便面 他说明天我还想要吃方便面 关键词 说 是 想要 吃 他说 这才是中国的味道 他说 明天我还想要吃方便面 请问 他说 她说,明天我还想要方便面,对吗? 对还是不对,不对。 请问,她说,明天我还想要T方便面,对吗? 也不对。 她说,明天我还想要吃方便面。 不是打,不是踢。 她说,明天我还想要吃方便面。 我的妈妈在美国,她饿了。 我们去吃披萨。 Pizza 有 知 事 他 不 喜欢 我们 去 吃 汉 宝 包 汉 宝 包 有 知 事 他 不 喜欢 我们 去 吃 中国 菜 中国菜无地道, 它不喜欢怎么办。 于是我去买方便面, 中国的方便面。 我的妈妈吃了方便面, 非常 喜欢 她说 这 才是中国的味道 她说 明天我 还想要 吃 方便面 请问 我的妈妈在 动物园 对吗? 对还是不对? 我的妈妈在动物园 对吗? 不对 我的妈妈不在动物园 我的妈妈在美国 不是动物园 是美国 我的妈妈在美国 他不喜欢披萨。 请问他为什么不喜欢披萨? 因为披萨有头发, 所以他不喜欢披萨。 对吗? 对,还是不对? 不对,因为pizza有知识。 不是头发。 pizza没有头发。 pizza有知识。 请问,我的妈妈不喜欢pizza。 因为披萨有眼睛,对吗? 对,还是不对? 不对,不是眼睛。 披萨没有眼睛。 披萨有知识。 我的妈妈不喜欢知识。 所以,我的妈妈不喜欢披萨。 于是我去买方便面。 请问,于是我去吃方便面,对吗? 于是我去吃方便面,对吗? 对还是不对? 不对。 于是我去买方便面。 不是吃方便面。 我去买方便面。 我的妈妈说, 明天她还想要吃方便面。 请问我的妈妈说, 明天他还想要打方便面,对吗? 我的妈妈说,明天他还想要打方便面, 对还是不对? 不对。 请问,我的妈妈说,明天她还想要踢方便面,对吗? 我的妈妈说,明天她还想要踢方便面,对吗? 对还是不对? 不对,不是T方便面。 不是打方便面。 我的妈妈说, 明天她还想要吃方便面。 不是打, 不是T, 是吃方便面。 请问 你喜欢吃什么? 你想要吃什么?",
+  "gist": "w",
+  "src": "asr",
+  "fdiff": 35.0,
+  "llm": [
+   21,
+   18,
+   23
+  ],
+  "llmv": 2
  },
  "Qq5RL2lKefM": {
   "channel": "Shianguu Hsieh (Chinese Story Listening)",
@@ -93934,13 +94555,324 @@
  "minry2Jc-IA": {
   "channel": "Jiayun Mandarin",
   "lang": "zh",
-  "checked": "2026-11-05T16:12:09+00:00",
+  "checked": "2026-12-18T22:20:28+00:00",
   "title": "Chinese Lyrics of \"All Too Well\" by Taylor Swift (Pinyin/字/Eng Sub)",
   "duration": 161,
   "published": "20220605",
   "spoken": "",
   "spoken_v": 2,
-  "status": "nosubs"
+  "status": "ok",
+  "asr": "small",
+  "pace": 165.4,
+  "rare": 0.034,
+  "var": 0.7624,
+  "cl": null,
+  "speech_s": 155.6,
+  "tokens": 294,
+  "kw": [
+   [
+    "可是",
+    "可是有家的感觉还有我把我的围巾留在你姐的家里",
+    14,
+    24,
+    5.31,
+    4
+   ],
+   [
+    "所有",
+    "在所有的这些日子以后,我可以想象。",
+    54,
+    62,
+    5.78,
+    2
+   ],
+   [
+    "还有",
+    "还有我把我的围巾留在你姐的家里",
+    17,
+    24,
+    5.77,
+    2
+   ],
+   [
+    "为什么",
+    "说不出来是为什么可是有家的感觉",
+    11,
+    18,
+    5.76,
+    2
+   ],
+   [
+    "空气",
+    "空气很冷说不出来是为什么",
+    8,
+    15,
+    4.75,
+    2
+   ],
+   [
+    "留在",
+    "还有我把我的围巾留在你姐的家里",
+    17,
+    24,
+    4.65,
+    2
+   ],
+   [
+    "街上",
+    "在那个小镇的街上你差点闯红灯",
+    82,
+    89,
+    4.4,
+    2
+   ],
+   [
+    "魔法",
+    "魔法已经不在这里了,",
+    67,
+    72,
+    4.33,
+    2
+   ],
+   [
+    "秋天",
+    "秋天的叶子正在掉落,像一块块的拼图在被拼起来",
+    44,
+    55,
+    4.07,
+    2
+   ],
+   [
+    "迷路",
+    "我们在车里唱着歌,在周的北边迷路",
+    38,
+    45,
+    3.77,
+    2
+   ],
+   [
+    "掉落",
+    "秋天的叶子正在掉落,像一块块的拼图在被拼起来",
+    44,
+    55,
+    3.51,
+    2
+   ],
+   [
+    "很久以前",
+    "我知道很久以前就没有了,",
+    61,
+    68,
+    3.49,
+    2
+   ]
+  ],
+  "kx": [
+   [
+    "出来",
+    "说不出来是为什么可是有家的感觉",
+    11,
+    18,
+    5.68,
+    2
+   ],
+   [
+    "一起",
+    "我跟你一起走到门外空气很冷",
+    4,
+    12,
+    5.66,
+    2
+   ],
+   [
+    "一切",
+    "一切我都记得太清楚了",
+    97,
+    102,
+    5.54,
+    2
+   ],
+   [
+    "正在",
+    "秋天的叶子正在掉落,像一块块的拼图在被拼起来",
+    44,
+    55,
+    5.47,
+    2
+   ],
+   [
+    "感觉",
+    "可是有家的感觉还有我把我的围巾留在你姐的家里",
+    14,
+    24,
+    5.44,
+    2
+   ],
+   [
+    "那裡",
+    "因為我們又在那裡了在那個小鎮的街上",
+    145,
+    150,
+    5.28,
+    2
+   ],
+   [
+    "想象",
+    "在所有的这些日子以后,我可以想象。",
+    54,
+    62,
+    4.72,
+    1
+   ],
+   [
+    "一块",
+    "秋天的叶子正在掉落,像一块块的拼图在被拼起来",
+    44,
+    55,
+    4.68,
+    1
+   ],
+   [
+    "一塊",
+    "像一塊塊的拼圖再被拼起來",
+    131,
+    135,
+    4.68,
+    1
+   ],
+   [
+    "头发",
+    "风吹着我的头发我在那里",
+    92,
+    98,
+    4.67,
+    1
+   ],
+   [
+    "頭髮",
+    "風吹著我的頭髮我在那裡",
+    152,
+    156,
+    4.67,
+    1
+   ],
+   [
+    "小鎮",
+    "在那個小鎮的街上你差點闖紅燈",
+    147,
+    152,
+    4.43,
+    1
+   ],
+   [
+    "气质",
+    "你温柔体贴的气质和我天真的睁大的眼睛盯着你",
+    28,
+    39,
+    4.17,
+    1
+   ],
+   [
+    "氣質",
+    "你溫柔體貼的氣質和我天真的正大的眼睛盯著你",
+    119,
+    126,
+    4.17,
+    1
+   ],
+   [
+    "北边",
+    "我们在车里唱着歌,在周的北边迷路",
+    38,
+    45,
+    3.87,
+    1
+   ],
+   [
+    "北邊",
+    "在周的北邊迷路秋天的葉子正在掉落",
+    127,
+    132,
+    3.87,
+    1
+   ],
+   [
+    "叶子",
+    "秋天的叶子正在掉落,像一块块的拼图在被拼起来",
+    44,
+    55,
+    3.84,
+    1
+   ],
+   [
+    "葉子",
+    "秋天的葉子正在掉落像一塊塊的拼圖再被拼起來",
+    129,
+    135,
+    3.84,
+    1
+   ],
+   [
+    "拼图",
+    "秋天的叶子正在掉落,像一块块的拼图在被拼起来",
+    44,
+    55,
+    3.49,
+    1
+   ],
+   [
+    "拼圖",
+    "像一塊塊的拼圖再被拼起來",
+    131,
+    135,
+    3.49,
+    1
+   ],
+   [
+    "围巾",
+    "还有我把我的围巾留在你姐的家里",
+    17,
+    24,
+    3.46,
+    1
+   ],
+   [
+    "圍巾",
+    "把我的圍巾留在你姐的家裡",
+    112,
+    116,
+    3.46,
+    1
+   ],
+   [
+    "風吹",
+    "風吹著我的頭髮我在那裡",
+    152,
+    156,
+    3.3,
+    1
+   ],
+   [
+    "风吹",
+    "风吹着我的头发我在那里",
+    92,
+    98,
+    3.3,
+    1
+   ]
+  ],
+  "kxv": 2,
+  "roll_v": 1,
+  "tx": "All too well,太乐思 我跟你一起走到门外 空气很冷 说不出来是为什么 可是有家的感觉 还有我把我的围巾留在你姐的家里 即使到现在还是在你的抽屉里面 你温柔体贴的气质和我天真的睁大的眼睛盯着你 我们在车里唱着歌,在周的北边迷路 秋天的叶子正在掉落,像一块块的拼图在被拼起来 在所有的这些日子以后,我可以想象。 我知道很久以前就没有了, 魔法已经不在这里了, 我可能还行,可是我一点也不好。 因为我们又在那里了, 在那个小镇的街上 你差点闯红灯 因为你在看着我 风吹着我的头发 我在那里 一切我都记得太清楚了 我跟你一起走到门外 空气很冷 说不出来是为什么 可是有家的感觉 还有我 把我的圍巾留在你姐的家裡 即使到現在還是在你的抽屜裡面 你溫柔體貼的氣質 和我天真的正大的眼睛盯著你 我們在車裡唱著歌 在周的北邊迷路 秋天的葉子正在掉落 像一塊塊的拼圖再被拼起來 在所有的這些日子以後 我可以想像 我知道很久以前就沒有了 魔法已經不在這裡了 我可能還行 可是我一點也不好 因為我們又在那裡了 在那個小鎮的街上 你差點闖紅燈 因為你在看著我 風吹著我的頭髮 我在那裡 一切我都記得太清楚了",
+  "gist": "w",
+  "src": "asr",
+  "fdiff": 22.4,
+  "llm": [
+   46,
+   37,
+   43
+  ],
+  "llmv": 2
  },
  "gCL8NrvFzoM": {
   "channel": "Jiayun Mandarin",
@@ -100346,7 +101278,7 @@
  "6iDop1dAXYQ": {
   "channel": "Chinese Fairy Tales",
   "lang": "zh",
-  "checked": "2026-12-18T21:11:00+00:00",
+  "checked": "2026-12-18T22:20:28+00:00",
   "title": "王室面包师 | Royal Dough in Chinese | @ChineseFairyTales",
   "duration": 742,
   "published": "20240930",
@@ -100675,9 +101607,9 @@
   "src": "asr",
   "fdiff": 52.8,
   "llm": [
-   42,
-   36,
-   41
+   50,
+   43,
+   48
   ],
   "llmv": 2
  },
@@ -116338,7 +117270,7 @@
  "ukDohdyp5D0": {
   "channel": "Tingting Comprehensible Chinese",
   "lang": "zh",
-  "checked": "2026-12-18T21:11:00+00:00",
+  "checked": "2026-12-18T22:20:28+00:00",
   "title": "Forget Flashcards: Read Hanzi Naturally Like This!| Hanzi Read Along (Patreon Sample)",
   "duration": 647,
   "published": "20260120",
@@ -116515,9 +117447,9 @@
   "src": "asr",
   "fdiff": 81.2,
   "llm": [
-   18,
-   20,
-   20
+   14,
+   13,
+   17
   ],
   "llmv": 2
  },
@@ -116686,13 +117618,132 @@
  "aIjo3wBxjtU": {
   "channel": "Tingting Comprehensible Chinese",
   "lang": "zh",
-  "checked": "2026-11-07T15:19:55+00:00",
+  "checked": "2026-12-18T22:20:28+00:00",
   "title": "Ready to Learn Chinese? Start With These 20 Words | Understand Beginner Stories Ep0 (HSK1)",
   "duration": 595,
   "published": "20260115",
   "spoken": "",
   "spoken_v": 2,
-  "status": "nosubs"
+  "status": "ok",
+  "asr": "small",
+  "pace": 50.6,
+  "rare": 0.0,
+  "var": 0.383,
+  "cl": null,
+  "speech_s": 512.2,
+  "tokens": 319,
+  "kw": [
+   [
+    "非常",
+    "非常好不對",
+    126,
+    164,
+    5.59,
+    11
+   ],
+   [
+    "为什么",
+    "为什么为什么听",
+    297,
+    303,
+    5.76,
+    10
+   ],
+   [
+    "还是",
+    "我说 还是 你说我听 还是 你听",
+    204,
+    216,
+    5.76,
+    10
+   ],
+   [
+    "哪里",
+    "哪里 哪里 哪里 哪里 哪里 但是",
+    267,
+    281,
+    5.48,
+    7
+   ]
+  ],
+  "kx": [
+   [
+    "還是",
+    "還是 還是 還是 還是",
+    184,
+    195,
+    5.76,
+    6
+   ],
+   [
+    "所以",
+    "所以非常好",
+    319,
+    333,
+    5.78,
+    2
+   ],
+   [
+    "继续",
+    "继续听听继续解释",
+    585,
+    588,
+    5.64,
+    2
+   ],
+   [
+    "视频",
+    "毕竟每个故事都可以回到这个视频里",
+    570,
+    574,
+    5.5,
+    2
+   ],
+   [
+    "传统",
+    "没有英语的传统这就是这个关键",
+    580,
+    584,
+    5.43,
+    2
+   ],
+   [
+    "解释",
+    "会帮助你解释没有英语的传统",
+    578,
+    583,
+    5.3,
+    2
+   ],
+   [
+    "想象",
+    "不要想象继续听听",
+    583,
+    587,
+    4.72,
+    1
+   ],
+   [
+    "记住",
+    "记得记住我的手机看着",
+    575,
+    579,
+    4.53,
+    1
+   ]
+  ],
+  "kxv": 2,
+  "roll_v": 1,
+  "tx": "Hi, I'm Tinting. Before you watch any of my Chinese stories video, I highly recommend you watch this short video first. In this video, you're going to get familiar with the 20 high frequency words that appear in the story again and again. You don't need to memorize anything. You don't need to study grammar. Your only job is simple. Listen and try to understand. And also pay attention to my hand gestures. They are going to help you to understand what's the meaning. Alright, let's start. Remember my gesture? 你 你 你 我 我 我 你 我 聽 聽 聽 你 聽 你 聽 说 你听 我 说 你 听 我 说 OK 看 我 你 看 我 给 做 我 说 你 做 我说你做 我说你听 我说你看 good 好 不好 非常好 不對 你聽你看 好 不好 你聽你看 你做 好 不好 非常好 媽 媽 媽 媽 還是 還是 還是 還是 看 還是 聽 還是 說 我说 还是 你说 我听 还是 你听 你听 我说 对 对 非常好 什么 什么 什么 谁 谁 谁 谁 谁 谁说 谁 谁说 我说 谁听 谁听 你听 你听 对 对 谁看 谁看 你看 对 非常好 哪里 哪里 哪里 哪里 哪里 但是 但是 但是 但是 但是 嗯 expose 為什麼 为什么 为什么听 为什么说 为什么 因为 为什么 因为 所以 非常好 Now let's try to check the understanding 我說 你做 Do the gesture 好 不好 好 我說 非常好 Let's start 聽 對 說 很好 看 對 對,很好,我,我,我,我,對,你,你,你,你,很好,很好,做,做,做,做,嗯, 我说 你看 你听 你做 好 非常好 什么 哪里 对 哪里 谁 谁 谁 还是 还是 还是 听 听 还是 说 听 还是 说 看 看 还是 做 做 还是 或 还是 谁 谁 谁 乎 谁 谁 我想我想我想 为什么为什么为什么为什么为什么 因为 但是 所以 OK 非常好 好 不好 非常好 对 不对 OK 非常好 Great job 非常好 Now you are ready to watch the stories 毕竟每个故事都可以回到这个视频里 再看这个 记得记住 我的手机看着 会帮助你解释 没有英语的传统 这就是这个关键 不要想象 继续听听 继续解释 这就是你的传统 自然会选择中国 看看下一个视频 我会看到你 再见",
+  "gist": "w",
+  "src": "asr",
+  "fdiff": 25.8,
+  "llm": [
+   14,
+   10,
+   13
+  ],
+  "llmv": 2
  },
  "_4xh3FExUQM": {
   "channel": "Chinese with Xiaonita",
@@ -121174,7 +122225,7 @@
  "eBpmt87TXMg": {
   "channel": "Zhen Into Chinese",
   "lang": "zh",
-  "checked": "2026-12-18T21:11:00+00:00",
+  "checked": "2026-12-18T22:20:28+00:00",
   "title": "Learn Chinese: Chengdu City Walk 🌆 - Listening Practice",
   "duration": 240,
   "published": "20250721",
@@ -121463,9 +122514,9 @@
   "src": "asr",
   "fdiff": 58.2,
   "llm": [
-   42,
-   35,
-   40
+   41,
+   37,
+   41
   ],
   "llmv": 2
  },
@@ -213231,7 +214282,7 @@
  "EC0msFfjwG0": {
   "channel": "Unconventional Chinese",
   "lang": "zh",
-  "checked": "2026-12-18T21:11:00+00:00",
+  "checked": "2026-12-18T22:20:28+00:00",
   "title": "The Shocking Kidnapping of Xingxing | Comprehensible Input Chinese | Intermediate Story",
   "duration": 1132,
   "published": "20250117",
@@ -213456,9 +214507,9 @@
   "src": "asr",
   "fdiff": 21.6,
   "llm": [
-   43,
-   37,
-   42
+   42,
+   36,
+   41
   ],
   "llmv": 2
  },
