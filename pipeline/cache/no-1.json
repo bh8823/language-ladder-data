@@ -45566,13 +45566,396 @@
  "FgfFhImEhjk": {
   "channel": "Ett Lite Bildeglimt",
   "lang": "no",
-  "checked": "2026-11-13T03:03:27+00:00",
+  "checked": "2026-12-19T06:32:01+00:00",
   "title": "#217: Nattmat (Upper-Beginner Norwegian Listening Practice)",
   "duration": 310,
   "published": "20230425",
   "spoken": "",
   "spoken_v": 2,
-  "status": "nosubs"
+  "status": "ok",
+  "asr": "small",
+  "pace": 134.8,
+  "rare": 0.0739,
+  "var": 0.6733,
+  "cl": 0.0638,
+  "speech_s": 307.0,
+  "tokens": 690,
+  "kw": [
+   [
+    "synes",
+    "Her er det en fuggel. Dette er en ful som er blå, veldig fin, synes jeg.",
+    6,
+    15,
+    5.54,
+    5
+   ],
+   [
+    "natta",
+    "Det er litt merkelig at en fugger skulle være ute og flye om natta, for det er ikke en ugle.",
+    213,
+    221,
+    5.16,
+    4
+   ],
+   [
+    "blå",
+    "Her er det en fuggel. Dette er en ful som er blå, veldig fin, synes jeg.",
+    6,
+    15,
+    4.84,
+    4
+   ],
+   [
+    "redd",
+    "Den ser litt forskrekket ut. Den ser ut som den er litt redd, litt nervøs.",
+    14,
+    22,
+    5.08,
+    3
+   ],
+   [
+    "fuglen",
+    "Og jeg vet ikke hvor det menneser ut som krokodilen ser fram til, at fuglen skal lande.",
+    36,
+    46,
+    4.29,
+    4
+   ],
+   [
+    "helt",
+    "At det ikke er helt natten da, at det er akkurat holdet på å bli kveld.",
+    233,
+    239,
+    4.78,
+    3
+   ],
+   [
+    "fargen",
+    "Og der er også den fargen på himmelen litt mer...",
+    238,
+    243,
+    4.61,
+    2
+   ],
+   [
+    "luft",
+    "og så her over vannet har vi luft, og fulgen er i luft.",
+    147,
+    154,
+    4.56,
+    2
+   ],
+   [
+    "lande",
+    "Det ser ut som en er på vei til å lande i munnen på en krokodille.",
+    21,
+    28,
+    4.01,
+    3
+   ],
+   [
+    "smiler",
+    "Så krokodillen er glad, denne smiler, og fuglen er redd, den er bekymret.",
+    55,
+    65,
+    4.0,
+    3
+   ],
+   [
+    "svømmer",
+    "Den ene som er vidt der, den bare svømmer og koser seg.",
+    70,
+    77,
+    3.84,
+    3
+   ],
+   [
+    "fiskere",
+    "Og så har vi noen fiskere her, hva er det fiskene tenker på?",
+    64,
+    71,
+    4.11,
+    2
+   ],
+   [
+    "vannet",
+    "Ja, så dette er noen innsjø, så her har vi vannet, så fiskene og krokodillene er i vannet,",
+    136,
+    148,
+    3.21,
+    4
+   ],
+   [
+    "sola",
+    "Ja, så skomringen, det er når sola holder på å gå ned, sånn at det ikke er helt mørkt, men heller ikke er helt lyst.",
+    256,
+    265,
+    3.49,
+    2
+   ],
+   [
+    "ferskvann",
+    "Ja, jeg vet ikke om krokodiller foretrekker ferskvann eller saltvann.",
+    128,
+    135,
+    3.33,
+    2
+   ],
+   [
+    "ugle",
+    "Det er litt merkelig at en fugger skulle være ute og flye om natta, for det er ikke en ugle.",
+    213,
+    221,
+    3.01,
+    2
+   ],
+   [
+    "krokodillen",
+    "Så krokodillen er glad, denne smiler, og fuglen er redd, den er bekymret.",
+    55,
+    65,
+    2.8,
+    10
+   ],
+   [
+    "ful",
+    "Her er det en fuggel. Dette er en ful som er blå, veldig fin, synes jeg.",
+    6,
+    15,
+    2.17,
+    3
+   ]
+  ],
+  "kx": [
+   [
+    "akkurat",
+    "Ja, og det ser, ja, det er akkurat det at det ser ut som de synes dette er underholdende.",
+    117,
+    123,
+    5.72,
+    2
+   ],
+   [
+    "heller",
+    "Det ser ut som en fugl som man heller hadde sett om dagen.",
+    226,
+    231,
+    5.66,
+    2
+   ],
+   [
+    "egentlig",
+    "Så den har lukket øynene, den smiler og den har svømt forbi uten å egentlig legge noe merke til dette.",
+    83,
+    92,
+    5.62,
+    2
+   ],
+   [
+    "andre",
+    "Men de andre to, de ser ut som de synes dette er ganske interessant.",
+    91,
+    98,
+    5.6,
+    2
+   ],
+   [
+    "holder",
+    "Ja, så skomringen, det er når sola holder på å gå ned, sånn at det ikke er helt mørkt, men heller ikke er helt lyst.",
+    256,
+    265,
+    5.56,
+    2
+   ],
+   [
+    "tenker",
+    "Og så har vi noen fiskere her, hva er det fiskene tenker på?",
+    64,
+    71,
+    5.41,
+    2
+   ],
+   [
+    "fiskene",
+    "Og så har vi noen fiskere her, hva er det fiskene tenker på?",
+    64,
+    71,
+    4.41,
+    2
+   ],
+   [
+    "øynene",
+    "Ja, så her har vi en krokodille, her har vi øynene til krokodilen, og her har vi munnen til krokodilen.",
+    27,
+    37,
+    4.39,
+    2
+   ],
+   [
+    "planter",
+    "Og så er det noen planter. Hva er de for noe?",
+    153,
+    159,
+    4.34,
+    2
+   ],
+   [
+    "mørk",
+    "Ja, den er ikke svart, så den er bare litt mørk, og så har jeg hørt at mange dyr spiser eller fanger matensin i skomringen.",
+    242,
+    257,
+    4.33,
+    2
+   ],
+   [
+    "himmelen",
+    "For det er natt, det mørt på himmelen, så da kan det være at om dagen, så hadde disse plantene vært forskjellige grønfarger, alle sammen lys",
+    187,
+    207,
+    4.22,
+    2
+   ],
+   [
+    "ordentlige",
+    "Men vi ser ikke så godt de ordentlige fargene.",
+    183,
+    188,
+    4.79,
+    1
+   ],
+   [
+    "plantene",
+    "Så det ser ut som de plantene som er i vannet, at det er ikke vanlig tang og tare som vi har i salt vann.",
+    158,
+    167,
+    4.07,
+    2
+   ],
+   [
+    "munnen",
+    "Det ser ut som en er på vei til å lande i munnen på en krokodille.",
+    21,
+    28,
+    4.0,
+    2
+   ],
+   [
+    "innsjø",
+    "Og så er de nok i sjøen eller kanskje en innsjø.",
+    123,
+    129,
+    3.65,
+    2
+   ],
+   [
+    "brune",
+    "Det er en blå ful med brune vinger som holder på å lande i mudden til en krokodille",
+    280,
+    290,
+    4.19,
+    1
+   ],
+   [
+    "fersk",
+    "Så dette er noe fersk vanns planter.",
+    167,
+    171,
+    4.19,
+    1
+   ],
+   [
+    "sjøen",
+    "Og så er de nok i sjøen eller kanskje en innsjø.",
+    123,
+    129,
+    4.17,
+    1
+   ],
+   [
+    "horisonten",
+    "Ja, så den er, sola er fortsatt den er horisonten.",
+    269,
+    275,
+    3.33,
+    1
+   ],
+   [
+    "saltvann",
+    "Ja, jeg vet ikke om krokodiller foretrekker ferskvann eller saltvann.",
+    128,
+    135,
+    3.33,
+    1
+   ],
+   [
+    "vinger",
+    "Det er en blå ful med brune vinger som holder på å lande i mudden til en krokodille",
+    280,
+    290,
+    3.16,
+    1
+   ],
+   [
+    "blott",
+    "Men nå så ser det hvertfall ut som om det er blott og orangst og vitt.",
+    206,
+    214,
+    3.06,
+    1
+   ],
+   [
+    "tare",
+    "Så det ser ut som de plantene som er i vannet, at det er ikke vanlig tang og tare som vi har i salt vann.",
+    158,
+    167,
+    2.74,
+    1
+   ],
+   [
+    "vanns",
+    "Så dette er noe fersk vanns planter.",
+    167,
+    171,
+    2.62,
+    1
+   ],
+   [
+    "mørt",
+    "For det er natt, det mørt på himmelen, så da kan det være at om dagen, så hadde disse plantene vært forskjellige grønfarger, alle sammen lys",
+    187,
+    207,
+    2.59,
+    1
+   ],
+   [
+    "mørkegrønt",
+    "For det er natt, det mørt på himmelen, så da kan det være at om dagen, så hadde disse plantene vært forskjellige grønfarger, alle sammen lys",
+    187,
+    207,
+    2.19,
+    1
+   ],
+   [
+    "gulgrønn",
+    "For det er natt, det mørt på himmelen, så da kan det være at om dagen, så hadde disse plantene vært forskjellige grønfarger, alle sammen lys",
+    187,
+    207,
+    2.08,
+    1
+   ]
+  ],
+  "kxv": 2,
+  "roll_v": 1,
+  "tx": "Dette ser litt skummelt ut. Hva har vi her? Her er det en fuggel. Dette er en ful som er blå, veldig fin, synes jeg. Den ser litt forskrekket ut. Den ser ut som den er litt redd, litt nervøs. Det ser ut som en er på vei til å lande i munnen på en krokodille. Ja, så her har vi en krokodille, her har vi øynene til krokodilen, og her har vi munnen til krokodilen. Og jeg vet ikke hvor det menneser ut som krokodilen ser fram til, at fuglen skal lande. Ja, den gleder seg litt. Ja, jeg synes den som tegnet dette var veldig flink, fordi man kjenner litt på det, Så krokodillen er glad, denne smiler, og fuglen er redd, den er bekymret. Og så har vi noen fiskere her, hva er det fiskene tenker på? Den ene som er vidt der, den bare svømmer og koser seg. Den tenker ikke noe på situasjonen med krokodillen og fuglen. Så den har lukket øynene, den smiler og den har svømt forbi uten å egentlig legge noe merke til dette. Men de andre to, de ser ut som de synes dette er ganske interessant. Ja, det er noe som skjer her. Det er litt underholdning. De har kanskje ikke TV, men de har krokodiller. Ja, så her så ser vi en den ser på krokodillen og kanskje fulen, og den andre også ser på krokodillen, og det ser ut som de smiler. Ja, og det ser, ja, det er akkurat det at det ser ut som de synes dette er underholdende. Ja. Og så er de nok i sjøen eller kanskje en innsjø. Ja, jeg vet ikke om krokodiller foretrekker ferskvann eller saltvann. Ja. Kanskje ferskvann. Ja, så dette er noen innsjø, så her har vi vannet, så fiskene og krokodillene er i vannet, og så her over vannet har vi luft, og fulgen er i luft. Og så er det noen planter. Hva er de for noe? Så det ser ut som de plantene som er i vannet, at det er ikke vanlig tang og tare som vi har i salt vann. Nei. Så dette er noe fersk vanns planter. Ja, som bare tåler at det er mye vann. Og noen av de er oransje, noen av de er hvite, og noen er blå. Ja. Men det kan hende at de egentlig er grønne. Ja. Men vi ser ikke så godt de ordentlige fargene. For det er natt, det mørt på himmelen, så da kan det være at om dagen, så hadde disse plantene vært forskjellige grønfarger, alle sammen lysergrønn og kanskje litt interessant gulgrønn og kanskje noe mørkegrønt. Men nå så ser det hvertfall ut som om det er blott og orangst og vitt. Det er litt merkelig at en fugger skulle være ute og flye om natta, for det er ikke en ugle. Det er ikke en ugle, og det er ikke en vanlig natte fugge. Det ser ut som en fugl som man heller hadde sett om dagen. Så kanskje det er i skomringen i stedet for natta? At det ikke er helt natten da, at det er akkurat holdet på å bli kveld. Og der er også den fargen på himmelen litt mer... Ja, den er ikke svart, så den er bare litt mørk, og så har jeg hørt at mange dyr spiser eller fanger matensin i skomringen. Ja, så skomringen, det er når sola holder på å gå ned, sånn at det ikke er helt mørkt, men heller ikke er helt lyst. Kanskje den har godt den er egen i alle redde, men det er ikke blitt mørte nå. Ja, så den er, sola er fortsatt den er horisonten. Ja. Så det er det, dette er et litt enklere bille enn det vi har sett på tidligere. Det er en blå ful med brune vinger som holder på å lande i mudden til en krokodille som gleder seg til å kunne spise en liten blå ful. Her har vi to fiskere som ser på, som synes dette er underhållende, og en fisk som ikke merker noen ting som bare svømmer rett forbi.",
+  "gist": "w",
+  "src": "asr",
+  "fdiff": 0.7,
+  "llm": [
+   57,
+   50,
+   55
+  ],
+  "llmv": 2
  },
  "2bftSESSj8A": {
   "channel": "Ett Lite Bildeglimt",
