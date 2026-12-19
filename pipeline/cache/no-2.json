@@ -52667,13 +52667,429 @@
  "VzzHT1Z9Jkk": {
   "channel": "Ett Lite Bildeglimt",
   "lang": "no",
-  "checked": "2026-11-13T03:23:57+00:00",
+  "checked": "2026-12-19T16:29:19+00:00",
   "title": "#216: Et bad med venner (Upper-Beginner Norwegian Listening Practice)",
   "duration": 515,
   "published": "20230418",
   "spoken": "",
   "spoken_v": 2,
-  "status": "nosubs"
+  "status": "ok",
+  "asr": "small",
+  "pace": 143.6,
+  "rare": 0.0869,
+  "var": 0.6837,
+  "cl": 0.0533,
+  "speech_s": 509.8,
+  "tokens": 1220,
+  "kw": [
+   [
+    "andre",
+    "I andre land så er det kanskje ikke noe loft, eller kanskje det ikke har skråtak.",
+    51,
+    57,
+    5.6,
+    9
+   ],
+   [
+    "sånn",
+    "Det er helt fullt sånn at hvis hun bare beveger seg litt, så kommer det nok vann og sklupper ut på gulvet.",
+    28,
+    38,
+    5.6,
+    8
+   ],
+   [
+    "ligger",
+    "Du ser at hun storkose seg fordi hun ligger der og har enende lukket og smil om munnen.",
+    99,
+    108,
+    4.86,
+    8
+   ],
+   [
+    "bruker",
+    "Det bruker man når man vasker håret.",
+    342,
+    345,
+    5.68,
+    7
+   ],
+   [
+    "håret",
+    "Det bruker man når man vasker håret.",
+    342,
+    345,
+    4.72,
+    11
+   ],
+   [
+    "hunden",
+    "Og hunden også er nok et ordentlig dyr.",
+    141,
+    146,
+    4.71,
+    7
+   ],
+   [
+    "vasker",
+    "Det bruker man når man vasker håret.",
+    342,
+    345,
+    4.38,
+    7
+   ],
+   [
+    "leker",
+    "Men ekkornet er en leker. Denne leker kanskje med leke-annen, ja, bade-annen.",
+    158,
+    166,
+    4.29,
+    7
+   ],
+   [
+    "hyller",
+    "Så her har vi noen hyller, noen to hyller, og her er det masse forskjellig, og det er litt uklart hva som er hva,",
+    329,
+    339,
+    3.85,
+    5
+   ],
+   [
+    "bade",
+    "Denne leker kanskje med leke-annen, ja, bade-annen.",
+    160,
+    166,
+    3.96,
+    4
+   ],
+   [
+    "veggen",
+    "Ja, vi ser hengende på veggen så er det to badekoper.",
+    169,
+    174,
+    4.07,
+    3
+   ],
+   [
+    "stol",
+    "Jeg tror ikke dette er en stol. En stol hadde hatt en stolrygg, og det ser vi ikke.",
+    278,
+    286,
+    4.18,
+    2
+   ],
+   [
+    "loftet",
+    "Ja, på loftet. På loftet. Hun er så...",
+    6,
+    10,
+    3.29,
+    9
+   ],
+   [
+    "shampoo",
+    "Men så er det mye sope og shampoo forskjellige på hyllene til venstre.",
+    323,
+    330,
+    3.0,
+    7
+   ],
+   [
+    "badekaret",
+    "Så et badekar, da kan man legge seg ned i badekaret, eller hvertfall sittet,",
+    18,
+    24,
+    3.28,
+    5
+   ],
+   [
+    "balsam",
+    "Og hva er det balsam til?",
+    360,
+    363,
+    3.24,
+    5
+   ],
+   [
+    "sope",
+    "Men så er det mye sope og shampoo forskjellige på hyllene til venstre.",
+    323,
+    330,
+    2.1,
+    8
+   ],
+   [
+    "krakk",
+    "Så er det noe ved siden av henne på en krakk?",
+    268,
+    272,
+    2.96,
+    6
+   ],
+   [
+    "skrubber",
+    "En ding som man skrubber med, en ting som man skrubber med.",
+    417,
+    422,
+    2.76,
+    3
+   ],
+   [
+    "skråtak",
+    "Og ofte så ser man at det er litt skråtak på loftet.",
+    45,
+    50,
+    2.05,
+    3
+   ]
+  ],
+  "kx": [
+   [
+    "ofte",
+    "men ofte strekker ut beina litt.",
+    23,
+    27,
+    5.61,
+    7
+   ],
+   [
+    "tror",
+    "Men jeg tipper at dette er en leke, men jeg tror nok at ekkornet er et ordentlig ekkorn.",
+    133,
+    140,
+    5.51,
+    7
+   ],
+   [
+    "liten",
+    "En badan, så denne annen er sikkert en leke, men den er veldig liten og sånn.",
+    118,
+    128,
+    5.54,
+    6
+   ],
+   [
+    "stor",
+    "Hunden, men den er litt stor da.",
+    179,
+    182,
+    5.76,
+    4
+   ],
+   [
+    "jenta",
+    "Så denne jenta tar et bad.",
+    3,
+    7,
+    5.19,
+    3
+   ],
+   [
+    "sikkert",
+    "En badan, så denne annen er sikkert en leke, men den er veldig liten og sånn.",
+    118,
+    128,
+    5.13,
+    3
+   ],
+   [
+    "helt",
+    "Det er helt fullt sånn at hvis hun bare beveger seg litt, så kommer det nok vann og sklupper ut på gulvet.",
+    28,
+    38,
+    4.78,
+    4
+   ],
+   [
+    "ordentlig",
+    "Men jeg tipper at dette er en leke, men jeg tror nok at ekkornet er et ordentlig ekkorn.",
+    133,
+    140,
+    4.79,
+    3
+   ],
+   [
+    "forskjellige",
+    "Er det forskjellige soper eller...? Jeg tror kanskje det kan være det, ja.",
+    310,
+    317,
+    4.68,
+    3
+   ],
+   [
+    "hvertfall",
+    "Så et badekar, da kan man legge seg ned i badekaret, eller hvertfall sittet,",
+    18,
+    24,
+    4.5,
+    3
+   ],
+   [
+    "koser",
+    "Og koser seg. Og koser seg, slapper av. Den også har røde kjinn.",
+    154,
+    159,
+    4.28,
+    3
+   ],
+   [
+    "rød",
+    "Det er litt rød skinn, så det er litt varmt i vannet, og så er det en hund der, sammen med henne.",
+    107,
+    115,
+    4.69,
+    2
+   ],
+   [
+    "skål",
+    "En skål? Ja, en stor skål eller en liten bolle kanskje.",
+    302,
+    309,
+    3.93,
+    2
+   ],
+   [
+    "teppe",
+    "Fordi teppe, eller det er ikke teppe, men...",
+    240,
+    245,
+    3.77,
+    2
+   ],
+   [
+    "saft",
+    "Kanskje hun har med seg litt saft, iskal saft,",
+    255,
+    261,
+    3.76,
+    2
+   ],
+   [
+    "foreldrene",
+    "Eller begge foreldrene, både mamma og pappa, og kanskje det er en av foreldrene som har en badekåpe, som henger her på en krok på veggen.",
+    189,
+    202,
+    3.68,
+    2
+   ],
+   [
+    "uklart",
+    "Så her har vi noen hyller, noen to hyller, og her er det masse forskjellig, og det er litt uklart hva som er hva,",
+    329,
+    339,
+    3.63,
+    2
+   ],
+   [
+    "brunet",
+    "Men neppe er brunt og vanligvis på badan, så er neppene kanskje ikke brunet.",
+    127,
+    134,
+    4.19,
+    1
+   ],
+   [
+    "vannet",
+    "Det er litt rød skinn, så det er litt varmt i vannet, og så er det en hund der, sammen med henne.",
+    107,
+    115,
+    3.21,
+    3
+   ],
+   [
+    "kurve",
+    "Den kurve med, jeg vet ikke hva som er inn i.",
+    214,
+    219,
+    3.26,
+    2
+   ],
+   [
+    "lunch",
+    "Ja, må ha min seg lunch.",
+    234,
+    237,
+    3.56,
+    1
+   ],
+   [
+    "krok",
+    "Eller begge foreldrene, både mamma og pappa, og kanskje det er en av foreldrene som har en badekåpe, som henger her på en krok på veggen.",
+    189,
+    202,
+    3.48,
+    1
+   ],
+   [
+    "pute",
+    "Jeg trodde det var en pute.",
+    218,
+    221,
+    3.39,
+    1
+   ],
+   [
+    "kjøle",
+    "som hun har noe å kjøle seg ned med.",
+    264,
+    269,
+    3.32,
+    1
+   ],
+   [
+    "floker",
+    "Balsam bruker man ofte hvis man har lenger hår spesielt, sånn at det ikke floker seg når man børster håret.",
+    362,
+    370,
+    2.57,
+    2
+   ],
+   [
+    "badekåpe",
+    "Eller begge foreldrene, både mamma og pappa, og kanskje det er en av foreldrene som har en badekåpe, som henger her på en krok på veggen.",
+    189,
+    202,
+    2.23,
+    2
+   ],
+   [
+    "hudkrem",
+    "Så kanskje noe hudkrem for å ha på etterpå?",
+    394,
+    400,
+    2.22,
+    2
+   ],
+   [
+    "kåper",
+    "Kanskje det er noen kåper og kar og ting som vi leker i vannet,",
+    474,
+    480,
+    2.92,
+    1
+   ],
+   [
+    "jetter",
+    "Vi bare jetter nå. Så dette ser ut som en deilig ettermiddag, kanskje, hvor hun bruker, tar seg litt god tid og legger seg i badekaret, som ",
+    485,
+    504,
+    2.68,
+    1
+   ],
+   [
+    "sitteplass",
+    "Men den er rundt, og ofte hvis det er en rundt sitteplass som dette, så er det en krakk.",
+    289,
+    297,
+    2.66,
+    1
+   ]
+  ],
+  "kxv": 2,
+  "roll_v": 1,
+  "tx": "Åh, dette ser deilig ut. Ja, herlig. Så denne jenta tar et bad. Ja, på loftet. På loftet. Hun er så... Vi kan se først på dette her. Hva er det for noe? Det er et stort badekar. Ja. Så et badekar, da kan man legge seg ned i badekaret, eller hvertfall sittet, men ofte strekker ut beina litt. Og det er proppfullt med vann. Det er helt fullt sånn at hvis hun bare beveger seg litt, så kommer det nok vann og sklupper ut på gulvet. Og så sa du at hun er på loftet. Hva er et loft? Loftet er den øverste etagen i et hus. Og ofte så ser man at det er litt skråtak på loftet. Hvertfall i Norge. I andre … så er det kanskje ikke noe loft, eller kanskje det ikke har skråtak. Men i Norge så har vi ofte skråtak på loftet, så den øverste etasjen, den er ofte litt mindre enn andre etasjer, det er litt mindre plass i høyden. Her har hun et takvindu, så et vindu i taket. Og som slipper inn og deilig lys. Det ser ut som det kanskje er sommer. Jeg vet ikke helt hvorfor. Ja, det har vært få på dagen. Det er ikke godt å si kanskje det sommer. Kanskje det er vinter, og at hun har bare mye lys om vinteren. Det ser vært få veldig dejlig ut å ha et badkar på loftet. Du ser at hun storkose seg fordi hun … der og har enende lukket og smil om munnen. Det er litt rød skinn, så det er litt varmt i vannet, og så er det en hund der, sammen med henne. Og ekon. Et ekon. Og badan. En badan, så denne annen er sikkert en leke, men den er veldig liten og sånn. Men neppe er brunt og vanligvis på badan, så er neppene kanskje ikke brunet. Men jeg tipper at dette er en leke, men jeg tror nok at ekkornet er et ordentlig ekkorn. Ja, det ser ut som det. Og hunden også er nok et ordentlig dyr. En ordentlig hund. Og både ekkornet og hunden ligger også, eller hvertfall hunden, ligger i badekaret. Og koser seg. Og … seg, slapper av. Den også har røde kjinn. Men ekkornet er en leker. Denne leker kanskje med leke-annen, ja, bade-annen. Så hva ellers ser vi i rommet her? Ja, vi ser hengende på veggen så er det to badekoper. Ja, så det er kanskje en badekoper til jente og en badekoper til hunden. Hunden, men den er litt stor da. Den er litt stor. Så kanskje til noen andre som bor i huset. Ja, så kanskje jenta bor sammen med mamman sin. Eller begge foreldrene, både mamma og pappa, og kanskje det er en av foreldrene som har en badekåpe, som henger her på en krok på veggen. Så er det flere honkler som er … sammen? Ja, her er det en hylle på veggen, og på hylla ligger det noen honkler, og så ligger det noe annet her. Den kurve med, jeg vet ikke hva som er inn i. Jeg trodde det var en pute. Men jeg tror nesten det er en sånn piknikkurve. Men med niste mat i seg, men det er litt merkelig. Men kanskje den skal kose seg skikkelig lenge i badet kare. Ja, må ha min seg lunch. Ha min seg noe mat i en kurve. Ja, det tror jeg hadde vært veldig bra. Fordi teppe, eller det er ikke teppe, men... Et liten kjøkkenhonkel, som ligger over denne rutet. Det er derfor det man tenker på piknik og atomater. … hun har med seg litt saft, iskal saft, som hun kan drikke siden vannet er så vant, som hun har noe å kjøle seg ned med. Så er det noe ved siden av henne på en krakk? Ja, her har vi en krakk, så vi ser at det er vanligvis så kan man sitte på krakken. Jeg tror ikke dette er en stol. En stol hadde hatt en stolrygg, og det ser vi ikke. Og det kan jo hende at det er utenfor kampen på bildet. Men den er rundt, og ofte hvis det er en rundt sitteplass som dette, så er det en krakk. Ja, så jeg tror også at dette er en krakk. Og på krakken så er det ett eller annet? En skål? Ja, en stor skål eller … liten bolle kanskje. Og hva er det som er inn i? Er det forskjellige soper eller...? Jeg tror kanskje det kan være det, ja. Så nå soper noe sånn at hvis hun vil vaske seg på kroppen, så kan hun bruke sopene som ligger her. Men så er det mye sope og shampoo forskjellige på hyllene til venstre. Så her har vi noen hyller, noen to hyller, og her er det masse forskjellig, og det er litt uklart hva som er hva, men det er helt sikkert noe shampoo og balsan. Det bruker man når man vasker håret. Ja, så hvis hun skal vasker håret, nå ser ut som hun kanskje ikke skal vasker hår i dag, men hvis hun vil … håret, så bruker hun nok shampoo og balsan. Hva er det først shampoo? Hva er det shampoo gjør? Shampoo vasker håret, gjør at håret blir rent. Og hva er det balsam til? Balsam bruker man ofte hvis man har lenger hår spesielt, sånn at det ikke floker seg når man børster håret. Ja, så hvis man ikke bruker balsam, så hender det ofte at det er floker, og da er det vanskelig å trekke fingrene gjennom håret, eller vanskelig å sette opp håret i en sleif eller sånn som møter her. Så balsam kan hjelpe når man har lenger hår. Og så er det sikkert noe krops, soppe, dusjele eller noe annet. Så … noe hudkrem for å ha på etterpå? Ja, når hun er ferdig med å bade og går ut av badekare og tørker seg og har på seg badekåpet, så kan hun kanskje ta på hudkrem. Og så her så ser det ut som det kanskje er en sånn... Jeg kaller det skrubbeding. En ding som man skrubber med, en ting som man skrubber med. Så det er kanskje som hun kan bruke sammen med såpa. Og så vaske seg på huden og skrubbe huden litt. Og da fjerner man litt sånn... De er hudceller som er ferdige, de er døde. Men der ved siden av skrubbedingsen, der ser du som det er en sope også. Ja, en sope holder, og så nå soper et hvitt … stykke. Så hvis det er sope, og det er en skrubbedings, og det er shampoo og balsam, Og nå kroppse, olje eller kroppsekrem eller noe sånt. Hva er dette for noe? Det er veldig enigvanskelig å si. Det kan være leker. Kanskje det er noen kåper og kar og ting som vi leker i vannet, sammen med disse venner, kan det være det. Men det er veldig uklart. Vi bare jetter nå. Så dette ser ut som en deilig ettermiddag, kanskje, hvor hun bruker, tar seg litt god tid og legger seg i badekaret, som er helt fullt av vantvann, og ligger og koser seg med sine venner en liten hun, og et litt ekon, og en bada an.",
+  "gist": "s",
+  "src": "asr"
  },
  "F5X95SEw9dA": {
   "channel": "Simply Norsk",

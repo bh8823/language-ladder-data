@@ -45508,13 +45508,429 @@
  "8yF6lGd1VHw": {
   "channel": "Ett Lite Bildeglimt",
   "lang": "no",
-  "checked": "2026-11-13T03:23:53+00:00",
+  "checked": "2026-12-19T16:01:17+00:00",
   "title": "#12: Ruskvær (Daily Life Chit-Chat)",
   "duration": 1447,
   "published": "20230420",
   "spoken": "",
   "spoken_v": 2,
-  "status": "nosubs"
+  "status": "ok",
+  "asr": "small",
+  "pace": 146.0,
+  "rare": 0.0583,
+  "var": 0.6725,
+  "cl": 0.066,
+  "speech_s": 1438.2,
+  "tokens": 3499,
+  "kw": [
+   [
+    "vær",
+    "I Norge så siste det at det er ikke, det finnes ikke, dårlig vær.",
+    0,
+    7,
+    5.28,
+    27
+   ],
+   [
+    "ute",
+    "De er ikke høy nok, hvis det virkelig er et badepasseng der ute.",
+    351,
+    357,
+    5.63,
+    21
+   ],
+   [
+    "sånn",
+    "Ja, det gjør det. Det er skikkelig russk vær eller storm og sånn.",
+    21,
+    30,
+    5.6,
+    21
+   ],
+   [
+    "tur",
+    "Ja, men for eksempel, hvis du skal gå tur i fjellet, hvis det er rysk vær, så går det vannet hvis ikke tur i fjellet,",
+    417,
+    427,
+    5.24,
+    20
+   ],
+   [
+    "hele",
+    "Men hvis det er en veldig god sesong, så er sesongen hele perioden fra start, når du kan byne og gjøre det du skal gjøre, så nå stå på ski.",
+    606,
+    619,
+    4.78,
+    26
+   ],
+   [
+    "snø",
+    "Slutt er våt snø. Så det er akkurat det er at hvis det var litt varmere, så ville det være til ren.",
+    221,
+    229,
+    4.58,
+    14
+   ],
+   [
+    "surt",
+    "Da er det ofte regn og vind og guffent, så det er litt kalt og surt og...",
+    32,
+    43,
+    4.53,
+    14
+   ],
+   [
+    "regn",
+    "Da er det ofte regn og vind og guffent, så det er litt kalt og surt og...",
+    32,
+    43,
+    4.38,
+    11
+   ],
+   [
+    "svømmer",
+    "Og det samme om sommel, når det først begynner å bli fint og varmt, hvis vi ikke er nede ved fjorden for eksempel og svømmer, så er det veld",
+    640,
+    652,
+    3.84,
+    9
+   ],
+   [
+    "fjorden",
+    "Og det samme om sommel, når det først begynner å bli fint og varmt, hvis vi ikke er nede ved fjorden for eksempel og svømmer, så er det veld",
+    640,
+    652,
+    3.61,
+    7
+   ],
+   [
+    "våt",
+    "Slutt er våt snø. Så det er akkurat det er at hvis det var litt varmere, så ville det være til ren.",
+    221,
+    229,
+    4.0,
+    6
+   ],
+   [
+    "begynnelsen",
+    "– I begynnelsen av sommeren. – I begynnelsen av sommeren.",
+    679,
+    682,
+    3.85,
+    3
+   ],
+   [
+    "vannet",
+    "Og så har du gode sko, så trenger ikke å ha regnstøvler, men du har gårtex eller annet tex, som det heter, som gjør at vannet ikke går inn i",
+    309,
+    330,
+    3.21,
+    11
+   ],
+   [
+    "smelter",
+    "Og de smelter lett på bakken, men det kan ligge litt snø på bakken, men det blir veldig vårt.",
+    250,
+    260,
+    3.58,
+    5
+   ],
+   [
+    "topptur",
+    "Men topptur er meski. Ja, hva heter det om sommeren når de går opp til toppen?",
+    458,
+    465,
+    3.04,
+    5
+   ],
+   [
+    "kjempefint",
+    "Når det først blir ikke bare oppholdsvær, når det er kjempefint vær, så er det noen som blir så stresset hvis de ikke kommer seg ut og går t",
+    555,
+    569,
+    3.38,
+    3
+   ],
+   [
+    "snør",
+    "Men hvis det snør mye, og så regner det på snøen, og så smelter alt, og så skal jeg ut av huset,",
+    334,
+    344,
+    2.79,
+    4
+   ],
+   [
+    "støvler",
+    "Men hvis du har støvler, regnstøvler, er det forskjell på gummi støvler og regnstøvler?",
+    356,
+    366,
+    2.72,
+    4
+   ],
+   [
+    "dagar",
+    "Ja, i gamle dagar. Kanskje det er veldig gamle dagar.",
+    846,
+    851,
+    2.7,
+    3
+   ],
+   [
+    "vent",
+    "Eller soler deg, men du skal helst på fjorden, eller ned på stranda, eller opp på fjellet, når det er sol og vent.",
+    667,
+    680,
+    2.91,
+    2
+   ]
+  ],
+  "kx": [
+   [
+    "dårlig",
+    "I Norge så siste det at det er ikke, det finnes ikke, dårlig vær.",
+    0,
+    7,
+    5.49,
+    17
+   ],
+   [
+    "kalt",
+    "Da er det ofte regn og vind og guffent, så det er litt kalt og surt og...",
+    32,
+    43,
+    4.84,
+    17
+   ],
+   [
+    "tror",
+    "Ja, og jeg tror for Norman, når jeg først kom tilbake til Norge, så så jeg at det er veldig få som går med parapløy her.",
+    270,
+    281,
+    5.51,
+    14
+   ],
+   [
+    "barna",
+    "Men så vi svømmer, og jeg svømmer litt mindre enn barna.",
+    935,
+    941,
+    5.74,
+    12
+   ],
+   [
+    "klær",
+    "Det finnes bare dårlig klær. Er det sant?",
+    6,
+    11,
+    4.96,
+    12
+   ],
+   [
+    "kommer",
+    "Når det først blir ikke bare oppholdsvær, når det er kjempefint vær, så er det noen som blir så stresset hvis de ikke kommer seg ut og går t",
+    555,
+    569,
+    5.74,
+    11
+   ],
+   [
+    "fjellet",
+    "Ja, men for eksempel, hvis du skal gå tur i fjellet, hvis det er rysk vær, så går det vannet hvis ikke tur i fjellet,",
+    417,
+    427,
+    4.62,
+    10
+   ],
+   [
+    "minus",
+    "Så kalt, da er det minus 15.",
+    132,
+    136,
+    4.22,
+    9
+   ],
+   [
+    "barnehagen",
+    "Barnehagen nå, når barna mine var i Barnehagen, så tog alle barna var med til stranda og legt i vannet.",
+    1047,
+    1059,
+    4.49,
+    6
+   ],
+   [
+    "sol",
+    "Når det først begynner å bli sol, da føler man at man må ut.",
+    579,
+    586,
+    4.49,
+    5
+   ],
+   [
+    "vind",
+    "Da er det ofte regn og vind og guffent, så det er litt kalt og surt og...",
+    32,
+    43,
+    4.47,
+    5
+   ],
+   [
+    "vinter",
+    "Og jeg tror at det er spesielt når det har vært rysk vær eller vinter ommørt lenge.",
+    572,
+    580,
+    4.62,
+    4
+   ],
+   [
+    "havn",
+    "De har plass. Det går så dypt. Nå er det ikke hver bygd som har en havn som er dyp, så det er noen av dem.",
+    909,
+    919,
+    4.18,
+    2
+   ],
+   [
+    "stolen",
+    "Ønsker du eller liker du at stolen sitter i solskinne?",
+    719,
+    725,
+    4.18,
+    2
+   ],
+   [
+    "ubehagelig",
+    "Ja, det er ubehagelig. Men det må være vind og regn.",
+    42,
+    50,
+    4.16,
+    2
+   ],
+   [
+    "verd",
+    "Men det er sånn, vi snakker om dårlig verd eller ikke dårlig verd da.",
+    1042,
+    1048,
+    4.12,
+    2
+   ],
+   [
+    "kjennes",
+    "Så jeg har hørt noen sier at minus 20 kan vi si innlandet, kjennes mer ut som minus 10 her, så det er ikke like kalt.",
+    172,
+    186,
+    4.04,
+    2
+   ],
+   [
+    "heter",
+    "Og så har du gode sko, så trenger ikke å ha regnstøvler, men du har gårtex eller annet tex, som det heter, som gjør at vannet ikke går inn i",
+    309,
+    330,
+    4.02,
+    2
+   ],
+   [
+    "digre",
+    "Det kommer digre krusskip, altså de digre skip med tusenvis av mennesker på, altså jeg tror ikke vi har så mange folk i hele kommun",
+    887,
+    901,
+    3.33,
+    3
+   ],
+   [
+    "lufta",
+    "Så de forsikker minus 40-50, men det er ikke like fuktig lufta.",
+    164,
+    173,
+    3.3,
+    3
+   ],
+   [
+    "steiner",
+    "Det er Svaberg som er store, flate steiner som du snakker sa, og så er det steinstrand.",
+    958,
+    967,
+    3.05,
+    3
+   ],
+   [
+    "sola",
+    "Men på sommeren, eller nå for eksempel, nå er det april, og sola er oppe tidlig nok.",
+    1170,
+    1180,
+    3.49,
+    2
+   ],
+   [
+    "stresset",
+    "Når det først blir ikke bare oppholdsvær, når det er kjempefint vær, så er det noen som blir så stresset hvis de ikke kommer seg ut og går t",
+    555,
+    569,
+    3.4,
+    2
+   ],
+   [
+    "tappet",
+    "og barnet har ansatt det, de vet veldig godt om utstyr, ikke bra nok om tappet,",
+    1415,
+    1423,
+    3.21,
+    2
+   ],
+   [
+    "sandstrand",
+    "Det er sand ned til stranden, men det er ikke sandstrand det snakker om.",
+    954,
+    959,
+    2.89,
+    2
+   ],
+   [
+    "fjelltoppen",
+    "da det er bygget opp, sånn at det ser ut som det går nesten fra den ene fjelltoppen til den andre fjelltoppen,",
+    832,
+    840,
+    2.86,
+    2
+   ],
+   [
+    "sludd",
+    "Det skal være mer vott. Men hvis det er sludd.",
+    217,
+    221,
+    2.55,
+    2
+   ],
+   [
+    "stranda",
+    "Eller soler deg, men du skal helst på fjorden, eller ned på stranda, eller opp på fjellet, når det er sol og vent.",
+    667,
+    680,
+    2.5,
+    2
+   ],
+   [
+    "tis",
+    "Ja, i tilfelle det hølger ned, og de blir søkkvåte, så må de kunne, eller viste tis på seg.",
+    1158,
+    1167,
+    2.49,
+    2
+   ],
+   [
+    "gardinene",
+    "Så jeg stenger gardinene. Ikke alle gardinene, bare den sånn at det ikke kjenner rett på solen.",
+    735,
+    748,
+    2.48,
+    2
+   ]
+  ],
+  "kxv": 2,
+  "roll_v": 1,
+  "tx": "I Norge så siste det at det er ikke, det finnes ikke, dårlig vær. Det finnes bare dårlig klær. Er det sant? Både også kan man si. Det finnes definitivt dårlig vær. Ok, så vi er en i om det. Det finnes dårlig vær. Ja, det gjør det. Det er skikkelig russk vær eller storm og sånn. Hvordan er være når det er ruskvær? Da er det ofte regn og vind og guffent, så det er litt kalt og surt og... Ja, det er ubehagelig. Men det må være vind og regn. Både vind og regn samtidig. Hvis det bare er regn, så er det vel ikke ruskvær? Nei, og hvis det bare er vind, så er det heller ikke. Men hvis det er, og så … er det kallere. Så de forsikker minus 40-50, men det er ikke like fuktig lufta. Så jeg har hørt noen sier at minus 20 kan vi si innlandet, kjennes mer ut som minus 10 her, så det er ikke like kalt. For de her så har vi havet vesina. Så her er det mer fuktig lufta, og da kjennes det kaller ut. Så surt, da er det en pluss grader, og kalt, da er det vel minus grader. Men hvis vi sier at det er surt og kalt, da er det pluss grader. Og rysk vær, hvis det er minus grader, da snører det. Og da er det ikke rysk vær egentlig. For det må nesten være regn, for at det skal være rysk vær. Det skal være … og det funger som bare det er kjempebra. Men hvis det snør mye, og så regner det på snøen, og så smelter alt, og så skal jeg ut av huset, og ned til veien vannet legger seg så høyt at jeg har fått vann inn i skoene. Så de er ikke høy nok? De er ikke høy nok, hvis det virkelig er et badepasseng der ute. Men hvis du har støvler, regnstøvler, er det forskjell på gummi støvler og regnstøvler? Gummistøvler og regnstøvler tror jeg er det samme. Så hvis du går med gummi støvler eller regnstøvler, og det er litt vått, men også isetet som du sa, da må du sikkert ha på deg brodder. Og hva er … Det er det, ikke sant? Jo. Så jeg tror, det er veldig mange som går topptur. Og da begynner du på morran, og så går du til toppen av et fjeld, og så går du ned, for det har blitt kveld igjen. Og det er mange som gjør veldig mange. Og så er det andre som ikke går toppturret, men gjerne går tur i skogen eller litt tur på fjellet, uten at de nødvendigvis går helt opp til toppen. Eller også er det de som går tur i byggdans, eller rundt. Jeg tror de som bor i byen, de går mindre tur, men det er mange som går mye, men de går ikke tur, de skal et sted. For jeg går egentlig veldig lite tur, men jeg … en sånn oft. Men hvis det har vært en veldig god säsong mot slutten, så kan vi slappe av, selv om det er fint før. Og det samme om sommel, når det først begynner å bli fint og varmt, hvis vi ikke er nede ved fjorden for eksempel og svømmer, så er det veldig stres. Og her er det mange som har båt, eller så går de topptur, eller til hytter, eller ut i naturen. Ikke bare i hagen. Næsten ok hvis du er i hagen og jobber. Eller soler deg, men du skal helst på fjorden, eller ned på stranda, eller opp på fjellet, når det er sol og vent. – I begynnelsen av sommeren. – I begynnelsen av sommeren. – … 15 når det er varmt. Og så når det er vant? Ja, jeg tror kanskje det har vært opp i, jeg vet ikke, 18 eller kanskje, jeg kan ikke innbilde meg at det er noen gang har vært 20 grader i vann her. Fordi fjorden får jo mestepartner vannet sitt fra isprer og smelt av snø. Ja, så tidlig på, tidlig på sommeren. Ortsat masse snø. Ja, det fortsatt til sluttene av sommeren. Og så i løpet av hele sovevern, så smelter det mer og mer snø, og det smelter gjerne isbred. Så hva er isbred? Isbred, da er det et fjell av is, men i Norge er det ofte mellom to fjell, da det er bygget opp, sånn at det ser … og svømme og leke seg. Så kommer de opp på Svaberget og tørker seg. Svaberget er de store flate steine som er langs vannet. Det er sand ned til stranden, men det er ikke sandstrand det snakker om. Det er Svaberg som er store, flate steiner som du snakker sa, og så er det steinstrand. Ja, så det er også små steiner i noen steder. Og noen steder er steiner så små at vi sier at det er sand, men jeg har bodd steder hvor det er sand. Ja, dette er ikke sant. Nei, ute ved havet, så er det noen sandstrander, men ikke det. Så når det blir fint vær, så stikker dere ned til fjorden til stranden på … aktiviteter inne. Og så spiser de lunsj, kanskje midt på dagen 12-12. Cirka 11-12. Ja. Og når de er ferdig med å spise lunsj, så klærer de på seg og går ut i snøen. Og så er de ute i snøen. Helt fire kanskje. Ja, men når det er på det mørkeste, så går de kanskje inn, etter noen timer, når det begynner å bli litt mørkt. Sånn at de er inne igjen, og så det er jo ikke snøen kommer, kanskje ikke før i januar av og til. Så det er en stund hvor det bare mørkt og vått. Men hvis det er skikkelig ruskvær, så er de ut veldig kort periode. Ok, så de må ut, men da blir de sånn søkpløte, de blir veldig … bare ute i utområdene hele uka. Når mine barn var i barnehagen, så var den uke med regn, og regn, og regn, og regn. Og så var de likevel ute i skogen eller på dette utområde, hele uke, uten å være inne i det hele tatt. Eneste var at en dag var det veldig rusk vær, så det var mye regn og veldig sterk vind. Og da gikk de til det sånn hallen, kaller vi det, hvor det er idretthall, og masse plass for dem å leke og spinge. Men de prinsippe er at de skal lære fra de ond at det finnes ikke dårlig vær, bare dårlig klær, og heller skal de ikke lære at det finnes dårlig klær. For det var så bra å … inn igjen, for det blir kalt når du ikke beveger der. De sover ute. Ja, de sover ute. Det er vanlig i Norge. Når du er baby, så ligger du i vongen å ha ute for å sove om dagen. Og det gjør man hele året. og barnet har ansatt det, de vet veldig godt om utstyr, ikke bra nok om tappet, ikke for det er foreldrene som må gi vågna og tappet og alt sånn, så de sier ifra om, for det er jo mange tilflyttere som ikke kan dette. Ja, som ikke er opptredning helt fra barnens benere. Ja, så du får hjelp. Ja, så konklusjonen er at det finnes faktisk dårlig vær, men det hjelper veldig å ha riktig klær. Ja.",
+  "gist": "s",
+  "src": "asr"
  },
  "YjDNju9ns7g": {
   "channel": "Learn Norwegian Now! (Lær Norsk Nå)",
