@@ -44585,13 +44585,276 @@
  "tpbAng7lA_c": {
   "channel": "Ett Lite Bildeglimt",
   "lang": "no",
-  "checked": "2026-11-13T02:49:56+00:00",
+  "checked": "2026-12-19T02:36:34+00:00",
   "title": "#17: Snøfall (Kid's Shows on NRK Super)",
   "duration": 120,
   "published": "20230429",
   "spoken": "",
   "spoken_v": 2,
-  "status": "nosubs"
+  "status": "ok",
+  "asr": "small",
+  "pace": 153.0,
+  "rare": 0.0537,
+  "var": 0.6472,
+  "cl": 0.0671,
+  "speech_s": 116.9,
+  "tokens": 298,
+  "kw": [
+   [
+    "synes",
+    "Ja, og jeg synes skuespillere er veldig flinke, så det er en ting som er flott, at de er flinke,",
+    34,
+    42,
+    5.54,
+    3
+   ],
+   [
+    "nrk",
+    "I dag skal vi gjøre en anbefalling. Dette er en serie som går på NRK Super, og NRK Super er en TV-kanal som er rettet mot barn og ungdom.",
+    0,
+    10,
+    5.3,
+    3
+   ],
+   [
+    "vente",
+    "Så de tar det bort litt før, sånn at man kan vente på det, så legger de ut igjen 1 og 1,",
+    72,
+    82,
+    5.04,
+    3
+   ],
+   [
+    "andre",
+    "Så snøfall som er det dette heter, er noe helt annet enn de andre vi har sett på. For dette er en fortelling.",
+    11,
+    24,
+    5.6,
+    2
+   ],
+   [
+    "hele",
+    "Å ja, så det er ikke det virkelig elive i det hele tatt.",
+    24,
+    28,
+    4.78,
+    4
+   ],
+   [
+    "serie",
+    "I dag skal vi gjøre en anbefalling. Dette er en serie som går på NRK Super, og NRK Super er en TV-kanal som er rettet mot barn og ungdom.",
+    0,
+    10,
+    4.73,
+    3
+   ],
+   [
+    "flinke",
+    "Ja, og jeg synes skuespillere er veldig flinke, så det er en ting som er flott, at de er flinke,",
+    34,
+    42,
+    4.78,
+    2
+   ],
+   [
+    "skuespillere",
+    "Så dette er en serie som er hvor de har dikta opp en historie, og det er da skuespillere.",
+    27,
+    35,
+    4.34,
+    2
+   ],
+   [
+    "heter",
+    "Så snøfall som er det dette heter, er noe helt annet enn de andre vi har sett på. For dette er en fortelling.",
+    11,
+    24,
+    4.02,
+    2
+   ],
+   [
+    "fortelling",
+    "Så snøfall som er det dette heter, er noe helt annet enn de andre vi har sett på. For dette er en fortelling.",
+    11,
+    24,
+    3.93,
+    2
+   ],
+   [
+    "december",
+    "Ok, så dette er en serie som blir sent i december.",
+    45,
+    50,
+    3.01,
+    3
+   ],
+   [
+    "snøfall",
+    "Så snøfall som er det dette heter, er noe helt annet enn de andre vi har sett på. For dette er en fortelling.",
+    11,
+    24,
+    2.97,
+    2
+   ],
+   [
+    "julenissen",
+    "med julenissen og hvor julenissen bor og så videre.",
+    95,
+    103,
+    2.59,
+    2
+   ]
+  ],
+  "kx": [
+   [
+    "bort",
+    "Ja, nå står det at du kan se denne i 9 måter til, så det kan hende at de tar den, at de fjerner den, at de tar den bort.",
+    62,
+    69,
+    5.46,
+    2
+   ],
+   [
+    "tilgjengelig",
+    "Og det er en episode hver dag, og jeg mener at den er tilgjengelig hele året.",
+    55,
+    63,
+    4.95,
+    2
+   ],
+   [
+    "likte",
+    "Og det jeg likte med denne er at fortellingen er veldig søt.",
+    86,
+    91,
+    5.77,
+    1
+   ],
+   [
+    "barn",
+    "I dag skal vi gjøre en anbefalling. Dette er en serie som går på NRK Super, og NRK Super er en TV-kanal som er rettet mot barn og ungdom.",
+    0,
+    10,
+    5.74,
+    1
+   ],
+   [
+    "kommer",
+    "Og så kommer den tilgjengelig igjen 1. december.",
+    68,
+    73,
+    5.74,
+    1
+   ],
+   [
+    "hver",
+    "Og det er en episode hver dag, og jeg mener at den er tilgjengelig hele året.",
+    55,
+    63,
+    5.73,
+    1
+   ],
+   [
+    "lurt",
+    "Ja, det var lurt. Så du må vente, og vente til neste.",
+    83,
+    87,
+    4.69,
+    1
+   ],
+   [
+    "søt",
+    "Og det jeg likte med denne er at fortellingen er veldig søt.",
+    86,
+    91,
+    4.65,
+    1
+   ],
+   [
+    "episode",
+    "Og det er en episode hver dag, og jeg mener at den er tilgjengelig hele året.",
+    55,
+    63,
+    4.6,
+    1
+   ],
+   [
+    "anbefaler",
+    "Så denne anbefaler vi at dere sjekker ut snøfall, heter den, og den går på NRK-super.",
+    113,
+    120,
+    4.53,
+    1
+   ],
+   [
+    "mener",
+    "Og det er en episode hver dag, og jeg mener at den er tilgjengelig hele året.",
+    55,
+    63,
+    4.37,
+    1
+   ],
+   [
+    "dikta",
+    "Så dette er en serie som er hvor de har dikta opp en historie, og det er da skuespillere.",
+    27,
+    35,
+    4.36,
+    1
+   ],
+   [
+    "videre",
+    "med julenissen og hvor julenissen bor og så videre.",
+    95,
+    103,
+    3.81,
+    1
+   ],
+   [
+    "juleaften",
+    "Så 24. Det er juleaften. Og det er en episode hver dag, og jeg mener at den er tilgjengelig hele året.",
+    52,
+    63,
+    2.81,
+    1
+   ],
+   [
+    "utradisjonell",
+    "Men det er veldig utradisjonell, ikke den som vi har vant til å høre.",
+    102,
+    108,
+    2.35,
+    1
+   ],
+   [
+    "julefortelling",
+    "Det synes det er en avbrennskalender, så er det en julefortelling,",
+    90,
+    96,
+    2.19,
+    1
+   ],
+   [
+    "adventskalender",
+    "og så er det en adventskalender egeni.",
+    41,
+    46,
+    2.15,
+    1
+   ]
+  ],
+  "kxv": 2,
+  "roll_v": 1,
+  "tx": "I dag skal vi gjøre en anbefalling. Dette er en serie som går på NRK Super, og NRK Super er en TV-kanal som er rettet mot barn og ungdom. Så snøfall som er det dette heter, er noe helt annet enn de andre vi har sett på. For dette er en fortelling. Å ja, så det er ikke det virkelig elive i det hele tatt. Så dette er en serie som er hvor de har dikta opp en historie, og det er da skuespillere. Ja, og jeg synes skuespillere er veldig flinke, så det er en ting som er flott, at de er flinke, og så er det en adventskalender egeni. Ok, så dette er en serie som blir sent i december. Fra 1. december til og med 24. Så 24. Det er juleaften. Og det er en episode hver dag, og jeg mener at den er tilgjengelig hele året. Ja, nå står det at du kan se denne i 9 måter til, så det kan hende at de tar den, at de fjerner den, at de tar den bort. Og så kommer den tilgjengelig igjen 1. december. Så de tar det bort litt før, sånn at man kan vente på det, så legger de ut igjen 1 og 1, så du kan ikke se hele poengene. Ja, det var lurt. Så du må vente, og vente til neste. Og det jeg likte med denne er at fortellingen er veldig søt. Det synes det er en avbrennskalender, så er det en julefortelling, med julenissen og hvor julenissen bor og så videre. Men det er veldig utradisjonell, ikke den som vi har vant til å høre. Og bare veldig, veldig fin. Så jeg synes den var kjæmpe korselig. Så denne anbefaler vi at dere sjekker ut snøfall, heter den, og den går på NRK-super.",
+  "gist": "w",
+  "src": "asr",
+  "fdiff": 4.1,
+  "llm": [
+   34,
+   27,
+   31
+  ],
+  "llmv": 2
  },
  "EsjdCNKk9us": {
   "channel": "Learn Norwegian Now! (Lær Norsk Nå)",
