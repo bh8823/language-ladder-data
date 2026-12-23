@@ -46669,13 +46669,294 @@
  "gKnJbh2Xixc": {
   "channel": "Ett Lite Bildeglimt",
   "lang": "no",
-  "checked": "2026-11-13T03:39:27+00:00",
+  "checked": "2026-12-23T18:25:56+00:00",
   "title": "#11: Oppholdsvær (Daily Life Chit-Chat)",
   "duration": 122,
   "published": "20230413",
   "spoken": "",
   "spoken_v": 2,
-  "status": "nosubs"
+  "status": "ok",
+  "asr": "small",
+  "pace": 143.6,
+  "rare": 0.0862,
+  "var": 0.6445,
+  "cl": 0.0586,
+  "speech_s": 121.2,
+  "tokens": 290,
+  "kw": [
+   [
+    "sånn",
+    "Nei, så vitt jeg, sånn som jeg bruker det, så er det oppholdsver.",
+    36,
+    43,
+    5.6,
+    2
+   ],
+   [
+    "ganske",
+    "Men det føles ut som om det skal være ganske grått.",
+    87,
+    95,
+    5.52,
+    2
+   ],
+   [
+    "trodde",
+    "Jeg trodde det måtte være gråt.",
+    33,
+    37,
+    5.51,
+    2
+   ],
+   [
+    "tenke",
+    "Det er bare å tenke på oppholdsverd som at det ikke dert er noe, men jeg tror kanskje du har rett at det er en ganske grå og himmel.",
+    107,
+    115,
+    5.41,
+    2
+   ],
+   [
+    "himmelen",
+    "Himmelen kan være grå, eller den kan være blå.",
+    30,
+    34,
+    4.22,
+    7
+   ],
+   [
+    "helt",
+    "Gjennet helt tildekket eller helt grått?",
+    65,
+    70,
+    4.78,
+    3
+   ],
+   [
+    "opphold",
+    "Det er opphold. – Men hva er det himlen?",
+    22,
+    28,
+    4.62,
+    3
+   ],
+   [
+    "uttrykk",
+    "– Hva er oppholdsvær? – Oppholdsvær er et særnorskt uttrykk.",
+    0,
+    5,
+    4.77,
+    2
+   ],
+   [
+    "grått",
+    "Gjennet helt tildekket eller helt grått?",
+    65,
+    70,
+    3.95,
+    2
+   ],
+   [
+    "oppholdsvær",
+    "– Hva er oppholdsvær? – Oppholdsvær er et særnorskt uttrykk.",
+    0,
+    5,
+    2.82,
+    4
+   ]
+  ],
+  "kx": [
+   [
+    "vær",
+    "Det er fint vær. Det er oppholdsvær.",
+    94,
+    99,
+    5.28,
+    2
+   ],
+   [
+    "fin",
+    "At du kjennes ut som det kunne fin trene, men det gjør ikke det.",
+    114,
+    120,
+    5.21,
+    2
+   ],
+   [
+    "slutter",
+    "Så det regner ikke, og det snør ikke, og det slutter ikke. Det er ikke noe sludd.",
+    17,
+    23,
+    5.04,
+    2
+   ],
+   [
+    "liksom",
+    "Det er opphold. Det er liksom ikke opplett.",
+    83,
+    88,
+    4.92,
+    2
+   ],
+   [
+    "blå",
+    "Er det blå himmel? Det har ikke noe å si.",
+    27,
+    31,
+    4.84,
+    2
+   ],
+   [
+    "finnes",
+    "Det er et uttrykk vi har i Norge som vi ikke finnes på mange andre språk.",
+    4,
+    10,
+    5.76,
+    1
+   ],
+   [
+    "regner",
+    "Så det regner ikke, og det snør ikke, og det slutter ikke. Det er ikke noe sludd.",
+    17,
+    23,
+    4.52,
+    2
+   ],
+   [
+    "grå",
+    "Himmelen kan være grå, eller den kan være blå.",
+    30,
+    34,
+    4.42,
+    2
+   ],
+   [
+    "trene",
+    "At du kjennes ut som det kunne fin trene, men det gjør ikke det.",
+    114,
+    120,
+    4.68,
+    1
+   ],
+   [
+    "snø",
+    "som ikke skulle reine eller snø. Men så gjør de ikke det.",
+    78,
+    84,
+    4.58,
+    1
+   ],
+   [
+    "betyr",
+    "Men oppholdsvær betyr at det er ingenting som faller fra himlen.",
+    11,
+    18,
+    4.54,
+    1
+   ],
+   [
+    "forvente",
+    "Nå er det ikke helt den rette å spørre om dette, men for meg er det sånn at man kunne forvente at det kanskje skulle",
+    69,
+    79,
+    4.52,
+    1
+   ],
+   [
+    "gråt",
+    "Jeg trodde det måtte være gråt.",
+    33,
+    37,
+    4.04,
+    1
+   ],
+   [
+    "kjennes",
+    "At du kjennes ut som det kunne fin trene, men det gjør ikke det.",
+    114,
+    120,
+    4.04,
+    1
+   ],
+   [
+    "reine",
+    "som ikke skulle reine eller snø. Men så gjør de ikke det.",
+    78,
+    84,
+    3.85,
+    1
+   ],
+   [
+    "løsner",
+    "Hvis det ikke regner, løsner eller slutter.",
+    42,
+    45,
+    3.71,
+    1
+   ],
+   [
+    "rusk",
+    "Og så er det regnvær. Og så er det rusk vær.",
+    98,
+    103,
+    3.1,
+    1
+   ],
+   [
+    "regnvær",
+    "Og så er det regnvær. Og så er det rusk vær.",
+    98,
+    103,
+    3.05,
+    1
+   ],
+   [
+    "snør",
+    "Så det regner ikke, og det snør ikke, og det slutter ikke. Det er ikke noe sludd.",
+    17,
+    23,
+    2.79,
+    1
+   ],
+   [
+    "særnorskt",
+    "– Hva er oppholdsvær? – Oppholdsvær er et særnorskt uttrykk.",
+    0,
+    5,
+    2.59,
+    1
+   ],
+   [
+    "sludd",
+    "Så det regner ikke, og det snør ikke, og det slutter ikke. Det er ikke noe sludd.",
+    17,
+    23,
+    2.55,
+    1
+   ],
+   [
+    "opplett",
+    "Det er opphold. Det er liksom ikke opplett.",
+    83,
+    88,
+    2.12,
+    1
+   ],
+   [
+    "tildekket",
+    "Gjennet helt tildekket eller helt grått?",
+    65,
+    70,
+    2.12,
+    1
+   ]
+  ],
+  "kxv": 2,
+  "roll_v": 1,
+  "tx": "– Hva er oppholdsvær? – Oppholdsvær er et særnorskt uttrykk. Det er et uttrykk vi har i Norge som vi ikke finnes på mange andre språk. De har det sikkert i Sverige også. Men oppholdsvær betyr at det er ingenting som faller fra himlen. Så det regner ikke, og det snør ikke, og det slutter ikke. Det er ikke noe sludd. Det er opphold. – Men hva er det himlen? Er det blå himmel? Det har ikke noe å si. Himmelen kan være grå, eller den kan være blå. Jeg trodde det måtte være gråt. Nei, så vitt jeg, sånn som jeg bruker det, så er det oppholdsver. Hvis det ikke regner, løsner eller slutter. Så så lenge de ikke detter noe ned fra himmelen, så er det oppholdsver. Så er det opphold. For jeg tenker på det mer at det er skyfrihimmel, og så har du oppholdsfær, det må være noen skyr på himmelen. Gjennet helt tildekket eller helt grått? Nå er det ikke helt den rette å spørre om dette, men for meg er det sånn at man kunne forvente at det kanskje skulle som ikke skulle reine eller snø. Men så gjør de ikke det. Det er opphold. Det er liksom ikke opplett. Men det føles ut som om det skal være ganske grått. Det er fint vær. Det er oppholdsvær. Og så er det regnvær. Og så er det rusk vær. Og så er det storm. Det er liksom grader. Du har noe rett. Det er bare å tenke på oppholdsverd som at det ikke dert er noe, men jeg tror kanskje du har rett at det er en ganske grå og himmel. At du kjennes ut som det kunne fin trene, men det gjør ikke det. Ja, interessant.",
+  "gist": "w",
+  "src": "asr",
+  "fdiff": 0.8
  },
  "4e8SqgALc7o": {
   "channel": "Ett Lite Bildeglimt",
