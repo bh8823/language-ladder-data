@@ -588503,7 +588503,7 @@
  "ddWPtlLcL0E": {
   "channel": "Frenchy Tales",
   "lang": "fr",
-  "checked": "2026-12-23T03:05:21+00:00",
+  "checked": "2026-12-23T03:19:29+00:00",
   "title": "The Empty Plate 💔 | Learn French Through Stories (A1–A2) | French Listening Practice",
   "duration": 2499,
   "published": "20261222",
@@ -588909,12 +588909,18 @@
   "gist": "s",
   "status": "ok",
   "src": "cc",
-  "fdiff": 15.3
+  "fdiff": 15.3,
+  "llm": [
+   38,
+   40,
+   40
+  ],
+  "llmv": 2
  },
  "bEmvsILxuB4": {
   "channel": "Frenchy Tales",
   "lang": "fr",
-  "checked": "2026-12-23T03:05:25+00:00",
+  "checked": "2026-12-23T03:19:29+00:00",
   "title": "Grandmother Love ❤️ | Learn French Through Stories (A1–A2) | French Listening Practice",
   "duration": 2511,
   "published": "20261219",
@@ -589280,12 +589286,18 @@
   "gist": "s",
   "status": "ok",
   "src": "cc",
-  "fdiff": 16.6
+  "fdiff": 16.6,
+  "llm": [
+   30,
+   36,
+   32
+  ],
+  "llmv": 2
  },
  "ppR7YMNmKx4": {
   "channel": "Karambolage en français - ARTE",
   "lang": "fr",
-  "checked": "2026-12-23T03:05:24+00:00",
+  "checked": "2026-12-23T03:19:29+00:00",
   "title": "Le drôle de destin de la carpe de Noël en Pologne",
   "duration": 293,
   "published": "20261221",
@@ -589667,12 +589679,18 @@
   "gist": "w",
   "status": "ok",
   "src": "auto",
-  "fdiff": 42.5
+  "fdiff": 42.5,
+  "llm": [
+   45,
+   42,
+   44
+  ],
+  "llmv": 2
  },
  "QKAuUm8CjBU": {
   "channel": "French Facile",
   "lang": "fr",
-  "checked": "2026-12-23T03:05:24+00:00",
+  "checked": "2026-12-23T03:19:29+00:00",
   "title": "Easy French Listening Practice | French Vlog (FR/EN Subtitles)",
   "duration": 954,
   "published": "20261219",
@@ -590070,12 +590088,18 @@
   "gist": "s",
   "status": "ok",
   "src": "auto",
-  "fdiff": 47.8
+  "fdiff": 47.8,
+  "llm": [
+   36,
+   39,
+   37
+  ],
+  "llmv": 2
  },
  "51L03sOwlp0": {
   "channel": "Camille - French for intermediates",
   "lang": "fr",
-  "checked": "2026-12-23T03:05:24+00:00",
+  "checked": "2026-12-23T03:19:29+00:00",
   "title": "🇫🇷 Can you understand this crazy French mystery without subtitles? (Intermediate French)",
   "duration": 645,
   "published": "20261221",
@@ -590481,12 +590505,18 @@
   "gist": "s",
   "status": "ok",
   "src": "auto",
-  "fdiff": 25.8
+  "fdiff": 25.8,
+  "llm": [
+   50,
+   48,
+   50
+  ],
+  "llmv": 2
  },
  "7fEsbeki8F4": {
   "channel": "C'est pas sorcier",
   "lang": "fr",
-  "checked": "2026-12-23T03:05:25+00:00",
+  "checked": "2026-12-23T03:19:29+00:00",
   "title": "Pourquoi ces grottes défient la logique ? - C'est pas sorcier",
   "duration": 1560,
   "published": "20261218",
@@ -590908,6 +590938,12 @@
   "gist": "s",
   "status": "ok",
   "src": "auto",
-  "fdiff": 53.6
+  "fdiff": 53.6,
+  "llm": [
+   62,
+   50,
+   57
+  ],
+  "llmv": 2
  }
 }

@@ -571444,7 +571444,7 @@
  "NNeMzxzEcpc": {
   "channel": "Easy French",
   "lang": "fr",
-  "checked": "2026-12-23T03:05:22+00:00",
+  "checked": "2026-12-23T03:19:29+00:00",
   "title": "French -IR Verbs (2nd Group): Conjugation in Slow Dialogues",
   "duration": 1581,
   "published": "20261219",
@@ -571794,12 +571794,18 @@
   "gist": "s",
   "status": "ok",
   "src": "auto",
-  "fdiff": 47.7
+  "fdiff": 47.7,
+  "llm": [
+   18,
+   21,
+   19
+  ],
+  "llmv": 2
  },
  "gPoVcnRo3RY": {
   "channel": "Français Authentique",
   "lang": "fr",
-  "checked": "2026-12-23T03:05:22+00:00",
+  "checked": "2026-12-23T03:19:29+00:00",
   "title": "Comment dire que tu n’es pas sûr en français ?",
   "duration": 654,
   "published": "20261221",
@@ -572181,12 +572187,18 @@
   "gist": "s",
   "status": "ok",
   "src": "cc",
-  "fdiff": 53.0
+  "fdiff": 53.0,
+  "llm": [
+   42,
+   45,
+   44
+  ],
+  "llmv": 2
  },
  "R8qqzz30uNk": {
   "channel": "Karambolage en français - ARTE",
   "lang": "fr",
-  "checked": "2026-12-23T03:05:25+00:00",
+  "checked": "2026-12-23T03:19:29+00:00",
   "title": "Un amour interdit derrière les papillotes de Noël ?",
   "duration": 181,
   "published": "20261218",
@@ -572576,12 +572588,18 @@
   "gist": "w",
   "status": "ok",
   "src": "auto",
-  "fdiff": 72.4
+  "fdiff": 72.4,
+  "llm": [
+   52,
+   46,
+   48
+  ],
+  "llmv": 2
  },
  "VwNf4iCQEQY": {
   "channel": "C'est pas sorcier",
   "lang": "fr",
-  "checked": "2026-12-23T03:05:25+00:00",
+  "checked": "2026-12-23T03:19:29+00:00",
   "title": "Comment la télévision a évolué vers l’ordinateur ? - C'est pas sorcier",
   "duration": 2967,
   "published": "20261220",
@@ -573003,6 +573021,12 @@
   "gist": "s",
   "status": "ok",
   "src": "auto",
-  "fdiff": 31.4
+  "fdiff": 31.4,
+  "llm": [
+   60,
+   48,
+   56
+  ],
+  "llmv": 2
  }
 }

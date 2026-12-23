@@ -11442,7 +11442,7 @@
  "ZTE7taaBLCQ": {
   "channel": "BBC News عربي",
   "lang": "ar",
-  "checked": "2026-11-14T00:05:28+00:00",
+  "checked": "2026-12-23T03:19:29+00:00",
   "title": "كيف نعبر عن التفضيلات بالإنجليزية؟ | درس | الإنجليزية للمبتدئين",
   "duration": 235,
   "published": "20261107",
@@ -11556,7 +11556,13 @@
   "status": "ok",
   "src": "cc",
   "cl": 0.0314,
-  "voc": 0.2094240837696335
+  "voc": 0.2094240837696335,
+  "llm": [
+   21,
+   24,
+   21
+  ],
+  "llmv": 2
  },
  "HXMaWEC0VW8": {
   "channel": "ثمانية",
@@ -133562,7 +133568,7 @@
  "7vyPqEx-aFE": {
   "channel": "AJ+ عربي",
   "lang": "ar",
-  "checked": "2026-12-14T15:33:21+00:00",
+  "checked": "2026-12-23T03:19:29+00:00",
   "title": "قضية التسويق الهرمي بالمغرب",
   "duration": 307,
   "published": "20261211",
@@ -133984,7 +133990,13 @@
   "gist": "w",
   "en": 0.01,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "llm": [
+   68,
+   57,
+   66
+  ],
+  "llmv": 2
  },
  "-MjRqVzCuXI": {
   "channel": "الجزيرة",
@@ -138257,7 +138269,7 @@
  "9eyc3aIqNHU": {
   "channel": "BBC News عربي",
   "lang": "ar",
-  "checked": "2026-12-14T15:39:42+00:00",
+  "checked": "2026-12-23T03:19:29+00:00",
   "title": "ما مستقبل الوظائف في عصر الذكاء الاصطناعي؟ وكيف نحسب مساحة سطح الكرة؟ | درس #6",
   "duration": 1289,
   "published": "20261211",
@@ -138679,7 +138691,13 @@
   "gist": "s",
   "en": 0.115,
   "status": "ok",
-  "src": "cc"
+  "src": "cc",
+  "llm": [
+   28,
+   27,
+   27
+  ],
+  "llmv": 2
  },
  "_ChZFNBq7hk": {
   "channel": "BBC News عربي",
@@ -140347,7 +140365,7 @@
  "CCGOdLIqma4": {
   "channel": "دوباميكافين Dupamicaffeine",
   "lang": "ar",
-  "checked": "2026-12-15T03:47:26+00:00",
+  "checked": "2026-12-23T03:19:29+00:00",
   "title": "هل كل ما يجمع عليه الآخرون هو صحيح بالضرورة؟ - كتاب فن التفكير بوضوح - الجزء الرابع",
   "duration": 1406,
   "published": "20261213",
@@ -140769,7 +140787,13 @@
   "gist": "s",
   "en": 0.0,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "llm": [
+   60,
+   52,
+   58
+  ],
+  "llmv": 2
  },
  "8M5aforUUbs": {
   "channel": "فالبلاد | Filblad",
@@ -142487,7 +142511,7 @@
  "_BAINRCHl3Y": {
   "channel": "دروس أونلاين",
   "lang": "ar",
-  "checked": "2026-12-15T03:54:40+00:00",
+  "checked": "2026-12-23T03:19:29+00:00",
   "title": "سر نادر للسعادة وتقليل الحزن",
   "duration": 1023,
   "published": "20261114",
@@ -142909,7 +142933,13 @@
   "gist": "s",
   "en": 0.0,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "llm": [
+   46,
+   41,
+   45
+  ],
+  "llmv": 2
  },
  "PmIjD8WBUQI": {
   "channel": "فالبلاد | Filblad",
@@ -144562,7 +144592,7 @@
  "qbL3BT-TUOo": {
   "channel": "دوباميكافين Dupamicaffeine",
   "lang": "ar",
-  "checked": "2026-12-15T04:00:48+00:00",
+  "checked": "2026-12-23T03:19:29+00:00",
   "title": "كيف تنظف عقلك من أخطاء التفكير وتنجح؟ - كتاب فن التفكير بوضوح - الجزء الثاني - دوباميكافين",
   "duration": 1001,
   "published": "20261125",
@@ -144984,7 +145014,13 @@
   "gist": "s",
   "en": 0.0,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "llm": [
+   43,
+   36,
+   41
+  ],
+  "llmv": 2
  },
  "2Darz691bXg": {
   "channel": "Egyptian Arabic Class",
@@ -149935,7 +149971,7 @@
  "zYfwNX7dmBk": {
   "channel": "دوباميكافين Dupamicaffeine",
   "lang": "ar",
-  "checked": "2026-12-15T04:13:35+00:00",
+  "checked": "2026-12-23T03:19:29+00:00",
   "title": "كيف تبدأ كمؤثر؟ وتبني 3 مصادر دخل حقيقية - سلسلة قطاعات - الحلقة الثالثة",
   "duration": 1521,
   "published": "20261117",
@@ -150357,12 +150393,18 @@
   "gist": "s",
   "en": 0.0,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "llm": [
+   46,
+   39,
+   43
+  ],
+  "llmv": 2
  },
  "BtIVdXy1akc": {
   "channel": "دروس أونلاين",
   "lang": "ar",
-  "checked": "2026-12-15T04:13:39+00:00",
+  "checked": "2026-12-23T03:19:29+00:00",
   "title": "اشتريت كلمتين بـ ٣٥ ألف💰",
   "duration": 1658,
   "published": "20261009",
@@ -150784,7 +150826,13 @@
   "gist": "s",
   "en": 0.021,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "llm": [
+   52,
+   38,
+   49
+  ],
+  "llmv": 2
  },
  "eg_ndKBuNbA": {
   "channel": "Arabian Fairy Tales",
@@ -187740,7 +187788,7 @@
  "n-xt2BSol8A": {
   "channel": "سكاي نيوز عربية",
   "lang": "ar",
-  "checked": "2026-12-17T17:35:10+00:00",
+  "checked": "2026-12-23T03:19:29+00:00",
   "title": "الحوثيون يوسّعون دائرة التصعيد.. والمنشآت الحيوية في مرمى الاستهداف | #ستوديو_وان_مع_فضيلة",
   "duration": 571,
   "published": "20261217",
@@ -188162,7 +188210,13 @@
   "gist": "s",
   "en": 0.0,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "llm": [
+   68,
+   60,
+   66
+  ],
+  "llmv": 2
  },
  "Lh5BAQgCCV4": {
   "channel": "الجزيرة",
@@ -188594,7 +188648,7 @@
  "u0RIgIG-hSU": {
   "channel": "سكاي نيوز عربية",
   "lang": "ar",
-  "checked": "2026-12-17T17:39:34+00:00",
+  "checked": "2026-12-23T03:19:29+00:00",
   "title": "إيران تخسر أذرعها.. حصار أميركي يعصف بمشروعها الإقليمي | #غرفة_الأخبار",
   "duration": 3426,
   "published": "20261217",
@@ -189016,7 +189070,13 @@
   "gist": "s",
   "en": 0.0,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "llm": [
+   72,
+   62,
+   71
+  ],
+  "llmv": 2
  },
  "8N4WIozZ99o": {
   "channel": "سكاي نيوز عربية",
@@ -189432,7 +189492,7 @@
  "pPueK9POaHI": {
   "channel": "سكاي نيوز عربية",
   "lang": "ar",
-  "checked": "2026-12-17T17:41:23+00:00",
+  "checked": "2026-12-23T03:19:29+00:00",
   "title": "من الإنتاج لبناء الكفاءات الأردنية، اكتشفوا قصة نجاح شركة الثلج و الصودا والكازوز الأردنية",
   "duration": 306,
   "published": "20261217",
@@ -189854,7 +189914,13 @@
   "gist": "w",
   "en": 0.0,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "llm": [
+   46,
+   44,
+   45
+  ],
+  "llmv": 2
  },
  "SO8dI4lIK6g": {
   "channel": "الجزيرة",
@@ -191970,7 +192036,7 @@
  "atl7FMeDMuQ": {
   "channel": "DW عربية",
   "lang": "ar",
-  "checked": "2026-12-17T17:51:09+00:00",
+  "checked": "2026-12-23T03:19:29+00:00",
   "title": "كيف يعيد المغرب حساباته الاقتصادية بدون صناعة السيارات؟ | ببساطة مع 3",
   "duration": 481,
   "published": "20261217",
@@ -192384,7 +192450,13 @@
   "gist": "s",
   "en": 0.0,
   "status": "ok",
-  "src": "cc"
+  "src": "cc",
+  "llm": [
+   67,
+   61,
+   65
+  ],
+  "llmv": 2
  },
  "yDG9r5W8VaE": {
   "channel": "سكاي نيوز عربية",
@@ -193235,7 +193307,7 @@
  "eKmZf45MlLo": {
   "channel": "DW عربية",
   "lang": "ar",
-  "checked": "2026-12-17T18:01:02+00:00",
+  "checked": "2026-12-23T03:19:29+00:00",
   "title": "طهران تعلن \"الأمر الأول\" لكسر الحصار.. هل دقت ساعة الصفر في الخليج؟   | نيوز زووم",
   "duration": 885,
   "published": "20261216",
@@ -193657,7 +193729,13 @@
   "gist": "s",
   "en": 0.0,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "llm": [
+   68,
+   62,
+   67
+  ],
+  "llmv": 2
  },
  "8zR8LD3dM24": {
   "channel": "الجزيرة",
@@ -195797,7 +195875,7 @@
  "yADRycltTYI": {
   "channel": "الجزيرة",
   "lang": "ar",
-  "checked": "2026-12-17T18:04:41+00:00",
+  "checked": "2026-12-23T03:19:29+00:00",
   "title": "حصر السلاح في العراق.. تعقيدات ملف جرف الصخر وانسحاب ألوية حزب الله",
   "duration": 154,
   "published": "20261217",
@@ -196195,7 +196273,13 @@
   "gist": "w",
   "en": 0.0,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "llm": [
+   69,
+   61,
+   67
+  ],
+  "llmv": 2
  },
  "Kbu3ml2bW_0": {
   "channel": "سكاي نيوز عربية",
@@ -197488,7 +197572,7 @@
  "F26mWkNcnO0": {
   "channel": "We Speak Arabic",
   "lang": "ar",
-  "checked": "2026-12-23T03:05:21+00:00",
+  "checked": "2026-12-23T03:19:29+00:00",
   "title": "Fitness Trainer | Learn Arabic Podcast (B1-B2) | Ep 109",
   "duration": 535,
   "published": "20261221",
@@ -197911,12 +197995,18 @@
   "en": 0.0,
   "status": "ok",
   "src": "cc",
-  "fdiff": 21.6
+  "fdiff": 21.6,
+  "llm": [
+   32,
+   36,
+   34
+  ],
+  "llmv": 2
  },
  "_UwjRc77Xw8": {
   "channel": "We Speak Arabic",
   "lang": "ar",
-  "checked": "2026-12-23T03:05:22+00:00",
+  "checked": "2026-12-23T03:19:29+00:00",
   "title": "Discover Turkey | Learn Arabic Podcast (B1-B2) | Ep 108",
   "duration": 565,
   "published": "20261218",
@@ -198339,12 +198429,18 @@
   "en": 0.0,
   "status": "ok",
   "src": "cc",
-  "fdiff": 63.5
+  "fdiff": 63.5,
+  "llm": [
+   31,
+   33,
+   31
+  ],
+  "llmv": 2
  },
  "fov0l6Demp8": {
   "channel": "Arabic Speaking Practice",
   "lang": "ar",
-  "checked": "2026-12-23T03:05:24+00:00",
+  "checked": "2026-12-23T03:19:29+00:00",
   "title": "Learn Arabic Podcast | ✈️ Travel Memories | Relaxed Arabic Listening (A1–A2) | Arabic Podcast",
   "duration": 1328,
   "published": "20261219",
@@ -198767,12 +198863,18 @@
   "en": 0.0,
   "status": "ok",
   "src": "cc",
-  "fdiff": 1.4
+  "fdiff": 1.4,
+  "llm": [
+   30,
+   34,
+   32
+  ],
+  "llmv": 2
  },
  "JttoiIjfkvo": {
   "channel": "Arabic Speaking Practice",
   "lang": "ar",
-  "checked": "2026-12-23T03:05:24+00:00",
+  "checked": "2026-12-23T03:19:29+00:00",
   "title": "Learn Arabic Podcast | 🎙️ Overcoming Fear and Taking the First Step (B1-B) | Arabic Podcast",
   "duration": 1393,
   "published": "20261218",
@@ -199195,6 +199297,23 @@
   "en": 0.0,
   "status": "ok",
   "src": "cc",
-  "fdiff": 4.1
+  "fdiff": 4.1,
+  "llm": [
+   52,
+   46,
+   50
+  ],
+  "llmv": 2
+ },
+ "hLJgoB2NtHY": {
+  "channel": "BBC News عربي",
+  "lang": "ar",
+  "checked": "2026-12-23T16:06:50+00:00",
+  "title": "كيف أثّر عنف والده في طفولته وصحته النفسية؟",
+  "duration": 201,
+  "published": "20261221",
+  "spoken": "",
+  "spoken_v": 2,
+  "status": "nosubs"
  }
 }
