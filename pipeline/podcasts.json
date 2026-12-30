@@ -1194957,10 +1194957,391 @@
    "url": "https://anchor.fm/s/4401644c/podcast/play/120769313/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-30%2Fa1290271-af4b-2227-0f06-2207ac9dc93d.mp3",
    "date": "2026-05-30",
    "d": 1265,
-   "checked": "2026-12-30T05:08:59+00:00",
-   "status": "error",
-   "err": "<urlopen error [Errno 11001] getaddrinfo failed>",
-   "tries": 1
+   "checked": "2026-12-30T15:11:21+00:00",
+   "asr": "small",
+   "pace": 134.5,
+   "rare": 0.038,
+   "var": 0.8212,
+   "cl": null,
+   "speech_s": 1219.5,
+   "tokens": 2734,
+   "kw": [
+    [
+     "histoire",
+     "Comme mon fils est né, on m'a demandé si j'allais raconter mon histoire, si j'allais",
+     39,
+     46,
+     5.64,
+     15
+    ],
+    [
+     "voulu",
+     "Qu'est-ce qu'elles auraient voulu savoir sur la maternité avant, avant d'être mère ?",
+     94,
+     101,
+     4.88,
+     15
+    ],
+    [
+     "vais",
+     "moment ou jamais de me pencher sur ce sujet. Dans cet épisode, je vais d'abord vous dire quelques",
+     111,
+     119,
+     5.61,
+     13
+    ],
+    [
+     "mots",
+     "mots sur ce recueil et surtout je vais vous en lire un passage. Ensuite je vais essayer de",
+     118,
+     127,
+     5.22,
+     12
+    ],
+    [
+     "apprentissage",
+     "mère. Et pour finir on va élargir nos réflexions et on va parler d'apprentissage parce que la",
+     136,
+     146,
+     4.35,
+     9
+    ],
+    [
+     "recueil",
+     "Et puis, il y a quelques semaines, j'ai lu un livre, un recueil d'essai, en fait,",
+     55,
+     63,
+     4.25,
+     7
+    ],
+    [
+     "appelle",
+     "de français. Je m'appelle Émilie et cette semaine on va parler de maternité. Ça fait",
+     22,
+     32,
+     4.75,
+     6
+    ],
+    [
+     "aimé",
+     "prise par surprise, sidérés dans cette expérience, ce qu'elles auraient aimé qu'on leur murmure",
+     511,
+     520,
+     4.65,
+     6
+    ],
+    [
+     "maternité",
+     "de français. Je m'appelle Émilie et cette semaine on va parler de maternité. Ça fait",
+     22,
+     32,
+     3.79,
+     20
+    ],
+    [
+     "citation",
+     "voulu savoir avant de devenir mère. En préparant cet épisode, je suis tombée sur une citation",
+     741,
+     750,
+     4.18,
+     3
+    ],
+    [
+     "évoque",
+     "elle évoque la peur. La peur, la culpabilité aussi, c'est un mot qui fait écho en moi et en même temps",
+     1037,
+     1048,
+     3.95,
+     3
+    ],
+    [
+     "décrire",
+     "choisir des mots pour décrire mon expérience de la maternité, je dirais que c'est à",
+     948,
+     955,
+     4.19,
+     2
+    ],
+    [
+     "podcast",
+     "passera elle en podcast pensée pour éveiller la curiosité des apprenantes et des apprenants",
+     15,
+     23,
+     3.57,
+     4
+    ],
+    [
+     "adeline",
+     "J'ai trouvé six filles douées qui ont accepté de s'y pencher. Adeline Dieu donnait, attaque",
+     602,
+     611,
+     3.17,
+     2
+    ],
+    [
+     "efforçais",
+     "de l'accouchement, du poste part-homme. Elle me posait des questions et je m'efforçais",
+     355,
+     363,
+     2.96,
+     2
+    ],
+    [
+     "partum",
+     "partum dans un brouillard opaque. À se demander comment d'autres mères",
+     440,
+     446,
+     2.5,
+     2
+    ]
+   ],
+   "kx": [
+    [
+     "savoir",
+     "Qu'est-ce qu'elles auraient voulu savoir sur la maternité avant, avant d'être mère ?",
+     94,
+     101,
+     5.51,
+     11
+    ],
+    [
+     "expérience",
+     "partager mon expérience. J'ai beaucoup hésité parce que, évidemment, c'est un sujet profondément personnel.",
+     45,
+     56,
+     5.06,
+     10
+    ],
+    [
+     "mère",
+     "qui s'appelle « Être mère ».",
+     62,
+     65,
+     5.45,
+     9
+    ],
+    [
+     "livres",
+     "notre maternité au silence. Tout ce que je sais, ou presque, je l'ai appris dans les livres,",
+     492,
+     499,
+     5.26,
+     9
+    ],
+    [
+     "parce",
+     "J'ai beaucoup hésité parce que, évidemment, c'est un sujet profondément personnel.",
+     47,
+     56,
+     5.73,
+     8
+    ],
+    [
+     "mettre",
+     "de mettre des mots, moi aussi, sur mon histoire, sur ce que j'aurais voulu savoir avant de devenir",
+     126,
+     137,
+     5.55,
+     8
+    ],
+    [
+     "racontent",
+     "Toutes ces femmes, elles racontent leur histoire avec singularité. Elles abordent cet exercice",
+     266,
+     274,
+     4.46,
+     6
+    ],
+    [
+     "essai",
+     "Et puis, il y a quelques semaines, j'ai lu un livre, un recueil d'essai, en fait,",
+     55,
+     63,
+     4.56,
+     5
+    ],
+    [
+     "réflexions",
+     "mère. Et pour finir on va élargir nos réflexions et on va parler d'apprentissage parce que la",
+     136,
+     146,
+     4.58,
+     4
+    ],
+    [
+     "courriers",
+     "exemplaires des courriers du beau mot-car. Les courriers, c'est une invitation à prendre",
+     186,
+     194,
+     4.36,
+     4
+    ],
+    [
+     "entier",
+     "longtemps que je tourne autour de l'idée de consacrer un épisode tout entier à ce sujet.",
+     31,
+     40,
+     4.74,
+     3
+    ],
+    [
+     "partager",
+     "partager mon expérience. J'ai beaucoup hésité parce que, évidemment, c'est un sujet profondément personnel.",
+     45,
+     56,
+     4.69,
+     3
+    ],
+    [
+     "écho",
+     "elle évoque la peur. La peur, la culpabilité aussi, c'est un mot qui fait écho en moi et en même temps",
+     1037,
+     1048,
+     4.13,
+     2
+    ],
+    [
+     "réuni",
+     "Pour ce projet de recueil, elle a réuni six autrices autour d'une question.",
+     88,
+     95,
+     4.12,
+     2
+    ],
+    [
+     "abordent",
+     "Toutes ces femmes, elles racontent leur histoire avec singularité. Elles abordent cet exercice",
+     266,
+     274,
+     4.11,
+     2
+    ],
+    [
+     "grossesse",
+     "naître quelques mois après le mien. Entre les deux naissances, nous avons parlé de la grossesse,",
+     348,
+     356,
+     4.1,
+     2
+    ],
+    [
+     "poétique",
+     "Mais je voulais également la langue, le rythme, ne pas avoir à choisir entre politique et poétique.",
+     593,
+     603,
+     3.96,
+     2
+    ],
+    [
+     "accouchement",
+     "de l'accouchement, du poste part-homme. Elle me posait des questions et je m'efforçais",
+     355,
+     363,
+     3.82,
+     2
+    ],
+    [
+     "transcription",
+     "On de continuer, une information importante, la transcription de cet épisode est disponible",
+     150,
+     174,
+     3.59,
+     1
+    ],
+    [
+     "contradictoires",
+     "Je trouve que ces mots résument cette ambivalence, toutes ces émotions contradictoires qui nous",
+     961,
+     969,
+     3.58,
+     1
+    ],
+    [
+     "désiraient",
+     "dans lequel des écrivains américains expliquaient pourquoi ils ne désiraient pas d'enfant",
+     539,
+     545,
+     3.58,
+     1
+    ],
+    [
+     "désespérément",
+     "aujourd'hui, bien que certains en aient désespérément voulu par le passé. C'est un",
+     544,
+     552,
+     3.56,
+     1
+    ],
+    [
+     "éduquer",
+     "livres elle écrit, éduquer ses enfants ce n'est pas uniquement se mettre la pression et leur donner",
+     1141,
+     1150,
+     3.55,
+     1
+    ],
+    [
+     "agité",
+     "maternité comme un océan, parfois calme, parfois agité, un truc immense, profond,",
+     1087,
+     1096,
+     3.53,
+     1
+    ],
+    [
+     "mouvementé",
+     "c'est une odyssée, un long voyage mouvementé, une aventure pleine de péripéties,",
+     1184,
+     1192,
+     2.95,
+     1
+    ],
+    [
+     "émerveillement",
+     "il y a d'autres mots qui apparaissent comme émerveillement et beauté. Il y a quelque chose de",
+     1047,
+     1056,
+     2.94,
+     1
+    ],
+    [
+     "pédiatriques",
+     "pédiatriques. En fait, il faisait un choc anaphylactique. C'est comme ça qu'on",
+     1005,
+     1013,
+     2.93,
+     1
+    ],
+    [
+     "égare",
+     "Avoir des enfants nous fait peur et nous renforte, nous égare et nous retrouve, nous",
+     670,
+     679,
+     2.93,
+     1
+    ],
+    [
+     "coexister",
+     "traversent et qui peuvent coexister, les unes avec les autres.",
+     968,
+     974,
+     2.89,
+     1
+    ],
+    [
+     "sidérés",
+     "prise par surprise, sidérés dans cette expérience, ce qu'elles auraient aimé qu'on leur murmure",
+     511,
+     520,
+     2.85,
+     1
+    ]
+   ],
+   "kxv": 2,
+   "roll_v": 1,
+   "tx": "passera elle en podcast pensée pour éveiller la curiosité des apprenantes et des apprenants de français. Je m'appelle Émilie et cette semaine on va parler de maternité. Ça fait longtemps que je tourne autour de l'idée de consacrer un épisode tout entier à ce sujet. Comme mon fils est né, on m'a demandé si j'allais raconter mon histoire, si j'allais partager mon expérience. J'ai beaucoup hésité parce que, évidemment, c'est un sujet profondément personnel. Et puis, il y a quelques semaines, j'ai lu un livre, un recueil d'essai, en fait, qui s'appelle « Être mère ». Il a été dirigé par une … importante, la transcription de cet épisode est disponible gratuitement. Vous pourrez y accéder en cliquant sur le lien dans la description de cet épisode. Et une petite digression pour vous rappeler que vous pouvez toujours précommander votre exemplaires des courriers du beau mot-car. Les courriers, c'est une invitation à prendre un peu de temps pour vous, pour réfléchir à votre histoire avec l'apprentissage du français. Les rencontres, les histoires qu'on me raconte, les liens qui se créent, c'est ça qui me passionne dans mon métier. Les courriers, c'est un projet de … et elle est centrale dans ces histoires. Chacune de ces autrices, elles m'ont donné envie de continuer cette chaîne de paroles et de réfléchir moi aussi à mon histoire. Je crois qu'on gagnerait toutes et tous, qu'on soit une femme, un homme, qu'on ait des enfants ou pas. Je crois qu'on gagnerait toutes et tous à explorer ces histoires pour mieux comprendre l'expérience de la maternité sous toutes ces formes. Je ne vais pas vous en dire plus sur ce recueil. Je vais laisser le texte parler. J'ai choisi de vous lire un passage du premier essai, un essai de Julia Cerninon. Dans son texte, elle … son bébé est né, il a été emporté en courant, hors de la chambre, avant même qu'elle n'ait pu le toucher. Le travail avait été si long qu'elle avait un neudemme et les hanches luxées d'être restées trop longtemps dans la même position. Elle n'a pas pu marcher pendant quatre semaines. Elle a boité six mois. Elle n'a retrouvé l'usage normal de ses jambes qu'au bout d'un an. Elle a passé son poste partum dans un brouillard opaque. À se demander comment d'autres mères pouvaient poser glorieusement à des pique-niques, en nouveau nez au sein, pendant qu'elle souffrait si intensement. J'ai … La parentalité est un seul qu'on ne franchit qu'une seule fois. On est soit dehors, soit à l'intérieur, mais pour toujours. Pendant ma première grossesse, j'ai traduit un ouvrage dans lequel des écrivains américains expliquaient pourquoi ils ne désiraient pas d'enfant aujourd'hui, bien que certains en aient désespérément voulu par le passé. C'est un ouvrage absolument passionnant, qui dessine peut-être mieux qu'aucun manuel les contours que les bébés découpent dans une vie. Et j'avais aussi aimé l'idée de poser cette question à des écrivains, pour voir comment chacun l'aborder, … venu. Louise Browways médite sur l'allaitement, ses contraintes et son mystère poétique. Camille en somme se demande ce que sa maternité lui a réellement appris. Victoire de changiers décrit sa vie avec ses enfants, ce qu'ils suspendent et ce qu'ils étendent. Voilà ce que nous venons toutes les sept écrits ici. Avoir des enfants nous fait peur et nous renforte, nous égare et nous retrouve, nous empêche et nous autorise. Nos paises et nos grises ne nous apprend rien, sinon que tout restera toujours à apprendre. La maternité est une folie et une éducation. Elle est un risque et une … et lui dire que ça va aller. En 2025, j'ai eu besoin de disparaître, de mettre ce podcast en pause aussi parce que j'ai traversé des moments vraiment durs dans mon poste partum. Mon fils que j'aime d'un amour infini qui a un peu plus d'un an et demi, ça fait pas si longtemps qu'il a commencé à bien dormir, à faire ses nuits comme on dit en français et c'est ok parce que parce qu'il est encore tout petit. Mais c'est vrai que quand on est dans la situation, quand les nuits sont hachés, quand on bébé se réveille un nombre incalculable de fois la nuit, parfois c'est pas évident de voir la … vous le recommande si le sujet vous intéresse. Dans cet épisode, j'ai choisi de mettre en lumière ce recueil, être mère, mais il y a plein d'autres lectures qui me viennent à l'esprit. Ces lectures, elles ont été essentielles pour m'aider à mettre des mots sur mon histoire et sur ce que je ressens. Je pense par exemple à la femme brouillon d'Amandine Day ou à un autre texte de Julia Carninon, un essai qui s'appelle « Toucher la terre ferme ». Si je devais choisir des mots pour décrire mon expérience de la maternité, je dirais que c'est à la fois une expérience folle, douce, merveilleuse et … fait écho en moi et en même temps il y a d'autres mots qui apparaissent comme émerveillement et beauté. Il y a quelque chose de merveilleux dans le fait de voir cette petite personne grandir jour après jour, cette petite personne qui m'invite à regarder la vie avec des yeux d'enfants. Voilà, il n'y a rien de plus beau que de l'entendre rire aux éclats. Dans un podcast que j'ai écouté, une femme disait que la maternité c'est océanique et ce mot j'aurais aimé l'entendre avant. Je la trouve magnifique cette image de la maternité comme un océan, parfois calme, parfois agité, un truc immense, … qui met la joie au centre, qui accepte que chacun et chacune, on a une histoire, un chemin qui nous appartient. L'apprentissage, comme la maternité, c'est une odyssée, un long voyage mouvementé, une aventure pleine de péripéties, d'événements extraordinaires. Alors je vous quitte en vous encourageant, encore une fois, à venir me raconter votre Odyssey, votre histoire avec l'apprentissage du français. Voilà, c'est tout pour moi aujourd'hui. Merci d'avoir pris le temps d'écouter cet épisode. Comme d'habitude, je vous souhaite un bon week-end et je vous dis à très vite, c'est tout va bien",
+   "gist": "s",
+   "status": "ok"
   },
   "0e0ac93fae37": {
    "pod": "Le français avec Fluidité",
@@ -1194968,11 +1195349,392 @@
    "title": "254 : Qui étaient vraiment les Cathares ? Entre légendes et histoire de France",
    "url": "https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/traffic.libsyn.com/secure/lefranchute/254_AUDIO_PUBLIC.mp3?dest-id=2093291",
    "date": "2026-11-27",
-   "d": 853,
-   "checked": "2026-12-30T05:27:46+00:00",
-   "status": "error",
-   "err": "<urlopen error [Errno 11001] getaddrinfo failed>",
-   "tries": 1
+   "d": 852,
+   "checked": "2026-12-30T15:13:03+00:00",
+   "asr": "small",
+   "pace": 155.4,
+   "rare": 0.063,
+   "var": 0.8106,
+   "cl": null,
+   "speech_s": 852.1,
+   "tokens": 2207,
+   "kw": [
+    [
+     "français",
+     "français. Si vous êtes sur Youtube, vous pouvez activer les sous-titres corrigés en français ou dans",
+     27,
+     34,
+     5.78,
+     14
+    ],
+    [
+     "église",
+     "la France qui ne suivaient pas les doctrines de l'église catholique. Mais la plus grande",
+     155,
+     161,
+     4.98,
+     10
+    ],
+    [
+     "pouvez",
+     "français. Si vous êtes sur Youtube, vous pouvez activer les sous-titres corrigés en français ou dans",
+     27,
+     34,
+     5.5,
+     8
+    ],
+    [
+     "langue",
+     "une autre langue, dans les paramètres de la vidéo. Et dans la transcription PDF du texte,",
+     33,
+     40,
+     5.12,
+     7
+    ],
+    [
+     "châteaux",
+     "catars entre le XIIe et le XIIIe siècle et en partie dans des châteaux au sommet de collines",
+     58,
+     67,
+     4.72,
+     9
+    ],
+    [
+     "catholique",
+     "de notre culture ? Comment fonctionner ces rebelles de la religion catholique ? Comment",
+     6,
+     13,
+     4.51,
+     9
+    ],
+    [
+     "comté",
+     "comtés comme le duché d'Aquitaine, le comté de Toulouse ainsi que d'autres. Dans cet territoire,",
+     115,
+     122,
+     4.25,
+     7
+    ],
+    [
+     "chrétiens",
+     "cathalos qui veut dire pur. Les cathars se considéraient comme des chrétiens, mais ils",
+     173,
+     180,
+     4.27,
+     5
+    ],
+    [
+     "croisade",
+     "au cœur de l'Europe contre les Qatar et leurs protecteurs. Une croisade, c'était",
+     401,
+     407,
+     3.66,
+     10
+    ],
+    [
+     "spirituel",
+     "d'un côté le monde spirituel créé par Dieu pur et bon, de l'autre côté le monde matériel créé",
+     198,
+     207,
+     3.95,
+     4
+    ],
+    [
+     "cathédrale",
+     "catholique. On y admire l'impressionnante cathédrale Saint-Sécile, construite en",
+     452,
+     458,
+     4.17,
+     3
+    ],
+    [
+     "pratiquer",
+     "propose des cours privés de français pour tous vos objectifs, pratiquer votre conversation,",
+     362,
+     368,
+     4.15,
+     3
+    ],
+    [
+     "podcast",
+     "cet épisode de 254 du podcast Fluidité. Alors c'est parti !",
+     18,
+     24,
+     3.57,
+     6
+    ],
+    [
+     "fluidité",
+     "cet épisode de 254 du podcast Fluidité. Alors c'est parti !",
+     18,
+     24,
+     3.38,
+     3
+    ],
+    [
+     "réfugient",
+     "Les catars qui refusent se réfugient en masse dans des châteaux, des forteresses",
+     560,
+     566,
+     3.58,
+     2
+    ],
+    [
+     "oil",
+     "Dans le Nord, on parlait la langue d'Oil qui donnera naissance aux Français.",
+     741,
+     747,
+     3.49,
+     2
+    ]
+   ],
+   "kx": [
+    [
+     "veut",
+     "qui va bouleverser la société locale va apparaître. Le catarisme. Bouleverser, ça veut dire",
+     142,
+     150,
+     4.88,
+     7
+    ],
+    [
+     "ville",
+     "C'est la croisade contre les Albijois, le nom des habitants d'Albi, une ville magnifique à une heure",
+     418,
+     426,
+     5.66,
+     6
+    ],
+    [
+     "parlait",
+     "Au Moyen-Âge, dans ses Duchers et Comtes et du Sud, on parlait pas français, on parlait",
+     730,
+     738,
+     5.52,
+     6
+    ],
+    [
+     "royaume",
+     "Au XIIe siècle, le royaume de France était plus petit qu'aujourd'hui. Le roi contrôlé sur",
+     103,
+     110,
+     4.83,
+     6
+    ],
+    [
+     "histoire",
+     "qu'elle est le lien entre cette histoire du Moyen-Âge et la langue française qu'on parle aujourd'hui.",
+     91,
+     98,
+     5.64,
+     5
+    ],
+    [
+     "nord",
+     "surtout le nord. Le sud n'était pas un territoire unique, c'était un ensemble de duchés ou de",
+     109,
+     116,
+     5.3,
+     5
+    ],
+    [
+     "tuer",
+     "ou de tuer. D'ailleurs, ils étaient contre toute forme de violence et ne voulaient pas",
+     242,
+     248,
+     4.77,
+     4
+    ],
+    [
+     "appelait",
+     "croyants et ce qu'on appelait les parfaits ou les parfaites. Les parfaits étaient des",
+     212,
+     219,
+     4.75,
+     4
+    ],
+    [
+     "religieux",
+     "Et je vais vous simplifier le vocabulaire religieux sinon ça serait trop difficile à comprendre.",
+     97,
+     103,
+     4.73,
+     4
+    ],
+    [
+     "visiter",
+     "de Toulouse que je vous conseille de visiter. On y a passé la soirée du 31 décembre 2024 avec",
+     425,
+     432,
+     4.37,
+     4
+    ],
+    [
+     "refusent",
+     "Les catars qui refusent se réfugient en masse dans des châteaux, des forteresses",
+     560,
+     566,
+     4.34,
+     4
+    ],
+    [
+     "habitants",
+     "C'est la croisade contre les Albijois, le nom des habitants d'Albi, une ville magnifique à une heure",
+     418,
+     426,
+     4.23,
+     4
+    ],
+    [
+     "refuge",
+     "Malgré ça, ces abris, ces lieux de refuge des Qatar, sont aussi conquits par les guerriers",
+     570,
+     578,
+     4.13,
+     3
+    ],
+    [
+     "croisés",
+     "leur propriété qui passe dans les mains des croisés, les guerriers de la croisade.",
+     533,
+     539,
+     4.07,
+     3
+    ],
+    [
+     "vocabulaire",
+     "je vous résume aussi le vocabulaire lié au sujet de la vidéo avec les expressions que",
+     39,
+     46,
+     4.06,
+     3
+    ],
+    [
+     "guerriers",
+     "En clair, les troupes de guerriers ont décidé de massacrer toute la ville, des milliers",
+     516,
+     522,
+     3.87,
+     3
+    ],
+    [
+     "troupes",
+     "Mais au début de la croisade d'Albi, les troupes ont commencé par le siège de Béziers,",
+     491,
+     498,
+     4.17,
+     2
+    ],
+    [
+     "résiste",
+     "Tout d'abord, Toulouse se rebelle et résiste face au croisé, mais c'est que temporaire",
+     542,
+     549,
+     4.14,
+     2
+    ],
+    [
+     "massacrer",
+     "En clair, les troupes de guerriers ont décidé de massacrer toute la ville, des milliers",
+     516,
+     522,
+     3.48,
+     2
+    ],
+    [
+     "xiiie",
+     "catars entre le XIIe et le XIIIe siècle et en partie dans des châteaux au sommet de collines",
+     58,
+     67,
+     3.46,
+     2
+    ],
+    [
+     "xiie",
+     "catars entre le XIIe et le XIIIe siècle et en partie dans des châteaux au sommet de collines",
+     58,
+     67,
+     3.44,
+     2
+    ],
+    [
+     "bouleverser",
+     "qui va bouleverser la société locale va apparaître. Le catarisme. Bouleverser, ça veut dire",
+     142,
+     150,
+     3.3,
+     2
+    ],
+    [
+     "basait",
+     "c'est-à-dire de l'enseignement du Christ. Leur vision du monde se basait sur une opposition simple,",
+     191,
+     199,
+     3.17,
+     2
+    ],
+    [
+     "transcription",
+     "une autre langue, dans les paramètres de la vidéo. Et dans la transcription PDF du texte,",
+     33,
+     40,
+     3.59,
+     1
+    ],
+    [
+     "téléchargeables",
+     "Il y a bien sûr les versions audio et vidéo téléchargeables sans publicité, mais aussi des anecdotes, des jeux de vocabulaire et encore d'au",
+     828,
+     839,
+     2.98,
+     1
+    ],
+    [
+     "rebeller",
+     "Albi n'essaie pas de se rebeller, elle laisse entrer les conquérants du Nord et demande",
+     551,
+     558,
+     2.93,
+     1
+    ],
+    [
+     "bric",
+     "bric rouge. C'est pas une cathédrale ordinaire, elle ressemble à une véritable forteresse",
+     457,
+     464,
+     2.86,
+     1
+    ],
+    [
+     "apprenants",
+     "Bonjour à toutes et à tous et bienvenue dans mon podcast pour les apprenants de",
+     23,
+     28,
+     2.83,
+     1
+    ],
+    [
+     "duchés",
+     "surtout le nord. Le sud n'était pas un territoire unique, c'était un ensemble de duchés ou de",
+     109,
+     116,
+     2.82,
+     1
+    ],
+    [
+     "conformiste",
+     "Face à ce mode de vie non conformiste, l'Église de Rome n'a pas du tout aimé et a vivement",
+     301,
+     309,
+     2.77,
+     1
+    ]
+   ],
+   "kxv": 2,
+   "roll_v": 1,
+   "tx": "En France, qui étaient les cathars dont on parle souvent en Occitanie et qui font partie de notre culture ? Comment fonctionner ces rebelles de la religion catholique ? Comment ils ont disparu ? Pourquoi ils sont si mystérieux aujourd'hui ? C'est ce qu'on va voir dans cet épisode de 254 du podcast Fluidité. Alors c'est parti ! Bonjour à toutes et à tous et bienvenue dans mon podcast pour les apprenants de français. Si vous êtes sur Youtube, vous pouvez activer les sous-titres corrigés en français ou dans une autre langue, dans les paramètres de la vidéo. Et dans la transcription PDF du texte, … entre cette histoire du Moyen-Âge et la langue française qu'on parle aujourd'hui. Et je vais vous simplifier le vocabulaire religieux sinon ça serait trop difficile à comprendre. Au XIIe siècle, le royaume de France était plus petit qu'aujourd'hui. Le roi contrôlé sur surtout le nord. Le sud n'était pas un territoire unique, c'était un ensemble de duchés ou de comtés comme le duché d'Aquitaine, le comté de Toulouse ainsi que d'autres. Dans cet territoire, les seigneurs avaient une grande autonomie, ce qui plaisait pas trop au royaume de France. Un duché, c'était un territoire qui … catholique officielle, ses richesses et l'autorité du pape. Pour eux, l'Église catholique était trop puissante, trop politique et trop éloignée de l'Évangile, c'est-à-dire de l'enseignement du Christ. Leur vision du monde se basait sur une opposition simple, d'un côté le monde spirituel créé par Dieu pur et bon, de l'autre côté le monde matériel créé par le diable imparfait et trompeur. Dans la société Qatar, on différenciaient les croyants et ce qu'on appelait les parfaits ou les parfaites. Les parfaits étaient des religieux, qui avaient une vie extrêmement simple et austère, qui veut dire … et ils pouvaient demander le Consulamentum, le grand rituel spirituel Qatar, un sacrement de consolation avant de mourir. Autre point marquant du mode de vie des Qatar, la place des femmes. A cette époque, en Europe médiévale, les femmes avaient assez peu de droit. Mais chez les Qatar, elles pouvaient faire des études et elles avaient accès aux responsabilités spirituelles de la même façon que les hommes. des femmes tenaient des maisons d'accueil et inspiraient le respect de leur entourage. Face à ce mode de vie non conformiste, l'Église de Rome n'a pas du tout aimé et a vivement … com on propose des cours privés de français pour tous vos objectifs, pratiquer votre conversation, préparer un examen ou un entretien professionnel et avec des professeurs de confiance que j'ai choisi. On a aussi le Club VIP, un club premium où on fait entre 8 et 10 réunions Zoom groupe tous les mois, toute l'année, pour pratiquer votre français avec différentes activités. Pour avoir toutes les informations, les liens sont dans la description ou alors vous cherchez français avec fluidité pour trouver mon site web. Donc en 1208, les tensions deviennent explosives. Le pape Innocent III … Quand on visite Albi aujourd'hui, on voit immédiatement la trace de cette revanche de l'église catholique. On y admire l'impressionnante cathédrale Saint-Sécile, construite en bric rouge. C'est pas une cathédrale ordinaire, elle ressemble à une véritable forteresse avec des murs très épais. Une fois l'histoire des cathards résolus, l'église a voulu affirmer sa puissance, impressionner les habitants et reprendre le contrôle spirituel et politique sur la ville. Donc elle a fait construire cette magnifique et imposante cathédrale. Bref, pour mener cette croisade contre les cathards, l'église a … les mains des croisés, les guerriers de la croisade. Durant les années suivantes, la croisade continue en Occitanie. Tout d'abord, Toulouse se rebelle et résiste face au croisé, mais c'est que temporaire puisqu'elle sera aussi conquise plus tard. Albi n'essaie pas de se rebeller, elle laisse entrer les conquérants du Nord et demande à ses catars de revenir au catholicisme. Les catars qui refusent se réfugient en masse dans des châteaux, des forteresses souvent au sommet d'une colline ou d'une montagne, donc difficile d'accès. Malgré ça, ces abris, ces lieux de refuge des Qatar, sont … revenir à la religion catholique sont brûlés vivants. Les deux derniers châteaux se rendent aussi en 1255 et les derniers catars se réfugient en Lombardie, en Italie. A la fin du XIIIe siècle et au début du XIVe siècle, le mouvement Qatar s'éteint peu à peu. Mais même vaincu, le Qatarisme laisse une empreinte durable dans l'imaginaire collectif. D'abord, il y a la légende du Trésor des Qatar. Juste avant la chute de Montségur en 1244, 4 hommes auraient réussi à s'enfuir de nuit en emportant un mystérieux coffre. Qu'est-ce qu'il y avait à l'intérieur ? de l'or des textes sacrés, certains par … directement en tant qu'apprenant de français. La langue. Au Moyen-Âge, dans ses Duchers et Comtes et du Sud, on parlait pas français, on parlait l'Occitant, aussi appelé la langue d'Occ. Dans le Nord, on parlait la langue d'Oil qui donnera naissance aux Français. Occ et oil signifient tout simplement oui dans chacune de ses langues. L'Occitant était alors une langue prestigieuse riche en poésie et en chanson portée notamment par les troubadours dans toute l'Europe. Mais avec la victoire des armées du Nord et le rattachement progressif de ces territoires au domaine royal, le Français a … voulez soutenir la chaîne et le podcast, vous pouvez acheter mon livre en route vers le français avec fluidité. C'est un livre avec les meilleures contenus du podcast, plus un contenu en exclusivité. Il y a bien sûr les versions audio et vidéo téléchargeables sans publicité, mais aussi des anecdotes, des jeux de vocabulaire et encore d'autres bonus. Cliquez sur le lien dans la description pour avoir toutes les informations. Si vous aimez mon travail, vous pouvez me mettre un like ou cinq étoiles sur les plateformes de podcast. En attendant je vous dis à très bientôt pour un nouvel épisode !",
+   "gist": "s",
+   "status": "ok"
   },
   "86b59d574034": {
    "pod": "Easy French",
@@ -1194981,10 +1195743,407 @@
    "url": "https://aphid.fireside.fm/d/1437767933/70af2cf4-3bf3-4c87-a090-4ae601a15527/d97d27ae-2399-4709-adf9-7cd7479130b5.mp3",
    "date": "2026-11-25",
    "d": 1317,
-   "checked": "2026-12-30T05:27:46+00:00",
-   "status": "error",
-   "err": "<urlopen error [Errno 11001] getaddrinfo failed>",
-   "tries": 1
+   "checked": "2026-12-30T15:14:30+00:00",
+   "asr": "small",
+   "pace": 174.2,
+   "rare": 0.0227,
+   "var": 0.7566,
+   "cl": null,
+   "speech_s": 1303.7,
+   "tokens": 3784,
+   "kw": [
+    [
+     "peut",
+     "avec beaucoup d'aspect à explorer. Est-ce qu'on peut vraiment devenir un membre d'une",
+     163,
+     171,
+     5.5,
+     37
+    ],
+    [
+     "journée",
+     "est trop bon, j'ai passé une trop bonne journée, mon ami est trop sympa. Elle nous disait, non c'est",
+     416,
+     423,
+     5.3,
+     32
+    ],
+    [
+     "oui",
+     "Oui, je crois qu'en France, ça peut être assez facile de se faire une place dans un",
+     180,
+     187,
+     5.8,
+     29
+    ],
+    [
+     "chose",
+     "Oui mais ce serait une manière d'identifier quelqu'un et ça resterait quelque chose",
+     247,
+     253,
+     5.7,
+     29
+    ],
+    [
+     "négatif",
+     "Donc, normalement, c'est quelque chose de négatif.",
+     320,
+     325,
+     4.24,
+     8
+    ],
+    [
+     "gâteau",
+     "corrigeait quand on disait ça avec mes frères et sœurs. Quand on disait, oh là là, ce gâteau",
+     411,
+     417,
+     4.22,
+     8
+    ],
+    [
+     "positif",
+     "un adjectif positif, ça devient quelque chose de très positif sur lequel on insiste.",
+     358,
+     366,
+     4.45,
+     7
+    ],
+    [
+     "gentille",
+     "Ouais, elle est trop gentille, ça veut dire elle est vraiment très gentille, elle est",
+     385,
+     391,
+     4.56,
+     6
+    ],
+    [
+     "adjectif",
+     "un adjectif positif, ça devient quelque chose de très positif sur lequel on insiste.",
+     358,
+     366,
+     3.6,
+     12
+    ],
+    [
+     "french",
+     "Bonjour à tous et bienvenue dans un nouvel épisode du podcast Easy French et bonjour",
+     1,
+     24,
+     4.17,
+     7
+    ],
+    [
+     "négative",
+     "Par exemple si on dit j'ai trouvé les gâteaux les moins chers du magasin, en soi c'est pas une chose négative, c'est bien, c'est moins cher.",
+     702,
+     713,
+     4.05,
+     5
+    ],
+    [
+     "ressent",
+     "réellement à ce qu'on ressent. Oui.",
+     1032,
+     1035,
+     4.05,
+     5
+    ],
+    [
+     "podcast",
+     "Bonjour à tous et bienvenue dans un nouvel épisode du podcast Easy French et bonjour",
+     1,
+     24,
+     3.57,
+     9
+    ],
+    [
+     "easy",
+     "Bonjour à tous et bienvenue dans un nouvel épisode du podcast Easy French et bonjour",
+     1,
+     24,
+     3.58,
+     8
+    ],
+    [
+     "exagérer",
+     "Et donc c'est une habitude que les Français ont d'exagérer les choses en positif",
+     673,
+     679,
+     3.38,
+     3
+    ],
+    [
+     "émotionnel",
+     "J'ai l'impression qu'il manque en fait quelque chose de vraiment émotionnel dans cette phrase.",
+     1058,
+     1064,
+     3.59,
+     2
+    ],
+    [
+     "superlatif",
+     "Oui, donc le superlatif pour rappel c'est cette structure qui permet de mettre en valeur",
+     628,
+     636,
+     2.26,
+     7
+    ],
+    [
+     "adverbe",
+     "avec toi d'une habitude con les Français quand ils parlent à l'oral de souvent employer l'adverbe",
+     61,
+     71,
+     2.81,
+     3
+    ]
+   ],
+   "kx": [
+    [
+     "français",
+     "avec toi d'une habitude con les Français quand ils parlent à l'oral de souvent employer l'adverbe",
+     61,
+     71,
+     5.78,
+     23
+    ],
+    [
+     "vraiment",
+     "vie de tous les jours. C'est vraiment, vraiment super.",
+     118,
+     122,
+     5.8,
+     19
+    ],
+    [
+     "mot",
+     "toujours trop c'est mal. Et moi c'était ma mère qui disait qu'on utilisait trop le mot trop.",
+     76,
+     86,
+     5.22,
+     17
+    ],
+    [
+     "ouais",
+     "Ouais, même s'il y a des contextes où chercher à effacer son identité devient nécessaire.",
+     272,
+     278,
+     5.2,
+     16
+    ],
+    [
+     "utiliser",
+     "est-ce que c'est quelque chose que tu déconseillerais à tes élèves d'utiliser ?",
+     493,
+     498,
+     5.04,
+     16
+    ],
+    [
+     "veut",
+     "Oui, et cela ne veut pas dire qu'on n'est pas accepté ou pas apprécié.",
+     230,
+     234,
+     4.88,
+     16
+    ],
+    [
+     "identité",
+     "la langue, les codes sociaux, l'administratif, même si on a une carte d'identité française",
+     215,
+     223,
+     4.76,
+     5
+    ],
+    [
+     "accepter",
+     "mais accepter à un moment une double identité.",
+     267,
+     273,
+     4.66,
+     4
+    ],
+    [
+     "aime",
+     "pas encore trop froid. Petit point météo parce qu'on aime bien faire des points météo dans",
+     32,
+     37,
+     4.65,
+     4
+    ],
+    [
+     "excellente",
+     "C'est une excellente question. Excellente question, très vaste sujet, très complexe,",
+     157,
+     164,
+     4.65,
+     4
+    ],
+    [
+     "sale",
+     "Il y a un adjectif dont on a déjà parlé, c'est l'adjectif « sale ».",
+     1064,
+     1069,
+     4.62,
+     4
+    ],
+    [
+     "compliqué",
+     "et de leur perception de ce qui est en français, donc c'est un peu compliqué.",
+     203,
+     210,
+     4.53,
+     4
+    ],
+    [
+     "oral",
+     "avec toi d'une habitude con les Français quand ils parlent à l'oral de souvent employer l'adverbe",
+     61,
+     71,
+     3.92,
+     5
+    ],
+    [
+     "vocabulaire",
+     "où cela nous empêche d'avoir un vocabulaire plus élaboré.",
+     459,
+     465,
+     4.06,
+     4
+    ],
+    [
+     "élégante",
+     "Par exemple, c'est la plus élégante.",
+     747,
+     751,
+     3.73,
+     4
+    ],
+    [
+     "dépend",
+     "cela ne dépend pas de nous, mais des personnes qui accueillent, ça dépend aussi des français",
+     198,
+     204,
+     3.66,
+     3
+    ],
+    [
+     "pratiquer",
+     "pratiquer tous les jours. Je viens en fait de Russie, mais j'enseigne le allemand",
+     110,
+     114,
+     4.15,
+     2
+    ],
+    [
+     "corrigeait",
+     "corrigeait quand on disait ça avec mes frères et sœurs. Quand on disait, oh là là, ce gâteau",
+     411,
+     417,
+     4.09,
+     2
+    ],
+    [
+     "chaotique",
+     "J'aime bien dire que j'ai passé une journée chaotique.",
+     1127,
+     1131,
+     3.4,
+     2
+    ],
+    [
+     "râle",
+     "Je râle, tu râles, nous râlons.",
+     961,
+     968,
+     3.4,
+     2
+    ],
+    [
+     "transcriptions",
+     "vous aurez aussi accès aux transcriptions de nos vidéos et de nos podcasts,",
+     587,
+     593,
+     3.59,
+     1
+    ],
+    [
+     "aliment",
+     "n'est pas agréable, n'est pas supportable, donc je ne peux pas consommer cet aliment,",
+     335,
+     342,
+     3.57,
+     1
+    ],
+    [
+     "frustré",
+     "Est-ce qu'on est en colère ? Est-ce qu'on est frustré ? Est-ce qu'on est fatigué ?",
+     1105,
+     1110,
+     3.54,
+     1
+    ],
+    [
+     "préoccupe",
+     "leur place dans la société ? Cette question me vraiment préoccupe",
+     129,
+     134,
+     3.52,
+     1
+    ],
+    [
+     "hasardeuse",
+     "à utiliser le mieux ou le meilleur de manière un peu hasardeuse parfois. C'est vrai. Et",
+     851,
+     859,
+     2.97,
+     1
+    ],
+    [
+     "fausse",
+     "parfois complètement fausse. Oui. Donc on peut les entendre de manière interchangeable",
+     858,
+     865,
+     2.96,
+     1
+    ],
+    [
+     "naturalisés",
+     "parce qu'on a été naturalisés. Malgré tout ça, je pense qu'il y aura toujours des gens qui verront cette personne comme",
+     222,
+     230,
+     2.96,
+     1
+    ],
+    [
+     "expliciter",
+     "passionnante oui on peut expliciter j'ai appris des nouvelles choses aujourd'hui",
+     1193,
+     1198,
+     2.92,
+     1
+    ],
+    [
+     "relaxant",
+     "Ou si c'était plutôt relaxant, on peut dire « Ah, je me suis vraiment reposée aujourd'hui. J'étais détendue.",
+     1178,
+     1185,
+     2.92,
+     1
+    ],
+    [
+     "iconique",
+     "Oui c'est une chanson très connue, assez iconique, tout le monde connaît un peu les",
+     914,
+     920,
+     2.88,
+     1
+    ]
+   ],
+   "kxv": 2,
+   "roll_v": 1,
+   "tx": "Bonjour à tous et bienvenue dans un nouvel épisode du podcast Easy French et bonjour Hélène ! Salut les amis ! Salut Judith ! Comment ça va ? Ça va et toi ? Ça va ! pas encore trop froid. Petit point météo parce qu'on aime bien faire des points météo dans l'introduction. Le temps à Paris est plutôt agréable pour un mois de novembre. Et toi, chez moi, il fait très mauvais, il pleut beaucoup, il y a du vent, il fait assez froid. Bref, c'est un temps typiques des Pays-Bas en novembre. J'en attendais pas moins. Alors aujourd'hui, Hélène, je voulais parler avec toi d'une habitude con les Français … nouvelle société, d'un nouveau pays, que ce soit la France ou un autre pays ? Est-ce que c'est vraiment possible d'être perçu comme tel quand on est étranger ? Oui, je crois qu'en France, ça peut être assez facile de se faire une place dans un pays, quand on maîtrise la langue, quand on travaille dans un pays, qu'on a réussi à se faire des amis, mais pour être considérée comme français, je crois malheureusement que cela ne dépend pas de nous, mais des personnes qui accueillent, ça dépend aussi des français et de leur perception de ce qui est en français, donc c'est un peu compliqué. Oui, je … devrait te parler. Le sujet de la semaine. Alors on le disait dans l'introduction, en français, trop, ça veut dire en excès. Donc, normalement, c'est quelque chose de négatif. Ouais, c'est vrai. Par exemple, si on prend des exemples vraiment trivials du quotidien, ce café est trop chaud, cette soupe est trop chaude, ça veut dire vraiment la chaleur n'est pas agréable, n'est pas supportable, donc je ne peux pas consommer cet aliment, en tout cas, pas maintenant. Oui. Quand on dit « les Français parlent trop vite », ça veut dire « je ne peux pas les comprendre ». C'est trop, ça va trop … parce que si tout le monde le dit, c'est que la langue évolue et qu'il faut peut-être l'accepter, mais je crois parfois que cela simplifie aussi notre pensée. Oui, c'est vrai. où cela nous empêche d'avoir un vocabulaire plus élaboré. Si on veut dire que ce gâteau était très bon et qu'on ne sait pas comment le dire autrement et qu'on veut appuyer ça, on va dire que c'était trop bon alors qu'on aurait pu dire que ce gâteau était délicieux, par exemple. Oui, c'est vrai. Ça vient remplacer un mot plus nuancé, en fait. C'est ça. Exactement. Et est-ce qu'en faisant ça, on n'enlèverait pas … votre français et prendre confiance à l'oral. Et bien sûr, en rejoignant la communauté Easy French, vous aurez aussi accès aux transcriptions de nos vidéos et de nos podcasts, ainsi qu'à la partie bonus du podcast Easy French. Et vous pouvez essayer tout ça gratuitement pendant 7 jours en passant par le lien easy-french.org-nambership. J'ai capté ! Et alors Helene, il y a une autre chose qu'on utilise de plus en plus et qui encore une fois enlève parfois de la nuance à notre pensée et à ce qu'on dit, c'est d'utiliser des superlatives pour des choses banales. Tu vois ce que je veux dire ? Oui, … le plus beau jour de ma vie. Oui. Et donc une fois qu'on a formé le superlatif, donc c'est le plus, le moins, la plus, la moins, avec l'adjectif. Et ensuite, il y a le 2. C'est le plus beau jour de ma vie. Il y a quand même des exceptions pour préciser. On peut prononcer le S quand c'est suivi par un mot qui commence par une voyelle. Par exemple, c'est la plus élégante. Ouais. On fait la liaison, en fait. Ouais. C'est la plus élégante de la salle. Là, on fait la liaison. Mais on dit pas plus. C'est le son Z. Ouais. C'est la plus élégante de la salle. Alors, vous vous doutez bien qu'il y … non. Parce que nous parlons le bon français. Non mais c'est des choses qu'on peut entendre. Oui. Par exemple, c'est elle qui chante le mieux, c'est elle qui chante le plus bien, mais on dit c'est elle qui chante le mieux. C'est un peu compliqué en fait. C'est plus compliqué qu'il n'y paraît en fait. La minute culture. Pour illustrer un peu l'emploi du superlatif en français, qui n'est pas si simple, Élène. Oui, beaucoup plus complexe qu'il n'y paraît. Oui, il y a une chanson qui est très connue de Sylvie Vartan. Alors Axel n'est pas là mais il aurait été très content de savoir qu'on parle de … agréables, sans utiliser l'expression trop, ou la pire journée de ma vie. Oui. C'est là où je pense qu'il faut peut-être s'astreindre à chercher les mots qui correspondent réellement à ce qu'on ressent. Oui. Donc plutôt que de dire c'était la pire journée de ma vie, alors il y a une autre expression assez populaire quand même, qui n'est peut-être pas très élégante mais on dit souvent « j'ai passé une journée de merde », c'est la première chose qui me vient. C'est vrai, « j'ai passé une journée de merde ». Est-ce que ce serait pas assez naturel de dire « il m'y est arrivé des choses … ». C'était une super journée. Super, c'est aussi un mot un peu fourtou. un peu fourre-tout, ouais. C'était une excellente journée avec mes amis. Mais comme tu dis, c'est un peu... C'est un peu général, ouais. Je pense que là aussi, on peut chercher les émotions qu'on a ressenties. Si on a beaucoup ri, par exemple, on peut dire « Ah, je me suis vraiment amusée aujourd'hui. » Je me suis éclatée même en français un peu argotique. Ou si c'était plutôt relaxant, on peut dire « Ah, je me suis vraiment reposée aujourd'hui. J'étais détendue. c'était une journée tranquille si on a fait quelque … assez bien cet épisode et ce qu'on voulait transmettre au début, à savoir que les mots ont un sens et que c'est important d'avoir un vocabulaire riche pour pouvoir nuancer ce qu'on dit mais aussi ce qu'on pense. Si vous trouvez que le podcast Easy French est le meilleur podcast pour apprendre le français et que tous nos épisodes sont trop bien, alors restez avec nous parce qu'on va continuer dans le bonus. Oui, dans le bonus, on vous parle de quelques expressions courantes que les Français adorent utiliser pour exagérer. Et puis pour les autres, on se dit à la semaine prochaine. À bientôt !",
+   "gist": "s",
+   "status": "ok"
   },
   "bff10bc26298": {
    "pod": "French Mornings with Elisa",
@@ -1194993,10 +1196152,399 @@
    "url": "https://anchor.fm/s/ef00a2cc/podcast/play/129917547/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-22%2F437371211-44100-2-3adce268dae4.mp3",
    "date": "2026-11-23",
    "d": 891,
-   "checked": "2026-12-30T05:27:47+00:00",
-   "status": "error",
-   "err": "<urlopen error [Errno 11001] getaddrinfo failed>",
-   "tries": 1
+   "checked": "2026-12-30T15:16:43+00:00",
+   "asr": "small",
+   "pace": 202.7,
+   "rare": 0.0287,
+   "var": 0.7913,
+   "cl": null,
+   "speech_s": 887.6,
+   "tokens": 2999,
+   "kw": [
+    [
+     "sais",
+     "qu'on fait au lycée et en France, il faut expliquer un petit peu parce que je ne sais même pas si",
+     47,
+     52,
+     5.51,
+     21
+    ],
+    [
+     "ans",
+     "En gros, c'était un gros projet de recherche au lycée, en première quand on a 16 ou 17 ans.",
+     57,
+     67,
+     5.36,
+     16
+    ],
+    [
+     "parce",
+     "qu'on fait au lycée et en France, il faut expliquer un petit peu parce que je ne sais même pas si",
+     47,
+     52,
+     5.73,
+     15
+    ],
+    [
+     "jeune",
+     "pour la charge esthétique à mon avis c'est qu'il pousse une jeune femme à avoir recours à la",
+     171,
+     175,
+     5.4,
+     14
+    ],
+    [
+     "refaire",
+     "tires, je trouve que ça vieillit la personne parce que tu es obligée de le refaire en fait.",
+     332,
+     337,
+     4.37,
+     6
+    ],
+    [
+     "brésil",
+     "je suis allée au brésil alors que tu pourrais te dire bah c'est une société où elles font beaucoup",
+     649,
+     655,
+     4.58,
+     5
+    ],
+    [
+     "hyper",
+     "donc filles formes hyper fines, au final des formes",
+     106,
+     111,
+     4.36,
+     5
+    ],
+    [
+     "maillot",
+     "sorte qu'aujourd'hui je suis bien en maillot et tout alors que j'ai de la cellulite, c'est quand",
+     644,
+     650,
+     4.31,
+     5
+    ],
+    [
+     "chirurgie",
+     "La chirurgie esthétique. Ah oui, j'avais oublié.",
+     14,
+     20,
+     4.14,
+     15
+    ],
+    [
+     "esthétique",
+     "La chirurgie esthétique. Ah oui, j'avais oublié.",
+     14,
+     20,
+     4.17,
+     14
+    ],
+    [
+     "injections",
+     "j'en connais, tu vois, qui ont fait des injections.",
+     232,
+     236,
+     3.94,
+     7
+    ],
+    [
+     "rites",
+     "un peu piqués pour, je sais pas, tendre ton front ou éviter d'avoir des rites d'expression, etc.",
+     264,
+     272,
+     3.61,
+     3
+    ],
+    [
+     "vieillir",
+     "et qui va faire des injections etc ça va lui élicer la peau mais le vieillir aussi. Là aujourd'hui c'est",
+     361,
+     370,
+     3.53,
+     7
+    ],
+    [
+     "tpe",
+     "description. Quand j'étais en... Quand est-ce qu'on faisait les TPE ? Ah les TPE c'est un atelier",
+     42,
+     48,
+     3.53,
+     3
+    ],
+    [
+     "rides",
+     "de produits au départ pour prévenir les rides. Ensuite, anti-rides. Ensuite,",
+     593,
+     600,
+     3.42,
+     3
+    ],
+    [
+     "lèvres",
+     "sur tous les lèvres que tu vois chez les jeunes filles. J'ai l'impression qu'il y a deux trois",
+     369,
+     377,
+     3.59,
+     2
+    ],
+    [
+     "cellulite",
+     "parlait que le visage et tout mais t'as la cellulite, moi je sais par exemple, je ne voulais pas avoir de",
+     634,
+     641,
+     2.89,
+     6
+    ]
+   ],
+   "kx": [
+    [
+     "oui",
+     "Ah oui, j'avais oublié. Ça te plait comme thème ?",
+     16,
+     21,
+     5.8,
+     13
+    ],
+    [
+     "peut",
+     "mais je me dis peut-être après 50 ans j'aurais envie de faire quelque chose. Pour l'instant ça va",
+     398,
+     405,
+     5.5,
+     13
+    ],
+    [
+     "peur",
+     "J'ai l'impression que dans les années 90-2000, ça faisait peur,",
+     277,
+     282,
+     5.24,
+     12
+    ],
+    [
+     "vais",
+     "vraiment expressément voilà moi plus tard je vais être hyper fine je vais avoir des",
+     136,
+     142,
+     5.61,
+     11
+    ],
+    [
+     "etc",
+     "formes plus rondes etc enfin des formes normales quoi enfin en tout cas qui était",
+     121,
+     126,
+     5.29,
+     11
+    ],
+    [
+     "petit",
+     "retenir et un petit quiz de compréhension pour voir si vous avez bien compris. Le lien est dans la",
+     36,
+     43,
+     5.67,
+     10
+    ],
+    [
+     "tire",
+     "tu continues à le faire et en fait j'ai l'impression que ça te tire, tire, tire et en fait tu",
+     341,
+     346,
+     4.76,
+     4
+    ],
+    [
+     "complexe",
+     "au brésil vraiment c'était un plus gros complexe non enfin ça n'a jamais été",
+     704,
+     710,
+     4.66,
+     4
+    ],
+    [
+     "naturel",
+     "Je pensais que c'était naturel. Je ne juge pas les personnes qui en font.",
+     316,
+     321,
+     4.72,
+     3
+    ],
+    [
+     "aimerais",
+     "idéal j'aimerais bien avoir un corps hyper atlétique et sans cellulite quoi parce que avant d'aller",
+     699,
+     705,
+     4.65,
+     3
+    ],
+    [
+     "phénomène",
+     "La chirurgie esthétique était un phénomène de mode.",
+     71,
+     75,
+     4.62,
+     3
+    ],
+    [
+     "thème",
+     "sur un thème qu'elle ne connait pas, un thème surprise.",
+     11,
+     15,
+     4.6,
+     3
+    ],
+    [
+     "génétique",
+     "pas trop besoin non j'ai une bonne génétique familiale et ça je remercie ma grand-mère",
+     404,
+     413,
+     4.11,
+     2
+    ],
+    [
+     "réaliste",
+     "normales en réaliste quoi je te rends compte surtout notre génération moi je vais pas trop jouer",
+     150,
+     156,
+     4.06,
+     2
+    ],
+    [
+     "aiguilles",
+     "J'ai peur des aiguilles mais c'est quand même hyper paradoxal parce que je m'étais",
+     755,
+     759,
+     3.9,
+     2
+    ],
+    [
+     "poupées",
+     "des mensurations qui ne sont pas réalistes et du coup d'autres poupées avec des",
+     114,
+     122,
+     3.77,
+     2
+    ],
+    [
+     "accro",
+     "Soit tu deviens accro parce que tu es habitué à un visage où tu as moindre id etc. Donc",
+     336,
+     342,
+     3.72,
+     2
+    ],
+    [
+     "habituer",
+     "qui sont là. Et voilà. Et j'ai peur de m'y habituer. Et du coup, de le refaire, de",
+     776,
+     783,
+     3.7,
+     2
+    ],
+    [
+     "injecte",
+     "pas personne qui font de la chirurgie sétique qui s'injecte des trucs etc tu le vois on leur pose",
+     446,
+     453,
+     3.35,
+     2
+    ],
+    [
+     "amplifié",
+     "C'est amplifié. C'est amplifié et c'est devenu une sorte de norme.",
+     224,
+     228,
+     3.03,
+     2
+    ],
+    [
+     "transcription",
+     "Avant qu'on commence la discussion, je vous rappelle que vous pouvez télécharger la transcription",
+     24,
+     30,
+     3.59,
+     1
+    ],
+    [
+     "ralentissement",
+     "très basé sur le physique et le ralentissement de la vieille espoir. Ca m'avait marqué parce que",
+     201,
+     208,
+     3.55,
+     1
+    ],
+    [
+     "adeptes",
+     "Il est certain que ce n'est pas parce qu'on n'est pas trop adeptes de ça donc...",
+     748,
+     753,
+     3.54,
+     1
+    ],
+    [
+     "expressément",
+     "vraiment expressément voilà moi plus tard je vais être hyper fine je vais avoir des",
+     136,
+     142,
+     3.51,
+     1
+    ],
+    [
+     "lala",
+     "Oh lala ! Et je n'ai pas fait chirurgie, malheureusement.",
+     92,
+     97,
+     2.99,
+     1
+    ],
+    [
+     "capitalises",
+     "Si, un petit peu parce que tu capitalises aussi sur l'image de la femme jeune dans les films,",
+     565,
+     572,
+     2.93,
+     1
+    ],
+    [
+     "exacerbé",
+     "exacerbé, le visage défiguré, etc. Et donc c'était cette image là qu'on avait quand on parlait de chirurgies esthétiques.",
+     298,
+     307,
+     2.88,
+     1
+    ],
+    [
+     "lifting",
+     "À l'époque je pense que c'était plus lourd si tu te refaisais faire les seins, un lifting,",
+     248,
+     256,
+     2.88,
+     1
+    ],
+    [
+     "défiguré",
+     "exacerbé, le visage défiguré, etc. Et donc c'était cette image là qu'on avait quand on parlait de chirurgies esthétiques.",
+     298,
+     307,
+     2.87,
+     1
+    ],
+    [
+     "rondeurs",
+     "en fait elles assument leur corps même avec les rondeurs même avec tu vois de la cellulite et tout",
+     682,
+     689,
+     2.82,
+     1
+    ]
+   ],
+   "kxv": 2,
+   "roll_v": 1,
+   "tx": "Salut ! Salut ! Salut ! Bienvenue dans un nouvel épisode de French Morning. Aujourd'hui, on se retrouve avec Andrea pour une nouvelle petite discussion en français sur un thème qu'elle ne connait pas, un thème surprise. La chirurgie esthétique. Ah oui, j'avais oublié. Ça te plait comme thème ? Oui, oui, ça te plait. Inspiré ? Oui, oui. Avant qu'on commence la discussion, je vous rappelle que vous pouvez télécharger la transcription de l'épisode qui contient également le glossère avec le vocabular important, les expressions à retenir et un petit quiz de compréhension pour voir si vous avez … dis pas de bêtises, où en fait ils avaient donné à des jeunes filles, des barbis, donc filles formes hyper fines, au final des formes formes qui sont pas du tout naturelles et je crois qu'ils ne peuvent même pas des mensurations qui ne sont pas réalistes et du coup d'autres poupées avec des formes plus rondes etc enfin des formes normales quoi enfin en tout cas qui était plus proche de la réalité que les barbis à un autre groupe de jeunes filles et en fait ils avaient fait alors je sais plus pendant combien de temps mais les jeunes filles qui du coup jouent avec des barbis tous les jours … qui te poussent à acheter déjà des crèmes antirides à 20 ans ou alors qui te font croire que c'est des femmes de 50 ans alors que c'est des mannequins de 20 ans qui te font qu'il y a dans les pubs. Déjà tu avais ce truc aussi à l'époque très basé sur le physique et le ralentissement de la vieille espoir. Ca m'avait marqué parce que j'avais adoré ce sujet. Conclusion c'était que oui c'était un phénomène de mode ou plus c'était plus profond que ça ? À l'époque ça paraissait comme un phénomène de mode mais finalement du coup entre 2008 et aujourd'hui, on se rend bien compte que non c'est … Et c'est même bizarre, c'est deux scientifiques, avec un très occupé, très très très intelligent, qui ont fait tellement de chirurgies esthétiques qu'ils avaient les traits du visage complètement exacerbé, le visage défiguré, etc. Et donc c'était cette image là qu'on avait quand on parlait de chirurgies esthétiques. Maintenant, ils sont super forts. Ils sont très très forts. Brad Pitt, il a fait une chirurgie esthétique, apparemment. Parce que je tente souvent sur des réels sérum d'agrames. Je pensais que c'était naturel. Je ne juge pas les personnes qui en font. Je trouvais qu'il n'y … où vraiment il y avait des gens qui étaient, j'avais même vu des documentaires où il y avait des gens qui étaient accros au fait de se faire injecter les lèvres, il y avait des fuites en fait et il devait chercher sans cesse des docteurs qui n'avaient pas beaucoup de scrupules à continuer à faire des injections alors que ça devenait super dangereux. Je sais pas, ça me fait peur aussi mais je me dis peut-être après 50 ans j'aurais envie de faire quelque chose. Pour l'instant ça va pas trop besoin non j'ai une bonne génétique familiale et ça je remercie ma grand-mère jusqu'à la fin de sa … qui a été fait mais c'est surtout les Kardashian en fait qui ont toutes fait de la chirurgie esthétique, alors je sais pas à quel niveau mais des injections très certainement et qui disent non non j'ai absolument rien fait, je trouve qu'elles ont une espèce de responsabilité dans les complexes qui se créent chez les gens. J'imagine que la plupart des gens sont quand même pas complètement naïfs et savent très bien qu'elles mentent. Pour ceux qui sont naïfs justement, tu as une responsabilité envers ces gens-là quand tu as une aussi grande influence. Surtout qu'ils sont suivis par des … a ce potentiel de séduction, parce qu'elle est jeune. Et on imagine ensuite que, ben, une fois que t'es... T'es bien opposée. Ouais. Que tu peux plus séduire et que, du coup, tu sers moins le capitalisme. Non mais je parlais dans le sens où, tu vois, on te fait vendre plein de produits, de produits au départ pour prévenir les rides. Ensuite, anti-rides. Ensuite, Non mais c'est vrai, on te parle de vie de toute ta vie. Et même moins maintenant, et encore ça revient, mais le culte du corps, en général de la femme, en fait ça s'est aggravé, ça a changé un petit peu, ne serait-ce que dans les … peut-être qu'on n'est pas assez le sujet pour savoir que ça c'est des fesses refaites etc ou machin mais juste dans le sens où en fait elles assument leur corps même avec les rondeurs même avec tu vois de la cellulite et tout et du coup moi depuis que j'y suis allée donc ça doit faire trois ans trois quatre ans je sais qu'en maillot je me sens bien je sais que j'ai de la cellulite et que clairement bah oui dans un monde idéal j'aimerais bien avoir un corps hyper atlétique et sans cellulite quoi parce que avant d'aller au brésil vraiment c'était un plus gros complexe non enfin ça n'a jamais … que j'ai enlevé depuis mais sinon oui je suis pas à l'aise avec les aiguilles. Même l'injection, j'ai peur que ça me fasse mal. Puis vu que ça a tenu, tu t'habitues à un visage qui n'est plus le tien du coup, pour l'avouer quand même. Ça a tenu des rites d'expression, des rites qui sont là. Et voilà. Et j'ai peur de m'y habituer. Et du coup, de le refaire, de Quand tu te vois il y a longtemps toi-même. Ça je sais que non. Et après je ne suis pas contre mais je sais que... Non mais pour ta décision perso. C'est pas forcément avoir un avis pour ou contre mais... Pour un sens non. Je n'ai … une chirurgie déjà j'ai peur de me faire opérer j'ai jamais rien eu dans ma vie mais si j'avais pas peur peut-être que je l'aurais fait donc c'est plus le côté médical qui te fait peur que le principe en lui-même Ouais, il y a un peu, je dis ça, mais j'ai zamoui dans mes petites scènes. Bon, on va terminer l'épisode là-dessus. Sur ce, on fait vraiment la vidéo d'hondis, hein. Allez. J'espère qu'on aura un effet et qu'on sera pareil qu'aujourd'hui. Oh là. Bon, merci beaucoup d'avoir écouté cet épisode. Dites-nous ce que vous pensez-vous de la chirurgie esthétique et je vous dis à très bientôt.",
+   "gist": "s",
+   "status": "ok"
   },
   "66c50dae1fe3": {
    "pod": "Journal en français facile",
@@ -1203066,6 +1204614,1578 @@
    "tx": "ゆる言語がクラジオ 以前、ホリモスさんが ゆるコンピューター科学ラジオで Googleの検索アルゴリズムの話 説明してきましたよね そこの中に出てきたアイデアが リンクが多く貼られているページっていうのを 重視して 検索の上位に上げるという そういう痛快なアルゴリズムが あるということを言ってましたね たくさんリンクされてるのは いいページだってやつね はい、これを踏まえるんだったら 我々最も多く引用されてる学者については やっぱ知っておいた方が いいということになりません うん、そう思いますよ 引用なんてされればされると偉いんです から そうですよね である時点での調査で世界で引用 されている人ランキングのトップ 店に尊明の人間が唯一入ったということ があって 凄いアインシュタインとかの中にい ってことでしょ えっとそうですよね例えばプラトン が6位で そういうのそのレベルか期限前 から数えてか そう ヤバッで7位がフロイト ヤバッ あそこに尊明の人入れるんだ そうそれから他にはマルクス シェイクスピア 無理よそこに入るの ヘイゲル、キケロ、この辺りが、あとまあ聖書がちょっと入ってきちゃってるんですけど はいはい ここの辺りに尊明の人間が1人ね、こう食い込んでいて ヤバいね ヤバいよね スーパースタイルじゃん しかもその人、言語学者です おぉ!言語学で? はい … 話していきますけどそういうアメリカの軍事活動 とかに対して批判的なキャンペーンを 貼ったという面でも有名なんですね なんで前編ではちょむすきの政治的な面の 話を軸にして話し後編ではちょむすき の言語学者の面についてを軸に 話すとそういう構成で参ります えっじゃあ前編で政治の話すん の そうですねただゆる言語学ラジオ なのに まあでもちょむすきなんで まあそうか言語学者だから ただそんなにめちゃくちゃ僕詳しく 読み込んだわけじゃないんで ほんと結構通りっぺんの説明と、チョムスキーの障害ですね。 というのも、なんでその政治活動をしている人が言語枠でもとんでもない影響力を残しているのかよくわかんなくないですか? 樋口 普通それどっちかになりそうだよね 深井 だからなんでそんな生産量を誇っているのかもよくわからないので そこをちょっとまあ僕なりにチョムスキーの表現っていっぱいありますから まずチョムスキー障事点があるので それからチョムスキー入門があって、チョムスキーがあって、ノームチョムスキー学問と政治があってチョムスキーがありますから 樋口 嘘だろ? チョムスキーの本こんなの? 樋口 チョムスキーの本こんなあるんです 樋口 マジ? 樋口 これ僕言語学ルートに絞って読んでいるから 樋口 チョムスキーの政治系の本は持ってあります 樋口 別で持ってあるんだもん? … 深井 うんうん 樋口 そうだからなんか言語学科の学生がデモとか学生運動に参加したっていう話をすると その指導してた先生が政治なんかに気を取られないで、学業に専念しなさいっていうのに悟したみたいなエピソード 樋口 そういう感じなんだ 深井 書かれていて、だからやっぱり政治活動をするっていうのが 言語学者とのイメージはやっぱすごく当時っていうのが当時の感覚だったみたいなんですね 樋口 なるほど 深井 ちょもすきの思想をちょっとだけ頭出しすると この人は1965年にアメリカがベトナムを空白した時にそれを批判したっていうのでかなり有名になった 樋口 なるほど 深井 この人はそのまま空白の反対でもに加わって逮捕されました 樋口 えーあそこまで行ってんだ 樋口 そこまで行ってんだ 樋口 すごいね、ちょっとツイッターでクゲンテースとかそういう感じじゃないんですね 樋口 あ、じゃないですね、というかちょむすきは多分そういう生ぬるいサハチ式人に対してもて厳しい 樋口 えーあ、そうなんだ 樋口 はい、これちょっと後で詳しく話していきますけど 樋口 えー 樋口 めちゃくちゃ戦争とかを実理がないみたいな感じで批判しているサハチ式人を厳しく批判とかもしてますね 樋口 うーん 樋口 戦争自体がダメだろうっていうことを主張したりしてますね 大分枯れつな人ですね はい … 樋口 何かどっかでしてたと思うんですよね それで当時僕MITに行った時に なんかちょむすきあんなこと言っちゃってる っていうのが大学人生の でも本気で言ってないと思います 実際に彼のインタビューとかを読んでいくと やっぱり政治も言語学もどちらも自分の障害にわたって 取り組むべき問題であって その情熱は失ってないというようなことをやっぱり述べてるので でもね趣味だなんて言われて大学にしてそれはねそれしかやってないのに 樋口 平和先生から見てもあんなこと言っちゃったよってなってんのめっちゃ面白いですよね 深井 師匠だね 樋口 マズいってってなってね 深井 そうでしょうねだから今回の一番でっかい電話っていうのは なぜチョムスキーは言語学にも関心を持ったのか 樋口 あーそうか 政治活動にも関心を持ったんじゃなくて 言語学のほうがむしろサブなんだ 政治活動に関心を持つのはちょんすきの障害からして 割とコアにあるというか なん部分なんですけど 現話がじゃあなんでやったんだろうっていうのが ちょんすきの標然とか読むと不思議に思ったんですね なるほど 一応障害ここから辿っていくと 1928年12月7日に ペンシルバニア州で生まれているんですね で 2歳の誕生日の直前に 留意主義の実験校に入学した 2歳? 2歳の誕生日の直前 じゃあ1歳ってことだよね はい … ちょもすきって 7歳の頃にある人がちょもすきに対して コンプトン百貨時点っていう 100貨時点を指差して どれか一貫でも読み通しと感は あるって聞いたらしいんですよ そしたらちょもすきはちょうどね 全部のうち半分くらい読んだんだよねって 読んでるってこと? あ、じゃなくて多分頭から読み通したりしてたんじゃない ああ、なるほど で、真ん中くらいまで行ったっていう ことを7歳で言ってたらしい すごいね うん 百貨時点って読まないしな まあ、百貨時点読むか あ、じゃあへんだった そうだ、こいつの間学校人だった 辞書とか部屋だった時点とか読むものではありますけど 読み物じゃないですよ、普通 調べ物する時に使うもんだから 読まないですけど読んでたんだね 読んでたみたいですね でもなんかさ、その世代の人って結構 本に植えてて、家にあった100日時点4だみたいな話を聞くから、なんか天才エピソードの中であるあるなのかもしれないですね。 そうですね。あと、ちょむすきが若い頃に呼んでたのは、ディケンズ、ドストイフスキー、オースティン、エリオット。 いくつ? これはね、でも20歳より前だと思いますね、たぶん。 おー、だいぶ文学生年としても仕上がって感じあるな。 そうですね。有号、トルストイ、ツルゲーネフ、トウェインなどなど、リアリズム文学思考が感じられると。 なるほど。 … 樋口 そうなんだ 樋口 平野先生に指導共感として ジョムスキーの指導を受けたらどんだけやばかったかっていう話を聞きたいと思うんで 後で詳しく聞きましょう 樋口 貴重な一時資料が聞けそうで嬉しいですね 樋口 そうですね あとジョムスキーはね10代の頃アナキズムに系統して 10代後半で既に対応の文献を読んでたという記録とかもありますね 樋口 早くない 樋口 早い って普通もっとさー 税金払うのやだなーとかになってから 大人になってから系統するんだよ 早いよ10代は まあこの頃やっぱちょっと 今と政治状況とか社会状況が 違ってももちろんありますけどね 政治主人みたいなのあったもんね そうですね あとその共産主義社会主義の勢いも 今と違うから そうかそうか確かにソレンとかが VV言ってた頃だったら そうなるかも ということですね ということで政治にめちゃくちゃ 強く関心持ってたけど 言語学どこにもまだ出てきてない 今のとこ一切その様子ないね ですよね じゃあなんでチョンスキーは 言語学に関心を持ったのか おやに言われたから えー 正解ですね えー うそ あっ ず events しぇね ぼけたぼけた えー そうなの? はい うっそ 当ててしまった すばらしいです スションブウウウひ day ご了解ですか? いや違う違う えっ だって … 自分も ゲームボイアドバンス見てたからやっぱ 手元を見てたから ポケットモンスターですかね多分ね ファイヤーレットとかをやってたんでしょうね 帰がないね 育て替えが お父さんはなんかクラシックとか聞くんでしょ? 聞くよ で 楽器も自分であるんでしょ? で その楽界にせずって 多分 ちょっとでも影響 何か持って帰ってくれたなって思ったんでしょうね ゲンボヤドマス面白いなっていう影響を受けて帰りました お父さん悲しかったでしょうね 何も持ち帰れないっすね 僕は親から そうだよね でもちょっと好きだから 異様なんじゃない どっちかっていうと そうです 変でしょ そのヘブライゴの文献 親父が書いてるやつ読んで 笑面白いなーってならないでしょ ま、草塾だからね ま、そうね ちょっとムスキーが ちょっと俺、柔异の実験校にいれてくれなかったのが悪い 親のせい 笑 教育が悪かった うちの親の教育方針がカッスルんでした 笑 あんなに言うんだよな 柔异の実験校にいれて欲しかったな どこだったんですか?言ったのは 高立のスラム小学校 スラムみたいなところに放り込まれてね 知恵案が悪かった 知恵案が悪かったですね はぁ ちょっとやっぱ柔异でしたね われわれに必要だったの? 確かにな デューイの実験校に入ってたらな 二階前にそうデューイの実験校 入ってたら僕もたぶん今頃すごい 論文会さんでしょうね … 樋口 これ自然間に合っていきましょ 深井 絶対何今の話に 樋口 俺唯一覚えてる父親が開いてた 家でのパーティの思いですそれ 樋口 全然インタビューじゃない 八月元だけ覚えてて 樋口 さっきはらくさ すごないっていう 樋口 すごい 賢そうなこと さっきまで喋ってなかったって 樋口 びっくりした思いでおります 深井 すごいね 樋口 引いちゃうねそうね 樋口 感動しましたね やっぱり あれに育てられました僕ら 深井 反応め受けて 樋口 今に至りましたね 深井 思想的影響を強く受けたんですね 逆に思想が情勢されましたね完全に 樋口 でも何かコリモトさんと ちょむすき運営の差ではあるんですけど ちょっとベースが 樋口 そうだな 樋口 ちょっと似てるかもしれないね 樋口 審保的な知識人みたいな感じ っていう意味だね 樋口 乗りは一緒かもしれない 樋口 そうだね 樋口 リューイだけだな足りなかったの 樋口 リューイの実験校にさえ行かせてくれれば 樋口 あのそれだけが決まらん 樋口 リューイさすがに 樋口 珍しいねリューイの実験校 関係決定論じゃん 環境決定論じゃなくてね デューイの実験校さえあれば俺は人生違ったのに それがなかったからこうなってしまった 違うね それさえあれば全てが変わったはずなのに 違うと思いますね ただやっぱこれだけでは言語学興味持つには … 樋口 でも今そこ聞いただけでも 友達と企業しちゃいけない話だって思います 友達としてはキー合うんだけどね 共同創業者になった瞬間なんだこいつ トロイなってなってイライラするとか よくある話ですからね 深井 でもハリスが考えてることを チョムスキーが批判して チョムスキーは理論を作ったんだけど それが今この現代言語学の石税を 作ってると考えると 樋口 じゃあ必要なことだったのか も知れないですね 深井 必要なステップだったと 深井 僕は思うしそして何よりチョンスキーは言語学に興味を持った理由が 政治活動を数字で出会ったたまたま一人の教員だったっていうこのミラクル その結果が今の言語学なんだから 樋口 それはだいぶドラマだね 深井 ドラマだよねっていうことをちょっとね チョンスキーの反省を辿ったときに驚きました チョンスキーの勉強すればするほどこの人言語学やってくれてありがとうって いうのに僕でさえ成る 樋口 でもそうだよねこれさハリスが数学の先生だったら数学言ってた 樋口 チョンスキはそれこそ数理源枠がやりたいって言ってたりとか 数枠的な手法で初期の当時構造論 平台の方が有名だけど シンタクティックストランチャーとかは めっちゃ数式みたいなのが出てくるんですよね 例えばだからシグマが出てきたりとかね 深井 はいはいはい 数学っぽいね 樋口 そうそう … もう少し詳しく次回それも説明したいと思います ということで今回は政治活動家としての側面を軸にして なぜチョムスキーが言語学にも関心を持ったのかということを話してきました 次回は言語学者としてのチョムスキーの反省を Bメンとして見ていきたいと思います 樋口 意外ですね夜言語クラジオなのにそっちBメンになる 深井 Bメンですねチョムスキーにとっては趣味らしいんで 樋口 人しては凄すぎるけどな 深井 そうなんだよそこがやっぱり意味わかんないと思うので楽しみにしていただければと思います 樋口 今回見て面白かった方、それから俺はちょむすき以上に創塾だったよっていう人のお持ちの方とかが 樋口 食わるかな 樋口 ないないない 樋口 何してたんすか?2歳の 樋口 ミニカーが好きだよ 樋口 普通 樋口 早くもなければ遅くもない発達 樋口 4歳と5歳の時にミニカーが好き 樋口 楽しいですからね、ミニカー 樋口 っていう創塾エピソードがある方もぜひ履いていただければと思います 樋口 以上ありがとうございました 樋口 ありがとうございました 深澤さん うまく話せなくて悩むことってありません 深澤 よくあります 深澤 そんな悩みを抱える方にぴったりな方を描きました 深澤 ほう 深澤 タイトルは会話の0.2秒を言語訳する 会話のわずかな間にフォーカスした一冊です 深澤 ぜひ皆さん買ってください",
    "gist": "s",
    "en": 0.001,
+   "status": "ok"
+  },
+  "00a69ed19abe": {
+   "pod": "InnerFrench",
+   "lang": "fr",
+   "title": "E118 Les Français sont-ils grossophobes ?",
+   "url": "https://mcdn.podbean.com/mf/web/c9zhtw/E118_Les_Franc_ais_sont-ils_grossophobes__alcow.mp3",
+   "date": "2022-11-01",
+   "d": 2177,
+   "checked": "2026-12-30T15:03:47+00:00",
+   "asr": "small",
+   "pace": 162.3,
+   "rare": 0.0503,
+   "var": 0.8212,
+   "cl": null,
+   "speech_s": 2167.8,
+   "tokens": 5865,
+   "kw": [
+    [
+     "gros",
+     "phobie. Grosso, ça ressemble à l'adjectif gros et phobie, ça veut dire",
+     93,
+     101,
+     5.42,
+     39
+    ],
+    [
+     "personnes",
+     "une discrimination envers les personnes jugées grosses. Le mot grossophobie est arrivé en",
+     112,
+     120,
+     5.73,
+     29
+    ],
+    [
+     "femmes",
+     "femmes. Moi je ne suis pas une femme et je suis normaupondéré, autrement dit j'ai un IMC",
+     373,
+     381,
+     5.59,
+     29
+    ],
+    [
+     "français",
+     "Épisode 118, les Français sont-ils grossophobes ?",
+     3,
+     9,
+     5.78,
+     26
+    ],
+    [
+     "mince",
+     "minceur en France. Notre idéale de beauté féminin, c'est une femme mince, très mince,",
+     258,
+     265,
+     4.24,
+     13
+    ],
+    [
+     "nourriture",
+     "Eh bien parce que quand je préparais mon épisode sur les Français et la nourriture,",
+     232,
+     237,
+     4.62,
+     12
+    ],
+    [
+     "facteurs",
+     "échelle, il y a forcément des facteurs structurels derrière. Ces facteurs, vous les",
+     1139,
+     1145,
+     4.35,
+     12
+    ],
+    [
+     "autrement",
+     "femmes. Moi je ne suis pas une femme et je suis normaupondéré, autrement dit j'ai un IMC",
+     373,
+     381,
+     4.67,
+     9
+    ],
+    [
+     "obésité",
+     "L'obésité et le surpoids, ce sont deux catégories définies en fonction de l'IMC,",
+     304,
+     311,
+     3.64,
+     36
+    ],
+    [
+     "adjectif",
+     "phobie. Grosso, ça ressemble à l'adjectif gros et phobie, ça veut dire",
+     93,
+     101,
+     3.6,
+     7
+    ],
+    [
+     "sociologue",
+     "comprendre le problème j'ai lu deux livres, un d'une sociologue prof à la Sorbonne et un autre écrit",
+     387,
+     395,
+     3.67,
+     6
+    ],
+    [
+     "biologiques",
+     "des causes biologiques et sociales. Par exemple, des études ont découvert que certains gènes nous",
+     1231,
+     1239,
+     4.13,
+     5
+    ],
+    [
+     "obèse",
+     "en surpoids. Et s'il dépasse 30, vous êtes considéré obèse. Mais le surpoids n'a pas",
+     319,
+     329,
+     3.36,
+     16
+    ],
+    [
+     "surpoids",
+     "sont en surpoids. Donc si on les additionne, ça représente presque la moitié de la population.",
+     297,
+     305,
+     3.33,
+     14
+    ],
+    [
+     "minceur",
+     "minceur en France. Notre idéale de beauté féminin, c'est une femme mince, très mince,",
+     258,
+     265,
+     3.17,
+     8
+    ],
+    [
+     "prescrit",
+     "Ce médecin lui a prescrit un régime draconien, un régime drastique accompagné d'un",
+     1064,
+     1071,
+     3.5,
+     4
+    ],
+    [
+     "grossophobie",
+     "du jour la grossophobie. Si vous ne connaissez pas encore ce mot, on va essayer",
+     82,
+     88,
+     2.29,
+     20
+    ],
+    [
+     "corpulence",
+     "C'est une manière de donner un sens plus positif à la corpulence",
+     157,
+     162,
+     2.85,
+     13
+    ],
+    [
+     "imc",
+     "L'obésité et le surpoids, ce sont deux catégories définies en fonction de l'IMC,",
+     304,
+     311,
+     2.91,
+     6
+    ],
+    [
+     "hormonal",
+     "traitement hormonal. Mais ça n'a pas du tout fonctionné. Au contraire, Gabriel a commencé",
+     1070,
+     1077,
+     2.99,
+     3
+    ]
+   ],
+   "kx": [
+    [
+     "parce",
+     "Il faut faire attention parce qu'il a une connotation négative.",
+     140,
+     145,
+     5.73,
+     22
+    ],
+    [
+     "peut",
+     "retrouver toutes les informations et vous inscrire. Voilà, maintenant on peut attaquer notre sujet",
+     76,
+     83,
+     5.5,
+     22
+    ],
+    [
+     "poids",
+     "Hippocrates pensait déjà que l'excès de poids était dangereux pour la santé.",
+     616,
+     622,
+     4.9,
+     22
+    ],
+    [
+     "manger",
+     "cette parisienne qui peut manger des croissants sans grossir et boire du vin tous les jours,",
+     284,
+     290,
+     5.02,
+     18
+    ],
+    [
+     "perdre",
+     "Donc vous voyez, déjà, pendant l'Antiquité, on conseillait aux personnes grosses de perdre du poids.",
+     638,
+     645,
+     5.02,
+     15
+    ],
+    [
+     "devenu",
+     "Donc dès le Moyen-Âge, être gros est devenu immoral.",
+     680,
+     686,
+     5.06,
+     14
+    ],
+    [
+     "parents",
+     "À 16 ans, après sa première année de lycée, ses parents ont décidé de l'envoyer",
+     1058,
+     1064,
+     4.26,
+     9
+    ],
+    [
+     "idéal",
+     "plus que dans les autres pays européens par exemple. Et c'est un idéal qu'on exporte",
+     264,
+     272,
+     4.47,
+     8
+    ],
+    [
+     "considéré",
+     "l'indice de masse corporelle. Si votre IMC est entre 25 et 30, vous êtes médicalement considéré",
+     310,
+     320,
+     4.41,
+     8
+    ],
+    [
+     "beauté",
+     "minceur en France. Notre idéale de beauté féminin, c'est une femme mince, très mince,",
+     258,
+     265,
+     4.75,
+     7
+    ],
+    [
+     "industrielle",
+     "a été renforcée par la Révolution industrielle.",
+     689,
+     694,
+     4.4,
+     7
+    ],
+    [
+     "existe",
+     "cette femme mince et élégante qui n'existe qu'au cinéma et dans les magazines de mode,",
+     278,
+     285,
+     4.23,
+     7
+    ],
+    [
+     "négative",
+     "Il faut faire attention parce qu'il a une connotation négative.",
+     140,
+     145,
+     4.05,
+     5
+    ],
+    [
+     "croyances",
+     "comme la xénophobie. Ensuite, j'ai appris que moi aussi, sans le savoir, j'avais des croyances",
+     423,
+     431,
+     3.96,
+     5
+    ],
+    [
+     "mesurer",
+     "Oui, parce qu'avec la médecine moderne, on s'est mis à tout mesurer,",
+     796,
+     801,
+     4.19,
+     4
+    ],
+    [
+     "maigre",
+     "Donc au Moyen-Âge, il valait mieux être un peu trop gros qu'un peu trop maigre.",
+     551,
+     557,
+     3.85,
+     4
+    ],
+    [
+     "esthétique",
+     "Mais, c'était pas seulement une affaire de santé ou d'esthétique.",
+     644,
+     649,
+     4.17,
+     3
+    ],
+    [
+     "médias",
+     "C'est important de le préciser parce que les médias français ont tendance à mélanger",
+     337,
+     343,
+     4.1,
+     3
+    ],
+    [
+     "métabolisme",
+     "Ces gènes agissent soit sur notre métabolisme, soit sur notre comportement, ça explique",
+     1244,
+     1251,
+     3.42,
+     4
+    ],
+    [
+     "connotation",
+     "Il faut faire attention parce qu'il a une connotation négative.",
+     140,
+     145,
+     3.34,
+     4
+    ],
+    [
+     "nutella",
+     "manger du nutella s'il ne voulait pas devenir obèse. Alors à l'époque ça m'avait pas",
+     1735,
+     1742,
+     3.3,
+     4
+    ],
+    [
+     "aliments",
+     "nourriture de mauvaise qualité. Le fast-food, les aliments industriels, etc.",
+     1168,
+     1175,
+     3.57,
+     3
+    ],
+    [
+     "mise",
+     "la bourgeoisie s'est mise à faire l'apologie de la minceur.",
+     724,
+     729,
+     3.48,
+     3
+    ],
+    [
+     "légumes",
+     "des kilos de pâtes plutôt que des légumes bio, et pour le reste, tout est plus difficile",
+     1523,
+     1530,
+     3.42,
+     3
+    ],
+    [
+     "malbouffe",
+     "connaissez, on les retrouve dans la plupart des pays occidentaux, la malbouffe et la",
+     1144,
+     1150,
+     2.89,
+     3
+    ],
+    [
+     "défavorisées",
+     "défavorisées ou inactives, autrement dit, dont les parents n'ont pas de travail.",
+     1430,
+     1437,
+     2.76,
+     3
+    ],
+    [
+     "diététique",
+     "Il a donc inventé la diététique.",
+     621,
+     625,
+     2.96,
+     2
+    ],
+    [
+     "magasines",
+     "Dans les défilés de mode, les magasines féminins, etc., les femmes ont progressivement",
+     926,
+     933,
+     2.83,
+     2
+    ],
+    [
+     "discriminées",
+     "En France aujourd'hui, les personnes grosses sont discriminées dans quasiment toutes les",
+     442,
+     448,
+     2.68,
+     2
+    ],
+    [
+     "sédentarité",
+     "sédentarité. La malbouffe, ça vient du verbe bouffer, qui est une façon familière",
+     1149,
+     1156,
+     2.61,
+     2
+    ]
+   ],
+   "kxv": 2,
+   "roll_v": 1,
+   "tx": "Épisode 118, les Français sont-ils grossophobes ? Salut à toutes et à tous, c'est Hugo et je suis ravi de vous retrouver. J'espère que vous êtes en forme. Avant de commencer l'épisode, j'ai une petite annonce à faire. Cette semaine, on rouvre les inscriptions pour notre cours avancé. Raconte ton histoire. Si vous me comprenez facilement mais que vous avez plus de mal à comprendre les épisodes qui sont en duo avec Ingrid. Alors ce cours est fait pour vous. Vous allez améliorer rapidement votre compréhension orale en vous entraînant avec des conversations authentiques, des conversations que … avez écouté l'épisode sur la nourriture, vous savez qu'il y a un vrai culte de la minceur en France. Notre idéale de beauté féminin, c'est une femme mince, très mince, plus que dans les autres pays européens par exemple. Et c'est un idéal qu'on exporte dans le monde entier avec l'archétype de la parisienne. Oui, vous savez, la parisienne, cette femme mince et élégante qui n'existe qu'au cinéma et dans les magazines de mode, cette parisienne qui peut manger des croissants sans grossir et boire du vin tous les jours, sans devenir alcoolique. Mais la réalité, c'est que 17% des français sont … le signe qu'on était en bonne santé, surtout pour les hommes. Ça montrait aussi notre statut social. Oui parce que la nourriture était chère à cette époque, donc tout le monde n'avait pas les moyens d'être gros. Être gros, ça prouvait que vous aviez assez d'argent pour bien manger. En plus, ça permettait de mieux résister aux famines. Et puis déjà à cette époque, on associait la corpulence des hommes à la force. Enfin, tant qu'ils étaient capables de monter à cheval et de se battre. Au contraire, la minceur ou plutôt la maigreur, si on veut insister sur la connotation négative, la … par la révolution industrielle. Pour les femmes, c'était encore pire. La bourgeoisie a imposé l'idée que la grosseur était un signe de vulgarité. que les femmes grosses étaient vulgaires et débauchées. D'ailleurs, cette idée est encore présente dans notre langue aujourd'hui. En français, un gros mot, c'est un mot vulgaire. On dit aussi une grossièreté. Et on a l'adjectif grossier pour dire vulgaire. Bref, vous comprenez maintenant comment la révolution industrielle a renforcé cette association entre grosseur et immoralité. Mais c'est pas tout. En plus d'être immoral, être gros est aussi … que vous mangez trop et que vous ne faites pas de sport. En France, la Ligue contre l'obésité a fait un sondage en 2020 pour connaître l'opinion des Français sur la question, Et 67%, les deux tiers des Sondés, ont répondu que perdre du poids est d'abord une question de volonté. Moi aussi, je croyais ça, jusqu'à ce que je lise « On ne naît pas grosses » de Gabriel Dédier. Dans son livre, Gabriel Dédier raconte son histoire. Elle raconte comment elle est devenue obèse et les conséquences que cela a eues sur sa vie. Quand elle était enfant, elle était un peu forte parce qu'elle était très … des études ont découvert que certains gènes nous nous prédisposent à l'obésité, d'autrement dit que l'obésité peut avoir des causes génétiques. Ces gènes agissent soit sur notre métabolisme, soit sur notre comportement, ça explique pourquoi deux personnes qui ont exactement le même régime alimentaire et le même style de vie peuvent avoir des corpulences totalement différentes. On en est tous plus ou moins conscients, on a tous des amis qui font des régimes draconiens mais qui n'arrivent pas à perdre de poids, alors que d'autres peuvent manger tout ce qu'ils veulent sans prendre un gramme. … généralement dans les petites villes ou à la campagne. C'est pour ça que quand on regarde une carte de l'obésité en France, on voit que les régions les plus touchées sont les régions les plus pauvres économiquement, principalement le Nord et l'Est. Par exemple, le taux d'obésité est de 22% dans le Nord contre 17% au niveau national. Maintenant, la vraie question, c'est de savoir pourquoi la pauvreté favorise l'obésité. Si l'obésité était seulement une question de facteur biologique, il n'y aurait pas de telle différence entre les familles défavorisées et les familles aisées. Le taux … du poids et que c'était entièrement de sa faute si elle était obèse. Ca, malheureusement, c'est un schéma classique des parents qui créent des troubles de l'alimentation chez leurs enfants, souvent parce qu'ils ont eux-mêmes une relation compliquée avec la nourriture. Je vais citer un autre sociologue français, Thibault de Saint-Paul. Les parents responsabilisent les enfants dans leur rapport au corps et s'ils échouent, sont culpabilisés. Moi c'est quelque chose que j'ai pu observer aussi dans ma famille. Je me souviens que quand mon petit frère avait environ 12 ans, il a commencé à … la corpulence ne correspond pas à cette idéale de beauté, tout est plus compliqué. Trouver un travail, avoir un salaire correct et même se faire soigner. Ça aussi, ça m'a beaucoup surpris. La grossophobie dans le milieu médical. Quand j'ai lu le livre de Gabriel Dédier, j'ai été vraiment choqué de voir la façon dont certains médecin l'a traité. À quel point ils étaient méprisants avec elle. Être méprisant, ça signifie être arrogant et irrespectueux. Montrez à quelqu'un qu'on pense lui être supérieur. C'est horrible parce que quand on va chez le médecin, c'est parce qu'on se sent mal et … et sociaux jouent un rôle déterminant. Voilà, je suis pas sûr d'avoir complètement répondu à la question, j'ai pas réussi à trouver d'études sérieuses qui compare la grossophobie au niveau international, j'ai l'impression qu'elle est plus présente chez nous que dans d'autres pays, mais peut-être que je me trompe, dites-moi dans les commentaires de l'épisode s'il y a beaucoup de grossophobie chez vous, comme ça on aura quelques éléments de réponse. Dans tous les cas, merci pour votre attention et je vous retrouve dans deux semaines avec Ingrid pour parler de télétravail. A bientôt !",
+   "gist": "s",
+   "status": "ok"
+  },
+  "75226d3e53e6": {
+   "pod": "Le français avec Fluidité débutants",
+   "lang": "fr",
+   "title": "Jeanne d'Arc - Débutants de zéro - A1 - A2",
+   "url": "https://audio.ausha.co/ZMN26F9K7apn.mp3?t=1795621059",
+   "date": "2024-12-28",
+   "d": 310,
+   "checked": "2026-12-30T15:07:25+00:00",
+   "asr": "small",
+   "pace": 140.6,
+   "rare": 0.0303,
+   "var": 0.8129,
+   "cl": null,
+   "speech_s": 309.9,
+   "tokens": 726,
+   "kw": [
+    [
+     "aider",
+     "que c'était des saints qui lui parlaient et qui lui demandaient d'aider la France",
+     47,
+     53,
+     5.09,
+     6
+    ],
+    [
+     "ans",
+     "sa vie. Quand Jeanne avait 13 ans, elle a commencé à entendre des voix. Elle disait",
+     40,
+     48,
+     5.36,
+     5
+    ],
+    [
+     "pays",
+     "sa vie très courte mais incroyable et ce qu'elle a fait pour le pays.",
+     6,
+     12,
+     5.79,
+     4
+    ],
+    [
+     "pensait",
+     "la France, y compris Paris. Jeanne était très croyante. Elle priait beaucoup et pensait",
+     63,
+     71,
+     5.08,
+     4
+    ],
+    [
+     "libérer",
+     "devenir roi et libérer la France des Anglais. Mais au début, personne ne l'a croyé. On",
+     76,
+     85,
+     4.22,
+     4
+    ],
+    [
+     "appelle",
+     "Bonjour, je m'appelle Fabien et bienvenue dans le podcast Fluidité pour débutants",
+     11,
+     17,
+     4.75,
+     3
+    ],
+    [
+     "incroyable",
+     "sa vie très courte mais incroyable et ce qu'elle a fait pour le pays.",
+     6,
+     12,
+     4.72,
+     3
+    ],
+    [
+     "rencontrer",
+     "voir un capitaine pour lui demander de l'aider à rencontrer Charles VII, qui se cachait",
+     92,
+     99,
+     4.79,
+     2
+    ],
+    [
+     "vii",
+     "que Dieu lui avait donné une mission, aider Charles VII, l'héritier du Trône, à",
+     70,
+     77,
+     4.04,
+     5
+    ],
+    [
+     "brûlait",
+     "du démon. Et à cette époque, on brûlait les sorcières. Le 30 mai 1431, Jeanne a été",
+     242,
+     251,
+     4.1,
+     2
+    ],
+    [
+     "alliée",
+     "jugée par des membres de l'Église alliée des Anglais. On l'a accusé dérésie, c'est-à-dire",
+     216,
+     224,
+     4.03,
+     2
+    ],
+    [
+     "héroïne",
+     "Grâce à cette victoire, Jan est devenu une héroïne.",
+     152,
+     158,
+     3.98,
+     2
+    ],
+    [
+     "podcast",
+     "Bonjour, je m'appelle Fabien et bienvenue dans le podcast Fluidité pour débutants",
+     11,
+     17,
+     3.57,
+     2
+    ]
+   ],
+   "kx": [
+    [
+     "devenu",
+     "Grâce à cette victoire, Jan est devenu une héroïne.",
+     152,
+     158,
+     5.06,
+     4
+    ],
+    [
+     "hommes",
+     "et Jan a insisté. Finalement, il lui a donné une escorte de six hommes pour l'accompagner.",
+     105,
+     113,
+     5.71,
+     3
+    ],
+    [
+     "partie",
+     "cent ans contre l'Angleterre. Les Anglais contrôlaient une grande partie du nord de",
+     58,
+     64,
+     5.7,
+     3
+    ],
+    [
+     "ville",
+     "à Chinnon, une ville à 500 km de chez elle. Le capitaine ne l'a croyé pas,",
+     98,
+     106,
+     5.66,
+     3
+    ],
+    [
+     "aller",
+     "Après cette victoire, Jan a convaincu Charles VII d'aller à Reims, une ville importante,",
+     164,
+     172,
+     5.61,
+     3
+    ],
+    [
+     "roi",
+     "devenir roi et libérer la France des Anglais. Mais au début, personne ne l'a croyé. On",
+     76,
+     85,
+     5.18,
+     3
+    ],
+    [
+     "capitaine",
+     "voir un capitaine pour lui demander de l'aider à rencontrer Charles VII, qui se cachait",
+     92,
+     99,
+     4.78,
+     2
+    ],
+    [
+     "célèbre",
+     "Qui était Jeanne d'Arc ? Pourquoi elle est célèbre en France ? Je vais vous raconter",
+     0,
+     7,
+     4.74,
+     2
+    ],
+    [
+     "bataille",
+     "une ville occupée par les Anglais. La bataille a duré 9 jours et les Anglais ont perdu.",
+     139,
+     147,
+     4.7,
+     2
+    ],
+    [
+     "convaincre",
+     "partie rencontrer Charles VII et elle a réussi à le convaincre de lui faire confiance.",
+     125,
+     131,
+     4.5,
+     2
+    ],
+    [
+     "raconte",
+     "Aujourd'hui, on peut visiter sa maison à Don Rémi, il y a un petit musée qui raconte",
+     34,
+     41,
+     4.46,
+     2
+    ],
+    [
+     "diriger",
+     "masculins. Elle pensait que ça l'aiderait à mieux diriger ses hommes. Et elle est",
+     119,
+     126,
+     4.29,
+     2
+    ],
+    [
+     "vêtements",
+     "Avant de partir, Jan s'est coupé les cheveux comme les garçons et elle a mis des vêtements",
+     112,
+     120,
+     3.98,
+     2
+    ],
+    [
+     "née",
+     "Jeanne d'Arc est née en 1412 dans un petit village qui s'appelle Don Rémi dans",
+     20,
+     28,
+     3.95,
+     2
+    ],
+    [
+     "masculins",
+     "masculins. Elle pensait que ça l'aiderait à mieux diriger ses hommes. Et elle est",
+     119,
+     126,
+     4.18,
+     1
+    ],
+    [
+     "condamnation",
+     "plus tard, après sa mort, en 1456, l'Église a annulé sa condamnation. Jeanne est devenue",
+     265,
+     275,
+     4.16,
+     1
+    ],
+    [
+     "prouvé",
+     "Jeanne d'Arc a prouvé que, même jeune, on peut accomplir des choses incroyables avec",
+     286,
+     293,
+     4.12,
+     1
+    ],
+    [
+     "like",
+     "mettez un like et 5 étoiles sur les plateformes de podcast pour me soutenir.",
+     304,
+     309,
+     4.1,
+     1
+    ],
+    [
+     "abonnez",
+     "Et merci d'avoir écouté cet épisode, si vous l'avez aimé, abonnez-vous et",
+     299,
+     305,
+     3.48,
+     1
+    ],
+    [
+     "cheveux",
+     "Avant de partir, Jan s'est coupé les cheveux comme les garçons et elle a mis des vêtements",
+     112,
+     120,
+     3.48,
+     1
+    ],
+    [
+     "invincible",
+     "C'était incroyable parce que tout le monde pensait que les Anglais étaient invincible.",
+     146,
+     153,
+     3.43,
+     1
+    ],
+    [
+     "bûcher",
+     "condamné à mort. A 19 ans, elle a été brûlée vive sur un bûcher en place publique",
+     250,
+     258,
+     3.38,
+     1
+    ],
+    [
+     "chassant",
+     "en chassant les Anglais du pays. A cette époque, la France était en pleine guerre de",
+     52,
+     59,
+     2.93,
+     1
+    ],
+    [
+     "sacré",
+     "pour y être sacré-roi. Le 17 juillet 1429, Charles VII est donc devenu roi de France.",
+     171,
+     180,
+     2.74,
+     1
+    ]
+   ],
+   "kxv": 2,
+   "roll_v": 1,
+   "tx": "Qui était Jeanne d'Arc ? Pourquoi elle est célèbre en France ? Je vais vous raconter sa vie très courte mais incroyable et ce qu'elle a fait pour le pays. Bonjour, je m'appelle Fabien et bienvenue dans le podcast Fluidité pour débutants où je vous parle également de biographies de personnalités francophones. Jeanne d'Arc est née en 1412 dans un petit village qui s'appelle Don Rémi dans le département des Vosges. Elle est née en janvier, mais on ne connait pas la date exacte. Aujourd'hui, on peut visiter sa maison à Don Rémi, il y a un petit musée qui raconte sa vie. Quand Jeanne avait 13 ans, elle a commencé à entendre des voix. Elle disait que c'était des saints qui lui parlaient et qui lui demandaient d'aider la France en chassant les Anglais du pays. A cette époque, la France était en pleine guerre de cent ans contre l'Angleterre. Les Anglais contrôlaient une grande partie du nord de la France, y compris Paris. Jeanne était très croyante. Elle priait beaucoup et pensait que Dieu lui avait donné une mission, aider Charles VII, l'héritier du Trône, à devenir roi et libérer la France des Anglais. Mais au début, personne ne l'a croyé. On pensait qu'elle était folle. A 17 ans, Jian a décidé d'agir. En 1429, elle est allée voir un capitaine pour lui demander de l'aider à rencontrer Charles VII, qui se cachait à Chinnon, une ville à 500 km de chez elle. Le capitaine ne l'a croyé pas, et Jan a insisté. Finalement, il lui a donné une escorte de six hommes pour l'accompagner. Avant de partir, Jan s'est coupé les cheveux comme les garçons et elle a mis des vêtements masculins. Elle pensait que ça l'aiderait à mieux diriger ses hommes. Et elle est partie rencontrer Charles VII et elle a réussi à le convaincre de lui faire confiance. En avril 1429, Jan a dirigé une armée de milliers de soldats pour libérer Orléans, une ville occupée par les Anglais. La bataille a duré 9 jours et les Anglais ont perdu. C'était incroyable parce que tout le monde pensait que les Anglais étaient invincible. Grâce à cette victoire, Jan est devenu une héroïne. On l'a appelé la picelle d'Orléans, ce qui veut dire la jeune fille vierge d'Orléans. Après cette victoire, Jan a convaincu Charles VII d'aller à Reims, une ville importante, pour y être sacré-roi. Le 17 juillet 1429, Charles VII est donc devenu roi de France. Jeanne avait accompli une partie de sa mission, mais elle voulait continuer à libérer la France. Malheureusement, elle a échoué en essayant de libérer Paris. Elle a été blessée pendant la bataille. Ensuite, elle a continué à combattre, mais elle a été capturée à compagnie par des alliés des Anglais. En novembre 1430, Jeanne a été vendue aux Anglais. Ils l'ont emmené à Rouen dans le nord de la France. Là-bas, elle a été jugée par des membres de l'Église alliée des Anglais. On l'a accusé dérésie, c'est-à-dire de ne pas avoir respecté les règles de l'Église. On lui a reproché de porter des vêtements d'hommes, d'avoir quitté sa famille sans l'accord de ses parents, et d'obéir à Dieu au lieu de l'Église. On l'a considéré comme une sorcière qui entendait des voix du démon. Et à cette époque, on brûlait les sorcières. Le 30 mai 1431, Jeanne a été condamné à mort. A 19 ans, elle a été brûlée vive sur un bûcher en place publique à Rouen. C'est une fin très triste pour quelqu'un qui voulait aider son pays. Mais des années plus tard, après sa mort, en 1456, l'Église a annulé sa condamnation. Jeanne est devenue un symbole national. Aujourd'hui, on se souvient d'elle comme une héroïne. Tous les ans en mai, on célèbre sa fête avec des défilés à Paris et à Orléans. Jeanne d'Arc a prouvé que, même jeune, on peut accomplir des choses incroyables avec du courage. Elle a inspiré les Français et elle a aidé son pays dans une période très difficile. Et merci d'avoir écouté cet épisode, si vous l'avez aimé, abonnez-vous et mettez un like et 5 étoiles sur les plateformes de podcast pour me soutenir. A bientôt !",
+   "gist": "w",
+   "status": "ok"
+  },
+  "816191c618b3": {
+   "pod": "LanguaTalk Slow French",
+   "lang": "fr",
+   "title": "Le Familistère de Guise - utopie sociale ouvrière",
+   "url": "https://anchor.fm/s/e1ba1904/podcast/play/125189742/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-4%2F2c518ee5-27ff-b84d-5c02-095527832942.mp3",
+   "date": "2026-09-04",
+   "d": 1648,
+   "checked": "2026-12-30T15:07:54+00:00",
+   "asr": "small",
+   "pace": 151.9,
+   "rare": 0.0472,
+   "var": 0.782,
+   "cl": null,
+   "speech_s": 1631.9,
+   "tokens": 4131,
+   "kw": [
+    [
+     "peut",
+     "Tu peux peut-être lire un livre ou cuisiner un truc facile.",
+     56,
+     61,
+     5.5,
+     27
+    ],
+    [
+     "idées",
+     "Tu aurais des idées d'activité ?",
+     54,
+     57,
+     5.38,
+     27
+    ],
+    [
+     "grandes",
+     "ont été appliqués, utilisés en vrai dans son famille ministère. Les grandes idées importantes",
+     573,
+     580,
+     5.79,
+     24
+    ],
+    [
+     "beaucoup",
+     "Mais beaucoup d'entre vous m'ont aussi dit que vous vous sentez toujours mal, quand il s'agit d'en parler en fait.",
+     7,
+     12,
+     5.75,
+     24
+    ],
+    [
+     "usine",
+     "Donc avec des gens qui travaillaient dans une usine.",
+     189,
+     193,
+     4.6,
+     17
+    ],
+    [
+     "construit",
+     "allons voir vraiment comment le FAMILISTER était construit, ce qu'il y avait dedans et dans une",
+     209,
+     217,
+     4.69,
+     9
+    ],
+    [
+     "riche",
+     "d'une famille modeste. Modeste, ça veut dire une famille qui n'était pas pauvre, mais qui n'était pas riche,",
+     242,
+     249,
+     4.77,
+     8
+    ],
+    [
+     "conditions",
+     "tout ça, c'est dans les années 1840. Les années 1840, c'est des conditions de vie pour les ouvriers",
+     509,
+     518,
+     4.65,
+     8
+    ],
+    [
+     "ouvriers",
+     "voyager pour aller voir différents maîtres ouvriers, donc des gens qui avaient un travail,",
+     317,
+     324,
+     4.1,
+     32
+    ],
+    [
+     "bourgeois",
+     "beaucoup d'argent, beaucoup de richesse parce que les bourgeois exploitaient le",
+     357,
+     363,
+     4.16,
+     8
+    ],
+    [
+     "fonctionné",
+     "utopie sociale qui a été appliquée, mise en place et qui a fonctionné. Malheureusement,",
+     1247,
+     1255,
+     4.18,
+     7
+    ],
+    [
+     "confort",
+     "usine devaient avoir un confort matériel physique. Donc les conditions de travail",
+     870,
+     878,
+     4.18,
+     5
+    ],
+    [
+     "prolétariat",
+     "années là, donc entre ces 17 ans et ces 19 ans, il a vraiment vu la pauvreté et la misère du prolétariat,",
+     336,
+     346,
+     3.37,
+     8
+    ],
+    [
+     "utopie",
+     "Donc, le Familistère, pour résumer, c'est une utopie sociale.",
+     166,
+     173,
+     3.58,
+     4
+    ],
+    [
+     "podcast",
+     "Salut tout le monde, de votre feedback, je sais que l'entraînement de ce podcast t'amène à votre compétition et je suis très heureux de ça.",
+     0,
+     8,
+     3.57,
+     3
+    ],
+    [
+     "compétitives",
+     "poils ont été moins compétitives avec la concurrence mondiale. Et donc toute",
+     1312,
+     1319,
+     3.59,
+     2
+    ],
+    [
+     "hygiénistes",
+     "les principes hygiénistes. À l'époque, au 19e siècle, on commence à vraiment comprendre la médecine,",
+     718,
+     726,
+     2.55,
+     4
+    ],
+    [
+     "redistribuer",
+     "redistribuer, sont redonnées aux ouvriers eux-mêmes et réinvestis. Réinvestis dans les choses partagées,",
+     702,
+     711,
+     2.94,
+     3
+    ],
+    [
+     "réinvestis",
+     "redistribuer, sont redonnées aux ouvriers eux-mêmes et réinvestis. Réinvestis dans les choses partagées,",
+     702,
+     711,
+     2.89,
+     3
+    ],
+    [
+     "trial",
+     "you can take advantage of a 7 day free trial",
+     74,
+     78,
+     2.93,
+     2
+    ]
+   ],
+   "kx": [
+    [
+     "aller",
+     "Je n'ai pas eu le temps d'aller le visiter,",
+     152,
+     156,
+     5.61,
+     18
+    ],
+    [
+     "sociale",
+     "Donc, le Familistère, pour résumer, c'est une utopie sociale.",
+     166,
+     173,
+     5.04,
+     18
+    ],
+    [
+     "époque",
+     "l'école, pas très longtemps parce qu'à l'époque l'école n'était pas obligatoire et donc il n'est",
+     274,
+     283,
+     5.23,
+     16
+    ],
+    [
+     "vraiment",
+     "allons voir vraiment comment le FAMILISTER était construit, ce qu'il y avait dedans et dans une",
+     209,
+     217,
+     5.8,
+     14
+    ],
+    [
+     "devenu",
+     "a posé un brevet, c'est un patent et grâce à ça il est devenu très riche, son invention a eu",
+     427,
+     437,
+     5.06,
+     14
+    ],
+    [
+     "école",
+     "l'école, pas très longtemps parce qu'à l'époque l'école n'était pas obligatoire et donc il n'est",
+     274,
+     283,
+     5.29,
+     13
+    ],
+    [
+     "fallait",
+     "Et qu'il fallait donner des équivalents de la richesse aux prolétariens parce que le prolétariat",
+     603,
+     611,
+     4.43,
+     8
+    ],
+    [
+     "poils",
+     "M. Godin a commencé à fabriquer des poils. Poil c'est l'ancêtre du chauffage, donc c'était",
+     389,
+     399,
+     4.23,
+     8
+    ],
+    [
+     "intéressant",
+     "et j'ai trouvé ça très intéressant.",
+     159,
+     163,
+     4.76,
+     7
+    ],
+    [
+     "visiter",
+     "Je n'ai pas eu le temps d'aller le visiter,",
+     152,
+     156,
+     4.37,
+     7
+    ],
+    [
+     "you",
+     "If you would like to try it and you sign up via the website,",
+     70,
+     75,
+     4.67,
+     6
+    ],
+    [
+     "piscine",
+     "une piscine. Donc avec cette idée en fait que les ouvriers qui travaillaient dans son",
+     863,
+     871,
+     4.41,
+     6
+    ],
+    [
+     "fonte",
+     "M. Godin a ouvert un atelier de poils en fonte. La fonte en anglais c'est cast iron. Donc les",
+     405,
+     415,
+     3.84,
+     5
+    ],
+    [
+     "actionnaires",
+     "où les ouvriers étaient aussi des actionnaires, ce chair-holders, et ça c'était au Texas,",
+     547,
+     555,
+     3.74,
+     5
+    ],
+    [
+     "panneau",
+     "j'ai vu un panneau qui disait « FAMILISTÈRE DE GUISES ».",
+     140,
+     147,
+     4.15,
+     4
+    ],
+    [
+     "this",
+     "Okay, we are now at the end of this episode. I was a little bit long, so I'm gonna do a quick summary in normal",
+     1400,
+     1406,
+     4.15,
+     4
+    ],
+    [
+     "xixe",
+     "qui a été faite au XIXe siècle, donc dans les années 1850.",
+     179,
+     186,
+     4.11,
+     4
+    ],
+    [
+     "harmonie",
+     "de trouver une harmonie collective. Par exemple, dans une usine, il y a bien sûr les ouvriers,",
+     635,
+     644,
+     4.05,
+     4
+    ],
+    [
+     "iron",
+     "M. Godin a ouvert un atelier de poils en fonte. La fonte en anglais c'est cast iron. Donc les",
+     405,
+     415,
+     3.59,
+     2
+    ],
+    [
+     "vacances",
+     "nous sommes en fin août et je viens de rentrer de mes vacances.",
+     101,
+     107,
+     3.55,
+     2
+    ],
+    [
+     "mise",
+     "utopie sociale qui a été appliquée, mise en place et qui a fonctionné. Malheureusement,",
+     1247,
+     1255,
+     3.48,
+     2
+    ],
+    [
+     "précurseur",
+     "droit de vote seulement en 1944. Donc c'était vraiment un précurseur, il était en avance, il était un",
+     766,
+     777,
+     3.46,
+     2
+    ],
+    [
+     "pleut",
+     "Salut ! Oui, ça va, mais il pleut et je m'en demi.",
+     49,
+     55,
+     3.43,
+     2
+    ],
+    [
+     "19e",
+     "les principes hygiénistes. À l'époque, au 19e siècle, on commence à vraiment comprendre la médecine,",
+     718,
+     726,
+     3.27,
+     2
+    ],
+    [
+     "workshop",
+     "de atelier en atelier sur workshop to workshop pour apprendre différentes techniques. Pendant ces deux",
+     330,
+     337,
+     2.92,
+     2
+    ],
+    [
+     "feedback",
+     "Salut tout le monde, de votre feedback, je sais que l'entraînement de ce podcast t'amène à votre compétition et je suis très heureux de ça.",
+     0,
+     8,
+     2.89,
+     2
+    ],
+    [
+     "désindustrialisation",
+     "ouvriers qui sont devenus des bourgeois et avec aussi la désindustrialisation, donc en France dans",
+     1286,
+     1297,
+     2.65,
+     2
+    ],
+    [
+     "rooms",
+     "the rooms, étaient très hautes sous plafond, lots of rooms under the ceiling. Et ça aussi,",
+     1092,
+     1099,
+     2.56,
+     2
+    ],
+    [
+     "intrigué",
+     "Et le nom m'a beaucoup intrigué « FAMILISTÈRE »",
+     146,
+     151,
+     2.44,
+     2
+    ],
+    [
+     "émanciper",
+     "émanciper la classe ouvrière, de leur donner accès à des meilleures conditions de vie et à la bourgeoisie, en fait.",
+     1062,
+     1070,
+     2.99,
+     1
+    ]
+   ],
+   "kxv": 2,
+   "roll_v": 1,
+   "tx": "Salut tout le monde, de votre feedback, je sais que l'entraînement de ce podcast t'amène à votre compétition et je suis très heureux de ça. Mais beaucoup d'entre vous m'ont aussi dit que vous vous sentez toujours mal, quand il s'agit d'en parler en fait. Et j'ai compris que l'entraînement français et le produire sont deux très différents choses. C'est pourquoi j'ai toujours recommandé Langua à mes étudiants. C'est comme avoir un partenaire français qui est disponible quand vous voulez. Et il est généralement comme en parlant à une vraie personne. Après chaque conversation, vous pouvez obtenir … Et donc, j'ai voulu vous le présenter aujourd'hui. Donc, le Familistère, pour résumer, c'est une utopie sociale. Donc, c'est la création d'un monde un peu utopique qui n'existait pas dans la société, qui a été faite au XIXe siècle, donc dans les années 1850. Et c'était une utopie sociale dans le monde ouvrier. Donc avec des gens qui travaillaient dans une usine. donc dans cet épisode je vais vous parler de l'homme, la personne qui est derrière ce concept, cette idée utopique et idéaliste. Donc je vais vous présenter qui était cet homme et ensuite nous allons voir vraiment comment le … ces 17 ans et ces 19 ans, il a vraiment vu la pauvreté et la misère du prolétariat, donc les gens qui travaillent dans les classes sociales les plus basses et il a vu aussi la différence entre le prolétariat et les classes bourgeoises qui gardaient beaucoup beaucoup d'argent, beaucoup de richesse parce que les bourgeois exploitaient le prolétariat. Et quand il est rentré de son tour de France, il s'est promis de changer les choses. Il s'est promis que s'il lui, il devenait riche, s'il lui, il réussissait à devenir bourgeois, et bien il ferait un gros travail pour changer la réalité, changer … de changer les choses à son échelle, you know, to his own scale. Donc d'abord il a investi de l'argent dans une tentative, une expérience au Texas, très intéressant, ou une première tentative de Falonster, donc d'une société où où les ouvriers étaient aussi des actionnaires, ce chair-holders, et ça c'était au Texas, mais cette aventure du Texas a été un échec, it failed, et M. Godin a perdu beaucoup d'argent dans cette histoire. Mais donc il avait des idées très importantes, je vais vous faire la liste et on va voir après comment elles ont été mises en place, comment elles ont été … sont redonnées aux ouvriers eux-mêmes et réinvestis. Réinvestis dans les choses partagées, les choses en commun. Par exemple l'éducation, la santé, la culture. D'autres principes étaient les principes hygiénistes. À l'époque, au 19e siècle, on commence à vraiment comprendre la médecine, à comprendre le principe des infections, le principe de la stérilisation qu'il faut nettoyer les choses, il faut stériliser les choses et donc il y a des grandes idées hygiénistes et ça donc il est aussi très imprégné de ses idées, il adopte ses idées hygiénistes. Il a aussi des grandes idées … y avait bien sûr les ouvriers, mais aussi leurs femmes ou leurs époux, les enfants, donc c'est des familles qui habitaient dans ces logements. Et le fan-milistère a été construit entre 1856 et 1883 pendant plusieurs années. Et vraiment les principes clés à l'intérieur, c'était avoir un confort physique et matériel, une harmonie sociale, donc de vivre bien tous ensemble, et la coopération entre les gens, la solidarité. Et bien tout ça, ça se traduit ensuite concrètement, donc les ouvriers sont des actionnaires, sont de la coopérative, donc ils participent à l'usine, pas seulement avec leur … importance donnée aux enfants, grande importance donnée au confort donc les logements, les habitations pour l'époque étaient très très luxueuses pour quelqu'un qui était ouvrier. Il y avait des grandes fenêtres pour avoir beaucoup de lumière, il y avait un grand volume donc les pièces, the rooms, étaient très hautes sous plafond, lots of rooms under the ceiling. Et ça aussi, à l'époque c'était incroyable pour les ouvriers. Il y avait deux pièces, donc une pièce pour dormir, une pièce pour cuisiner et vivre. Tout ça à l'époque, il faut imaginer que au XIXe siècle pour des ouvriers, … vraiment la seule expérience utopie sociale qui a été appliquée, mise en place et qui a fonctionné. Malheureusement, elle a arrêté de fonctionner parce que les ouvriers sont devenus des bourgeois et ils ont eu accès à tous les privilèges de la bourgeoisie et ils ont arrêté de contribuer, de participer à la coopérative et à tous les grandes idées de monsieur Godin. Donc toute cette expérience du familles listaires a fonctionné pendant 100 ans, donc pendant quand même un siècle. Mais avec les ouvriers qui sont devenus des bourgeois et avec aussi la désindustrialisation, donc en France dans … au monde qui est la réalisation concrète d'une utopie sociale pour dans le monde ouvrier qui a été pensée et mis en place par un monsieur, qui s'appelle Monsieur Godin, qui était à la tête d'une entreprise de poêle en fonte et qui est devenue très riche, qui a amassé une grande fortune, mais qui s'était promis dans sa jeunesse si un jour lui-même devenait riche de ne pas contribuer à ces classes sociales qui étaient en lutte et donc avec une branjoisie qui écrase le prolétariat, mais il s'était promis au contraire de lutter contre ça et de redistribuer les richesses et d'essayer … aussi unique et improbable que le Feministère de Guise. Bonne journée à vous ! Salut ! Check out languagetalk.com to meet a tutor for a 30 minutes trial session. You can also re-listen to this episode whilst reading an interactive transcript at languagetalk.com slash FrenchPod. Try noting down some vocab as well as working on your pronunciation by copying what I say. If you liked this episode, please consider subscribing, sharing the podcast with a friend or leaving a rating in your podcast app. This will help us grow, nous permettront de produire nos épisodes. Merci et à la prochaine !",
+   "gist": "s",
+   "status": "ok"
+  },
+  "17ba49baa05f": {
+   "pod": "One Thing In A French Day",
+   "lang": "fr",
+   "title": "Coiffure, sport et expérience : un jeudi matin à 9h | Real French Conversations (B1–C1)",
+   "url": "https://mcdn.podbean.com/mf/web/87rner5g69jrz8wy/onething-2680_coiffure_12268jlsh.mp3",
+   "date": "2026-12-03",
+   "d": 571,
+   "checked": "2026-12-30T15:10:23+00:00",
+   "asr": "small",
+   "pace": 172.2,
+   "rare": 0.0569,
+   "var": 0.8475,
+   "cl": null,
+   "speech_s": 563.4,
+   "tokens": 1617,
+   "kw": [
+    [
+     "pourrez",
+     "Vous pourrez découvrir tout ce qu'il y a à découvrir sur le podcast sur onethinginofrenchday.com.",
+     73,
+     80,
+     5.5,
+     9
+    ],
+    [
+     "femme",
+     "l'air assez impatients et en même temps impressionnés. Une jeune femme m'a tendu",
+     170,
+     175,
+     5.59,
+     8
+    ],
+    [
+     "beaucoup",
+     "Un devin m'a dit sous-titré « Voyages en Asie ». Ça me plaît beaucoup et puis j'arrive",
+     22,
+     30,
+     5.75,
+     7
+    ],
+    [
+     "parlé",
+     "Michaela m'a parlé de cette école de coiffure,",
+     84,
+     88,
+     5.52,
+     7
+    ],
+    [
+     "aimait",
+     "dans des livres. Ensuite, elle m'a un peu parlé du sport qu'elle aimait beaucoup mais ne pouvait",
+     329,
+     335,
+     4.65,
+     5
+    ],
+    [
+     "chapitre",
+     "au chapitre 15 qui commence ainsi.",
+     29,
+     32,
+     4.56,
+     5
+    ],
+    [
+     "contente",
+     "Son ami Loan y avait été et était super contente de sa coupe.",
+     93,
+     99,
+     4.74,
+     4
+    ],
+    [
+     "phrase",
+     "J'ai beaucoup aimé la construction de cette phrase qui commence ainsi. En dansant avec lui,",
+     466,
+     475,
+     4.65,
+     4
+    ],
+    [
+     "cuir",
+     "La jeune femme a fait son petit exposé sur mon cuir chevelu et mes cheveux.",
+     201,
+     207,
+     4.18,
+     3
+    ],
+    [
+     "coiffure",
+     "Michaela m'a parlé de cette école de coiffure,",
+     84,
+     88,
+     3.92,
+     3
+    ],
+    [
+     "diagnostic",
+     "qu'elle allait me coiffer. Nous allons commencer par le diagnostic de vos cheveux.",
+     179,
+     184,
+     4.19,
+     2
+    ],
+    [
+     "day",
+     "Bienvenue sur One Thing in a French Day.",
+     57,
+     61,
+     4.13,
+     2
+    ],
+    [
+     "cheveux",
+     "qu'elle allait me coiffer. Nous allons commencer par le diagnostic de vos cheveux.",
+     179,
+     184,
+     3.48,
+     11
+    ],
+    [
+     "danseuse",
+     "danseuse. Donc je découvre l'univers du journaliste écrivain Tidiano Terzani dans son livre un",
+     15,
+     23,
+     3.59,
+     6
+    ],
+    [
+     "formatrice",
+     "que chaque coupe soit supervisée par une formatrice.",
+     103,
+     108,
+     3.45,
+     5
+    ],
+    [
+     "coiffeuse",
+     "en discuter avec sa coiffeuse. Et oui, l'eau à Paris est très dure et c'est dur pour le cuir chevelu.",
+     272,
+     278,
+     3.2,
+     5
+    ],
+    [
+     "tresses",
+     "passage sur les tresses. Ma coiffeuse a eu l'air contente que l'art des tresses se retrouve",
+     324,
+     330,
+     2.42,
+     2
+    ]
+   ],
+   "kx": [
+    [
+     "jeune",
+     "la coiffure avec des tables en ilot. Les apprentis coiffeuses et un jeune homme avaient",
+     164,
+     171,
+     5.4,
+     7
+    ],
+    [
+     "livre",
+     "En ce moment, le soir, je lise un livre que m'ont offert nos amis italiens Kirsten et Massimo.",
+     0,
+     10,
+     5.26,
+     7
+    ],
+    [
+     "coupe",
+     "Son ami Loan y avait été et était super contente de sa coupe.",
+     93,
+     99,
+     5.09,
+     7
+    ],
+    [
+     "allait",
+     "qu'elle allait me coiffer. Nous allons commencer par le diagnostic de vos cheveux.",
+     179,
+     184,
+     5.61,
+     5
+    ],
+    [
+     "passait",
+     "C'était une vraie détente de se faire masser la tête. J'écoutais aussi ce qui se passait à côté",
+     259,
+     267,
+     5.45,
+     5
+    ],
+    [
+     "commence",
+     "au chapitre 15 qui commence ainsi.",
+     29,
+     32,
+     4.93,
+     5
+    ],
+    [
+     "mine",
+     "« Chaque endroit est une mine d'or ».",
+     31,
+     35,
+     4.44,
+     4
+    ],
+    [
+     "salon",
+     "gens qui vont au bureau. Le salon et l'école se trouvent sur un campus basé",
+     140,
+     145,
+     4.72,
+     3
+    ],
+    [
+     "bac",
+     "gardant bien comme repère ta mèche témoin. La jeune femme m'a emmené au bac pour me",
+     241,
+     247,
+     4.57,
+     3
+    ],
+    [
+     "terminer",
+     "Je l'ai commencé pendant nos vacances dans le Jura. Je venais de terminer la relecture de la",
+     9,
+     16,
+     4.38,
+     3
+    ],
+    [
+     "naturel",
+     "avec madame ? Pour le séchage, madame préfère quelque chose de naturel. Dans ce cas, tu pourrais",
+     388,
+     395,
+     4.72,
+     2
+    ],
+    [
+     "conseille",
+     "penses-tu utiliser ? La coupe à 45. Alors, je ne te la conseille pas, ça ne donne pas",
+     225,
+     233,
+     4.71,
+     2
+    ],
+    [
+     "souhaite",
+     "20 ans et bien c'est fini pour aujourd'hui. Je vous souhaite à tous de passer un très bon",
+     546,
+     552,
+     4.0,
+     2
+    ],
+    [
+     "souples",
+     "Je me permets madame, vos cheveux ne sont pas raides, ils sont souples, tu devras",
+     210,
+     216,
+     3.77,
+     2
+    ],
+    [
+     "intéresse",
+     "train de faire ce genre de réponse la prochaine fois qu'on me demandera pourquoi je m'intéresse à",
+     501,
+     508,
+     4.18,
+     1
+    ],
+    [
+     "invitation",
+     "des colliers. Je vois cela comme une invitation à faire de même, par exemple avec la phrase du",
+     515,
+     522,
+     4.18,
+     1
+    ],
+    [
+     "satisfaite",
+     "La formatrice semblait satisfaite, elle a aussi passé sa main dans mes cheveux.",
+     206,
+     211,
+     4.17,
+     1
+    ],
+    [
+     "tendu",
+     "l'air assez impatients et en même temps impressionnés. Une jeune femme m'a tendu",
+     170,
+     175,
+     4.17,
+     1
+    ],
+    [
+     "podcast",
+     "et je vous raconte au travers de ce podcast un petit bout de ma journée.",
+     68,
+     74,
+     3.57,
+     4
+    ],
+    [
+     "mèche",
+     "vu ensemble. Tu prends une mèche que tu tiens bien droite au-dessus de la tête en",
+     236,
+     242,
+     3.56,
+     3
+    ],
+    [
+     "séchage",
+     "aimait beaucoup, ce qui nous a fait rire toutes les trois. C'est très bien. Tu as parlé du séchage",
+     383,
+     389,
+     3.2,
+     3
+    ],
+    [
+     "chevelu",
+     "La jeune femme a fait son petit exposé sur mon cuir chevelu et mes cheveux.",
+     201,
+     207,
+     3.11,
+     3
+    ],
+    [
+     "thing",
+     "Bienvenue sur One Thing in a French Day.",
+     57,
+     61,
+     3.25,
+     2
+    ],
+    [
+     "coiffer",
+     "où l'on pouvait se faire coiffer par des étudiantes.",
+     89,
+     94,
+     3.17,
+     2
+    ],
+    [
+     "ressortie",
+     "votre cas, ça pourrait donner un mouvement sympa. Je suis ressortie, toute belle, les cheveux",
+     399,
+     406,
+     2.94,
+     1
+    ],
+    [
+     "workshop",
+     "un workshop. Je lui ai parlé du livre de mon amie Janet sur deux soeurs qui ouvraient leur salon",
+     311,
+     318,
+     2.92,
+     1
+    ],
+    [
+     "admirative",
+     "J'étais admirative. Pas facile comme situation la blessure, et je dis. Oui, il y avait encore",
+     348,
+     355,
+     2.9,
+     1
+    ],
+    [
+     "titré",
+     "Un devin m'a dit sous-titré « Voyages en Asie ». Ça me plaît beaucoup et puis j'arrive",
+     22,
+     30,
+     2.65,
+     1
+    ],
+    [
+     "ilot",
+     "la coiffure avec des tables en ilot. Les apprentis coiffeuses et un jeune homme avaient",
+     164,
+     171,
+     2.63,
+     1
+    ],
+    [
+     "recopie",
+     "quelque chose. Chapitre 19, la danseuse recopie ses passages préférés d'un livre dans un cahier",
+     507,
+     516,
+     2.61,
+     1
+    ]
+   ],
+   "kxv": 2,
+   "roll_v": 1,
+   "tx": "En ce moment, le soir, je lise un livre que m'ont offert nos amis italiens Kirsten et Massimo. Je l'ai commencé pendant nos vacances dans le Jura. Je venais de terminer la relecture de la danseuse. Donc je découvre l'univers du journaliste écrivain Tidiano Terzani dans son livre un Un devin m'a dit sous-titré « Voyages en Asie ». Ça me plaît beaucoup et puis j'arrive au chapitre 15 qui commence ainsi. « Chaque endroit est une mine d'or ». Je ne vais pas citer tout ce passage qui a fait battre mon cœur plus fort. Titiano Terzani dit qu'il suffit de passer un moment tranquille quelque part, de … m'appelle Laetitia, je suis française, j'habite près de Paris, et je vous raconte au travers de ce podcast un petit bout de ma journée. Vous pourrez découvrir tout ce qu'il y a à découvrir sur le podcast sur onethinginofrenchday.com. Alors, au départ, l'idée était vraiment celle d'une expérience. Michaela m'a parlé de cette école de coiffure, d'une grande marque de produits cosmétiques, où l'on pouvait se faire coiffer par des étudiantes. Son ami Loan y avait été et était super contente de sa coupe. Si je n'aime pas trop l'idée de servir de cobaye, j'ai été rassurée par le fait que chaque … libérés pour la fin novembre. J'ai réussi à avoir un rendez-vous, mais à 9h du matin. L'école se trouvant à 1h de transport. C'était un peu dur de se lever tôt après une séance de kung fu la veille. J'ai pris le train pour Paris avec des gens qui vont au bureau. Le salon et l'école se trouvent sur un campus basé dans un ancien hôpital parisien. Il faut arriver à faire abstraction. Après un petit temps d'attente dans un couloir, quatre autres femmes et moi avons accédé au salon. Une grande pièce lumineuse et très agréable avec du maublier en bois. Il y avait un espace pour les bacs et un … commencer par le diagnostic de vos cheveux. La jeune femme, qui ne devait pas avoir plus de 22 ans, m'a conduite à un fauteuil devant un miroir. Elle m'a posé quelques questions en passant ses mains dans mes cheveux comme pour les comprendre. La formatrice est arrivée, une femme souriante et chaleureuse. J'ai t'écoutes, tu as fait le diagnostic ? La jeune femme a fait son petit exposé sur mon cuir chevelu et mes cheveux. La formatrice semblait satisfaite, elle a aussi passé sa main dans mes cheveux. Je me permets madame, vos cheveux ne sont pas raides, ils sont souples, tu devras en tenir … Je te conseille plutôt la coupe que nous avons vu ensemble. Tu prends une mèche que tu tiens bien droite au-dessus de la tête en gardant bien comme repère ta mèche témoin. La jeune femme m'a emmené au bac pour me laver les cheveux avec le champouin fortifiant sur lequel elle et sa formatrice s'étaient tombés d'accord. J'étais contente parce que pour une fois on ne m'a pas imposé le massage du siège automatique. C'était une vraie détente de se faire masser la tête. J'écoutais aussi ce qui se passait à côté de moi. Une jeune femme aux cheveux bouclés avait des problèmes de cuir chevelu … la jeune femme sur sa formation. Elle était très contente d'avoir pu entrer dans ce bachelord de coiffure et elle avait trouvé son alternance pour la suite à 20 minutes de chez elle. Je n'étais pas très scolaire mais j'aimais beaucoup tracer à la maison et puis je me suis dit que ce serait intéressant aussi de découvrir d'autres techniques. J'ai été sélectionné ici après un workshop. Je lui ai parlé du livre de mon amie Janet sur deux soeurs qui ouvraient leur salon de traissage à Brooklyn et aussi du livre Américana de Shimamanda Gozi Adichie. Il a un grand passage sur les tresses. Ma … de la compétition et avait un certain niveau. J'étais admirative. Pas facile comme situation la blessure, et je dis. Oui, il y avait encore beaucoup de séances de kiné à faire et peu d'amélioration pour l'instant. Dans le miroir, je voyais un peu ce qui se passait au bac, des choses compliquées, de coloration, avec tout un matériel spécifique, des coiffeuses avec des tabliers et des pinceaux à la main et l'air très concentré. La formatrice a vérifié ma coupe en cherchant la mèche témoin. Elle a donné quelques coups de ciseaux supplémentaires, c'est extasié sur l'odeur du shampooing … votre cas, ça pourrait donner un mouvement sympa. Je suis ressortie, toute belle, les cheveux légers, après avoir souhaité bonne continuation à ma coiffeuse sportive, dont j'étais ravi d'avoir fait la connaissance. Tidiano Terzani avait raison, chaque endroit est une mine d'or. Pour terminer, un petit point sur la danseuse avant de nous quitter. Un livre qui est aussi une mine d'or. Chapitre 16, j'ai remarqué un bel exemple de discours indirect libre. Vous savez, la technique entre autres mise au point par Gustave Flaubert. On entend la personne parler alors que ce n'est pas un dialogue. … les mots de la danseuse. « Et bien cet André Bariz connaît mon adresse et celle du studio Vaker. » J'ai beaucoup aimé la construction de cette phrase qui commence ainsi. En dansant avec lui, elle avait eu une sensation qu'elle n'avait jamais ressenti avec aucun de ses partenaires. La phrase continue, elle est complexe, longue, mais en même temps très naturelle, et vous pourriez, vous trouvez, à un moment ou à un autre, en train de faire ce genre de construction. Chapitre 18, c'est une question de hasard, répond le narrateur. Je me vois tellement en train de faire ce genre de réponse la … Je termine en remerciant les volontaires qui alimentent les pages sur la danseuse. Si vous êtes abonnés aux lettres du podcast ou à l'offre de tonnes, vous pourrez bien sûr accéder à l'ensemble des notes de lecture des volontaires. One thing in a French day, un peu plus long que d'habitude, soyons fous car nous avons 20 ans et bien c'est fini pour aujourd'hui. Je vous souhaite à tous de passer un très bon week-end. Je vous remercie pour tous les messages que vous continuez à m'envoyer et je vous retrouve avec grand plaisir dès lundi pour un nouvel épisode de podcast. A bientôt, au revoir !",
+   "gist": "s",
    "status": "ok"
   }
  }
