@@ -56215,13 +56215,276 @@
  "ReeodIMBMII": {
   "channel": "Ett Lite Bildeglimt",
   "lang": "no",
-  "checked": "2026-11-13T04:07:07+00:00",
+  "checked": "2027-01-01T08:11:32+00:00",
   "title": "#12: Best i mest (Kid's Shows on NRK Super)",
   "duration": 240,
   "published": "20230325",
   "spoken": "",
   "spoken_v": 2,
-  "status": "nosubs"
+  "status": "ok",
+  "asr": "small",
+  "pace": 142.4,
+  "rare": 0.0477,
+  "var": 0.699,
+  "cl": 0.0495,
+  "speech_s": 238.4,
+  "tokens": 566,
+  "kw": [
+   [
+    "liker",
+    "Denne liker egne veldig godt. Det er 8-14-åringer som er best i landet i sitt område.",
+    15,
+    28,
+    5.77,
+    4
+   ],
+   [
+    "barn",
+    "NRK-super er en TV-kanal som er rettet mot barn og ungdom.",
+    5,
+    11,
+    5.74,
+    4
+   ],
+   [
+    "prøve",
+    "Men det er forskjellige ting de får poeng for, og de får prøve ut alle sine forskjellige idretter.",
+    95,
+    102,
+    5.42,
+    4
+   ],
+   [
+    "jobbe",
+    "Jeg liker veldig godt historier som handler om folk som må jobbe hardt for å få til ting.",
+    118,
+    125,
+    5.29,
+    4
+   ],
+   [
+    "forskjellige",
+    "Så dette er det 8 personer som gjør forskjellige ting alle sammen?",
+    33,
+    39,
+    4.68,
+    8
+   ],
+   [
+    "idretten",
+    "Så de får en eller to dager hvor de skal lære idretten, og så skal de ha en konkurranse og framføre.",
+    69,
+    80,
+    4.46,
+    6
+   ],
+   [
+    "hardt",
+    "Jeg liker veldig godt historier som handler om folk som må jobbe hardt for å få til ting.",
+    118,
+    125,
+    4.61,
+    4
+   ],
+   [
+    "flinke",
+    "men de er vant til å være flinke nå,",
+    142,
+    148,
+    4.78,
+    2
+   ],
+   [
+    "programlederne",
+    "Hva er det programlederne gjør? De gir dem oppdragende, for barnen bor sammen i hytter eller i rom, så de er delt i to jenter og gutter.",
+    179,
+    193,
+    3.83,
+    3
+   ],
+   [
+    "snowboard",
+    "Snowboard. Snowboard er det en av de.",
+    43,
+    48,
+    3.36,
+    3
+   ],
+   [
+    "otte",
+    "Så det du skal gjøre er at alle otte prøver alle otte sportene til hverandre sammen.",
+    53,
+    63,
+    2.35,
+    2
+   ]
+  ],
+  "kx": [
+   [
+    "lære",
+    "Så de får en eller to dager hvor de skal lære idretten, og så skal de ha en konkurranse og framføre.",
+    69,
+    80,
+    5.28,
+    4
+   ],
+   [
+    "ofte",
+    "Så jeg liker ofte sånne typ i historien, men også når jeg var barn og leste bøker,",
+    124,
+    130,
+    5.61,
+    3
+   ],
+   [
+    "landet",
+    "Det er 8-14-åringer som er best i landet i sitt område.",
+    19,
+    28,
+    5.55,
+    3
+   ],
+   [
+    "nrk",
+    "I dag skal vi anbefale et TV-program som går på NRK-super.",
+    0,
+    6,
+    5.3,
+    3
+   ],
+   [
+    "vant",
+    "Og det med disse, de er jo vant til å jobbe hardt,",
+    139,
+    143,
+    4.95,
+    3
+   ],
+   [
+    "hver",
+    "Så hver av disse 14... Nei, 8. De har 8 stykker, og de har 14 år gammel.",
+    28,
+    34,
+    5.73,
+    2
+   ],
+   [
+    "handler",
+    "Jeg liker veldig godt historier som handler om folk som må jobbe hardt for å få til ting.",
+    118,
+    125,
+    4.76,
+    2
+   ],
+   [
+    "voksne",
+    "Og det er voksne? Det er voksne.",
+    177,
+    180,
+    4.63,
+    2
+   ],
+   [
+    "anbefale",
+    "I dag skal vi anbefale et TV-program som går på NRK-super.",
+    0,
+    6,
+    4.53,
+    2
+   ],
+   [
+    "program",
+    "I dag skal vi anbefale et TV-program som går på NRK-super.",
+    0,
+    6,
+    4.76,
+    1
+   ],
+   [
+    "konkurranse",
+    "Så de får en eller to dager hvor de skal lære idretten, og så skal de ha en konkurranse og framføre.",
+    69,
+    80,
+    4.74,
+    1
+   ],
+   [
+    "trener",
+    "Så programlederne er det sammen med dem og hjelper dem, og så har de også innenfor hver idret, så har de en trener som skal lære dem det, sa",
+    192,
+    208,
+    4.68,
+    1
+   ],
+   [
+    "personligheter",
+    "Så det er litt spennende å se personligheter og...",
+    164,
+    169,
+    4.15,
+    1
+   ],
+   [
+    "konkurrere",
+    "Så den som er snowboarder, han skal ikke konkurrere.",
+    207,
+    213,
+    4.14,
+    1
+   ],
+   [
+    "hytter",
+    "De gir dem oppdragende, for barnen bor sammen i hytter eller i rom, så de er delt i to jenter og gutter.",
+    181,
+    193,
+    4.09,
+    1
+   ],
+   [
+    "dialektere",
+    "Og disse barna kommer fra forskjellige steder i landet, så de snakker nok forskjellige dialektere.",
+    168,
+    173,
+    4.03,
+    1
+   ],
+   [
+    "anbefaling",
+    "Ja, så dette er en anbefaling.",
+    230,
+    233,
+    4.0,
+    1
+   ],
+   [
+    "innstillingen",
+    "Men du har den innstillingen av å jobbe hardt kanskje, kanskje ikke.",
+    159,
+    165,
+    3.98,
+    1
+   ],
+   [
+    "framføre",
+    "Så de får en eller to dager hvor de skal lære idretten, og så skal de ha en konkurranse og framføre.",
+    69,
+    80,
+    3.04,
+    1
+   ]
+  ],
+  "kxv": 2,
+  "roll_v": 1,
+  "tx": "I dag skal vi anbefale et TV-program som går på NRK-super. NRK-super er en TV-kanal som er rettet mot barn og ungdom. I dag skal vi snakke om Best i Mest. Denne liker egne veldig godt. Det er 8-14-åringer som er best i landet i sitt område. Så hver av disse 14... Nei, 8. De har 8 stykker, og de har 14 år gammel. Så dette er det 8 personer som gjør forskjellige ting alle sammen? Ja, idrett. Forskelig idretter. Ok, så det er kanskje at de går på... Snowboard. Snowboard er det en av de. Skjøyter. Her har vi skjøyter. To forskjellige... Eller alle i dag har testet ut skjøyter. Så det du skal gjøre er at alle otte prøver alle otte sportene til hverandre sammen. Så de skal ikke vinne noe? Jo, de skal bli best i mest. Så de skal bli best i mest idret. Så de får en eller to dager hvor de skal lære idretten, og så skal de ha en konkurranse og framføre. Og så får de poeng for forskjellige ting. Kanskje det er for den som har hatt størst framgang i løpet av de 10 dagene, så det er ikke bare den som er flinkest. Men det er forskjellige ting de får poeng for, og de får prøve ut alle sine forskjellige idretter. Så du lærer veldig mye om de forskjellige idrettene, og så ser du hvor vanskelig det kan være, eller hvor lett noen tar noe. Så jeg synes det var veldig kjekkprogram å se på samme barna. Ja, det høres veldig artig ut. Jeg liker veldig godt historier som handler om folk som må jobbe hardt for å få til ting. Så jeg liker ofte sånne typ i historien, men også når jeg var barn og leste bøker, så handlade ofte... De jeg likte best handler ofte om folk som måtte jobbe hardt for å få til noe, som ikke bare var talent og var prosjenir. Og det med disse, de er jo vant til å jobbe hardt, men de er vant til å være flinke nå, sin de er best i landet i den idretten. Så det å prøve en idret hvor du kanskje er dårligste, aldri har prøvd for kanskje. Men du har den innstillingen av å jobbe hardt kanskje, kanskje ikke. Så det er litt spennende å se personligheter og... Og disse barna kommer fra forskjellige steder i landet, så de snakker nok forskjellige dialektere. Ja, det gjør de. Og er det programledere også? Ja, det er det. Og det er voksne? Det er voksne. Hva er det programlederne gjør? De gir dem oppdragende, for barnen bor sammen i hytter eller i rom, så de er delt i to jenter og gutter. Så programlederne er det sammen med dem og hjelper dem, og så har de også innenfor hver idret, så har de en trener som skal lære dem det, sammen med den som er best. Så den som er snowboarder, han skal ikke konkurrere. Å, det var bra. Men han skal lære dem det. Så han, liksom, alle får hjelpe til å lære de andre. Ja, også her så er det to sessanger, ser du ut som. Så, eller vi er i sessang 2 nå, kanskje. Ja, den er ferdig egen, i den slik siden. Ok. Ja, så dette er en anbefaling. Vi anbefaler at dere sjekker ut best i mest som sendes på NRK Super.",
+  "gist": "w",
+  "src": "asr",
+  "fdiff": 1.5,
+  "llm": [
+   44,
+   40,
+   43
+  ],
+  "llmv": 3
  },
  "mGyWPJLOrzM": {
   "channel": "Simply Norsk",
@@ -143790,6 +144053,848 @@
    44,
    50,
    47
+  ],
+  "llmv": 3
+ },
+ "31UDXfi01d4": {
+  "channel": "Lær norsk Truong",
+  "lang": "no",
+  "checked": "2027-01-01T08:11:32+00:00",
+  "title": "Norsk samtale B1: hva sier du til en fremmed? | Norwegian Conversation",
+  "duration": 1468,
+  "published": "20261227",
+  "spoken": "no",
+  "spoken_v": 2,
+  "pace": 112.5,
+  "rare": 0.0272,
+  "var": 0.8084,
+  "cl": 0.0475,
+  "speech_s": 1078.8,
+  "tokens": 2023,
+  "kw": [
+   [
+    "svar",
+    "Svar selv før du hører svaret.",
+    149,
+    152,
+    5.23,
+    24
+   ],
+   [
+    "tur",
+    "Etter hver samtale er det din tur.",
+    50,
+    54,
+    5.24,
+    18
+   ],
+   [
+    "annen",
+    "Hør så en annen start. Svar selv før du hører svaret.",
+    147,
+    152,
+    5.6,
+    17
+   ],
+   [
+    "start",
+    "Hør så en annen start. Svar selv før du hører svaret.",
+    147,
+    152,
+    4.89,
+    15
+   ],
+   [
+    "samtale",
+    "Etter hver samtale er det din tur.",
+    50,
+    54,
+    4.5,
+    15
+   ],
+   [
+    "setningen",
+    "Si den første setningen høyt. Hør så en annen start.",
+    143,
+    149,
+    4.24,
+    13
+   ],
+   [
+    "hund",
+    "Det kan være en hund, et lite barn,",
+    58,
+    63,
+    4.71,
+    8
+   ],
+   [
+    "bussen",
+    "Bussen kommer ikke. Personen ved siden av deg fryser like mye som du.",
+    4,
+    12,
+    4.59,
+    7
+   ],
+   [
+    "plante",
+    "en stor plante eller en fin genser.",
+    63,
+    68,
+    4.07,
+    7
+   ],
+   [
+    "strikket",
+    "Sara har på seg en fin, strikket genser.",
+    411,
+    416,
+    3.74,
+    7
+   ],
+   [
+    "unnskyld",
+    "Unnskyld, jeg finner ikke utgangen. Vet du hvor den er?",
+    625,
+    632,
+    3.83,
+    6
+   ],
+   [
+    "genser",
+    "en stor plante eller en fin genser.",
+    63,
+    68,
+    3.8,
+    6
+   ],
+   [
+    "forsinket",
+    "Samtale ni: Bussen er forsinket. Sara og Ali venter på samme buss.",
+    973,
+    986,
+    3.19,
+    5
+   ],
+   [
+    "gjæren",
+    "Ali skal bake, men han finner ikke gjæren.",
+    750,
+    756,
+    3.2,
+    4
+   ],
+   [
+    "lekeplassen",
+    "Samtale to: Barnet på lekeplassen. Ali og datteren hans er på lekeplassen.",
+    177,
+    188,
+    3.12,
+    3
+   ],
+   [
+    "grunnene",
+    "Med enkle ord kan vi dele grunnene i tre.",
+    34,
+    40,
+    3.57,
+    2
+   ],
+   [
+    "venterommet",
+    "Samtale ti: Venterommet. Sara og Ali sitter på venterommet hos legen.",
+    1084,
+    1095,
+    2.75,
+    3
+   ],
+   [
+    "holdeplass",
+    "Tre ord: en holdeplass, forsinket og et kvarter.",
+    991,
+    1002,
+    2.98,
+    2
+   ],
+   [
+    "erme",
+    "Tre ord: en genser, å strikke og et erme.",
+    422,
+    430,
+    2.44,
+    2
+   ]
+  ],
+  "kx": [
+   [
+    "høyt",
+    "Si den første setningen høyt. Hør så en annen start.",
+    143,
+    149,
+    5.37,
+    14
+   ],
+   [
+    "hører",
+    "Svar selv før du hører svaret.",
+    149,
+    152,
+    5.42,
+    13
+   ],
+   [
+    "ord",
+    "Med enkle ord kan vi dele grunnene i tre.",
+    34,
+    40,
+    5.39,
+    13
+   ],
+   [
+    "vet",
+    "Nei, bare når hun vet at jeg ser på.",
+    285,
+    291,
+    5.35,
+    12
+   ],
+   [
+    "hør",
+    "Hør så en annen start. Svar selv før du hører svaret.",
+    147,
+    152,
+    4.87,
+    12
+   ],
+   [
+    "takk",
+    "Takk! Han heter Bamse.",
+    97,
+    101,
+    5.71,
+    11
+   ],
+   [
+    "helt",
+    "Hun klatret helt til topps. Ja, i dag tør hun alt.",
+    205,
+    212,
+    4.78,
+    6
+   ],
+   [
+    "visst",
+    "Den er visst forsinket. Samtale ti: Venterommet.",
+    1081,
+    1090,
+    4.67,
+    6
+   ],
+   [
+    "betyr",
+    "«Jeg har lyst på en.» betyr at du gjerne vil ha en.",
+    136,
+    141,
+    4.54,
+    6
+   ],
+   [
+    "trenger",
+    "Noen trenger hjelp. Eller dere deler noe.",
+    41,
+    47,
+    4.39,
+    5
+   ],
+   [
+    "pause",
+    "Nå er det pause, og begge står ved kaffen.",
+    1312,
+    1316,
+    4.59,
+    4
+   ],
+   [
+    "legen",
+    "Sara og Ali sitter på venterommet hos legen.",
+    1089,
+    1095,
+    4.76,
+    3
+   ],
+   [
+    "hilse",
+    "Tre ord: en hund, å gå tur og å hilse.",
+    86,
+    93,
+    4.18,
+    5
+   ],
+   [
+    "heter",
+    "Hva heter han? Takk!",
+    95,
+    99,
+    4.02,
+    3
+   ],
+   [
+    "klokka",
+    "Jeg tror klokka sju, men sjekk på nettet.",
+    588,
+    594,
+    3.97,
+    3
+   ],
+   [
+    "sekken",
+    "Du holder sekken, så raker jeg.",
+    1217,
+    1221,
+    3.9,
+    3
+   ],
+   [
+    "trikken",
+    "Samtale tre: Planten på trikken. Ali sitter på trikken med en stor plante på fanget.",
+    295,
+    305,
+    3.86,
+    3
+   ],
+   [
+    "dugnad",
+    "Naboene har dugnad. De rydder sammen ute, uten betaling.",
+    1194,
+    1202,
+    3.83,
+    3
+   ],
+   [
+    "klatrer",
+    "Sara ser at jenta klatrer høyt, og sier noe til faren.",
+    188,
+    194,
+    3.51,
+    2
+   ],
+   [
+    "forkjølet",
+    "Tre ord: en time, et venterom og forkjølet.",
+    1099,
+    1107,
+    3.48,
+    2
+   ],
+   [
+    "vanne",
+    "Tre ord: en plante, å vanne og en kollega.",
+    309,
+    317,
+    3.21,
+    2
+   ],
+   [
+    "vaskemaskin",
+    "Tre ord: en vaskemaskin, en knapp og en blokk.",
+    658,
+    666,
+    3.15,
+    2
+   ],
+   [
+    "tipset",
+    "Takk for tipset! Her skal jeg av.",
+    355,
+    360,
+    3.56,
+    1
+   ],
+   [
+    "valp",
+    "For en søt valp! Er han fortsatt liten?",
+    157,
+    164,
+    3.53,
+    1
+   ],
+   [
+    "turte",
+    "I går turte hun ingenting. Sånn er det.",
+    211,
+    217,
+    2.93,
+    1
+   ],
+   [
+    "rake",
+    "Tre ord: en dugnad, en rake og en sekk.",
+    1206,
+    1213,
+    2.88,
+    1
+   ],
+   [
+    "brødskiva",
+    "Vi har den på brødskiva hver dag.",
+    848,
+    852,
+    2.86,
+    1
+   ],
+   [
+    "hjemmelaget",
+    "Den er hjemmelaget. Bestemor lager en ny til meg hver jul.",
+    513,
+    520,
+    2.68,
+    1
+   ],
+   [
+    "buss",
+    "Sara og Ali venter på samme buss.",
+    980,
+    986,
+    2.61,
+    1
+   ],
+   [
+    "blokk",
+    "Tre ord: en vaskemaskin, en knapp og en blokk.",
+    658,
+    666,
+    2.38,
+    1
+   ]
+  ],
+  "kxv": 2,
+  "roll_v": 1,
+  "tx": "Du står på holdeplassen. Bussen kommer ikke. Personen ved siden av deg fryser like mye som du. Kan du si noe? 5 00:00:16,410 --> 00:00:16,360 Ja. Men hva? Mange nordmenn synes det er høflig å la fremmede være i fred. Likevel snakker fremmede sammen når det finnes en grunn. Forskeren Sverre Bjerkeset har studert slike møter i Oslo. Med enkle ord kan vi dele grunnene i tre. Noen skiller seg ut. Noen trenger hjelp. Eller dere deler noe. Her får du tolv korte samtaler. Etter hver samtale er det din tur. Grunn én: noen skiller seg ut. Det kan være en hund, et lite barn, en stor plante eller en fin … på en hyggelig måte. «Jeg har lyst på en.» betyr at du gjerne vil ha en. Din tur. Si den første setningen høyt. Hør så en annen start. Svar selv før du hører svaret. For en søt valp! Er han fortsatt liten? Ja, han er bare fem måneder. Han vil hilse på alle. Samtale to: Barnet på lekeplassen. Ali og datteren hans er på lekeplassen. Sara ser at jenta klatrer høyt, og sier noe til faren. Tre ord: en lekeplass, å klatre og modig. Så modig hun er! Hun klatret helt til topps. Ja, i dag tør hun alt. I går turte hun ingenting. Sånn er det. Hvor gammel er hun? Hun er fire. Har du barn her også? Ja, … sitter på trikken med en stor plante på fanget. Alle ser den. Sara sier noe om den. Tre ord: en plante, å vanne og en kollega. For en stor plante! Skal den hjem til deg? Ja, jeg fikk den av en kollega som flytter. Så heldig! Hva slags plante er det? Jeg vet ikke. Jeg håper den tåler lite lys. Den ligner på en gummiplante. De er sterke. Det var godt å høre. Jeg glemmer ofte å vanne. Da er den perfekt. Ikke gi den for mye vann. Takk for tipset! Her skal jeg av. «For en stor plante!» viser at du ser noe spesielt. «Her skal jeg av.» sier du når du skal gå av trikken eller bussen. Din tur. Si den … Jeg prøvde en gang. Det ble bare ett erme. Ja, det er vanskeligere enn det ser ut. Kanskje jeg skal prøve igjen. Gjør det! Begynn med en lue. «Har du strikket den selv?» spør om den andre har laget den. «Vanskeligere enn det ser ut» sier du når noe ikke er så lett som du trodde. Din tur. Si den første setningen høyt. Hør så en annen start. Svar selv før du hører svaret. Jeg liker mønsteret på genseren din. Hvor er den fra? Den er hjemmelaget. Bestemor lager en ny til meg hver jul. Grunn to: noen trenger hjelp. Det kan være den andre, eller det kan være deg. Et spørsmål er en trygg … høflig start. «Bare hyggelig!» svarer du når noen takker for hjelpen. Din tur. Si den første setningen høyt. Hør så en annen start. Svar selv før du hører svaret. Unnskyld, jeg finner ikke utgangen. Vet du hvor den er? Ja, bare følg meg. Jeg skal samme vei. Samtale seks: Vaskemaskinen. Sara er i fellesvaskeriet. Maskinen vil ikke starte. Ali kommer inn med klærne sine. Tre ord: en vaskemaskin, en knapp og en blokk. Unnskyld, vet du hvordan denne maskinen virker? Ja. Har du lukket døra skikkelig? Jeg tror det. Men ingenting skjer. Da må du holde inne startknappen. Å! Nå går den. Takk! Det … Tre ord: gjær, en hylle og kanelboller. Unnskyld, vet du hvor gjæren står? Den ligger i kjøleskapet, ved smøret. Å ja. Jeg har lett ved melet. Det gjorde jeg også første gang. Skal du bake? Ja, jeg skal prøve å lage kanelboller. Så godt! Ikke ha for varm melk i. Hvorfor ikke? Da dør gjæren, og bollene hever ikke. Det visste jeg ikke. Takk! «Vet du hvor … står?» spør hvor en vare er. «Det visste jeg ikke.» viser at du har lært noe nytt. Din tur. Si den første setningen høyt. Hør så en annen start. Svar selv før du hører svaret. Unnskyld, har du prøvd denne osten? Er den god? Ja, den er mild … turen. «God tur videre!» sier du når dere går hver deres vei. Din tur. Si den første setningen høyt. Hør så en annen start. Svar selv før du hører svaret. Hei! Vet du om det er mye snø der oppe? Bare litt ved toppen. Med gode sko går det fint. Grunn tre: dere deler noe. Dere venter på den samme bussen, eller dere gjør den samme jobben. Da kan du snakke om det dere begge ser. Samtale ni: Bussen er forsinket. Sara og Ali venter på samme buss. Det er kaldt, og bussen kommer ikke. Tre ord: en holdeplass, forsinket og et kvarter. Nå er den ti minutter forsinket. Ja, det er sikkert snøen. Sikkert. … forsinket. Samtale ti: Venterommet. Sara og Ali sitter på venterommet hos legen. Legen er forsinket. Tre ord: en time, et venterom og forkjølet. Det går visst litt tregt i dag. Ja. Jeg hadde time for en halvtime siden. Jeg også. Da blir det en stund til. Det er sikkert mange som er syke nå. Ja, halve jobben min er forkjølet. Hos oss også. Vil du ha litt vann? Ja takk. Hvor står det? Borte ved døra. Der er det glass også. «Det går visst litt tregt.» «visst» betyr at det ser slik ut. «Jeg hadde time klokka …» sier du om avtalen din hos legen. Din tur. Si den første setningen høyt. Hør så en … i sommer. Det er en fin gate. Etterpå er det kaffe og kake. Kommer du? Det vil jeg ikke gå glipp av! «Vi har visst ikke hilst.» sier du før du forteller navnet ditt. «Det vil jeg ikke gå glipp av!» betyr at du veldig gjerne vil være med. Din tur. Si den første setningen høyt. Hør så en annen start. Svar selv før du hører svaret. Skal jeg hjelpe deg med den sekken? Den ser tung ut. Ja takk, den er full av våte blader. Vi tar hver vår side. Samtale tolv: Pausen på kurset. Sara og Ali er på kurs. Nå er det pause, og begge står ved kaffen. Tre ord: et kurs, en pause og et lager. Det var mye … 370 00:23:22,830 --> 00:23:22,780 Nesten. Skal vi se på den sammen før pausen er over? Hvordan avslutter du? På bussen kan du si: «Her skal jeg av.» «Ha en fin dag» passer nesten alltid. «Hyggelig å prate med deg» sier du etter en litt lengre samtale. Svarer den andre kort, er det helt greit. Smil, og la personen være i fred. Tre grunner til å begynne. Noen skiller seg ut: Så fin hund! Noen trenger hjelp: Kan jeg hjelpe? Dere deler noe: Har du ventet lenge? Begynn med det dere begge kan se. Hvilken av de tre grunnene passer for deg? Skriv din første setning i kommentarfeltet. Ha det bra!",
+  "gist": "s",
+  "status": "ok",
+  "src": "cc",
+  "fdiff": 10.9,
+  "llm": [
+   30,
+   25,
+   30
+  ],
+  "llmv": 3
+ },
+ "Kg45FReYCG8": {
+  "channel": "Lær norsk Truong",
+  "lang": "no",
+  "checked": "2027-01-01T08:11:32+00:00",
+  "title": "Norskprøven muntlig A2–B1: hel øvingsprøve med to kandidater",
+  "duration": 1475,
+  "published": "20261225",
+  "spoken": "no",
+  "spoken_v": 2,
+  "pace": 127.6,
+  "rare": 0.0276,
+  "var": 0.7938,
+  "cl": 0.0601,
+  "speech_s": 1228.1,
+  "tokens": 2612,
+  "kw": [
+   [
+    "snakker",
+    "I oppgave A og oppgave C snakker kandidatene alene.",
+    38,
+    44,
+    5.46,
+    18
+   ],
+   [
+    "andre",
+    "De fire andre er flyt, uttale, ordforråd og grammatikk.",
+    66,
+    74,
+    5.6,
+    13
+   ],
+   [
+    "mat",
+    "og etterpå lager jeg mat til vennene mine.",
+    171,
+    175,
+    5.4,
+    13
+   ],
+   [
+    "gratis",
+    "Der kan man snakke norsk gratis.",
+    681,
+    685,
+    5.16,
+    13
+   ],
+   [
+    "oppgave",
+    "I oppgave A og oppgave C snakker kandidatene alene.",
+    38,
+    44,
+    4.64,
+    17
+   ],
+   [
+    "mener",
+    "Snakk om hva dere mener er viktigst.",
+    556,
+    560,
+    4.37,
+    10
+   ],
+   [
+    "elever",
+    "Ali, synes du at skolen bør gi gratis mat til alle elever?",
+    1074,
+    1081,
+    4.31,
+    9
+   ],
+   [
+    "trenger",
+    "Trenger de også hjelp? Kanskje mindre enn oss.",
+    773,
+    779,
+    4.39,
+    8
+   ],
+   [
+    "kandidatene",
+    "I oppgave A og oppgave C snakker kandidatene alene.",
+    38,
+    44,
+    4.13,
+    8
+   ],
+   [
+    "skjemaet",
+    "Det står i skjemaet. Elena ba også eksaminator om å gjenta spørsmålet.",
+    517,
+    526,
+    3.85,
+    4
+   ],
+   [
+    "dugnad",
+    "på fotballtrening eller på dugnad. Dugnad er en fin idé.",
+    801,
+    808,
+    3.83,
+    4
+   ],
+   [
+    "dessert",
+    "Før det hadde jeg kjøpt fiskekaker til dessert,",
+    596,
+    601,
+    3.8,
+    4
+   ],
+   [
+    "penger",
+    "Den første grunnen er penger. Noen må betale for bussene og for sjåførene.",
+    980,
+    989,
+    3.44,
+    4
+   ],
+   [
+    "balkongen",
+    "Da jeg var liten, jeg sov ofte på balkongen.",
+    252,
+    257,
+    3.5,
+    3
+   ],
+   [
+    "appelsin",
+    "Så spiste vi appelsin i snøen,",
+    416,
+    420,
+    3.24,
+    2
+   ],
+   [
+    "ordforråd",
+    "De fire andre er flyt, uttale, ordforråd og grammatikk.",
+    66,
+    74,
+    3.17,
+    2
+   ],
+   [
+    "fiskekaker",
+    "Før det hadde jeg kjøpt fiskekaker til dessert,",
+    596,
+    601,
+    2.57,
+    4
+   ],
+   [
+    "buss",
+    "Elena, synes du at buss og tog bør være gratis for alle?",
+    955,
+    962,
+    2.61,
+    3
+   ]
+  ],
+  "kx": [
+   [
+    "synes",
+    "Derfor synes jeg at vi som har bodd her en stund,",
+    652,
+    656,
+    5.54,
+    12
+   ],
+   [
+    "begge",
+    "Takk, begge to. Da begynner vi med oppgave A.",
+    181,
+    187,
+    5.5,
+    12
+   ],
+   [
+    "setter",
+    "Sensor er den som setter resultatet.",
+    52,
+    56,
+    5.43,
+    11
+   ],
+   [
+    "prøven",
+    "Men prøven er bygget opp som den ekte prøven",
+    30,
+    34,
+    5.42,
+    11
+   ],
+   [
+    "bør",
+    "Kanskje voksne også bør gjøre noe sammen,",
+    792,
+    797,
+    5.73,
+    10
+   ],
+   [
+    "feil",
+    "Elena gjør flere feil. Men bare én av dem får B1.",
+    11,
+    20,
+    5.68,
+    10
+   ],
+   [
+    "helt",
+    "Hva kan vi gjøre helt konkret, da?",
+    662,
+    666,
+    4.78,
+    6
+   ],
+   [
+    "punktene",
+    "Tre av punktene er oppgavene: A, B og C.",
+    61,
+    67,
+    4.63,
+    5
+   ],
+   [
+    "barnehagen",
+    "Hun er fem år og går i barnehagen.",
+    128,
+    131,
+    4.49,
+    5
+   ],
+   [
+    "bussen",
+    "En gang ventet jeg på bussen",
+    611,
+    613,
+    4.59,
+    4
+   ],
+   [
+    "idé",
+    "Ja, det er en veldig praktisk idé.",
+    766,
+    772,
+    4.58,
+    4
+   ],
+   [
+    "minutter",
+    "Den ekte prøven varer omtrent tjue til tjuefem minutter.",
+    46,
+    52,
+    4.58,
+    4
+   ],
+   [
+    "sensor",
+    "I dag er du sensor. To kandidater tar muntlig norskprøve.",
+    1,
+    9,
+    3.62,
+    4
+   ],
+   [
+    "flyt",
+    "De fire andre er flyt, uttale, ordforråd og grammatikk.",
+    66,
+    74,
+    3.93,
+    3
+   ],
+   [
+    "billett",
+    "Hvis ingen kjøper billett, må staten betale mer.",
+    989,
+    994,
+    4.16,
+    2
+   ],
+   [
+    "muntlig",
+    "To kandidater tar muntlig norskprøve. Ali forteller godt.",
+    4,
+    11,
+    4.03,
+    2
+   ],
+   [
+    "heter",
+    "Jeg heter Elena, og jeg er trettifire år.",
+    112,
+    118,
+    4.02,
+    2
+   ],
+   [
+    "klokken",
+    "Jeg tar bussen til jobben klokken sju om morgenen,",
+    1006,
+    1011,
+    3.97,
+    2
+   ],
+   [
+    "skolemat",
+    "Er det noe negativt med gratis skolemat?",
+    1110,
+    1115,
+    3.01,
+    2
+   ],
+   [
+    "øvde",
+    "og jeg øvde i en liten bakke.",
+    406,
+    410,
+    3.51,
+    1
+   ],
+   [
+    "skuff",
+    "De første månedene la jeg dem bare i en skuff.",
+    746,
+    751,
+    3.45,
+    1
+   ],
+   [
+    "begrunne",
+    "De skal si hva de mener, og de skal begrunne det.",
+    945,
+    950,
+    3.42,
+    1
+   ],
+   [
+    "oppsummere",
+    "Skal jeg prøve å oppsummere? Jeg tror at vi er enige om",
+    827,
+    835,
+    3.42,
+    1
+   ],
+   [
+    "oppdiktet",
+    "Elena og Ali er oppdiktet, og vi har laget oppgavene og svarene selv.",
+    23,
+    30,
+    3.33,
+    1
+   ],
+   [
+    "tjuefem",
+    "Den ekte prøven varer omtrent tjue til tjuefem minutter.",
+    46,
+    52,
+    2.9,
+    1
+   ],
+   [
+    "snør",
+    "Det regner mye, men det snør nesten aldri.",
+    261,
+    267,
+    2.79,
+    1
+   ],
+   [
+    "haster",
+    "Da forstår man hva som haster, og hva som kan vente.",
+    762,
+    767,
+    2.64,
+    1
+   ],
+   [
+    "fotballtrening",
+    "på fotballtrening eller på dugnad. Dugnad er en fin idé.",
+    801,
+    808,
+    2.58,
+    1
+   ],
+   [
+    "norskkurs",
+    "To kvelder i uken går jeg på norskkurs.",
+    138,
+    142,
+    2.53,
+    1
+   ],
+   [
+    "pysjamas",
+    "Datteren min løp ut i pysjamas, og jeg løp etter med jakken.",
+    271,
+    277,
+    2.37,
+    1
+   ]
+  ],
+  "kxv": 2,
+  "roll_v": 1,
+  "tx": "I dag er du sensor. To kandidater tar muntlig norskprøve. Ali forteller godt. Elena gjør flere feil. Men bare én av dem får B1. Hvem? Dette er en øvingsprøve. Elena og Ali er oppdiktet, og vi har laget oppgavene og svarene selv. Men prøven er bygget opp som den ekte prøven på nivå A2 til B1. Den har tre oppgaver. I oppgave A og oppgave C snakker kandidatene alene. I oppgave B snakker de sammen. Den ekte prøven varer omtrent tjue til tjuefem minutter. Sensor er den som setter resultatet. Sensor bruker et skjema med sju punkter. Tre av punktene er oppgavene: A, B og C. De fire andre er flyt, … nå bor jeg alene i en leilighet nær sentrum. Jeg jobber på et lager. Arbeidet er tungt, men kollegaene mine er morsomme. I helgene spiller jeg fotball, og etterpå lager jeg mat til vennene mine. Til sommeren kommer broren min på besøk, så nå leter jeg etter en ekstra seng. Takk, begge to. Da begynner vi med oppgave A. Kandidatene snakker alene i to til tre minutter hver. Spør deg selv: Er svaret lett å forstå? Elena, kan du fortelle om været i hjemlandet ditt? Unnskyld, kan du gjenta spørsmålet? Ja, selvfølgelig. Kan du fortelle om været i hjemlandet ditt? Ja. Jeg kommer fra en by ved … er dårlig vær i Norge? Vi går ut likevel. I barnehagen de går ut nesten hver dag, også når det regner. Først syntes jeg at det var rart. Nå har vi gode regnklær alle tre, og datteren min elsker å hoppe i vannpytter. Etterpå lager jeg varm suppe. Takk, Elena. Ali, kan du fortelle om noe nytt du har lært i Norge? Ja, det kan jeg. Jeg har lært å gå på ski. Eller, jeg har nesten lært det. Forrige vinter spurte en kollega om jeg ville bli med på skitur. Jeg hadde aldri stått på ski før, men jeg sa ja, for jeg trodde at det var enkelt. Jeg lånte ski av ham, og så kjørte vi til skogen. Der så … at jeg kan bøye knærne. Takk, Ali. Setter du A2 eller B1 på oppgave A? Begge svarer på oppgaven, og begge er lette å forstå. Vi setter B1 på begge. Elena gjør noen feil. Hun sier: Da jeg var liten, jeg sov ofte på balkongen. Riktig er: Da jeg var liten, sov jeg ofte på balkongen. Hun sier: I barnehagen de går ut. Riktig er: I barnehagen går de ut. Hun sier: Kveldene er lys. Riktig er: Kveldene er lyse. Men en kandidat på B1 kan gjøre en del feil. Det står i skjemaet. Elena ba også eksaminator om å gjenta spørsmålet. Det er lov å spørre hvis du ikke forstår oppgaven. Oppgave B. Nå snakker … gang ventet jeg på bussen i en halv time på feil side av veien. Ingen sa noe, selv om alle så at jeg var forvirret. Hvorfor tror du at de ikke sa noe? Jeg tror at de ikke ville forstyrre. Mange er hyggelige, men de venter på at du skal spørre. Så rådet mitt til en ny person er: Ikke vær redd for å spørre. Det er jeg enig i. Men i begynnelsen er det vanskelig å spørre, fordi man kan ikke språket. Derfor synes jeg at vi som har bodd her en stund, må ta kontakt først. Vi vet jo hvordan det er. Det er et godt poeng. Hva kan vi gjøre helt konkret, da? Vi kan for eksempel invitere den nye … Der kan vi virkelig hjelpe. Vi kan sitte sammen med den nye personen og lese ett brev om gangen. Da forstår man hva som haster, og hva som kan vente. Ja, det er en veldig praktisk idé. Og hva med barna? Trenger de også hjelp? Kanskje mindre enn oss. Datteren min fikk venner i barnehagen i løpet av en uke. Jeg brukte et helt år. Barn trenger ikke så mange ord for å leke. Kanskje voksne også bør gjøre noe sammen, i stedet for bare å snakke. Vi kan ta med den nye personen på fotballtrening eller på dugnad. Dugnad er en fin idé. På den første dugnaden min malte jeg et gjerde sammen med en … fordi man kan ikke språket. Riktig er: fordi man ikke kan språket. Vi forstår henne likevel. Så langt er det altså likt. Oppgave C. Kandidatene snakker alene igjen. På den ekte prøven gjør de det i omtrent to til tre minutter hver. De skal si hva de mener, og de skal begrunne det. Spør deg selv: Får du vite hvorfor? Elena, synes du at buss og tog bør være gratis for alle? Hvorfor, eller hvorfor ikke? Det er et interessant spørsmål. Jeg synes at buss og tog bør være mye billigere, men ikke helt gratis. Det har jeg to grunner til. Den første grunnen er penger. Noen må betale for bussene og … For meg er det viktigere at bussen kommer når den skal. Takk, Elena. Ali, synes du at skolen bør gi gratis mat til alle elever? Hvorfor, eller hvorfor ikke? Ja, det synes jeg. Det er en veldig god idé. Hvorfor synes du det? Fordi mat er viktig. Alle må spise. Kan du si litt mer om det? Ja. Det er bra for elevene. Jeg synes at de bør få mat. Er det noe negativt med gratis skolemat? Nei, jeg tror ikke det. Det er bare positivt. Takk, Ali. Da er prøven ferdig. Takk for i dag, begge to. Nå må du bestemme deg. Hvem får B1? Vi begynner med ordforråd og grammatikk. Begge har ordene de trenger til … Husk at dette er vår vurdering. På den ekte prøven må også flyt og uttale være på B1, og det er sensor som bestemmer. Ali har ordene han trenger. Men han forklarte nesten ikke hvorfor. Her i videoen får han en ny sjanse. Men først er det din tur. Synes du at skolen bør gi gratis mat til alle elever? Si hva du mener, og gi to grunner. Sett videoen på pause, og snakk høyt. Ali, vi prøver en gang til. Synes du at skolen bør gi gratis mat til alle elever? Ja, det synes jeg. Jeg mener at alle elever bør få gratis lunsj på skolen, og jeg har to grunner til det. For det første er det vanskelig å … vet vi hvorfor. Ali bruker fire grep, og du kan bruke dem du også. Én: Si hva du mener. Jeg mener at. To: Gi to grunner. For det første, for det andre. Tre: Fortell noe fra ditt eget liv. Da jeg gikk på skolen. Fire: Vis den andre siden. På den andre siden. Nå setter vi B1 på oppgave C for Ali også. Husk tre ting til prøven. Du trenger ikke å snakke uten feil. Du må være aktiv når dere snakker sammen. Og når du sier hva du mener, må du også si hvorfor. Hvem trodde du skulle få B1? Skriv det i kommentarfeltet. Du finner skjemaet i beskrivelsen under videoen. Lykke til med prøven. Ha det bra!",
+  "gist": "s",
+  "status": "ok",
+  "src": "cc",
+  "fdiff": 18.5,
+  "llm": [
+   38,
+   37,
+   38
   ],
   "llmv": 3
  }
