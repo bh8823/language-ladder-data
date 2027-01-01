@@ -290609,7 +290609,7 @@
  "NORbnnCixhY": {
   "channel": "English Avenue",
   "lang": "en",
-  "checked": "2027-01-01T08:07:13+00:00",
+  "checked": "2027-01-01T18:06:20+00:00",
   "title": "What is Your English Level? | Test Your English | Start Speaking English",
   "duration": 2734,
   "published": "20260720",
@@ -290623,12 +290623,28 @@
   "tokens": 5857,
   "kw": [
    [
+    "speak",
+    "but when they try to speak they cannot",
+    36,
+    43,
+    5.03,
+    97
+   ],
+   [
     "practice",
     "show you what you need to practice.",
     140,
     147,
     5.06,
-    71
+    80
+   ],
+   [
+    "learning",
+    "are you learning English? If you can",
+    248,
+    253,
+    5.17,
+    66
    ],
    [
     "level",
@@ -290636,23 +290652,15 @@
     9,
     16,
     5.41,
-    64
+    65
    ],
    [
-    "speak",
-    "but when they try to speak they cannot",
-    36,
-    43,
-    5.03,
-    59
-   ],
-   [
-    "simple",
-    "English level in a simple and clear way.",
-    69,
-    77,
-    5.08,
-    55
+    "sentences",
+    "You can use short sentences. You can",
+    197,
+    204,
+    4.58,
+    50
    ],
    [
     "improve",
@@ -290660,7 +290668,7 @@
     96,
     103,
     4.79,
-    27
+    39
    ],
    [
     "elementary",
@@ -290677,22 +290685,6 @@
     10,
     4.72,
     22
-   ],
-   [
-    "listening",
-    "listening is difficult for them. And",
-    55,
-    62,
-    4.66,
-    19
-   ],
-   [
-    "sentences",
-    "You can use short sentences. You can",
-    197,
-    204,
-    4.13,
-    46
    ],
    [
     "intermediate",
@@ -290719,88 +290711,6 @@
     12
    ],
    [
-    "beginner",
-    "beginner? Are you elementary? Are you",
-    12,
-    18,
-    3.52,
-    42
-   ],
-   [
-    "learners",
-    "Many English learners do not know their",
-    21,
-    28,
-    3.48,
-    18
-   ],
-   [
-    "learner",
-    "topic for every English learner. What is your English level? Are you a",
-    6,
-    16,
-    3.35,
-    7
-   ],
-   [
-    "verbs",
-    "not know all past tense verbs. That is",
-    591,
-    597,
-    3.44,
-    4
-   ],
-   [
-    "fluently",
-    "fluently. I want to improve my",
-    2033,
-    2039,
-    2.91,
-    2
-   ],
-   [
-    "shadowing",
-    "organized. Also, practice shadowing. Shadowing means you listen to an English",
-    2435,
-    2444,
-    2.84,
-    2
-   ]
-  ],
-  "kx": [
-   [
-    "test",
-    "This is a simple English level test for",
-    76,
-    82,
-    5.19,
-    44
-   ],
-   [
-    "understand",
-    "can understand many things. Some learners think my English is very good",
-    30,
-    40,
-    5.37,
-    43
-   ],
-   [
-    "confidence",
-    "confidence. This is a beginnerfriendly answer. It is simple. It is clear. It is",
-    265,
-    276,
-    4.65,
-    17
-   ],
-   [
-    "mistakes",
-    "many mistakes with tenses, vocabulary, and sentence structure. So today, this",
-    61,
-    70,
-    4.45,
-    16
-   ],
-   [
     "loudly",
     "loudly. Practice speaking with me. Use",
     151,
@@ -290809,20 +290719,20 @@
     6
    ],
    [
-    "practicing",
-    "practicing English. These sentences help you connect English with real actions.",
-    390,
-    400,
-    3.99,
-    5
+    "beginner",
+    "beginner? Are you elementary? Are you",
+    12,
+    18,
+    3.52,
+    43
    ],
    [
-    "hobbies",
-    "daily life, hobbies, and English goal.",
-    1470,
-    1479,
-    3.57,
-    3
+    "learners",
+    "Many English learners do not know their",
+    21,
+    28,
+    3.35,
+    25
    ],
    [
     "fluent",
@@ -290833,15 +290743,218 @@
     3
    ],
    [
-    "tenses",
+    "memorize",
+    "memorize words. Use words in sentences.",
+    654,
+    660,
+    3.22,
+    3
+   ],
+   [
+    "fluently",
+    "fluently. I want to improve my",
+    2033,
+    2039,
+    2.91,
+    2
+   ]
+  ],
+  "kx": [
+   [
+    "simple",
+    "English level in a simple and clear way.",
+    69,
+    77,
+    5.08,
+    55
+   ],
+   [
+    "answer",
+    "Answer honestly. Do not feel bad if you",
+    132,
+    138,
+    5.17,
+    52
+   ],
+   [
+    "understand",
+    "can understand many things. Some learners think my English is very good",
+    30,
+    40,
+    5.37,
+    47
+   ],
+   [
+    "words",
+    "basic words. You can introduce yourself.",
+    191,
+    198,
+    5.26,
+    47
+   ],
+   [
+    "talk",
+    "talk about a very useful and important",
+    3,
+    10,
+    5.42,
+    44
+   ],
+   [
+    "test",
+    "This is a simple English level test for",
+    76,
+    82,
+    5.19,
+    44
+   ],
+   [
+    "mistakes",
     "many mistakes with tenses, vocabulary, and sentence structure. So today, this",
     61,
     70,
-    2.66,
+    4.67,
+    17
+   ],
+   [
+    "confidence",
+    "confidence. This is a beginnerfriendly answer. It is simple. It is clear. It is",
+    265,
+    276,
+    4.65,
+    17
+   ],
+   [
+    "conversations",
+    "cannot use it in real conversations.",
+    49,
+    56,
+    4.75,
+    14
+   ],
+   [
+    "repeat",
+    "repeat the questions. Say your answers",
+    148,
+    156,
+    4.49,
+    14
+   ],
+   [
+    "lesson",
+    "lesson will help you understand your",
+    67,
+    74,
+    4.47,
+    12
+   ],
+   [
+    "describe",
+    "alive. Test five. Can you describe",
+    1376,
+    1384,
+    4.56,
+    10
+   ],
+   [
+    "tense",
+    "let's test simple present tense. I study",
+    548,
+    555,
+    3.95,
+    4
+   ],
+   [
+    "verbs",
+    "not know all past tense verbs. That is",
+    591,
+    597,
+    3.72,
+    4
+   ],
+   [
+    "podcasts",
+    "like reading, listening to podcasts, and",
+    1489,
+    1496,
+    4.15,
+    3
+   ],
+   [
+    "organize",
+    "sleeping. These words help you organize",
+    1070,
+    1076,
+    3.98,
+    3
+   ],
+   [
+    "hobbies",
+    "daily life, hobbies, and English goal.",
+    1470,
+    1479,
+    3.94,
+    3
+   ],
+   [
+    "dislikes",
+    "dislikes, and your routine. But you may still feel nervous when you",
+    953,
+    962,
+    3.89,
+    3
+   ],
+   [
+    "fluency",
+    "But you may still struggle with fluency.",
+    1690,
+    1698,
+    3.02,
+    3
+   ],
+   [
+    "pronunciation",
+    "pronunciation. This answer is clear. It talks about",
+    2047,
+    2057,
+    3.51,
+    2
+   ],
+   [
+    "motivational",
+    "conversations, and motivational videos. Do not worry if you do not understand",
+    2518,
+    2526,
+    3.48,
+    2
+   ],
+   [
+    "connectors",
+    "Also, learn connectors. Connectors help you speak longer. Use words like",
+    2398,
+    2408,
+    3.47,
+    2
+   ],
+   [
+    "confidently",
+    "more confidently in real conversations. Sometimes I feel nervous but I practice",
+    1770,
+    1780,
+    3.41,
+    2
+   ],
+   [
+    "repetition",
+    "improve with repetition. Elementary level result.",
+    1524,
+    1533,
+    3.48,
     1
    ]
   ],
-  "voc": 0.028193832599118944,
+  "kxv": 2,
+  "roll_v": 1,
   "tx": "Hello and welcome. Today we are going to talk about a very useful and important topic for every English learner. What is your English level? Are you a beginner? Are you elementary? Are you intermediate? Are you upper intermediate? Or are you already advanced? Many English learners do not know their real English level. Some learners think my English is very bad but actually they can understand many things. Some learners think my English is very good but when they try to speak they cannot explain their ideas clearly. Some learners understand English videos but they cannot speak. Some learners … yet do not feel bad it only means you need to practice self-introduction more start with short sentences repeat them every day Speak about yourself in English for 1 minute. This is one of the best beginner exercises. Test two. Do you know basic daily life sentences? The second beginner test is daily life English. Can you understand and use simple daily life sentences? Listen to these sentences. I wake up in the morning. I drink water. I eat breakfast. I go to work. I study English. I read a book. I watch videos. I listen to music. I sleep at night. These are basic daily life sentences. … all past tense verbs. That is okay. But you should slowly learn common verbs. For example, go becomes went, eat becomes ate, see becomes saw, do becomes did, have becomes had. Learn these step by step. Do not try to learn everything in one day. Test five. Do you know basic vocabulary? The fifth beginner test is vocabulary. Vocabulary means words. Beginner learners should know common words from daily life. For example, family, food, water, house, school, work, friend, book, phone, morning, night, happy, sad, good, bad, big, small, easy, difficult. Now try to make sentences with these words. … is strong, your English will grow faster. So practice slowly. Repeat daily. Use simple words. Speak loudly. Make mistakes. Correct them and keep going. The goal is not perfection. The goal is progress. If you can speak a little more than yesterday, that is progress. If you learn one new word, that is progress. If you answer one question, that is progress. If you practice today, that is progress. So, keep learning. Your English level can improve, your confidence can grow, and step by step, you can move from beginner to the next level. Part two, elementary level test. Elementary level … and future. Test three. Can you talk about likes and dislikes? At elementary level, you should be able to talk about what you like and what you do not like. This is very useful in daily conversations. People may ask, \"What do you like doing? What food do you like? What kind of music do you like? Do you like learning English? What do you do in your free time?\" You can answer like this. I like reading books. I like listening to music. I enjoy watching movies. I like learning English because it helps me communicate. I do not like wasting time. I do not like waking up late. I do not like … get ready for the day. I work or study during the day. In my free time, I like reading, listening to podcasts, and watching useful videos. I practice English because I want to speak with confidence. Sometimes I make mistakes, but I'm improving step by step. This is a strong elementary answer. If you can speak for one minute using simple sentences, you are moving forward. If you cannot speak for one minute yet, practice slowly. Start with 30 seconds, then 45 seconds, then 1 minute. Your speaking will improve with repetition. Elementary level result. You may be at elementary level. If you … and speaking about my daily life. This answer is longer. It gives reasons. It explains feelings. It gives examples. This is intermediate speaking. Now test yourself. Can you answer these questions with four to six sentences? Why are you learning English? What do you do in your free time? What is your biggest goal? What is one habit you want to improve? What did you learn recently? If you can answer with details, you may be intermediate. Test two. Can you give opinions and reasons? At intermediate level, you should be able to give your opinion. You should not only say yes or no, you should … is to I am planning to. I would like to. I hope to. For example, my goal is to speak English with confidence. I am planning to practice every day for at least 15 minutes. I would like to improve my listening and speaking. I hope to communicate naturally in real conversations. This is intermediate English. Test five. Can you understand main ideas in English? Intermediate level is not only about speaking. Listening is also important. At intermediate level, you should understand the main idea of simple English videos, podcasts or conversations. You may not understand every word. That is okay. … example, talk about your daily routine. Talk about your English journey. Talk about your goals. Talk about one problem in your life. Talk about one lesson you learned. Talk about why English is important. Also, learn connectors. Connectors help you speak longer. Use words like because, but, so, however, for example, that is why in my opinion, first, second, finally. For example, I am learning English because I want to speak with confidence. Sometimes I make mistakes, but I continue practicing. I listen to English every day, so my understanding is improving. For example, I watch simple … means you can use simple words and short sentences. Elementary means you can talk about daily life and common topics. Intermediate means you can explain ideas, opinions, past experiences, and future plans. Upper intermediate means you can speak with more detail and talk about deeper topics. Advanced means you can explain complex ideas and communicate naturally in many situations. But remember this, your level is not your limit. Your level is only your starting point. Be honest about your level. Practice every day and step by step your English will become stronger, clearer, and more confident.",
   "gist": "s",
   "status": "ok",
