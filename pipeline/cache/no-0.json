@@ -48747,13 +48747,292 @@
  "50Ll8GWMDSI": {
   "channel": "Ett Lite Bildeglimt",
   "lang": "no",
-  "checked": "2026-11-13T04:43:05+00:00",
+  "checked": "2027-01-01T16:58:37+00:00",
   "title": "#9: Klart eg kan (Kid's Shows on NRK Super)",
   "duration": 189,
   "published": "20230304",
   "spoken": "",
   "spoken_v": 2,
-  "status": "nosubs"
+  "status": "ok",
+  "asr": "small",
+  "pace": 145.6,
+  "rare": 0.0463,
+  "var": 0.6644,
+  "cl": 0.0551,
+  "speech_s": 187.1,
+  "tokens": 454,
+  "kw": [
+   [
+    "barn",
+    "NRK Super er en TV-kanal som er rettet mot barn og ungdom.",
+    5,
+    12,
+    5.74,
+    6
+   ],
+   [
+    "nye",
+    "Og cirka, er det nye tider, nye episoder i verden, nei, det varierer litt toll episoder etter år, nye episoder etter annet år.",
+    96,
+    106,
+    5.69,
+    3
+   ],
+   [
+    "andre",
+    "Det er i brylluppet for andre.",
+    143,
+    146,
+    5.6,
+    3
+   ],
+   [
+    "tror",
+    "Og så er det å... Jeg tror det var å framføre noe.",
+    138,
+    144,
+    5.51,
+    3
+   ],
+   [
+    "helt",
+    "og så det er å må gjøre at de får det til helt til slutt.",
+    48,
+    55,
+    4.78,
+    3
+   ],
+   [
+    "episoder",
+    "Og cirka, er det nye tider, nye episoder i verden, nei, det varierer litt toll episoder etter år, nye episoder etter annet år.",
+    96,
+    106,
+    4.6,
+    3
+   ],
+   [
+    "aktivitet",
+    "Og det det går ut på er at det er barn som har en sport eller gjør noe, en aktivitet,",
+    29,
+    39,
+    4.56,
+    3
+   ],
+   [
+    "serie",
+    "I dag skal vi anbefale et TV-program, en TV-serie, som går på NRK Super.",
+    0,
+    6,
+    4.73,
+    2
+   ]
+  ],
+  "kx": [
+   [
+    "nrk",
+    "I dag skal vi anbefale et TV-program, en TV-serie, som går på NRK Super.",
+    0,
+    6,
+    5.3,
+    3
+   ],
+   [
+    "jobbe",
+    "Det er veldig koselig at de har et fokus, virker det sånn, på dette med å jobbe heller enn bare det å være best.",
+    166,
+    177,
+    5.29,
+    3
+   ],
+   [
+    "klart",
+    "Så i dag snakker vi om klart eg kan.",
+    12,
+    18,
+    5.26,
+    3
+   ],
+   [
+    "kommer",
+    "Det kommer sikkert litt korona inn i her på Ørla for mange.",
+    105,
+    111,
+    5.74,
+    2
+   ],
+   [
+    "sånn",
+    "Det er litt fremføring. Det som kanskje er litt skummelt, eller som du kanskje tror er litt vanskelig, som et barn, at du er åssym og sånn.",
+    149,
+    161,
+    5.6,
+    2
+   ],
+   [
+    "prøve",
+    "Så det er prosessen med å kanskje prøve å ikke få det til, og så får de det til.",
+    54,
+    62,
+    5.42,
+    2
+   ],
+   [
+    "kunst",
+    "Er det bare liksom sport og kunst og sånt, eller er det også verdaksting?",
+    122,
+    128,
+    4.78,
+    1
+   ],
+   [
+    "program",
+    "I dag skal vi anbefale et TV-program, en TV-serie, som går på NRK Super.",
+    0,
+    6,
+    4.76,
+    1
+   ],
+   [
+    "grei",
+    "Så den var helt grei av og til så gikk jeg kanskje bort og laget litt mat og det er noen av tingene som er litt kjellig for en voksen å se p",
+    79,
+    92,
+    4.7,
+    1
+   ],
+   [
+    "voksen",
+    "Så den var helt grei av og til så gikk jeg kanskje bort og laget litt mat og det er noen av tingene som er litt kjellig for en voksen å se p",
+    79,
+    92,
+    4.63,
+    1
+   ],
+   [
+    "anbefale",
+    "I dag skal vi anbefale et TV-program, en TV-serie, som går på NRK Super.",
+    0,
+    6,
+    4.53,
+    1
+   ],
+   [
+    "koselig",
+    "Det er veldig koselig at de har et fokus, virker det sånn, på dette med å jobbe heller enn bare det å være best.",
+    166,
+    177,
+    4.49,
+    1
+   ],
+   [
+    "nederste",
+    "Men for eksempel, her er det nederste hjørnet, så er det å synå det.",
+    131,
+    139,
+    4.13,
+    1
+   ],
+   [
+    "varierer",
+    "Og cirka, er det nye tider, nye episoder i verden, nei, det varierer litt toll episoder etter år, nye episoder etter annet år.",
+    96,
+    106,
+    4.07,
+    1
+   ],
+   [
+    "hjørnet",
+    "Men for eksempel, her er det nederste hjørnet, så er det å synå det.",
+    131,
+    139,
+    3.97,
+    1
+   ],
+   [
+    "toll",
+    "Og cirka, er det nye tider, nye episoder i verden, nei, det varierer litt toll episoder etter år, nye episoder etter annet år.",
+    96,
+    106,
+    3.84,
+    1
+   ],
+   [
+    "skummelt",
+    "Det er litt fremføring. Det som kanskje er litt skummelt, eller som du kanskje tror er litt vanskelig, som et barn, at du er åssym og sånn.",
+    149,
+    161,
+    3.73,
+    1
+   ],
+   [
+    "dikter",
+    "Å synge eller lese dikter eller noe sånt.",
+    145,
+    148,
+    3.6,
+    1
+   ],
+   [
+    "fremføring",
+    "Det er litt fremføring. Det som kanskje er litt skummelt, eller som du kanskje tror er litt vanskelig, som et barn, at du er åssym og sånn.",
+    149,
+    161,
+    3.39,
+    1
+   ],
+   [
+    "igen",
+    "Igen, dette er en fra Vestlande, så det er Ny-Norsk.",
+    17,
+    23,
+    3.05,
+    1
+   ],
+   [
+    "framføre",
+    "Og så er det å... Jeg tror det var å framføre noe.",
+    138,
+    144,
+    3.04,
+    1
+   ],
+   [
+    "dagligdags",
+    "Så det også er, aktiviteterne er ofte da vanlige dagligdags aktiviteter som folk holder på med, er det mye,",
+    110,
+    123,
+    3.03,
+    1
+   ],
+   [
+    "korona",
+    "Det kommer sikkert litt korona inn i her på Ørla for mange.",
+    105,
+    111,
+    2.65,
+    1
+   ],
+   [
+    "strevsomt",
+    "Og med denne så er barna kanskje litt mer kunstig, så ikke like naturlig, så det er litt av og til litt strevsomt å se på.",
+    61,
+    73,
+    2.28,
+    1
+   ]
+  ],
+  "kxv": 2,
+  "roll_v": 1,
+  "tx": "I dag skal vi anbefale et TV-program, en TV-serie, som går på NRK Super. NRK Super er en TV-kanal som er rettet mot barn og ungdom. Så i dag snakker vi om klart eg kan. Igen, dette er en fra Vestlande, så det er Ny-Norsk. Det er for kanskje fra 5-7-8-9 år. Og det det går ut på er at det er barn som har en sport eller gjør noe, en aktivitet, som det er noe de har lyst til å få til. Og så klart jeg kan, selvfølgelig kan jeg, og så det er å må gjøre at de får det til helt til slutt. Så det er prosessen med å kanskje prøve å ikke få det til, og så får de det til. Og med denne så er barna kanskje litt mer kunstig, så ikke like naturlig, så det er litt av og til litt strevsomt å se på. Men likevel så var det en av de programene som jeg kunne sitte og se på sammen med barna mine når de så på deg. Så den var helt grei av og til så gikk jeg kanskje bort og laget litt mat og det er noen av tingene som er litt kjellig for en voksen å se på. Det ser ut som det er ganske mange sæsanger. Her er det 8 sæsanger. Og cirka, er det nye tider, nye episoder i verden, nei, det varierer litt toll episoder etter år, nye episoder etter annet år. Det kommer sikkert litt korona inn i her på Ørla for mange. Så det også er, aktiviteterne er ofte da vanlige dagligdags aktiviteter som folk holder på med, er det mye, Er det bare liksom sport og kunst og sånt, eller er det også verdaksting? Nei, det blir det ikke helt verdakst, da. Men for eksempel, her er det nederste hjørnet, så er det å synå det. Og så er det å... Jeg tror det var å framføre noe. Det er i brylluppet for andre. Å synge eller lese dikter eller noe sånt. Ja, og så vet barnet opp en annen gang. Det er litt fremføring. Det som kanskje er litt skummelt, eller som du kanskje tror er litt vanskelig, som et barn, at du er åssym og sånn. Ikke sikker på om du kommer til å klare, så prøver du, og så jobber du mot det, og så får du det til. Det er veldig koselig at de har et fokus, virker det sånn, på dette med å jobbe heller enn bare det å være best. At tro av på seg selv og måtte jobbe for det. Så dette er en anbefalling. Vi anbefaller at dere sjekker ut serien klart Jeg kan på NRK Super.",
+  "gist": "w",
+  "src": "asr",
+  "fdiff": 47.5,
+  "llm": [
+   55,
+   50,
+   53
+  ],
+  "llmv": 3
  },
  "iDlPh2n9ieU": {
   "channel": "Ett Lite Bildeglimt",
