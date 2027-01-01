@@ -48069,13 +48069,428 @@
  "LC4ca_Tyi3o": {
   "channel": "Ett Lite Bildeglimt",
   "lang": "no",
-  "checked": "2026-11-13T04:13:57+00:00",
+  "checked": "2027-01-01T14:03:09+00:00",
   "title": "#8: Dialekter (Daily Life Chit-Chat)",
   "duration": 1190,
   "published": "20230321",
   "spoken": "",
   "spoken_v": 2,
-  "status": "nosubs"
+  "status": "ok",
+  "asr": "small",
+  "pace": 136.6,
+  "rare": 0.043,
+  "var": 0.6942,
+  "cl": 0.0626,
+  "speech_s": 1186.2,
+  "tokens": 2700,
+  "kw": [
+   [
+    "snakker",
+    "Hvilken dialekt snakker du egentlig? Jeg vet ikke om... Jeg har egentlig ikke noe tenkt over det.",
+    0,
+    9,
+    5.46,
+    24
+   ],
+   [
+    "ord",
+    "Det er helt forskjellige ord, ordene man bruker er veldig forskjellig.",
+    222,
+    231,
+    5.39,
+    18
+   ],
+   [
+    "skriver",
+    "Men man skriver jo ikke på dialekt med mindre man er 10-åring og skriver på tekstmelding.",
+    748,
+    757,
+    5.25,
+    18
+   ],
+   [
+    "bodd",
+    "men med mix fra andre steder, for jeg vokst opp og bodd mange forskjellige steder.",
+    14,
+    23,
+    4.96,
+    16
+   ],
+   [
+    "helt",
+    "Jeg bodde i, men ikke så stor i det helt.",
+    69,
+    73,
+    4.78,
+    13
+   ],
+   [
+    "forskjellig",
+    "Så for i Tromsø da er det litt, og det er jo vanskelig for du kan bo på Tromsøya, og så kan du bo i nærområdet, og der sier du oren og forsk",
+    154,
+    170,
+    4.68,
+    13
+   ],
+   [
+    "standard",
+    "Det noe som er veldig unikt i Norge er at det er ingen standard-dialekt.",
+    424,
+    431,
+    4.72,
+    7
+   ],
+   [
+    "skjønner",
+    "Men folk skjønner hverandre for det meste.",
+    236,
+    240,
+    4.62,
+    5
+   ],
+   [
+    "dialekt",
+    "Hvilken dialekt snakker du egentlig? Jeg vet ikke om... Jeg har egentlig ikke noe tenkt over det.",
+    0,
+    9,
+    4.03,
+    40
+   ],
+   [
+    "bokmål",
+    "Når jeg er i bodd i trøndelag, da brukte vi bokmål på den skolen du gikk på.",
+    759,
+    770,
+    3.88,
+    15
+   ],
+   [
+    "sleit",
+    "Så jeg sleit, jeg måtte ha både Ny-Norsk og bokmål, og jeg sleit med at det var så mye nytt samtidig.",
+    913,
+    921,
+    4.13,
+    5
+   ],
+   [
+    "utlandet",
+    "Og så har jeg bodd i utlandet en del.",
+    44,
+    48,
+    3.66,
+    4
+   ],
+   [
+    "trøndersk",
+    "Ikke sånn fin trøndersk, som de snakker i Trondheim, men bygde trøndersk.",
+    56,
+    64,
+    3.46,
+    6
+   ],
+   [
+    "derifra",
+    "Og så flyttet jeg derifra, når det var 6 måneder gammel.",
+    27,
+    31,
+    3.33,
+    2
+   ],
+   [
+    "teams",
+    "Og så har vi sånn teams på...",
+    1038,
+    1042,
+    3.29,
+    2
+   ],
+   [
+    "vannet",
+    "Til og med, vannet og vannet, og så er det forskjellige grammatikk, og så har man forskjellige ord som finnes i din dialekt, eller i en dial",
+    569,
+    585,
+    3.21,
+    2
+   ],
+   [
+    "herifra",
+    "så jeg begynner, når jeg snakker med folk herifra, så har jeg mer og mer ord som er herifra.",
+    711,
+    719,
+    2.83,
+    5
+   ],
+   [
+    "bønner",
+    "På norsk har man også dette med trykke med bønner og bønner.",
+    557,
+    563,
+    2.77,
+    4
+   ],
+   [
+    "tonefallet",
+    "Det er ikke bare uten hvilke lyder du har i dialekten, det er ikke bare tonefallet.",
+    546,
+    558,
+    2.7,
+    3
+   ]
+  ],
+  "kx": [
+   [
+    "sånn",
+    "Ikke sånn fin trøndersk, som de snakker i Trondheim, men bygde trøndersk.",
+    56,
+    64,
+    5.6,
+    15
+   ],
+   [
+    "hører",
+    "Men i Norge så er det ikke sånn. Det er ingen standard dialekt. På radion så hører du alle dialekter på TV, alle dialekter, og det er noe ma",
+    463,
+    476,
+    5.42,
+    14
+   ],
+   [
+    "andre",
+    "men med mix fra andre steder, for jeg vokst opp og bodd mange forskjellige steder.",
+    14,
+    23,
+    5.6,
+    13
+   ],
+   [
+    "bruker",
+    "Det er helt forskjellige ord, ordene man bruker er veldig forskjellig.",
+    222,
+    231,
+    5.68,
+    12
+   ],
+   [
+    "lære",
+    "Så du må nesten justere det, hvis du ikke tvinger dem til å lære det.",
+    595,
+    602,
+    5.28,
+    11
+   ],
+   [
+    "kommer",
+    "Men når det kommer så langt nord, så er det ikke det samme.",
+    114,
+    120,
+    5.74,
+    10
+   ],
+   [
+    "kjenner",
+    "Og her er det et annet ord som jeg hørte nylig, ja, sånn som, jeg har noen jeg kjenner i Trondheim,",
+    638,
+    649,
+    4.76,
+    3
+   ],
+   [
+    "spesielt",
+    "Og man må bare, og jeg tror det er spesielt i ordene, som når du snakker veldig brett, så er det vanskelig for andre.",
+    584,
+    596,
+    4.72,
+    3
+   ],
+   [
+    "greit",
+    "Det er jeg lært i Ny-Norsk først, og så flyttet vi da jeg var 12, tror jeg, og da bytte vi til bokmål, og det gikk helt greit.",
+    891,
+    903,
+    4.7,
+    3
+   ],
+   [
+    "kanal",
+    "– Nei, ikke sant. – Kanskje på TV, men det var nesten ingen kanal.",
+    294,
+    299,
+    4.27,
+    3
+   ],
+   [
+    "sant",
+    "Ja, ikke sant. Så da fikk du innflyttelse fra andre...",
+    77,
+    82,
+    4.27,
+    3
+   ],
+   [
+    "kollegaen",
+    "– Ja, men jeg hadde litt problem, fordi han er en av kollegaen min, og kollegaen er noen man jobber med.",
+    306,
+    314,
+    4.22,
+    3
+   ],
+   [
+    "nynorsk",
+    "Der kan du velge, fordi det ikke før jeg var voksen, at jeg fant ut at de snakker ordene og beginger og hvordan vi snakker på Trøndersk er m",
+    769,
+    785,
+    4.16,
+    3
+   ],
+   [
+    "stolthet",
+    "Det er en sånn stolthet i det.",
+    382,
+    388,
+    4.08,
+    3
+   ],
+   [
+    "nærhet",
+    "Naven var så fremmed på en måte, og i jobben min trenger de en nærhet.",
+    1016,
+    1024,
+    3.88,
+    3
+   ],
+   [
+    "elva",
+    "men før så kunne du høre om du var fra den siden av elva i en bygd, i ei lita bygd,",
+    679,
+    687,
+    3.86,
+    3
+   ],
+   [
+    "lita",
+    "Og så når jeg var lita, så bodde jeg i Trøndelag.",
+    47,
+    52,
+    3.71,
+    3
+   ],
+   [
+    "selvom",
+    "Så jeg slegte faktisk selvom jeg var jo norsk, så jeg måtte jo bare ha både bokmål og ny norsk.",
+    948,
+    956,
+    4.0,
+    2
+   ],
+   [
+    "kjempegøy",
+    "Kanskje jeg må spørre hun jeg hørte det fra, hva det ordet var, og så putte de i kommentar for hjertet, for det var kjempegøy, jeg hadde ald",
+    626,
+    636,
+    3.57,
+    1
+   ],
+   [
+    "putt",
+    "De var fra Bergen og Stavanger, og Stavanger er et sted som Bergen, jeg har aldri putt her.",
+    278,
+    289,
+    3.57,
+    1
+   ],
+   [
+    "lyder",
+    "Det er ikke bare uten hvilke lyder du har i dialekten, det er ikke bare tonefallet.",
+    546,
+    558,
+    3.55,
+    1
+   ],
+   [
+    "sære",
+    "og så miste man noen av de der litt sære ordene, eller at tonefaller endrer seg litt, eller i de store byene så er de jo alltid folk fra ove",
+    195,
+    208,
+    3.54,
+    1
+   ],
+   [
+    "fundament",
+    "Men som begynte jeg å slite med Ny-Norsk, for jeg hadde også bodd i utlandet da jeg var barn, så jeg hadde ikke sånn kjempegod, stærkt funda",
+    902,
+    914,
+    3.53,
+    1
+   ],
+   [
+    "rytmen",
+    "Og tonefallet og rytmen er mer og mer, og jeg kjenner folk som er herifra,",
+    718,
+    726,
+    3.5,
+    1
+   ],
+   [
+    "stereotyper",
+    "Og så er det kanskje på TV når de har gangster-roller eller stereotyper som kommer fra andre deler av landet, som har andre dialekter.",
+    450,
+    464,
+    2.82,
+    1
+   ],
+   [
+    "teksting",
+    "de er tvunget til å lære bokmål fra tidligere av egeni, for det er så mange bøker som er teksting.",
+    856,
+    865,
+    2.82,
+    1
+   ],
+   [
+    "oren",
+    "Så for i Tromsø da er det litt, og det er jo vanskelig for du kan bo på Tromsøya, og så kan du bo i nærområdet, og der sier du oren og forsk",
+    154,
+    170,
+    2.81,
+    1
+   ],
+   [
+    "tekstmelding",
+    "Men man skriver jo ikke på dialekt med mindre man er 10-åring og skriver på tekstmelding.",
+    748,
+    757,
+    2.81,
+    1
+   ],
+   [
+    "nærområdet",
+    "Så for i Tromsø da er det litt, og det er jo vanskelig for du kan bo på Tromsøya, og så kan du bo i nærområdet, og der sier du oren og forsk",
+    154,
+    170,
+    2.68,
+    1
+   ],
+   [
+    "intressant",
+    "Det går seg til. Men det er fortsatt noen... Jeg synes egerni dialekter er veldig intressant.",
+    372,
+    380,
+    2.47,
+    1
+   ]
+  ],
+  "kxv": 2,
+  "roll_v": 1,
+  "tx": "Hvilken dialekt snakker du egentlig? Jeg vet ikke om... Jeg har egentlig ikke noe tenkt over det. Jeg har ikke noe gått svar, for jeg tror det er veldig østlennning, men med mix fra andre steder, for jeg vokst opp og bodd mange forskjellige steder. Så du var født på Oslo? Du har født i Bærum? Ja, som er ganske nært Oslo. Og så flyttet jeg derifra, når det var 6 måneder gammel. Ok, så du lært det ikke å snakke da du bodde på Østlandet? Nei, men morami er derifra. Så hun snakker Østlandings... Østlandning. Og så har jeg bodd i utlandet en del. Og så når jeg var lita, så bodde jeg i Trøndelag. … er mye nærmere Østlennning enn når man er, for eksempel, i Harsdag eller Tromsø. For jeg har bodd i Tromsø, og egeni så har vi funnet ut at du har bodd mange av de samme steder, men ikke samtidig som jeg. Så for i Tromsø da er det litt, og det er jo vanskelig for du kan bo på Tromsøya, og så kan du bo i nærområdet, og der sier du oren og forskjellig. Det er ikke så langt du skal før det begynner å bli forskjellig. Ja, og det er egentlig veldig vanskelig. De som har bodd på et sted hele livet, har gjerne en ganske klar dialekt. Men det er frygtelig mange som flytter, og så gifter de … og da både tromsø. Og jeg hadde begynt å ta på meg tromsøværing-dialekten. Bare litt i kantene, og litt trøndersk, men med flyt inn til Tromsø dialekten. Og så hadde jeg noen kollegaer. De var fra Bergen og Stavanger, og Stavanger er et sted som Bergen, jeg har aldri putt her. Så det er Vestland, Søland, men det er en dialekt som jeg aldri har hørt før egeni. – Nei, ikke sant. – Kanskje på TV, men det var nesten ingen kanal. – Ja, ikke sant. – Men det var jo alltid noen på Barnet-TV som var fra Bergen. Det var noen veldig kjente Barnet-TV-programmer. – Ja, men jeg hadde litt problem, … det er fortsatt noen... Jeg synes egerni dialekter er veldig intressant. For det er noen som holder på dialekten sin veldig. Det er en sånn stolthet i det. Det er en del av identiteten. Hvem de er og hvor de er fra. De har ikke lyst til å gjøre at det blir mye i kantene. Det er ikke en stolthet at folk ikke skjønner dem. Men jeg bør ikke måtte forandre meg for at du skal kunne skjønne meg. Du må prøve mer, for å vise at jeg har nok ferdig del. Jeg vet ikke helt. Det er en litt interessant fenomen, synes jeg. Men det er egentlig i Norge. Det noe som er veldig unikt i Norge er at det er … i forbindelse med at han bruker den dialekten som han har, jeg husker ikke detaljene. Men han fikk en pris fordi det var så verdensatt at han hadde så sterk tilknyttning til en dialekt som ikke er oslo. Jeg merker det når jeg hører han ofte på radion, og da merker jeg at han snakker sakte og tydelig, og han bruker de ordene som de bruker fra der han er. Det er veldig tydelig at han gjør ikke om, for de ordene man bruker er veldig forskjellig. Det er ikke bare uten hvilke lyder du har i dialekten, det er ikke bare tonefallet. På norsk har man også dette med trykke med bønner og bønner. Det … i kommentar for hjertet, for det var kjempegøy, jeg hadde aldri hørt det før. Og det er noe som de har her. Og her er det et annet ord som jeg hørte nylig, ja, sånn som, jeg har noen jeg kjenner i Trondheim, som igjen snakker Trøndersk, og så snakker jeg Trøndersk, når jeg var lita, men han lærte av meg matin og sopin, som betyr sjulten. Men det er liksom ide områdebare, og det er det som er litt kjekt at alle måsteder liksom har sine egne ord som Andrike bruker, og før, nå er det jo som du ser at det blir mer og mer blandat sammen, men før så kunne du høre om du var fra den siden av elva i … jo ikke på dialekt med mindre man er 10-åring og skriver på tekstmelding. Hva skriver du? Når jeg er i bodd i trøndelag, da brukte vi bokmål på den skolen du gikk på. Der kan du velge, fordi det ikke før jeg var voksen, at jeg fant ut at de snakker ordene og beginger og hvordan vi snakker på Trøndersk er mye mer lik hvordan de skriver på Nynorsk. Hvertfall der du var. I Trondheim så er det kanskje nærmere bokmål på en del måter. Det er litt vanskelig å si dialekter her, bare så mærkelig. Men mye av det vi snakket der, det er veldig likt nynarsk. Men vi skolen, for skolen kan velge, og … at engelske morsk måle mitt, så norsk er andre måle mitt, og da slappe jeg å lære nye norsk. Hvor så fornøyde du? Det er jeg lært i Ny-Norsk først, og så flyttet vi da jeg var 12, tror jeg, og da bytte vi til bokmål, og det gikk helt greit. Men som begynte jeg å slite med Ny-Norsk, for jeg hadde også bodd i utlandet da jeg var barn, så jeg hadde ikke sånn kjempegod, stærkt fundament i Ny-Norsk. Så jeg sleit, jeg måtte ha både Ny-Norsk og bokmål, og jeg sleit med at det var så mye nytt samtidig. Så det var mange ændringer jeg takklede egentlig, eller hvertfall da jeg var barn, så syntes jeg … med. Ja, skriver med. Når jeg fikk jobb her, de jeg jobbet med, er de bor her i områdebara, og jeg følte at jeg var med utenlansk utdanning og utenlansk bakgrunn. Naven var så fremmed på en måte, og i jobben min trenger de en nærhet. Så da begynte jeg å... Jeg snakker ikke herifra. Ja, ikke sånn dialekten. Ja, dialekten. Så da lærte jeg meg å skrive Ny-Norsk. Og jeg skriver Ny-Norsk når jeg skriver e-poster til de som er her. Og så har vi sånn teams på... Microsoft teams på jobben. Også når jeg skriver innenfor distrikte vårt, så skriver jeg på Ny-Norsk. Selvom ikke alle skriver nye norsk, … rundt det. Han lærer jo nye norsk sin de bor her, men når han vet at det er så mange som sliter med nye norsk, Det er viktigere å kommunisere effektivt enn å holde på en dialekt, mener han, for det er en veldig pragmatisk måte å tenke på. Nei, så jeg liker dialekter, og jeg liker spesielt forskjeller og forskjellige ord, og jeg synes, liksom, jeg stor koser meg når det er et nytt ord som oppdager, som vi bruker her og ikke andre. Og så når spesielle barna mine bruker de ordene. Ja, fordi de går jo på skole her, og de snakker jo den dialektier som er lokalt her. Ælde, jeg skjønner på gøy.",
+  "gist": "s",
+  "src": "asr",
+  "fdiff": 1.1,
+  "llm": [
+   62,
+   55,
+   60
+  ],
+  "llmv": 3
  },
  "yOfVs72VEc4": {
   "channel": "Ett Lite Bildeglimt",
