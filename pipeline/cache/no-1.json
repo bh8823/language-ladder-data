@@ -48102,13 +48102,308 @@
  "XtKtxaoa5lg": {
   "channel": "Ett Lite Bildeglimt",
   "lang": "no",
-  "checked": "2026-11-13T04:48:41+00:00",
+  "checked": "2027-01-01T11:10:05+00:00",
   "title": "#11: Bli med heim (Kid's Shows on NRK Super)",
   "duration": 233,
   "published": "20230318",
   "spoken": "",
   "spoken_v": 2,
-  "status": "nosubs"
+  "status": "ok",
+  "asr": "small",
+  "pace": 141.6,
+  "rare": 0.0478,
+  "var": 0.7087,
+  "cl": 0.0588,
+  "speech_s": 230.6,
+  "tokens": 544,
+  "kw": [
+   [
+    "barn",
+    "I dag skal vi anbefale en serie som går på NRK Super, og NRK Super er en TV-kanal som er rettet mot barn og ungdom.",
+    0,
+    10,
+    5.74,
+    5
+   ],
+   [
+    "andre",
+    "Og så her så ser jeg at de skriver på Ny-Norsk, de andre vi har sett på, så har de skrevet på bokmål.",
+    114,
+    121,
+    5.6,
+    5
+   ],
+   [
+    "snakke",
+    "Og serien som vi skal snakke om i dag heter Bli med hjem.",
+    10,
+    15,
+    5.46,
+    4
+   ],
+   [
+    "hørt",
+    "De kan være vanskelig å forstå, hvis man har mest hørt dialektene rundt Oslo og på Østlandet.",
+    87,
+    99,
+    5.42,
+    3
+   ],
+   [
+    "forskjellige",
+    "Så de snakker alle de forskjellige dialektene som man har her på Vestlandet.",
+    25,
+    31,
+    4.68,
+    7
+   ],
+   [
+    "greit",
+    "Det er greit å være annerledes.",
+    82,
+    85,
+    4.7,
+    3
+   ],
+   [
+    "serie",
+    "I dag skal vi anbefale en serie som går på NRK Super, og NRK Super er en TV-kanal som er rettet mot barn og ungdom.",
+    0,
+    10,
+    4.73,
+    2
+   ],
+   [
+    "anbefale",
+    "I dag skal vi anbefale en serie som går på NRK Super, og NRK Super er en TV-kanal som er rettet mot barn og ungdom.",
+    0,
+    10,
+    4.53,
+    2
+   ],
+   [
+    "dialektene",
+    "Så de snakker alle de forskjellige dialektene som man har her på Vestlandet.",
+    25,
+    31,
+    4.03,
+    5
+   ],
+   [
+    "bokmål",
+    "Og så her så ser jeg at de skriver på Ny-Norsk, de andre vi har sett på, så har de skrevet på bokmål.",
+    114,
+    121,
+    3.88,
+    3
+   ],
+   [
+    "heter",
+    "Og serien som vi skal snakke om i dag heter Bli med hjem.",
+    10,
+    15,
+    4.02,
+    2
+   ],
+   [
+    "heim",
+    "Ja, eller Bli med heim. Så dette er regling fra Vestlandet.",
+    15,
+    20,
+    3.55,
+    3
+   ]
+  ],
+  "kx": [
+   [
+    "nrk",
+    "I dag skal vi anbefale en serie som går på NRK Super, og NRK Super er en TV-kanal som er rettet mot barn og ungdom.",
+    0,
+    10,
+    5.3,
+    3
+   ],
+   [
+    "annerledes",
+    "Det er greit å være annerledes.",
+    82,
+    85,
+    4.96,
+    3
+   ],
+   [
+    "synes",
+    "Å, spennende. Vi er på Vestlandet nå, så vi synes det er litt ekstra spennende.",
+    20,
+    25,
+    5.54,
+    2
+   ],
+   [
+    "vanskelig",
+    "De kan være vanskelig å forstå, hvis man har mest hørt dialektene rundt Oslo og på Østlandet.",
+    87,
+    99,
+    5.54,
+    2
+   ],
+   [
+    "hjem",
+    "Og serien som vi skal snakke om i dag heter Bli med hjem.",
+    10,
+    15,
+    5.49,
+    2
+   ],
+   [
+    "liv",
+    "hvor man bor og at vi lever veldig forskjellige liv, og det er kjekt å bli kjent med hverandre.",
+    74,
+    83,
+    5.48,
+    2
+   ],
+   [
+    "fylkene",
+    "De forandrer på fylkene for noen år siden, og nå er det veldig forvirrende på de som er oppvokst før de gjorde det.",
+    45,
+    54,
+    4.25,
+    2
+   ],
+   [
+    "helt",
+    "Og kanskje helt uforståelig i begynnelsen.",
+    108,
+    111,
+    4.78,
+    1
+   ],
+   [
+    "hit",
+    "Og så er det også å bli med heim til nye normen, så de som er tilflyttere til Norge, eller andre generasjonsbarn da, så forældrene har flytt",
+    187,
+    201,
+    4.76,
+    1
+   ],
+   [
+    "daglig",
+    "Også for å lære om norsk kultur. Det er daglig livet til folk som bor i Norge.",
+    164,
+    170,
+    4.75,
+    1
+   ],
+   [
+    "utvikle",
+    "Ja, så veldig, veldig greit for å utvikle sånn dagligdagsordforråd.",
+    159,
+    165,
+    4.73,
+    1
+   ],
+   [
+    "herlig",
+    "Ja, herlig. Og dette er rett av mot litt yngre barn, kanskje 28 års alderen, eller?",
+    205,
+    213,
+    4.7,
+    1
+   ],
+   [
+    "inkluderende",
+    "Ja, så det er veldig inkluderende da.",
+    200,
+    206,
+    4.17,
+    1
+   ],
+   [
+    "kjekt",
+    "hvor man bor og at vi lever veldig forskjellige liv, og det er kjekt å bli kjent med hverandre.",
+    74,
+    83,
+    4.12,
+    1
+   ],
+   [
+    "oppvokst",
+    "De forandrer på fylkene for noen år siden, og nå er det veldig forvirrende på de som er oppvokst før de gjorde det.",
+    45,
+    54,
+    4.09,
+    1
+   ],
+   [
+    "anbefaling",
+    "Så dette er en anbefaling. Vi anbefaler at dere sjekker ut bli med heim på NRK Super.",
+    224,
+    232,
+    4.0,
+    1
+   ],
+   [
+    "begynnelsen",
+    "Og kanskje helt uforståelig i begynnelsen.",
+    108,
+    111,
+    3.85,
+    1
+   ],
+   [
+    "uforståelig",
+    "Og kanskje helt uforståelig i begynnelsen.",
+    108,
+    111,
+    3.83,
+    1
+   ],
+   [
+    "normen",
+    "Og så er det også å bli med heim til nye normen, så de som er tilflyttere til Norge, eller andre generasjonsbarn da, så forældrene har flytt",
+    187,
+    201,
+    3.51,
+    1
+   ],
+   [
+    "ordforråd",
+    "Og igjen for ordforråd, så lærer man om de verdakslige tingene.",
+    153,
+    160,
+    3.17,
+    1
+   ],
+   [
+    "forvirrende",
+    "De forandrer på fylkene for noen år siden, og nå er det veldig forvirrende på de som er oppvokst før de gjorde det.",
+    45,
+    54,
+    3.03,
+    1
+   ],
+   [
+    "stavemåtene",
+    "Altså litt stavemåtene. Men dette er da en... Å, det er mange sæsonger, seks sæsonger.",
+    135,
+    146,
+    2.47,
+    1
+   ]
+  ],
+  "kxv": 2,
+  "roll_v": 1,
+  "tx": "I dag skal vi anbefale en serie som går på NRK Super, og NRK Super er en TV-kanal som er rettet mot barn og ungdom. Og serien som vi skal snakke om i dag heter Bli med hjem. Ja, eller Bli med heim. Så dette er regling fra Vestlandet. Å, spennende. Vi er på Vestlandet nå, så vi synes det er litt ekstra spennende. Så de snakker alle de forskjellige dialektene som man har her på Vestlandet. Veldig mye fra gammel sångene og fjorene. Vi kan snakke om det en annen gang, men Norge er delt opp i områder som heter fylker. De forandrer på fylkene for noen år siden, og nå er det veldig forvirrende på de som er oppvokst før de gjorde det. Ja, vi sier fortsatt sånger og fyrhøyrene. Det dette er, er at vi får bli med barn fra forskjellige bakgrunn, og vi blir med dem hjem. Og så ser vi hvordan hverdagen deres er. Så igjen så er det bare, målet er nok, bare å se at det er mange forskjellige slags barn her i området, hvor man bor og at vi lever veldig forskjellige liv, og det er kjekt å bli kjent med hverandre. Det er greit å være annerledes. Så dialektene, dette er Vestlands dialekter. De kan være vanskelig å forstå, hvis man har mest hørt dialektene rundt Oslo og på Østlandet. Eller hvis de har mest hørt deg. Eller hvis de har hørt mye på vei, så kan Vestlands dialektene være litt vanskeligere. Og kanskje helt uforståelig i begynnelsen. Ja, for det er veldig annerledes. Det er veldig annerledes. Og så her så ser jeg at de skriver på Ny-Norsk, de andre vi har sett på, så har de skrevet på bokmål. Og Ny-Norsk og bokmål, de er veldig like på mange måter. Men det er noen ganger forskjellige ord, noen ganger litt forskjellig grammatikk. Og kjøn på ord er noen ganger forskjellig på Ny-Norsk og bokmål. Altså litt stavemåtene. Men dette er da en... Å, det er mange sæsonger, seks sæsonger. Men igjen, så er det bare... Man ser hvordan verdagen til barn er her i Norge. Og igjen for ordforråd, så lærer man om de verdakslige tingene. Ja, så veldig, veldig greit for å utvikle sånn dagligdagsordforråd. Også for å lære om norsk kultur. Det er daglig livet til folk som bor i Norge. Det er så mange ting som, ja, det er anledes her i Norge enn det er i andre land, og så snakker de nok ikke direkte om det, men du kommer til å merke det, at det er ting som går igjen, som er vanligere i Norge enn andre sted. Og så er det også å bli med heim til nye normen, så de som er tilflyttere til Norge, eller andre generasjonsbarn da, så forældrene har flyttet hit, eller... Ja, så det er veldig inkluderende da. Ja, herlig. Og dette er rett av mot litt yngre barn, kanskje 28 års alderen, eller? Ja, sikkert. 5-åringer synes det er greit å se på, og så når du begynner å bli 11, så er det ikke likeintressant. Ja, det blir litt kjedelig redan. Så dette er en anbefaling. Vi anbefaler at dere sjekker ut bli med heim på NRK Super.",
+  "gist": "w",
+  "src": "asr",
+  "fdiff": 19.2,
+  "llm": [
+   52,
+   50,
+   51
+  ],
+  "llmv": 3
  },
  "lLAmBCi5yoY": {
   "channel": "Ett Lite Bildeglimt",
