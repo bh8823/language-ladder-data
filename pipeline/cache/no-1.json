@@ -48506,13 +48506,332 @@
  "W_XQ17xCBs0": {
   "channel": "Ett Lite Bildeglimt",
   "lang": "no",
-  "checked": "2026-11-13T04:35:26+00:00",
+  "checked": "2027-01-01T22:06:10+00:00",
   "title": "#7: Tords garasje (Kid's Shows on NRK Super)",
   "duration": 274,
   "published": "20230218",
   "spoken": "",
   "spoken_v": 2,
-  "status": "nosubs"
+  "status": "ok",
+  "asr": "small",
+  "pace": 141.6,
+  "rare": 0.0668,
+  "var": 0.6691,
+  "cl": 0.059,
+  "speech_s": 272.8,
+  "tokens": 644,
+  "kw": [
+   [
+    "snakker",
+    "Han er bare så god og begeisteret og naturlig, hvordan han snakker om ting og han forklarer og er utforskende og begeisteret.",
+    54,
+    67,
+    5.46,
+    7
+   ],
+   [
+    "barn",
+    "Dette er rettet mot barn eller rettet mot ungdom.",
+    143,
+    150,
+    5.74,
+    6
+   ],
+   [
+    "vanlig",
+    "Så Tord er et ganske vanlig norsk navn.",
+    15,
+    18,
+    5.35,
+    6
+   ],
+   [
+    "liker",
+    "Og han forklarer, og grunnen til at jeg liker dette, er at han er skinnende.",
+    48,
+    55,
+    5.77,
+    5
+   ],
+   [
+    "program",
+    "Vi skal gjøre en anbefaling av et tv-program som sendes på NRK Super.",
+    0,
+    7,
+    4.76,
+    5
+   ],
+   [
+    "helt",
+    "som er nesten helt nord i Norge.",
+    108,
+    111,
+    4.78,
+    4
+   ],
+   [
+    "episode",
+    "Så her er det en episode som handler om reker.",
+    179,
+    184,
+    4.6,
+    2
+   ],
+   [
+    "naturen",
+    "Og det er bare så flott. Så jeg liker han veldig. Du får lære masse om sjøen og småkrip i sjøen eller naturen.",
+    66,
+    79,
+    4.59,
+    2
+   ],
+   [
+    "garasje",
+    "Og hva er en garasje? Garasje er at man parkerer en bil.",
+    212,
+    218,
+    3.69,
+    10
+   ],
+   [
+    "sjøen",
+    "Men dette er Torud Skarage, hvor han utforsker, vanligvis har det med sjøen å gjøre, eller ting i sjøen.",
+    38,
+    49,
+    4.17,
+    4
+   ],
+   [
+    "dialekt",
+    "Ja, så han snakker en annen dialekt.",
+    80,
+    85,
+    4.03,
+    4
+   ],
+   [
+    "utforske",
+    "Så hvis du liker å forke på ting og utforske ting, så er det et fint sted å ha det i stedet for inn i huset.",
+    254,
+    264,
+    3.91,
+    3
+   ],
+   [
+    "derifra",
+    "men programmet er fra derifra. Så det kan hende at de som er derifra og hører hans nakke siden,",
+    125,
+    133,
+    3.33,
+    2
+   ]
+  ],
+  "kx": [
+   [
+    "nord",
+    "Men Tord er fra Tromsø og snakker en dialekt som kommer som er nord fra.",
+    98,
+    105,
+    5.29,
+    5
+   ],
+   [
+    "andre",
+    "og i alt dette her er det andre ting.",
+    188,
+    191,
+    5.6,
+    4
+   ],
+   [
+    "ganske",
+    "Så Tord er et ganske vanlig norsk navn.",
+    15,
+    18,
+    5.52,
+    4
+   ],
+   [
+    "egentlig",
+    "Og dette er egentlig et program som er inn i et annet program som vi skal også snakke om, som er kråkeklubben.",
+    29,
+    39,
+    5.62,
+    3
+   ],
+   [
+    "sånn",
+    "Halvveist vanlig? Ja, det er ikke sånn som...",
+    20,
+    23,
+    5.6,
+    3
+   ],
+   [
+    "tror",
+    "Jeg tror for ungdom ville det være enn og litt mer spennende.",
+    156,
+    164,
+    5.51,
+    3
+   ],
+   [
+    "havet",
+    "Så det ligger ved havet. Og Egeni så vet jeg ikke om han er fra Tromsø,",
+    119,
+    125,
+    4.33,
+    2
+   ],
+   [
+    "handler",
+    "Så her er det en episode som handler om reker.",
+    179,
+    184,
+    4.76,
+    1
+   ],
+   [
+    "finnmark",
+    "Finnmark er helt nord. Men det er ganske helt nord.",
+    110,
+    116,
+    4.68,
+    1
+   ],
+   [
+    "anbefaler",
+    "Så tordsgarasje, det anbefaler vi at dere sjekker ut på NRK Super.",
+    266,
+    274,
+    4.53,
+    1
+   ],
+   [
+    "regne",
+    "Han har vært sennige. Et eller andet sted som også er noe på å regne med.",
+    135,
+    141,
+    4.52,
+    1
+   ],
+   [
+    "koselig",
+    "Ja, veldig koselig. Og hva er en garasje?",
+    211,
+    215,
+    4.49,
+    1
+   ],
+   [
+    "halvveist",
+    "Eller halvveist vanlig. Halvveist vanlig? Ja, det er ikke sånn som...",
+    17,
+    23,
+    4.14,
+    2
+   ],
+   [
+    "hanne",
+    "Ikke sikker på om det hanne skal garasje, men det skal være en garasje i hvert fall.",
+    221,
+    227,
+    4.05,
+    1
+   ],
+   [
+    "knappen",
+    "Når du trykker på den knappen nedover, så er det veldig mange episoder.",
+    190,
+    198,
+    4.03,
+    1
+   ],
+   [
+    "anbefaling",
+    "Vi skal gjøre en anbefaling av et tv-program som sendes på NRK Super.",
+    0,
+    7,
+    4.0,
+    1
+   ],
+   [
+    "foregår",
+    "Men er dette foregår dette i garasjen hans?",
+    217,
+    222,
+    3.88,
+    1
+   ],
+   [
+    "parkerer",
+    "Garasje er at man parkerer en bil.",
+    214,
+    218,
+    3.84,
+    1
+   ],
+   [
+    "skinnende",
+    "Og han forklarer, og grunnen til at jeg liker dette, er at han er skinnende.",
+    48,
+    55,
+    3.43,
+    1
+   ],
+   [
+    "nakke",
+    "Så det kan hende at de som er derifra og hører hans nakke siden,",
+    128,
+    133,
+    3.26,
+    1
+   ],
+   [
+    "mekke",
+    "Hvis man liker å snakkere, så har man snakkere tingene i garasjen, eller hvis man liker å mekke på cykler, så kan man finne på å gjøre det i",
+    243,
+    255,
+    3.02,
+    1
+   ],
+   [
+    "småkryp",
+    "Men er det vanlig i Norge at man holder på med småkryp i garasjen?",
+    232,
+    238,
+    2.94,
+    1
+   ],
+   [
+    "krypene",
+    "Du kan se på bildene at mest parten har med havet å gjøre, og krypene også omler å væppe så meur og sånne ufølgelig.",
+    197,
+    209,
+    2.73,
+    1
+   ],
+   [
+    "andet",
+    "Han har vært sennige. Et eller andet sted som også er noe på å regne med.",
+    135,
+    141,
+    2.45,
+    1
+   ]
+  ],
+  "kxv": 2,
+  "roll_v": 1,
+  "tx": "Vi skal gjøre en anbefaling av et tv-program som sendes på NRK Super. Og dette er Tordskarage. Hvem er Tord? Tord er en ungdom oppi Tromsø. Så Tord er et ganske vanlig norsk navn. Eller halvveist vanlig. Halvveist vanlig? Ja, det er ikke sånn som... Det er ikke kar i Olaf. Men det er vanlig nok. Det er vanlig nok. Og dette er egentlig et program som er inn i et annet program som vi skal også snakke om, som er kråkeklubben. Men dette er Torud Skarage, hvor han utforsker, vanligvis har det med sjøen å gjøre, eller ting i sjøen. Og han forklarer, og grunnen til at jeg liker dette, er at han er skinnende. Han er bare så god og begeisteret og naturlig, hvordan han snakker om ting og han forklarer og er utforskende og begeisteret. Og det er bare så flott. Så jeg liker han veldig. Du får lære masse om sjøen og småkrip i sjøen eller naturen. Så han er i Tromsø, sa du? Ja, så han snakker en annen dialekt. En del vi snakker akkurat nå. Ja, nå snakker ikke jeg og du samme dialekt heller, egentlig. Så dette er noe som vi egentlig burde snakke om i... Forsersjør. Det er dialekter i Norge. Men Tord er fra Tromsø og snakker en dialekt som kommer som er nord fra. Så hvor ligger Tromsø? Tromsø ligger i Tromsø. som er nesten helt nord i Norge. Finnmark er helt nord. Men det er ganske helt nord. Ganske langt nord, og så Tromsø er en øy. Så det ligger ved havet. Og Egeni så vet jeg ikke om han er fra Tromsø, men programmet er fra derifra. Så det kan hende at de som er derifra og hører hans nakke siden, nei, han er ikke fra Tromsø. Han har vært sennige. Et eller andet sted som også er noe på å regne med. Jeg har ikke sett programmet. Dette er rettet mot barn eller rettet mot ungdom. Barn. Barn. Ganske enkelt språk. Ja, enkelt språk og... Jeg tror for ungdom ville det være enn og litt mer spennende. Men for noen som lærer norsk, eller for små barn, eller for meg som sitter med små barn, dette er noe jeg kan se på med barna mine, uten at det blir irriteret. Ja, veldig ordent. Tordskarage. Så her er det en episode som handler om reker. Da flere säsonger ser du ut sånn. Her er säsong 1, for vi ser säsong 2, og i alt dette her er det andre ting. Når du trykker på den knappen nedover, så er det veldig mange episoder. Du kan se på bildene at mest parten har med havet å gjøre, og krypene også omler å væppe så meur og sånne ufølgelig. Så det er andre ting, men alt har med naturen. Ja, veldig koselig. Og hva er en garasje? Garasje er at man parkerer en bil. Men er dette foregår dette i garasjen hans? Ikke sikker på om det hanne skal garasje, men det skal være en garasje i hvert fall. Ok, så det er faktisk i en garasje. Jeg tror det skal være det. Fårestille det i hvert fall. Og kanskje det er det. Men er det vanlig i Norge at man holder på med småkryp i garasjen? Nei, men jeg tror at av og til så holder man på med ting i garasjen. Hvis man liker å snakkere, så har man snakkere tingene i garasjen, eller hvis man liker å mekke på cykler, så kan man finne på å gjøre det i garasjen. Så hvis du liker å forke på ting og utforske ting, så er det et fint sted å ha det i stedet for inn i huset. Syns forældrene er sikker til å være på. Jeg synes de er helt sikkert. Så tordsgarasje, det anbefaler vi at dere sjekker ut på NRK Super.",
+  "gist": "w",
+  "src": "asr",
+  "fdiff": 40.1,
+  "llm": [
+   50,
+   42,
+   48
+  ],
+  "llmv": 3
  },
  "XtKtxaoa5lg": {
   "channel": "Ett Lite Bildeglimt",
