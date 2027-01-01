@@ -49059,13 +49059,436 @@
  "jfaXpJL-GgI": {
   "channel": "Ett Lite Bildeglimt",
   "lang": "no",
-  "checked": "2026-11-13T05:31:12+00:00",
+  "checked": "2027-01-01T20:44:46+00:00",
   "title": "#6: Helsevesenet i Norge (Daily Life Chit-Chat)",
   "duration": 850,
   "published": "20230302",
   "spoken": "",
   "spoken_v": 2,
-  "status": "nosubs"
+  "status": "ok",
+  "asr": "small",
+  "pace": 133.5,
+  "rare": 0.0562,
+  "var": 0.72,
+  "cl": 0.0652,
+  "speech_s": 848.0,
+  "tokens": 1887,
+  "kw": [
+   [
+    "betale",
+    "For jeg må betale egen andel.",
+    167,
+    170,
+    5.15,
+    23
+   ],
+   [
+    "måtte",
+    "Men så var det en gang vi måtte ha en av barna, måtte ha kirurgisk ingrepp i munnen.",
+    230,
+    241,
+    5.64,
+    19
+   ],
+   [
+    "barnet",
+    "Når noe skjer, er det litt interessant. Når noe skjer barnet dette,",
+    46,
+    53,
+    5.74,
+    18
+   ],
+   [
+    "sykehuset",
+    "Også er det kanskje 6 eller 7 timer med buss for å komme til sykehuset.",
+    322,
+    329,
+    4.83,
+    14
+   ],
+   [
+    "helt",
+    "Ja, det er helt fenomenat, synes jeg.",
+    36,
+    40,
+    4.78,
+    15
+   ],
+   [
+    "dekt",
+    "Bussen er dekt. Vi betaler ingen ting for bussbiletten.",
+    343,
+    349,
+    4.61,
+    10
+   ],
+   [
+    "operasjonen",
+    "Jeg har hørt at med dette barnet var bare et tim med kirurger i Norge som gjør denne operasjonen på barn.",
+    543,
+    552,
+    4.44,
+    6
+   ],
+   [
+    "trenger",
+    "Så de får mye behandling på sykehus når de trenger det.",
+    25,
+    31,
+    4.39,
+    6
+   ],
+   [
+    "foreldrene",
+    "Så når man har en god jobb, begge foreldrene er i jobb og har god lønning, så kan man betale litt en gang i blant for sånne ting.",
+    283,
+    292,
+    3.68,
+    5
+   ],
+   [
+    "kroner",
+    "50 kroner hvis du har bestilt time, og så er det 200 eller noe sånt hvis du ikke har bestilt time.",
+    174,
+    181,
+    4.17,
+    4
+   ],
+   [
+    "ambulanse",
+    "De tok ambulanse, men det er kjempe langt, så de tok ambulanse til flyplassen, og så tog de et ambulansefly, hvor hun var den eneste passasj",
+    596,
+    626,
+    4.05,
+    4
+   ],
+   [
+    "overnatte",
+    "Og da måtte du overnatte. Ja, da måtte vi overnatte.",
+    249,
+    253,
+    3.75,
+    3
+   ],
+   [
+    "legevakta",
+    "Jeg har tre barn. Vi må ofte gå til legevakta.",
+    39,
+    47,
+    3.59,
+    7
+   ],
+   [
+    "penger",
+    "Så dette krever egen i veldig mye ressurser, spesielt rønken og sånne ting. Det koster penger.",
+    149,
+    159,
+    3.44,
+    5
+   ],
+   [
+    "kirurgisk",
+    "Men så var det en gang vi måtte ha en av barna, måtte ha kirurgisk ingrepp i munnen.",
+    230,
+    241,
+    3.43,
+    2
+   ],
+   [
+    "kirurgene",
+    "De flinkeste kirurgene her. Jeg har hørt at med dette barnet var bare et tim med kirurger i Norge som gjør denne operasjonen på barn.",
+    540,
+    552,
+    3.38,
+    2
+   ],
+   [
+    "korona",
+    "Og faren kunne ikke bli med på grunn av korona.",
+    563,
+    570,
+    2.65,
+    4
+   ],
+   [
+    "permittert",
+    "Hva heter det? Ikke pensionert, men ikke avspassert, men permittert.",
+    760,
+    769,
+    2.1,
+    4
+   ],
+   [
+    "riks",
+    "Riks, det er et interessant ord.",
+    510,
+    514,
+    2.72,
+    3
+   ],
+   [
+    "fenomenalt",
+    "Helt fenomenalt. Ja, helt utrolig.",
+    463,
+    466,
+    2.69,
+    2
+   ]
+  ],
+  "kx": [
+   [
+    "komme",
+    "Ja, så du kan kjøre bare på veier og komme til en...",
+    88,
+    94,
+    5.74,
+    11
+   ],
+   [
+    "sånn",
+    "Ja, sånn at folk som bor i Norge får veldig mye igjen for de skattepengene.",
+    15,
+    26,
+    5.6,
+    11
+   ],
+   [
+    "begge",
+    "Ikke i begge to, men jeg kan også velge å ta ferie, hvis jeg skal ta tiden til den ene.",
+    93,
+    101,
+    5.5,
+    9
+   ],
+   [
+    "time",
+    "Beggetoet er cirka en time og ett kvarter unna.",
+    78,
+    85,
+    5.11,
+    9
+   ],
+   [
+    "egen",
+    "Så dette krever egen i veldig mye ressurser, spesielt rønken og sånne ting. Det koster penger.",
+    149,
+    159,
+    5.58,
+    7
+   ],
+   [
+    "tror",
+    "Nå husker jeg ikke, fordi jeg tror faktisk at den ene gangen, for denne gangen måtte vi, men egen i så burde vi ikke, men jeg var litt papir",
+    254,
+    277,
+    5.51,
+    7
+   ],
+   [
+    "lønn",
+    "Til og med lønn? Til og med lønn, ja.",
+    716,
+    719,
+    4.79,
+    5
+   ],
+   [
+    "skatt",
+    "En ting som er litt anledes i Norge enn mange andre land, er at vi betaler veldig mye skatt og mye av den skatten går til helsetjenester.",
+    0,
+    16,
+    4.79,
+    5
+   ],
+   [
+    "andel",
+    "Ikke egen andel en gang. Ikke egen andel.",
+    163,
+    168,
+    4.67,
+    5
+   ],
+   [
+    "kjenner",
+    "Jeg kjenner noen som drar til et sykehus, og det er også de bor langt på landet.",
+    317,
+    323,
+    4.76,
+    4
+   ],
+   [
+    "hotell",
+    "Måtte du betale hotell selv? Nå husker jeg ikke, fordi jeg tror faktisk at den ene gangen, for denne gangen måtte vi, men egen i så burde vi",
+    252,
+    277,
+    4.61,
+    4
+   ],
+   [
+    "koster",
+    "Så dette krever egen i veldig mye ressurser, spesielt rønken og sånne ting. Det koster penger.",
+    149,
+    159,
+    4.4,
+    4
+   ],
+   [
+    "sting",
+    "Også må man kanskje få sting for at de er kutt, splittet opp leppa eller fått hyll i hodet.",
+    131,
+    139,
+    3.62,
+    3
+   ],
+   [
+    "lukke",
+    "Som man tar nål og så har en spesial tråd å syr et eller flere sting for å lukke en sår.",
+    140,
+    150,
+    4.06,
+    2
+   ],
+   [
+    "opererer",
+    "Og så opererer de. Og det tar flere timer igjen.",
+    498,
+    501,
+    3.96,
+    2
+   ],
+   [
+    "lønna",
+    "For det er et så stort operasjon for barnet, så for barnets velvære, så skal begge foreldrene være med, og du får dekt lønna til begge for d",
+    573,
+    589,
+    3.87,
+    2
+   ],
+   [
+    "skulder",
+    "og brekker en skulder, eller alle ting man trenger å dra til legevakta for.",
+    52,
+    61,
+    3.75,
+    2
+   ],
+   [
+    "syr",
+    "Sting det er når man syr.",
+    138,
+    141,
+    3.72,
+    2
+   ],
+   [
+    "gips",
+    "Kanskje rønken. Kanskje de trenger gips hvis de bruker armen eller skulderen fikk de gips for.",
+    120,
+    132,
+    3.27,
+    2
+   ],
+   [
+    "blodprøvene",
+    "Bussreisen var dekt, pasienthotelet var dekt, hele behandlingen, alle blodprøvene, alle bildene som måtte ta alt var dekt.",
+    445,
+    461,
+    3.57,
+    1
+   ],
+   [
+    "lønning",
+    "Så når man har en god jobb, begge foreldrene er i jobb og har god lønning, så kan man betale litt en gang i blant for sånne ting.",
+    283,
+    292,
+    3.57,
+    1
+   ],
+   [
+    "skattepengene",
+    "Ja, sånn at folk som bor i Norge får veldig mye igjen for de skattepengene.",
+    15,
+    26,
+    3.56,
+    1
+   ],
+   [
+    "nål",
+    "Som man tar nål og så har en spesial tråd å syr et eller flere sting for å lukke en sår.",
+    140,
+    150,
+    3.54,
+    1
+   ],
+   [
+    "velvære",
+    "For det er et så stort operasjon for barnet, så for barnets velvære, så skal begge foreldrene være med, og du får dekt lønna til begge for d",
+    573,
+    589,
+    3.54,
+    1
+   ],
+   [
+    "buss",
+    "Ja, så vi sier at vi måtte kjøre fordi det går ikke annet å ta buss.",
+    304,
+    311,
+    2.61,
+    2
+   ],
+   [
+    "leppa",
+    "Også må man kanskje få sting for at de er kutt, splittet opp leppa eller fått hyll i hodet.",
+    131,
+    139,
+    2.92,
+    1
+   ],
+   [
+    "casting",
+    "Og det ordet går igjen i norsk riks kring casting.",
+    517,
+    523,
+    2.86,
+    1
+   ],
+   [
+    "beretter",
+    "og så beretter de fra hverandre ribbeine,",
+    492,
+    497,
+    2.76,
+    1
+   ],
+   [
+    "kjempelenge",
+    "Og komme helt tilbake på beina, men det var dekt kjempelenge, og hver gang jeg hører en sånn historie, så tenker jeg at jeg er så glad for å",
+    728,
+    741,
+    2.72,
+    1
+   ],
+   [
+    "hyll",
+    "Også må man kanskje få sting for at de er kutt, splittet opp leppa eller fått hyll i hodet.",
+    131,
+    139,
+    2.64,
+    1
+   ]
+  ],
+  "kxv": 2,
+  "roll_v": 1,
+  "tx": "En ting som er litt anledes i Norge enn mange andre land, er at vi betaler veldig mye skatt og mye av den skatten går til helsetjenester. Ja, sånn at folk som bor i Norge får veldig mye igjen for de skattepengene. Så de får mye behandling på sykehus når de trenger det. Når de trenger det. Og dyre mediciner som man da ikke betaler noe selv for. Ja, det er helt fenomenat, synes jeg. Jeg har tre barn. Vi må ofte gå til legevakta. Når noe skjer, er det litt interessant. Når noe skjer barnet dette, og brekker en skulder, eller alle ting man trenger å dra til legevakta for. For en eller annen grunn … til den ene. Men vi velger aldri ferie når vi skal til legevakta, for det er ikke sikkert den går akkurat når vi tenker den. Så da blir det ekstra venting, og så tar det ekstra lang tid. Men når vi drar dit, så når det er legevakta, så trenger vi ofte å se en lege selvfølgelig. Kanskje rønken. Kanskje de trenger gips hvis de bruker armen eller skulderen fikk de gips for. Også må man kanskje få sting for at de er kutt, splittet opp leppa eller fått hyll i hodet. Sting det er når man syr. Som man tar nål og så har en spesial tråd å syr et eller flere sting for å lukke en sår. Så dette krever … hvert for, 200 max. Det er ikke store penger. Men for barn så er det ikke egen enn del en gang. Og dette har så legevakt som da kan være veldig dyrt andre steder. For da er det noe som hoster. Hva har du ikke ringt på forhand, eller du ringer jo på forhand, da? Og det er en tid. De spør så hos oss. De spør, ja, hvor bor du. Ok, da setter vi deg opp til cirka en og en halv time senere. Ja, for da vet jeg at du rekker å komme deg inn i bilen og kjøre overfjellet, og komme deg over fjorden med varia, hvis du skal det. Ja, ja. Og så tandlegget er det samme. Men tandlegget, det har dere nærmere? … var litt papirarbeid for å få igjen, og kanskje det var noe jeg hadde ikke sagt ifra tydelig nok, fordi jeg må bestille det gjennom et system og sånn. Så pittsann, liksom, vi bare betalt det. Ja, og noen ganger så er det bare greit. Så når man har en god jobb, begge foreldrene er i jobb og har god lønning, så kan man betale litt en gang i blant for sånne ting. Ja, men det er ikke bare gratis hele, så hvis det er kirurgisk ingrepp eller hva noe det er, det er ikke bare det som er gratis, men vi får igjen for kjøringa. Ja, så vi sier at vi måtte kjøre fordi det går ikke annet å ta buss. Nei. … .. Bussen er dekt. Vi betaler ingen ting for bussbiletten. Enten det, eller så betaler bussbiletten å få tilbake penger. Men det går automatisk. Det er veldig lett. Og så er det ikke noe de må betale for behandlingen, Selv om, jeg vet at de spurte hun ene sykepleieren hvor mye litt snakker om den behandlingen, den koster 200.000 kroner hver gang. Nei, men hun betaler ingenting. Og dette er den voksen? Dette er den voksenpersonen. Og så behandlingen, det er sånn at hun må være der i to netter, tror jeg. Sånn at hun kommer og så er det noen prøver, Og så overnatte en natt på pasienthotel, … begge to voksne, og den andre fikk hotellet dekt, og jeg måtte betale min andel, tror jeg. Ja, men hvis det er med et barn, så slipper man å betale, for barnet kan ikke dra alene. Bussreisen var dekt, pasienthotelet var dekt, hele behandlingen, alle blodprøvene, alle bildene som måtte ta alt var dekt. Hun måtte ikke detalje noen ting selv. Helt fenomenalt. Ja, helt utrolig. Ja, så kjenner vi noen deres barn, vi kjenner et barn som måtte ta åpen hjertoperasjon. Ja. Det er ganske voldsomt. Det er utrolig vårt vansomt. Så det er når de må stoppe hjerte, og så leder de blå gjennom en maskin, og … i norsk riks kring casting. Så riks, det er norske rike, så det er landsdekkende. Så dette er hovedsykkhuset. Hovedssykehuset i Norge, hvor alle de vanskeligste operasjonene blir utført. De flinkeste kirurgene her. Jeg har hørt at med dette barnet var bare et tim med kirurger i Norge som gjør denne operasjonen på barn. Og så selvfølgelig måtte man så barnet og mora var igjen på sykehuset en god stund, noen dager, etter operasjonen. Og faren kunne ikke bli med på grunn av korona. For vanligvis skal begge foreldrene være med. For det er et så stort operasjon for barnet, så for barnets velvære, … og ble hentet med ambulanse der, og så ble kjørt til sykehuset. Hvor mye måte familien betale? Null. Null kroner? Null kroner. Det var helt fenomenalt. Helt sjokk. Ja. Og vi betaler jo mye skatt, så det er jo... Og når jeg hører disse historiene, så er det helt greit å betale så mye skatt. Ja, det er det jeg også tenker. Jeg kjente noen som fikk et illebefinnende, så det er når du blir veldig dårlig, så hun mista, først så ble hun veldig forvirret, så hun visste ikke hvor hun var, og hun visste ikke hva som skjedde rundt seg. Heldigvis var en hos noen venner som skjønt at de måtte … i jobb. Og alt var dekt. Til og med lønn? Til og med lønn, ja. Jeg tror at etter en viss periode så var lønna ikke dekt 100%, at det var kanskje 80% eller 60% utifra hvor lang tid det tok. Og komme helt tilbake på beina, men det var dekt kjempelenge, og hver gang jeg hører en sånn historie, så tenker jeg at jeg er så glad for å betale skatt. Det synes jeg er helt greit, for de som hadde jenter som hadde åpen hjertoperasjon, begge forældrene, måtte ta fri fra jobb i to måneder, selvom den ene faren på grunn av korona var, Hva heter det? Ikke pensionert, men ikke avspassert, men … Ja, det var nok, jeg husker ikke helt, det var noen spesielle situasjoner med korona og permitteringer, for det var veldig mange som ble permittert. Det var noen spesielle ordninger, jeg tror, etter 20 dager at bedriften måtte betale de første 20 dagene, og så tok Nav, som er den som betaler ut sykepenger og sånt, og betalt resten etter det. Jeg husker ikke helt. Så det var ikke sånn at de fikk ekstra penger fordi Dattra var syk om at det opereres, men det var sånn at Hadde han vært i full jobb, så skulle han ha hatt helt fri med full den. Ja, nettopp. Helt utrolig. Ja, det er helt utrolig.",
+  "gist": "s",
+  "src": "asr",
+  "fdiff": 0.6,
+  "llm": [
+   44,
+   42,
+   43
+  ],
+  "llmv": 3
  },
  "lcJ0XgKws-4": {
   "channel": "Ett Lite Bildeglimt",
