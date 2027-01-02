@@ -345,7 +345,8 @@
   "gist": "s",
   "en": 0.001,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.2188
  },
  "WtYWltGjho4": {
   "channel": "슈카월드",
@@ -691,7 +692,8 @@
   "gist": "s",
   "en": 0.0,
   "status": "ok",
-  "src": "cc"
+  "src": "cc",
+  "vl": 0.168
  },
  "erhQ3JaY2Dc": {
   "channel": "Talk To Me In Korean",
@@ -771,7 +773,8 @@
   "status": "ok",
   "src": "auto",
   "var": 0.8529,
-  "voc": 0.12773722627737227
+  "voc": 0.12773722627737227,
+  "vl": 0.2372
  },
  "2gzCeSV-BT8": {
   "channel": "Learn Korean in Korean",
@@ -1140,7 +1143,8 @@
    22
   ],
   "llmv": 3,
-  "fdiff": 15.1
+  "fdiff": 15.1,
+  "vl": 0.1822
  },
  "Och9p-WqPTg": {
   "channel": "Comprehensible Korean",
@@ -1311,7 +1315,8 @@
    18
   ],
   "llmv": 3,
-  "fdiff": 11.2
+  "fdiff": 11.2,
+  "vl": 0.1304
  },
  "lUF81YOpEWo": {
   "channel": "몰입한국어 Immersion in Korean",
@@ -1669,7 +1674,8 @@
    35
   ],
   "llmv": 3,
-  "fdiff": 16.8
+  "fdiff": 16.8,
+  "vl": 0.1275
  },
  "OyV9O9jEtew": {
   "channel": "Intuit Korean",
@@ -1928,7 +1934,8 @@
    43
   ],
   "llmv": 3,
-  "fdiff": 14.4
+  "fdiff": 14.4,
+  "vl": 0.2122
  },
  "XDaIXBO6Lr8": {
   "channel": "Quick Korean (Cyber University of Korea)",
@@ -2317,7 +2324,8 @@
    36
   ],
   "llmv": 3,
-  "fdiff": 66.0
+  "fdiff": 66.0,
+  "vl": 0.206
  },
  "2VYaFU_jUQk": {
   "channel": "Talk To Me In Korean",
@@ -2477,7 +2485,8 @@
   "status": "ok",
   "src": "auto",
   "var": 0.8052,
-  "voc": 0.04778972520908005
+  "voc": 0.04778972520908005,
+  "vl": 0.1567
  },
  "AfwfiQqhbpo": {
   "channel": "Learn Korean in Korean",
@@ -2675,7 +2684,8 @@
    14
   ],
   "llmv": 3,
-  "fdiff": 16.2
+  "fdiff": 16.2,
+  "vl": 0.0843
  },
  "-d3O6_64ZOY": {
   "channel": "베이직 코리안 Basic Korean",
@@ -2846,7 +2856,8 @@
    23
   ],
   "llmv": 3,
-  "fdiff": 10.9
+  "fdiff": 10.9,
+  "vl": 0.085
  },
  "YC4ngg5roIA": {
   "channel": "Didi's Korean Culture Podcast",
@@ -3193,7 +3204,8 @@
    42
   ],
   "llmv": 3,
-  "fdiff": 19.3
+  "fdiff": 19.3,
+  "vl": 0.1116
  },
  "V7nq1iKVwrE": {
   "channel": "SBS 뉴스",
@@ -3334,7 +3346,8 @@
   "status": "ok",
   "src": "cc",
   "var": 0.8536,
-  "voc": 0.12781954887218044
+  "voc": 0.12781954887218044,
+  "vl": 0.2331
  },
  "XBQEOTn4aQU": {
   "channel": "Learn Korean ABC 가나다쌤",
@@ -3577,7 +3590,8 @@
    16
   ],
   "llmv": 3,
-  "fdiff": 18.5
+  "fdiff": 18.5,
+  "vl": 0.65
  },
  "fHLXbRcpDpA": {
   "channel": "Hello Jadoo TV",
@@ -3932,7 +3946,8 @@
    40
   ],
   "llmv": 3,
-  "fdiff": 47.3
+  "fdiff": 47.3,
+  "vl": 0.1729
  },
  "3I2xP7GL3Pw": {
   "channel": "장삐쭈",
@@ -4068,7 +4083,8 @@
   "status": "ok",
   "src": "auto",
   "var": 0.818,
-  "voc": 0.06905710491367861
+  "voc": 0.06905710491367861,
+  "vl": 0.195
  },
  "vpFl8bQw9RI": {
   "channel": "태웅쌤 - Comprehensible Input Korean",
@@ -4423,7 +4439,8 @@
    47
   ],
   "llmv": 3,
-  "fdiff": 15.2
+  "fdiff": 15.2,
+  "vl": 0.1716
  },
  "q3LShSyEWe4": {
   "channel": "몰입한국어 Immersion in Korean",
@@ -4561,7 +4578,8 @@
    10
   ],
   "llmv": 3,
-  "fdiff": 59.7
+  "fdiff": 59.7,
+  "vl": 0.0533
  },
  "735PQa5UB8c": {
   "channel": "몰입한국어 Immersion in Korean",
@@ -4871,7 +4889,8 @@
    32
   ],
   "llmv": 3,
-  "fdiff": 15.7
+  "fdiff": 15.7,
+  "vl": 0.0946
  },
  "kn2kgqQkMtU": {
   "channel": "YTN",
@@ -5020,7 +5039,8 @@
   "status": "ok",
   "src": "auto",
   "var": 0.8379,
-  "voc": 0.06422018348623854
+  "voc": 0.06422018348623854,
+  "vl": 0.2367
  },
  "oA2W0X6uSQ4": {
   "channel": "SBS 뉴스",
@@ -5121,7 +5141,8 @@
   "status": "ok",
   "src": "cc",
   "var": 0.8502,
-  "voc": 0.08950617283950617
+  "voc": 0.08950617283950617,
+  "vl": 0.2267
  },
  "RWIioBiTLpA": {
   "channel": "Learn Korean ABC 가나다쌤",
@@ -5487,7 +5508,8 @@
    45
   ],
   "llmv": 3,
-  "fdiff": 44.7
+  "fdiff": 44.7,
+  "vl": 0.202
  },
  "zdH63nkyT4Q": {
   "channel": "Hello Jadoo TV",
@@ -5842,7 +5864,8 @@
    44
   ],
   "llmv": 3,
-  "fdiff": 47.1
+  "fdiff": 47.1,
+  "vl": 0.1936
  },
  "PsunCOi3HII": {
   "channel": "딩고 스토리",
@@ -6196,7 +6219,8 @@
    34,
    38
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.1383
  },
  "WCjwMJKzenI": {
   "channel": "Learn Korean in Korean",
@@ -6280,7 +6304,8 @@
    9
   ],
   "llmv": 3,
-  "fdiff": 39.9
+  "fdiff": 39.9,
+  "vl": 0.1084
  },
  "NNdYNTZBjNM": {
   "channel": "MBCNEWS",
@@ -6429,7 +6454,8 @@
   "status": "ok",
   "src": "auto",
   "var": 0.8522,
-  "voc": 0.12383488681757657
+  "voc": 0.12383488681757657,
+  "vl": 0.3017
  },
  "vXHNYStOvqs": {
   "channel": "SBS 뉴스",
@@ -6578,7 +6604,8 @@
   "status": "ok",
   "src": "cc",
   "var": 0.854,
-  "voc": 0.14683153013910355
+  "voc": 0.14683153013910355,
+  "vl": 0.2778
  },
  "nnd0Zg7WZrs": {
   "channel": "Hello Jadoo TV",
@@ -6933,7 +6960,8 @@
    45
   ],
   "llmv": 3,
-  "fdiff": 48.5
+  "fdiff": 48.5,
+  "vl": 0.1836
  },
  "WGY-29RtpAI": {
   "channel": "ShortPaper 짧은대본",
@@ -7303,7 +7331,8 @@
   "gist": "s",
   "en": 0.005,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.1593
  },
  "qXx4iT6uXcI": {
   "channel": "Learn Korean ABC 가나다쌤",
@@ -7531,7 +7560,8 @@
   "gist": "w",
   "en": 0.425,
   "status": "ok",
-  "src": "cc"
+  "src": "cc",
+  "vl": 0.1484
  },
  "Wl4zlSDu5Ws": {
   "channel": "Intuit Korean",
@@ -7846,7 +7876,8 @@
    36
   ],
   "llmv": 3,
-  "fdiff": 14.9
+  "fdiff": 14.9,
+  "vl": 0.1922
  },
  "bMIIpR_eQCI": {
   "channel": "Quick Korean (Cyber University of Korea)",
@@ -7977,7 +8008,8 @@
    15
   ],
   "llmv": 3,
-  "fdiff": 3.8
+  "fdiff": 3.8,
+  "vl": 0.0867
  },
  "etbzZFBfxp0": {
   "channel": "Quick Korean (Cyber University of Korea)",
@@ -8140,7 +8172,8 @@
    13
   ],
   "llmv": 3,
-  "fdiff": 6.4
+  "fdiff": 6.4,
+  "vl": 0.06
  },
  "NlIGbXopPp4": {
   "channel": "ShortPaper 짧은대본",
@@ -8517,7 +8550,8 @@
    46
   ],
   "llmv": 3,
-  "fdiff": 55.2
+  "fdiff": 55.2,
+  "vl": 0.1825
  },
  "qx7wXJRIxaU": {
   "channel": "몰입한국어 Immersion in Korean",
@@ -8870,7 +8904,8 @@
    47
   ],
   "llmv": 3,
-  "fdiff": 12.4
+  "fdiff": 12.4,
+  "vl": 0.18
  },
  "4_HdQKoscJw": {
   "channel": "베이직 코리안 Basic Korean",
@@ -9169,7 +9204,8 @@
    28
   ],
   "llmv": 3,
-  "fdiff": 12.4
+  "fdiff": 12.4,
+  "vl": 0.0748
  },
  "k1Pw1b3e4UQ": {
   "channel": "속닥복닥 | Korean Podcast",
@@ -9527,7 +9563,8 @@
    40
   ],
   "llmv": 3,
-  "fdiff": 27.6
+  "fdiff": 27.6,
+  "vl": 0.1206
  },
  "F9KaI8ji46M": {
   "channel": "YTN",
@@ -9668,7 +9705,8 @@
   "status": "ok",
   "src": "auto",
   "var": 0.8655,
-  "voc": 0.14390243902439023
+  "voc": 0.14390243902439023,
+  "vl": 0.32
  },
  "avjmE6VEaII": {
   "channel": "Quick Korean (Cyber University of Korea)",
@@ -9823,7 +9861,8 @@
    11,
    12
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.0725
  },
  "sj2pugY7QLw": {
   "channel": "Learn Real Korean",
@@ -10182,7 +10221,8 @@
    50
   ],
   "llmv": 3,
-  "fdiff": 52.3
+  "fdiff": 52.3,
+  "vl": 0.1938
  },
  "1ztDwV0Dywk": {
   "channel": "ShortPaper 짧은대본",
@@ -10536,7 +10576,8 @@
    55,
    62
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.1593
  },
  "pcFDqFEZw5A": {
   "channel": "딩고 스토리",
@@ -10890,7 +10931,8 @@
    34,
    38
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.1558
  },
  "xQtlAoo5Moo": {
   "channel": "KBS News",
@@ -11039,7 +11081,8 @@
   "status": "ok",
   "src": "auto",
   "var": 0.8403,
-  "voc": 0.10260336906584992
+  "voc": 0.10260336906584992,
+  "vl": 0.2667
  },
  "_OpJZMDJESQ": {
   "channel": "Learn Korean in Korean",
@@ -11066,7 +11109,8 @@
    8
   ],
   "llmv": 3,
-  "fdiff": 14.9
+  "fdiff": 14.9,
+  "vl": 0.0927
  },
  "euCV0q586Qc": {
   "channel": "베이직 코리안 Basic Korean",
@@ -11333,7 +11377,8 @@
    50
   ],
   "llmv": 3,
-  "fdiff": 13.9
+  "fdiff": 13.9,
+  "vl": 0.0715
  },
  "FBWvQN51lE8": {
   "channel": "Didi's Korean Culture Podcast",
@@ -11688,7 +11733,8 @@
    42
   ],
   "llmv": 3,
-  "fdiff": 29.6
+  "fdiff": 29.6,
+  "vl": 0.1283
  },
  "pgZduY-tLqw": {
   "channel": "YTN",
@@ -11821,7 +11867,8 @@
   "status": "ok",
   "src": "auto",
   "var": 0.847,
-  "voc": 0.13895781637717122
+  "voc": 0.13895781637717122,
+  "vl": 0.2667
  },
  "LQ0NIUFfLjI": {
   "channel": "MBCNEWS",
@@ -11970,7 +12017,8 @@
   "status": "ok",
   "src": "auto",
   "var": 0.8499,
-  "voc": 0.11273209549071618
+  "voc": 0.11273209549071618,
+  "vl": 0.2333
  },
  "q-bc78Oro0A": {
   "channel": "Quick Korean (Cyber University of Korea)",
@@ -12117,7 +12165,8 @@
    17
   ],
   "llmv": 3,
-  "fdiff": 6.4
+  "fdiff": 6.4,
+  "vl": 0.0617
  },
  "TejTgNhjgeo": {
   "channel": "Learn Real Korean",
@@ -12484,7 +12533,8 @@
    50
   ],
   "llmv": 3,
-  "fdiff": 62.6
+  "fdiff": 62.6,
+  "vl": 0.1742
  },
  "9pX7SugsDFM": {
   "channel": "Learn Korean in Korean",
@@ -12528,7 +12578,8 @@
    4
   ],
   "llmv": 3,
-  "fdiff": 26.1
+  "fdiff": 26.1,
+  "vl": 0.086
  },
  "qzvAzEEBq04": {
   "channel": "속닥복닥 | Korean Podcast",
@@ -12830,7 +12881,8 @@
    50,
    52
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.1992
  },
  "qK5XZURUV_g": {
   "channel": "MBCNEWS",
@@ -12939,7 +12991,8 @@
   "status": "ok",
   "src": "auto",
   "var": 0.8722,
-  "voc": 0.14150943396226415
+  "voc": 0.14150943396226415,
+  "vl": 0.2967
  },
  "HQZvwERb4Gs": {
   "channel": "YTN",
@@ -13080,7 +13133,8 @@
   "status": "ok",
   "src": "auto",
   "var": 0.8595,
-  "voc": 0.07547169811320754
+  "voc": 0.07547169811320754,
+  "vl": 0.23
  },
  "gEoO_Ng9ai0": {
   "channel": "MBCNEWS",
@@ -13213,7 +13267,8 @@
   "status": "ok",
   "src": "auto",
   "var": 0.88,
-  "voc": 0.10025706940874037
+  "voc": 0.10025706940874037,
+  "vl": 0.2467
  },
  "4uUn76m14g0": {
   "channel": "MBCNEWS",
@@ -13338,7 +13393,8 @@
   "status": "ok",
   "src": "auto",
   "var": 0.8681,
-  "voc": 0.10073710073710074
+  "voc": 0.10073710073710074,
+  "vl": 0.22
  },
  "ClfEb9lNjtQ": {
   "channel": "SBS 뉴스",
@@ -13487,7 +13543,8 @@
   "status": "ok",
   "src": "cc",
   "var": 0.8725,
-  "voc": 0.1168091168091168
+  "voc": 0.1168091168091168,
+  "vl": 0.22
  },
  "d2o4CHq8qVQ": {
   "channel": "PLAYLIST Originals",
@@ -13801,7 +13858,8 @@
    60,
    72
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.1552
  },
  "MCC1UzzSRGo": {
   "channel": "KBS News",
@@ -13934,7 +13992,8 @@
   "status": "ok",
   "src": "auto",
   "var": 0.8736,
-  "voc": 0.12861736334405144
+  "voc": 0.12861736334405144,
+  "vl": 0.26
  },
  "NayuYZKkXY4": {
   "channel": "ShortPaper 짧은대본",
@@ -14200,7 +14259,8 @@
    44,
    54
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.1833
  },
  "K_C5tkhjme0": {
   "channel": "딩고 스토리",
@@ -14548,7 +14608,8 @@
   "gist": "s",
   "en": 0.001,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.1471
  },
  "zT5lUeur_ak": {
   "channel": "장삐쭈",
@@ -14894,7 +14955,8 @@
    54,
    63
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.1529
  },
  "-oFBRrYBD9I": {
   "channel": "슈카월드",
@@ -15045,7 +15107,8 @@
   "en": 0.007,
   "status": "ok",
   "src": "cc",
-  "voc": 0.06358381502890173
+  "voc": 0.06358381502890173,
+  "vl": 0.1577
  },
  "x6Oc8EKbxvE": {
   "channel": "KBS News",
@@ -15154,7 +15217,8 @@
   "status": "ok",
   "src": "auto",
   "var": 0.8444,
-  "voc": 0.1457725947521866
+  "voc": 0.1457725947521866,
+  "vl": 0.2367
  },
  "J2VCaILj5zE": {
   "channel": "SBS 뉴스",
@@ -15279,7 +15343,8 @@
   "status": "ok",
   "src": "cc",
   "var": 0.8305,
-  "voc": 0.12074303405572756
+  "voc": 0.12074303405572756,
+  "vl": 0.2267
  },
  "MD_6A0inVaM": {
   "channel": "ShortPaper 짧은대본",
@@ -15438,7 +15503,8 @@
   "gist": "w",
   "en": 0.0,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.144
  },
  "wDDxYmHB50k": {
   "channel": "KBS News",
@@ -15555,7 +15621,8 @@
   "status": "ok",
   "src": "auto",
   "var": 0.8193,
-  "voc": 0.10914454277286136
+  "voc": 0.10914454277286136,
+  "vl": 0.2533
  },
  "aA19qKGkMd0": {
   "channel": "ShortPaper 짧은대본",
@@ -15691,7 +15758,8 @@
   "status": "ok",
   "src": "auto",
   "var": 0.8541,
-  "voc": 0.10119047619047619
+  "voc": 0.10119047619047619,
+  "vl": 0.21
  },
  "gYHjfiU0ieo": {
   "channel": "SBS 뉴스",
@@ -15800,7 +15868,8 @@
   "status": "ok",
   "src": "cc",
   "var": 0.8241,
-  "voc": 0.13013698630136986
+  "voc": 0.13013698630136986,
+  "vl": 0.226
  },
  "cw-C5c10uAo": {
   "channel": "MBCNEWS",
@@ -15893,7 +15962,8 @@
   "status": "ok",
   "src": "auto",
   "var": 0.83,
-  "voc": 0.09296482412060302
+  "voc": 0.09296482412060302,
+  "vl": 0.2333
  },
  "graKa5Mpeyg": {
   "channel": "SBS 뉴스",
@@ -16002,7 +16072,8 @@
   "status": "ok",
   "src": "cc",
   "var": 0.8569,
-  "voc": 0.13056379821958458
+  "voc": 0.13056379821958458,
+  "vl": 0.2133
  },
  "Pe5SrePzhaY": {
   "channel": "YTN",
@@ -16135,7 +16206,8 @@
   "status": "ok",
   "src": "auto",
   "var": 0.8437,
-  "voc": 0.11877394636015326
+  "voc": 0.11877394636015326,
+  "vl": 0.2452
  },
  "pehP8EB18TY": {
   "channel": "Learn Korean with Jadoo",
@@ -16242,7 +16314,8 @@
    19
   ],
   "llmv": 3,
-  "fdiff": 48.7
+  "fdiff": 48.7,
+  "vl": 0.15
  },
  "6RIVIAmCd4A": {
   "channel": "Breeze Korean - Comprehensible input Korean",
@@ -16597,7 +16670,8 @@
    38
   ],
   "llmv": 3,
-  "fdiff": 24.0
+  "fdiff": 24.0,
+  "vl": 0.1587
  },
  "Xhm37Rybhv0": {
   "channel": "Daily Korean with Jaerim",
@@ -16952,7 +17026,8 @@
    34
   ],
   "llmv": 3,
-  "fdiff": 58.5
+  "fdiff": 58.5,
+  "vl": 0.1589
  },
  "fq6-Tb_U6v4": {
   "channel": "Breeze Korean - Comprehensible input Korean",
@@ -17203,7 +17278,8 @@
    12
   ],
   "llmv": 3,
-  "fdiff": 49.1
+  "fdiff": 49.1,
+  "vl": 0.1233
  },
  "uadRP12I6rc": {
   "channel": "최수수 ChoiSusu",
@@ -17329,7 +17405,8 @@
    17
   ],
   "llmv": 3,
-  "fdiff": 53.1
+  "fdiff": 53.1,
+  "vl": 0.0896
  },
  "dsg4N8AvEZ4": {
   "channel": "Daily Korean with Jaerim",
@@ -17684,7 +17761,8 @@
    22
   ],
   "llmv": 3,
-  "fdiff": 35.5
+  "fdiff": 35.5,
+  "vl": 0.1767
  },
  "094yUvL3WDc": {
   "channel": "Tayo Korean Official",
@@ -18023,7 +18101,8 @@
    30
   ],
   "llmv": 3,
-  "fdiff": 72.9
+  "fdiff": 72.9,
+  "vl": 0.2047
  },
  "oQqGtQ1IZxE": {
   "channel": "Tayo Korean Official",
@@ -18370,7 +18449,8 @@
    24
   ],
   "llmv": 3,
-  "fdiff": 52.5
+  "fdiff": 52.5,
+  "vl": 0.2264
  },
  "6y6YoL-TjYQ": {
   "channel": "최수수 ChoiSusu",
@@ -18704,7 +18784,8 @@
    17
   ],
   "llmv": 3,
-  "fdiff": 36.0
+  "fdiff": 36.0,
+  "vl": 0.1222
  },
  "Y9XZd02ciS4": {
   "channel": "Pororo Korean Official",
@@ -19019,7 +19100,8 @@
    20
   ],
   "llmv": 3,
-  "fdiff": 46.4
+  "fdiff": 46.4,
+  "vl": 0.1927
  },
  "R-iiC5cPoRA": {
   "channel": "Pororo Korean Official",
@@ -19358,7 +19440,8 @@
    22
   ],
   "llmv": 3,
-  "fdiff": 53.9
+  "fdiff": 53.9,
+  "vl": 0.2386
  },
  "b43sS4ELzMA": {
   "channel": "Tayo Korean Official",
@@ -19713,7 +19796,8 @@
    29
   ],
   "llmv": 3,
-  "fdiff": 38.5
+  "fdiff": 38.5,
+  "vl": 0.2085
  },
  "zIS88mhdInU": {
   "channel": "Tayo Korean Official",
@@ -20052,7 +20136,8 @@
    27
   ],
   "llmv": 3,
-  "fdiff": 56.4
+  "fdiff": 56.4,
+  "vl": 0.2002
  },
  "HcqdGh16O1k": {
   "channel": "페파피그 Peppa Pig - 공식 채널",
@@ -20407,7 +20492,8 @@
    25
   ],
   "llmv": 3,
-  "fdiff": 48.2
+  "fdiff": 48.2,
+  "vl": 0.1921
  },
  "5_g6PS3FxjA": {
   "channel": "Breeze Korean - Comprehensible input Korean",
@@ -20642,7 +20728,8 @@
    13
   ],
   "llmv": 3,
-  "fdiff": 20.8
+  "fdiff": 20.8,
+  "vl": 0.0867
  },
  "j4mj_wsrCyo": {
   "channel": "Pororo Korean Official",
@@ -20917,7 +21004,8 @@
    16
   ],
   "llmv": 3,
-  "fdiff": 54.6
+  "fdiff": 54.6,
+  "vl": 0.215
  },
  "gbUc3zJrXTA": {
   "channel": "Breeze Korean - Comprehensible input Korean",
@@ -21248,7 +21336,8 @@
    13
   ],
   "llmv": 3,
-  "fdiff": 55.6
+  "fdiff": 55.6,
+  "vl": 0.185
  },
  "cHp0McC3eIU": {
   "channel": "Learn Korean with Jadoo",
@@ -21563,7 +21652,8 @@
    44
   ],
   "llmv": 3,
-  "fdiff": 44.8
+  "fdiff": 44.8,
+  "vl": 0.1707
  },
  "uGMdKnjfUxI": {
   "channel": "Learn Korean with Jadoo",
@@ -21910,7 +22000,8 @@
    40
   ],
   "llmv": 3,
-  "fdiff": 39.7
+  "fdiff": 39.7,
+  "vl": 0.1706
  },
  "Sls3MslOj_w": {
   "channel": "최수수 ChoiSusu",
@@ -22092,7 +22183,8 @@
    13
   ],
   "llmv": 3,
-  "fdiff": 46.0
+  "fdiff": 46.0,
+  "vl": 0.06
  },
  "DA4c54pSMbY": {
   "channel": "Learn Korean with Jadoo",
@@ -22407,7 +22499,8 @@
    41,
    50
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.2327
  },
  "PH3p3XGtm1w": {
   "channel": "Pororo Korean Official",
@@ -22698,7 +22791,8 @@
    21
   ],
   "llmv": 3,
-  "fdiff": 50.5
+  "fdiff": 50.5,
+  "vl": 0.1987
  },
  "s3_XOSeEOko": {
   "channel": "Pororo Korean Official",
@@ -23053,7 +23147,8 @@
    26
   ],
   "llmv": 3,
-  "fdiff": 61.3
+  "fdiff": 61.3,
+  "vl": 0.2867
  },
  "IRaj6-nBX7E": {
   "channel": "Breeze Korean - Comprehensible input Korean",
@@ -23384,7 +23479,8 @@
    20,
    23
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.1267
  },
  "IGEj-oDKyw8": {
   "channel": "Daily Korean with Jaerim",
@@ -23667,7 +23763,8 @@
    13
   ],
   "llmv": 3,
-  "fdiff": 53.5
+  "fdiff": 53.5,
+  "vl": 0.1233
  },
  "OJMep6_4psw": {
   "channel": "Tayo Korean Official",
@@ -24014,7 +24111,8 @@
    24
   ],
   "llmv": 3,
-  "fdiff": 64.9
+  "fdiff": 64.9,
+  "vl": 0.2038
  },
  "bIWX5FKTib8": {
   "channel": "페파피그 Peppa Pig - 공식 채널",
@@ -24273,7 +24371,8 @@
    17
   ],
   "llmv": 3,
-  "fdiff": 31.4
+  "fdiff": 31.4,
+  "vl": 0.145
  },
  "YFN0LuNDlRE": {
   "channel": "Comprehensible Korean",
@@ -24500,7 +24599,8 @@
    16,
    17
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.156
  },
  "P0bet-7hUt0": {
   "channel": "Didi's Korean Culture Podcast",
@@ -24855,7 +24955,8 @@
    42
   ],
   "llmv": 3,
-  "fdiff": 17.3
+  "fdiff": 17.3,
+  "vl": 0.1541
  },
  "54nf-tSG1hY": {
   "channel": "YTN",
@@ -24997,7 +25098,8 @@
   "status": "ok",
   "src": "auto",
   "var": 0.8629,
-  "voc": 0.14035087719298245
+  "voc": 0.14035087719298245,
+  "vl": 0.2596
  },
  "NyaWBzXcAHE": {
   "channel": "MBCNEWS",
@@ -25107,7 +25209,8 @@
   "status": "ok",
   "src": "auto",
   "var": 0.8419,
-  "voc": 0.08374384236453201
+  "voc": 0.08374384236453201,
+  "vl": 0.2267
  },
  "RFqenvagZWg": {
   "channel": "Intuit Korean",
@@ -25406,7 +25509,8 @@
    38
   ],
   "llmv": 3,
-  "fdiff": 21.5
+  "fdiff": 21.5,
+  "vl": 0.1911
  },
  "idHjcbgFbPA": {
   "channel": "KBS News",
@@ -25500,7 +25604,8 @@
   "en": 0.005,
   "status": "ok",
   "src": "auto",
-  "voc": 0.10248447204968944
+  "voc": 0.10248447204968944,
+  "vl": 0.21
  },
  "2otQuORqP0E": {
   "channel": "KBS News",
@@ -25626,7 +25731,8 @@
   "en": 0.006,
   "status": "ok",
   "src": "auto",
-  "voc": 0.11801242236024845
+  "voc": 0.11801242236024845,
+  "vl": 0.2633
  },
  "sPkXWO6EuJg": {
   "channel": "KBS News",
@@ -25752,7 +25858,8 @@
   "en": 0.027,
   "status": "ok",
   "src": "auto",
-  "voc": 0.09103260869565218
+  "voc": 0.09103260869565218,
+  "vl": 0.2267
  },
  "trndTEzHxZ0": {
   "channel": "몰입한국어 Immersion in Korean",
@@ -25899,7 +26006,8 @@
    40
   ],
   "llmv": 3,
-  "fdiff": 8.1
+  "fdiff": 8.1,
+  "vl": 0.1623
  },
  "V9W14zzg9v8": {
   "channel": "몰입한국어 Immersion in Korean",
@@ -26030,7 +26138,8 @@
    13
   ],
   "llmv": 3,
-  "fdiff": 0.4
+  "fdiff": 0.4,
+  "vl": 0.05
  },
  "6AlAUXsOLK0": {
   "channel": "ShortPaper 짧은대본",
@@ -26378,7 +26487,8 @@
   "gist": "w",
   "en": 0.008,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.1592
  },
  "A_WyAFXl7SE": {
   "channel": "YTN",
@@ -26480,7 +26590,8 @@
   "en": 0.012,
   "status": "ok",
   "src": "auto",
-  "voc": 0.13380281690140844
+  "voc": 0.13380281690140844,
+  "vl": 0.2967
  },
  "B0EaR8Ir4p8": {
   "channel": "SBS 뉴스",
@@ -26598,7 +26709,8 @@
   "en": 0.017,
   "status": "ok",
   "src": "cc",
-  "voc": 0.06402439024390244
+  "voc": 0.06402439024390244,
+  "vl": 0.2767
  },
  "WNOqnnpb6Xo": {
   "channel": "YTN",
@@ -26692,7 +26804,8 @@
   "en": 0.008,
   "status": "ok",
   "src": "auto",
-  "voc": 0.09237875288683603
+  "voc": 0.09237875288683603,
+  "vl": 0.2467
  },
  "adqcs7Cwfzw": {
   "channel": "MBCNEWS",
@@ -26786,7 +26899,8 @@
   "en": 0.0,
   "status": "ok",
   "src": "auto",
-  "voc": 0.0861344537815126
+  "voc": 0.0861344537815126,
+  "vl": 0.2333
  },
  "xXdRSIDDelc": {
   "channel": "SBS 뉴스",
@@ -26872,7 +26986,8 @@
   "en": 0.03,
   "status": "ok",
   "src": "cc",
-  "voc": 0.08664259927797834
+  "voc": 0.08664259927797834,
+  "vl": 0.296
  },
  "VGPJAAXVIbM": {
   "channel": "ShortPaper 짧은대본",
@@ -26991,7 +27106,8 @@
   "en": 0.0,
   "status": "ok",
   "src": "auto",
-  "voc": 0.044837758112094395
+  "voc": 0.044837758112094395,
+  "vl": 0.1283
  },
  "uwtUi4P7_AQ": {
   "channel": "MBCNEWS",
@@ -27093,7 +27209,8 @@
   "en": 0.008,
   "status": "ok",
   "src": "auto",
-  "voc": 0.08275862068965517
+  "voc": 0.08275862068965517,
+  "vl": 0.2367
  },
  "_5D71jLjTDU": {
   "channel": "SBS 뉴스",
@@ -27187,7 +27304,8 @@
   "en": 0.017,
   "status": "ok",
   "src": "cc",
-  "voc": 0.12580645161290321
+  "voc": 0.12580645161290321,
+  "vl": 0.2067
  },
  "YoH0semW4RA": {
   "channel": "YTN",
@@ -27297,7 +27415,8 @@
   "en": 0.005,
   "status": "ok",
   "src": "auto",
-  "voc": 0.06609195402298851
+  "voc": 0.06609195402298851,
+  "vl": 0.19
  },
  "8JrROYMuu7k": {
   "channel": "MBCNEWS",
@@ -27399,7 +27518,8 @@
   "en": 0.038,
   "status": "ok",
   "src": "auto",
-  "voc": 0.14285714285714285
+  "voc": 0.14285714285714285,
+  "vl": 0.27
  },
  "Im3Ru_fZrHA": {
   "channel": "침착맨",
@@ -27550,7 +27670,8 @@
   "en": 0.001,
   "status": "ok",
   "src": "auto",
-  "voc": 0.09871441689623507
+  "voc": 0.09871441689623507,
+  "vl": 0.1754
  },
  "7FOSojjIk3E": {
   "channel": "Learn Korean in Korean",
@@ -27651,7 +27772,8 @@
    6,
    7
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.2232
  },
  "SkHzT5OZiHM": {
   "channel": "Comprehensible Korean",
@@ -27886,7 +28008,8 @@
    13
   ],
   "llmv": 3,
-  "fdiff": 34.5
+  "fdiff": 34.5,
+  "vl": 0.1837
  },
  "D2G0wgPUTYY": {
   "channel": "몰입한국어 Immersion in Korean",
@@ -28217,7 +28340,8 @@
    23
   ],
   "llmv": 3,
-  "fdiff": 53.5
+  "fdiff": 53.5,
+  "vl": 0.123
  },
  "ZFX1HVjkL5I": {
   "channel": "YTN",
@@ -28303,7 +28427,8 @@
   "en": 0.026,
   "status": "ok",
   "src": "auto",
-  "voc": 0.10857142857142857
+  "voc": 0.10857142857142857,
+  "vl": 0.2867
  },
  "zpjijR2I060": {
   "channel": "Learn Korean ABC 가나다쌤",
@@ -28466,7 +28591,8 @@
    36
   ],
   "llmv": 3,
-  "fdiff": 13.6
+  "fdiff": 13.6,
+  "vl": 0.1532
  },
  "wQ9hguUA-2w": {
   "channel": "Learn Korean ABC 가나다쌤",
@@ -28541,7 +28667,8 @@
    8
   ],
   "llmv": 3,
-  "fdiff": 36.1
+  "fdiff": 36.1,
+  "vl": 0.0258
  },
  "2yPbSbCOvHg": {
   "channel": "Learn Real Korean",
@@ -28880,7 +29007,8 @@
    46
   ],
   "llmv": 3,
-  "fdiff": 37.6
+  "fdiff": 37.6,
+  "vl": 0.1383
  },
  "kOPvgTrX0m0": {
   "channel": "Breeze Korean - Comprehensible input Korean",
@@ -29051,7 +29179,8 @@
    13
   ],
   "llmv": 3,
-  "fdiff": 14.0
+  "fdiff": 14.0,
+  "vl": 0.1272
  },
  "jrMVV79zCtQ": {
   "channel": "Pororo Korean Official",
@@ -29406,7 +29535,8 @@
    31
   ],
   "llmv": 3,
-  "fdiff": 54.3
+  "fdiff": 54.3,
+  "vl": 0.1884
  },
  "vOUrK5aVrwA": {
   "channel": "Pororo Korean Official",
@@ -29761,7 +29891,8 @@
    20
   ],
   "llmv": 3,
-  "fdiff": 55.8
+  "fdiff": 55.8,
+  "vl": 0.2029
  },
  "vJ6-6VbpXuk": {
   "channel": "Comprehensible Korean",
@@ -29980,7 +30111,8 @@
    17
   ],
   "llmv": 3,
-  "fdiff": 7.5
+  "fdiff": 7.5,
+  "vl": 0.1163
  },
  "VOqHlEmHAv4": {
   "channel": "몰입한국어 Immersion in Korean",
@@ -30143,7 +30275,8 @@
    17
   ],
   "llmv": 3,
-  "fdiff": 39.4
+  "fdiff": 39.4,
+  "vl": 0.08
  },
  "bDfgSyDrOX4": {
   "channel": "베이직 코리안 Basic Korean",
@@ -30394,7 +30527,8 @@
    34
   ],
   "llmv": 3,
-  "fdiff": 16.4
+  "fdiff": 16.4,
+  "vl": 0.0633
  },
  "ZKFLof8fEYU": {
   "channel": "Namuori Korean",
@@ -30725,7 +30859,8 @@
    23
   ],
   "llmv": 3,
-  "fdiff": 17.7
+  "fdiff": 17.7,
+  "vl": 0.1325
  },
  "2sgdRzsi9iA": {
   "channel": "Intuit Korean",
@@ -31008,7 +31143,8 @@
    45
   ],
   "llmv": 3,
-  "fdiff": 18.8
+  "fdiff": 18.8,
+  "vl": 0.2089
  },
  "z-m8-LvLfX4": {
   "channel": "Intuit Korean",
@@ -31363,7 +31499,8 @@
    41
   ],
   "llmv": 3,
-  "fdiff": 66.6
+  "fdiff": 66.6,
+  "vl": 0.2364
  },
  "zOBuj5WFA-Q": {
   "channel": "딩고 스토리",
@@ -31655,7 +31792,8 @@
   "gist": "w",
   "en": 0.003,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.2178
  },
  "rlVkCY8-mwQ": {
   "channel": "PLAYLIST Originals",
@@ -31931,7 +32069,8 @@
   "gist": "w",
   "en": 0.0,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.1742
  },
  "JSfnV9p1l_4": {
   "channel": "장삐쭈",
@@ -32159,7 +32298,8 @@
   "gist": "w",
   "en": 0.004,
   "status": "ok",
-  "src": "cc"
+  "src": "cc",
+  "vl": 0.145
  },
  "BopvEwd1Xus": {
   "channel": "Learn Korean with Jadoo",
@@ -32394,7 +32534,8 @@
    40
   ],
   "llmv": 3,
-  "fdiff": 55.4
+  "fdiff": 55.4,
+  "vl": 0.1719
  },
  "Q7_UmOUi1XE": {
   "channel": "Daily Korean with Jaerim",
@@ -32621,7 +32762,8 @@
    16
   ],
   "llmv": 3,
-  "fdiff": 44.1
+  "fdiff": 44.1,
+  "vl": 0.1375
  },
  "XHhae_snYjw": {
   "channel": "침착맨",
@@ -32772,7 +32914,8 @@
   "en": 0.007,
   "status": "ok",
   "src": "cc",
-  "voc": 0.05809450038729667
+  "voc": 0.05809450038729667,
+  "vl": 0.1727
  },
  "M1_ZPD2E8h8": {
   "channel": "Learn Korean in Korean",
@@ -32800,7 +32943,8 @@
    7
   ],
   "llmv": 3,
-  "fdiff": 29.5
+  "fdiff": 29.5,
+  "vl": 0.0673
  },
  "vNzlJcqdqaw": {
   "channel": "Learn Korean in Korean",
@@ -32828,7 +32972,8 @@
    8
   ],
   "llmv": 3,
-  "fdiff": 18.2
+  "fdiff": 18.2,
+  "vl": 0.0743
  },
  "3hV6r0-kUm0": {
   "channel": "KBS News",
@@ -32939,7 +33084,8 @@
   "en": 0.045,
   "status": "ok",
   "src": "auto",
-  "voc": 0.16901408450704225
+  "voc": 0.16901408450704225,
+  "vl": 0.2433
  },
  "MQsZ4GJdit8": {
   "channel": "KBS News",
@@ -33090,7 +33236,8 @@
   "en": 0.0,
   "status": "ok",
   "src": "auto",
-  "voc": 0.17170111287758347
+  "voc": 0.17170111287758347,
+  "vl": 0.2733
  },
  "0OomEymXzjM": {
   "channel": "MBCNEWS",
@@ -33177,7 +33324,8 @@
   "en": 0.0,
   "status": "ok",
   "src": "auto",
-  "voc": 0.0962566844919786
+  "voc": 0.0962566844919786,
+  "vl": 0.2533
  },
  "H1XekV51Ud0": {
   "channel": "MBCNEWS",
@@ -33288,7 +33436,8 @@
   "en": 0.01,
   "status": "ok",
   "src": "auto",
-  "voc": 0.12320916905444126
+  "voc": 0.12320916905444126,
+  "vl": 0.2333
  },
  "tWj6Hy6CeNI": {
   "channel": "SBS 뉴스",
@@ -33415,7 +33564,8 @@
   "en": 0.016,
   "status": "ok",
   "src": "cc",
-  "voc": 0.15030674846625766
+  "voc": 0.15030674846625766,
+  "vl": 0.2567
  },
  "O18_9EhNTQk": {
   "channel": "KBS News",
@@ -33538,7 +33688,8 @@
   "en": 0.009,
   "status": "ok",
   "src": "auto",
-  "voc": 0.09285714285714286
+  "voc": 0.09285714285714286,
+  "vl": 0.26
  },
  "Igfqh9IOvDc": {
   "channel": "YTN",
@@ -33641,7 +33792,8 @@
   "en": 0.007,
   "status": "ok",
   "src": "auto",
-  "voc": 0.10116731517509728
+  "voc": 0.10116731517509728,
+  "vl": 0.1933
  },
  "_tIoDSVuB74": {
   "channel": "MBCNEWS",
@@ -33752,7 +33904,8 @@
   "en": 0.012,
   "status": "ok",
   "src": "auto",
-  "voc": 0.06828193832599119
+  "voc": 0.06828193832599119,
+  "vl": 0.21
  },
  "MetOKOREijs": {
   "channel": "YTN",
@@ -33871,7 +34024,8 @@
   "en": 0.017,
   "status": "ok",
   "src": "auto",
-  "voc": 0.13804713804713806
+  "voc": 0.13804713804713806,
+  "vl": 0.2424
  },
  "Nb4vxk_JAoA": {
   "channel": "침착맨",
@@ -34219,7 +34373,8 @@
   "gist": "s",
   "en": 0.008,
   "status": "ok",
-  "src": "cc"
+  "src": "cc",
+  "vl": 0.14
  },
  "OdacBkz6tdw": {
   "channel": "태웅쌤 - Comprehensible Input Korean",
@@ -34534,7 +34689,8 @@
    30
   ],
   "llmv": 3,
-  "fdiff": 46.5
+  "fdiff": 46.5,
+  "vl": 0.1343
  },
  "DdZlUwFEt6E": {
   "channel": "태웅쌤 - Comprehensible Input Korean",
@@ -34889,7 +35045,8 @@
    23
   ],
   "llmv": 3,
-  "fdiff": 34.7
+  "fdiff": 34.7,
+  "vl": 0.128
  },
  "dbwHwpFiYak": {
   "channel": "YTN",
@@ -34968,7 +35125,8 @@
   "en": 0.013,
   "status": "ok",
   "src": "auto",
-  "voc": 0.11397058823529412
+  "voc": 0.11397058823529412,
+  "vl": 0.2757
  },
  "H3W1hXu16ZI": {
   "channel": "Quick Korean (Cyber University of Korea)",
@@ -35163,7 +35321,8 @@
    17
   ],
   "llmv": 3,
-  "fdiff": 7.2
+  "fdiff": 7.2,
+  "vl": 0.0583
  },
  "M13wHaBHwS8": {
   "channel": "Hello Jadoo TV",
@@ -35518,7 +35677,8 @@
    40
   ],
   "llmv": 3,
-  "fdiff": 44.4
+  "fdiff": 44.4,
+  "vl": 0.1902
  },
  "fNWR0AgGVB4": {
   "channel": "Hello Jadoo TV",
@@ -35873,7 +36033,8 @@
    45
   ],
   "llmv": 3,
-  "fdiff": 47.0
+  "fdiff": 47.0,
+  "vl": 0.2024
  },
  "gdluBZezAmc": {
   "channel": "Breeze Korean - Comprehensible input Korean",
@@ -36156,7 +36317,8 @@
    28
   ],
   "llmv": 3,
-  "fdiff": 35.9
+  "fdiff": 35.9,
+  "vl": 0.1444
  },
  "t5NbZo_-mXk": {
   "channel": "최수수 ChoiSusu",
@@ -36431,7 +36593,8 @@
    26
   ],
   "llmv": 3,
-  "fdiff": 8.1
+  "fdiff": 8.1,
+  "vl": 0.1256
  },
  "WtQbiTEhhvc": {
   "channel": "Learn Korean with Jadoo",
@@ -36714,7 +36877,8 @@
    28
   ],
   "llmv": 3,
-  "fdiff": 57.1
+  "fdiff": 57.1,
+  "vl": 0.2
  },
  "paToZla2CK8": {
   "channel": "Daily Korean with Jaerim",
@@ -37045,7 +37209,8 @@
    13
   ],
   "llmv": 3,
-  "fdiff": 50.0
+  "fdiff": 50.0,
+  "vl": 0.15
  },
  "ZNSUgWjytUw": {
   "channel": "Daily Korean with Jaerim",
@@ -37320,7 +37485,8 @@
    13
   ],
   "llmv": 3,
-  "fdiff": 52.0
+  "fdiff": 52.0,
+  "vl": 0.1379
  },
  "GCM4hT_-J8M": {
   "channel": "Comprehensible Korean",
@@ -37507,7 +37673,8 @@
    21
   ],
   "llmv": 3,
-  "fdiff": 14.5
+  "fdiff": 14.5,
+  "vl": 0.0967
  },
  "OBjkiht7fTM": {
   "channel": "몰입한국어 Immersion in Korean",
@@ -37662,7 +37829,8 @@
    16
   ],
   "llmv": 3,
-  "fdiff": 55.1
+  "fdiff": 55.1,
+  "vl": 0.1233
  },
  "da_YLdfEcQU": {
   "channel": "베이직 코리안 Basic Korean",
@@ -37937,7 +38105,8 @@
    32
   ],
   "llmv": 3,
-  "fdiff": 14.0
+  "fdiff": 14.0,
+  "vl": 0.0777
  },
  "SG2zsP0p3Gc": {
   "channel": "베이직 코리안 Basic Korean",
@@ -38252,7 +38421,8 @@
    27
   ],
   "llmv": 3,
-  "fdiff": 13.6
+  "fdiff": 13.6,
+  "vl": 0.0856
  },
  "IFhaVhxcQ5Q": {
   "channel": "Namuori Korean",
@@ -38607,7 +38777,8 @@
    37
   ],
   "llmv": 3,
-  "fdiff": 16.3
+  "fdiff": 16.3,
+  "vl": 0.1479
  },
  "EMUpahrg1Dg": {
   "channel": "Didi's Korean Culture Podcast",
@@ -38962,7 +39133,8 @@
    45
   ],
   "llmv": 3,
-  "fdiff": 20.0
+  "fdiff": 20.0,
+  "vl": 0.1335
  },
  "yixmcgIgeDg": {
   "channel": "Didi's Korean Culture Podcast",
@@ -39024,7 +39196,8 @@
    16
   ],
   "llmv": 3,
-  "fdiff": 58.2
+  "fdiff": 58.2,
+  "vl": 0.0696
  },
  "hyqGaum5m2M": {
   "channel": "Intuit Korean",
@@ -39299,7 +39472,8 @@
    44
   ],
   "llmv": 3,
-  "fdiff": 20.7
+  "fdiff": 20.7,
+  "vl": 0.1767
  },
  "ZTaTpB1j0jg": {
   "channel": "Hello Jadoo TV",
@@ -39654,7 +39828,8 @@
    44
   ],
   "llmv": 3,
-  "fdiff": 58.8
+  "fdiff": 58.8,
+  "vl": 0.18
  },
  "_pBtQUwV2to": {
   "channel": "딩고 스토리",
@@ -39920,7 +40095,8 @@
   "gist": "w",
   "en": 0.0,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.1944
  },
  "0AhBocrrxM0": {
   "channel": "Breeze Korean - Comprehensible input Korean",
@@ -40235,7 +40411,8 @@
    28
   ],
   "llmv": 3,
-  "fdiff": 48.5
+  "fdiff": 48.5,
+  "vl": 0.2017
  },
  "IiUv2M-yyUI": {
   "channel": "Learn Korean with Jadoo",
@@ -40438,7 +40615,8 @@
    30
   ],
   "llmv": 3,
-  "fdiff": 58.2
+  "fdiff": 58.2,
+  "vl": 0.2222
  },
  "9lOJxJBRj1I": {
   "channel": "Daily Korean with Jaerim",
@@ -40673,7 +40851,8 @@
    13
   ],
   "llmv": 3,
-  "fdiff": 47.6
+  "fdiff": 47.6,
+  "vl": 0.1067
  },
  "h6y_56wP1Ds": {
   "channel": "Tayo Korean Official",
@@ -40906,7 +41085,8 @@
    28
   ],
   "llmv": 3,
-  "fdiff": 57.0
+  "fdiff": 57.0,
+  "vl": 0.2559
  },
  "mZ22ca3OCYc": {
   "channel": "슈카월드",
@@ -41057,7 +41237,8 @@
   "en": 0.005,
   "status": "ok",
   "src": "cc",
-  "voc": 0.09540098821740783
+  "voc": 0.09540098821740783,
+  "vl": 0.1688
  },
  "iRVVTiXeQVg": {
   "channel": "태웅쌤 - Comprehensible Input Korean",
@@ -41412,7 +41593,8 @@
    38
   ],
   "llmv": 3,
-  "fdiff": 63.8
+  "fdiff": 63.8,
+  "vl": 0.1671
  },
  "Z_P2zJNY0aY": {
   "channel": "Namuori Korean",
@@ -41719,7 +41901,8 @@
    29
   ],
   "llmv": 3,
-  "fdiff": 19.5
+  "fdiff": 19.5,
+  "vl": 0.1413
  },
  "YVQVTHnw5L8": {
   "channel": "Didi's Korean Culture Podcast",
@@ -42066,7 +42249,8 @@
    37
   ],
   "llmv": 3,
-  "fdiff": 54.5
+  "fdiff": 54.5,
+  "vl": 0.1113
  },
  "J04bmzBVLjo": {
   "channel": "Didi's Korean Culture Podcast",
@@ -42421,7 +42605,8 @@
    46
   ],
   "llmv": 3,
-  "fdiff": 19.0
+  "fdiff": 19.0,
+  "vl": 0.1348
  },
  "KuKJPM106oc": {
   "channel": "Intuit Korean",
@@ -42616,7 +42801,8 @@
    16
   ],
   "llmv": 3,
-  "fdiff": 48.0
+  "fdiff": 48.0,
+  "vl": 0.0667
  },
  "ttciuimqhZM": {
   "channel": "Intuit Korean",
@@ -42830,7 +43016,8 @@
    13
   ],
   "llmv": 3,
-  "fdiff": 20.4
+  "fdiff": 20.4,
+  "vl": 0.0734
  },
  "51FDpI7JltQ": {
   "channel": "Learn Korean with Jadoo",
@@ -43105,7 +43292,8 @@
    31
   ],
   "llmv": 3,
-  "fdiff": 53.7
+  "fdiff": 53.7,
+  "vl": 0.22
  },
  "BWINkN8QbkU": {
   "channel": "Daily Korean with Jaerim",
@@ -43420,7 +43608,8 @@
    13
   ],
   "llmv": 3,
-  "fdiff": 44.0
+  "fdiff": 44.0,
+  "vl": 0.1483
  },
  "vpoDBwBPyhs": {
   "channel": "Pororo Korean Official",
@@ -43701,7 +43890,8 @@
    12,
    13
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.1263
  },
  "Rfc6OKWjpkI": {
   "channel": "Tayo Korean Official",
@@ -44054,7 +44244,8 @@
    24
   ],
   "llmv": 3,
-  "fdiff": 59.2
+  "fdiff": 59.2,
+  "vl": 0.2144
  },
  "HL0_OWSv7xo": {
   "channel": "침착맨",
@@ -44205,7 +44396,8 @@
   "en": 0.001,
   "status": "ok",
   "src": "auto",
-  "voc": 0.09347238315952106
+  "voc": 0.09347238315952106,
+  "vl": 0.18
  },
  "2Y9DZTVhl98": {
   "channel": "베이직 코리안 Basic Korean",
@@ -44424,7 +44616,8 @@
    22
   ],
   "llmv": 3,
-  "fdiff": 6.7
+  "fdiff": 6.7,
+  "vl": 0.24
  },
  "oNxUkUryK4Y": {
   "channel": "속닥복닥 | Korean Podcast",
@@ -44643,7 +44836,8 @@
    29
   ],
   "llmv": 3,
-  "fdiff": 4.7
+  "fdiff": 4.7,
+  "vl": 0.1017
  },
  "FSYtZXcu5Ws": {
   "channel": "속닥복닥 | Korean Podcast",
@@ -44998,7 +45192,8 @@
    52
   ],
   "llmv": 3,
-  "fdiff": 6.0
+  "fdiff": 6.0,
+  "vl": 0.1112
  },
  "yLxGpfCjUvA": {
   "channel": "몰입한국어 Immersion in Korean",
@@ -45129,7 +45324,8 @@
    16
   ],
   "llmv": 3,
-  "fdiff": 39.0
+  "fdiff": 39.0,
+  "vl": 0.1859
  },
  "tzBvdielfjM": {
   "channel": "Namuori Korean",
@@ -45484,7 +45680,8 @@
    39
   ],
   "llmv": 3,
-  "fdiff": 13.7
+  "fdiff": 13.7,
+  "vl": 0.1452
  },
  "WmszGMK5clo": {
   "channel": "속닥복닥 | Korean Podcast",
@@ -45839,7 +46036,8 @@
    60
   ],
   "llmv": 3,
-  "fdiff": 10.2
+  "fdiff": 10.2,
+  "vl": 0.1245
  },
  "avbxWD0_HKo": {
   "channel": "속닥복닥 | Korean Podcast",
@@ -46098,7 +46296,8 @@
    30
   ],
   "llmv": 3,
-  "fdiff": 19.5
+  "fdiff": 19.5,
+  "vl": 0.1333
  },
  "zNU2sk60cng": {
   "channel": "SBS 뉴스",
@@ -46209,7 +46408,8 @@
   "en": 0.028,
   "status": "ok",
   "src": "cc",
-  "voc": 0.17666666666666667
+  "voc": 0.17666666666666667,
+  "vl": 0.2833
  },
  "V8hlzKli93M": {
   "channel": "Hello Jadoo TV",
@@ -46564,7 +46764,8 @@
    42
   ],
   "llmv": 3,
-  "fdiff": 52.6
+  "fdiff": 52.6,
+  "vl": 0.188
  },
  "OKzBNBYe9no": {
   "channel": "Breeze Korean - Comprehensible input Korean",
@@ -46855,7 +47056,8 @@
    28
   ],
   "llmv": 3,
-  "fdiff": 10.3
+  "fdiff": 10.3,
+  "vl": 0.1164
  },
  "gxxtKUebdBw": {
   "channel": "태웅쌤 - Comprehensible Input Korean",
@@ -47210,7 +47412,8 @@
    21
   ],
   "llmv": 3,
-  "fdiff": 61.9
+  "fdiff": 61.9,
+  "vl": 0.162
  },
  "Vn5luTPgZiU": {
   "channel": "태웅쌤 - Comprehensible Input Korean",
@@ -47565,7 +47768,8 @@
    35
   ],
   "llmv": 3,
-  "fdiff": 64.1
+  "fdiff": 64.1,
+  "vl": 0.1617
  },
  "KD8OD25Aq_Q": {
   "channel": "Didi's Korean Culture Podcast",
@@ -47920,7 +48124,8 @@
    50
   ],
   "llmv": 3,
-  "fdiff": 21.6
+  "fdiff": 21.6,
+  "vl": 0.1343
  },
  "1fxPe5k95Ac": {
   "channel": "Didi's Korean Culture Podcast",
@@ -48275,7 +48480,8 @@
    52
   ],
   "llmv": 3,
-  "fdiff": 10.7
+  "fdiff": 10.7,
+  "vl": 0.15
  },
  "kjcgEMDmc04": {
   "channel": "Breeze Korean - Comprehensible input Korean",
@@ -48540,7 +48746,8 @@
    21
   ],
   "llmv": 3,
-  "fdiff": 26.6
+  "fdiff": 26.6,
+  "vl": 0.115
  },
  "7v5j1UN7_Uc": {
   "channel": "베이직 코리안 Basic Korean",
@@ -48646,7 +48853,8 @@
    19
   ],
   "llmv": 3,
-  "fdiff": 17.3
+  "fdiff": 17.3,
+  "vl": 0.3059
  },
  "rdqX961Kblo": {
   "channel": "Didi's Korean Culture Podcast",
@@ -49001,7 +49209,8 @@
    54
   ],
   "llmv": 3,
-  "fdiff": 14.5
+  "fdiff": 14.5,
+  "vl": 0.1352
  },
  "-y-8F8miIuQ": {
   "channel": "속닥복닥 | Korean Podcast",
@@ -49292,7 +49501,8 @@
    31
   ],
   "llmv": 3,
-  "fdiff": 7.0
+  "fdiff": 7.0,
+  "vl": 0.1558
  },
  "U8Pd3CZ9Bxg": {
   "channel": "SBS 뉴스",
@@ -49419,7 +49629,8 @@
   "en": 0.022,
   "status": "ok",
   "src": "cc",
-  "voc": 0.12225705329153605
+  "voc": 0.12225705329153605,
+  "vl": 0.2633
  },
  "OsQFzKIjSR4": {
   "channel": "Quick Korean (Cyber University of Korea)",
@@ -49550,7 +49761,8 @@
    13
   ],
   "llmv": 3,
-  "fdiff": 4.5
+  "fdiff": 4.5,
+  "vl": 0.0533
  },
  "KnVE176JpEg": {
   "channel": "Learn Real Korean",
@@ -49719,7 +49931,8 @@
    45
   ],
   "llmv": 3,
-  "fdiff": 5.9
+  "fdiff": 5.9,
+  "vl": 0.1498
  },
  "_0-bwmWB0Qg": {
   "channel": "Daily Korean with Jaerim",
@@ -50056,7 +50269,8 @@
    17
   ],
   "llmv": 3,
-  "fdiff": 47.0
+  "fdiff": 47.0,
+  "vl": 0.1678
  },
  "Ve5rqoSv2Pk": {
   "channel": "Pororo Korean Official",
@@ -50409,7 +50623,8 @@
    12,
    13
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.1572
  },
  "Mn4ubD4PwQo": {
   "channel": "Pororo Korean Official",
@@ -50602,7 +50817,8 @@
    17
   ],
   "llmv": 3,
-  "fdiff": 64.1
+  "fdiff": 64.1,
+  "vl": 0.1467
  },
  "zHRkl6Kg_oQ": {
   "channel": "슈카월드",
@@ -50753,7 +50969,8 @@
   "en": 0.011,
   "status": "ok",
   "src": "cc",
-  "voc": 0.06574923547400612
+  "voc": 0.06574923547400612,
+  "vl": 0.1794
  },
  "zxEHurGGrX0": {
   "channel": "베이직 코리안 Basic Korean",
@@ -50812,7 +51029,8 @@
    22
   ],
   "llmv": 3,
-  "fdiff": 16.4
+  "fdiff": 16.4,
+  "vl": 0.1124
  },
  "1pqqQW0Gpb4": {
   "channel": "베이직 코리안 Basic Korean",
@@ -51179,7 +51397,8 @@
    48
   ],
   "llmv": 3,
-  "fdiff": 25.7
+  "fdiff": 25.7,
+  "vl": 0.1238
  },
  "9TO7OlcS_Ec": {
   "channel": "SBS 뉴스",
@@ -51322,7 +51541,8 @@
   "en": 0.0,
   "status": "ok",
   "src": "cc",
-  "voc": 0.12813370473537605
+  "voc": 0.12813370473537605,
+  "vl": 0.2533
  },
  "UF5guBfcRjY": {
   "channel": "Learn Real Korean",
@@ -51552,7 +51772,8 @@
    40,
    44
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.1183
  },
  "zNXtOFRELHs": {
   "channel": "Hello Jadoo TV",
@@ -51905,7 +52126,8 @@
    40,
    50
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.1845
  },
  "gj2JqQqZ4PM": {
   "channel": "Pororo Korean Official",
@@ -52258,7 +52480,8 @@
    21
   ],
   "llmv": 3,
-  "fdiff": 50.5
+  "fdiff": 50.5,
+  "vl": 0.19
  },
  "0i2CkKXlV1U": {
   "channel": "Tayo Korean Official",
@@ -52483,7 +52706,8 @@
    22,
    30
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.2336
  },
  "WmTcNn597FA": {
   "channel": "슈카월드",
@@ -52634,7 +52858,8 @@
   "en": 0.005,
   "status": "ok",
   "src": "cc",
-  "voc": 0.07573474001507159
+  "voc": 0.07573474001507159,
+  "vl": 0.199
  },
  "wmHxxUleRNk": {
   "channel": "태웅쌤 - Comprehensible Input Korean",
@@ -52845,7 +53070,8 @@
    22
   ],
   "llmv": 3,
-  "fdiff": 42.5
+  "fdiff": 42.5,
+  "vl": 0.0554
  },
  "RpA8MJGO4y4": {
   "channel": "Comprehensible Korean",
@@ -53008,7 +53234,8 @@
    17
   ],
   "llmv": 3,
-  "fdiff": 7.9
+  "fdiff": 7.9,
+  "vl": 0.2043
  },
  "da2830J3KyM": {
   "channel": "몰입한국어 Immersion in Korean",
@@ -53187,7 +53414,8 @@
    16
   ],
   "llmv": 3,
-  "fdiff": 32.4
+  "fdiff": 32.4,
+  "vl": 0.0967
  },
  "U6b48b06Xq8": {
   "channel": "베이직 코리안 Basic Korean",
@@ -53390,7 +53618,8 @@
    20
   ],
   "llmv": 3,
-  "fdiff": 7.0
+  "fdiff": 7.0,
+  "vl": 0.1683
  },
  "bwaHMZ4mVTE": {
   "channel": "Didi's Korean Culture Podcast",
@@ -53737,7 +53966,8 @@
    44
   ],
   "llmv": 3,
-  "fdiff": 16.3
+  "fdiff": 16.3,
+  "vl": 0.1325
  },
  "3juL65iVq-A": {
   "channel": "태웅쌤 - Comprehensible Input Korean",
@@ -54092,7 +54322,8 @@
    30
   ],
   "llmv": 3,
-  "fdiff": 36.9
+  "fdiff": 36.9,
+  "vl": 0.14
  },
  "0iKOxxUsyHY": {
   "channel": "태웅쌤 - Comprehensible Input Korean",
@@ -54447,7 +54678,8 @@
    27
   ],
   "llmv": 3,
-  "fdiff": 31.0
+  "fdiff": 31.0,
+  "vl": 0.1429
  },
  "PluBoWke0pQ": {
   "channel": "몰입한국어 Immersion in Korean",
@@ -54658,7 +54890,8 @@
    14,
    13
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.0667
  },
  "uj3_JF-zqYc": {
   "channel": "Namuori Korean",
@@ -54717,7 +54950,8 @@
   "gist": "w",
   "en": 0.263,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.25
  },
  "mNkRlVXDIg0": {
   "channel": "Didi's Korean Culture Podcast",
@@ -55064,7 +55298,8 @@
    40
   ],
   "llmv": 3,
-  "fdiff": 20.2
+  "fdiff": 20.2,
+  "vl": 0.1094
  },
  "GiYDb7hed_4": {
   "channel": "속닥복닥 | Korean Podcast",
@@ -55419,7 +55654,8 @@
    38,
    37
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.1229
  },
  "c5e7KE6kZWo": {
   "channel": "Intuit Korean",
@@ -55750,7 +55986,8 @@
    41
   ],
   "llmv": 3,
-  "fdiff": 11.8
+  "fdiff": 11.8,
+  "vl": 0.188
  },
  "aUwL13Y7SRI": {
   "channel": "Pororo Korean Official",
@@ -56103,7 +56340,8 @@
    21
   ],
   "llmv": 3,
-  "fdiff": 48.5
+  "fdiff": 48.5,
+  "vl": 0.159
  },
  "dVWsd1Bjn08": {
   "channel": "Tayo Korean Official",
@@ -56328,7 +56566,8 @@
    29
   ],
   "llmv": 3,
-  "fdiff": 43.8
+  "fdiff": 43.8,
+  "vl": 0.2228
  },
  "DntsxtbxnOw": {
   "channel": "Tayo Korean Official",
@@ -56641,7 +56880,8 @@
    30
   ],
   "llmv": 3,
-  "fdiff": 53.8
+  "fdiff": 53.8,
+  "vl": 0.175
  },
  "cTLshM0qq5U": {
   "channel": "태웅쌤 - Comprehensible Input Korean",
@@ -56994,7 +57234,8 @@
    27
   ],
   "llmv": 3,
-  "fdiff": 56.0
+  "fdiff": 56.0,
+  "vl": 0.1342
  },
  "ys1flPwoFL4": {
   "channel": "베이직 코리안 Basic Korean",
@@ -57221,7 +57462,8 @@
    36,
    33
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.0572
  },
  "dE2-ObofKNU": {
   "channel": "Namuori Korean",
@@ -57576,7 +57818,8 @@
    53
   ],
   "llmv": 3,
-  "fdiff": 14.0
+  "fdiff": 14.0,
+  "vl": 0.1633
  },
  "qJpcCB3e420": {
   "channel": "속닥복닥 | Korean Podcast",
@@ -57913,7 +58156,8 @@
    29
   ],
   "llmv": 3,
-  "fdiff": 7.2
+  "fdiff": 7.2,
+  "vl": 0.1425
  },
  "lmbgtpKyO8I": {
   "channel": "Learn Real Korean",
@@ -58277,7 +58521,8 @@
    40
   ],
   "llmv": 3,
-  "fdiff": 45.0
+  "fdiff": 45.0,
+  "vl": 0.1613
  },
  "hXxuz6eJn4s": {
   "channel": "딩고 스토리",
@@ -58567,7 +58812,8 @@
   "gist": "w",
   "en": 0.002,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.174
  },
  "yAwH5Sy9Ymc": {
   "channel": "Learn Korean with Jadoo",
@@ -58880,7 +59126,8 @@
    58
   ],
   "llmv": 3,
-  "fdiff": 45.7
+  "fdiff": 45.7,
+  "vl": 0.178
  },
  "dv01nXAJiTg": {
   "channel": "베이직 코리안 Basic Korean",
@@ -58953,7 +59200,8 @@
    14
   ],
   "llmv": 3,
-  "fdiff": 6.5
+  "fdiff": 6.5,
+  "vl": 0.1685
  },
  "taK5k509imw": {
   "channel": "Namuori Korean",
@@ -59258,7 +59506,8 @@
    27
   ],
   "llmv": 3,
-  "fdiff": 12.0
+  "fdiff": 12.0,
+  "vl": 0.6008
  },
  "KKCIJ3D3rIQ": {
   "channel": "Namuori Korean",
@@ -59531,7 +59780,8 @@
    30
   ],
   "llmv": 3,
-  "fdiff": 13.9
+  "fdiff": 13.9,
+  "vl": 0.115
  },
  "uhJs2t6RZ_g": {
   "channel": "Didi's Korean Culture Podcast",
@@ -59884,7 +60134,8 @@
    45
   ],
   "llmv": 3,
-  "fdiff": 7.3
+  "fdiff": 7.3,
+  "vl": 0.1294
  },
  "WeQV-BE0scg": {
   "channel": "속닥복닥 | Korean Podcast",
@@ -60189,7 +60440,8 @@
    48
   ],
   "llmv": 3,
-  "fdiff": 7.1
+  "fdiff": 7.1,
+  "vl": 0.104
  },
  "DbptiJCyGYs": {
   "channel": "Learn Korean with Jadoo",
@@ -60518,7 +60770,8 @@
    50
   ],
   "llmv": 3,
-  "fdiff": 46.7
+  "fdiff": 46.7,
+  "vl": 0.1807
  },
  "wS4oH6lO5Hw": {
   "channel": "Tayo Korean Official",
@@ -60867,7 +61120,8 @@
    48
   ],
   "llmv": 3,
-  "fdiff": 49.9
+  "fdiff": 49.9,
+  "vl": 0.2089
  },
  "G1aJikV3H-A": {
   "channel": "몰입한국어 Immersion in Korean",
@@ -61108,7 +61362,8 @@
    28
   ],
   "llmv": 3,
-  "fdiff": 3.4
+  "fdiff": 3.4,
+  "vl": 0.1389
  },
  "HcwN8b48AzE": {
   "channel": "속닥복닥 | Korean Podcast",
@@ -61461,7 +61716,8 @@
    36,
    38
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.149
  },
  "ymqFhIapkPQ": {
   "channel": "Learn Korean ABC 가나다쌤",
@@ -61503,7 +61759,8 @@
    7
   ],
   "llmv": 3,
-  "fdiff": 53.6
+  "fdiff": 53.6,
+  "vl": 0.0204
  },
  "kcNJj-KPiGM": {
   "channel": "Intuit Korean",
@@ -61752,7 +62009,8 @@
    24
   ],
   "llmv": 3,
-  "fdiff": 1.6
+  "fdiff": 1.6,
+  "vl": 0.2798
  },
  "4tPrzSkzYx0": {
   "channel": "Hello Jadoo TV",
@@ -62105,7 +62363,8 @@
    55
   ],
   "llmv": 3,
-  "fdiff": 53.4
+  "fdiff": 53.4,
+  "vl": 0.1833
  },
  "LG9PA3E3GDY": {
   "channel": "Breeze Korean - Comprehensible input Korean",
@@ -62306,7 +62565,8 @@
    10,
    13
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.0989
  },
  "zlon9K5WQPw": {
   "channel": "최수수 ChoiSusu",
@@ -62574,7 +62834,8 @@
    50,
    56
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.1483
  },
  "gwaMTwkfoRA": {
   "channel": "몰입한국어 Immersion in Korean",
@@ -62702,7 +62963,8 @@
    14
   ],
   "llmv": 3,
-  "fdiff": 21.4
+  "fdiff": 21.4,
+  "vl": 0.0483
  },
  "YYK5OWFUbak": {
   "channel": "Learn Korean ABC 가나다쌤",
@@ -62966,7 +63228,8 @@
    12,
    13
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.1
  },
  "3lt02PlDhyI": {
   "channel": "태웅쌤 - Comprehensible Input Korean",
@@ -63319,7 +63582,8 @@
    37
   ],
   "llmv": 3,
-  "fdiff": 22.7
+  "fdiff": 22.7,
+  "vl": 0.1537
  },
  "M0woirozhdc": {
   "channel": "베이직 코리안 Basic Korean",
@@ -63496,7 +63760,8 @@
    22
   ],
   "llmv": 3,
-  "fdiff": 6.7
+  "fdiff": 6.7,
+  "vl": 0.1633
  },
  "OnQuUgIq1xw": {
   "channel": "Namuori Korean",
@@ -63729,7 +63994,8 @@
    23
   ],
   "llmv": 3,
-  "fdiff": 14.1
+  "fdiff": 14.1,
+  "vl": 0.105
  },
  "eLEVRlrjCr4": {
   "channel": "Didi's Korean Culture Podcast",
@@ -64058,7 +64324,8 @@
    52
   ],
   "llmv": 3,
-  "fdiff": 8.8
+  "fdiff": 8.8,
+  "vl": 0.0996
  },
  "_mquyQZjHdc": {
   "channel": "딩고 스토리",
@@ -64238,7 +64505,8 @@
    17
   ],
   "llmv": 3,
-  "fdiff": 56.8
+  "fdiff": 56.8,
+  "vl": 0.2273
  },
  "6T12P4MttFs": {
   "channel": "Pororo Korean Official",
@@ -64471,7 +64739,8 @@
    12
   ],
   "llmv": 3,
-  "fdiff": 59.2
+  "fdiff": 59.2,
+  "vl": 0.17
  },
  "VstMWawzY3o": {
   "channel": "Tayo Korean Official",
@@ -64826,7 +65095,8 @@
    25
   ],
   "llmv": 3,
-  "fdiff": 42.7
+  "fdiff": 42.7,
+  "vl": 0.1821
  },
  "nZabqp11W-c": {
   "channel": "태웅쌤 - Comprehensible Input Korean",
@@ -65171,7 +65441,8 @@
    36
   ],
   "llmv": 3,
-  "fdiff": 40.3
+  "fdiff": 40.3,
+  "vl": 0.1712
  },
  "2yub8OsAg3g": {
   "channel": "몰입한국어 Immersion in Korean",
@@ -65284,7 +65555,8 @@
    10
   ],
   "llmv": 3,
-  "fdiff": 68.2
+  "fdiff": 68.2,
+  "vl": 0.0517
  },
  "9UZu9pY045A": {
   "channel": "베이직 코리안 Basic Korean",
@@ -65397,7 +65669,8 @@
    17
   ],
   "llmv": 3,
-  "fdiff": 6.6
+  "fdiff": 6.6,
+  "vl": 0.2584
  },
  "mmZDhdgRtqg": {
   "channel": "Namuori Korean",
@@ -65726,7 +65999,8 @@
    36,
    34
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.1147
  },
  "TdH_leG4Ij8": {
   "channel": "Didi's Korean Culture Podcast",
@@ -65951,7 +66225,8 @@
    57
   ],
   "llmv": 3,
-  "fdiff": 86.7
+  "fdiff": 86.7,
+  "vl": 0.1306
  },
  "zQ7ZxfiTuS0": {
   "channel": "Learn Korean ABC 가나다쌤",
@@ -66069,7 +66344,8 @@
    35
   ],
   "llmv": 3,
-  "fdiff": 35.5
+  "fdiff": 35.5,
+  "vl": 0.15
  },
  "MPi7z2i3EVY": {
   "channel": "Learn Real Korean",
@@ -66392,7 +66668,8 @@
    44
   ],
   "llmv": 3,
-  "fdiff": 22.1
+  "fdiff": 22.1,
+  "vl": 0.0975
  },
  "IsVtDie9jFA": {
   "channel": "Learn Korean with Jadoo",
@@ -66705,7 +66982,8 @@
    44
   ],
   "llmv": 3,
-  "fdiff": 59.3
+  "fdiff": 59.3,
+  "vl": 0.1747
  },
  "J56BaL3yLzg": {
   "channel": "Pororo Korean Official",
@@ -67058,7 +67336,8 @@
    18
   ],
   "llmv": 3,
-  "fdiff": 45.8
+  "fdiff": 45.8,
+  "vl": 0.1843
  },
  "MucPmLcvSy0": {
   "channel": "Tayo Korean Official",
@@ -67379,7 +67658,8 @@
    28
   ],
   "llmv": 3,
-  "fdiff": 43.2
+  "fdiff": 43.2,
+  "vl": 0.1939
  },
  "th925cKImwQ": {
   "channel": "Tayo Korean Official",
@@ -67628,7 +67908,8 @@
    44
   ],
   "llmv": 3,
-  "fdiff": 64.6
+  "fdiff": 64.6,
+  "vl": 0.1967
  },
  "SzFrOTOgKYM": {
   "channel": "페파피그 Peppa Pig - 공식 채널",
@@ -67837,7 +68118,8 @@
    15
   ],
   "llmv": 3,
-  "fdiff": 38.7
+  "fdiff": 38.7,
+  "vl": 0.1367
  },
  "7QzVXUnnFuI": {
   "channel": "페파피그 Peppa Pig - 공식 채널",
@@ -68030,7 +68312,8 @@
    13
   ],
   "llmv": 3,
-  "fdiff": 33.8
+  "fdiff": 33.8,
+  "vl": 0.1833
  },
  "LTaUyerz5Bg": {
   "channel": "태웅쌤 - Comprehensible Input Korean",
@@ -68327,7 +68610,8 @@
    21
   ],
   "llmv": 3,
-  "fdiff": 37.7
+  "fdiff": 37.7,
+  "vl": 0.1318
  },
  "maRgYvSvgt4": {
   "channel": "몰입한국어 Immersion in Korean",
@@ -68448,7 +68732,8 @@
    17
   ],
   "llmv": 3,
-  "fdiff": 41.8
+  "fdiff": 41.8,
+  "vl": 0.0426
  },
  "jQzlmMsNXNc": {
   "channel": "Didi's Korean Culture Podcast",
@@ -68606,7 +68891,8 @@
    57
   ],
   "llmv": 3,
-  "fdiff": 15.8
+  "fdiff": 15.8,
+  "vl": 0.13
  },
  "s_9Zj10p7wg": {
   "channel": "Hello Jadoo TV",
@@ -68959,7 +69245,8 @@
    42
   ],
   "llmv": 3,
-  "fdiff": 41.2
+  "fdiff": 41.2,
+  "vl": 0.2014
  },
  "oriatm7CUX4": {
   "channel": "Breeze Korean - Comprehensible input Korean",
@@ -69112,7 +69399,8 @@
    13
   ],
   "llmv": 3,
-  "fdiff": 5.9
+  "fdiff": 5.9,
+  "vl": 0.0567
  },
  "M37iqQSI5K8": {
   "channel": "Tayo Korean Official",
@@ -69369,7 +69657,8 @@
    40
   ],
   "llmv": 3,
-  "fdiff": 55.6
+  "fdiff": 55.6,
+  "vl": 0.215
  },
  "2inY88iKjj0": {
   "channel": "페파피그 Peppa Pig - 공식 채널",
@@ -69594,7 +69883,8 @@
    23
   ],
   "llmv": 3,
-  "fdiff": 52.7
+  "fdiff": 52.7,
+  "vl": 0.1945
  },
  "aoZ4BMyVxHw": {
   "channel": "태웅쌤 - Comprehensible Input Korean",
@@ -69907,7 +70197,8 @@
    24,
    30
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.1421
  },
  "b8bDOVBLrzA": {
   "channel": "태웅쌤 - Comprehensible Input Korean",
@@ -70260,7 +70551,8 @@
    30
   ],
   "llmv": 3,
-  "fdiff": 34.8
+  "fdiff": 34.8,
+  "vl": 0.1283
  },
  "IaZY5ragQRA": {
   "channel": "Hello Jadoo TV",
@@ -70613,7 +70905,8 @@
    57
   ],
   "llmv": 3,
-  "fdiff": 48.5
+  "fdiff": 48.5,
+  "vl": 0.1918
  },
  "fO1DL4Ru4y8": {
   "channel": "Pororo Korean Official",
@@ -70766,7 +71059,8 @@
    12
   ],
   "llmv": 3,
-  "fdiff": 51.5
+  "fdiff": 51.5,
+  "vl": 0.1167
  },
  "3IO6ollBZnM": {
   "channel": "태웅쌤 - Comprehensible Input Korean",
@@ -71071,7 +71365,8 @@
    24
   ],
   "llmv": 3,
-  "fdiff": 24.7
+  "fdiff": 24.7,
+  "vl": 0.1167
  },
  "t-a01WHGauY": {
   "channel": "Pororo Korean Official",
@@ -71229,7 +71524,8 @@
    18
   ],
   "llmv": 3,
-  "fdiff": 60.2
+  "fdiff": 60.2,
+  "vl": 0.155
  },
  "5yR4N1Mo0Ho": {
   "channel": "페파피그 Peppa Pig - 공식 채널",
@@ -71387,7 +71683,8 @@
    16
   ],
   "llmv": 3,
-  "fdiff": 42.0
+  "fdiff": 42.0,
+  "vl": 0.1712
  },
  "L41ZJxSLINs": {
   "channel": "Quick Korean (Cyber University of Korea)",
@@ -71623,7 +71920,8 @@
    50
   ],
   "llmv": 3,
-  "fdiff": 72.7
+  "fdiff": 72.7,
+  "vl": 0.2055
  },
  "SkAtoVwPMsE": {
   "channel": "Breeze Korean - Comprehensible input Korean",
@@ -71976,7 +72274,8 @@
    13
   ],
   "llmv": 3,
-  "fdiff": 14.0
+  "fdiff": 14.0,
+  "vl": 0.0813
  },
  "IYpojR8gc2c": {
   "channel": "Learn Korean with Jadoo",
@@ -72289,7 +72588,8 @@
    58
   ],
   "llmv": 3,
-  "fdiff": 43.2
+  "fdiff": 43.2,
+  "vl": 0.1995
  },
  "s7OFvpoW7Uc": {
   "channel": "Tayo Korean Official",
@@ -72538,7 +72838,8 @@
    29
   ],
   "llmv": 3,
-  "fdiff": 68.2
+  "fdiff": 68.2,
+  "vl": 0.16
  },
  "m_abIgw2bLU": {
   "channel": "Quick Korean (Cyber University of Korea)",
@@ -72699,7 +73000,8 @@
    40
   ],
   "llmv": 3,
-  "fdiff": 49.9
+  "fdiff": 49.9,
+  "vl": 0.191
  },
  "Dm99ii4MTrs": {
   "channel": "Tayo Korean Official",
@@ -72972,7 +73274,8 @@
    17
   ],
   "llmv": 3,
-  "fdiff": 60.8
+  "fdiff": 60.8,
+  "vl": 0.2089
  },
  "lQGmJgUoXFg": {
   "channel": "Hello Jadoo TV",
@@ -73347,7 +73650,8 @@
    25
   ],
   "llmv": 3,
-  "fdiff": 44.6
+  "fdiff": 44.6,
+  "vl": 0.224
  },
  "LZXgWmcQiKo": {
   "channel": "Tayo Korean Official",
@@ -73628,7 +73932,8 @@
    20
   ],
   "llmv": 3,
-  "fdiff": 52.0
+  "fdiff": 52.0,
+  "vl": 0.1967
  },
  "Xo_jbyu2CS0": {
   "channel": "Quick Korean (Cyber University of Korea)",
@@ -73951,7 +74256,8 @@
    25
   ],
   "llmv": 3,
-  "fdiff": 50.9
+  "fdiff": 50.9,
+  "vl": 0.0887
  },
  "AvzSoRHGw9U": {
   "channel": "Pororo Korean Official",
@@ -74304,7 +74610,8 @@
    16
   ],
   "llmv": 3,
-  "fdiff": 51.0
+  "fdiff": 51.0,
+  "vl": 0.224
  },
  "xysyvh_TfOk": {
   "channel": "태웅쌤 - Comprehensible Input Korean",
@@ -74657,7 +74964,8 @@
    28
   ],
   "llmv": 3,
-  "fdiff": 33.3
+  "fdiff": 33.3,
+  "vl": 0.1422
  },
  "cxp7SXziLRg": {
   "channel": "태웅쌤 - Comprehensible Input Korean",
@@ -75010,7 +75318,8 @@
    21
   ],
   "llmv": 3,
-  "fdiff": 35.5
+  "fdiff": 35.5,
+  "vl": 0.151
  },
  "yYngHIHLlz4": {
   "channel": "Hello Jadoo TV",
@@ -75374,7 +75683,8 @@
    22
   ],
   "llmv": 3,
-  "fdiff": 58.0
+  "fdiff": 58.0,
+  "vl": 0.2287
  },
  "Vc3UYBMJTqs": {
   "channel": "Tayo Korean Official",
@@ -75679,7 +75989,8 @@
    36
   ],
   "llmv": 3,
-  "fdiff": 58.1
+  "fdiff": 58.1,
+  "vl": 0.2393
  },
  "Sp27FzwSVAc": {
   "channel": "태웅쌤 - Comprehensible Input Korean",
@@ -76032,7 +76343,8 @@
    50
   ],
   "llmv": 3,
-  "fdiff": 54.1
+  "fdiff": 54.1,
+  "vl": 0.1412
  },
  "b54cxpez3nM": {
   "channel": "Tayo Korean Official",
@@ -76345,7 +76657,8 @@
    34
   ],
   "llmv": 3,
-  "fdiff": 52.8
+  "fdiff": 52.8,
+  "vl": 0.1992
  },
  "Ck1Y1zc11bM": {
   "channel": "태웅쌤 - Comprehensible Input Korean",
@@ -76698,7 +77011,8 @@
    50
   ],
   "llmv": 3,
-  "fdiff": 57.4
+  "fdiff": 57.4,
+  "vl": 0.1967
  },
  "zSgHSGCxdIE": {
   "channel": "Pororo Korean Official",
@@ -77043,7 +77357,8 @@
    20
   ],
   "llmv": 3,
-  "fdiff": 59.5
+  "fdiff": 59.5,
+  "vl": 0.1796
  },
  "1qsxbHpvrkM": {
   "channel": "Tayo Korean Official",
@@ -77396,7 +77711,8 @@
    30
   ],
   "llmv": 3,
-  "fdiff": 51.6
+  "fdiff": 51.6,
+  "vl": 0.1918
  },
  "ofAUJ1h_aBA": {
   "channel": "Pororo Korean Official",
@@ -77677,7 +77993,8 @@
    27
   ],
   "llmv": 3,
-  "fdiff": 61.2
+  "fdiff": 61.2,
+  "vl": 0.2158
  },
  "-xB_Fp-VlBg": {
   "channel": "태웅쌤 - Comprehensible Input Korean",
@@ -78030,7 +78347,8 @@
    40
   ],
   "llmv": 3,
-  "fdiff": 54.4
+  "fdiff": 54.4,
+  "vl": 0.139
  },
  "mAhnLyJQCUM": {
   "channel": "Pororo Korean Official",
@@ -78335,7 +78653,8 @@
    29
   ],
   "llmv": 3,
-  "fdiff": 61.1
+  "fdiff": 61.1,
+  "vl": 0.215
  },
  "HseYNwXNXso": {
   "channel": "Pororo Korean Official",
@@ -78632,7 +78951,8 @@
    33
   ],
   "llmv": 3,
-  "fdiff": 43.6
+  "fdiff": 43.6,
+  "vl": 0.2144
  },
  "jsPNdd82wLE": {
   "channel": "태웅쌤 - Comprehensible Input Korean",
@@ -78985,7 +79305,8 @@
    38
   ],
   "llmv": 3,
-  "fdiff": 58.1
+  "fdiff": 58.1,
+  "vl": 0.1656
  },
  "Xa0imBe5jds": {
   "channel": "Tayo Korean Official",
@@ -79322,7 +79643,8 @@
    28
   ],
   "llmv": 3,
-  "fdiff": 63.6
+  "fdiff": 63.6,
+  "vl": 0.189
  },
  "oFiNSqcWSFM": {
   "channel": "Pororo Korean Official",
@@ -79627,7 +79949,8 @@
    13
   ],
   "llmv": 3,
-  "fdiff": 63.4
+  "fdiff": 63.4,
+  "vl": 0.1533
  },
  "0Od-G3L4WfA": {
   "channel": "Hello Jadoo TV",
@@ -79935,7 +80258,8 @@
    22
   ],
   "llmv": 3,
-  "fdiff": 55.9
+  "fdiff": 55.9,
+  "vl": 0.1539
  },
  "Wt4x4KAIp_w": {
   "channel": "Tayo Korean Official",
@@ -80256,7 +80580,8 @@
    30
   ],
   "llmv": 3,
-  "fdiff": 69.5
+  "fdiff": 69.5,
+  "vl": 0.1802
  },
  "Hxuz5b-mmnw": {
   "channel": "Pororo Korean Official",
@@ -80593,7 +80918,8 @@
    16
   ],
   "llmv": 3,
-  "fdiff": 44.5
+  "fdiff": 44.5,
+  "vl": 0.1554
  },
  "VV_M9Sfe4ls": {
   "channel": "Pororo Korean Official",
@@ -80906,7 +81232,8 @@
    17
   ],
   "llmv": 3,
-  "fdiff": 56.1
+  "fdiff": 56.1,
+  "vl": 0.1844
  },
  "8ZafiY8cZ9s": {
   "channel": "Pororo Korean Official",
@@ -81107,7 +81434,8 @@
    22
   ],
   "llmv": 3,
-  "fdiff": 55.6
+  "fdiff": 55.6,
+  "vl": 0.1293
  },
  "IQOaAS4j8Ek": {
   "channel": "Tayo Korean Official",
@@ -81452,7 +81780,8 @@
    25
   ],
   "llmv": 3,
-  "fdiff": 57.7
+  "fdiff": 57.7,
+  "vl": 0.1831
  },
  "NB9LgGBeCVo": {
   "channel": "Tayo Korean Official",
@@ -81797,7 +82126,8 @@
    31
   ],
   "llmv": 3,
-  "fdiff": 58.8
+  "fdiff": 58.8,
+  "vl": 0.1805
  },
  "-c1HZsE-18Y": {
   "channel": "Pororo Korean Official",
@@ -82086,7 +82416,8 @@
    17
   ],
   "llmv": 3,
-  "fdiff": 60.0
+  "fdiff": 60.0,
+  "vl": 0.1467
  },
  "V15hlIBsWvU": {
   "channel": "Tayo Korean Official",
@@ -82439,7 +82770,8 @@
    29
   ],
   "llmv": 3,
-  "fdiff": 60.7
+  "fdiff": 60.7,
+  "vl": 0.1893
  },
  "J-ef-GQrAJ8": {
   "channel": "Pororo Korean Official",
@@ -82792,7 +83124,8 @@
    13
   ],
   "llmv": 3,
-  "fdiff": 47.9
+  "fdiff": 47.9,
+  "vl": 0.1754
  },
  "Zx7jGbK8cxM": {
   "channel": "Tayo Korean Official",
@@ -83137,7 +83470,8 @@
    15
   ],
   "llmv": 3,
-  "fdiff": 46.4
+  "fdiff": 46.4,
+  "vl": 0.1695
  },
  "WHbF_hq_bPo": {
   "channel": "Tayo Korean Official",
@@ -83474,7 +83808,8 @@
    28
   ],
   "llmv": 3,
-  "fdiff": 58.5
+  "fdiff": 58.5,
+  "vl": 0.1669
  },
  "rmQULjfJhCk": {
   "channel": "Tayo Korean Official",
@@ -83819,7 +84154,8 @@
    29
   ],
   "llmv": 3,
-  "fdiff": 53.8
+  "fdiff": 53.8,
+  "vl": 0.1708
  },
  "4O-4uRdaOac": {
   "channel": "Tayo Korean Official",
@@ -84156,7 +84492,8 @@
    23
   ],
   "llmv": 3,
-  "fdiff": 45.6
+  "fdiff": 45.6,
+  "vl": 0.1838
  },
  "H4Ut63kFAU4": {
   "channel": "Tayo Korean Official",
@@ -84509,7 +84846,8 @@
    29
   ],
   "llmv": 3,
-  "fdiff": 58.6
+  "fdiff": 58.6,
+  "vl": 0.1945
  },
  "lCHIdq4kLVg": {
   "channel": "Tayo Korean Official",
@@ -84862,7 +85200,8 @@
    20
   ],
   "llmv": 3,
-  "fdiff": 53.0
+  "fdiff": 53.0,
+  "vl": 0.1812
  },
  "HEihudRNZO0": {
   "channel": "Tayo Korean Official",
@@ -85127,7 +85466,8 @@
    23
   ],
   "llmv": 3,
-  "fdiff": 49.4
+  "fdiff": 49.4,
+  "vl": 0.1917
  },
  "JuWR9d6_YeU": {
   "channel": "Tayo Korean Official",
@@ -85432,7 +85772,8 @@
    24
   ],
   "llmv": 3,
-  "fdiff": 64.7
+  "fdiff": 64.7,
+  "vl": 0.1848
  },
  "HRx0Wnc4pQI": {
   "channel": "Tayo Korean Official",
@@ -85769,7 +86110,8 @@
    26
   ],
   "llmv": 3,
-  "fdiff": 50.4
+  "fdiff": 50.4,
+  "vl": 0.1506
  },
  "r8qKjeefvdY": {
   "channel": "Tayo Korean Official",
@@ -86074,7 +86416,8 @@
    42
   ],
   "llmv": 3,
-  "fdiff": 53.2
+  "fdiff": 53.2,
+  "vl": 0.1683
  },
  "2Ep2MG2HAtA": {
   "channel": "Tayo Korean Official",
@@ -86323,7 +86666,8 @@
    14
   ],
   "llmv": 3,
-  "fdiff": 52.3
+  "fdiff": 52.3,
+  "vl": 0.1761
  },
  "CSuotKwoVT4": {
   "channel": "Tayo Korean Official",
@@ -86636,7 +86980,8 @@
    46
   ],
   "llmv": 3,
-  "fdiff": 51.7
+  "fdiff": 51.7,
+  "vl": 0.172
  },
  "lR6PuPPeDOo": {
   "channel": "Tayo Korean Official",
@@ -86909,7 +87254,8 @@
    33
   ],
   "llmv": 3,
-  "fdiff": 41.4
+  "fdiff": 41.4,
+  "vl": 0.1925
  },
  "XisIW8VU938": {
   "channel": "Tayo Korean Official",
@@ -87182,7 +87528,8 @@
    24
   ],
   "llmv": 3,
-  "fdiff": 50.9
+  "fdiff": 50.9,
+  "vl": 0.174
  },
  "N37cet9jHqM": {
   "channel": "KBS News",
@@ -87301,7 +87648,8 @@
   "en": 0.019,
   "status": "ok",
   "src": "auto",
-  "voc": 0.08602150537634409
+  "voc": 0.08602150537634409,
+  "vl": 0.19
  },
  "uFmeS_IDqzM": {
   "channel": "KBS News",
@@ -87452,7 +87800,8 @@
   "en": 0.006,
   "status": "ok",
   "src": "cc",
-  "voc": 0.1566265060240964
+  "voc": 0.1566265060240964,
+  "vl": 0.254
  },
  "WJ6ltI2vUNc": {
   "channel": "KBS News",
@@ -87571,7 +87920,8 @@
   "en": 0.006,
   "status": "ok",
   "src": "auto",
-  "voc": 0.07208872458410351
+  "voc": 0.07208872458410351,
+  "vl": 0.2233
  },
  "8GoKokRmMsQ": {
   "channel": "KBS News",
@@ -87674,7 +88024,8 @@
   "en": 0.041,
   "status": "ok",
   "src": "auto",
-  "voc": 0.10757946210268948
+  "voc": 0.10757946210268948,
+  "vl": 0.2367
  },
  "2up5jZRo344": {
   "channel": "KBS News",
@@ -87785,7 +88136,8 @@
   "en": 0.01,
   "status": "ok",
   "src": "auto",
-  "voc": 0.09912536443148688
+  "voc": 0.09912536443148688,
+  "vl": 0.2533
  },
  "6LuRSSxMBJQ": {
   "channel": "KBS News",
@@ -87920,7 +88272,8 @@
   "en": 0.005,
   "status": "ok",
   "src": "auto",
-  "voc": 0.11413043478260869
+  "voc": 0.11413043478260869,
+  "vl": 0.22
  },
  "r996QUKVbTA": {
   "channel": "침착맨",
@@ -88268,7 +88621,8 @@
   "gist": "s",
   "en": 0.002,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.2221
  },
  "dRnL_432Oo4": {
   "channel": "슈카월드",
@@ -88616,7 +88970,8 @@
   "gist": "s",
   "en": 0.003,
   "status": "ok",
-  "src": "cc"
+  "src": "cc",
+  "vl": 0.1833
  },
  "hmRZlycbs3o": {
   "channel": "SBS 뉴스",
@@ -88727,7 +89082,8 @@
   "en": 0.01,
   "status": "ok",
   "src": "cc",
-  "voc": 0.1329639889196676
+  "voc": 0.1329639889196676,
+  "vl": 0.2267
  },
  "Z3YuI9ROW5Y": {
   "channel": "YTN",
@@ -88830,7 +89186,8 @@
   "en": 0.005,
   "status": "ok",
   "src": "auto",
-  "voc": 0.16119402985074627
+  "voc": 0.16119402985074627,
+  "vl": 0.22
  },
  "89ZJ_t8fJLQ": {
   "channel": "MBCNEWS",
@@ -88941,7 +89298,8 @@
   "en": 0.005,
   "status": "ok",
   "src": "auto",
-  "voc": 0.1078167115902965
+  "voc": 0.1078167115902965,
+  "vl": 0.2533
  },
  "VpwzzSUCaC0": {
   "channel": "SBS 뉴스",
@@ -89068,7 +89426,8 @@
   "en": 0.012,
   "status": "ok",
   "src": "cc",
-  "voc": 0.11320754716981132
+  "voc": 0.11320754716981132,
+  "vl": 0.2433
  },
  "3oEroMJJO08": {
   "channel": "MBCNEWS",
@@ -89187,7 +89546,8 @@
   "en": 0.005,
   "status": "ok",
   "src": "auto",
-  "voc": 0.1371571072319202
+  "voc": 0.1371571072319202,
+  "vl": 0.29
  },
  "Cvpmm8d7KOE": {
   "channel": "SBS 뉴스",
@@ -89306,7 +89666,8 @@
   "en": 0.023,
   "status": "ok",
   "src": "cc",
-  "voc": 0.12290502793296089
+  "voc": 0.12290502793296089,
+  "vl": 0.2733
  },
  "3JX-j37SoKs": {
   "channel": "YTN",
@@ -89433,7 +89794,8 @@
   "en": 0.004,
   "status": "ok",
   "src": "auto",
-  "voc": 0.13768115942028986
+  "voc": 0.13768115942028986,
+  "vl": 0.2967
  },
  "PfRdl3PSnOM": {
   "channel": "YTN",
@@ -89544,7 +89906,8 @@
   "en": 0.011,
   "status": "ok",
   "src": "auto",
-  "voc": 0.15822784810126583
+  "voc": 0.15822784810126583,
+  "vl": 0.2533
  },
  "nSvEnhwA87o": {
   "channel": "MBCNEWS",
@@ -89647,7 +90010,8 @@
   "en": 0.01,
   "status": "ok",
   "src": "auto",
-  "voc": 0.0782122905027933
+  "voc": 0.0782122905027933,
+  "vl": 0.26
  },
  "KFdago4Wufk": {
   "channel": "SBS 뉴스",
@@ -89798,7 +90162,8 @@
   "en": 0.003,
   "status": "ok",
   "src": "auto",
-  "voc": 0.056179775280898875
+  "voc": 0.056179775280898875,
+  "vl": 0.13
  },
  "inCJy_fR6Pg": {
   "channel": "SBS 뉴스",
@@ -89949,7 +90314,8 @@
   "en": 0.018,
   "status": "ok",
   "src": "auto",
-  "voc": 0.10810810810810811
+  "voc": 0.10810810810810811,
+  "vl": 0.2389
  },
  "pDN-cKGPYCk": {
   "channel": "YTN",
@@ -90036,7 +90402,8 @@
   "en": 0.006,
   "status": "ok",
   "src": "auto",
-  "voc": 0.14634146341463414
+  "voc": 0.14634146341463414,
+  "vl": 0.2857
  },
  "iQbIaBMsfnc": {
   "channel": "MBCNEWS",
@@ -90171,7 +90538,8 @@
   "en": 0.042,
   "status": "ok",
   "src": "auto",
-  "voc": 0.1273469387755102
+  "voc": 0.1273469387755102,
+  "vl": 0.289
  },
  "2z0ovFmDI44": {
   "channel": "YTN",
@@ -90314,7 +90682,8 @@
   "en": 0.005,
   "status": "ok",
   "src": "auto",
-  "voc": 0.1712846347607053
+  "voc": 0.1712846347607053,
+  "vl": 0.29
  },
  "lDjZa-A4RK4": {
   "channel": "YTN",
@@ -90433,7 +90802,8 @@
   "en": 0.006,
   "status": "ok",
   "src": "auto",
-  "voc": 0.115625
+  "voc": 0.115625,
+  "vl": 0.2167
  },
  "Mc2kwW9x4Z0": {
   "channel": "MBCNEWS",
@@ -90536,7 +90906,8 @@
   "en": 0.005,
   "status": "ok",
   "src": "auto",
-  "voc": 0.14794520547945206
+  "voc": 0.14794520547945206,
+  "vl": 0.2033
  },
  "yW2n_E60u_s": {
   "channel": "SBS 뉴스",
@@ -90663,7 +91034,8 @@
   "en": 0.039,
   "status": "ok",
   "src": "auto",
-  "voc": 0.14903846153846154
+  "voc": 0.14903846153846154,
+  "vl": 0.2967
  },
  "xuLqrMQV-i4": {
   "channel": "Learn Korean ABC 가나다쌤",
@@ -90851,7 +91223,8 @@
   "gist": "w",
   "en": 0.496,
   "status": "ok",
-  "src": "cc"
+  "src": "cc",
+  "vl": 0.1584
  },
  "jcG1mVQWd14": {
   "channel": "SBS 뉴스",
@@ -90970,7 +91343,8 @@
   "en": 0.02,
   "status": "ok",
   "src": "cc",
-  "voc": 0.09597523219814241
+  "voc": 0.09597523219814241,
+  "vl": 0.2
  },
  "qk31uVURARE": {
   "channel": "MBCNEWS",
@@ -91081,7 +91455,8 @@
   "en": 0.004,
   "status": "ok",
   "src": "auto",
-  "voc": 0.11604938271604938
+  "voc": 0.11604938271604938,
+  "vl": 0.2167
  },
  "1I9KEOUKneA": {
   "channel": "YTN",
@@ -91200,7 +91575,8 @@
   "en": 0.017,
   "status": "ok",
   "src": "auto",
-  "voc": 0.09226190476190477
+  "voc": 0.09226190476190477,
+  "vl": 0.2444
  },
  "R1KHf2WHJJ8": {
   "channel": "Ria Korea 리아 코리아",
@@ -91539,7 +91915,8 @@
    30
   ],
   "llmv": 3,
-  "fdiff": 20.8
+  "fdiff": 20.8,
+  "vl": 0.1176
  },
  "yAXFWJ-JCMY": {
   "channel": "Ria Korea 리아 코리아",
@@ -91894,7 +92271,8 @@
    36
   ],
   "llmv": 3,
-  "fdiff": 16.4
+  "fdiff": 16.4,
+  "vl": 0.1389
  },
  "GtB53g31vgo": {
   "channel": "Ria Korea 리아 코리아",
@@ -92225,7 +92603,8 @@
    30
   ],
   "llmv": 3,
-  "fdiff": 11.9
+  "fdiff": 11.9,
+  "vl": 0.1253
  },
  "Zb-ukRaVYVc": {
   "channel": "Hayden Kim",
@@ -92572,7 +92951,8 @@
    39
   ],
   "llmv": 3,
-  "fdiff": 42.2
+  "fdiff": 42.2,
+  "vl": 0.1479
  },
  "JhdAYDLBXg8": {
   "channel": "Hayden Kim",
@@ -92791,7 +93171,8 @@
    21
   ],
   "llmv": 3,
-  "fdiff": 27.9
+  "fdiff": 27.9,
+  "vl": 0.0771
  },
  "0_Flu8k8vIc": {
   "channel": "KTS KOREA 국적",
@@ -93106,7 +93487,8 @@
    32
   ],
   "llmv": 3,
-  "fdiff": 46.5
+  "fdiff": 46.5,
+  "vl": 0.1544
  },
  "maDP1OwPJsg": {
   "channel": "Delicious Korean",
@@ -93350,7 +93732,8 @@
   "gist": "w",
   "en": 0.073,
   "status": "ok",
-  "src": "cc"
+  "src": "cc",
+  "vl": 0.0758
  },
  "vEHcNGEsVDo": {
   "channel": "Everyday Korean 매일 한국어",
@@ -93697,7 +94080,8 @@
    25
   ],
   "llmv": 3,
-  "fdiff": 46.1
+  "fdiff": 46.1,
+  "vl": 0.1717
  },
  "30oZNuLTXy0": {
   "channel": "Everyday Korean 매일 한국어",
@@ -94052,7 +94436,8 @@
    27
   ],
   "llmv": 3,
-  "fdiff": 50.2
+  "fdiff": 50.2,
+  "vl": 0.1622
  },
  "ovKI5EJKoBw": {
   "channel": "Ria Korea 리아 코리아",
@@ -94383,7 +94768,8 @@
    42,
    45
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.1133
  },
  "3nNjFQdSMcM": {
   "channel": "Ria Korea 리아 코리아",
@@ -94738,7 +95124,8 @@
    45
   ],
   "llmv": 3,
-  "fdiff": 16.2
+  "fdiff": 16.2,
+  "vl": 0.1393
  },
  "pDinUjSq0N0": {
   "channel": "Ria Korea 리아 코리아",
@@ -95077,7 +95464,8 @@
    40
   ],
   "llmv": 3,
-  "fdiff": 16.5
+  "fdiff": 16.5,
+  "vl": 0.1236
  },
  "pgGAZT02ePA": {
   "channel": "Ria Korea 리아 코리아",
@@ -95408,7 +95796,8 @@
    36
   ],
   "llmv": 3,
-  "fdiff": 15.0
+  "fdiff": 15.0,
+  "vl": 0.1329
  },
  "FV0ZrUyq1FI": {
   "channel": "Hayden Kim",
@@ -95699,7 +96088,8 @@
    45
   ],
   "llmv": 3,
-  "fdiff": 14.9
+  "fdiff": 14.9,
+  "vl": 0.106
  },
  "lHr9Grl9jKs": {
   "channel": "Hayden Kim",
@@ -96054,7 +96444,8 @@
    27
   ],
   "llmv": 3,
-  "fdiff": 34.7
+  "fdiff": 34.7,
+  "vl": 0.1533
  },
  "2yTMdkAIOsQ": {
   "channel": "Hayden Kim",
@@ -96393,7 +96784,8 @@
    30
   ],
   "llmv": 3,
-  "fdiff": 44.9
+  "fdiff": 44.9,
+  "vl": 0.1667
  },
  "zm_sauNG2dg": {
   "channel": "Hayden Kim",
@@ -96743,7 +97135,8 @@
    28,
    30
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.1623
  },
  "K_nI2Vet8L8": {
   "channel": "Delicious Korean",
@@ -97022,7 +97415,8 @@
   "gist": "w",
   "en": 0.065,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.0793
  },
  "083lcrncf2M": {
   "channel": "Delicious Korean",
@@ -97282,7 +97676,8 @@
   "gist": "w",
   "en": 0.124,
   "status": "ok",
-  "src": "cc"
+  "src": "cc",
+  "vl": 0.0821
  },
  "FqcAdPOBKug": {
   "channel": "Chan Korean",
@@ -97600,7 +97995,8 @@
    28
   ],
   "llmv": 3,
-  "fdiff": 29.9
+  "fdiff": 29.9,
+  "vl": 0.1381
  },
  "vH4zQVeMcGg": {
   "channel": "Ria Korea 리아 코리아",
@@ -97835,7 +98231,8 @@
    32
   ],
   "llmv": 3,
-  "fdiff": 12.2
+  "fdiff": 12.2,
+  "vl": 0.1033
  },
  "mimdFSEQA2g": {
   "channel": "Hayden Kim",
@@ -98166,7 +98563,8 @@
    31
   ],
   "llmv": 3,
-  "fdiff": 44.7
+  "fdiff": 44.7,
+  "vl": 0.1354
  },
  "hoGdua1-fs0": {
   "channel": "Hayden Kim",
@@ -98393,7 +98791,8 @@
    33
   ],
   "llmv": 3,
-  "fdiff": 17.2
+  "fdiff": 17.2,
+  "vl": 0.1144
  },
  "G--Ss-g-ocQ": {
   "channel": "KTS KOREA 국적",
@@ -98588,7 +98987,8 @@
    23
   ],
   "llmv": 3,
-  "fdiff": 32.7
+  "fdiff": 32.7,
+  "vl": 0.15
  },
  "qIt6c2_7fv8": {
   "channel": "KTS KOREA 국적",
@@ -98871,7 +99271,8 @@
    39
   ],
   "llmv": 3,
-  "fdiff": 1.2
+  "fdiff": 1.2,
+  "vl": 0.1369
  },
  "b09dqmSUoQg": {
   "channel": "Delicious Korean",
@@ -99107,7 +99508,8 @@
   "gist": "w",
   "en": 0.149,
   "status": "ok",
-  "src": "cc"
+  "src": "cc",
+  "vl": 0.0789
  },
  "9ffbShJMhlc": {
   "channel": "Delicious Korean",
@@ -99295,7 +99697,8 @@
   "gist": "w",
   "en": 0.53,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.0575
  },
  "Vcepohco0jE": {
   "channel": "Everyday Korean 매일 한국어",
@@ -99650,7 +100053,8 @@
    31
   ],
   "llmv": 3,
-  "fdiff": 43.8
+  "fdiff": 43.8,
+  "vl": 0.1662
  },
  "BSWMV8xzWpk": {
   "channel": "Everyday Korean 매일 한국어",
@@ -100005,7 +100409,8 @@
    46
   ],
   "llmv": 3,
-  "fdiff": 42.5
+  "fdiff": 42.5,
+  "vl": 0.1976
  },
  "BPzz5B1wbFw": {
   "channel": "Everyday Korean 매일 한국어",
@@ -100256,7 +100661,8 @@
    13
   ],
   "llmv": 3,
-  "fdiff": 25.8
+  "fdiff": 25.8,
+  "vl": 0.0853
  },
  "q8yzb6xh3UM": {
   "channel": "Everyday Korean 매일 한국어",
@@ -100571,7 +100977,8 @@
    14,
    12
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.1395
  },
  "OGf5hxEBNHg": {
   "channel": "Everyday Korean 매일 한국어",
@@ -100870,7 +101277,8 @@
    22,
    28
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.0913
  },
  "7aSzPwA2DPo": {
   "channel": "Ria Korea 리아 코리아",
@@ -101209,7 +101617,8 @@
    31
   ],
   "llmv": 3,
-  "fdiff": 25.1
+  "fdiff": 25.1,
+  "vl": 0.1369
  },
  "9BzVW_ih_sw": {
   "channel": "Ria Korea 리아 코리아",
@@ -101508,7 +101917,8 @@
    29
   ],
   "llmv": 3,
-  "fdiff": 10.9
+  "fdiff": 10.9,
+  "vl": 0.1147
  },
  "q6YB3mQxOpU": {
   "channel": "Hayden Kim",
@@ -101783,7 +102193,8 @@
    40
   ],
   "llmv": 3,
-  "fdiff": 50.5
+  "fdiff": 50.5,
+  "vl": 0.12
  },
  "pA44DLA6VKU": {
   "channel": "Hayden Kim",
@@ -102090,7 +102501,8 @@
    37
   ],
   "llmv": 3,
-  "fdiff": 53.9
+  "fdiff": 53.9,
+  "vl": 0.1922
  },
  "g2Yojp6S-hc": {
   "channel": "Hayden Kim",
@@ -102405,7 +102817,8 @@
    46
   ],
   "llmv": 3,
-  "fdiff": 17.0
+  "fdiff": 17.0,
+  "vl": 0.1126
  },
  "2NbJrDeeN8s": {
   "channel": "Hayden Kim",
@@ -102712,7 +103125,8 @@
    40
   ],
   "llmv": 3,
-  "fdiff": 36.0
+  "fdiff": 36.0,
+  "vl": 0.1557
  },
  "7-cFl3TUilU": {
   "channel": "KTS KOREA 국적",
@@ -103027,7 +103441,8 @@
    42
   ],
   "llmv": 3,
-  "fdiff": 36.8
+  "fdiff": 36.8,
+  "vl": 0.1867
  },
  "iMjo5NAnUiE": {
   "channel": "Delicious Korean",
@@ -103183,7 +103598,8 @@
   "gist": "w",
   "en": 0.414,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.1048
  },
  "jo9vhrEyNlw": {
   "channel": "Chan Korean",
@@ -103538,7 +103954,8 @@
    24
   ],
   "llmv": 3,
-  "fdiff": 43.2
+  "fdiff": 43.2,
+  "vl": 0.1195
  },
  "TNnqXeX7EIg": {
   "channel": "Chan Korean",
@@ -103893,7 +104310,8 @@
    22
   ],
   "llmv": 3,
-  "fdiff": 53.7
+  "fdiff": 53.7,
+  "vl": 0.1556
  },
  "Szxv6qB0fA8": {
   "channel": "Chan Korean",
@@ -104248,7 +104666,8 @@
    28
   ],
   "llmv": 3,
-  "fdiff": 46.2
+  "fdiff": 46.2,
+  "vl": 0.11
  },
  "9iGvSTCYDcQ": {
   "channel": "Everyday Korean 매일 한국어",
@@ -104603,7 +105022,8 @@
    29
   ],
   "llmv": 3,
-  "fdiff": 58.5
+  "fdiff": 58.5,
+  "vl": 0.1707
  },
  "Oh8fiYihNhM": {
   "channel": "Ria Korea 리아 코리아",
@@ -104934,7 +105354,8 @@
    14,
    21
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.14
  },
  "ls4tupCF2Sc": {
   "channel": "Ria Korea 리아 코리아",
@@ -105185,7 +105606,8 @@
    30
   ],
   "llmv": 3,
-  "fdiff": 19.5
+  "fdiff": 19.5,
+  "vl": 0.102
  },
  "VMiPQcgq7wg": {
   "channel": "Ria Korea 리아 코리아",
@@ -105484,7 +105906,8 @@
    23
   ],
   "llmv": 3,
-  "fdiff": 22.4
+  "fdiff": 22.4,
+  "vl": 0.101
  },
  "lUcws5c-Zb0": {
   "channel": "KTS KOREA 국적",
@@ -105695,7 +106118,8 @@
    33
   ],
   "llmv": 3,
-  "fdiff": 4.5
+  "fdiff": 4.5,
+  "vl": 0.1487
  },
  "rj2j3Tes8q0": {
   "channel": "Delicious Korean",
@@ -106083,7 +106507,8 @@
    17
   ],
   "llmv": 3,
-  "fdiff": 45.8
+  "fdiff": 45.8,
+  "vl": 0.1275
  },
  "qkWKxd2G6bw": {
   "channel": "페파피그 Peppa Pig - 공식 채널",
@@ -106366,7 +106791,8 @@
    22
   ],
   "llmv": 3,
-  "fdiff": 35.8
+  "fdiff": 35.8,
+  "vl": 0.1867
  },
  "QDUAwgBZbJE": {
   "channel": "Everyday Korean 매일 한국어",
@@ -106665,7 +107091,8 @@
    30
   ],
   "llmv": 3,
-  "fdiff": 0.0
+  "fdiff": 0.0,
+  "vl": 0.1216
  },
  "ECdDYzgJyQA": {
   "channel": "Everyday Korean 매일 한국어",
@@ -106972,7 +107399,8 @@
    13
   ],
   "llmv": 3,
-  "fdiff": 18.5
+  "fdiff": 18.5,
+  "vl": 0.1151
  },
  "HCDRCF7Dwe4": {
   "channel": "Everyday Korean 매일 한국어",
@@ -107319,7 +107747,8 @@
    30
   ],
   "llmv": 3,
-  "fdiff": 36.5
+  "fdiff": 36.5,
+  "vl": 0.1792
  },
  "6M-1ScXeslo": {
   "channel": "Ria Korea 리아 코리아",
@@ -107570,7 +107999,8 @@
    43
   ],
   "llmv": 3,
-  "fdiff": 34.8
+  "fdiff": 34.8,
+  "vl": 0.1542
  },
  "FY9_RtFt84U": {
   "channel": "Ria Korea 리아 코리아",
@@ -107805,7 +108235,8 @@
    13
   ],
   "llmv": 3,
-  "fdiff": 42.4
+  "fdiff": 42.4,
+  "vl": 0.1133
  },
  "ZuOa5CFHTIM": {
   "channel": "KTS KOREA 국적",
@@ -107976,7 +108407,8 @@
    34,
    32
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.1078
  },
  "ebZp58NpMjQ": {
   "channel": "KTS KOREA 국적",
@@ -108179,7 +108611,8 @@
    9,
    10
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.0747
  },
  "JOlBT5W4Hdk": {
   "channel": "KTS KOREA 국적",
@@ -108406,7 +108839,8 @@
    34
   ],
   "llmv": 3,
-  "fdiff": 35.0
+  "fdiff": 35.0,
+  "vl": 0.1767
  },
  "2bQlHOiMb3Q": {
   "channel": "Everyday Korean 매일 한국어",
@@ -108713,7 +109147,8 @@
    23
   ],
   "llmv": 3,
-  "fdiff": 41.8
+  "fdiff": 41.8,
+  "vl": 0.1505
  },
  "7Vx_ocBTXL0": {
   "channel": "Ria Korea 리아 코리아",
@@ -109036,7 +109471,8 @@
    34
   ],
   "llmv": 3,
-  "fdiff": 22.3
+  "fdiff": 22.3,
+  "vl": 0.1333
  },
  "9W4jYPAn1GY": {
   "channel": "Ria Korea 리아 코리아",
@@ -109327,7 +109763,8 @@
    17
   ],
   "llmv": 3,
-  "fdiff": 44.9
+  "fdiff": 44.9,
+  "vl": 0.1444
  },
  "e2UVPk7McRQ": {
   "channel": "KTS KOREA 국적",
@@ -109530,7 +109967,8 @@
    29
   ],
   "llmv": 3,
-  "fdiff": 5.7
+  "fdiff": 5.7,
+  "vl": 0.1406
  },
  "a3t6VxUjvQk": {
   "channel": "KTS KOREA 국적",
@@ -109885,7 +110323,8 @@
    41
   ],
   "llmv": 3,
-  "fdiff": 37.2
+  "fdiff": 37.2,
+  "vl": 0.1944
  },
  "A9I9d10DwJ4": {
   "channel": "KTS KOREA 국적",
@@ -110136,7 +110575,8 @@
    37
   ],
   "llmv": 3,
-  "fdiff": 1.0
+  "fdiff": 1.0,
+  "vl": 0.12
  },
  "R0TgVnhn67c": {
   "channel": "Everyday Korean 매일 한국어",
@@ -110491,7 +110931,8 @@
    23
   ],
   "llmv": 3,
-  "fdiff": 29.9
+  "fdiff": 29.9,
+  "vl": 0.1093
  },
  "_8XLOIqjsIo": {
   "channel": "Everyday Korean 매일 한국어",
@@ -110846,7 +111287,8 @@
    23
   ],
   "llmv": 3,
-  "fdiff": 38.3
+  "fdiff": 38.3,
+  "vl": 0.1938
  },
  "TmBagee_BWc": {
   "channel": "KTS KOREA 국적",
@@ -111065,7 +111507,8 @@
    29
   ],
   "llmv": 3,
-  "fdiff": 23.4
+  "fdiff": 23.4,
+  "vl": 0.1444
  },
  "Qhnt7hQQxb0": {
   "channel": "KTS KOREA 국적",
@@ -111260,7 +111703,8 @@
    12
   ],
   "llmv": 3,
-  "fdiff": 1.5
+  "fdiff": 1.5,
+  "vl": 0.2458
  },
  "zMATVCAkMvs": {
   "channel": "KTS KOREA 국적",
@@ -111439,7 +111883,8 @@
    24
   ],
   "llmv": 3,
-  "fdiff": 19.2
+  "fdiff": 19.2,
+  "vl": 0.1143
  },
  "YrdnnFOS9mw": {
   "channel": "Everyday Korean 매일 한국어",
@@ -111770,7 +112215,8 @@
    28
   ],
   "llmv": 3,
-  "fdiff": 41.2
+  "fdiff": 41.2,
+  "vl": 0.1828
  },
  "HO8BdUZB2kw": {
   "channel": "Everyday Korean 매일 한국어",
@@ -112101,7 +112547,8 @@
    23
   ],
   "llmv": 3,
-  "fdiff": 10.7
+  "fdiff": 10.7,
+  "vl": 0.1579
  },
  "NPj2Hn8xJlk": {
   "channel": "Everyday Korean 매일 한국어",
@@ -112456,7 +112903,8 @@
    29
   ],
   "llmv": 3,
-  "fdiff": 51.3
+  "fdiff": 51.3,
+  "vl": 0.1697
  },
  "Nfnk-EktZbY": {
   "channel": "KTS KOREA 국적",
@@ -112667,7 +113115,8 @@
    42
   ],
   "llmv": 3,
-  "fdiff": 48.2
+  "fdiff": 48.2,
+  "vl": 0.1433
  },
  "AJuu45VuZRk": {
   "channel": "KTS KOREA 국적",
@@ -112990,7 +113439,8 @@
    42
   ],
   "llmv": 3,
-  "fdiff": 17.0
+  "fdiff": 17.0,
+  "vl": 0.1547
  },
  "Oyp_LqKlup4": {
   "channel": "Everyday Korean 매일 한국어",
@@ -113209,7 +113659,8 @@
    30
   ],
   "llmv": 3,
-  "fdiff": 35.6
+  "fdiff": 35.6,
+  "vl": 0.146
  },
  "1_yDV_Ie_AM": {
   "channel": "KTS KOREA 국적",
@@ -113444,7 +113895,8 @@
    28
   ],
   "llmv": 3,
-  "fdiff": 0.0
+  "fdiff": 0.0,
+  "vl": 0.1647
  },
  "qRRu7YYfV9s": {
   "channel": "KTS KOREA 국적",
@@ -113624,7 +114076,8 @@
   "gist": "w",
   "en": 0.487,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.0933
  },
  "JOYfdsx70h4": {
   "channel": "KTS KOREA 국적",
@@ -113955,7 +114408,8 @@
    35
   ],
   "llmv": 3,
-  "fdiff": 22.6
+  "fdiff": 22.6,
+  "vl": 0.1811
  },
  "atPhQtrNp_s": {
   "channel": "KTS KOREA 국적",
@@ -114310,7 +114764,8 @@
    45
   ],
   "llmv": 3,
-  "fdiff": 46.5
+  "fdiff": 46.5,
+  "vl": 0.165
  },
  "2vNxP45wLDQ": {
   "channel": "Everyday Korean 매일 한국어",
@@ -114633,7 +115088,8 @@
    30
   ],
   "llmv": 3,
-  "fdiff": 24.4
+  "fdiff": 24.4,
+  "vl": 0.1726
  },
  "096Ix_ueCZo": {
   "channel": "KTS KOREA 국적",
@@ -114986,7 +115442,8 @@
    21
   ],
   "llmv": 3,
-  "fdiff": 35.4
+  "fdiff": 35.4,
+  "vl": 0.1457
  },
  "MSAo3a3N9sI": {
   "channel": "KTS KOREA 국적",
@@ -115291,7 +115748,8 @@
    37
   ],
   "llmv": 3,
-  "fdiff": 23.6
+  "fdiff": 23.6,
+  "vl": 0.1592
  },
  "3me9Pm9MUxU": {
   "channel": "Everyday Korean 매일 한국어",
@@ -115580,7 +116038,8 @@
    30
   ],
   "llmv": 3,
-  "fdiff": 34.5
+  "fdiff": 34.5,
+  "vl": 0.1617
  },
  "41xWdhjUQ4o": {
   "channel": "Everyday Korean 매일 한국어",
@@ -115933,7 +116392,8 @@
    27
   ],
   "llmv": 3,
-  "fdiff": 0.0
+  "fdiff": 0.0,
+  "vl": 0.1082
  },
  "_w4KPo0nf7k": {
   "channel": "KTS KOREA 국적",
@@ -116230,7 +116690,8 @@
    40
   ],
   "llmv": 3,
-  "fdiff": 22.9
+  "fdiff": 22.9,
+  "vl": 0.1496
  },
  "CvFe8yVG4MQ": {
   "channel": "Everyday Korean 매일 한국어",
@@ -116559,7 +117020,8 @@
    22
   ],
   "llmv": 3,
-  "fdiff": 65.6
+  "fdiff": 65.6,
+  "vl": 0.148
  },
  "hgR4dj-miss": {
   "channel": "KTS KOREA 국적",
@@ -116856,7 +117318,8 @@
    47
   ],
   "llmv": 3,
-  "fdiff": 10.6
+  "fdiff": 10.6,
+  "vl": 0.177
  },
  "woaamOl47bE": {
   "channel": "KTS KOREA 국적",
@@ -117113,7 +117576,8 @@
    29
   ],
   "llmv": 3,
-  "fdiff": 24.7
+  "fdiff": 24.7,
+  "vl": 0.184
  },
  "zNcQE0T5bbg": {
   "channel": "Everyday Korean 매일 한국어",
@@ -117466,7 +117930,8 @@
    29
   ],
   "llmv": 3,
-  "fdiff": 45.5
+  "fdiff": 45.5,
+  "vl": 0.1612
  },
  "-fRJGkJyBJo": {
   "channel": "Everyday Korean 매일 한국어",
@@ -117691,7 +118156,8 @@
    34
   ],
   "llmv": 3,
-  "fdiff": 50.1
+  "fdiff": 50.1,
+  "vl": 0.186
  },
  "PQqE5kSx89o": {
   "channel": "Everyday Korean 매일 한국어",
@@ -117849,7 +118315,8 @@
    44
   ],
   "llmv": 3,
-  "fdiff": 31.9
+  "fdiff": 31.9,
+  "vl": 0.221
  },
  "uySbgbFKNuA": {
   "channel": "Everyday Korean 매일 한국어",
@@ -118007,7 +118474,8 @@
    13
   ],
   "llmv": 3,
-  "fdiff": 11.7
+  "fdiff": 11.7,
+  "vl": 0.159
  },
  "6cS06LTDcnA": {
   "channel": "KTS KOREA 국적",
@@ -118312,7 +118780,8 @@
    25
   ],
   "llmv": 3,
-  "fdiff": 25.5
+  "fdiff": 25.5,
+  "vl": 0.1953
  },
  "EFeJrre3o4s": {
   "channel": "KTS KOREA 국적",
@@ -118665,7 +119134,8 @@
    25
   ],
   "llmv": 3,
-  "fdiff": 28.9
+  "fdiff": 28.9,
+  "vl": 0.1494
  },
  "qHpFFQuQFg4": {
   "channel": "KTS KOREA 국적",
@@ -119018,7 +119488,8 @@
    13
   ],
   "llmv": 3,
-  "fdiff": 38.4
+  "fdiff": 38.4,
+  "vl": 0.1352
  },
  "O3Oh6XbJ49k": {
   "channel": "KBS News",
@@ -119129,7 +119600,8 @@
   "en": 0.031,
   "status": "ok",
   "src": "auto",
-  "voc": 0.07407407407407407
+  "voc": 0.07407407407407407,
+  "vl": 0.22
  },
  "OKmGcsU2yjg": {
   "channel": "KBS News",
@@ -119264,7 +119736,8 @@
   "en": 0.005,
   "status": "ok",
   "src": "auto",
-  "voc": 0.1111111111111111
+  "voc": 0.1111111111111111,
+  "vl": 0.2267
  },
  "HEzyG3ZNf2U": {
   "channel": "KBS News",
@@ -119359,7 +119832,8 @@
   "en": 0.008,
   "status": "ok",
   "src": "auto",
-  "voc": 0.16533333333333333
+  "voc": 0.16533333333333333,
+  "vl": 0.2333
  },
  "D07smWGDR7I": {
   "channel": "KBS News",
@@ -119502,7 +119976,8 @@
   "en": 0.024,
   "status": "ok",
   "src": "auto",
-  "voc": 0.11075949367088607
+  "voc": 0.11075949367088607,
+  "vl": 0.2156
  },
  "QGgF6NWhQok": {
   "channel": "침착맨",
@@ -119850,7 +120325,8 @@
   "gist": "s",
   "en": 0.003,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.1464
  },
  "1jdwzsrR0Wo": {
   "channel": "MBCNEWS",
@@ -119953,7 +120429,8 @@
   "en": 0.005,
   "status": "ok",
   "src": "auto",
-  "voc": 0.07142857142857142
+  "voc": 0.07142857142857142,
+  "vl": 0.2233
  },
  "ovWEOX69cQA": {
   "channel": "SBS 뉴스",
@@ -120088,7 +120565,8 @@
   "en": 0.001,
   "status": "ok",
   "src": "auto",
-  "voc": 0.07041072925398156
+  "voc": 0.07041072925398156,
+  "vl": 0.1689
  },
  "2I0jRtnaWQw": {
   "channel": "MBCNEWS",
@@ -120215,7 +120693,8 @@
   "en": 0.009,
   "status": "ok",
   "src": "auto",
-  "voc": 0.10106382978723404
+  "voc": 0.10106382978723404,
+  "vl": 0.1667
  },
  "P4tH-xbUVGY": {
   "channel": "MBCNEWS",
@@ -120342,7 +120821,8 @@
   "en": 0.026,
   "status": "ok",
   "src": "auto",
-  "voc": 0.08788598574821853
+  "voc": 0.08788598574821853,
+  "vl": 0.2
  },
  "bdoeVzyNv_0": {
   "channel": "SBS 뉴스",
@@ -120461,7 +120941,8 @@
   "en": 0.019,
   "status": "ok",
   "src": "cc",
-  "voc": 0.11011904761904762
+  "voc": 0.11011904761904762,
+  "vl": 0.2267
  },
  "Z4_gVELx0uE": {
   "channel": "MBCNEWS",
@@ -120612,7 +121093,8 @@
   "en": 0.013,
   "status": "ok",
   "src": "auto",
-  "voc": 0.10845295055821372
+  "voc": 0.10845295055821372,
+  "vl": 0.2704
  },
  "TRtV995szs8": {
   "channel": "SBS 뉴스",
@@ -120739,7 +121221,8 @@
   "en": 0.006,
   "status": "ok",
   "src": "cc",
-  "voc": 0.11267605633802817
+  "voc": 0.11267605633802817,
+  "vl": 0.2218
  },
  "d6IsvFLQGfU": {
   "channel": "YTN",
@@ -120858,7 +121341,8 @@
   "en": 0.004,
   "status": "ok",
   "src": "auto",
-  "voc": 0.07407407407407407
+  "voc": 0.07407407407407407,
+  "vl": 0.2167
  },
  "R1vbNjBG1tY": {
   "channel": "MBCNEWS",
@@ -120977,7 +121461,8 @@
   "en": 0.008,
   "status": "ok",
   "src": "auto",
-  "voc": 0.15914489311163896
+  "voc": 0.15914489311163896,
+  "vl": 0.2833
  },
  "d505GziqPkA": {
   "channel": "SBS 뉴스",
@@ -121088,7 +121573,8 @@
   "en": 0.025,
   "status": "ok",
   "src": "cc",
-  "voc": 0.147239263803681
+  "voc": 0.147239263803681,
+  "vl": 0.2867
  },
  "nGlIrTpNyDw": {
   "channel": "MBCNEWS",
@@ -121199,7 +121685,8 @@
   "en": 0.01,
   "status": "ok",
   "src": "auto",
-  "voc": 0.09433962264150944
+  "voc": 0.09433962264150944,
+  "vl": 0.17
  },
  "JKLEVDHgJjc": {
   "channel": "SBS 뉴스",
@@ -121310,7 +121797,8 @@
   "en": 0.013,
   "status": "ok",
   "src": "cc",
-  "voc": 0.07801418439716312
+  "voc": 0.07801418439716312,
+  "vl": 0.227
  },
  "I21aT0Y9PCw": {
   "channel": "SBS 뉴스",
@@ -121421,7 +121909,8 @@
   "en": 0.012,
   "status": "ok",
   "src": "cc",
-  "voc": 0.13355048859934854
+  "voc": 0.13355048859934854,
+  "vl": 0.2467
  },
  "ccLd37pdExc": {
   "channel": "MBCNEWS",
@@ -121524,7 +122013,8 @@
   "en": 0.004,
   "status": "ok",
   "src": "auto",
-  "voc": 0.12183908045977011
+  "voc": 0.12183908045977011,
+  "vl": 0.3333
  },
  "hM5Cd55B23A": {
   "channel": "SBS 뉴스",
@@ -121627,7 +122117,8 @@
   "en": 0.019,
   "status": "ok",
   "src": "cc",
-  "voc": 0.1048951048951049
+  "voc": 0.1048951048951049,
+  "vl": 0.1923
  },
  "C7s9eRypCE8": {
   "channel": "YTN",
@@ -121746,7 +122237,8 @@
   "en": 0.005,
   "status": "ok",
   "src": "auto",
-  "voc": 0.0962566844919786
+  "voc": 0.0962566844919786,
+  "vl": 0.2433
  },
  "WHRUjGKRgEI": {
   "channel": "SBS 뉴스",
@@ -121849,7 +122341,8 @@
   "en": 0.018,
   "status": "ok",
   "src": "cc",
-  "voc": 0.08305647840531562
+  "voc": 0.08305647840531562,
+  "vl": 0.1933
  },
  "BUqaX1A5FFY": {
   "channel": "침착맨",
@@ -122197,7 +122690,8 @@
   "gist": "s",
   "en": 0.002,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.1717
  },
  "KWIutLqKXfo": {
   "channel": "슈카월드",
@@ -122545,7 +123039,8 @@
   "gist": "s",
   "en": 0.002,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.1609
  },
  "TRyE2q1JDcs": {
   "channel": "Tayo Korean Official",
@@ -122900,7 +123395,8 @@
    36
   ],
   "llmv": 3,
-  "fdiff": 55.9
+  "fdiff": 55.9,
+  "vl": 0.1749
  },
  "HuJKtlOQ0SU": {
   "channel": "Tayo Korean Official",
@@ -123247,7 +123743,8 @@
    21
   ],
   "llmv": 3,
-  "fdiff": 55.1
+  "fdiff": 55.1,
+  "vl": 0.1997
  },
  "_UhXFWB-rsA": {
   "channel": "SBS 뉴스",
@@ -123465,7 +123962,8 @@
   "en": 0.031,
   "status": "ok",
   "src": "cc",
-  "voc": 0.15757575757575756
+  "voc": 0.15757575757575756,
+  "vl": 0.2767
  },
  "gPdkOq-1q6E": {
   "channel": "MBCNEWS",
@@ -123675,7 +124173,8 @@
   "en": 0.026,
   "status": "ok",
   "src": "auto",
-  "voc": 0.10185185185185185
+  "voc": 0.10185185185185185,
+  "vl": 0.2633
  },
  "yZkiu3bAEjI": {
   "channel": "SBS 뉴스",
@@ -123763,7 +124262,8 @@
   "en": 0.013,
   "status": "ok",
   "src": "cc",
-  "voc": 0.10583941605839416
+  "voc": 0.10583941605839416,
+  "vl": 0.219
  },
  "SJTt98ToWfo": {
   "channel": "MBCNEWS",
@@ -123859,7 +124359,8 @@
   "en": 0.036,
   "status": "ok",
   "src": "auto",
-  "voc": 0.159375
+  "voc": 0.159375,
+  "vl": 0.2733
  },
  "kI9ubCnDvlI": {
   "channel": "SBS 뉴스",
@@ -124011,7 +124512,8 @@
   "en": 0.018,
   "status": "ok",
   "src": "cc",
-  "voc": 0.15714285714285714
+  "voc": 0.15714285714285714,
+  "vl": 0.2808
  },
  "bRjU9XGqGJU": {
   "channel": "MBCNEWS",
@@ -124107,7 +124609,8 @@
   "en": 0.022,
   "status": "ok",
   "src": "auto",
-  "voc": 0.10541310541310542
+  "voc": 0.10541310541310542,
+  "vl": 0.26
  },
  "24u5qZ9p2Lk": {
   "channel": "SBS 뉴스",
@@ -124227,7 +124730,8 @@
   "en": 0.005,
   "status": "ok",
   "src": "cc",
-  "voc": 0.13793103448275862
+  "voc": 0.13793103448275862,
+  "vl": 0.2167
  },
  "qlUq8F6XsN4": {
   "channel": "YTN",
@@ -124339,7 +124843,8 @@
   "en": 0.063,
   "status": "ok",
   "src": "auto",
-  "voc": 0.10185185185185185
+  "voc": 0.10185185185185185,
+  "vl": 0.23
  },
  "2qmq_F4H8xM": {
   "channel": "SBS 뉴스",
@@ -124435,7 +124940,8 @@
   "en": 0.006,
   "status": "ok",
   "src": "cc",
-  "voc": 0.07262569832402235
+  "voc": 0.07262569832402235,
+  "vl": 0.2183
  },
  "XBuCxFW62WY": {
   "channel": "SBS 뉴스",
@@ -124531,7 +125037,8 @@
   "en": 0.006,
   "status": "ok",
   "src": "cc",
-  "voc": 0.14754098360655737
+  "voc": 0.14754098360655737,
+  "vl": 0.2567
  },
  "iZ6hmRqDVTc": {
   "channel": "SBS 뉴스",
@@ -124667,7 +125174,8 @@
   "en": 0.005,
   "status": "ok",
   "src": "cc",
-  "voc": 0.11538461538461539
+  "voc": 0.11538461538461539,
+  "vl": 0.1967
  },
  "fgCJUpZeU6E": {
   "channel": "SBS 뉴스",
@@ -124795,7 +125303,8 @@
   "en": 0.009,
   "status": "ok",
   "src": "cc",
-  "voc": 0.05041031652989449
+  "voc": 0.05041031652989449,
+  "vl": 0.1608
  },
  "bUf4S2ItxVU": {
   "channel": "침착맨",
@@ -125143,7 +125652,8 @@
   "gist": "s",
   "en": 0.002,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.1535
  },
  "cugFEi5avKY": {
   "channel": "Pororo Korean Official",
@@ -125498,7 +126008,8 @@
    13
   ],
   "llmv": 3,
-  "fdiff": 59.5
+  "fdiff": 59.5,
+  "vl": 0.165
  },
  "fIbWw5KmYwo": {
   "channel": "페파피그 Peppa Pig - 공식 채널",
@@ -125805,7 +126316,8 @@
    12
   ],
   "llmv": 3,
-  "fdiff": 44.9
+  "fdiff": 44.9,
+  "vl": 0.205
  },
  "PHU46Tg0Msw": {
   "channel": "슈카월드",
@@ -126153,7 +126665,8 @@
   "gist": "s",
   "en": 0.002,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.1663
  },
  "Gjk-p2Jpc_c": {
   "channel": "KBS News",
@@ -126371,7 +126884,8 @@
   "en": 0.005,
   "status": "ok",
   "src": "auto",
-  "voc": 0.12628865979381443
+  "voc": 0.12628865979381443,
+  "vl": 0.3567
  },
  "oI-Ooci35Ew": {
   "channel": "MBCNEWS",
@@ -126589,7 +127103,8 @@
   "en": 0.005,
   "status": "ok",
   "src": "auto",
-  "voc": 0.1293800539083558
+  "voc": 0.1293800539083558,
+  "vl": 0.3
  },
  "KzVQdJHz8Jw": {
   "channel": "YTN",
@@ -126807,7 +127322,8 @@
   "en": 0.005,
   "status": "ok",
   "src": "auto",
-  "voc": 0.0608044901777362
+  "voc": 0.0608044901777362,
+  "vl": 0.1661
  },
  "i5xZJot7FRU": {
   "channel": "MBCNEWS",
@@ -127009,7 +127525,8 @@
   "en": 0.017,
   "status": "ok",
   "src": "auto",
-  "voc": 0.11435523114355231
+  "voc": 0.11435523114355231,
+  "vl": 0.2267
  },
  "kyMIPffH-6E": {
   "channel": "SBS 뉴스",
@@ -127227,7 +127744,8 @@
   "en": 0.004,
   "status": "ok",
   "src": "auto",
-  "voc": 0.12681912681912683
+  "voc": 0.12681912681912683,
+  "vl": 0.296
  },
  "2etsC0Zjp_s": {
   "channel": "MBCNEWS",
@@ -127445,7 +127963,8 @@
   "en": 0.027,
   "status": "ok",
   "src": "auto",
-  "voc": 0.17933130699088146
+  "voc": 0.17933130699088146,
+  "vl": 0.3
  },
  "easPQCEh3Dk": {
   "channel": "KBS News",
@@ -127639,7 +128158,8 @@
   "en": 0.005,
   "status": "ok",
   "src": "auto",
-  "voc": 0.07344632768361582
+  "voc": 0.07344632768361582,
+  "vl": 0.1867
  },
  "xsz-ja_Y5gs": {
   "channel": "MBCNEWS",
@@ -127857,7 +128377,8 @@
   "en": 0.005,
   "status": "ok",
   "src": "auto",
-  "voc": 0.1553672316384181
+  "voc": 0.1553672316384181,
+  "vl": 0.3067
  },
  "EzqY2cOFmbo": {
   "channel": "KBS News",
@@ -128059,7 +128580,8 @@
   "en": 0.005,
   "status": "ok",
   "src": "auto",
-  "voc": 0.0872093023255814
+  "voc": 0.0872093023255814,
+  "vl": 0.22
  },
  "DvvtJtWMP7Q": {
   "channel": "YTN",
@@ -128277,7 +128799,8 @@
   "en": 0.004,
   "status": "ok",
   "src": "auto",
-  "voc": 0.13740458015267176
+  "voc": 0.13740458015267176,
+  "vl": 0.25
  },
  "ktRWX0R2xRM": {
   "channel": "KBS News",
@@ -128495,7 +129018,8 @@
   "en": 0.021,
   "status": "ok",
   "src": "auto",
-  "voc": 0.11428571428571428
+  "voc": 0.11428571428571428,
+  "vl": 0.2433
  },
  "TF1VKLJW1YQ": {
   "channel": "슈카월드",
@@ -128843,7 +129367,8 @@
   "gist": "s",
   "en": 0.018,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.1844
  },
  "3JBB5sRMQ5w": {
   "channel": "YTN",
@@ -129061,7 +129586,8 @@
   "en": 0.005,
   "status": "ok",
   "src": "auto",
-  "voc": 0.1424581005586592
+  "voc": 0.1424581005586592,
+  "vl": 0.2967
  },
  "z96Bp0-PyJs": {
   "channel": "Tayo Korean Official",
@@ -129416,7 +129942,8 @@
    31
   ],
   "llmv": 3,
-  "fdiff": 59.4
+  "fdiff": 59.4,
+  "vl": 0.2069
  },
  "0Tm-0p_t0gc": {
   "channel": "KBS News",
@@ -129700,7 +130227,8 @@
   "gist": "w",
   "en": 0.006,
   "status": "ok",
-  "src": "cc"
+  "src": "cc",
+  "vl": 0.31
  },
  "KvYymkPaJmM": {
   "channel": "KBS News",
@@ -129992,7 +130520,8 @@
   "gist": "w",
   "en": 0.005,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.2367
  },
  "vWBhic_kBqg": {
   "channel": "KBS News",
@@ -130202,7 +130731,8 @@
   "gist": "w",
   "en": 0.005,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.2133
  },
  "sVFHqL33uEk": {
   "channel": "KBS News",
@@ -130404,7 +130934,8 @@
   "gist": "w",
   "en": 0.006,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.2267
  },
  "yvqNc74eDH4": {
   "channel": "KBS News",
@@ -130622,7 +131153,8 @@
   "gist": "w",
   "en": 0.005,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.25
  },
  "KU6-OpnP0fY": {
   "channel": "침착맨",
@@ -130970,7 +131502,8 @@
   "gist": "s",
   "en": 0.001,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.1489
  },
  "t03KisAXi7M": {
   "channel": "Pororo Korean Official",
@@ -131277,7 +131810,8 @@
    13
   ],
   "llmv": 3,
-  "fdiff": 62.0
+  "fdiff": 62.0,
+  "vl": 0.1813
  },
  "q8lsUsaUVz8": {
   "channel": "페파피그 Peppa Pig - 공식 채널",
@@ -131632,7 +132166,8 @@
    24
   ],
   "llmv": 3,
-  "fdiff": 42.9
+  "fdiff": 42.9,
+  "vl": 0.1774
  },
  "mbwKkvq24ls": {
   "channel": "Ria Korea 리아 코리아",
@@ -131987,7 +132522,8 @@
    22
   ],
   "llmv": 3,
-  "fdiff": 45.8
+  "fdiff": 45.8,
+  "vl": 0.1296
  },
  "H-lyi2ZCSjc": {
   "channel": "Delicious Korean",
@@ -132227,7 +132763,8 @@
   "gist": "w",
   "en": 0.005,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.2367
  },
  "EbtdBe03MDI": {
   "channel": "침착맨",
@@ -132575,7 +133112,8 @@
   "gist": "s",
   "en": 0.001,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.1704
  },
  "S3hI9Ghi_eM": {
   "channel": "KBS News",
@@ -132793,7 +133331,8 @@
   "gist": "w",
   "en": 0.006,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.26
  },
  "7X6I_X6bEMs": {
   "channel": "YTN",
@@ -133125,7 +133664,8 @@
   "gist": "w",
   "en": 0.002,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.1633
  },
  "W8w0VfqfqVg": {
   "channel": "MBCNEWS",
@@ -133473,7 +134013,8 @@
   "gist": "w",
   "en": 0.007,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.248
  },
  "Tz9kcFMAJMc": {
   "channel": "MBCNEWS",
@@ -133821,7 +134362,8 @@
   "gist": "w",
   "en": 0.012,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.2767
  },
  "7-1hs5BHZu0": {
   "channel": "YTN",
@@ -134145,7 +134687,8 @@
   "gist": "w",
   "en": 0.002,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.19
  },
  "f_YBi38g3HM": {
   "channel": "MBCNEWS",
@@ -134355,7 +134898,8 @@
   "gist": "w",
   "en": 0.005,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.1833
  },
  "7UfQeh-0j9s": {
   "channel": "YTN",
@@ -134573,7 +135117,8 @@
   "gist": "w",
   "en": 0.01,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.275
  },
  "MaXlkxU_f-g": {
   "channel": "SBS 뉴스",
@@ -134767,7 +135312,8 @@
   "gist": "w",
   "en": 0.005,
   "status": "ok",
-  "src": "cc"
+  "src": "cc",
+  "vl": 0.2067
  },
  "xXfUAMoFccw": {
   "channel": "YTN",
@@ -134985,7 +135531,8 @@
   "gist": "w",
   "en": 0.015,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.2767
  },
  "Tq9BY5WB1QQ": {
   "channel": "MBCNEWS",
@@ -135179,7 +135726,8 @@
   "gist": "w",
   "en": 0.004,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.2433
  },
  "VQeu_ETuhdg": {
   "channel": "SBS 뉴스",
@@ -135397,7 +135945,8 @@
   "gist": "w",
   "en": 0.004,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.2567
  },
  "TXzcL_oFO6M": {
   "channel": "SBS 뉴스",
@@ -135615,7 +136164,8 @@
   "gist": "w",
   "en": 0.0,
   "status": "ok",
-  "src": "cc"
+  "src": "cc",
+  "vl": 0.3061
  },
  "ZNQelgyt1EA": {
   "channel": "YTN",
@@ -135833,7 +136383,8 @@
   "gist": "w",
   "en": 0.011,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.2667
  },
  "c58QLNOabUM": {
   "channel": "Korean with Mina",
@@ -136124,7 +136675,8 @@
    28
   ],
   "llmv": 3,
-  "fdiff": 44.5
+  "fdiff": 44.5,
+  "vl": 0.1281
  },
  "grcM8703TJE": {
   "channel": "Korean with Mina",
@@ -136479,7 +137031,8 @@
    30
   ],
   "llmv": 3,
-  "fdiff": 23.0
+  "fdiff": 23.0,
+  "vl": 0.1494
  },
  "SwDi5h2nJMU": {
   "channel": "Small Talk in Korean",
@@ -136650,7 +137203,8 @@
    13
   ],
   "llmv": 3,
-  "fdiff": 36.1
+  "fdiff": 36.1,
+  "vl": 0.1437
  },
  "W1N3Vh7yQ9w": {
   "channel": "Small Talk in Korean",
@@ -136973,7 +137527,8 @@
    32
   ],
   "llmv": 3,
-  "fdiff": 26.0
+  "fdiff": 26.0,
+  "vl": 0.1211
  },
  "phfUT9Wyc_U": {
   "channel": "Korean Story Corner 한국어 이야기 코너",
@@ -137280,7 +137835,8 @@
    30
   ],
   "llmv": 3,
-  "fdiff": 29.2
+  "fdiff": 29.2,
+  "vl": 0.1058
  },
  "NQ1mWLAfquc": {
   "channel": "Korean Story Corner 한국어 이야기 코너",
@@ -137587,7 +138143,8 @@
    25
   ],
   "llmv": 3,
-  "fdiff": 29.6
+  "fdiff": 29.6,
+  "vl": 0.0885
  },
  "WFsF8Lrc-x4": {
   "channel": "Korean Daily by Summer",
@@ -137886,7 +138443,8 @@
    36
   ],
   "llmv": 3,
-  "fdiff": 45.9
+  "fdiff": 45.9,
+  "vl": 0.1233
  },
  "TgCbXRhmSFo": {
   "channel": "Small Talk in Korean",
@@ -138241,7 +138799,8 @@
    23
   ],
   "llmv": 3,
-  "fdiff": 31.2
+  "fdiff": 31.2,
+  "vl": 0.143
  },
  "8Yaf4d9vjK0": {
   "channel": "Small Talk in Korean",
@@ -138596,7 +139155,8 @@
    26,
    29
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.1217
  },
  "et95Xh0CWJQ": {
   "channel": "Korean Story Corner 한국어 이야기 코너",
@@ -138935,7 +139495,8 @@
    30
   ],
   "llmv": 3,
-  "fdiff": 61.9
+  "fdiff": 61.9,
+  "vl": 0.1048
  },
  "dxSdTP2LEFQ": {
   "channel": "Korean Story Corner 한국어 이야기 코너",
@@ -139242,7 +139803,8 @@
    32,
    34
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.1143
  },
  "w8-9HZwe2vU": {
   "channel": "Korean Story Corner 한국어 이야기 코너",
@@ -139597,7 +140159,8 @@
    36
   ],
   "llmv": 3,
-  "fdiff": 36.3
+  "fdiff": 36.3,
+  "vl": 0.102
  },
  "Un14W8ht8iM": {
   "channel": "Korean Daily by Summer",
@@ -139872,7 +140435,8 @@
    22,
    25
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.1192
  },
  "0fUFgwvE8a8": {
   "channel": "Korean Daily by Summer",
@@ -140139,7 +140703,8 @@
    27
   ],
   "llmv": 3,
-  "fdiff": 18.6
+  "fdiff": 18.6,
+  "vl": 0.124
  },
  "OqJvCVivsGs": {
   "channel": "Korean with Mina",
@@ -140414,7 +140979,8 @@
    30
   ],
   "llmv": 3,
-  "fdiff": 11.3
+  "fdiff": 11.3,
+  "vl": 0.1093
  },
  "2k8Sup5dwZw": {
   "channel": "Korean with Mina",
@@ -140769,7 +141335,8 @@
    50
   ],
   "llmv": 3,
-  "fdiff": 37.2
+  "fdiff": 37.2,
+  "vl": 0.1683
  },
  "yyEe_YeyMIY": {
   "channel": "Small Talk in Korean",
@@ -141116,7 +141683,8 @@
    30
   ],
   "llmv": 3,
-  "fdiff": 52.4
+  "fdiff": 52.4,
+  "vl": 0.0963
  },
  "BIIMkUzTbxc": {
   "channel": "Korean Story Corner 한국어 이야기 코너",
@@ -141439,7 +142007,8 @@
    33
   ],
   "llmv": 3,
-  "fdiff": 60.0
+  "fdiff": 60.0,
+  "vl": 0.0992
  },
  "uwa9l6cWhi8": {
   "channel": "Korean Story Corner 한국어 이야기 코너",
@@ -141738,7 +142307,8 @@
    37
   ],
   "llmv": 3,
-  "fdiff": 30.9
+  "fdiff": 30.9,
+  "vl": 0.1015
  },
  "sAf1ETITxhs": {
   "channel": "Korean Daily by Summer",
@@ -142037,7 +142607,8 @@
    30
   ],
   "llmv": 3,
-  "fdiff": 19.2
+  "fdiff": 19.2,
+  "vl": 0.1558
  },
  "EzD0zQ7zcx8": {
   "channel": "Korean Daily by Summer",
@@ -142344,7 +142915,8 @@
    28
   ],
   "llmv": 3,
-  "fdiff": 19.5
+  "fdiff": 19.5,
+  "vl": 0.1317
  },
  "i_vh14Rfo7E": {
   "channel": "Korean Daily by Summer",
@@ -142619,7 +143191,8 @@
    23
   ],
   "llmv": 3,
-  "fdiff": 10.9
+  "fdiff": 10.9,
+  "vl": 0.1014
  },
  "cmTHz9pGkZo": {
   "channel": "Korean Daily by Summer",
@@ -142902,7 +143475,8 @@
    31
   ],
   "llmv": 3,
-  "fdiff": 13.8
+  "fdiff": 13.8,
+  "vl": 0.0956
  },
  "xUbMF1aEH8Y": {
   "channel": "Korean with Mina",
@@ -143153,7 +143727,8 @@
    22
   ],
   "llmv": 3,
-  "fdiff": 12.9
+  "fdiff": 12.9,
+  "vl": 0.1483
  },
  "9O2aIAdN6mw": {
   "channel": "Korean with Mina",
@@ -143404,7 +143979,8 @@
    29
   ],
   "llmv": 3,
-  "fdiff": 34.0
+  "fdiff": 34.0,
+  "vl": 0.115
  },
  "dL69HbC_k4k": {
   "channel": "Small Talk in Korean",
@@ -143623,7 +144199,8 @@
    32
   ],
   "llmv": 3,
-  "fdiff": 55.4
+  "fdiff": 55.4,
+  "vl": 0.1417
  },
  "U4N5Ml69z8s": {
   "channel": "Small Talk in Korean",
@@ -143978,7 +144555,8 @@
    24
   ],
   "llmv": 3,
-  "fdiff": 31.9
+  "fdiff": 31.9,
+  "vl": 0.1442
  },
  "Z_goToT3cB0": {
   "channel": "Small Talk in Korean",
@@ -144301,7 +144879,8 @@
    30
   ],
   "llmv": 3,
-  "fdiff": 59.3
+  "fdiff": 59.3,
+  "vl": 0.0911
  },
  "9CUZL-jIXsk": {
   "channel": "Korean Story Corner 한국어 이야기 코너",
@@ -144656,7 +145235,8 @@
    34
   ],
   "llmv": 3,
-  "fdiff": 16.0
+  "fdiff": 16.0,
+  "vl": 0.1314
  },
  "uJJ2cc4B1g0": {
   "channel": "Korean Daily by Summer",
@@ -145003,7 +145583,8 @@
    33
   ],
   "llmv": 3,
-  "fdiff": 36.5
+  "fdiff": 36.5,
+  "vl": 0.1678
  },
  "l3FFoqfEjdc": {
   "channel": "Korean Daily by Summer",
@@ -145318,7 +145899,8 @@
    31
   ],
   "llmv": 3,
-  "fdiff": 33.7
+  "fdiff": 33.7,
+  "vl": 0.1179
  },
  "NsKmcFx4Gms": {
   "channel": "Korean with Mina",
@@ -145641,7 +146223,8 @@
    30
   ],
   "llmv": 3,
-  "fdiff": 53.7
+  "fdiff": 53.7,
+  "vl": 0.2089
  },
  "jItPbRFhjxA": {
   "channel": "Small Talk in Korean",
@@ -146008,7 +146591,8 @@
    23
   ],
   "llmv": 3,
-  "fdiff": 43.5
+  "fdiff": 43.5,
+  "vl": 0.154
  },
  "vC19zmxMt1E": {
   "channel": "Korean Story Corner 한국어 이야기 코너",
@@ -146251,7 +146835,8 @@
    32
   ],
   "llmv": 3,
-  "fdiff": 60.4
+  "fdiff": 60.4,
+  "vl": 0.0993
  },
  "fMrWnig71LI": {
   "channel": "Korean Daily by Summer",
@@ -146558,7 +147143,8 @@
    26,
    30
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.1307
  },
  "fbFlLPi8ghw": {
   "channel": "Korean Story Corner 한국어 이야기 코너",
@@ -146809,7 +147395,8 @@
    36,
    34
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.0795
  },
  "o37g5WrzUeA": {
   "channel": "Korean Story Corner 한국어 이야기 코너",
@@ -147132,7 +147719,8 @@
    42,
    42
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.1157
  },
  "c07ZQ7a3gn8": {
   "channel": "Korean Story Corner 한국어 이야기 코너",
@@ -147375,7 +147963,8 @@
    37
   ],
   "llmv": 3,
-  "fdiff": 28.5
+  "fdiff": 28.5,
+  "vl": 0.0867
  },
  "yitrtzM5cQA": {
   "channel": "Korean Story Corner 한국어 이야기 코너",
@@ -147714,7 +148303,8 @@
    34
   ],
   "llmv": 3,
-  "fdiff": 61.0
+  "fdiff": 61.0,
+  "vl": 0.13
  },
  "Co-6nhYNqAU": {
   "channel": "Korean Story Corner 한국어 이야기 코너",
@@ -147989,7 +148579,8 @@
    35
   ],
   "llmv": 3,
-  "fdiff": 60.1
+  "fdiff": 60.1,
+  "vl": 0.0956
  },
  "9Q7xtK_y_bI": {
   "channel": "KBS News",
@@ -148289,7 +148880,8 @@
   "gist": "w",
   "en": 0.004,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.2333
  },
  "tTwEkCr1z64": {
   "channel": "KBS News",
@@ -148613,7 +149205,8 @@
   "gist": "w",
   "en": 0.005,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.3167
  },
  "2oQ4qNnfng8": {
   "channel": "슈카월드",
@@ -148961,7 +149554,8 @@
   "gist": "s",
   "en": 0.01,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.1752
  },
  "yt-9aEP4_Mc": {
   "channel": "Pororo Korean Official",
@@ -149300,7 +149894,8 @@
    15
   ],
   "llmv": 3,
-  "fdiff": 51.8
+  "fdiff": 51.8,
+  "vl": 0.1531
  },
  "TskOoOmGolI": {
   "channel": "페파피그 Peppa Pig - 공식 채널",
@@ -149655,7 +150250,8 @@
    28
   ],
   "llmv": 3,
-  "fdiff": 43.8
+  "fdiff": 43.8,
+  "vl": 0.1715
  },
  "5wJSpDS3Jrc": {
   "channel": "MBCNEWS",
@@ -149987,7 +150583,8 @@
   "gist": "w",
   "en": 0.009,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.2367
  },
  "GyvW4ZYWPzo": {
   "channel": "SBS 뉴스",
@@ -150311,7 +150908,8 @@
   "gist": "w",
   "en": 0.0,
   "status": "ok",
-  "src": "cc"
+  "src": "cc",
+  "vl": 0.22
  },
  "KWMNuq399LI": {
   "channel": "MBCNEWS",
@@ -150659,7 +151257,8 @@
   "gist": "w",
   "en": 0.008,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.2646
  },
  "ty6KRlI6Mfs": {
   "channel": "MBCNEWS",
@@ -150943,7 +151542,8 @@
   "gist": "w",
   "en": 0.004,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.2633
  },
  "Ux-tJPFGjQI": {
   "channel": "SBS 뉴스",
@@ -151275,7 +151875,8 @@
   "gist": "w",
   "en": 0.014,
   "status": "ok",
-  "src": "cc"
+  "src": "cc",
+  "vl": 0.285
  },
  "22-mokdeAbU": {
   "channel": "YTN",
@@ -151583,7 +152184,8 @@
   "gist": "w",
   "en": 0.006,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.139
  },
  "KD7_3OIr1U4": {
   "channel": "MBCNEWS",
@@ -151883,7 +152485,8 @@
   "gist": "w",
   "en": 0.01,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.2333
  },
  "vbtZKsDV8qY": {
   "channel": "SBS 뉴스",
@@ -152175,7 +152778,8 @@
   "gist": "w",
   "en": 0.006,
   "status": "ok",
-  "src": "cc"
+  "src": "cc",
+  "vl": 0.227
  },
  "U7rssYjTJYc": {
   "channel": "MBCNEWS",
@@ -152467,7 +153071,8 @@
   "gist": "w",
   "en": 0.031,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.21
  },
  "cjqaJlbXNyc": {
   "channel": "KBS News",
@@ -152773,7 +153378,8 @@
   "gist": "w",
   "en": 0.005,
   "status": "ok",
-  "src": "cc"
+  "src": "cc",
+  "vl": 0.2878
  },
  "1V1i3_ccpAM": {
   "channel": "KBS News",
@@ -153039,7 +153645,8 @@
   "gist": "w",
   "en": 0.007,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.2536
  },
  "sxdexEUIwwY": {
   "channel": "KBS News",
@@ -153313,7 +153920,8 @@
   "gist": "w",
   "en": 0.03,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.21
  },
  "9vIw0fUXi2I": {
   "channel": "Daily Korean with Jaerim",
@@ -153650,7 +154258,8 @@
    22
   ],
   "llmv": 3,
-  "fdiff": 39.3
+  "fdiff": 39.3,
+  "vl": 0.1767
  },
  "YuzCqftHE64": {
   "channel": "침착맨",
@@ -153996,7 +154605,8 @@
   "gist": "s",
   "en": 0.002,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.17
  },
  "gbdw7C00coo": {
   "channel": "Learn Korean in Korean",
@@ -154281,7 +154891,8 @@
   "gist": "w",
   "en": 0.045,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.2467
  },
  "L95pSPSuKRQ": {
   "channel": "SBS 뉴스",
@@ -154579,7 +155190,8 @@
   "gist": "w",
   "en": 0.01,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.2733
  },
  "kFmk-irsHbo": {
   "channel": "SBS 뉴스",
@@ -154925,7 +155537,8 @@
   "gist": "w",
   "en": 0.003,
   "status": "ok",
-  "src": "cc"
+  "src": "cc",
+  "vl": 0.2233
  },
  "Sr0LSSZGyZs": {
   "channel": "YTN",
@@ -155263,7 +155876,8 @@
   "gist": "w",
   "en": 0.04,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.1867
  },
  "5t3YT4zVfpE": {
   "channel": "MBCNEWS",
@@ -155561,7 +156175,8 @@
   "gist": "w",
   "en": 0.013,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.2167
  },
  "JzTBoqzs7Ro": {
   "channel": "SBS 뉴스",
@@ -155878,7 +156493,8 @@
   "gist": "w",
   "en": 0.012,
   "status": "ok",
-  "src": "cc"
+  "src": "cc",
+  "vl": 0.2767
  },
  "aVyxWETBj2c": {
   "channel": "MBCNEWS",
@@ -156176,7 +156792,8 @@
   "gist": "w",
   "en": 0.005,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.1833
  },
  "ERIsDUy_oJE": {
   "channel": "MBCNEWS",
@@ -156482,7 +157099,8 @@
   "gist": "w",
   "en": 0.008,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.2267
  },
  "iWeTZPMgAcc": {
   "channel": "MBCNEWS",
@@ -156804,7 +157422,8 @@
   "gist": "w",
   "en": 0.004,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.1983
  },
  "GTOqMPmaU_k": {
   "channel": "YTN",
@@ -157161,7 +157780,8 @@
   "gist": "w",
   "en": 0.001,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.2167
  },
  "6ogOdxte82o": {
   "channel": "YTN",
@@ -157499,7 +158119,8 @@
   "gist": "w",
   "en": 0.002,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.2325
  },
  "ULz5kLm7Y6Q": {
   "channel": "Tayo Korean Official",
@@ -157772,7 +158393,8 @@
    13
   ],
   "llmv": 3,
-  "fdiff": 53.6
+  "fdiff": 53.6,
+  "vl": 0.1425
  },
  "EY2n-TbfiV8": {
   "channel": "Tayo Korean Official",
@@ -158125,7 +158747,8 @@
    29
   ],
   "llmv": 3,
-  "fdiff": 60.4
+  "fdiff": 60.4,
+  "vl": 0.1969
  },
  "YRWzvRNogZc": {
   "channel": "페파피그 Peppa Pig - 공식 채널",
@@ -158478,7 +159101,8 @@
    19
   ],
   "llmv": 3,
-  "fdiff": 41.3
+  "fdiff": 41.3,
+  "vl": 0.18
  },
  "a0eEYvepZ9M": {
   "channel": "Delicious Korean",
@@ -158619,7 +159243,8 @@
   "gist": "s",
   "en": 0.968,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.1917
  },
  "LaX9O7-RjdI": {
   "channel": "14F 일사에프",
@@ -158932,7 +159557,8 @@
    33
   ],
   "llmv": 2,
-  "fdiff": 33.0
+  "fdiff": 33.0,
+  "vl": 0.2667
  },
  "jgH83ChkWr8": {
   "channel": "14F 일사에프",
@@ -159221,7 +159847,8 @@
    41
   ],
   "llmv": 2,
-  "fdiff": 36.7
+  "fdiff": 36.7,
+  "vl": 0.2233
  },
  "HT9hr2nbPd8": {
   "channel": "안될과학 Unrealscience",
@@ -159567,7 +160194,8 @@
   "gist": "s",
   "en": 0.0,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.1567
  },
  "EXJhY0Ngf4s": {
   "channel": "SBS 뉴스",
@@ -159769,7 +160397,8 @@
   "gist": "w",
   "en": 0.0,
   "status": "ok",
-  "src": "cc"
+  "src": "cc",
+  "vl": 0.2917
  },
  "U8RatOVJ0T8": {
   "channel": "14F 일사에프",
@@ -160090,7 +160719,8 @@
    45
   ],
   "llmv": 2,
-  "fdiff": 30.3
+  "fdiff": 30.3,
+  "vl": 0.3433
  },
  "SwTd94crMt0": {
   "channel": "세바시 강연 Sebasi Talk",
@@ -160443,7 +161073,8 @@
    52
   ],
   "llmv": 2,
-  "fdiff": 27.0
+  "fdiff": 27.0,
+  "vl": 0.1415
  },
  "hJj_jeuDOj4": {
   "channel": "셜록현준",
@@ -160796,7 +161427,8 @@
    66
   ],
   "llmv": 3,
-  "fdiff": 68.0
+  "fdiff": 68.0,
+  "vl": 0.1792
  },
  "F9hxudqS3C4": {
   "channel": "14F 일사에프",
@@ -161085,7 +161717,8 @@
    46
   ],
   "llmv": 2,
-  "fdiff": 60.8
+  "fdiff": 60.8,
+  "vl": 0.1767
  },
  "2LaejlDcVco": {
   "channel": "EBS Documentary",
@@ -161415,7 +162048,8 @@
   "gist": "s",
   "en": 0.001,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.171
  },
  "33zcZwOKRwk": {
   "channel": "14F 일사에프",
@@ -161768,7 +162402,8 @@
    64
   ],
   "llmv": 2,
-  "fdiff": 20.9
+  "fdiff": 20.9,
+  "vl": 0.1537
  },
  "nYNke99K2rk": {
   "channel": "YTN",
@@ -162114,7 +162749,8 @@
   "gist": "w",
   "en": 0.007,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.1827
  },
  "kGJY-rFpAHs": {
   "channel": "세바시 강연 Sebasi Talk",
@@ -162467,7 +163103,8 @@
    66
   ],
   "llmv": 2,
-  "fdiff": 40.5
+  "fdiff": 40.5,
+  "vl": 0.1802
  },
  "Q3_ZOcSwyko": {
   "channel": "셜록현준",
@@ -162820,7 +163457,8 @@
    53
   ],
   "llmv": 3,
-  "fdiff": 56.1
+  "fdiff": 56.1,
+  "vl": 0.1871
  },
  "LHqM_I-eIRw": {
   "channel": "14F 일사에프",
@@ -163141,7 +163779,8 @@
    55
   ],
   "llmv": 2,
-  "fdiff": 48.3
+  "fdiff": 48.3,
+  "vl": 0.1967
  },
  "TycHCzhepf0": {
   "channel": "EBS Documentary",
@@ -163487,7 +164126,8 @@
   "gist": "w",
   "en": 0.0,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.2167
  },
  "eQj7ClzdQA0": {
   "channel": "세바시 강연 Sebasi Talk",
@@ -163824,7 +164464,8 @@
    51
   ],
   "llmv": 2,
-  "fdiff": 42.8
+  "fdiff": 42.8,
+  "vl": 0.1554
  },
  "cG0fDJOMGB8": {
   "channel": "셜록현준",
@@ -164177,7 +164818,8 @@
    59
   ],
   "llmv": 2,
-  "fdiff": 63.9
+  "fdiff": 63.9,
+  "vl": 0.18
  },
  "p11by3hQeio": {
   "channel": "SBS 뉴스",
@@ -164435,7 +165077,8 @@
   "gist": "w",
   "en": 0.024,
   "status": "ok",
-  "src": "cc"
+  "src": "cc",
+  "vl": 0.2613
  },
  "7tUrwc-sTAo": {
   "channel": "EBS Documentary",
@@ -164781,7 +165424,8 @@
   "gist": "w",
   "en": 0.004,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.2136
  },
  "H_-8No2nZvc": {
   "channel": "YTN",
@@ -165095,7 +165739,8 @@
   "gist": "w",
   "en": 0.02,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.2
  },
  "4mOaswikrBw": {
   "channel": "MBCNEWS",
@@ -165433,7 +166078,8 @@
   "gist": "w",
   "en": 0.0,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.2281
  },
  "B9ieZTjFalw": {
   "channel": "EBS Documentary",
@@ -165779,7 +166425,8 @@
   "gist": "s",
   "en": 0.001,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.1636
  },
  "SaAIirJMuuU": {
   "channel": "SBS 뉴스",
@@ -166125,7 +166772,8 @@
   "gist": "w",
   "en": 0.004,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.2007
  },
  "1bILdKpZU7s": {
   "channel": "YTN",
@@ -166439,7 +167087,8 @@
   "gist": "w",
   "en": 0.03,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.2467
  },
  "LCjzBZS0bXc": {
   "channel": "안될과학 Unrealscience",
@@ -166785,7 +167434,8 @@
   "gist": "s",
   "en": 0.001,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.1476
  },
  "BM7OK1BfJT4": {
   "channel": "EBS Documentary",
@@ -167131,7 +167781,8 @@
   "gist": "s",
   "en": 0.001,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.1965
  },
  "Iks8Ud_J63s": {
   "channel": "Didi's Korean Culture Podcast",
@@ -167484,7 +168135,8 @@
    54
   ],
   "llmv": 3,
-  "fdiff": 17.7
+  "fdiff": 17.7,
+  "vl": 0.1221
  },
  "uJsVVXArtAA": {
   "channel": "Hello Jadoo TV",
@@ -167829,7 +168481,8 @@
    42
   ],
   "llmv": 3,
-  "fdiff": 46.0
+  "fdiff": 46.0,
+  "vl": 0.2193
  },
  "n4xPWNQKf8s": {
   "channel": "세바시 강연 Sebasi Talk",
@@ -168182,7 +168835,8 @@
    61
   ],
   "llmv": 2,
-  "fdiff": 8.7
+  "fdiff": 8.7,
+  "vl": 0.1484
  },
  "I3xWO1d79Pg": {
   "channel": "안될과학 Unrealscience",
@@ -168528,7 +169182,8 @@
   "gist": "s",
   "en": 0.009,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.1978
  },
  "HiVTI5bJlPc": {
   "channel": "YTN",
@@ -168850,7 +169505,8 @@
   "gist": "w",
   "en": 0.033,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.2417
  },
  "tJnGdx7Oqms": {
   "channel": "셜록현준",
@@ -169203,7 +169859,8 @@
    58
   ],
   "llmv": 2,
-  "fdiff": 60.7
+  "fdiff": 60.7,
+  "vl": 0.158
  },
  "ofz30GQv1UM": {
   "channel": "셜록현준",
@@ -169556,7 +170213,8 @@
    61
   ],
   "llmv": 2,
-  "fdiff": 45.9
+  "fdiff": 45.9,
+  "vl": 0.1452
  },
  "gfCdOrEqM0E": {
   "channel": "14F 일사에프",
@@ -169914,7 +170572,8 @@
   "gist": "s",
   "en": 0.006,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.1765
  },
  "eHpi1cHIt_g": {
   "channel": "EBS Documentary",
@@ -170260,7 +170919,8 @@
   "gist": "w",
   "en": 0.0,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.1943
  },
  "FzyMQzDL5bw": {
   "channel": "14F 일사에프",
@@ -170589,7 +171249,8 @@
    57
   ],
   "llmv": 2,
-  "fdiff": 43.5
+  "fdiff": 43.5,
+  "vl": 0.2717
  },
  "I3BuytBbtlU": {
   "channel": "안될과학 Unrealscience",
@@ -170935,7 +171596,8 @@
   "gist": "s",
   "en": 0.007,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.136
  },
  "Yg4DFv_6KDU": {
   "channel": "셜록현준",
@@ -171288,7 +171950,8 @@
    68
   ],
   "llmv": 2,
-  "fdiff": 72.8
+  "fdiff": 72.8,
+  "vl": 0.1961
  },
  "dMEZCKuejTo": {
   "channel": "안될과학 Unrealscience",
@@ -171626,7 +172289,8 @@
   "gist": "w",
   "en": 0.013,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.2213
  },
  "teljxrod_Bk": {
   "channel": "SBS 뉴스",
@@ -171916,7 +172580,8 @@
   "gist": "w",
   "en": 0.012,
   "status": "ok",
-  "src": "cc"
+  "src": "cc",
+  "vl": 0.2633
  },
  "ftYSkclrnGU": {
   "channel": "세바시 강연 Sebasi Talk",
@@ -172269,7 +172934,8 @@
    66
   ],
   "llmv": 2,
-  "fdiff": 45.6
+  "fdiff": 45.6,
+  "vl": 0.2104
  },
  "lEpjsxSLfB8": {
   "channel": "14F 일사에프",
@@ -172574,7 +173240,8 @@
    54,
    58
   ],
-  "llmv": 2
+  "llmv": 2,
+  "vl": 0.28
  },
  "avwn1GZR76M": {
   "channel": "SBS 뉴스",
@@ -172888,7 +173555,8 @@
   "gist": "w",
   "en": 0.022,
   "status": "ok",
-  "src": "cc"
+  "src": "cc",
+  "vl": 0.2333
  },
  "sL0R_xMVZlA": {
   "channel": "세바시 강연 Sebasi Talk",
@@ -173241,7 +173909,8 @@
    57
   ],
   "llmv": 2,
-  "fdiff": 48.8
+  "fdiff": 48.8,
+  "vl": 0.1567
  },
  "hvRGI76Jd8E": {
   "channel": "14F 일사에프",
@@ -173594,7 +174263,8 @@
    66,
    68
   ],
-  "llmv": 2
+  "llmv": 2,
+  "vl": 0.1896
  },
  "CoTwqJTnjrc": {
   "channel": "안될과학 Unrealscience",
@@ -173940,7 +174610,8 @@
   "gist": "s",
   "en": 0.001,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.1713
  },
  "fkyakwxfN0g": {
   "channel": "14F 일사에프",
@@ -174292,7 +174963,8 @@
    61,
    66
   ],
-  "llmv": 2
+  "llmv": 2,
+  "vl": 0.2035
  },
  "Ao1RZfUxZEs": {
   "channel": "세바시 강연 Sebasi Talk",
@@ -174629,7 +175301,8 @@
    70,
    72
   ],
-  "llmv": 2
+  "llmv": 2,
+  "vl": 0.181
  },
  "UEbUNupruYk": {
   "channel": "안될과학 Unrealscience",
@@ -174975,7 +175648,8 @@
   "gist": "s",
   "en": 0.001,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.1558
  },
  "7JXccMBI_FY": {
   "channel": "세바시 강연 Sebasi Talk",
@@ -175304,7 +175978,8 @@
    55,
    58
   ],
-  "llmv": 2
+  "llmv": 2,
+  "vl": 0.1486
  },
  "0pMzj8_apc4": {
   "channel": "셜록현준",
@@ -175657,7 +176332,8 @@
    65
   ],
   "llmv": 2,
-  "fdiff": 77.0
+  "fdiff": 77.0,
+  "vl": 0.1661
  },
  "GYUhRwRqoQQ": {
   "channel": "셜록현준",
@@ -176010,7 +176686,8 @@
    64
   ],
   "llmv": 2,
-  "fdiff": 68.6
+  "fdiff": 68.6,
+  "vl": 0.1835
  },
  "exSjRSpZLXQ": {
   "channel": "셜록현준",
@@ -176363,7 +177040,8 @@
    56
   ],
   "llmv": 2,
-  "fdiff": 56.5
+  "fdiff": 56.5,
+  "vl": 0.1902
  },
  "qHfguuwysBY": {
   "channel": "안될과학 Unrealscience",
@@ -176709,7 +177387,8 @@
   "gist": "s",
   "en": 0.022,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.2136
  },
  "EapJRQLE1iE": {
   "channel": "셜록현준",
@@ -177062,7 +177741,8 @@
    58
   ],
   "llmv": 2,
-  "fdiff": 70.5
+  "fdiff": 70.5,
+  "vl": 0.1761
  },
  "vBDDEP3fQTI": {
   "channel": "안될과학 Unrealscience",
@@ -177408,7 +178088,8 @@
   "gist": "w",
   "en": 0.006,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.1964
  },
  "RylV7W1zhBc": {
   "channel": "세바시 강연 Sebasi Talk",
@@ -177704,7 +178385,8 @@
    50,
    54
   ],
-  "llmv": 2
+  "llmv": 2,
+  "vl": 0.1427
  },
  "KT1XfcUxmw0": {
   "channel": "14F 일사에프",
@@ -178016,7 +178698,8 @@
    29,
    33
   ],
-  "llmv": 2
+  "llmv": 2,
+  "vl": 0.1508
  },
  "VKmxYRhcyGY": {
   "channel": "세바시 강연 Sebasi Talk",
@@ -178368,7 +179051,8 @@
    58,
    61
   ],
-  "llmv": 2
+  "llmv": 2,
+  "vl": 0.1815
  },
  "90LGNJU9O2s": {
   "channel": "셜록현준",
@@ -178720,7 +179404,8 @@
    66,
    68
   ],
-  "llmv": 2
+  "llmv": 2,
+  "vl": 0.1567
  },
  "7TgeU5xqUJI": {
   "channel": "14F 일사에프",
@@ -179072,7 +179757,8 @@
    62,
    68
   ],
-  "llmv": 2
+  "llmv": 2,
+  "vl": 0.2056
  },
  "EVYObfm4nuI": {
   "channel": "셜록현준",
@@ -179424,7 +180110,8 @@
    52,
    55
   ],
-  "llmv": 2
+  "llmv": 2,
+  "vl": 0.1516
  },
  "EpCEcE1YEDg": {
   "channel": "세바시 강연 Sebasi Talk",
@@ -179744,7 +180431,8 @@
    41,
    45
   ],
-  "llmv": 2
+  "llmv": 2,
+  "vl": 0.1613
  },
  "871FIxurfl8": {
   "channel": "셜록현준",
@@ -180096,7 +180784,8 @@
    64,
    65
   ],
-  "llmv": 2
+  "llmv": 2,
+  "vl": 0.1524
  },
  "La7mKQiBA-8": {
   "channel": "세바시 강연 Sebasi Talk",
@@ -180448,7 +181137,8 @@
    62,
    66
   ],
-  "llmv": 2
+  "llmv": 2,
+  "vl": 0.1514
  },
  "eOXSE6dyRsY": {
   "channel": "14F 일사에프",
@@ -180800,7 +181490,8 @@
    60,
    64
   ],
-  "llmv": 2
+  "llmv": 2,
+  "vl": 0.219
  },
  "sf-JTKYvrxw": {
   "channel": "14F 일사에프",
@@ -181152,7 +181843,8 @@
    54,
    61
   ],
-  "llmv": 2
+  "llmv": 2,
+  "vl": 0.2869
  },
  "p4WcwQBqq8g": {
   "channel": "셜록현준",
@@ -181504,7 +182196,8 @@
    53,
    57
   ],
-  "llmv": 2
+  "llmv": 2,
+  "vl": 0.1714
  },
  "65E9JsYNZAo": {
   "channel": "셜록현준",
@@ -181856,7 +182549,8 @@
    48,
    50
   ],
-  "llmv": 2
+  "llmv": 2,
+  "vl": 0.1881
  },
  "EO_7aY6Fx64": {
   "channel": "셜록현준",
@@ -182209,7 +182903,8 @@
    56,
    63
   ],
-  "llmv": 2
+  "llmv": 2,
+  "vl": 0.1602
  },
  "n15-NMZqhI4": {
   "channel": "세바시 강연 Sebasi Talk",
@@ -182546,7 +183241,8 @@
    55,
    59
   ],
-  "llmv": 2
+  "llmv": 2,
+  "vl": 0.1419
  },
  "3sOhgPSwP0o": {
   "channel": "세바시 강연 Sebasi Talk",
@@ -182899,7 +183595,8 @@
    56,
    62
   ],
-  "llmv": 2
+  "llmv": 2,
+  "vl": 0.1931
  },
  "7NJUsjUCmNE": {
   "channel": "셜록현준",
@@ -183252,7 +183949,8 @@
    56,
    66
   ],
-  "llmv": 2
+  "llmv": 2,
+  "vl": 0.1958
  },
  "GY_f6cU9U0E": {
   "channel": "14F 일사에프",
@@ -183605,7 +184303,8 @@
    40,
    44
   ],
-  "llmv": 2
+  "llmv": 2,
+  "vl": 0.1576
  },
  "e48HK_FXUPA": {
   "channel": "14F 일사에프",
@@ -183958,7 +184657,8 @@
    46,
    51
   ],
-  "llmv": 2
+  "llmv": 2,
+  "vl": 0.1667
  },
  "L-Ib7laLX7o": {
   "channel": "14F 일사에프",
@@ -184311,7 +185011,8 @@
    42,
    50
   ],
-  "llmv": 2
+  "llmv": 2,
+  "vl": 0.1633
  },
  "TdH1V0eD-wE": {
   "channel": "14F 일사에프",
@@ -184664,7 +185365,8 @@
    52,
    57
   ],
-  "llmv": 2
+  "llmv": 2,
+  "vl": 0.1439
  },
  "cF97Ooxdea4": {
   "channel": "14F 일사에프",
@@ -185009,7 +185711,8 @@
    58,
    60
   ],
-  "llmv": 2
+  "llmv": 2,
+  "vl": 0.1413
  },
  "_Z36Nms-z1I": {
   "channel": "14F 일사에프",
@@ -185362,7 +186065,8 @@
    63,
    71
   ],
-  "llmv": 2
+  "llmv": 2,
+  "vl": 0.213
  },
  "WKcdixBtTSM": {
   "channel": "14F 일사에프",
@@ -185715,7 +186419,8 @@
    63,
    68
   ],
-  "llmv": 2
+  "llmv": 2,
+  "vl": 0.2115
  },
  "q9_rvzm-8SU": {
   "channel": "14F 일사에프",
@@ -186068,7 +186773,8 @@
    58,
    70
   ],
-  "llmv": 2
+  "llmv": 2,
+  "vl": 0.245
  },
  "YXpmV2ZJmyY": {
   "channel": "YTN",
@@ -186375,7 +187081,8 @@
   "gist": "w",
   "en": 0.004,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.2367
  },
  "Wf7yfRhy9V8": {
   "channel": "SBS 뉴스",
@@ -186682,7 +187389,8 @@
   "gist": "w",
   "en": 0.007,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.2275
  },
  "ZnxHPFjlRME": {
   "channel": "KBS News",
@@ -187005,7 +187713,8 @@
   "gist": "w",
   "en": 0.144,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.2683
  },
  "Fj8VLga0Zu8": {
   "channel": "YTN",
@@ -187296,7 +188005,8 @@
   "gist": "w",
   "en": 0.01,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.2067
  },
  "iinZJQWLG2c": {
   "channel": "YTN",
@@ -187619,7 +188329,8 @@
   "gist": "w",
   "en": 0.004,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.2633
  },
  "-nEwWGYhNVU": {
   "channel": "YTN",
@@ -187958,7 +188669,8 @@
   "gist": "w",
   "en": 0.004,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.2517
  },
  "vFuv7UuNOc0": {
   "channel": "YTN",
@@ -188281,7 +188993,8 @@
   "gist": "w",
   "en": 0.009,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.2467
  },
  "QpmQVXdUDvU": {
   "channel": "MBCNEWS",
@@ -188596,7 +189309,8 @@
   "gist": "w",
   "en": 0.009,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.2667
  },
  "WxyVa9OAgIU": {
   "channel": "YTN",
@@ -188935,7 +189649,8 @@
   "gist": "w",
   "en": 0.004,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.3167
  },
  "WbcP9XrVKCA": {
   "channel": "SBS 뉴스",
@@ -189234,7 +189949,8 @@
   "gist": "w",
   "en": 0.017,
   "status": "ok",
-  "src": "cc"
+  "src": "cc",
+  "vl": 0.2148
  },
  "N8B0cGHJkss": {
   "channel": "MBCNEWS",
@@ -189517,7 +190233,8 @@
   "gist": "w",
   "en": 0.178,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.2967
  },
  "6vEBG_8WLyY": {
   "channel": "SBS 뉴스",
@@ -189864,7 +190581,8 @@
   "gist": "s",
   "en": 0.023,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.1194
  },
  "tS7xWk3RRWk": {
   "channel": "SBS 뉴스",
@@ -190131,7 +190849,8 @@
   "gist": "w",
   "en": 0.015,
   "status": "ok",
-  "src": "cc"
+  "src": "cc",
+  "vl": 0.2067
  },
  "qlwmT0bXiNI": {
   "channel": "YTN",
@@ -190478,7 +191197,8 @@
   "gist": "s",
   "en": 0.0,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.2107
  },
  "-wnRgHV1oyo": {
   "channel": "SBS 뉴스",
@@ -190785,7 +191505,8 @@
   "gist": "w",
   "en": 0.004,
   "status": "ok",
-  "src": "cc"
+  "src": "cc",
+  "vl": 0.2333
  },
  "NdwVhAfvXMc": {
   "channel": "침착맨",
@@ -191138,7 +191859,8 @@
    55,
    60
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.1929
  },
  "VSQ0z7HI9cs": {
   "channel": "슈카월드",
@@ -191491,7 +192213,8 @@
    58,
    60
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.1869
  },
  "cMadppRSbXc": {
   "channel": "MBCNEWS",
@@ -191774,7 +192497,8 @@
   "gist": "w",
   "en": 0.005,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.27
  },
  "K6qWLdXmJvk": {
   "channel": "SBS 뉴스",
@@ -192081,7 +192805,8 @@
   "gist": "w",
   "en": 0.013,
   "status": "ok",
-  "src": "cc"
+  "src": "cc",
+  "vl": 0.2553
  },
  "yPTRu0s8wSE": {
   "channel": "Hello Jadoo TV",
@@ -192435,7 +193160,8 @@
    57
   ],
   "llmv": 3,
-  "fdiff": 50.0
+  "fdiff": 50.0,
+  "vl": 0.2238
  },
  "A3pKmwSbx0I": {
   "channel": "SBS 뉴스",
@@ -192678,7 +193404,8 @@
   "gist": "w",
   "en": 0.0,
   "status": "ok",
-  "src": "cc"
+  "src": "cc",
+  "vl": 0.2418
  },
  "vQ4siKL73OU": {
   "channel": "침착맨",
@@ -193031,7 +193758,8 @@
    52,
    64
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.2233
  },
  "0YOAildaS30": {
   "channel": "베이직 코리안 Basic Korean",
@@ -193161,7 +193889,8 @@
    20
   ],
   "llmv": 3,
-  "fdiff": 5.3
+  "fdiff": 5.3,
+  "vl": 0.0894
  },
  "_ZJQNcws7gI": {
   "channel": "베이직 코리안 Basic Korean",
@@ -193275,7 +194004,8 @@
    10
   ],
   "llmv": 3,
-  "fdiff": 7.2
+  "fdiff": 7.2,
+  "vl": 0.069
  },
  "cyCLcV7hu78": {
   "channel": "베이직 코리안 Basic Korean",
@@ -193364,7 +194094,8 @@
    10
   ],
   "llmv": 3,
-  "fdiff": 10.2
+  "fdiff": 10.2,
+  "vl": 0.0884
  },
  "AoTZJF6aGq0": {
   "channel": "베이직 코리안 Basic Korean",
@@ -193478,7 +194209,8 @@
    19
   ],
   "llmv": 3,
-  "fdiff": 5.4
+  "fdiff": 5.4,
+  "vl": 0.0823
  },
  "sW50uHzTkZ0": {
   "channel": "MBCNEWS",
@@ -193801,7 +194533,8 @@
   "gist": "w",
   "en": 0.004,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.24
  },
  "ttGAWsHx8bY": {
   "channel": "베이직 코리안 Basic Korean",
@@ -193955,7 +194688,8 @@
    22
   ],
   "llmv": 3,
-  "fdiff": 6.7
+  "fdiff": 6.7,
+  "vl": 0.1408
  },
  "SsaiC-cZngs": {
   "channel": "베이직 코리안 Basic Korean",
@@ -194165,7 +194899,8 @@
    30
   ],
   "llmv": 3,
-  "fdiff": 9.1
+  "fdiff": 9.1,
+  "vl": 0.1429
  },
  "9WLI-0kGR98": {
   "channel": "베이직 코리안 Basic Korean",
@@ -194391,7 +195126,8 @@
    20
   ],
   "llmv": 3,
-  "fdiff": 6.7
+  "fdiff": 6.7,
+  "vl": 0.2246
  },
  "jucbI6anQ2I": {
   "channel": "베이직 코리안 Basic Korean",
@@ -194673,7 +195409,8 @@
    12
   ],
   "llmv": 3,
-  "fdiff": 6.0
+  "fdiff": 6.0,
+  "vl": 0.4792
  },
  "KhSXHHHxsp8": {
   "channel": "베이직 코리안 Basic Korean",
@@ -194843,7 +195580,8 @@
    22
   ],
   "llmv": 3,
-  "fdiff": 5.1
+  "fdiff": 5.1,
+  "vl": 0.1728
  },
  "4vQzmptmJdc": {
   "channel": "베이직 코리안 Basic Korean",
@@ -195085,7 +195823,8 @@
    27
   ],
   "llmv": 3,
-  "fdiff": 4.2
+  "fdiff": 4.2,
+  "vl": 0.2124
  },
  "sotuyFafrUI": {
   "channel": "베이직 코리안 Basic Korean",
@@ -195199,7 +195938,8 @@
    27
   ],
   "llmv": 3,
-  "fdiff": 4.2
+  "fdiff": 4.2,
+  "vl": 0.2177
  },
  "Rv54uv6DN_U": {
   "channel": "베이직 코리안 Basic Korean",
@@ -195337,7 +196077,8 @@
    23
   ],
   "llmv": 3,
-  "fdiff": 5.4
+  "fdiff": 5.4,
+  "vl": 0.1795
  },
  "HO0WHrTzqTk": {
   "channel": "베이직 코리안 Basic Korean",
@@ -195587,7 +196328,8 @@
    31
   ],
   "llmv": 3,
-  "fdiff": 5.6
+  "fdiff": 5.6,
+  "vl": 0.2083
  },
  "3h55UUXdMP8": {
   "channel": "베이직 코리안 Basic Korean",
@@ -195725,7 +196467,8 @@
    24
   ],
   "llmv": 3,
-  "fdiff": 5.6
+  "fdiff": 5.6,
+  "vl": 0.1576
  },
  "PUi-2FeNXss": {
   "channel": "베이직 코리안 Basic Korean",
@@ -195927,7 +196670,8 @@
    24
   ],
   "llmv": 3,
-  "fdiff": 3.6
+  "fdiff": 3.6,
+  "vl": 0.2192
  },
  "XD-iFxQgDbQ": {
   "channel": "베이직 코리안 Basic Korean",
@@ -196185,7 +196929,8 @@
    27
   ],
   "llmv": 3,
-  "fdiff": 3.5
+  "fdiff": 3.5,
+  "vl": 0.1064
  },
  "50Ou9BzEIww": {
   "channel": "베이직 코리안 Basic Korean",
@@ -196451,7 +197196,8 @@
    24
   ],
   "llmv": 3,
-  "fdiff": 3.3
+  "fdiff": 3.3,
+  "vl": 0.1364
  },
  "LihZZDgfUFE": {
   "channel": "베이직 코리안 Basic Korean",
@@ -196749,7 +197495,8 @@
    22
   ],
   "llmv": 3,
-  "fdiff": 4.6
+  "fdiff": 4.6,
+  "vl": 0.1567
  },
  "C0aTIsR2bM4": {
   "channel": "베이직 코리안 Basic Korean",
@@ -196951,7 +197698,8 @@
    24
   ],
   "llmv": 3,
-  "fdiff": 3.0
+  "fdiff": 3.0,
+  "vl": 0.1234
  },
  "DKjHo-__meM": {
   "channel": "베이직 코리안 Basic Korean",
@@ -197301,7 +198049,8 @@
   "gist": "w",
   "en": 0.001,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.1979
  },
  "RusZOuC1xPA": {
   "channel": "Hayden Kim",
@@ -197599,7 +198348,8 @@
    37
   ],
   "llmv": 3,
-  "fdiff": 54.3
+  "fdiff": 54.3,
+  "vl": 0.1958
  },
  "h06rnwjy0xw": {
   "channel": "EBS Documentary",
@@ -197946,7 +198696,8 @@
   "gist": "s",
   "en": 0.001,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.1647
  },
  "74g8BXSHufw": {
   "channel": "EBS Documentary",
@@ -198293,7 +199044,8 @@
   "gist": "w",
   "en": 0.0,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.2322
  },
  "xrY292YIYLk": {
   "channel": "EBS Documentary",
@@ -198640,7 +199392,8 @@
   "gist": "s",
   "en": 0.005,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.1617
  },
  "wciLdeo2FiM": {
   "channel": "EBS Documentary",
@@ -198987,7 +199740,8 @@
   "gist": "s",
   "en": 0.0,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.1647
  },
  "D1fR3KY48gI": {
   "channel": "Learn Korean with Jadoo",
@@ -199277,7 +200031,8 @@
    13
   ],
   "llmv": 3,
-  "fdiff": 66.7
+  "fdiff": 66.7,
+  "vl": 0.1478
  },
  "JpmVXe2YAkE": {
   "channel": "페파피그 Peppa Pig - 공식 채널",
@@ -199631,7 +200386,8 @@
    23
   ],
   "llmv": 3,
-  "fdiff": 46.1
+  "fdiff": 46.1,
+  "vl": 0.1882
  },
  "SHKJJBgexp8": {
   "channel": "안될과학 Unrealscience",
@@ -199978,7 +200734,8 @@
   "gist": "s",
   "en": 0.073,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.1736
  },
  "bnhfQHausrY": {
   "channel": "Everyday Korean 매일 한국어",
@@ -200332,7 +201089,8 @@
    23
   ],
   "llmv": 3,
-  "fdiff": 38.9
+  "fdiff": 38.9,
+  "vl": 0.1609
  },
  "YuqHvm_Hsvo": {
   "channel": "Korean Daily by Summer",
@@ -200686,7 +201444,8 @@
    31
   ],
   "llmv": 3,
-  "fdiff": 32.9
+  "fdiff": 32.9,
+  "vl": 0.1512
  },
  "A2Cd6ckGMjM": {
   "channel": "안될과학 Unrealscience",
@@ -201033,7 +201792,8 @@
   "gist": "w",
   "en": 0.006,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.2107
  },
  "RjXVD9AWjpI": {
   "channel": "14F 일사에프",
@@ -201371,7 +202131,8 @@
    57
   ],
   "llmv": 2,
-  "fdiff": 34.0
+  "fdiff": 34.0,
+  "vl": 0.255
  },
  "mUBBl98y2eM": {
   "channel": "EBS Documentary",
@@ -201718,7 +202479,8 @@
   "gist": "s",
   "en": 0.007,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.2176
  },
  "V_3_qDgGt8Q": {
   "channel": "안될과학 Unrealscience",
@@ -202065,7 +202827,8 @@
   "gist": "s",
   "en": 0.003,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.1871
  },
  "ng22Znj0Cc8": {
   "channel": "EBS Documentary",
@@ -202324,7 +203087,8 @@
   "gist": "w",
   "en": 0.0,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.1889
  },
  "6NqgiTljxEc": {
   "channel": "EBS Documentary",
@@ -202663,7 +203427,8 @@
   "gist": "w",
   "en": 0.068,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.2578
  },
  "qttf9UZHLns": {
   "channel": "KBS News",
@@ -202922,7 +203687,8 @@
   "gist": "w",
   "en": 0.069,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.1867
  },
  "8jNl0rxJuvg": {
   "channel": "MBCNEWS",
@@ -203221,7 +203987,8 @@
   "gist": "w",
   "en": 0.022,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.2633
  },
  "WMZ2FxZ5E_g": {
   "channel": "YTN",
@@ -203544,7 +204311,8 @@
   "gist": "w",
   "en": 0.035,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.2417
  },
  "xdgvmUIA9JM": {
   "channel": "MBCNEWS",
@@ -203867,7 +204635,8 @@
   "gist": "w",
   "en": 0.042,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.2217
  },
  "LZh7gZcx9Q4": {
   "channel": "KBS News",
@@ -204126,7 +204895,8 @@
   "gist": "w",
   "en": 0.072,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.1833
  },
  "2CEjASguQ7E": {
   "channel": "SBS 뉴스",
@@ -204449,7 +205219,8 @@
   "gist": "w",
   "en": 0.009,
   "status": "ok",
-  "src": "cc"
+  "src": "cc",
+  "vl": 0.2833
  },
  "nGN0qXcXQAg": {
   "channel": "KBS News",
@@ -204740,7 +205511,8 @@
   "gist": "w",
   "en": 0.005,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.21
  },
  "HZbOH29WjUM": {
   "channel": "YTN",
@@ -205015,7 +205787,8 @@
   "gist": "w",
   "en": 0.005,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.16
  },
  "jTRGyO5ErnU": {
   "channel": "MBCNEWS",
@@ -205282,7 +206055,8 @@
   "gist": "w",
   "en": 0.077,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.2167
  },
  "xht40TbhzwE": {
   "channel": "KBS News",
@@ -205581,7 +206355,8 @@
   "gist": "w",
   "en": 0.005,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.2133
  },
  "nIYaV-7vQnE": {
   "channel": "MBCNEWS",
@@ -205912,7 +206687,8 @@
   "gist": "w",
   "en": 0.0,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.2583
  },
  "0V39Bfpol_c": {
   "channel": "KBS News",
@@ -206211,7 +206987,8 @@
   "gist": "w",
   "en": 0.07,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.2367
  },
  "ZTFXHViKgXg": {
   "channel": "YTN",
@@ -206542,7 +207319,8 @@
   "gist": "w",
   "en": 0.004,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.2583
  },
  "Vo1vFK9K0DI": {
   "channel": "YTN",
@@ -206849,7 +207627,8 @@
   "gist": "w",
   "en": 0.005,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.2633
  },
  "_CPg_c3q1-c": {
   "channel": "YTN",
@@ -207172,7 +207951,8 @@
   "gist": "w",
   "en": 0.01,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.31
  },
  "LZXA7M8_CKI": {
   "channel": "SBS 뉴스",
@@ -207479,7 +208259,8 @@
   "gist": "w",
   "en": 0.008,
   "status": "ok",
-  "src": "cc"
+  "src": "cc",
+  "vl": 0.25
  },
  "8v6IGo-qLr8": {
   "channel": "슈카월드",
@@ -207832,7 +208613,8 @@
    62,
    67
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.1687
  },
  "iGp2m0YB9b4": {
   "channel": "MBCNEWS",
@@ -208155,7 +208937,8 @@
   "gist": "w",
   "en": 0.004,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.3033
  },
  "HrOxeHH_LLY": {
   "channel": "SBS 뉴스",
@@ -208446,7 +209229,8 @@
   "gist": "w",
   "en": 0.01,
   "status": "ok",
-  "src": "cc"
+  "src": "cc",
+  "vl": 0.2033
  },
  "rf4jGjNm0H8": {
   "channel": "슈카월드",
@@ -208799,7 +209583,8 @@
    52,
    60
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.1778
  },
  "6vHibVQHAxw": {
   "channel": "MBCNEWS",
@@ -209114,7 +209899,8 @@
   "gist": "w",
   "en": 0.009,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.2667
  },
  "U2TUcDoxKaE": {
   "channel": "SBS 뉴스",
@@ -209421,7 +210207,8 @@
   "gist": "w",
   "en": 0.005,
   "status": "ok",
-  "src": "cc"
+  "src": "cc",
+  "vl": 0.1767
  },
  "LIc6rvzW4xQ": {
   "channel": "ShortPaper 짧은대본",
@@ -209750,7 +210537,8 @@
    46,
    50
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.1374
  },
  "z2zYgebtzoY": {
   "channel": "EBS Documentary",
@@ -210097,7 +210885,8 @@
   "gist": "w",
   "en": 0.001,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.2294
  },
  "1_VD9jt2w_A": {
   "channel": "EBS Documentary",
@@ -210444,7 +211233,8 @@
   "gist": "s",
   "en": 0.0,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.2253
  },
  "zknSB0-Dl4k": {
   "channel": "EBS Documentary",
@@ -210791,7 +211581,8 @@
   "gist": "s",
   "en": 0.038,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.1615
  },
  "gODW_ILLpFk": {
   "channel": "Pororo Korean Official",
@@ -211097,7 +211888,8 @@
    16
   ],
   "llmv": 3,
-  "fdiff": 61.9
+  "fdiff": 61.9,
+  "vl": 0.1775
  },
  "eBxa9ON95F8": {
   "channel": "안될과학 Unrealscience",
@@ -211450,7 +212242,8 @@
    60,
    61
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.1792
  },
  "-IlTGXHJCiE": {
   "channel": "EBS Documentary",
@@ -211797,7 +212590,8 @@
   "gist": "s",
   "en": 0.001,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.1731
  },
  "Eao8UyRGf58": {
   "channel": "Everyday Korean 매일 한국어",
@@ -212151,7 +212945,8 @@
    17
   ],
   "llmv": 3,
-  "fdiff": 42.2
+  "fdiff": 42.2,
+  "vl": 0.1471
  },
  "hAic2ft_Q2w": {
   "channel": "EBS Documentary",
@@ -212498,7 +213293,8 @@
   "gist": "s",
   "en": 0.005,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.2053
  },
  "4Iw0OTa5HTY": {
   "channel": "EBS Documentary",
@@ -212845,7 +213641,8 @@
   "gist": "w",
   "en": 0.001,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.2177
  },
  "efq925ex13w": {
   "channel": "EBS Documentary",
@@ -213192,7 +213989,8 @@
   "gist": "s",
   "en": 0.001,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.221
  },
  "6vYoAYb8oCQ": {
   "channel": "KBS News",
@@ -213539,7 +214337,8 @@
   "gist": "w",
   "en": 0.001,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.2067
  },
  "fMw9-euxNO8": {
   "channel": "KBS News",
@@ -213820,7 +214619,8 @@
    52,
    57
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.2517
  },
  "akaR5PF4y68": {
   "channel": "SBS 뉴스",
@@ -214151,7 +214951,8 @@
   "gist": "w",
   "en": 0.007,
   "status": "ok",
-  "src": "cc"
+  "src": "cc",
+  "vl": 0.21
  },
  "kdhD8uVyQrA": {
   "channel": "SBS 뉴스",
@@ -214448,7 +215249,8 @@
    50,
    57
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.2567
  },
  "yBCtgR-2feM": {
   "channel": "YTN",
@@ -214745,7 +215547,8 @@
    60,
    62
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.26
  },
  "8V66ln9mhz0": {
   "channel": "SBS 뉴스",
@@ -215084,7 +215887,8 @@
   "gist": "w",
   "en": 0.01,
   "status": "ok",
-  "src": "cc"
+  "src": "cc",
+  "vl": 0.21
  },
  "rAD5vffT2XI": {
   "channel": "KBS News",
@@ -215389,7 +216193,8 @@
    50,
    50
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.2467
  },
  "nVIy1CNV078": {
   "channel": "YTN",
@@ -215710,7 +216515,8 @@
    52,
    57
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.3448
  },
  "1LDzeXe19W8": {
   "channel": "MBCNEWS",
@@ -216025,7 +216831,8 @@
   "gist": "w",
   "en": 0.004,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.29
  },
  "IP4eCDwcuRY": {
   "channel": "KBS News",
@@ -216268,7 +217075,8 @@
   "gist": "w",
   "en": 0.005,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.1933
  },
  "8VHm3ns44DI": {
   "channel": "YTN",
@@ -216583,7 +217391,8 @@
   "gist": "w",
   "en": 0.005,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.25
  },
  "9qVCMt5MwJo": {
   "channel": "YTN",
@@ -216882,7 +217691,8 @@
   "gist": "w",
   "en": 0.005,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.2567
  },
  "uoCmA9tzMmI": {
   "channel": "MBCNEWS",
@@ -217227,7 +218037,8 @@
    61,
    66
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.2267
  },
  "2t8nEpfqqeI": {
   "channel": "YTN",
@@ -217534,7 +218345,8 @@
   "gist": "w",
   "en": 0.004,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.31
  },
  "yCqg3ngwf-U": {
   "channel": "MBCNEWS",
@@ -217839,7 +218651,8 @@
    55,
    57
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.2367
  },
  "sAU_8AZZP6I": {
   "channel": "Tayo Korean Official",
@@ -218193,7 +219006,8 @@
    18,
    21
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.2113
  },
  "Zlydmo0ilTQ": {
   "channel": "페파피그 Peppa Pig - 공식 채널",
@@ -218547,7 +219361,8 @@
    20,
    21
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.1661
  },
  "UKqjLC8UO-0": {
   "channel": "침착맨",
@@ -218900,7 +219715,8 @@
    46,
    53
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.1838
  },
  "TnxuOcjWXUk": {
   "channel": "KBS News",
@@ -219248,7 +220064,8 @@
    66,
    70
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.2633
  },
  "OFGq1Z8J4JQ": {
   "channel": "YTN",
@@ -219561,7 +220378,8 @@
    62,
    70
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.2533
  },
  "AiqPSy2anG0": {
   "channel": "KBS News",
@@ -219844,7 +220662,8 @@
   "gist": "w",
   "en": 0.012,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.15
  },
  "rBJ5ggOf1kI": {
   "channel": "MBCNEWS",
@@ -220141,7 +220960,8 @@
    56,
    61
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.21
  },
  "M0xTaRja4p8": {
   "channel": "KBS News",
@@ -220478,7 +221298,8 @@
    58,
    60
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.2267
  },
  "FubvbxmR1Yk": {
   "channel": "KBS News",
@@ -220809,7 +221630,8 @@
   "gist": "w",
   "en": 0.004,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.25
  },
  "MfwUUNFvsQQ": {
   "channel": "SBS 뉴스",
@@ -221132,7 +221954,8 @@
   "gist": "w",
   "en": 0.005,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.2233
  },
  "td-RwUviAeI": {
   "channel": "EBS Documentary",
@@ -221485,7 +222308,8 @@
    44,
    48
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.2413
  },
  "zJdJGXE4NU0": {
   "channel": "EBS Documentary",
@@ -221830,7 +222654,8 @@
    42,
    50
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.2456
  },
  "Oubo-XVCgGw": {
   "channel": "EBS Documentary",
@@ -222049,7 +222874,8 @@
   "gist": "w",
   "en": 0.889,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.1823
  },
  "tUNAOSYYVNU": {
   "channel": "EBS Documentary",
@@ -222378,7 +223204,8 @@
    42,
    46
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.1614
  },
  "1f3uqGx-OFc": {
   "channel": "14F 일사에프",
@@ -222692,7 +223519,8 @@
    46,
    49
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.2117
  },
  "XortXJvLCDg": {
   "channel": "14F 일사에프",
@@ -223014,7 +223842,8 @@
    36,
    43
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.1571
  },
  "sHjPCdYoLrE": {
   "channel": "Ria Korea 리아 코리아",
@@ -223368,7 +224197,8 @@
    18,
    22
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.1594
  },
  "_nTPpmiNN9s": {
   "channel": "Delicious Korean",
@@ -223523,7 +224353,8 @@
   "gist": "w",
   "en": 0.0,
   "status": "ok",
-  "src": "cc"
+  "src": "cc",
+  "vl": 0.0407
  },
  "LYKp0qfefZI": {
   "channel": "안될과학 Unrealscience",
@@ -223876,7 +224707,8 @@
    54,
    58
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.1517
  },
  "0PCgKPzvJX8": {
   "channel": "14F 일사에프",
@@ -224230,7 +225062,8 @@
    60,
    64
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.1844
  },
  "2TNGebNybgw": {
   "channel": "EBS Documentary",
@@ -224577,7 +225410,8 @@
   "gist": "s",
   "en": 0.087,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.2577
  },
  "c-hmSvuPQzM": {
   "channel": "14F 일사에프",
@@ -224899,7 +225733,8 @@
    45
   ],
   "llmv": 2,
-  "fdiff": 52.2
+  "fdiff": 52.2,
+  "vl": 0.2933
  },
  "pmclWLNO_NE": {
   "channel": "EBS Documentary",
@@ -225252,7 +226087,8 @@
    52,
    56
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.2216
  },
  "Snz2UrZP7P0": {
   "channel": "안될과학 Unrealscience",
@@ -225605,7 +226441,8 @@
    58,
    61
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.1422
  },
  "qU2aPIbnkjA": {
   "channel": "EBS Documentary",
@@ -225958,7 +226795,8 @@
    42,
    48
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.1893
  },
  "cuzKjKQtkZ0": {
   "channel": "EBS Documentary",
@@ -226305,7 +227143,8 @@
   "gist": "s",
   "en": 0.009,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.2225
  },
  "MpnJ7Wfkbt4": {
   "channel": "EBS Documentary",
@@ -226652,7 +227491,8 @@
   "gist": "w",
   "en": 0.0,
   "status": "ok",
-  "src": "auto"
+  "src": "auto",
+  "vl": 0.2408
  },
  "yXaDshlRzbU": {
   "channel": "최수수 ChoiSusu",
@@ -226862,7 +227702,8 @@
    22,
    20
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.085
  },
  "bhmgkcUceY4": {
   "channel": "Pororo Korean Official",
@@ -227144,7 +227985,8 @@
    12,
    13
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.1593
  },
  "virct2Gm8zA": {
   "channel": "Ria Korea 리아 코리아",
@@ -227498,7 +228340,8 @@
    32,
    31
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.1148
  },
  "o9mzq35AFUk": {
   "channel": "Korean Daily by Summer",
@@ -227852,7 +228695,8 @@
    27,
    29
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.1417
  },
  "nYknMEhVnLM": {
   "channel": "Hayden Kim",
@@ -228182,7 +229026,8 @@
    44,
    50
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.1787
  },
  "qv1yUOG3VXo": {
   "channel": "Korean with Mina",
@@ -228480,7 +229325,8 @@
    21,
    21
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.1833
  },
  "FtKEJBqyBU4": {
   "channel": "속닥복닥 | Korean Podcast",
@@ -228834,7 +229680,8 @@
    36,
    37
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.1188
  },
  "hLN86Lijv-o": {
   "channel": "Hello Jadoo TV",
@@ -229132,7 +229979,8 @@
    36,
    43
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.1667
  },
  "iJGKHxdMAao": {
   "channel": "페파피그 Peppa Pig - 공식 채널",
@@ -229486,7 +230334,8 @@
    20,
    22
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.1664
  },
  "v4mnn3O3AJc": {
   "channel": "Everyday Korean 매일 한국어",
@@ -229840,7 +230689,8 @@
    33,
    37
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.1988
  },
  "0kv6AmyG1_g": {
   "channel": "Learn Korean ABC 가나다쌤",
@@ -230186,7 +231036,8 @@
    21,
    25
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.1517
  },
  "HrbcdkDdTdA": {
   "channel": "Pororo Korean Official",
@@ -230500,6 +231351,7 @@
    12,
    13
   ],
-  "llmv": 3
+  "llmv": 3,
+  "vl": 0.1646
  }
 }
